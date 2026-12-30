@@ -276,7 +276,7 @@
       "prompt": "Kuvassa hiukkanen tulee vasemmalta tyhjiökammion magneettikenttään. Kenttä osoittaa paperiin sisään. Hiukkasen rata kaartuu alaspäin. Hiukkanen on protoni, elektroni tai neutroni. Mikä väite on oikein?",
       "choices": [
         {
-          "text": "Hiukkanen on elektroni, koska protoniin voima osoittaisi ylöspäin.",
+          "text": "Hiukkanen on elektroni, koska protoniin kohdistuva voima osoittaisi ylöspäin.",
           "feedback": "Oikein. Positiivinen varaus liikkuu oikealle, ja kenttä osoittaa paperiin. Oikean käden sääntö antaa silloin voiman ylöspäin. Rata kaartuu kuitenkin alaspäin. Siksi varaus on negatiivinen. Kertaa tarvittaessa luvussa *Varatun hiukkasen liike sähkö- ja magneettikentässä*.",
           "correct": true
         },
@@ -475,10 +475,10 @@
       "title": "3. Selitä",
       "prompt": "Sähkömagneetissa on pystysuora rautasydän. Sen ympärille on pujotettu kevyt alumiinirengas. Kun sähkömagneetin tasavirta kytketään päälle, rengas hyppää ylös ja putoaa takaisin. Kun virta on jo päällä, rengas lepää paikallaan. Jos renkaassa on kapea rako, rengas ei hyppää lainkaan. Selitä havainnot.",
       "criteria": [
-        "Vastaus toteaa, että virtaa kytkettäessä renkaan läpi kulkeva magneettivuo kasvaa nopeasti. Siksi renkaaseen syntyy induktiojännite. Suljetussa renkaassa syntyy myös induktiovirta.",
-        "Vastaus perustelee Lenzin lailla, että induktiovirran kenttä vastustaa vuon kasvua. Siksi rengas ja sähkömagneetti hylkivät toisiaan.",
-        "Vastaus selittää, että tasaisella virralla vuo ei muutu. Siksi induktiovirtaa ja voimaa ei ole.",
-        "Vastaus selittää, että rako katkaisee virran kulkureitin. Jännite syntyy, mutta virtaa ei synny. Siksi ei synny myöskään voimaa."
+        "Totesin, että virtaa kytkettäessä renkaan läpi kulkeva magneettivuo kasvaa nopeasti. Siksi renkaaseen syntyy induktiojännite. Suljetussa renkaassa syntyy myös induktiovirta.",
+        "Perustelin Lenzin lailla, että induktiovirran kenttä vastustaa vuon kasvua. Siksi rengas ja sähkömagneetti hylkivät toisiaan.",
+        "Selitin, että tasaisella virralla vuo ei muutu. Siksi induktiovirtaa ja voimaa ei ole.",
+        "Selitin, että rako katkaisee virran kulkureitin. Jännite syntyy, mutta virtaa ei synny. Siksi ei synny myöskään voimaa."
       ],
       "model": "Kun virta kytketään, sähkömagneetin kenttä kasvaa nopeasti. Myös renkaan läpi kulkeva magneettivuo kasvaa nopeasti. Induktiolain mukaan renkaaseen syntyy jännite. Rengas on suljettu johdin, joten siinä kulkee induktiovirta. Lenzin lain mukaan induktiovirran oma kenttä vastustaa vuon kasvua. Renkaan alapuolelle syntyy samanniminen napa kuin sähkömagneetin yläpäässä. Samannimiset navat hylkivät toisiaan. Hetken ajan hylkivä voima on suurempi kuin renkaan paino, ja rengas hyppää. Kun virta on tasainen, vuo ei enää muutu. Silloin induktiovirtaa ei ole, eikä renkaaseen kohdistu magneettista voimaa. Raolliseen renkaaseen syntyy jännite, mutta virta ei pääse kiertämään. Siksi voimaa ei synny. Hypyn energia tulee sähkömagneetin virtalähteestä.",
       "practice": "Kertaa Lenzin laki luvussa [*Lenzin laki ja pyörrevirrat*](fy7-6.html). Kertaa induktiolaki luvussa [*Sähkömagneettinen induktio*](fy7-5.html)."

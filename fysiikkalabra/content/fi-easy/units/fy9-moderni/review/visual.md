@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f7b78295d4155fb1
+CONTENT-HASH: 11183ebd5853bef1
 
-Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): s5 a accepted range 150–156 s, tolerances of s5 a and s8 d, and the symbol paragraph now naming $d$ in Hubble's law; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] (carried over, open) sovella/tasks.json line 106 (s1 c rubric) — “$A m$” reads as one quantity — write $A_m \cdot m$.
+None.
 
 ## Checked
-- Source diff (moderni2.diff).
-- moderni-hubble-fi-easy-360: the new clause wraps cleanly, $d$ named; this resolves the #2039 Polish on the unnamed $d$.
-- moderni-s5-fi-easy-360 pieces 5–11: new range in the solution and rubric wraps cleanly, decimal mark and dash right.
-- s8 d is a tolerance only (nothing displayed); 1280 px captures not opened.
-- Recognition chart not re-opened (unchanged here; passed in #2039).
+- Read all 19 changed fi-easy rows outside the task bank in the old/new list (inquiry 5, Sovella 13, unit.md 1): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- Opened the fi-easy sample capture(s) of this unit at 390 px: rendering, wrapping and maths of the sampled sentences; the other rows from the list only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

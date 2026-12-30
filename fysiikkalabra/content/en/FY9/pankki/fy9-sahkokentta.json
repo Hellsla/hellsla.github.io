@@ -890,7 +890,7 @@
     "**Reading the figure:** The power is $11\\,\\text{kW}$ for $2.0\\,\\text{h}$ and $5.5\\,\\text{kW}$ for $1.0\\,\\text{h}$ (the interval $2.0$ to $3.0\\,\\text{h}$).",
     "**Principle and solution in symbols:** Energy is power times time, and for a varying power it is the area under the graph: $W = P_1 t_1 + P_2 t_2$. The distance is $s = \\dfrac{W}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km}$.",
     "**Substitution:** $W = 11\\,\\text{kW} \\cdot 2.0\\,\\text{h} + 5.5\\,\\text{kW} \\cdot 1.0\\,\\text{h} = 27.5\\,\\text{kWh}$ and $s = \\dfrac{27.5\\,\\text{kWh}}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km} = 153\\,\\text{km}$.",
-    "**Reasonableness:** A three-hour charge gives about $28\\,\\text{kWh}$, enough for a hundred kilometres and a little more. The distance is everyday driving for an electric car."
+    "**Reasonableness:** A three-hour charge gives about $28\\,\\text{kWh}$, enough for about $150$ kilometres. The distance is longer than an ordinary day's driving."
    ]
   },
   {

@@ -60,6 +60,6 @@
   "lm-g-ei-kg": "Massa on vielä grammoina. Muunna se kilogrammoiksi: $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
   "lm-g-jako": "Massaa ei jaeta nopeudella. Liikemäärä on massan ja nopeuden tulo.",
   "lm-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$ jakamalla luvulla $3{,}6$.",
-  "lm-kmh-kerroin": "Muunnoskerroin on väärin päin. Yksiköstä $\\text{km/h}$ yksikköön $\\text{m/s}$ jaetaan luvulla $3{,}6$."
+  "lm-kmh-kerroin": "Muunnoskerroin on väärin päin. Kun siirrytään yksiköstä $\\text{km/h}$ yksikköön $\\text{m/s}$, lukuarvo jaetaan luvulla $3{,}6$."
  }
 }

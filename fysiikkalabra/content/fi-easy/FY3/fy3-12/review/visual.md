@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8b742a9b0996ca48
+CONTENT-HASH: 7cf5e67e00f72277
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-batch delta review: figs 1-5 and 13-16, fig-row-1280; inquiry wording judged from diff.
+Diff; kuvat: selkosuomen teoria 1280.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Lämpömäärä saa laskukaavan $Q = cm\\Delta T$: aineen ominaislämpökapasiteetti ratkaisee, kuinka paljon lämpötila muuttuu, ja energian säilymisestä saadaan kalorimetrin tasapainolämpötila ja tuntemattoman aineen $c$.",
+  "contribution": "Lämpömäärän voi laskea kaavalla $Q = cm\\Delta T$: aineen ominaislämpökapasiteetti vaikuttaa siihen, kuinka paljon lämpötila muuttuu. Energian säilymisen avulla saadaan kalorimetrin tasapainolämpötila ja tuntemattoman aineen $c$.",
   "learn": ["laskemaan lämpömäärän, joka muuttaa aineen lämpötilaa.", "selittämään, mitä ominaislämpökapasiteetti kertoo aineesta.", "laskemaan energian säilymisen avulla kalorimetrin tasapainolämpötilan tai tuntemattoman aineen ominaislämpökapasiteetin."],
   "prior": [
     "Lämpö on lämpötilaeron vuoksi siirtyvää energiaa, ja siirtynyt energia on lämpömäärä $Q$ (luku *Sisäenergia, lämpömäärä ja energian säilyminen*)",
@@ -82,7 +82,7 @@
       "choices": [
         {
           "text": "Alkulämpötilojen keskiarvoon, $55\\,{}^\\circ\\text{C}$:seen.",
-          "feedback": "Mallissa käy toisin: $0{,}20\\,\\text{kg}$:n kuuma vesi nostaa lämpötilan vain $40{,}0\\,{}^\\circ\\text{C}$:seen. Keskiarvo $55\\,{}^\\circ\\text{C}$ saadaan vain, kun kuumaa ja kylmää vettä on yhtä paljon ($0{,}50\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$). Lämpötilat eivät keskiarvoistu, vaan lämpömäärät ovat yhtä suuret."
+          "feedback": "Mallissa käy toisin: $0{,}20\\,\\text{kg}$:n kuuma vesi nostaa lämpötilan vain $40{,}0\\,{}^\\circ\\text{C}$:seen. Keskiarvo $55\\,{}^\\circ\\text{C}$ saadaan vain, kun kuumaa ja kylmää vettä on yhtä paljon ($0{,}50\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$). Loppulämpötila ei ole alkulämpötilojen keskiarvo, vaan se määräytyy siitä, että luovutettu ja vastaanotettu lämpömäärä ovat yhtä suuret."
         },
         {
           "text": "Alle $55\\,{}^\\circ\\text{C}$:seen, lähemmäs kylmän veden lämpötilaa.",
@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain aine muuttuu",
-      "intro": "Testaa ennuste 1. Veden massa ja lämpötila sekä kappaleen massa ja alkulämpötila pysyvät vakioina; vaihda vain kappaleen ainetta. Kirjaa tasapainolämpötila ainakin hiekalla ja vedellä, halutessasi myös metalleilla. Paina välillä *Upota* ja seuraa, kumpi lämpömittari liikkuu enemmän.",
+      "intro": "Testaa ennuste 1. Veden massa ja lämpötila sekä kappaleen massa ja alkulämpötila pysyvät vakioina; vaihda vain kappaleen ainetta. Kirjaa tasapainolämpötila ainakin hiekalla ja vedellä, halutessasi myös metalleilla. Paina *Upota* ja seuraa, kumman lämpömittarin lukema muuttuu enemmän.",
       "initial": {
         "mW": 0.3,
         "TW0": 20,
@@ -224,7 +224,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $Q = cm\\Delta T$. Palaa sitten alun kysymykseen: miksi rannan hiekka kuumenee aamupäivän aikana paljon enemmän kuin vesi, vaikka kumpikin saa auringosta energiaa? Mainitse myös, mitä muuta kuin ainetta hiekan ja veden lämpenemisessä on eroa.",
+      "prompt": "Vertaa ennusteitasi kokeiden tuloksiin ja yhtälöön $Q = cm\\Delta T$. Palaa sitten alun kysymykseen: miksi rannan hiekka kuumenee aamupäivän aikana paljon enemmän kuin vesi, vaikka kumpikin saa auringosta energiaa? Mainitse myös, mikä muu kuin itse aine vaikuttaa siihen, kuinka paljon hiekka ja vesi lämpenevät.",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -267,12 +267,12 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Kylpyammeessa on $80{,}0\\,\\text{kg}$ vettä, jonka lämpötila on $30{,}0\\,{}^\\circ\\text{C}$. Hanasta lasketaan lisää kuumaa vettä, jonka lämpötila on $60{,}0\\,{}^\\circ\\text{C}$, kunnes ammeen veden lämpötila on $38{,}0\\,{}^\\circ\\text{C}$. Kuinka monta kilogrammaa kuumaa vettä tarvitaan? Lämpöä ei oleteta siirtyvän ammeeseen eikä ilmaan. Vastaa kilogrammoina.",
+      "prompt": "Kylpyammeessa on $80{,}0\\,\\text{kg}$ vettä, jonka lämpötila on $30{,}0\\,{}^\\circ\\text{C}$. Hanasta lasketaan lisää kuumaa vettä, jonka lämpötila on $60{,}0\\,{}^\\circ\\text{C}$, kunnes ammeen veden lämpötila on $38{,}0\\,{}^\\circ\\text{C}$. Kuinka monta kilogrammaa kuumaa vettä tarvitaan? Oleta, ettei lämpöä siirry ammeeseen eikä ilmaan. Vastaa kilogrammoina.",
       "answer": 29.1,
       "unit": "kg",
       "tolerance": 0.02,
       "hints": [
-        "Kuka luovuttaa lämpöä ja kuka vastaanottaa? Kuinka monta kelviniä kumpikin vesimäärä muuttuu, kun loppulämpötila on $38{,}0\\,{}^\\circ\\text{C}$?",
+        "Kumpi vesimäärä luovuttaa lämpöä ja kumpi vastaanottaa? Kuinka monta kelviniä kummankin lämpötila muuttuu, kun loppulämpötila on $38{,}0\\,{}^\\circ\\text{C}$?",
         "Kuuman veden luovuttama lämpömäärä on yhtä suuri kuin ammeen veden vastaanottama: $$\\begin{aligned} &c\\, m_\\text{k} (T_\\text{k} - T) \\\\ &= c\\, m_\\text{a} (T - T_\\text{a}) \\end{aligned}$$. Sama $c$ supistuu pois.",
         "$m_\\text{k} = \\dfrac{m_\\text{a}(T - T_\\text{a})}{T_\\text{k} - T} = \\dfrac{80{,}0\\,\\text{kg} \\cdot 8{,}0\\,\\text{K}}{22{,}0\\,\\text{K}}$."
       ],
@@ -293,7 +293,7 @@
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävät käyttävät kaavaa $Q = cm\\Delta T$ suoraan, tason 2 tehtävissä ratkaistaan tasapainolämpötila tai muu suure, ja taso 3 vaatii päättelyä. Käytä näitä arvoja, ellei tehtävä anna muuta: ominaislämpökapasiteetit yksikössä $\\text{J/(kg}\\cdot\\text{K)}$: vesi $4190$, jää $2100$, alumiini $900$, hiekka $800$, rauta ja valurauta $450$, kupari $385$."
+      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään suoraan kaavaa $Q = cm\\Delta T$, tason 2 tehtävissä ratkaistaan tasapainolämpötila tai muu suure, ja tason 3 tehtävissä tarvitaan päättelyä. Käytä näitä arvoja, ellei tehtävä anna muuta: ominaislämpökapasiteetit yksikössä $\\text{J/(kg}\\cdot\\text{K)}$: vesi $4190$, jää $2100$, alumiini $900$, hiekka $800$, rauta ja valurauta $450$, kupari $385$."
     },
     {
       "id": "tarkistus-1",
@@ -309,7 +309,7 @@
         {
           "text": "Padan, koska sen lämpökapasiteetti $C = cm$ on suurempi.",
           "correct": true,
-          "feedback": "Oikein. Padan $$\\begin{aligned} C &= 450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 10\\,\\text{kg} \\\\ &= 4500\\,\\text{J/K} \\end{aligned}$$, vesilasin $C = 838\\,\\text{J/K}$. Raudan pieni $c$ ei riitä, kun massaa on 50-kertaisesti."
+          "feedback": "Oikein. Padan $$\\begin{aligned} C &= 450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 10\\,\\text{kg} \\\\ &= 4500\\,\\text{J/K} \\end{aligned}$$, vesilasin $C = 838\\,\\text{J/K}$. Raudan pieni $c$ ei ratkaise, kun padan massa on 50-kertainen veden massaan verrattuna."
         },
         {
           "text": "Yhtä paljon, koska kummankin lämpötila nousee yhden kelvinin.",
@@ -326,12 +326,12 @@
       "choices": [
         {
           "text": "$50\\,{}^\\circ\\text{C}$, koska lämpötila asettuu alkulämpötilojen keskiarvoon.",
-          "feedback": "Keskiarvo toimisi vain, jos vettä olisi yhtä paljon. Kylmässä vedessä on kolme kertaa enemmän massaa, joten sen lämpötila muuttuu vähemmän. Lämpötila asettuu siihen, missä kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama."
+          "feedback": "Keskiarvo toimisi vain, jos vettä olisi yhtä paljon. Kylmää vettä on kolminkertainen määrä, joten sen lämpötila muuttuu vähemmän. Lämpötila asettuu siihen, missä kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama."
         },
         {
           "text": "$35\\,{}^\\circ\\text{C}$, koska luovutettu ja vastaanotettu lämpömäärä ovat yhtä suuret ja kylmää vettä on enemmän.",
           "correct": true,
-          "feedback": "Oikein. Kuuma vesi luovuttaa lämpömäärän $c \\cdot 1{,}0\\,\\text{kg} \\cdot (80\\,{}^\\circ\\text{C} - T)$ ja kylmä vesi vastaanottaa $c \\cdot 3{,}0\\,\\text{kg} \\cdot (T - 20\\,{}^\\circ\\text{C})$. Kun nämä asetetaan yhtä suuriksi, $$\\begin{aligned} T &= \\dfrac{1{,}0 \\cdot 80 + 3{,}0 \\cdot 20}{1{,}0 + 3{,}0}\\,{}^\\circ\\text{C} \\\\ &= 35\\,{}^\\circ\\text{C} \\end{aligned}$$. Lämpötila on lähempänä sitä alkulämpötilaa, jota vastaavassa vedessä on enemmän massaa."
+          "feedback": "Oikein. Kuuma vesi luovuttaa lämpömäärän $c \\cdot 1{,}0\\,\\text{kg} \\cdot (80\\,{}^\\circ\\text{C} - T)$ ja kylmä vesi vastaanottaa $c \\cdot 3{,}0\\,\\text{kg} \\cdot (T - 20\\,{}^\\circ\\text{C})$. Kun nämä asetetaan yhtä suuriksi, $$\\begin{aligned} T &= \\dfrac{1{,}0 \\cdot 80 + 3{,}0 \\cdot 20}{1{,}0 + 3{,}0}\\,{}^\\circ\\text{C} \\\\ &= 35\\,{}^\\circ\\text{C} \\end{aligned}$$. Lämpötila on lähempänä sen veden alkulämpötilaa, jota on enemmän."
         },
         {
           "text": "$65\\,{}^\\circ\\text{C}$, koska kuuma vesi määrää lämpötilan.",
@@ -369,13 +369,13 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Suuren järven rannalla syksyn yöt ovat usein lauhempia ja kevään päivät viileämpiä kuin kaukana sisämaassa. Selitä ilmiö käyttämällä käsitteitä ominaislämpökapasiteetti ja lämpömäärä.",
       "criteria": [
-        "Sanon, että veden ominaislämpökapasiteetti on suuri, noin viisinkertainen hiekkaan tai maahan verrattuna.",
-        "Käytän yhtälöä $Q = cm\\Delta T$: sama lämpömäärä muuttaa veden lämpötilaa vähän, ja jäähtyessään vesi luovuttaa paljon lämpöä jokaista kelviniä kohti.",
-        "Kytken järven ympäristöön: syksyllä järvi luovuttaa lämpöä ilmaan, keväällä se sitoo lämpöä ja lämpenee hitaasti.",
-        "Mainitsen, että järvessä on myös paljon vettä, joten sen lämpökapasiteetti $C = cm$ on suuri."
+        "Kerroin, että veden ominaislämpökapasiteetti on suuri, noin viisinkertainen hiekkaan tai maahan verrattuna.",
+        "Käytin yhtälöä $Q = cm\\Delta T$: sama lämpömäärä muuttaa veden lämpötilaa vähän, ja jäähtyessään vesi luovuttaa paljon lämpöä jokaista kelviniä kohti.",
+        "Yhdistin järven ympäristöön: syksyllä järvi luovuttaa lämpöä ilmaan, keväällä se sitoo lämpöä ja lämpenee hitaasti.",
+        "Mainitsin, että järvessä on myös paljon vettä, joten sen lämpökapasiteetti $C = cm$ on suuri."
       ],
       "model": "Veden ominaislämpökapasiteetti, $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, on noin viisinkertainen hiekkaan verrattuna, ja järvessä on valtava määrä vettä, joten järven lämpökapasiteetti $C = cm$ on hyvin suuri. Yhtälön $Q = cm\\Delta T$ mukaan suuri lämpömäärä muuttaa sen lämpötilaa vain vähän. Kesällä järvi varastoi paljon energiaa, ja syksyllä se jäähtyy hitaasti ja luovuttaa lämpöä rannan ilmaan, joten yöt ovat lauhempia. Keväällä järvi on vielä kylmä ja lämpenee hitaasti, joten se jäähdyttää rannan ilmaa. Maa sen sijaan lämpenee ja jäähtyy nopeasti.",
       "optional": true

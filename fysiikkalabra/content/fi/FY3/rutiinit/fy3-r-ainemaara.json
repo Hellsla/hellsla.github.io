@@ -3,13 +3,13 @@
  "nimi": "Ainemäärä ja massa",
  "variantit": {
   "n-a": {
-   "tilanne": "Kuvassa on kahden suljetun, jäykän astian kaasun paine lämpötilan funktiona. Kaasun A astian tilavuus on $V={{v}}\\,\\text{l}$.",
+   "tilanne": "Kaasut A ja B ovat kahdessa suljetussa, jäykässä astiassa. Kuvaaja esittää kaasujen paineen lämpötilan funktiona. Kaasun A astian tilavuus on $V={{v}}\\,\\text{l}$.",
    "kysymys": "Kuinka suuri on kaasun A ainemäärä? Anna vastaus mooleina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta kaasun A piste $(400\\,\\text{K};\\,100\\,\\text{kPa})$. Kysytty: $n$.",
     "**Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.",
     "**Kaava.** $pV=nRT$, josta $n=\\dfrac{pV}{RT}$.",
-    "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Muutaman litran astiassa on näin pienessä paineessa alle mooli kaasua."
@@ -17,13 +17,13 @@
    "kuva_alt": "Kuvaaja: kahden kaasun paine p lämpötilan T funktiona. Kaasun A suora kulkee pisteiden (200 kelviniä, 50 kilopascalia) ja (400 kelviniä, 100 kilopascalia) kautta, kaasun B suora pisteiden (200 kelviniä, 30 kilopascalia) ja (400 kelviniä, 60 kilopascalia) kautta."
   },
   "n-b": {
-   "tilanne": "Kuvassa on kahden suljetun, jäykän astian kaasun paine lämpötilan funktiona. Kaasun B astian tilavuus on $V={{v}}\\,\\text{l}$.",
+   "tilanne": "Kaasut A ja B ovat kahdessa suljetussa, jäykässä astiassa. Kuvaaja esittää kaasujen paineen lämpötilan funktiona. Kaasun B astian tilavuus on $V={{v}}\\,\\text{l}$.",
    "kysymys": "Kuinka suuri on kaasun B ainemäärä? Anna vastaus mooleina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta kaasun B piste $(400\\,\\text{K};\\,60\\,\\text{kPa})$. Kysytty: $n$.",
     "**Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.",
     "**Kaava.** $pV=nRT$, josta $n=\\dfrac{pV}{RT}$.",
-    "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Muutaman litran astiassa on näin pienessä paineessa alle mooli kaasua."
@@ -42,7 +42,7 @@
     "**Annettu ja kysytty.** $M={{mm}}\\,\\text{g/mol}$, $p={{p}}\\,\\text{kPa}$, $V={{v}}\\,\\text{l}$, lämpötila ${{t}}\\,{}^\\circ\\text{C}$. Kysytty: massa $m$.",
     "**Periaate.** Ideaalikaasun tilanyhtälöstä saadaan ainemäärä, ja massa on ainemäärä kertaa moolimassa.",
     "**Kaava.** $pV=nRT$ ja $m=nM$, joten $m=\\dfrac{MpV}{RT}$.",
-    "**Muunnokset.** $T=t+273{,}15$. Painetta ja tilavuutta ei muunneta, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Muunnokset.** $T=t+273{,}15$. Painetta ja tilavuutta ei tarvitse muuntaa: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273{,}15)\\,\\text{K}}$ Massa on silloin: $m={{mm}}\\,\\text{g/mol}\\cdot n$",
     "**Vastaus.** $m\\approx {{a}}\\,\\text{g}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Muutaman litran kaasumäärä painaa grammoja, keveimmät kaasut vähemmän."

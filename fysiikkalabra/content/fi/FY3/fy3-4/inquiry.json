@@ -106,15 +106,15 @@
       "type": "choice",
       "layout": "models",
       "title": "Ennuste 3: kapea putki ja leveä allas",
-      "prompt": "Kapea pystyputki ja leveä allas on täytetty vedellä samaan korkeuteen, $2{,}0\\,\\text{m}$. Altaassa on vettä tuhat kertaa enemmän kuin putkessa. Kolme opiskelijaa selittää, missä pohjan paine on suurempi. Kuka on oikeassa?",
+      "prompt": "Kapea pystyputki ja leveä allas on täytetty vedellä samaan korkeuteen, $2{,}0\\,\\text{m}$. Altaassa on tuhat kertaa niin paljon vettä kuin putkessa. Kolme opiskelijaa selittää, missä pohjan paine on suurempi. Kuka on oikeassa?",
       "justify": true,
       "choices": [
         {
           "text": "Bea: altaassa, koska siinä on enemmän vettä ja vesi painaa enemmän.",
-          "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta paino jakautuu myös tuhat kertaa suuremmalle pohjalle. Paine on voima jaettuna alalla, $p = F/A$. Teoria-osassa vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
+          "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta se jakautuu myös tuhatkertaiselle pohjan alalle. Paine on voima jaettuna alalla, $p = F/A$. Teoria-osassa vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
         },
         {
-          "text": "Aino: paine on sama, koska jokaisen pohjan kohdan yläpuolella on yhtä korkea vesipatsas.",
+          "text": "Aino: paine on sama, koska pohjan jokaisen kohdan yläpuolella on yhtä korkea vesipatsas.",
           "correct": true,
           "feedback": "Juuri näin: paine riippuu siitä, kuinka korkea ja kuinka tiheä nestepatsas kohdan yläpuolella on, ei astian leveydestä. Teoria-osassa tämä johdetaan vesipatsaan painosta: pinta-ala supistuu pois."
         },
@@ -131,7 +131,7 @@
       "text": "Simulaatiossa painemittari laskeutuu nesteeseen.",
       "howto": "Säädä syvyyttä ja tiheyttä ja seuraa mittarin lukemaa ja $(h, p)$-kuvaajaa. Ruutu *Näytä vain ylipaine* jättää kuvaajasta pois ilmanpaineen.",
       "model": "Ilmanpaine pinnalla on kiinteä $101\\,\\text{kPa}$, ja neste on levossa ja yhtä tiheää kaikkialla (sen kokoonpuristuminen jätetään huomiotta). Lukemat ovat mallin arvoja, eivät mittauksia oikeasta järvestä.",
-      "calc": "Paine kasvaa syvyyden mukana tasaisesti: $p = p_0 + \\rho g h$, joten jokainen metri lisää painetta $\\rho g \\cdot 1\\,\\text{m}$ verran. Suoran kulmakerroin $\\rho g$ riippuu tiheydestä, mutta pinnalla ($h = 0$) paine on aina ilmanpaine $p_0$."
+      "calc": "Paine kasvaa syvyyden mukana tasaisesti: $p = p_0 + \\rho g h$, joten jokainen metri lisää painetta määrällä $\\rho g \\cdot 1\\,\\text{m}$. Suoran kulmakerroin $\\rho g$ riippuu tiheydestä, mutta pinnalla ($h = 0$) paine on aina ilmanpaine $p_0$."
     },
     {
       "id": "exp-1",
@@ -166,7 +166,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Kuinka monta kilopascalia paine vedessä kasvaa jokaista syvyysmetriä kohti? Lue se simulaation lukemista.",
+        "prompt": "Kuinka monta kilopascalia paine vedessä kasvaa jokaista syvyysmetriä kohti? Laske se simulaation lukemista.",
         "answer": 9.81,
         "unit": "kPa",
         "tolerance": 0.02,
@@ -184,7 +184,7 @@
             "feedback": "Tämä on kasvu viiden metrin matkalla. Kysyttiin kasvua yhtä metriä kohti: jaa paineen kasvu syvyyden muutoksella, $49\\,\\text{kPa} / 5\\,\\text{m}$."
           }
         ],
-        "solution": "**Annettu:** vesi, $\\rho = 1000\\,\\text{kg/m}^3$ vakiona; simulaation lukemat kahdella syvyydellä, joiden välillä $\\Delta h = 10{,}0\\,\\text{m} - 5{,}0\\,\\text{m} = 5{,}0\\,\\text{m}$: syvyydellä $5{,}0\\,\\text{m}$ kokonaispaine $p_1 = 150{,}1\\,\\text{kPa}$ ja syvyydellä $10{,}0\\,\\text{m}$ paine $p_2 = 199{,}1\\,\\text{kPa}$\n\n**Kysytty:** paineen kasvu syvyysmetriä kohti, $\\dfrac{\\Delta p}{\\Delta h}$, yksikössä $\\text{kPa/m}$\n\n**Periaate:** Nesteessä $p = p_0 + \\rho g h$, ja koska vain syvyys muuttuu ($\\rho$ ja $p_0$ pysyvät samoina), paine kasvaa tasaisesti: kasvu metriä kohti on aina sama luku $\\rho g$. Ilmanpaine $p_0$ ei muutu syvyyden mukana, joten se supistuu pois, kun lasketaan kahden syvyyden paineiden erotus.\n\n**Kaava:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, joten\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Muunnokset:** Paineet ovat jo kilopascaleina ja syvyydet metreinä, joten tulos tulee suoraan yksikössä $\\text{kPa/m}$ eikä muunnoksia tarvita. Vertailuksi $\\rho g = 1000 \\cdot 9{,}81\\,\\text{Pa/m} = 9{,}81\\,\\text{kPa/m}$.\n\n**Sijoitus:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199{,}1\\,\\text{kPa} - 150{,}1\\,\\text{kPa}}{10{,}0\\,\\text{m} - 5{,}0\\,\\text{m}} = \\dfrac{49{,}0\\,\\text{kPa}}{5{,}0\\,\\text{m}} = 9{,}80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Vastaus:** Paine kasvaa $9{,}8\\,\\text{kPa}$ jokaista metriä kohti (lukemistasi). Vastauksessa on kaksi merkitsevää numeroa, koska syvyysero $5{,}0\\,\\text{m}$ tunnetaan kahden numeron tarkkuudella, vaikka paine-ero $49{,}0\\,\\text{kPa}$ on kolmen. Mallin arvo on $\\rho g = 9{,}81\\,\\text{kPa/m}$.\n\n**Järkevyys:** Kasvu on noin $10\\,\\text{kPa}$ metriä kohti, mikä sopii siihen, että $10\\,\\text{m}$ vettä lisää noin yhden ilmanpaineen ($101\\,\\text{kPa}$). Paine kasvaa samassa suhteessa syvyyden kanssa vain ylipaineella: $5\\,\\text{m}$ antaa $49\\,\\text{kPa}$ ja $10\\,\\text{m}$ antaa $98\\,\\text{kPa}$, eli kaksinkertaisen. Kokonaispaine ei kaksinkertaistu ($150 \\to 199\\,\\text{kPa}$), koska $101\\,\\text{kPa}$ on mukana molemmissa."
+        "solution": "**Annettu:** vesi, $\\rho = 1000\\,\\text{kg/m}^3$ vakiona; simulaation lukemat kahdella syvyydellä, joiden välillä $\\Delta h = 10{,}0\\,\\text{m} - 5{,}0\\,\\text{m} = 5{,}0\\,\\text{m}$: syvyydellä $5{,}0\\,\\text{m}$ kokonaispaine $p_1 = 150{,}1\\,\\text{kPa}$ ja syvyydellä $10{,}0\\,\\text{m}$ paine $p_2 = 199{,}1\\,\\text{kPa}$\n\n**Kysytty:** paineen kasvu syvyysmetriä kohti, $\\dfrac{\\Delta p}{\\Delta h}$, yksikössä $\\text{kPa/m}$\n\n**Periaate:** Nesteessä $p = p_0 + \\rho g h$, ja koska vain syvyys muuttuu ($\\rho$ ja $p_0$ pysyvät samoina), paine kasvaa tasaisesti: kasvu metriä kohti on aina sama luku $\\rho g$. Ilmanpaine $p_0$ ei muutu syvyyden mukana, joten se supistuu pois, kun lasketaan kahden syvyyden paineiden erotus.\n\n**Kaava:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, joten\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Muunnokset:** Paineet ovat jo kilopascaleina ja syvyydet metreinä, joten tulos tulee suoraan yksikössä $\\text{kPa/m}$ eikä muunnoksia tarvita. Vertailuksi $\\rho g = 1000 \\cdot 9{,}81\\,\\text{Pa/m} = 9{,}81\\,\\text{kPa/m}$.\n\n**Sijoitus:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199{,}1\\,\\text{kPa} - 150{,}1\\,\\text{kPa}}{10{,}0\\,\\text{m} - 5{,}0\\,\\text{m}} = \\dfrac{49{,}0\\,\\text{kPa}}{5{,}0\\,\\text{m}} = 9{,}80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Vastaus:** Paine kasvaa $9{,}8\\,\\text{kPa}$ jokaista metriä kohti (lukemistasi). Vastauksessa on kaksi merkitsevää numeroa, koska syvyysero $5{,}0\\,\\text{m}$ tunnetaan kahden numeron tarkkuudella, vaikka paine-ero $49{,}0\\,\\text{kPa}$ on kolmen. Mallin arvo on $\\rho g = 9{,}81\\,\\text{kPa/m}$.\n\n**Järkevyys:** Kasvu on noin $10\\,\\text{kPa}$ metriä kohti, mikä sopii siihen, että $10\\,\\text{m}$ vettä lisää noin yhden ilmanpaineen ($101\\,\\text{kPa}$). Vain ylipaine kasvaa samassa suhteessa kuin syvyys: $5\\,\\text{m}$:n syvyydessä se on $49\\,\\text{kPa}$ ja $10\\,\\text{m}$:n syvyydessä $98\\,\\text{kPa}$ eli kaksinkertainen. Kokonaispaine ei kaksinkertaistu ($150 \\to 199\\,\\text{kPa}$), koska $101\\,\\text{kPa}$ on mukana molemmissa."
       },
       "names": {
         "h": "syvyys h",
@@ -379,21 +379,21 @@
       "mistakes": [
         {
           "value": 10.3,
-          "feedback": "Käytit veden tiheyttä $1000\\,\\text{kg/m}^3$. Vesipatsas olisikin noin $10\\,\\text{m}$ korkea, mutta elohopea on 13,6 kertaa tiheämpää, joten patsas on vastaavasti matalampi."
+          "feedback": "Käytit veden tiheyttä $1000\\,\\text{kg/m}^3$. Vesipatsas olisikin noin $10\\,\\text{m}$ korkea, mutta elohopean tiheys on 13,6-kertainen veteen verrattuna, joten patsas on vastaavasti matalampi."
         },
         {
           "value": 0.000757,
           "feedback": "Sijoitit ilmanpaineen kilopascaleina. Kun tiheys on yksikössä $\\text{kg/m}^3$ ja $g$ yksikössä $\\text{m/s}^2$, paine on sijoitettava pascaleina: $101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$."
         }
       ],
-      "solution": "**Annettu:** elohopean tiheys $\\rho = 13\\,600\\,\\text{kg/m}^3$ (tehtävässä annettu), ilmanpaine $p_0 = 101\\,\\text{kPa}$, paine patsaan yläpinnalla $0$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** elohopeapatsaan korkeus $h$ metreinä\n\n**Periaate:** Patsas on levossa, joten nestepinnan tasolla astiassa ja putken sisällä paine on sama. Astiassa se on ilmanpaine $p_0$, ja putkessa sen tuottaa elohopeapatsaan hydrostaattinen paine, koska patsaan yläpuolella on tyhjiö ($p = 0$) eikä mikään muu paina patsasta alaspäin. Siksi $p_0 = 0 + \\rho g h$.\n\n**Kaava:** $p_0 = \\rho g h$, josta\n\n$$h = \\frac{p_0}{\\rho g}$$\n\n**Muunnokset:** $101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$, jotta yksiköt $\\text{Pa} = \\text{kg}/(\\text{m}\\cdot\\text{s}^2)$ supistuvat metreiksi.\n\n**Sijoitus:** $h = \\dfrac{101\\,000\\,\\text{Pa}}{13\\,600\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}} = \\dfrac{101\\,000\\,\\text{Pa}}{133\\,416\\,\\tfrac{\\text{kg}}{\\text{m}^2\\text{s}^2}} = 0{,}75703\\,\\text{m}$\n\n**Vastaus:** $0{,}757\\,\\text{m}$, kolme merkitsevää numeroa kuten tiheydessä $13\\,600\\,\\text{kg/m}^3$ ja ilmanpaineessa $101\\,\\text{kPa}$.\n\n**Järkevyys:** Vesipatsas olisi $$\\begin{aligned} &101\\,\\text{kPa} / 9{,}81\\,\\text{kPa/m} \\\\ &\\approx 10{,}3\\,\\text{m} \\end{aligned}$$ korkea, ja elohopea on $13{,}6$ kertaa tiheämpää, joten patsas on $10{,}3\\,\\text{m} / 13{,}6 \\approx 0{,}757\\,\\text{m}$. Takaisin laskettuna $$\\begin{aligned} &13\\,600 \\cdot 9{,}81 \\cdot 0{,}757\\,\\text{Pa} \\\\ &\\approx 101\\,000\\,\\text{Pa} \\end{aligned}$$. Noin $76\\,\\text{cm}$ on sopiva korkeus lasiputkelle.",
+      "solution": "**Annettu:** elohopean tiheys $\\rho = 13\\,600\\,\\text{kg/m}^3$ (tehtävässä annettu), ilmanpaine $p_0 = 101\\,\\text{kPa}$, paine patsaan yläpinnalla $0$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** elohopeapatsaan korkeus $h$ metreinä\n\n**Periaate:** Patsas on levossa, joten nestepinnan tasolla astiassa ja putken sisällä paine on sama. Astiassa se on ilmanpaine $p_0$, ja putkessa sen tuottaa elohopeapatsaan hydrostaattinen paine, koska patsaan yläpuolella on tyhjiö ($p = 0$) eikä mikään muu paina patsasta alaspäin. Siksi $p_0 = 0 + \\rho g h$.\n\n**Kaava:** $p_0 = \\rho g h$, josta\n\n$$h = \\frac{p_0}{\\rho g}$$\n\n**Muunnokset:** $101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$, jotta yksiköt $\\text{Pa} = \\text{kg}/(\\text{m}\\cdot\\text{s}^2)$ supistuvat metreiksi.\n\n**Sijoitus:** $h = \\dfrac{101\\,000\\,\\text{Pa}}{13\\,600\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}} = \\dfrac{101\\,000\\,\\text{Pa}}{133\\,416\\,\\tfrac{\\text{kg}}{\\text{m}^2\\text{s}^2}} = 0{,}75703\\,\\text{m}$\n\n**Vastaus:** $0{,}757\\,\\text{m}$, kolme merkitsevää numeroa kuten tiheydessä $13\\,600\\,\\text{kg/m}^3$ ja ilmanpaineessa $101\\,\\text{kPa}$.\n\n**Järkevyys:** Vesipatsas olisi $$\\begin{aligned} &101\\,\\text{kPa} / 9{,}81\\,\\text{kPa/m} \\\\ &\\approx 10{,}3\\,\\text{m} \\end{aligned}$$ korkea, ja elohopean tiheys on $13{,}6$-kertainen veden tiheyteen verrattuna, joten patsas on $10{,}3\\,\\text{m} / 13{,}6 \\approx 0{,}757\\,\\text{m}$. Takaisin laskettuna $$\\begin{aligned} &13\\,600 \\cdot 9{,}81 \\cdot 0{,}757\\,\\text{Pa} \\\\ &\\approx 101\\,000\\,\\text{Pa} \\end{aligned}$$. Noin $76\\,\\text{cm}$ on sopiva korkeus lasiputkelle.",
       "optional": true
     },
     {
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 vaatii kahden asian yhdistämistä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 3 tehtävissä yhdistetään kaksi asiaa."
     },
     {
       "id": "check-1",
@@ -469,13 +469,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Sukeltaja on $3{,}0\\,\\text{m}$:n syvyydessä, ja korvassa tuntuu painetta. Kun hän tasaa paineen päästämällä ilmaa nielusta välikorvaan, tunne katoaa. Selitä paineen avulla, miksi tärykalvoon kohdistuu aluksi voima ja miksi se häviää tasauksessa. Käytä käsitteitä paine, ylipaine ja voima.",
       "criteria": [
-        "Sanon, että ulkopuolinen paine on $3{,}0\\,\\text{m}$:ssä ilmanpainetta suurempi hydrostaattisen paineen $\\rho g h$ verran (noin $29\\,\\text{kPa}$).",
-        "Sanon, että välikorvan ilma on aluksi ilmanpaineessa, joten tärykalvon eri puolilla on eri paine.",
-        "Perustelen voiman paine-erolla ja pinta-alalla, $F = \\Delta p \\cdot A$, ja sanon voiman olevan kohtisuorassa kalvoa vastaan.",
-        "Selitän, että tasauksen jälkeen paine on kalvon molemmilla puolilla sama, joten voimat kumoavat toisensa."
+        "Kerroin, että ulkopuolinen paine on $3{,}0\\,\\text{m}$:ssä ilmanpainetta suurempi hydrostaattisen paineen $\\rho g h$ verran (noin $29\\,\\text{kPa}$).",
+        "Kerroin, että välikorvan ilma on aluksi ilmanpaineessa, joten tärykalvon eri puolilla on eri paine.",
+        "Perustelin voiman paine-erolla ja pinta-alalla, $F = \\Delta p \\cdot A$, ja kerroin voiman olevan kohtisuorassa kalvoa vastaan.",
+        "Selitin, että tasauksen jälkeen paine on kalvon molemmilla puolilla sama, joten voimat kumoavat toisensa."
       ],
       "model": "Pinnalla tärykalvon molemmilla puolilla on ilmanpaine, joten voimat kumoavat toisensa. Kolmen metrin syvyydessä ulkopuolinen paine on ilmanpainetta suurempi ylipaineen $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 3{,}0\\,\\text{m} \\\\ &\\approx 29\\,\\text{kPa} \\end{aligned}$$ verran, mutta välikorvan ilma on yhä ilmanpaineessa. Paine-ero työntää kalvoa sisäänpäin, kohtisuoraan sen pintaa vastaan, voimalla $F = \\Delta p \\cdot A$; jos kalvon ala on noin $0{,}6\\,\\text{cm}^2$ (likiarvo), voima on noin $1{,}8\\,\\text{N}$. Kun sukeltaja päästää välikorvaan lisää ilmaa, sen paine nousee ulkopuolisen paineen suuruiseksi. Silloin kalvon eri puolilla on sama paine, voimat kumoavat toisensa ja tunne katoaa.",
       "optional": true

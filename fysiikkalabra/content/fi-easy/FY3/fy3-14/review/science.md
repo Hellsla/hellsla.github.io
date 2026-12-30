@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a0ee008ba48666c5
+CONTENT-HASH: 6bc704041b7f3fef
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- inquiry.json r273, r281 (koe-oikea): taulukkoarvo on 333 kJ/kg, mutta koe-2:ssa ja teoriassa 334 kJ/kg. Ehdotus: 334 kJ/kg ja ero ”noin 2 %”. Pieni ero on sallittu (P9), eikä päätelmä muutu.
 
 ## Checked
-batch delta review: the record prompt now asks what the difference from the table value may be due to; this fits the model answer, which lists several possible causes in both directions, and claims no single certain cause. Example data recomputed: 17.7 kJ, 4.0 kJ, 13.7 kJ, s = 342 kJ/kg. No physics claim changed.
+Kierros 5: koe-oikea yhdessä korjatun luvun kanssa. Laskettu 17,68 kJ, 4,01 kJ, 13,68 kJ, s = 342 kJ/kg (2,7 % yli 333:n) ja 2 g:n veden vaikutus 5 %. Energiatase ja tunnukset samat kuin teoriassa, virheiden suunnat oikein, paikka koe-2:n jälkeen sopii. Kielikorjaukset ennallaan.

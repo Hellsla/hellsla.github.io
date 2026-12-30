@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 199a9d4ad977a740
+CONTENT-HASH: 65665ef2edb7214c
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] fi-easy se-pros, se-abs: "Pöydän levyn pituus" should be "Pöytälevyn pituus", as in fi.
+None.
 
 ## Checked
-- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). The supplied capture lacked the picture (stale `pics/fy9` in the capture folder), so the card was re-rendered with the repository picture. Numbers, units and picture correct; nothing clipped.
-- Other languages unchanged, not re-checked.
+- Read 1 changed rows (fi): virheet/se-abs-ei-prosentteja.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

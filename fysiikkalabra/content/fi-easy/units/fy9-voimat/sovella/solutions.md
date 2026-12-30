@@ -454,7 +454,7 @@ $$. Matka on pitkä, mutta tamppautuneella eli tiiviiksi painetulla lumella se o
 **Periaate:** Mallissa kaikki voimat ovat verrannollisia massaan. Siksi massa supistuu liikeyhtälöistä. Ilmanvastus riippuu nopeudesta sekä laskijan koosta ja asennosta. Se ei riipu massasta (luku *Ilmanvastus ja putoaminen ilmassa*).
 **Mallivastaus:** a- ja b-kohdan mallissa $a_1 = g(\sin\alpha - \mu\cos\alpha)$ ja $a_2 = -\mu g$. Massa ei siis vaikuta nopeuteen eikä liukumatkaan. Isä ja lapset pysähtyvät samaan kohtaan. Todellisuudessa ilmanvastus $F_\text{v}$ hidastaa jokaista lisää. Se muuttaa laskijan kiihtyvyyttä määrällä $F_\text{v} : m$. Isä on suurempi kuin lapsi. Siksi isän ilmanvastus on samalla nopeudella vähän suurempi. Isän massa on kuitenkin paljon suurempi. Siksi ilmanvastus on pienempi osa hänen painostaan.
 
-Isän hidastuvuus kasvaa siis vähemmän, ja hän liukuu todennäköisesti pidemmälle. Väite voi siis pitää paikkansa. Syy on kuitenkin ilmanvastus. Syy ei ole se, että raskas laskija painaisi liukuria eteenpäin. Myös asento, liukurin pohja ja lumen kohta vaikuttavat tulokseen.
+Isän hidastuvuus kasvaa siis vähemmän, ja hän liukuu todennäköisesti pidemmälle. Väite voi siis pitää paikkansa. Syy on kuitenkin ilmanvastus. Syy ei ole se, että raskas laskija painaisi liukuria eteenpäin. Myös asento, liukurin pohja ja lumen laatu vaikuttavat tulokseen.
 
 ### Yleisiä virheitä
 - Rinteessä kitkaksi otetaan $\mu mg$, vaikka $N = mg\cos\alpha$.
@@ -581,7 +581,7 @@ $$ Suhde on $$
 &= \sqrt{\dfrac{100\,\text{kg}}{75{,}0\,\text{kg}}} \\
 &= 1{,}155
 \end{aligned}
-$$. Raskaamman hyppääjän rajanopeus on noin $56\,\text{m/s}$ eli noin $15\,\%$ suurempi. Massa on kuitenkin $33\,\%$ suurempi, koska rajanopeus kasvaa massan neliöjuuren mukana. Raskaampi hyppääjä saavuttaa rajanopeuden myös hitaammin. Hänen painonsa on suurempi, joten ilmanvastuksen on kasvettava suuremmaksi.
+$$. Raskaamman hyppääjän rajanopeus on noin $56\,\text{m/s}$ eli noin $15\,\%$ suurempi. Massa on kuitenkin $33\,\%$ suurempi. Rajanopeus kasvaa vähemmän kuin massa, koska se on suoraan verrannollinen massan neliöjuureen. Raskaampi hyppääjä saavuttaa rajanopeuden myös hitaammin. Hänen painonsa on suurempi, joten ilmanvastuksen on kasvettava suuremmaksi.
 
 ### Yleisiä virheitä
 - Kiihtyvyys luetaan yhdestä pisteestä tai nopeuden arvosta. Kiihtyvyys on kuitenkin nopeuden muutos jaettuna ajalla, ei nopeus.
@@ -623,7 +623,7 @@ $$
 **Annettu:** $a = -1{,}14\,\text{m/s}^2$ a-kohdasta, hissi levossa hetkellä $1{,}0\,\text{s}$ ja kiihtyvyys vakio aikavälillä $1{,}0\ldots 3{,}0\,\text{s}$
 **Kysytty:** nopeus $v$ hetkellä $3{,}0\,\text{s}$
 **Periaate:** Vakiokiihtyvyydellä nopeus muuttuu tasaisesti, $v = v_0 + a\,\Delta t$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*).
-**Kuvaajan lukeminen:** Kiihtyvyys kestää hetkestä $1{,}0\,\text{s}$ hetkeen $3{,}0\,\text{s}$, joten $$
+**Kuvaajan lukeminen:** Hissi kiihtyy hetkestä $1{,}0\,\text{s}$ hetkeen $3{,}0\,\text{s}$, joten $$
 \begin{aligned}
 \Delta t &= 3{,}0\,\text{s} - 1{,}0\,\text{s} \\
 &= 2{,}0\,\text{s}

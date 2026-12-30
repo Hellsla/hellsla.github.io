@@ -5,7 +5,7 @@
   "mt-voima": {
    "tilanne": {
     "vipu": "Vaakasuora tanko on tuettu painopisteestään. Vasemmalla puolella, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta, vaikuttaa voima ${{f1}}\\,\\text{N}$ alaspäin. Oikealla puolella etäisyydellä ${{r2}}\\,\\text{m}$ tuesta painetaan alaspäin.",
-    "keinu": "Vaakasuoralla keinulaudalla, joka on tuettu keskeltään, lapsi painaa lautaa voimalla ${{f1}}\\,\\text{N}$ etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toisella puolella lautaa painetaan etäisyydellä ${{r2}}\\,\\text{m}$.",
+    "keinu": "Vaakasuora keinulauta on tuettu keskeltään. Lapsi painaa sitä voimalla ${{f1}}\\,\\text{N}$ etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toisella puolella lautaa painetaan etäisyydellä ${{r2}}\\,\\text{m}$.",
     "orsi": "Orsi on tuettu keskeltään. Vasemmalla puolella etäisyydellä ${{r1}}\\,\\text{m}$ tuesta riippuu esine, joka vetää orretta voimalla ${{f1}}\\,\\text{N}$. Oikealle puolelle etäisyydelle ${{r2}}\\,\\text{m}$ tuesta ripustetaan toinen esine."
    },
    "kysymys": "Kuinka suuri voima tarvitaan toiselle puolelle, jotta tasapaino säilyy vaakasuorassa asennossa?",

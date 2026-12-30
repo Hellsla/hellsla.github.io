@@ -187,7 +187,7 @@
     {
       "id": "fy3-12-L2-05",
       "level": 2,
-      "text": "Two identical cups are filled with $0.25\\,\\text{kg}$ of hot water at a temperature of $80.0\\,{}^\\circ\\text{C}$. Cup A is open, and cup B has a lid. The cups are in the same room, and the temperatures are measured at five-minute intervals (example data). The heat capacity of the cup itself is ignored, and the specific heat capacity of water is $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Calculate how large a mean thermal power the lid keeps from escaping during the first $10\\,\\text{min}$.\n\nb) What does the lid prevent in the open cup, and why does the water in cup B still cool?\n\nEnter the result of part a) in the answer box.",
+      "text": "Two identical cups are filled with $0.25\\,\\text{kg}$ of hot water at a temperature of $80.0\\,{}^\\circ\\text{C}$. Cup A is open, and cup B has a lid. The cups are in the same room, and the temperatures are measured at five-minute intervals (example data). The heat capacity of the cup itself is ignored, and the specific heat capacity of water is $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Calculate how large a mean thermal power the lid keeps from escaping during the first $10\\,\\text{min}$.\n\nb) Which phenomenon does the lid prevent in cup B, and why does the water in cup B still cool?\n\nEnter the result of part a) in the answer box.",
       "kind": [
         "data",
         "reasoning"

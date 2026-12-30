@@ -18,7 +18,7 @@
 **Muunnokset:** $t = 4 \cdot 60\,\text{s} + 30\,\text{s} = 270\,\text{s}$
 **Sijoitus:** $P_\text{nosto} = \dfrac{36\,198{,}9\,\text{J}}{270\,\text{s}} = 134{,}07\,\text{W}$
 **Vastaus:** $P_\text{nosto} \approx 134\,\text{W}$, kolme merkitsevää numeroa kuten a-kohdan tuloksessa.
-**Järkevyys:** Kunnollinen kuntoilija jaksaa tuottaa pitkään $100$–$250\,\text{W}$, joten pelkkä nostaminen vie jo suuren osan tehosta.
+**Järkevyys:** Hyväkuntoinen kuntoilija jaksaa tuottaa pitkään $100$–$250\,\text{W}$, joten pelkkä nostaminen vie jo suuren osan tehosta.
 
 ### c)
 **Annettu:** $\Delta E_\text{p} = 36\,198{,}9\,\text{J}$, vastusvoima $F_\text{v} = 18\,\text{N}$, tien pituus $s = 1{,}20\,\text{km}$, $t = 270\,\text{s}$; nopeus vakio
@@ -43,7 +43,7 @@
 ### e)
 **Kysytty:** pitääkö väite paikkansa, että nousu kuluttaa suklaalevyn energian $2200\,\text{kJ}$
 **Periaate:** Verrataan d-kohdan tulosta levyn energiaan ja arvioidaan, mitä malli jättää pois.
-**Mallivastaus:** Nousu kuluttaa noin $260\,\text{kJ}$ ravinnon energiaa. Se on $\tfrac{262{,}7\,\text{kJ}}{2200\,\text{kJ}} \approx 0{,}12$ eli noin $12\,\%$ levyn energiasta, joten levyn energia vastaa noin kahdeksaa samanlaista nousua. Malli olettaa vakionopeuden, keskimääräisen vastusvoiman ja lihasten hyötysuhteen $22\,\%$. Siinä ei ole mukana lepoaineenvaihduntaa, jota keho kuluttaa joka tapauksessa, eikä alamäen jarrutuksia. Vaikka hyötysuhde olisi pienempi, esimerkiksi $18\,\%$, kulutus olisi vain noin $320\,\text{kJ}$. Väite ei siis pidä paikkaansa: yksi nousu kuluttaa vain pienen osan levyn energiasta.
+**Mallivastaus:** Nousu kuluttaa noin $260\,\text{kJ}$ ravinnon energiaa. Se on $\tfrac{262{,}7\,\text{kJ}}{2200\,\text{kJ}} \approx 0{,}12$ eli noin $12\,\%$ levyn energiasta, joten levyn energia vastaa noin kahdeksaa samanlaista nousua. Malli olettaa vakionopeuden, keskimääräisen vastusvoiman ja lihasten hyötysuhteen $22\,\%$. Siinä ei ole mukana lepoaineenvaihdunnan energiaa, jota keho kuluttaa joka tapauksessa, eikä alamäen jarrutuksia. Vaikka hyötysuhde olisi pienempi, esimerkiksi $18\,\%$, kulutus olisi vain noin $320\,\text{kJ}$. Väite ei siis pidä paikkaansa: yksi nousu kuluttaa vain pienen osan levyn energiasta.
 
 ### Yleisiä virheitä
 - c-kohdassa vastusvoiman työ lasketaan korkeudella $45{,}0\,\text{m}$, vaikka voima vaikuttaa koko tien pituudella $1200\,\text{m}$.
@@ -202,7 +202,7 @@
 ### a)
 **Kysytty:** koesuunnitelma, jolla selvitetään hyötysuhteen riippuvuus vesimäärästä
 **Periaate:** Kokeessa muutetaan yhtä muuttujaa, mitataan sen vaikutus ja pidetään muut tulokseen vaikuttavat tekijät vakioina. Hyötysuhde on veteen siirtynyt lämpömäärä jaettuna kulutetulla sähköenergialla.
-**Mallivastaus:** *Muuttujat.* Muutettava suure on veden massa, esimerkiksi $0{,}300$, $0{,}500$, $0{,}750$, $1{,}00$ ja $1{,}50\,\text{kg}$. Tulossuure on hyötysuhde $\eta = \tfrac{cm\Delta T}{E}$. *Vakiot.* Käytetään samaa keitintä ja samaa alkulämpötilaa, esimerkiksi vesijohtovettä, jonka lämpötila on mitattu, ja lämmitetään aina samaan loppulämpötilaan, esimerkiksi $90\,{}^\circ\text{C}$:een, ennen kiehumista, jotta vettä ei haihdu paljon. Kansi on kiinni, ja keitin jäähdytetään huoneenlämpöön mittausten välillä, jotta se ei ole valmiiksi lämmin. *Mittaukset.* Vesi punnitaan keittimessä vaa'alla (keittimen massa vähennetään), alkulämpötila mitataan ennen lämmitystä ja loppulämpötila heti katkaisun jälkeen sekoitettuna. Sähköenergia luetaan energiamittarista, joka nollataan ennen jokaista mittausta. *Toisto.* Jokainen vesimäärä mitataan kolme kertaa, ja hyötysuhteista lasketaan keskiarvo ja hajonta.
+**Mallivastaus:** *Muuttujat.* Muutettava suure on veden massa, esimerkiksi $0{,}300$, $0{,}500$, $0{,}750$, $1{,}00$ ja $1{,}50\,\text{kg}$. Tulossuure on hyötysuhde $\eta = \tfrac{cm\Delta T}{E}$. *Vakiot.* Käytetään samaa keitintä ja samaa alkulämpötilaa, esimerkiksi vesijohtovettä, jonka lämpötila on mitattu, ja lämmitetään aina samaan loppulämpötilaan, esimerkiksi $90\,{}^\circ\text{C}$:een, ennen kiehumista, jotta vettä ei haihdu paljon. Kansi on kiinni, ja keitin jäähdytetään huoneenlämpöön mittausten välillä, jotta se ei ole valmiiksi lämmin. *Mittaukset.* Vesi punnitaan keittimessä vaa'alla (keittimen massa vähennetään), alkulämpötila mitataan ennen lämmitystä ja loppulämpötila heti katkaisun jälkeen, kun vesi on sekoitettu. Sähköenergia luetaan energiamittarista, joka nollataan ennen jokaista mittausta. *Toisto.* Jokainen vesimäärä mitataan kolme kertaa, ja hyötysuhteista lasketaan keskiarvo ja hajonta.
 
 ### b)
 **Annettu:** $m = 0{,}500\,\text{kg}$, $T_1 = 15{,}0\,{}^\circ\text{C}$, $T_2 = 95{,}0\,{}^\circ\text{C}$, sähköenergia $E = 0{,}054\,\text{kWh}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (taulukosta)

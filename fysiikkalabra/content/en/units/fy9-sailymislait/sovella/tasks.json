@@ -186,7 +186,7 @@
           "text": "What is the coefficient of friction between the stone and the ice?",
           "hints": [
             "Which force does work as the stone slides on the ice, and what does its work do to the kinetic energy of the stone?",
-            "Work–energy principle: the initial kinetic energy minus the work of friction is the kinetic energy at the moment of impact, $\\tfrac12 mv_0^2 - \\mu mg s = \\tfrac12 mv_1^2$. The friction force is $\\mu N$, and on horizontal ice the normal force equals the weight.",
+            "Work–energy principle: the initial kinetic energy minus the absolute value of the work of friction is the kinetic energy at the moment of impact, $\\tfrac12 mv_0^2 - \\mu mg s = \\tfrac12 mv_1^2$. The friction force is $\\mu N$, and on horizontal ice the normal force equals the weight.",
             "The mass cancels from the equation: solve for $\\mu$ in symbols first. Use the initial speed, the speed at impact and the distance $27.0\\,\\text{m}$."
           ],
           "answer": {

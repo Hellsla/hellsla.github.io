@@ -32,7 +32,7 @@
     "**Kaava.** $P=UI$",
     "**Muunnokset.** Virta on milliampeereina, mutta kaava vaatii ampeerit: $1\\,\\text{mA}=0{,}001\\,\\text{A}$, joten $I={{I}}\\cdot0{,}001\\,\\text{A}$.",
     "**Sijoitus.** $P={{U}}\\,\\text{V}\\cdot{{I}}\\cdot0{,}001\\,\\text{A}$",
-    "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuista arvoista jännitteessä on 2 merkitsevää numeroa, joten vastauksessa on 2.",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Jännitteessä on 2 merkitsevää numeroa ja virrassa 3, joten vastauksessa on 2.",
     "**Järkevyys.** Tarkistus: virta on alle ampeerin, joten teho on pienempi kuin $U\\cdot1\\,\\text{A}={{U}}\\,\\text{W}$."
    ]
   },
@@ -45,7 +45,7 @@
    "kysymys": "Laske laitteen läpi kulkeva virta yksikössä $\\text{A}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $U={{U}}\\,\\text{V}$. Kysytty: virta $I$ yksikössä $\\text{A}$.",
-    "**Periaate.** Sähköteho on jännitteen ja virran tulo. Kun teho ja jännite tunnetaan, virta saadaan ratkaisemalla kaava virralle.",
+    "**Periaate.** Sähköteho on jännitteen ja virran tulo. Kun teho ja jännite tunnetaan, virta saadaan ratkaisemalla yhtälö virran suhteen.",
     "**Kaava.** $P=UI\\ \\Rightarrow\\ I=\\dfrac{P}{U}$",
     "**Muunnokset.** Ei tarvita: teho on watteina ja jännite voltteina.",
     "**Sijoitus.** $I=\\dfrac{ {{P}}\\,\\text{W} }{ {{U}}\\,\\text{V} }$",

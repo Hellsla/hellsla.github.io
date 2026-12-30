@@ -315,7 +315,7 @@ The late reading of the final temperature certainly makes the result smaller. Th
 If the efficiency increases as the amount of water increases, the reason is probably the warming of the jug: it takes almost the same energy every time, so it is a larger share of the energy for a small amount of water.
 
 ### Yleisiä virheitä
-- In part a the temperature difference is converted to kelvins by adding $273$ to the two temperatures differently, or the final temperature $96\,{}^\circ\text{C}$ is used as the temperature difference.
+- In part a $273$ is added to the temperature difference, although the difference is the same in kelvins and in degrees Celsius, or the final temperature $96\,{}^\circ\text{C}$ is used as the temperature difference.
 - The time is written as $3.5\,\text{min}$; $3\,\text{min}\ 5\,\text{s}$ is $185\,\text{s}$.
 - In part b it is only stated that “there were measurement errors”, without naming the source of error or the direction of its effect.
 - In part c the amount of water and the kettle are changed at the same time, or the water is heated to different temperatures, so the effects cannot be separated.

@@ -15,7 +15,7 @@ def spring(f, x, top, length, color=INK, coils=8):
 
 
 def title():
-    f = Fig("kal31-title", 560, "Reppu riippuu jousivaa'assa Maassa: jousi venyy, ja reppuun vaikuttaa paino G.", size=40)
+    f = Fig("kal31-title", 560, "Reppu riippuu voimamittarissa Maassa: jousi venyy, ja reppuun vaikuttaa paino G.", size=40)
     f.rect(0, 0, 300, 560, "#dceefb", None, 0, 16)
     f.path("M0,500 Q150,484 300,500 V560 H0 Z", SAND)
     for cx, stretch, ink, g, name in ((150, 120, INK, 150, "Maa"),):

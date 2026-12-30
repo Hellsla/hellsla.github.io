@@ -35,7 +35,7 @@ $$ ja $U = \dfrac{565{,}5\,\text{V}}{\sqrt{2}} = 399{,}9\,\text{V}$
 **Kaava:** $I = \dfrac{P}{U}$ ja $P_\text{h} = RI^2$, joten $P_\text{h} = \dfrac{RP^2}{U^2}$ ja häviön osuus siirretystä tehosta $\dfrac{P_\text{h}}{P} = \dfrac{RP}{U^2}$
 **Muunnokset:** Lopuksi osuus prosentteina: kerrotaan luvulla $100\,\%$.
 **Sijoitus:** $P_\text{h} = 6{,}0\,\Omega \cdot (7{,}50\,\text{A})^2 = 337{,}5\,\text{W}$, joten $\dfrac{P_\text{h}}{P} = \dfrac{337{,}5\,\text{W}}{150\,000\,\text{W}} = 0{,}00225 = 0{,}225\,\%$. Jännitteellä $400\,\text{V}$: $I = 375\,\text{A}$ ja $RI^2 = 6{,}0\,\Omega \cdot (375\,\text{A})^2 = 843\,750\,\text{W} \approx 844\,\text{kW}$
-**Vastaus:** Linjassa muuttuu sisäenergiaksi noin $0{,}23\,\%$ tehosta, kaksi merkitsevää numeroa kuten resistanssi $6{,}0\,\Omega$. Jännitteellä $400\,\text{V}$ lauseke $RI^2$ antaisi $844\,\text{kW}$, yli viisinkertaisen siirrettävään tehoon verrattuna. Se tarkoittaa, että siirto ei onnistuisi lainkaan: jo linjan jännitehäviö $RI = 6{,}0\,\Omega \cdot 375\,\text{A} = 2250\,\text{V}$ olisi suurempi kuin koko jännite.
+**Vastaus:** Linjassa muuttuu sisäenergiaksi noin $0{,}23\,\%$ tehosta, kaksi merkitsevää numeroa kuten resistanssi $6{,}0\,\Omega$. Jännitteellä $400\,\text{V}$ lauseke $RI^2$ antaisi $844\,\text{kW}$ eli yli viisi kertaa niin suuren tehon kuin siirrettävä teho. Se tarkoittaa, että siirto ei onnistuisi lainkaan: jo linjan jännitehäviö $RI = 6{,}0\,\Omega \cdot 375\,\text{A} = 2250\,\text{V}$ olisi suurempi kuin koko jännite.
 **Järkevyys:** Häviö on verrannollinen virran neliöön, ja virta kääntäen verrannollinen jännitteeseen, joten $50$-kertainen jännite pienentää häviötä kertoimella $50^2 = 2500$: $844\,\text{kW} : 2500 \approx 340\,\text{W}$, sama tulos.
 
 ### d)
@@ -320,7 +320,7 @@ Tulos on vain arvio, koska $50\,\text{cm}$ on mitatun alueen ($2$–$12\,\text{c
 ### Yleisiä virheitä
 - a-kohdassa pisteet yhdistetään murtoviivaksi tai päätellään kääntäen verrannollisuus pelkästä laskevasta käyrästä.
 - b-kohdassa piirretään $B$ etäisyyden funktiona logaritmiasteikolla ilman perustelua tai pakotetaan suora origon kautta, jolloin kulmakerroin ja $\mu_0$ saadaan liian suuriksi.
-- c-kohdassa unohdetaan muuntaa mikroteslat tesloiksi tai etäisyys metreiksi, jolloin tulos on kertaluokkia väärä.
+- c-kohdassa unohdetaan muuntaa mikroteslat tesloiksi tai etäisyys metreiksi, jolloin tulos on usean kertaluokan verran väärin.
 - d-kohdassa vakiotermi selitetään satunnaisvirheellä; se nostaa kaikkia lukemia saman verran.
 
 ### Hyväksytään myös
@@ -401,7 +401,7 @@ Käytetään toista kertalukua, jonka $x$ on suuri, tai kasvatetaan etäisyyttä
 Mittaus toistetaan, mieluiten eri henkilöiden lukemina, ja laskussa käytetään tangenttia eikä pienen kulman oletusta. Turvallisuus: lasersäteeseen ei katsota, eikä sitä suunnata kenenkään silmiin, eikä heijastavia esineitä jätetä säteen tielle.
 
 ### Yleisiä virheitä
-- a-kohdassa käytetään $\sin\theta = \tfrac{x}{L}$ tai $\sin\theta = \tfrac{x}{\sqrt{x^2 + L^2}}$ unohtaen jakaa kertaluvulla.
+- a-kohdassa käytetään $\sin\theta = \tfrac{x}{L}$ tai $\sin\theta = \tfrac{x}{\sqrt{x^2 + L^2}}$ ja unohdetaan jakaa kertaluvulla.
 - a-kohdassa hilavakioksi otetaan $600\,\text{mm}$ tai $\tfrac{1}{600}\,\text{m}$.
 - b-kohdassa hyväksytään johtopäätös, koska laskettu luku ”näyttää punaiselta”, tai epävarmuutta ei verrata eroon.
 - c-kohdassa ehdotetaan vain toistoja; ne eivät poista laskutavan systemaattista virhettä.
@@ -558,7 +558,7 @@ Magneettinen voima on kohtisuorassa protonin nopeutta vastaan, joten se muuttaa 
 
 Koska voima on kohtisuorassa liikesuuntaa vastaan, se ei tee työtä, eikä magneettikenttä siksi lisää protonin energiaa. Energia tulee kiihdytysonteloiden sähkökentästä, joka kohdistaa protoniin liikkeen suuntaisen voiman ja tekee työtä jokaisella kierroksella.
 
-Mitä suurempi protonin energia on, sitä vahvempi kenttä tarvitaan pitämään se samalla radalla, ja vahva kenttä vaatii käämiin hyvin suuren virran. Tavallisessa johtimessa sähköenergiaa muuttuisi sisäenergiaksi teholla $P = RI^2$, joka kasvaa virran neliössä: käämit kuumenisivat, ja sisäenergia olisi siirrettävä jatkuvasti pois jäähdyttämällä.
+Mitä suurempi protonin energia on, sitä vahvempi kenttä tarvitaan pitämään se samalla radalla, ja vahva kenttä vaatii käämiin hyvin suuren virran. Tavallisessa johtimessa sähköenergiaa muuttuisi sisäenergiaksi teholla $P = RI^2$, joka on verrannollinen virran neliöön: käämit kuumenisivat, ja sisäenergia olisi siirrettävä jatkuvasti pois jäähdyttämällä.
 
 Lämpötilassa $1{,}9\,\text{K}$ käämien johdin on suprajohtavassa tilassa, jossa sen resistanssi on nolla. Silloin $RI^2 = 0$, ja suuri virta kulkee käämissä ilman häviötehoa. Suprajohtavuus tekee siis vahvat kentät mahdollisiksi, ja sen hinta on jäähdytys lähelle absoluuttista nollapistettä.
 
@@ -675,7 +675,7 @@ $$ ja $$
 \end{aligned}
 $$
 **Vastaus:** Aikavälillä $0$–$0{,}40\,\text{s}$ jännite on $2{,}4\,\text{V}$ ja aikavälillä $0{,}60$–$0{,}80\,\text{s}$ $1{,}8\,\text{V}$. Tuloksissa on kaksi merkitsevää numeroa, kuten kuvaajalta luetuissa vuon arvoissa.
-**Järkevyys:** Ensimmäisellä aikavälillä vuo muuttuu enemmän ($8{,}0\,\text{mWb}$ ja $3{,}0\,\text{mWb}$), mutta aikaa on myös kaksi kertaa enemmän. Kuvaajan suora on ensimmäisellä aikavälillä jyrkempi ($20\,\text{mWb/s}$ ja $15\,\text{mWb/s}$), joten jännitteen on oltava suurempi: $2{,}4\,\text{V} > 1{,}8\,\text{V}$.
+**Järkevyys:** Ensimmäisellä aikavälillä vuo muuttuu enemmän ($8{,}0\,\text{mWb}$ ja $3{,}0\,\text{mWb}$), mutta aikaväli on myös kaksi kertaa niin pitkä. Kuvaajan suora on ensimmäisellä aikavälillä jyrkempi ($20\,\text{mWb/s}$ ja $15\,\text{mWb/s}$), joten jännitteen on oltava suurempi: $2{,}4\,\text{V} > 1{,}8\,\text{V}$.
 
 ### b)
 **Annettu:** a-kohdan jännitteet $2{,}4\,\text{V}$ ja $1{,}8\,\text{V}$, piirin resistanssi $R = 8{,}0\,\Omega$, aikavälit $0{,}40\,\text{s}$ ja $0{,}20\,\text{s}$ sekä aikaväli $0{,}40$–$0{,}60\,\text{s}$, jolla vuo on vakio
@@ -778,9 +778,9 @@ $$
 **Periaate:** Lenzin laki: induktiovirran oma magneettikenttä vastustaa vuon muutosta (luku *Lenzin laki ja pyörrevirrat*). Suunta saadaan oikean käden säännöllä.
 **Mallivastaus:** Kun tanko liikkuu pois vastuksesta, tangon, kiskojen ja vastuksen rajaama pinta-ala kasvaa. Ylöspäin osoittava vuo kasvaa.
 
-Lenzin lain mukaan induktiovirran oma kenttä vastustaa kasvua, joten sen on osoitettava piirin sisällä alaspäin. Oikean käden säännön mukaan virta kiertää tällaisen kentän ympäri ylhäältä katsottuna myötäpäivään.
+Lenzin lain mukaan induktiovirran oma kenttä vastustaa kasvua, joten sen on osoitettava piirin sisällä alaspäin. Oikean käden säännön mukaan tällaisen kentän synnyttää virta, joka kiertää ylhäältä katsottuna myötäpäivään.
 
-Tangossa kulkeva virta joutuu kenttään, ja siihen kohdistuu magneettinen voima. Sen on vastustettava liikettä: jos voima työntäisi tankoa liikkeen suuntaan, tanko kiihtyisi, vuo muuttuisi yhä nopeammin ja virta kasvaisi. Energiaa syntyisi tyhjästä. Koska voima vastustaa liikettä, tankoa vetävän työ on se energia, joka muuttuu vastuksessa sisäenergiaksi (c-kohta).
+Tangossa kulkee virta ja tanko on magneettikentässä, joten siihen kohdistuu magneettinen voima. Sen on vastustettava liikettä: jos voima työntäisi tankoa liikkeen suuntaan, tanko kiihtyisi, vuo muuttuisi yhä nopeammin ja virta kasvaisi. Energiaa syntyisi tyhjästä. Koska voima vastustaa liikettä, tankoa vetävän voiman työ on se energia, joka muuttuu vastuksessa sisäenergiaksi (c-kohta).
 
 ### Yleisiä virheitä
 - a-kohdassa kerrotaan nopeus ja kenttä mutta unohdetaan tangon pituus $l$, jolloin yksikkö ei ole voltti.
@@ -853,7 +853,7 @@ $$
 ### c)
 **Annettu:** $N = 500$, $k \approx 0{,}403\,\text{V}\,\text{s/m}$, siirtymä $\Delta x = 1{,}0\,\text{cm}$
 **Kysytty:** yhden kierroksen läpi kulkevan vuon muutos $\Delta\Phi$ siirtymällä $\Delta x$
-**Periaate:** Käämissä $N$ kierrosta, joten $U = N\,\dfrac{\Delta\Phi}{\Delta t}$. Pienellä siirtymällä vuon muutos ajassa on $\dfrac{\Delta\Phi}{\Delta t} = \dfrac{\Delta\Phi}{\Delta x}\,v$, joten $U_\text{max} = N\,\dfrac{\Delta\Phi}{\Delta x}\,v$ ja verrattuna malliin $U_\text{max} = k\,v$ saadaan $k = N\,\dfrac{\Delta\Phi}{\Delta x}$. Oletus: vuon muutos siirtymää kohti on likimain vakio tällä lyhyellä matkalla.
+**Periaate:** Käämissä on $N$ kierrosta, joten $U = N\,\dfrac{\Delta\Phi}{\Delta t}$. Pienellä siirtymällä vuon muutos ajassa on $\dfrac{\Delta\Phi}{\Delta t} = \dfrac{\Delta\Phi}{\Delta x}\,v$, joten $U_\text{max} = N\,\dfrac{\Delta\Phi}{\Delta x}\,v$ ja kun tätä verrataan malliin $U_\text{max} = k\,v$, saadaan $k = N\,\dfrac{\Delta\Phi}{\Delta x}$. Oletus: vuon muutos siirtymää kohti on likimain vakio tällä lyhyellä matkalla.
 **Kaava:** $\Delta\Phi = \dfrac{k\,\Delta x}{N}$
 **Muunnokset:** $\Delta x = 1{,}0\,\text{cm} = 0{,}010\,\text{m}$.
 **Sijoitus:** $$
@@ -868,10 +868,10 @@ $$
 
 ### d)
 **Kysytty:** suhteen $U_\text{max}/v$ pieneneminen, sen syy, mittauksen parannus ja mallin kelpoisuus
-**Periaate:** Mittauksen virheet ovat joko satunnaisia (hajontaa ympäri oikeaa arvoa) tai systemaattisia (poikkeama samaan suuntaan). Mallin kelpoisuus arvioidaan siitä, missä alueessa se sopii aineistoon.
+**Periaate:** Mittauksen virheet ovat joko satunnaisia (hajontaa ympäri oikeaa arvoa) tai systemaattisia (poikkeama samaan suuntaan). Mallin kelpoisuus arvioidaan siitä, millä alueella se sopii aineistoon.
 **Mallivastaus:** Suhteet $\dfrac{U_i}{v_i}$ ovat $0{,}42$, $0{,}41$, $0{,}42$, $0{,}41$, $0{,}40$ ja $0{,}39\,\text{V}\,\text{s/m}$. Ne eivät vaihtele satunnaisesti vaan pienenevät suurilla nopeuksilla, joten kyse on systemaattisesta poikkeamasta.
 
-Mahdollinen syy on mittausyksikön liian harva näytteenotto: kun magneetti kulkee käämin nopeasti, jännitehuippu on kapea ja yksi näyte voi osua sen viereen, jolloin mitattu huippuarvo jää liian pieneksi. Muita mahdollisia syitä ovat ilmanvastus (todellinen nopeus on pienempi kuin $\sqrt{2gh}$) ja pyörrevirrat käämin kehyksessä.
+Mahdollinen syy on mittausyksikön liian harva näytteenotto: kun magneetti kulkee käämin läpi nopeasti, jännitehuippu on kapea ja yksi näyte voi osua sen viereen, jolloin mitattu huippuarvo jää liian pieneksi. Muita mahdollisia syitä ovat ilmanvastus (todellinen nopeus on pienempi kuin $\sqrt{2gh}$) ja pyörrevirrat käämin kehyksessä.
 
 Mittausta voisi parantaa tiheämmällä näytteenotolla, toistamalla jokainen pudotus useita kertoja ja käyttämällä useampia korkeuksia.
 
@@ -909,7 +909,7 @@ $$
 
 ### a)
 **Annettu:** levyjen jännite $U = 900\,\text{V}$, väli $d = 2{,}0\,\text{cm}$, magneettivuon tiheys $B_1 = 0{,}30\,\text{T}$
-**Kysytty:** sähkökentän voimakkuus $E$ ja valitsimen läpäisevä nopeus $v$
+**Kysytty:** sähkökentän voimakkuus $E$ ja nopeus $v$, jolla ioni pääsee valitsimen läpi
 **Periaate:** Levyjen välinen kenttä on tasainen, joten $E = U/d$ (luku *Homogeeninen sähkökenttä*). Ioniin vaikuttavat sähköinen voima $qE$ ja magneettinen voima $qvB_1$ vastakkaisiin suuntiin (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Ioni kulkee suoraan, kun voimat ovat yhtä suuret.
 **Kaava:** $E = \dfrac{U}{d}$ ja $q E = q v B_1$, josta $v = \dfrac{E}{B_1}$
 **Muunnokset:** $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$.
@@ -925,7 +925,7 @@ v &= \dfrac{4{,}5 \cdot 10^{4}\,\text{V/m}}{0{,}30\,\text{T}} \\
 &= 1{,}5 \cdot 10^{5}\,\text{m/s}
 \end{aligned}
 $$
-**Vastaus:** Sähkökentän voimakkuus on $45\,\text{kV/m}$ ja valitsimen läpäisevä nopeus $1{,}5 \cdot 10^{5}\,\text{m/s}$ ($150\,\text{km/s}$). Tuloksissa on kaksi merkitsevää numeroa, kuten lähtötiedoissa. Nopeus ei riipu ionin massasta eikä varauksesta.
+**Vastaus:** Sähkökentän voimakkuus on $45\,\text{kV/m}$ ja nopeus, jolla ioni pääsee valitsimen läpi, on $1{,}5 \cdot 10^{5}\,\text{m/s}$ ($150\,\text{km/s}$). Tuloksissa on kaksi merkitsevää numeroa, kuten lähtötiedoissa. Nopeus ei riipu ionin massasta eikä varauksesta.
 **Järkevyys:** Nopeus on noin $0{,}05\,\%$ valonnopeudesta, joten klassinen laskenta kelpaa. Yksikkö: $\dfrac{\text{V/m}}{\text{T}} = \dfrac{\text{V}}{\text{m}} \cdot \dfrac{\text{m}^2}{\text{V}\,\text{s}} = \dfrac{\text{m}}{\text{s}}$.
 
 ### b)
@@ -978,7 +978,7 @@ $$
 **Periaate:** Radan säde on $r = \dfrac{m v}{e B_2}$, joten se riippuu sekä massasta että nopeudesta (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Nopeudenvalitsimessa sähköinen ja magneettinen voima ovat vastakkaissuuntaiset.
 **Mallivastaus:** Radan säde riippuu massan lisäksi nopeudesta. Jos ionit lähtisivät eri nopeuksilla, samankin isotoopin ionit osuisivat eri kohtiin, ja ilmaisimeen syntyisi leveä jakauma, jossa $^{20}\text{Ne}^+$:n ja $^{22}\text{Ne}^+$:n piikit menisivät päällekkäin.
 
-Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkaissuuntaiset. Vain nopeudella $v = E/B_1$ voimien summa on nolla ja ioni jatkaa suoraan aukkoon. Nopeampi ioni taipuu magneettisen voiman suuntaan ja hitaampi sähköisen voiman suuntaan, eikä kumpikaan pääse aukosta. Kaikilla läpi päässeillä ioneilla on siis sama nopeus, ja säde riippuu vain massasta.
+Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkaissuuntaiset. Vain nopeudella $v = E/B_1$ voimien summa on nolla ja ioni jatkaa suoraan aukkoon. Nopeampi ioni taipuu magneettisen voiman suuntaan ja hitaampi sähköisen voiman suuntaan, eikä kumpikaan pääse aukon läpi. Kaikilla läpi päässeillä ioneilla on siis sama nopeus, ja säde riippuu vain massasta.
 
 ### Yleisiä virheitä
 - a-kohdassa etäisyys jätetään muuntamatta senttimetreistä metreiksi, jolloin sähkökenttä on sata kertaa liian pieni.
@@ -1068,7 +1068,7 @@ $$.
 
 ### Yleisiä virheitä
 - a-kohdassa lasketaan kulmakerroin kahdesta mittauspisteestä tai sovitetaan suora, jolla on vapaa vakiotermi, vaikka $I = 0$ antaa muutokseksi nollan.
-- b-kohdassa grammat jätetään muuntamatta kilogrammoiksi tai senttimetrit metreiksi, jolloin $B$ on tuhat tai sata kertaa väärin.
+- b-kohdassa grammat jätetään muuntamatta kilogrammoiksi tai senttimetrit metreiksi, jolloin $B$ on tuhat kertaa liian suuri tai sata kertaa liian pieni.
 - c-kohdassa unohdetaan Newtonin III laki ja päätellään suunta suoraan vaa'an lukeman pienenemisestä: vaa'an lukema kertoo magneettiin kohdistuvan voiman, ja johtimeen kohdistuva voima on sen vastakkaissuuntainen vastavoima.
 - d-kohdassa pituutta ei muuteta, vaikka voima kohdistuu vain kentässä olevaan osaan.
 
@@ -1105,7 +1105,7 @@ $$
 ### b)
 **Annettu:** $R = 12\,\Omega$, $U = 12{,}0\,\text{V}$, $u_0 = 17{,}0\,\text{V}$
 **Kysytty:** keskiteho $P$ ja suurin hetkellinen teho $P_\text{max}$
-**Periaate:** Vastuksessa teho on $\dfrac{u^2}{R}$. Tehollisella arvolla lasketaan keskiteho, koska se vastaa samaa lämmitystä kuin tasajännite $U$. Hetkellinen teho on suurimmillaan, kun jännite on huippuarvossaan.
+**Periaate:** Vastuksessa teho on $\dfrac{u^2}{R}$. Tehollisella arvolla lasketaan keskiteho, koska yhtä suuri tasajännite $U$ antaisi vastukseen saman tehon. Hetkellinen teho on suurimmillaan, kun jännite on huippuarvossaan.
 **Kaava:** $P = \dfrac{U^2}{R}$ ja $P_\text{max} = \dfrac{u_0^2}{R}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$
@@ -1120,21 +1120,21 @@ P_\text{max} &= \dfrac{(17{,}0\,\text{V})^2}{12\,\Omega} \\
 \end{aligned}
 $$
 **Vastaus:** Keskiteho on $12\,\text{W}$ ja suurin hetkellinen teho $24\,\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa.
-**Järkevyys:** Suurin teho on kaksinkertainen keskitehoon verrattuna: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. Teho on jännitteen neliö, ja $\sin^2$ vaihtelee nollan ja yhden välillä, joten sen keskiarvo on $\tfrac12$.
+**Järkevyys:** Suurin teho on kaksinkertainen keskitehoon verrattuna: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. Teho on verrannollinen jännitteen neliöön, ja $\sin^2$ vaihtelee nollan ja yhden välillä, joten sen keskiarvo on $\tfrac12$.
 
 ### c)
 **Kysytty:** miksi tehollista arvoa ei lasketa keskiarvona, ja mitä se tarkoittaa
 **Periaate:** Vastuksen teho riippuu jännitteen neliöstä (luku *Sähköteho ja vastuksen lämpeneminen*), ja vaihtojännite on välillä positiivinen ja välillä negatiivinen (luku *Generaattori ja vaihtovirta*).
 **Mallivastaus:** Sinimuotoisen jännitteen keskiarvo yhden jakson yli on nolla, koska positiivinen ja negatiivinen puoli kumoavat toisensa. Keskiarvo ei siis kerro mitään vastuksen lämpenemisestä, vaikka vastus lämpenee koko ajan.
 
-Teho riippuu jännitteen neliöstä, ja neliö on aina positiivinen riippumatta jännitteen suunnasta. Tehollinen arvo saadaan ottamalla jännitteen neliön keskiarvo ja sen neliöjuuri, ja siksi sinimuotoiselle jännitteelle $U = \dfrac{u_0}{\sqrt{2}}$.
+Teho riippuu jännitteen neliöstä, ja neliö on aina positiivinen riippumatta jännitteen suunnasta. Tehollinen arvo saadaan ottamalla neliöjuuri jännitteen neliön keskiarvosta, ja siksi sinimuotoiselle jännitteelle $U = \dfrac{u_0}{\sqrt{2}}$.
 
 Tehollinen arvo on sen tasajännitteen suuruus, joka antaisi samalle vastukselle saman keskitehon kuin vaihtojännite.
 
 ### d)
 **Annettu:** tehollinen jännite $U = 230\,\text{V}$, taajuus $f = 50\,\text{Hz}$, aika $t = 2{,}0\,\text{ms}$ nollakohdasta (jännite nousussa)
 **Kysytty:** huippuarvo $u_0$ ja hetkellinen jännite $u$ hetkellä $t$
-**Periaate:** Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Kun jännite on nousussa nollan kohdalla ajanhetkellä $t = 0$, hetkellinen arvo on $u = u_0 \sin(2\pi f t)$ (luku *Generaattori ja vaihtovirta*).
+**Periaate:** Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna. Kun jännite on nousussa nollan kohdalla ajanhetkellä $t = 0$, hetkellinen arvo on $u = u_0 \sin(2\pi f t)$ (luku *Generaattori ja vaihtovirta*).
 **Kaava:** $u_0 = \sqrt{2}\,U$ ja $u = u_0 \sin(2\pi f t)$
 **Muunnokset:** $t = 2{,}0\,\text{ms} = 2{,}0 \cdot 10^{-3}\,\text{s}$. Kulma on $2\pi f t = 2\pi \cdot 50\,\text{Hz} \cdot 2{,}0 \cdot 10^{-3}\,\text{s} = 0{,}63\,\text{rad}$ eli $36^\circ$; laskin asetetaan radiaaneille (tai kulma muunnetaan asteiksi).
 **Sijoitus:** $$
@@ -1150,11 +1150,11 @@ u &= 325\,\text{V} \cdot \sin(0{,}63\,\text{rad}) \\
 \end{aligned}
 $$
 **Vastaus:** Huippuarvo on $325\,\text{V}$ ja hetkellinen jännite $191\,\text{V}$, kolme merkitsevää numeroa kuten tehollisessa arvossa $230\,\text{V}$.
-**Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$), joten kulma on $36^\circ$ ja jännite on huippuarvon osassa $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$) ja vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
+**Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$), joten kulma on $36^\circ$ ja jännite jaettuna huippuarvolla on $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$) ja vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
 
 ### Yleisiä virheitä
 - a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona, jolloin tehollinen arvo on kaksi kertaa liian suuri ($24{,}0\,\text{V}$).
-- b-kohdassa keskitehoa lasketaan huippuarvolla tai suurimmalle teholle tehollisella arvolla; keskiteho kuuluu tehollisen arvon neliöön.
+- b-kohdassa keskiteho lasketaan huippuarvolla tai suurin teho tehollisella arvolla; keskiteho lasketaan tehollisen arvon neliöstä.
 - c-kohdassa keskiarvon sanotaan olevan nolla, mutta tästä päätellään, ettei vastus lämpene; teho riippuu jännitteen neliöstä.
 - d-kohdassa laskin on asteissa, kun kulma on annettu radiaaneina, tai päinvastoin; saadaan $$
 \begin{aligned}
@@ -1186,7 +1186,7 @@ N_2 &= 4600 \cdot \dfrac{5{,}0\,\text{V}}{230\,\text{V}} \\
 \end{aligned}
 $$
 **Vastaus:** Toisiokäämissä on noin $100$ kierrosta. Kierrosluku on kokonaisluku, ja tulos on laskettu kahden merkitsevän numeron jännitteestä.
-**Järkevyys:** Jännite pienenee $46$-kertaiseksi ($230/5{,}0 = 46$), joten kierroksia on $46$ kertaa vähemmän: $4600/46 = 100$.
+**Järkevyys:** Ensiöjännite on $46$-kertainen toisiojännitteeseen verrattuna ($230/5{,}0 = 46$), joten ensiökäämissä on $46$ kertaa niin paljon kierroksia kuin toisiokäämissä: $4600/46 = 100$.
 
 ### b)
 **Annettu:** $U_2 = 5{,}0\,\text{V}$, $I_2 = 2{,}0\,\text{A}$, $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$; jännite ja virta ovat samassa vaiheessa
@@ -1225,7 +1225,7 @@ Ydin tehdään ohuista, toisistaan eristetyistä rautalevyistä, jotta ytimeen s
 ### d)
 **Annettu:** $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$ (tehollisia arvoja), jännite ja virta samassa vaiheessa
 **Kysytty:** huippuarvot $u_0$ ja $i_0$; keskitehon tarkistus
-**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Koska $\sin^2$:n keskiarvo on $\tfrac12$, keskiteho on $\tfrac12 u_0 i_0$.
+**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Koska $\sin^2$:n keskiarvo on $\tfrac12$, keskiteho on $\tfrac12 u_0 i_0$.
 **Kaava:** $u_0 = \sqrt{2}\,U_1$, $i_0 = \sqrt{2}\,I_1$ ja $P = \tfrac12 u_0 i_0$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$
@@ -1271,7 +1271,7 @@ t &= \sqrt{\dfrac{2 \cdot 1{,}00\,\text{m}}{9{,}81\,\text{m/s}^2}} \\
 &= 0{,}45\,\text{s}
 \end{aligned}
 $$
-**Vastaus:** Vapaan pudotuksen aika on $0{,}45\,\text{s}$, kaksi merkitsevää numeroa kuten mitatussa ajassa. Se on sama kuin muoviputken mitattu aika, joten muoviputki ei vaikuta magneetin liikkeeseen. Kuparisessa putkessa $6{,}8\,\text{s}$ on yli viisitoistakertainen, joten hidastus johtuu kuparista johtavana aineena.
+**Vastaus:** Vapaan pudotuksen aika on $0{,}45\,\text{s}$, kaksi merkitsevää numeroa kuten mitatussa ajassa. Se on sama kuin muoviputken mitattu aika, joten muoviputki ei vaikuta magneetin liikkeeseen. Kuparisen putken putoamisaika $6{,}8\,\text{s}$ on yli viisitoistakertainen, joten hidastus johtuu siitä, että kupari johtaa sähköä.
 **Järkevyys:** Yksikkö: $\sqrt{\text{m}/(\text{m/s}^2)} = \text{s}$. Metrin pudotus kestää alle sekunnin, kuten kokemus sanoo.
 
 ### b)
@@ -1303,11 +1303,11 @@ $$
 
 Lenzin lain mukaan pyörrevirtojen oma magneettikenttä vastustaa vuon muutosta. Magneetin alapuolella kenttä työntää magneettia ylöspäin ja yläpuolella vetää sitä ylöspäin. Voima vastustaa putoamista ja hidastaa magneettia. Mitä nopeammin magneetti liikkuu, sitä nopeammin vuo muuttuu, sitä suurempi on virta ja sitä suurempi on vastusvoima. Siksi magneetti saavuttaa vakionopeuden, jolla vastusvoima on yhtä suuri kuin paino.
 
-Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, ja sähköenergia muuttuu sisäenergiaksi. Kupariputki lämpenee, ja sisäenergia siirtyy lämpönä ympäristöön.
+Potentiaalienergia ei katoa. Kuparilla on resistanssia, joten pyörrevirtojen sähköenergia muuttuu sisäenergiaksi. Kupariputki lämpenee, ja sisäenergia siirtyy lämpönä ympäristöön.
 
 ### d)
 **Kysytty:** putoamisaika rakoputkessa ja magneetin kääntämisen vaikutus
-**Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin laki vastustaa vuon muutosta riippumatta kentän suunnasta.
+**Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin lain mukaan induktiovirta vastustaa vuon muutosta riippumatta kentän suunnasta.
 **Mallivastaus:** Pitkittäinen rako estää virtaa kiertämästä koko putken ympäri, mutta pyörrevirrat eivät häviä. Magneetin yläpuolella virta kiertää yhteen suuntaan ja alapuolella vastakkaiseen, joten virta pääsee sulkeutumaan raon reunoja pitkin. Virran reitti pitenee vain vähän, joten vastusvoima pienenee jonkin verran: magneetti putoaa nopeammin kuin ehjässä putkessa mutta selvästi hitaammin kuin vapaassa pudotuksessa.
 
 Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella, vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu, mutta Lenzin lain mukaan sen kenttä vastustaa edelleen vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.

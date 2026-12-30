@@ -1401,7 +1401,7 @@
           "id": "c",
           "kind": "word",
           "points": 5,
-          "text": "Selitä, mihin suuntaan induktiovirta kulkee eri aikaväleillä. Vuo on nolla hetkellä, jolloin vuon etumerkki vaihtuu. Miten tämä nollakohta vaikuttaa virtaan?",
+          "text": "Selitä, mihin suuntaan induktiovirta kulkee eri aikaväleillä. Vuo on nolla hetkellä, jolloin vuon etumerkki vaihtuu. Mitä virralle tapahtuu tällä hetkellä?",
           "hints": [
             "Mitä Lenzin laki sanoo induktiovirran vaikutuksesta vuon muutokseen? Millä aikavälillä virtaa ei ole lainkaan?",
             "Lenzin lain mukaan induktiovirran oma magneettikenttä vastustaa vuon muutosta. Selvitä jokaisella aikavälillä, kasvaako vai pieneneekö vuo. Mihin suuntaan se osoittaa?",
@@ -1488,7 +1488,7 @@
           "points": 4,
           "text": "Kuinka suurella voimalla tankoa täytyy vetää, jotta nopeus pysyy vakiona?",
           "hints": [
-            "Mikä virta tangossa kulkee? Minkä voiman magneettikenttä kohdistaa virtaa kuljettavaan tankoon?",
+            "Mikä virta tangossa kulkee? Kuinka suuren voiman magneettikenttä kohdistaa virtaa kuljettavaan tankoon?",
             "Virran suuruus on $I = \\dfrac{e}{R}$. Magneettinen voima johtimeen on $F = I\\,l\\,B$. Kun nopeus on vakio, vetävä voima on yhtä suuri kuin magneettinen voima."
           ],
           "answer": [
@@ -1679,7 +1679,7 @@
           "points": 5,
           "text": "Induktiolain mukaan jännite on verrannollinen magneetin nopeuteen: $U_\\text{max} = k\\,v$. Laske kaikkien kuuden mittauksen nopeudet. Määritä vakio $k$ origon kautta kulkevalla suoralla. Perustele, miksi suoran tulee kulkea origon kautta.",
           "hints": [
-            "Mikä jännite on, kun magneetti ei liiku? Mitä se kertoo siitä, miten suora kulkee?",
+            "Kuinka suuri jännite on, kun magneetti ei liiku? Mitä se kertoo siitä, miten suora kulkee?",
             "Origon kautta kulkevan suoran sovituksessa $k = \\dfrac{\\sum v_i U_i}{\\sum v_i^2}$. Voit myös laskea suhteet $\\dfrac{U_i}{v_i}$ ja tarkastella niiden keskiarvoa."
           ],
           "answer": {
@@ -1968,7 +1968,7 @@
           "text": "Miksi ionit johdetaan ensin nopeudenvalitsimen läpi? Mitä tapahtuisi ilmaisimen osumakohdille ilman valitsinta?",
           "hints": [
             "Mistä radan säde riippuu massan lisäksi?",
-            "Jos kaikilla ioneilla on eri nopeus, mikä määrää osumakohdan?"
+            "Jos ionien nopeudet ovat erilaiset, mikä määrää osumakohdan?"
           ],
           "criteria": [
             {
@@ -2119,10 +2119,10 @@
           "kind": "calc",
           "check": false,
           "points": 3,
-          "text": "Magneettikenttä on tasainen vain $4{,}6\\,\\text{cm}$:n matkalla johtimessa. Laske magneettivuon tiheys tämän pituuden avulla. Arvioi, kuinka paljon tulos muuttuu kohtaan b verrattuna.",
+          "text": "Tarkemmin mitattuna johtimesta on magneettikentässä vain $4{,}6\\,\\text{cm}$:n pituinen osa. Laske magneettivuon tiheys tämän pituuden avulla. Arvioi, kuinka paljon tulos muuttuu kohtaan b verrattuna.",
           "hints": [
             "Mikä johtimen pituus kuuluu voiman laskentaan?",
-            "Vain kentässä oleva osa johtimesta kokee magneettisen voiman, joten $l = 0{,}046\\,\\text{m}$."
+            "Magneettinen voima kohdistuu vain johtimen kentässä olevaan osaan, joten $l = 0{,}046\\,\\text{m}$."
           ],
           "answer": {
             "value": 0.195,
@@ -2174,7 +2174,7 @@
           "points": 4,
           "text": "Määritä jännitteen taajuus, huippuarvo ja tehollinen arvo.",
           "hints": [
-            "Kuinka monta jaksoa sekunnissa tapahtuu? Mikä osa huipusta huippuun -arvosta on huippuarvo?",
+            "Kuinka monta jaksoa on yhdessä sekunnissa? Mikä osa huipusta huippuun -arvosta on huippuarvo?",
             "Taajuus on $f = \\dfrac{1}{T}$. Sinimuotoisella jännitteellä tehollinen arvo on $U = \\dfrac{u_0}{\\sqrt{2}}$."
           ],
           "answer": [
@@ -2273,7 +2273,7 @@
           "text": "Miksi vaihtojännitteen tehollista arvoa ei lasketa jännitteen keskiarvona jakson yli? Mitä tehollinen arvo tarkoittaa?",
           "hints": [
             "Mikä on siniaallon keskiarvo yhden jakson yli?",
-            "Mitä tasajännitteelle $U$ tapahtuu vastuksessa verrattuna vaihtojännitteeseen?"
+            "Kuinka suuri tasajännite $U$ antaisi vastuksessa saman keskitehon kuin vaihtojännite?"
           ],
           "criteria": [
             {

@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: db551807da7bd73e
+CONTENT-HASH: a631bc0b58da6a1c
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] fy9-rutiini-noste.en.webp: the G arrow crosses the floor of the vessel (as in the Finnish picture) — raise the body or shorten the arrows in proportion.
+None.
 
 ## Checked
-- preview/en/FY9-rutiinit.html at 360 px (own Playwright captures): buoyancy routine, the volume, spring-balance and buoyancy variants; the new English picture loads with F_b, F, G, rho, V legible, no page overflow.
-- Solution formulas checked in source only.
+- Read 2 changed rows (fi): variantit/no-v/ratkaisu/6; variantit/no-vaaka/kysymys.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

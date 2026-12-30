@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c082c50a4c9ad65a
+CONTENT-HASH: 9e224f17a6d4af2d
 
-Delta review of the tolerance of s11 b (3 % to 2 %) (Finnish); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s11 b, answer step (earlier text, not changed here): "enintään 43,8 t … kaksi tai kolme merkitsevää numeroa". Two figures by ordinary rounding give 44 t, slightly over the limit (freeboard 0.396 m); a largest allowed load would be rounded down to 43 t. The field accepts 43, 43.8 and 44.
+None.
 
 ## Checked
-- s11 b recomputed: 1000 kg/m³ · 48 m² · 1.10 m − 9.0 t = 43.8 t. Accepted range 42.92–44.68 t.
-- Typed into the page's own check function (flJudge): 43, 43.8, 44 accepted; 44.86 t (sea-water density used by mistake: 1020 · 52.8 − 9000 kg) is now "close", not accepted; 42.8 and 45 "close".
-- The Finnish text is the source; all numbers of its solutions and tasks were compared with the other two languages by script.
+- Rows 434, 453, 454: static friction holds the pane up and accelerates it (18.7 kPa); 1.50 m - 0.40 m = 1.10 m, 1.08 m at sea; draught and freeboard rightly defined.
+- All changed Finnish sentences read old against new. Reworded Sovella texts, hints and mistakes against their solutions: no change in the physics.
