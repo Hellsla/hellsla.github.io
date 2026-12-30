@@ -1039,5 +1039,9 @@
  "trade-off": {"en": "trade-off", "fi": "kompromissi"},
  "sketch": {"en": "sketch", "fi": "luonnos", "match": "sketch(?:es)?"},
  "simulation": {"en": "simulation", "fi": "simulaatio"},
- "documentation": {"en": "document", "fi": "dokumentoida", "match": "document"}
+ "documentation": {"en": "document", "fi": "dokumentoida", "match": "document"},
+ "failure": {"en": "failure", "fi": "epäonnistuminen", "match": "failures?"},
+ "pass-criterion": {"en": "pass criterion", "fi": "hyväksymisraja"},
+ "margin": {"en": "margin", "fi": "turvamarginaali"},
+ "parachute-nasa": {"en": "parachute", "fi": "laskuvarjo"}
 }

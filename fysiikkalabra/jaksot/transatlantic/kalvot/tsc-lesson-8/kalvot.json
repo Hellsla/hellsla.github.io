@@ -1,0 +1,352 @@
+{
+ "title": "Engineering Lab II: Test",
+ "page": "../transatlantic-lesson-8.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 8",
+   "fig": "kalvo/title",
+   "keys": [
+    "A **fair test**",
+    "**Mean** and **range**",
+    "Record every **failure**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Does our solution actually work?",
+   "left": [
+    {
+     "fig": "kalvo/readings",
+     "f": false
+    },
+    {
+     "p": "A test that fails is not a bad result: it tells you what to improve.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "fair",
+   "title": "What makes a test fair?",
+   "left": [
+    {
+     "fig": "kalvo/ramps",
+     "f": false
+    },
+    {
+     "p": "Change one thing, the **variable**, and watch one result. Keep everything else the same.",
+     "f": false
+    },
+    {
+     "p": "Two ramps and two batteries: which one caused the difference?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mean",
+   "title": "Why repeat, and what to report",
+   "left": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Repeat at least five times. Give the **mean** and the **range**.",
+     "f": false
+    },
+    {
+     "p": "$$x_\\text{mean}=\\frac{x_1+x_2+\\dots+x_n}{n}$$",
+     "f": false
+    },
+    {
+     "p": "$$\\text{range}=x_\\text{max}-x_\\text{min}$$",
+     "f": false
+    },
+    {
+     "p": "Five readings: mean $21.7\\,{}^\\circ\\text{C}$, range $1.5\\,\\text{K}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "resolution",
+   "title": "Can your tool see the change?",
+   "left": [
+    {
+     "fig": "kalvo/scale",
+     "f": false
+    },
+    {
+     "p": "A thermometer has marks every $1\\,\\text{K}$. One design is $0.2\\,\\text{K}$ warmer. Can the test tell?",
+     "f": false
+    },
+    {
+     "p": "No. The change must be larger than the **resolution** and the range. Make it bigger or use a better tool.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "nasa",
+   "title": "A parachute for Mars",
+   "left": [
+    {
+     "fig": "kalvo/chute",
+     "f": false
+    },
+    {
+     "p": "NASA tested it over Earth, on a sounding rocket. 7 September 2018: opened at $38\\,\\text{km}$, Mach $1.8$, in about $0.4\\,\\text{s}$.",
+     "f": false
+    },
+    {
+     "p": "It survived about $85\\,\\%$ more load than expected at Mars. A harder test gives a **margin**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "“I predict that the prototype will [result], because [reason].” Add the number you expect.",
+     "f": false
+    },
+    {
+     "p": "Write the **pass criterion** now, before you test.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Safety first",
+   "left": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Only the parts and supply your teacher gave: at most $5\\,\\text{V}$. Never the mains.",
+      "Water: warm only, never boiling. Wipe up spills.",
+      "Moving, dropping or launching tests where your teacher says, others standing clear.",
+      "Hot part, smell or smoke: unplug and tell your teacher."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Step 1: write the plan",
+   "left": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Question",
+      "What we change (one thing)",
+      "What we keep the same (three things)",
+      "What we measure: tool, unit, resolution",
+      "Repeats (at least $5$) and pass criterion"
+     ],
+     "f": false
+    },
+    {
+     "p": "Fill in every row except the result before you start.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "failures",
+   "title": "A failure is data",
+   "left": [
+    {
+     "fig": "kalvo/trouble",
+     "f": false
+    },
+    {
+     "p": "The readings jump about. Nothing changes in any try. The first try differs. What do you change?",
+     "f": false
+    },
+    {
+     "p": "A loose wire: fix it. The tool cannot see it: finer resolution. Set-up not ready: wait. **One change**, then repeat and write it down.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "result",
+   "title": "What does the result show?",
+   "left": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    },
+    {
+     "p": "Answer, evidence, next change. Then one line: “What we cannot conclude: [claim], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "Both means are $8.30\\,\\text{s}$: you cannot say which design is faster.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "update",
+   "title": "Update for your partner team",
+   "left": [
+    {
+     "fig": "kalvo/letter",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Six to eight short sentences and one picture of the prototype.",
+      "What you built, tested, found and what failed.",
+      "Ask one question, and: “What did you notice about our test?”"
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "vertaa",
+   "id": "compare",
+   "title": "Method or phenomenon?",
+   "left": [
+    {
+     "fig": "kalvo/felt",
+     "f": false
+    },
+    {
+     "p": "Made-up data. The felt-wrapped cup stays warmer for both teams, but the gap is $5.5\\,\\text{K}$ and $3.5\\,\\text{K}$. Why could that be?",
+     "f": false
+    },
+    {
+     "p": "The rooms were $20.5$ and $25.0\\,{}^\\circ\\text{C}$. Check thickness, lid and thermometer too.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "challenge",
+   "title": "A test another team can repeat",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Another team runs your test from your table only. Compare your mean and range.",
+     "f": false
+    },
+    {
+     "p": "If they differ, what did your plan leave out?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Name two things to keep the same in a fair test.",
+      "Readings $5.0$, $5.4$, $5.2$, $5.4\\,\\text{s}$: mean and range?",
+      "Why write the pass criterion first?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Mean $5.3\\,\\text{s}$, range $0.4\\,\\text{s}$. Set first, the result cannot change it.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "What did you test, and did it pass? Mean, range and units.",
+      "The biggest failure, what you changed and your part. Use “because”.",
+      "What did you ask your partners, and what do you test next?"
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}
