@@ -6,12 +6,12 @@
   "simulaatio": [["in-series"], ["in-parallel"]],
   "teho": [["power", "left5"], ["in-series", "left5"], ["in-parallel", "left5"]],
   "paristo": [["emf"], ["internal-resistance"], ["terminal-voltage", "left5"]],
-  "tunnista": [],
+  "tunnista": [["in-series"], ["in-parallel"], ["terminal-voltage"]],
   "virhe-virta": [["electric-current"]],
   "virhe-jannite": [["voltage"]],
   "virhe-lamppu": [["resistance", "left2"]],
   "esim": [["terminal-voltage"], ["electric-current"]],
   "ratk": [["resistance", "left1"], ["voltage", "left5"]],
   "mokki": [["in-parallel", "left2"], ["electric-current", "left2"]],
-  "kooste": []
+  "kooste": [["voltage", "left1.2"], ["electric-current", "left1.3"], ["terminal-voltage", "left1.5"]]
 }}

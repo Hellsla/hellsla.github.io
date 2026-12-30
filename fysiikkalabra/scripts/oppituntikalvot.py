@@ -339,7 +339,7 @@ def block(b, figs, in_list=False):
     if "symbols" in b:
         long = any(len(x) > 26 for _, v in b["symbols"] for x in ((v.en, v.fi) if isinstance(v, parit.Pair) else (v,)))
         return f'<dl{add("sym long" if long else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(each(lambda x: x.replace(" (", chr(160) + "("), v))}</dd></div>" for k, v in b["symbols"]) + "</dl>"
-    if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
+    if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('item_f', {}).get(i, b.get('f', True))})}>{md(x)}</li>" for i, x in enumerate(b["list"], 1)) + "</ul>"
     if "fig" in b and "narrow" in b:        # "narrow": another drawing of the same thing for a phone, where a wide one is too small
         wide = block({k: v for k, v in b.items() if k != "narrow"}, figs)
         small = block({"fig": b["narrow"], **({"f": b["f"]} if "f" in b else {})}, figs)

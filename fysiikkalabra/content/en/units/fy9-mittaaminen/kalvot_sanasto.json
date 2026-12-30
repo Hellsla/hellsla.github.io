@@ -5,7 +5,7 @@
   "virhelajit": [["random-error"], ["systematic-error", "left2"], ["gross-error", "left3"]],
   "suora": [["slope", "left3"], ["constant-term", "left4"]],
   "simulaatio": [["fitted-line"]],
-  "tunnista": [],
+  "tunnista": [["tangent"], ["area"], ["linearisation"]],
   "linearisointi": [["linearisation"], ["slope", "left3"]],
   "lukeminen": [["tangent"], ["slope"]],
   "virhe-pisteet": [["slope"], ["scatter", "left2"]],
@@ -14,5 +14,5 @@
   "esim": [["uncertainty"]],
   "ratk": [["mean", "left1"], ["range", "left1"]],
   "ekstrapolointi": [["extrapolation", "left2"]],
-  "kooste": []
+  "kooste": [["systematic-error", "left1.2"], ["slope", "left1.3"], ["model", "left1.4"]]
 }}

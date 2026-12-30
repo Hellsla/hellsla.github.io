@@ -259,6 +259,19 @@ def vocabulary_exceptions():
     check("vocabulary: the same words under two ids are doubled too", "twice" in str(built({"a": [["mass"], ["m2"]]}, {**table, "m2": {"en": "Mass", "fi": "massa"}})))
     check("vocabulary: six terms stop the build", "more than 5" in str(built({"a": [[k] for k in "abcdef"]}, {k: {"en": k, "fi": k} for k in "abcdef"})))
     check("vocabulary: a term before the step that says it stops the build", "before the step" in str(built({"a": [["m3"]]}, {"m3": {"en": "doubles", "fi": "x"}})))
+    # a list revealed row by row (122.2): a term names one row and shares its step, the others stay steps of their own
+    def listed(rows, **block):
+        d = deck(); d["slides"][0]["left"] = [{"list": [parit.pair("The area is equal.", "Pinta-ala."), parit.pair("The mass doubles.", "Massa.")], **block}]
+        try: sanasto.apply(d, {"slides": {"a": rows}}, table); return d["slides"][0]
+        except ValueError as e: return str(e)
+    got = listed([["mass", "left1.2"]])
+    html_ = "" if isinstance(got, str) else ok.block(got["left"][0], {})
+    check("vocabulary: a term shares the step of one row of a list, the other rows keep their own", not isinstance(got, str) and got["vocab"][0]["step"] == "t-left1.2"
+          and re.findall(r"<li([^>]*)>", html_) == [' class="f"', ' class="f" data-f="t-left1.2"'] and html_.count("key-term") == 1 and html_.index("key-term") > html_.index("t-left1.2"), got if isinstance(got, str) else html_)
+    check("vocabulary: a row the list does not have stops the build", "no block" in str(listed([["mass", "left1.3"]])))
+    check("vocabulary: a row of a block that is no list stops the build", "no block" in str(built({"a": [["mass", "left2.1"]]})))
+    check("vocabulary: a row of a list that shows at once stops the build", "shows at once" in str(listed([["mass", "left1.2"]], f=False)))
+    check("vocabulary: a term before the row that says it stops the build", "before the step" in str(listed([["mass"]])))
     d = deck(); d["slides"][0]["left"][1]["p"] = parit.Pair("A line without Finnish.", "")
     check("vocabulary: an English line without Finnish is found", untranslated(d, set()) == ["A line without Finnish."], untranslated(d, set()))
     d = deck(); d["slides"][0]["vocab"] = [1]
