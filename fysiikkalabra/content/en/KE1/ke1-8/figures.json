@@ -31,7 +31,7 @@
  "Muuntokartta: massa m jaetaan moolimassalla M, jolloin saadaan ainemäärä n. Ainemäärä jaetaan liuoksen tilavuudella V, jolloin saadaan konsentraatio c. Takaisin päin kerrotaan.": "Conversion map: divide mass m by molar mass M to get the amount of substance n. Divide the amount of substance by the volume V of the solution to get the molar concentration c. Multiply to go back.",
  "massa (g)": "mass (g)",
  "ainemäärä (mol)": "amount (mol)",
- "konsentraatio": "concentration",
+ "konsentraatio": "}\\begin{gathered}\\text{molar}\\\\\\text{concentration}\\end{gathered}\\text{",
  " = moolimassa, ": " = molar mass, ",
  " = liuoksen tilavuus": " = volume of solution",
  "Kolme astiaa, mallina. Astiassa A on 6 hiukkasta ja yksi tilavuusyksikkö liuosta, astiassa B 8 hiukkasta ja kaksi tilavuusyksikköä, astiassa C 9 hiukkasta ja kolme tilavuusyksikköä. Astiat ovat yhtä leveitä, joten liuoksen korkeus kertoo tilavuuden.": "Three containers as a model. Container A has 6 particles and one unit of volume of solution, container B has 8 particles and two units of volume, container C has 9 particles and three units of volume. The containers are equally wide, so the height of the solution shows the volume.",

@@ -109,7 +109,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 1: more sugar",
-      "intro": "Press *Initial state*: $10\\,\\text{g}$ of sucrose is dissolved in $90\\,\\text{g}$ of water in the glass. Record the mass of the solution and the mass percentage. Then change the mass of the substance to $20\\,\\text{g}$ and record them again.",
+      "intro": "Press *Set up*: $10\\,\\text{g}$ of sucrose is dissolved in $90\\,\\text{g}$ of water in the glass. Record the mass of the solution and the mass percentage. Then change the mass of the substance to $20\\,\\text{g}$ and record them again.",
       "initial": {
         "view": "massa",
         "aine": "sak",
@@ -161,7 +161,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 2: same amount of salt, different flasks",
-      "intro": "Press *Initial state*: $12\\,\\text{g}$ of table salt is dissolved in a volumetric flask. Record the amount of substance and the molar concentration in three flasks ($100$, $250$ and $500\\,\\textsf{ml}$). What stays the same and what changes?",
+      "intro": "Press *Set up*: $12\\,\\text{g}$ of table salt is dissolved in a volumetric flask. Record the amount of substance and the molar concentration in three flasks ($100$, $250$ and $500\\,\\textsf{ml}$). What stays the same and what changes?",
       "initial": {
         "view": "tilavuus",
         "aine": "NaCl",
@@ -213,7 +213,7 @@
       "type": "experiment",
       "optional": true,
       "title": "Same mass, different substances",
-      "intro": "Press *Initial state*: $15\\,\\text{g}$ of a substance is dissolved in the flask and $250\\,\\textsf{ml}$ of solution is made. Record the molar concentration for each substance. Why are the values different?",
+      "intro": "Press *Set up*: $15\\,\\text{g}$ of a substance is dissolved in the flask and $250\\,\\textsf{ml}$ of solution is made. Record the molar concentration for each substance. Why are the values different?",
       "initial": {
         "view": "tilavuus",
         "aine": "NaCl",
@@ -338,7 +338,7 @@
       "optional": true,
       "title": "Home experiment: sugar solution",
       "prompt": "How much sugar and how much water are needed for a solution whose total mass is $500\\,\\text{g}$ and whose mass percentage is $5.0\\,\\%$? First calculate the mass of sugar and water. Then weigh them at home or in class and dissolve the sugar in the water. Record the mass of the sugar, the water and the solution and calculate the mass percentage. A kitchen scale usually shows the mass to an accuracy of $1\\,\\text{g}$. If you made only $100\\,\\text{g}$ of solution, there would be so little sugar that the weighing error would be large. So make a $500\\,\\text{g}$ batch.\n\n**Equipment:** kitchen scales, a bowl, a spoon, sugar and water.\n\n**Safety:** only sugar, water and kitchen scales are used in the experiment. Nothing is heated, and nothing is tasted from the experiment containers.\n\n**If something happens:** wipe up any spilled solution with a cloth. If a glass container breaks, do not touch the pieces with your bare hands. At home, sweep them up with a brush and dustpan. At school, tell the teacher at once and do not collect the pieces.\n\n**Waste:** at the end, pour the sugar solution down the drain. At home, wrap the glass pieces in paper and put them in mixed waste, because pieces of a drinking glass do not belong in glass recycling.",
-      "model": "$5.0\\,\\%$ of the mass $500\\,\\text{g}$ of sugar is needed, that is $25\\,\\text{g}$. The rest, $475\\,\\text{g}$, is water. The mass of the solution is then $500\\,\\text{g}$ and the mass percentage is $25 : 500 \\cdot 100\\,\\% = 5.0\\,\\%$. In a large batch, the $1\\,\\text{g}$ accuracy of the scales has little effect on the result.",
+      "model": "The mass of the solution is $500\\,\\text{g}$, and $5.0\\,\\%$ of it is sugar, so $25\\,\\text{g}$ of sugar is needed. The rest, $475\\,\\text{g}$, is water. The mass of the solution is then $500\\,\\text{g}$ and the mass percentage is $25 : 500 \\cdot 100\\,\\% = 5.0\\,\\%$. In a large batch, the $1\\,\\text{g}$ accuracy of the scales has little effect on the result.",
       "criteria": [
         "I recorded the mass of the sugar, the water and the solution.",
         "I calculated the mass percentage using the mass of the solution."

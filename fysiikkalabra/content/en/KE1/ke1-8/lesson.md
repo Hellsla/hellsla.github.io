@@ -352,7 +352,7 @@ To get from mass to molar concentration, proceed in two steps: first convert the
   <foreignObject x="205" y="25.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{amount (mol)}$</div></foreignObject>
   <circle cx="510" cy="150" r="58" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <foreignObject x="480" y="123.5" width="60" height="53" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:44px">$c$</div></foreignObject>
-  <foreignObject x="425" y="25.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{concentration}$</div></foreignObject>
+  <foreignObject x="425" y="25.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{}\begin{gathered}\text{molar}\\\text{concentration}\end{gathered}\text{}$</div></foreignObject>
   <line x1="160" y1="118" x2="218" y2="118" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M232,118 L217,125 L217,111 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="232" y1="182" x2="174" y2="182" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
