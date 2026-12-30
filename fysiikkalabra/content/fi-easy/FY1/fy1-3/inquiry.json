@@ -100,7 +100,7 @@
           "feedback": "Virhe ei kasva toistojen mukana. Keskiarvo on summa jaettuna lukumäärällä. Siksi jokaisessa tuloksessa oleva sama $0{,}30\\,\\text{s}$ pysyy keskiarvossakin samana."
         },
         {
-          "text": "Mihinkään, vaan keskiarvo vaihtelee yhä yhtä paljon kuin alussa.",
+          "text": "Ei mihinkään, vaan keskiarvo vaihtelee yhä yhtä paljon kuin alussa.",
           "feedback": "Keskiarvo vakiintuu. Kokeessa 2 se muuttuu alussa paljon, mutta sitten se lähestyy tiettyä arvoa. Tämä arvo ei vain ole oikea aika."
         }
       ]
@@ -276,7 +276,7 @@
       "min": 3,
       "question": {
         "type": "numeric",
-        "prompt": "Kuinka monta kertaa suurempi vaihteluvälin puolikas on, kun satunnaisvirhe on $0{,}30\\,\\text{s}$, kuin kun se on $0{,}05\\,\\text{s}$?",
+        "prompt": "Kuinka monta kertaa niin suuri vaihteluvälin puolikas on satunnaisvirheellä $0{,}30\\,\\text{s}$ kuin satunnaisvirheellä $0{,}05\\,\\text{s}$?",
         "answer": 6.2,
         "unit": "kertaa",
         "tolerance": 0.03,
@@ -288,7 +288,7 @@
         "mistakes": [
           {
             "value": 0.162,
-            "feedback": "Jaoit väärin päin. Kysyttiin, kuinka monta kertaa suurempi puolikas on satunnaisvirheellä $0{,}30\\,\\text{s}$. Jaa siis sen puolikas satunnaisvirheellä $0{,}05\\,\\text{s}$ saadulla puolikkaalla."
+            "feedback": "Jaoit väärin päin. Kysyttiin, kuinka monta kertaa niin suuri puolikas on satunnaisvirheellä $0{,}30\\,\\text{s}$. Jaa siis sen puolikas satunnaisvirheellä $0{,}05\\,\\text{s}$ saadulla puolikkaalla."
           }
         ],
         "solution": "**Annettu:** taulukosta vaihteluvälin puolikkaat $\\Delta t_1 = 0{,}085\\,\\text{s}$ (satunnaisvirhe $0{,}05\\,\\text{s}$) ja $\\Delta t_2 = 0{,}525\\,\\text{s}$ (satunnaisvirhe $0{,}30\\,\\text{s}$), mallin arvoja\n\n**Kysytty:** suhde $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Periaate:** Mitä suurempi satunnaisvirhe on, sitä enemmän tulokset hajaantuvat. Silloin vaihteluvälin puolikas on suurempi. Hajonta on suoraan verrannollinen satunnaisvirheen suuruuteen. Siksi suhteen pitäisi olla lähellä satunnaisvirheiden suhdetta.\n\n**Kaava:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Muunnokset:** Molemmat ovat sekunteina, ja suhteessa yksiköt supistuvat. Muunnoksia ei siis tarvita.\n\n**Sijoitus:** $k = \\dfrac{0{,}525\\,\\text{s}}{0{,}085\\,\\text{s}} = 6{,}2$\n\n**Vastaus:** $6{,}2$ kertaa. Kaksi merkitsevää numeroa riittää. Lukemat on pyöristetty sadasosasekunteihin. Siksi pienempi puolikas $0{,}085\\,\\text{s}$ on epävarma jo toisessa numerossaan, vaikka taulukko näyttää kolme numeroa.\n\n**Järkevyys:** Satunnaisvirheiden suhde on $\\dfrac{0{,}30}{0{,}05} = 6$, ja saatu $6{,}2$ on lähellä sitä. Pieni ero johtuu siitä, että mallin lukemat pyöristetään sadasosasekuntiin."

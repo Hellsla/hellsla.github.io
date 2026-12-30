@@ -367,7 +367,7 @@
           "feedback": "Virhe: aika muunnetaan minuuteiksi, $\\Delta t = 1440\\,\\text{min}$, mutta ei sekunneiksi. Silloin $\\tfrac{10^{7}}{1440} = 6{,}9\\cdot10^{3}$, ja luku luetaan watteina. Watti on joule sekunnissa, joten aika on laskettava sekunteina."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Teho on energiaa, joten $10\\,\\text{MJ}$ energiaa on teho $10^{7}\\,\\text{W}$.",

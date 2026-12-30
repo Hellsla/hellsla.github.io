@@ -32,7 +32,7 @@
 ## fy1-1-L1-04
 **Annettu:** lyijyatomin halkaisija $d_\text{atomi} = 3{,}5\cdot10^{-10}\,\text{m}$ ja sen ytimen halkaisija $d_\text{ydin} = 1{,}4\cdot10^{-14}\,\text{m}$
 **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa atomi on ydintään suurempi)
-**Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+**Periaate:** Kysymys ”kuinka monta kertaa niin suuri” on jakolasku: suurempi koko jaetaan pienemmällä.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{suurempi}}{d_\text{pienempi}} \\ &= \dfrac{d_\text{atomi}}{d_\text{ydin}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Molemmat halkaisijat ovat metreinä, joten yksiköt supistuvat ja $k$ on pelkkä luku.
 **Sijoitus:** $k = \dfrac{3{,}5\cdot10^{-10}\,\text{m}}{1{,}4\cdot10^{-14}\,\text{m}} = 2{,}5\cdot10^{4}$
@@ -42,7 +42,7 @@
 ## fy1-1-L1-05
 **Annettu:** hiuksen paksuus $d_\text{hius} = 7{,}0\cdot10^{-5}\,\text{m}$ ja punasolun halkaisija $d_\text{punasolu} = 7{,}5\cdot10^{-6}\,\text{m}$
 **Kysytty:** kokojen suhde $k$ (kuinka monta kertaa hius on paksumpi)
-**Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+**Periaate:** Kysymys ”kuinka monta kertaa niin suuri” on jakolasku: suurempi koko jaetaan pienemmällä.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{suurempi}}{d_\text{pienempi}} \\ &= \dfrac{d_\text{hius}}{d_\text{punasolu}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Molemmat pituudet ovat metreinä, joten yksiköt supistuvat ja $k$ on pelkkä luku.
 **Sijoitus:** $k = \dfrac{7{,}0\cdot10^{-5}\,\text{m}}{7{,}5\cdot10^{-6}\,\text{m}} = 9{,}33$
@@ -140,7 +140,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus. J
 
 ## fy1-1-L1-08
 **Annettu:** hiekanjyvän suuruusluokka $10^{-3}\,\text{m}$ ja viruksen suuruusluokka $10^{-7}\,\text{m}$
-**Kysytty:** kokojen suhde $k$ eli kuinka monta kertaa suurempi hiekanjyvä on
+**Kysytty:** kokojen suhde $k$ eli kuinka monta kertaa niin suuri hiekanjyvä on kuin virus
 **Periaate:** Suuruusluokat ovat kymmenpotensseja. Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko. Kun askelia on $n_1 - n_2$, suhde on $10^{n_1 - n_2}$, ei $n_1 - n_2$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{10^{n_\text{hiekka}}}{10^{n_\text{virus}}} \\ &= 10^{\,n_\text{hiekka} - n_\text{virus}} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Koot ovat samassa yksikössä, joten suhde on pelkkä luku.
@@ -212,7 +212,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 ## fy1-1-L1-09
 **Annettu:** Kuun etäisyys $3{,}84\cdot10^{8}\,\text{m}$, Kuun halkaisija $3{,}47\cdot10^{6}\,\text{m}$, Auringon halkaisija $1{,}39\cdot10^{9}\,\text{m}$. Pimennyksessä Aurinko ja Kuu näyttävät yhtä suurilta.
 **Kysytty:** Maan etäisyys Auringosta $d_\text{A}$. Se valitaan neljästä vaihtoehdosta, joiden suuruusluokka on eri.
-**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Tehtävässä oletetaan pimennys, jossa Aurinko ja Kuu näyttävät suunnilleen yhtä suurilta. Siksi etäisyyksien suhde on suunnilleen sama kuin halkaisijoiden suhde.
+**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun. Tehtävässä oletetaan pimennys, jossa Aurinko ja Kuu näyttävät suunnilleen yhtä suurilta. Siksi etäisyyksien suhde on suunnilleen sama kuin halkaisijoiden suhde.
 **Mallivastaus:** Halkaisijoiden suhde on $\dfrac{1{,}39\cdot10^{9}\,\text{m}}{3{,}47\cdot10^{6}\,\text{m}}\approx400$. Siksi $$\begin{aligned} d_\text{A}&\approx400\cdot3{,}84\cdot10^{8}\,\text{m} \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$. Se on oikea vastaus. Arvo $1{,}5\cdot10^{8}\,\text{m}$ on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Arvo $1{,}5\cdot10^{9}\,\text{m}$ on vain noin $4$ kertaa Kuun etäisyys. Arvo $1{,}5\cdot10^{13}\,\text{m}$ on noin $39\,000$ kertaa Kuun etäisyys. Kumpikaan ei vastaa kerrointa $400$.
 **Järkevyys:** Valo kulkee matkan $1{,}5\cdot10^{11}\,\text{m} : 3{,}0\cdot10^{8}\,\text{m/s} = 5{,}0\cdot10^{2}\,\text{s}$ eli noin $8\,\text{min}$. Se on Auringon valon tunnettu kulkuaika.
 
@@ -224,7 +224,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Muunnokset:** Molemmat säteet ovat jo kilometreinä, joten muunnoksia ei tarvita. Luku $2$ supistuu pois.
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
 **Vastaus:** $k \approx 109$, kolme merkitsevää numeroa riittää tähän vertailuun. Arvot ovat MAFY-taulukosta (Aurinkokunta). Vastaus hyväksytään, kun se poikkeaa oikeasta arvosta enintään noin $\pm 4\,\%$.
-**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Aurinko on noin sata kertaa Maata leveämpi.
+**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Auringon halkaisija on noin sata kertaa Maan halkaisija.
 
 ## fy1-1-L1-11
 **Kysytty:** kuinka monta vetyatomia mahtuu vierekkäin hiuksen paksuuden matkalle. Kysytään lukumäärän $N$ suuruusluokkaa.

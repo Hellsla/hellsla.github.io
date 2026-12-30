@@ -151,7 +151,7 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi samankokoista kuulaa, joiden massat ovat $0{,}2\\,\\text{kg}$ ja $2\\,\\text{kg}$, pudotetaan levosta yhtä aikaa. Ilmanvastus on merkityksetön. Mikä pitää paikkansa $0{,}5\\,\\text{s}$ kuluttua?",
+     "text": "Kaksi samankokoista kuulaa, joiden massat ovat $0{,}2\\,\\text{kg}$ ja $2\\,\\text{kg}$, pudotetaan levosta yhtä aikaa. Ilmanvastus on merkityksetön. Mikä pitää paikkansa $0{,}5\\,\\text{s}$:n kuluttua?",
      "options": [
       "Raskaamman kuulan nopeus on $10$ kertaa kevyemmän nopeus.",
       "Raskaamman kuulan nopeus on vähän suurempi.",
@@ -756,7 +756,7 @@
      "id": "a",
      "kind": "graph",
      "points": 6,
-     "text": "Piirrä molempien kappaleiden $(t, v)$-kuvaajat samaan koordinaatistoon. Sovita kummankin pisteisiin niihin sopiva malli.",
+     "text": "Piirrä molempien kappaleiden $(t, v)$-kuvaajat samaan koordinaatistoon. Sovita kummankin kappaleen pisteisiin sopiva malli.",
      "criteria": [
       {
        "key": "graph_axes",
@@ -857,7 +857,7 @@
      "id": "d",
      "kind": "calc",
      "points": 5,
-     "text": "Sama pallo pudotetaan korkean rakennuksen katolta. Laske b-kohdan mallilla pallon nopeus $1{,}2\\,\\text{s}$ kuluttua kilometreinä tunnissa. Arvioi, onko ennuste luotettava.",
+     "text": "Sama pallo pudotetaan korkean rakennuksen katolta. Laske b-kohdan mallilla pallon nopeus $1{,}2\\,\\text{s}$:n kuluttua kilometreinä tunnissa. Arvioi, onko ennuste luotettava.",
      "answer": {
       "value": 42,
       "unit": "km/h",

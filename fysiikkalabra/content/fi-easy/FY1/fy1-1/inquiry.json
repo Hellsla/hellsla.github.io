@@ -152,11 +152,11 @@
         "mistakes": [
           {
             "value": 65000,
-            "feedback": "Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on. Kysytty on kymmenpotenssin askelten määrä. Se on eksponenttien erotus."
+            "feedback": "Tämä on kokojen suhde eli se, kuinka monta kertaa niin suuri atomi on kuin ydin. Kysytty on kymmenpotenssin askelten määrä. Se on eksponenttien erotus."
           },
           {
             "value": 100000,
-            "feedback": "Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on. Kysytty on kymmenpotenssin askelten määrä. Se on eksponenttien erotus."
+            "feedback": "Tämä on kokojen suhde eli se, kuinka monta kertaa niin suuri atomi on kuin ydin. Kysytty on kymmenpotenssin askelten määrä. Se on eksponenttien erotus."
           },
           {
             "value": -5,
@@ -397,14 +397,14 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Veera vertaa Aurinkoa ja Maata. Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan $1{,}27\\cdot10^{7}\\,\\text{m}$. Hän päättelee: \"Suuruusluokat ovat $10^{9}$ ja $10^{7}$, joten ero on $9 - 7 = 2$. Aurinko on siis kaksi kertaa Maata suurempi.\" Missä on virhe?",
+      "prompt": "Veera vertaa Aurinkoa ja Maata. Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan $1{,}27\\cdot10^{7}\\,\\text{m}$. Hän päättelee: \"Suuruusluokat ovat $10^{9}$ ja $10^{7}$, joten ero on $9 - 7 = 2$. Aurinko on siis kaksi kertaa niin suuri kuin Maa.\" Missä on virhe?",
       "choices": [
         {
           "text": "Suuruusluokkien eroa ei saa laskea vähennyslaskulla.",
           "feedback": "Erotus on oikea tapa. Kymmenpotenssien jakolaskussa eksponentit vähennetään, ja $9 - 7 = 2$ on oikein. Virhe tulee vasta siitä, mitä luku 2 tarkoittaa."
         },
         {
-          "text": "Ero $2$ on kymmenpotenssien lukumäärä, joten Aurinko on noin $10^{2} = 100$ kertaa suurempi eikä 2 kertaa.",
+          "text": "Ero $2$ on kymmenpotenssien lukumäärä, joten Aurinko on noin $10^{2} = 100$ kertaa niin suuri kuin Maa eikä 2 kertaa niin suuri.",
           "feedback": "Oikein. Jokainen suuruusluokka on kymmenkertainen, joten kaksi suuruusluokkaa on satakertainen ero. Tarkka suhde on $\\dfrac{1{,}39\\cdot10^{9}}{1{,}27\\cdot10^{7}} \\approx 109$.",
           "correct": true
         },
@@ -517,7 +517,7 @@
       "unit": "kertaa",
       "tolerance": 0.02,
       "hints": [
-        "Kysymys \"kuinka monta kertaa suurempi\" on jakolasku: suurempi koko jaetaan pienemmällä.",
+        "Kysymys \"kuinka monta kertaa niin suuri\" on jakolasku: suurempi koko jaetaan pienemmällä.",
         "Kokojen suhde on $k = \\dfrac{d_\\text{Aurinko}}{d_\\text{neutronitähti}}$.",
         "$k = \\dfrac{1{,}39\\cdot10^{9}\\,\\text{m}}{2{,}4\\cdot10^{4}\\,\\text{m}}$. Laske laskimella ja tarkista: askelia on $9-4 = 5$, joten vastauksen pitää olla lähellä lukua $10^{5}$."
       ],
@@ -531,7 +531,7 @@
           "feedback": "Jaoit pienemmän koon suuremmalla. Kun kysytään, kuinka monta kertaa Aurinko on suurempi, Auringon halkaisija jaetaan neutronitähden halkaisijalla."
         }
       ],
-      "solution": "**Annettu:** Auringon halkaisija $d_\\text{Aurinko} = 1{,}39\\cdot10^{9}\\,\\text{m}$ ja neutronitähden halkaisija $d_\\text{neutronitähti} = 2{,}4\\cdot10^{4}\\,\\text{m}$\n\n**Kysytty:** kokojen suhde $k$ (kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi)\n\n**Periaate:** Kysymys \"kuinka monta kertaa suurempi\" on jakolasku: suurempi koko jaetaan pienemmällä.\n\n**Kaava:** $k = \\dfrac{d_\\text{Aurinko}}{d_\\text{neutronitähti}}$\n\n**Muunnokset:** Ei tarvita. Molemmat halkaisijat ovat metreinä, joten yksikkö supistuu ja $k$ on pelkkä luku.\n\n**Sijoitus:** $k = \\dfrac{1{,}39\\cdot10^{9}\\,\\text{m}}{2{,}4\\cdot10^{4}\\,\\text{m}} = 5{,}79\\ldots\\cdot10^{4}$\n\n**Vastaus:** noin $5{,}8\\cdot10^{4}$ eli $58\\,000$ kertaa; kaksi merkitsevää numeroa, koska neutronitähden halkaisija $2{,}4\\cdot10^{4}\\,\\text{m}$ on annettu kahdella.\n\n**Järkevyys:** Suuruusluokat ovat $10^{9}\\,\\text{m}$ ja $10^{4}\\,\\text{m}$. Niiden välissä on viisi kymmenpotenssin askelta, joten suhteen pitää olla noin $10^{5}$, ja $5{,}8\\cdot10^{4}$ on sitä lähellä. Neutronitähti on siis pienempi kuin moni kaupunki, vaikka sen massa on suurempi kuin Auringon: koko ei kerro kohteen tyyppiä eikä massaa."
+      "solution": "**Annettu:** Auringon halkaisija $d_\\text{Aurinko} = 1{,}39\\cdot10^{9}\\,\\text{m}$ ja neutronitähden halkaisija $d_\\text{neutronitähti} = 2{,}4\\cdot10^{4}\\,\\text{m}$\n\n**Kysytty:** kokojen suhde $k$ (kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija)\n\n**Periaate:** Kysymys \"kuinka monta kertaa niin suuri\" on jakolasku: suurempi koko jaetaan pienemmällä.\n\n**Kaava:** $k = \\dfrac{d_\\text{Aurinko}}{d_\\text{neutronitähti}}$\n\n**Muunnokset:** Ei tarvita. Molemmat halkaisijat ovat metreinä, joten yksikkö supistuu ja $k$ on pelkkä luku.\n\n**Sijoitus:** $k = \\dfrac{1{,}39\\cdot10^{9}\\,\\text{m}}{2{,}4\\cdot10^{4}\\,\\text{m}} = 5{,}79\\ldots\\cdot10^{4}$\n\n**Vastaus:** noin $5{,}8\\cdot10^{4}$ eli $58\\,000$ kertaa; kaksi merkitsevää numeroa, koska neutronitähden halkaisija $2{,}4\\cdot10^{4}\\,\\text{m}$ on annettu kahdella.\n\n**Järkevyys:** Suuruusluokat ovat $10^{9}\\,\\text{m}$ ja $10^{4}\\,\\text{m}$. Niiden välissä on viisi kymmenpotenssin askelta, joten suhteen pitää olla noin $10^{5}$, ja $5{,}8\\cdot10^{4}$ on sitä lähellä. Neutronitähti on siis pienempi kuin moni kaupunki, vaikka sen massa on suurempi kuin Auringon: koko ei kerro kohteen tyyppiä eikä massaa."
     },
     {
       "id": "check-3",
@@ -545,7 +545,7 @@
         "Perustelen laskemalla, että Linnunrata ($10^{21}\\,\\text{m}$) ja atomi ($10^{-10}\\,\\text{m}$) eroavat noin 31 suuruusluokkaa. Siksi kuvaan ei mahdu molempia.",
         "Sanon, että simulaatio on malli. Se näyttää yhden mittakaavan kerrallaan, ja sen koot ovat pyöristettyjä."
       ],
-      "model": "Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden koot ovat toisistaan. Jokainen askel on kymmenkertainen koko. Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa suurempi. Linnunrata on suuruusluokkaa $10^{21}\\,\\text{m}$ ja vetyatomi $10^{-10}\\,\\text{m}$, joten ero on $21 - (-10) = 31$ suuruusluokkaa. Jos Linnunrata täyttäisi kuvan, atomin koko olisi vain murto-osa pikselistä. Jos taas atomi täyttäisi kuvan, Linnunrata ei mahtuisi kuvaan. Siksi simulaatio on malli, joka piirtää kohteet oikeassa kokosuhteessa vain yhdelle mittakaavalle kerrallaan. Mallin koot ovat pyöristettyjä arvoja, ja niiden tarkkuus vaihtelee.",
+      "model": "Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden koot ovat toisistaan. Jokainen askel on kymmenkertainen koko. Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa niin suuri. Linnunrata on suuruusluokkaa $10^{21}\\,\\text{m}$ ja vetyatomi $10^{-10}\\,\\text{m}$, joten ero on $21 - (-10) = 31$ suuruusluokkaa. Jos Linnunrata täyttäisi kuvan, atomin koko olisi vain murto-osa pikselistä. Jos taas atomi täyttäisi kuvan, Linnunrata ei mahtuisi kuvaan. Siksi simulaatio on malli, joka piirtää kohteet oikeassa kokosuhteessa vain yhdelle mittakaavalle kerrallaan. Mallin koot ovat pyöristettyjä arvoja, ja niiden tarkkuus vaihtelee.",
       "optional": true
     },
     {

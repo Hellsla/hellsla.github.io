@@ -361,7 +361,7 @@
           "correct": true
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Pinnoitteen paksuudeksi riittää koko aallonpituus, $d = 550\\,\\text{nm}$.",

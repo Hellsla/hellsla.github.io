@@ -87,7 +87,7 @@
     {
       "id": "fy1-1-L1-08",
       "level": 1,
-      "text": "Hiekanjyvän halkaisijan suuruusluokka on $10^{-3}\\,\\text{m}$. Viruksen halkaisijan suuruusluokka on $10^{-7}\\,\\text{m}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Kuinka monta kertaa suurempi hiekanjyvä on virusta suuruusluokkien perusteella?",
+      "text": "Hiekanjyvän halkaisijan suuruusluokka on $10^{-3}\\,\\text{m}$. Viruksen halkaisijan suuruusluokka on $10^{-7}\\,\\text{m}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Kuinka monta kertaa niin suuri hiekanjyvä on kuin virus suuruusluokkien perusteella?",
       "kind": [
         "model"
       ],
@@ -98,7 +98,7 @@
     {
       "id": "fy1-1-L1-09",
       "level": 1,
-      "text": "Oletetaan pimennys, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Silloin Aurinko ja Kuu näyttävät taivaalla suunnilleen yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$. Kuun halkaisija on $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
+      "text": "Oletetaan pimennys, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Silloin Aurinko ja Kuu näyttävät taivaalla suunnilleen yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$. Kuun halkaisija on $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
       "figure": "fy1-1/eclipse",
       "kind": [
         "concept",
@@ -111,11 +111,11 @@
         {
           "text": "Noin $1{,}5\\cdot10^{11}\\,\\text{m}$",
           "correct": true,
-          "feedback": "Oikein. Auringon halkaisija on $$\\begin{aligned} &1{,}39\\cdot10^{9}\\,\\text{m} : 3{,}47\\cdot10^{6}\\,\\text{m} \\\\ &\\approx400 \\end{aligned}$$ kertaa Kuun halkaisija. Siksi Aurinko on noin $400$ kertaa Kuuta kauempana: $$\\begin{aligned} &3{,}84\\cdot10^{8}\\,\\text{m}\\cdot400 \\\\ &\\approx1{,}5\\cdot10^{11}\\,\\text{m} \\end{aligned}$$."
+          "feedback": "Oikein. Auringon halkaisija on $$\\begin{aligned} &1{,}39\\cdot10^{9}\\,\\text{m} : 3{,}47\\cdot10^{6}\\,\\text{m} \\\\ &\\approx400 \\end{aligned}$$ kertaa Kuun halkaisija. Siksi Aurinko on noin $400$ kertaa niin kaukana kuin Kuu: $$\\begin{aligned} &3{,}84\\cdot10^{8}\\,\\text{m}\\cdot400 \\\\ &\\approx1{,}5\\cdot10^{11}\\,\\text{m} \\end{aligned}$$."
         },
         {
           "text": "Noin $1{,}5\\cdot10^{9}\\,\\text{m}$",
-          "feedback": "Tämä on vain noin $4$ kertaa Kuun etäisyys, vaikka Aurinko on noin $400$ kertaa Kuuta suurempi. Niin lähellä Aurinko näyttäisi noin sata kertaa Kuuta suuremmalta. Silloin Kuu ei peittäisi sitä pimennyksessä."
+          "feedback": "Tämä on vain noin $4$ kertaa Kuun etäisyys, vaikka Auringon halkaisija on noin $400$ kertaa Kuun halkaisija. Niin lähellä Aurinko näyttäisi noin sata kertaa niin leveältä kuin Kuu. Silloin Kuu ei peittäisi sitä pimennyksessä."
         },
         {
           "text": "Noin $1{,}5\\cdot10^{8}\\,\\text{m}$",
@@ -153,7 +153,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{kpl}$",
-          "feedback": "Tämä vaatisi, että atomi olisi noin $7\\cdot10^{-9}\\,\\text{m}$ leveä, noin $70$ kertaa vetyatomia suurempi. Virhe: kymmenpotenssien eroksi laskettiin neljä askelta. Ero on kuusi askelta ($10^{-4}$:stä $10^{-10}$:een), koska $10^{-4}:10^{-10}=10^{6}$."
+          "feedback": "Tämä vaatisi, että atomi olisi noin $7\\cdot10^{-9}\\,\\text{m}$ leveä, noin $70$ kertaa niin leveä kuin vetyatomi. Virhe: kymmenpotenssien eroksi laskettiin neljä askelta. Ero on kuusi askelta ($10^{-4}$:stä $10^{-10}$:een), koska $10^{-4}:10^{-10}=10^{6}$."
         },
         {
           "text": "$10^{5}\\,\\text{kpl}$",
@@ -200,7 +200,7 @@
     {
       "id": "fy1-1-L2-04",
       "level": 2,
-      "text": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Pallon tilavuus on suoraan verrannollinen halkaisijan kolmanteen potenssiin. Kuinka monta kertaa suurempi Auringon tilavuus on kuin Maan tilavuus? Anna vastaus miljoonina.",
+      "text": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Pallon tilavuus on suoraan verrannollinen halkaisijan kolmanteen potenssiin. Kuinka monta kertaa niin suuri Auringon tilavuus on kuin Maan tilavuus? Anna vastaus miljoonina.",
       "answer": 1.31,
       "unit": "miljoonaa kertaa",
       "tolerance": 0.02,

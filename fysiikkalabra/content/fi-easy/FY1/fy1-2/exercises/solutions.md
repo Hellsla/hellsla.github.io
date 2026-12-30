@@ -6,7 +6,7 @@
 **Muunnokset:** Mikrometrin paikalle kirjoitetaan sen arvo millimetreinä, $10^{-3}\,\text{mm}$.
 **Sijoitus:** $l = 82\,\mu\text{m} = 82\cdot 10^{-3}\,\text{mm} = 0{,}082\,\text{mm}$
 **Vastaus:** $0{,}082\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtöarvossa $82\,\mu\text{m}$ (johtava nolla ei ole merkitsevä).
-**Järkevyys:** Millimetri on tuhat kertaa suurempi yksikkö kuin mikrometri. Siksi lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, ja se sopii kokemukseen.
+**Järkevyys:** Millimetri on tuhat mikrometriä. Siksi lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, ja se sopii kokemukseen.
 
 ## fy1-2-L1-02
 **Annettu:** Maan ja Kuun etäisyys $s = 3{,}844\cdot10^{5}\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
@@ -265,7 +265,7 @@ $$\begin{aligned}
 &= 2{,}5\cdot10^{-6}\,\%
 \end{aligned}$$
 
-**Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$ kertaa suurempi kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
+**Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$ kertaa niin suuri kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
 
 **Vastaus:** Yhden milligramman muutos on $0{,}0001\,\%$ eli $10^{-4}\,\%$ massasta. Tulos on yhden merkitsevän numeron tarkkuudella, koska muutos $1\,\text{mg}$ on annettu yhdellä numerolla.
 

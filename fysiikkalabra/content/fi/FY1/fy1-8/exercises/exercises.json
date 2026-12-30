@@ -24,7 +24,7 @@
     {
       "id": "fy1-8-L1-03",
       "level": 1,
-      "text": "Leluauton merkitty ajomatka on $1{,}50\\,\\text{m}$, ja auto kulkee sen ajassa $3{,}6\\,\\text{s}$. Mikä on auton nopeus? Oleta nopeus vakioksi ja vastaa yksikössä m/s.",
+      "text": "Leluautolle on merkitty $1{,}50\\,\\text{m}$:n pituinen ajomatka, ja auto kulkee sen ajassa $3{,}6\\,\\text{s}$. Mikä on auton nopeus? Oleta nopeus vakioksi ja vastaa yksikössä m/s.",
       "answer": 0.42,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -57,7 +57,7 @@
     {
       "id": "fy1-8-L1-06",
       "level": 1,
-      "text": "Oppilas tutkii, miten veden lämpötila vaikuttaa siihen, kuinka kauan sokeripala liukenee. Hän liuottaa saman kokoisia sokeripaloja samaan vesimäärään eri lämpötiloissa ja mittaa liukenemisajan. Mikä on tutkimuksen muutettava muuttuja?",
+      "text": "Oppilas tutkii, miten veden lämpötila vaikuttaa siihen, kuinka kauan sokeripala liukenee. Hän liuottaa samankokoisia sokeripaloja samaan vesimäärään eri lämpötiloissa ja mittaa liukenemisajan. Mikä on tutkimuksen muutettava muuttuja?",
       "kind": [
         "concept"
       ],
@@ -103,7 +103,7 @@
         },
         {
           "text": "Millainen heiluri on ja mistä osista se on tehty?",
-          "feedback": "Kysymys on liian väljä: siinä ei mainita mitattavia suureita, eikä siihen voi vastata mittaamalla yhtä muuttujaa muuttaen."
+          "feedback": "Kysymys on liian väljä: siinä ei mainita mitattavia suureita, eikä siihen voi vastata kokeella, jossa muutetaan yhtä muuttujaa."
         },
         {
           "text": "Onko heiluri kiva?",
@@ -160,7 +160,7 @@
         {
           "text": "Muutettava muuttuja on auton massa ja mitattava muuttuja on kulkuaika.",
           "true": true,
-          "feedback": "Oikein: massaa muutetaan tarkoituksella ja sen vaikutusta mitataan ajasta. Muutettava ja mitattava muuttuja ovat eri suureita."
+          "feedback": "Oikein: massaa muutetaan tarkoituksella ja mitataan, miten se vaikuttaa aikaan. Muutettava ja mitattava muuttuja ovat eri suureita."
         },
         {
           "text": "Rampin kulma saa vaihdella ajojen välillä, koska tutkimuksessa ei tutkita kulmaa.",
@@ -187,7 +187,7 @@
     {
       "id": "fy1-8-L1-10",
       "level": 1,
-      "text": "Äänen nopeutta ilmassa ($20\\,{}^\\circ\\text{C}$) mitataan käsin ajanotolla, jonka epävarmuus on $0{,}2\\,\\text{s}$. Mitattavan ajan suhteellinen epävarmuus saa olla enintään $5\\,\\%$. Hae äänen nopeus ilmassa MAFY-taulukosta (mafytaulukot.fi). Mikä on lyhin matka, jonka äänen on kuljettava mittauksessa? Anna vastaus yksikössä $\\text{km}$.",
+      "text": "Äänen nopeutta ilmassa ($20\\,{}^\\circ\\text{C}$) mitataan käsiajanotolla, jonka epävarmuus on $0{,}2\\,\\text{s}$. Mitattavan ajan suhteellinen epävarmuus saa olla enintään $5\\,\\%$. Hae äänen nopeus ilmassa MAFY-taulukosta (mafytaulukot.fi). Mikä on lyhin matka, jonka äänen on kuljettava mittauksessa? Anna vastaus yksikössä $\\text{km}$.",
       "lookup": "MAFY",
       "answer": 1.3736,
       "unit": "km",
@@ -243,7 +243,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 19.0476, "feedback": "Vertasit poikkeamaa mitattuun arvoon. Tehtävä kysyy poikkeamaa hypoteesin arvosta."}
+        {"value": 19.0476, "feedback": "Vertasit poikkeamaa mitattuun arvoon. Tehtävässä kysytään poikkeamaa hypoteesin ennustamasta arvosta."}
       ]
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "fy1-8-L3-03",
       "level": 3,
-      "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$, ja mittaus tehdään kuudella eri matkalla. Jokainen mittauskerta kuluttaa $2{,}0\\,\\text{min}$, kun palautus alkuun ja kirjaaminen lasketaan mukaan. Kuinka monta toistoa jokaiselle matkalle ehtii, kun toistoja on yhtä monta joka matkalla?",
+      "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$, ja mittaus tehdään kuudella eri matkalla. Yhteen mittauskertaan kuluu $2{,}0\\,\\text{min}$, kun mukaan lasketaan myös palautus alkuun ja tuloksen kirjaaminen. Kuinka monta toistoa kullakin matkalla ehditään tehdä, kun toistoja tehdään joka matkalla yhtä monta?",
       "answer": 4,
       "unit": "toistoa",
       "tolerance": 0.02,
@@ -408,7 +408,7 @@
     {
       "id": "fy1-8-L3-04",
       "level": 3,
-      "text": "Oppilas tutki, vaikuttaako pallon massa vierimisaikaan (vrt. kevyen ja raskaan pallon mittaukset). Viiden toiston tulokset ovat keskiarvoina $\\bar{t}_{50} = 3{,}12\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ ja $\\bar{t}_{200} = 3{,}08\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ (epävarmuus on puolet vaihteluvälistä). Oppilaan hypoteesi oli, että raskas pallo vierii rinteen alas nopeammin. Käsikellon ajanoton epävarmuudeksi arvioitiin yksittäisessä mittauksessa $0{,}15\\,\\text{s}$. Arvio sisältää reaktioajan, joka voi olla eri suuri eri mittaussarjoissa, esimerkiksi eri ajanottajalla tai eri kerralla, joten se ei kokonaan näy viiden peräkkäisen toiston hajonnassa.\n\nPohdinnassa lukee: ”Koe onnistui hyvin. Raskaan pallon keskiarvo on pienempi, joten hypoteesi oli oikein. Virheitä oli vähän.”\n\nKuinka moninkertainen käsiajanoton epävarmuus $0{,}15\\,\\text{s}$ on keskiarvojen erotukseen verrattuna? Perustele sen avulla ja tulosten väleillä, mitä pohdinnan väitteitä aineisto tukee ja mitä ei, ja kirjoita pohdintaan kaksi parempaa lausetta.",
+      "text": "Oppilas tutki, vaikuttaako pallon massa vierimisaikaan (vrt. kevyen ja raskaan pallon mittaukset). Viiden toiston tulokset ovat keskiarvoina $\\bar{t}_{50} = 3{,}12\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ ja $\\bar{t}_{200} = 3{,}08\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ (epävarmuus on puolet vaihteluvälistä). Oppilaan hypoteesi oli, että raskas pallo vierii rinteen alas nopeammin. Käsikellon ajanoton epävarmuudeksi arvioitiin yksittäisessä mittauksessa $0{,}15\\,\\text{s}$. Arvio sisältää reaktioajan, joka voi olla eri suuri eri mittaussarjoissa, esimerkiksi eri ajanottajalla tai eri kerralla, joten se ei kokonaan näy viiden peräkkäisen toiston hajonnassa.\n\nPohdinnassa lukee: ”Koe onnistui hyvin. Raskaan pallon keskiarvo on pienempi, joten hypoteesi oli oikein. Virheitä oli vähän.”\n\nKuinka moninkertainen käsiajanoton epävarmuus $0{,}15\\,\\text{s}$ on keskiarvojen erotukseen verrattuna? Perustele tämän suhteen ja tulosten epävarmuusvälien avulla, mitä pohdinnan väitteitä aineisto tukee ja mitä ei, ja kirjoita pohdintaan kaksi parempaa lausetta.",
       "kind": [
         "data",
         "reasoning",
@@ -444,7 +444,7 @@
     {
       "id": "fy1-8-L3-05",
       "level": 3,
-      "text": "Oppilas suunnittelee tutkimuksen kysymykseen ”Riippuuko veden jäähtymisnopeus astian materiaalista?” Hän kaataa yhtä monta desilitraa $80\\,{}^\\circ\\text{C}$ vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi) ja lukee lämpötilan joka minuutti. Muutettava muuttuja on astian materiaali ja mitattava muuttuja lämpötilan lasku.\n\nEsikokeen lasiastian lämpötilat ovat taulukossa. Arvioi alun jäähtymisnopeus taulukon kolmen ensimmäisen minuutin muutoksesta. Lämpötilan laskun epävarmuudeksi arvioidaan $\\Delta T_\\text{lasku} = 1{,}0\\,\\text{K}$, ja laskun suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\\,\\%$. Oleta, että alun jäähtymisnopeus on kaikissa astioissa suunnilleen sama kuin lasiastiassa ja pysyy vakiona.\n\nKuinka pitkä mittausjakso vähintään pitää suunnitella? Nimeä lisäksi kolme vakioitavaa suuretta perusteluineen ja kerro, miten kolmen astian jäähtymiskäyriä verrataan.",
+      "text": "Oppilas suunnittelee tutkimuksen kysymykseen ”Riippuuko veden jäähtymisnopeus astian materiaalista?” Hän kaataa yhtä monta desilitraa $80\\,{}^\\circ\\text{C}$:n lämpöistä vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi) ja lukee lämpötilan joka minuutti. Muutettava muuttuja on astian materiaali ja mitattava muuttuja lämpötilan lasku.\n\nEsikokeen lasiastian lämpötilat ovat taulukossa. Arvioi alun jäähtymisnopeus taulukon kolmen ensimmäisen minuutin muutoksesta. Lämpötilan laskun epävarmuudeksi arvioidaan $\\Delta T_\\text{lasku} = 1{,}0\\,\\text{K}$, ja laskun suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\\,\\%$. Oleta, että alun jäähtymisnopeus on kaikissa astioissa suunnilleen sama kuin lasiastiassa ja pysyy vakiona.\n\nKuinka pitkä mittausjakso vähintään pitää suunnitella? Nimeä lisäksi kolme vakioitavaa suuretta perusteluineen ja kerro, miten kolmen astian jäähtymiskäyriä verrataan.",
       "kind": [
         "data",
         "model",

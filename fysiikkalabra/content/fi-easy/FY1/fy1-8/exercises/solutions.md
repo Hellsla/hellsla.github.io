@@ -166,7 +166,7 @@
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $v = \dfrac{2{,}40\,\text{m} - 0{,}60\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{1{,}80\,\text{m}}{6{,}0\,\text{s}} = 0{,}30\,\text{m/s}$
 **Vastaus:** $0{,}30\,\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa pisteissä. Oppilaan luku $3{,}3$ on käänteisluku: $\dfrac{1}{0{,}30\,\text{m/s}} = 3{,}3\,\text{s/m}$. Oikein piirretyssä kuvaajassa $t$ on vaaka-akselilla ja $s$ pystyakselilla. Akseleilla ovat suure ja yksikkö, esimerkiksi $t\,(\text{s})$ ja $s\,(\text{m})$.
-**Järkevyys:** Mittauspisteet kasvavat noin $0{,}6\,\text{m}$ joka kahden sekunnin välein, eli noin $0{,}3\,\text{m/s}$. Tulos on leluauton nopeuden luokkaa.
+**Järkevyys:** Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$. Tulos on leluauton nopeuden luokkaa.
 
 ## fy1-8-L3-04
 **Annettu:** $\bar{t}_{50} = 3{,}12\,\text{s} \pm 0{,}04\,\text{s}$, $\bar{t}_{200} = 3{,}08\,\text{s} \pm 0{,}04\,\text{s}$; käsiajanoton epävarmuus $\Delta t_\text{käsi} = 0{,}15\,\text{s}$; pohdinnan väitteet ”koe onnistui hyvin”, ”hypoteesi oli oikein” ja ”virheitä oli vähän”

@@ -1,0 +1,32 @@
+[
+  {
+    "avain": "sims.fy1-1.kartta_ohje",
+    "nyt": "Alareunan kartta: pisteet ovat kohteita, vaalea kaista on se, mikä näkyy nyt.",
+    "ehdotus": "Alareunan kartta: pisteet ovat kohteita, vaalea kaista näyttää, mitkä koot mahtuvat nyt kuvaan.",
+    "syy": "kömpelö rakenne"
+  },
+  {
+    "avain": "sims.fy1-1.o_oort",
+    "nyt": "Oort-pilven säde",
+    "ehdotus": "Oortin pilven säde",
+    "syy": "nimi: teoriassa ”Oortin pilvi”"
+  },
+  {
+    "avain": "sims.fy1-6.nopeus_toisto",
+    "nyt": "Nopeus (toisto)",
+    "ehdotus": "Toistonopeus",
+    "syy": "termi vaihtelee, vrt. fy1-5"
+  },
+  {
+    "avain": "sims.fy4-2.nopeus_toisto",
+    "nyt": "Nopeus (toisto)",
+    "ehdotus": "Toistonopeus",
+    "syy": "termi vaihtelee, vrt. fy1-5"
+  },
+  {
+    "avain": "sims.fy1-6.huomautus",
+    "nyt": "Katkoviiva on $v = g\\,t$. Nuolen pituus on nopeus. Pisteet ovat kokonaisia sekunteja.",
+    "ehdotus": "Katkoviiva on $v = g\\,t$. Nuolen pituus kuvaa nopeutta. Pisteet merkitsevät kokonaisia sekunteja.",
+    "syy": "pituus ei ole nopeus; piste ei ole sekunti"
+  }
+]

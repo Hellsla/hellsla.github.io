@@ -76,9 +76,9 @@
 ### c)
 **Kysytty:** paikan todellinen tarkkuus ja nopeuden perusteltu tarkkuus
 **Periaate:** Näytön numerot eivät kerro mittauksen tarkkuutta. Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta: pallon reunan paikka voi heittää kuvapisteen tai kaksi.
-**Mallivastaus:** Yksi kuvapiste vastaa $2{,}5\,\text{mm}$:ä, joten pallon paikka tunnetaan noin $\Delta s \approx 3\,\text{mm}$:n tarkkuudella. Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapisteen osina, mutta reuna on liikkuvassa pallossa hieman sumea.
+**Mallivastaus:** Yksi kuvapiste vastaa $2{,}5\,\text{mm}$:ä, joten pallon paikka tunnetaan noin $\Delta s \approx 3\,\text{mm}$:n tarkkuudella. Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapistettä tarkemmin, mutta reuna on liikkuvassa pallossa hieman sumea.
 
-Sovelluksen näyttämä $0{,}1\,\text{mm}$:n numero syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
+Sovelluksen näyttämän luvun viimeinen numero ($0{,}1\,\text{mm}$) syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi, eikä se kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.
 
 Sama näkyy pisteiden sironnassa: lattialla pisteet poikkeavat sovitetusta suorasta enintään noin $2\,\text{mm}$ eli alle kuvapisteen.
 
@@ -89,7 +89,7 @@ Nopeus määritettiin $1{,}12\,\text{m}$:n matkasta, jonka epävarmuus on muutam
 **Periaate:** Malli on testattu vain sillä välillä, jolla mitattiin. Sovitetun suoran vakiotermi on suoran ja $s$-akselin leikkauskohta.
 **Mallivastaus:** Päätelmä ei ole luotettava.
 
-Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\text{s}$:n ajalta, ja päätelmä jatkaa sitä $8\,\text{s}$ eli viisi kertaa mittausvälin pituuden verran sen ulkopuolelle.
+Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\text{s}$:n ajalta, mutta päätelmässä sitä jatketaan vielä $8\,\text{s}$ eli viisi kertaa mittausvälin pituuden verran.
 
 Todellisuudessa vierimisvastus hidastaa palloa vähitellen, ja $7{,}8\,\text{m}$:n matkalla pallo luultavasti osuu seinään tai huonekaluun. Tasaisen liikkeen mallia voi siksi käyttää pidemmälle ajalle vasta, kun se on testattu pidemmällä mittauksella.
 Sovitetun suoran vakiotermi on noin $s_0 = -0{,}16\,\text{m}$. Se ei ole pallon paikka hetkellä $0\,\text{s}$, sillä pallo lähti kohdasta $s = 0$. Rampilla pallo kulki aluksi hitaammin kuin lattialla. Jos se olisi liikkunut koko ajan lattianopeudella $0{,}80\,\text{m/s}$, se olisi ehtinyt pidemmälle. Siksi lattialiikettä kuvaava suora on siirtynyt alaspäin ja leikkaa $s$-akselin origon alapuolella.
@@ -131,11 +131,11 @@ Keskiarvojen ero on $2{,}40\,\text{s} - 2{,}37\,\text{s} = 0{,}03\,\text{s}$.
 ### c)
 **Kysytty:** tutkimuskysymykseen vastaava, epävarmuuden huomioiva johtopäätös
 **Periaate:** Johtopäätös vastaa tutkimuskysymykseen, kertoo tuloksen epävarmuuksineen ja rajaa päätelmän olosuhteisiin, joissa mitattiin.
-**Mallivastaus:** Mittauksissa ei havaittu, että kuulan massa vaikuttaisi vierimisaikaan: mahdollinen ero jäi mittausepävarmuutta pienemmäksi. Teräskuulan ($110\,\text{g}$) vierimisaika oli $(2{,}37 \pm 0{,}08)\,\text{s}$ ja muovikuulan ($16\,\text{g}$) $(2{,}40 \pm 0{,}07)\,\text{s}$. Ero $0{,}03\,\text{s}$ on pienempi kuin mittausten epävarmuus, joten hypoteesi raskaan kuulan nopeammasta vierimisestä ei saanut tukea. Tulos koskee samankokoisia umpinaisia kuulia tällä rampilla. Pienemmän eron havaitsemiseen tarvittaisiin tarkempi ajanotto, esimerkiksi valoportit.
+**Mallivastaus:** Mittauksissa ei havaittu, että kuulan massa vaikuttaisi vierimisaikaan: mahdollinen ero jäi mittausepävarmuutta pienemmäksi. Teräskuulan ($110\,\text{g}$) vierimisaika oli $(2{,}37 \pm 0{,}08)\,\text{s}$ ja muovikuulan ($16\,\text{g}$) $(2{,}40 \pm 0{,}07)\,\text{s}$. Ero $0{,}03\,\text{s}$ on pienempi kuin mittausten epävarmuus, joten hypoteesi, jonka mukaan raskas kuula vierii nopeammin, ei saanut tukea. Tulos koskee samankokoisia umpinaisia kuulia tällä rampilla. Pienemmän eron havaitsemiseen tarvittaisiin tarkempi ajanotto, esimerkiksi valoportit.
 
 ### Hyväksytään myös
 - Epävarmuuden voi arvioida muullakin perustellulla tavalla, esimerkiksi keskiarvon keskivirheellä. Päätelmä on sama: ero ei ole selvästi epävarmuutta suurempi.
-- Mikä tahansa muu aiheellinen puute perusteluineen ja korjauksineen kelpaa, vaikka se ei ole mallivastauksen luettelossa; neljä riittää.
+- Mikä tahansa muu merkittävä puute perusteluineen ja korjauksineen kelpaa, vaikka se ei ole mallivastauksen luettelossa; neljä riittää.
 
 ### Yleisiä virheitä
 - Puutteeksi nimetään asia, joka ei heikennä tutkimusta, esimerkiksi rampin pituus.

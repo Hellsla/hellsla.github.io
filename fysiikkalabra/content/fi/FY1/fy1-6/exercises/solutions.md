@@ -10,7 +10,7 @@
 
 ## fy1-6-L1-02
 **Annettu:** omena lähtee levosta, $t = 0{,}80\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** omenan nopeus $v$ osuessaan maahan yksikössä $\text{m/s}$
+**Kysytty:** omenan nopeus $v$ sen osuessa maahan yksikössä $\text{m/s}$
 **Periaate:** Ilmanvastus jätetään huomiotta, joten omena on vapaassa pudotuksessa ja lähtee levosta. Silloin nopeus on putoamiskiihtyvyyden ja kuluneen ajan tulo.
 **Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v}{t} \\ v &= g\,t \end{aligned}$$
 **Muunnokset:** Aika on annettu sekunteina, joten muunnoksia ei tarvita.
@@ -26,7 +26,7 @@
 **Muunnokset:** Aika on sekunteina ja kiihtyvyys yksikössä $\text{m/s}^2$, joten tulos tulee yksikössä $\text{m/s}$. Muunnoksia ei tarvita.
 **Sijoitus:** $v = 1{,}62\,\text{m/s}^2 \cdot 4{,}0\,\text{s} = 6{,}48\,\text{m/s}$
 **Vastaus:** $6{,}5\,\text{m/s}$, kaksi merkitsevää numeroa kuten ajassa $4{,}0\,\text{s}$.
-**Järkevyys:** Kuun $g$ on noin kuudesosa Maan arvosta, joten nopeuden pitää olla noin kuudesosa Maan nopeudesta samalla ajalla: $\dfrac{9{,}81\,\text{m/s}^2 \cdot 4{,}0\,\text{s}}{6} \approx 6{,}5\,\text{m/s}$. Tulos vastaa tätä.
+**Järkevyys:** Kuun $g$ on noin kuudesosa Maan arvosta, joten nopeuden pitää olla noin kuudesosa siitä, mikä se olisi Maassa saman ajan kuluttua: $\dfrac{9{,}81\,\text{m/s}^2 \cdot 4{,}0\,\text{s}}{6} \approx 6{,}5\,\text{m/s}$. Tulos vastaa tätä.
 
 ## fy1-6-L1-04
 **Annettu:** $(t, v)$-kuvaajan suora kulkee pisteiden $(t_1;\, v_1) = (0\,\text{s};\, 0\,\text{m/s})$ ja $(t_2;\, v_2) = (5{,}0\,\text{s};\, 49\,\text{m/s})$ kautta
@@ -42,7 +42,7 @@
 ## fy1-6-L1-05
 **Annettu:** kappale lähtee levosta, $t = 6{,}0\,\text{s}$, Marsin putoamiskiihtyvyys $g_\text{Mars} = 3{,}71\,\text{m/s}^2$ (tehtävänannosta)
 **Kysytty:** kappaleen nopeus $v$ yksikössä $\text{m/s}$
-**Periaate:** Tehtävässä ei ole ilmanvastusta, joten kappale on vapaassa pudotuksessa ja nopeus kasvaa joka sekunti saman verran. Kun kappale lähtee levosta, nopeus on $g\,t$ Marsin $g$:llä.
+**Periaate:** Ilmanvastus jätetään huomiotta, joten kappale on vapaassa pudotuksessa ja nopeus kasvaa joka sekunti saman verran. Kun kappale lähtee levosta, nopeus on $g\,t$ Marsin $g$:llä.
 **Kaava:** $$\begin{aligned} g_\text{Mars} &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v}{t} \\ v &= g_\text{Mars}\,t \end{aligned}$$
 **Muunnokset:** Aika on sekunteina ja kiihtyvyys yksikössä $\text{m/s}^2$, joten muunnoksia ei tarvita.
 **Sijoitus:** $v = 3{,}71\,\text{m/s}^2 \cdot 6{,}0\,\text{s} = 22{,}26\,\text{m/s}$
@@ -68,7 +68,7 @@
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja ajat sekunteina.
 **Sijoitus:** $g_\text{B} = \dfrac{40\,\text{m/s}}{5{,}0\,\text{s}} = 8{,}0\,\text{m/s}^2$ ja $t_\text{B} = \dfrac{20\,\text{m/s}}{8{,}0\,\text{m/s}^2} = 2{,}5\,\text{s}$
 **Vastaus:** $2{,}5\,\text{s}$, kaksi merkitsevää numeroa kuten luetuissa arvoissa ja ajassa $5{,}0\,\text{s}$.
-**Järkevyys:** Planeetan B kiihtyvyys $8{,}0\,\text{m/s}^2$ on kaksi kertaa A:n kiihtyvyys $\dfrac{20\,\text{m/s}}{5{,}0\,\text{s}} = 4{,}0\,\text{m/s}^2$, joten B:llä sama nopeus saavutetaan puolessa ajassa: $\tfrac{5{,}0\,\text{s}}{2} = 2{,}5\,\text{s}$. Kuvaajassa B:n suora ylittää nopeuden $20\,\text{m/s}$ hetkien $2\,\text{s}$ ja $3\,\text{s}$ välillä, kuten pitääkin.
+**Järkevyys:** Planeetan B kiihtyvyys $8{,}0\,\text{m/s}^2$ on kaksi kertaa niin suuri kuin A:n kiihtyvyys $\dfrac{20\,\text{m/s}}{5{,}0\,\text{s}} = 4{,}0\,\text{m/s}^2$, joten B:llä sama nopeus saavutetaan puolessa ajassa: $\tfrac{5{,}0\,\text{s}}{2} = 2{,}5\,\text{s}$. Kuvaajassa B:n suora ylittää nopeuden $20\,\text{m/s}$ hetkien $2\,\text{s}$ ja $3\,\text{s}$ välillä, kuten pitääkin.
 
 ## fy1-6-L2-03
 **Annettu:** nopeus alussa $v_1 = 12{,}0\,\text{m/s}$, aikaväli $\Delta t = 1{,}50\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$, ei ilmanvastusta
@@ -88,7 +88,7 @@
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$ ja ajat sekunteina, joten tulos tulee yksikössä $\text{m/s}^2$. Muunnoksia ei tarvita.
 **Sijoitus:** $g = \dfrac{29{,}3\,\text{m/s} - 9{,}7\,\text{m/s}}{3{,}0\,\text{s} - 1{,}0\,\text{s}} = \dfrac{19{,}6\,\text{m/s}}{2{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$
 **Vastaus:** $9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska aikaväli $2{,}0\,\text{s}$ on annettu kahdella numerolla.
-**Järkevyys:** Tulos on lähellä taulukkoarvoa $9{,}81\,\text{m/s}^2$. Laskemalla ensimmäisestä mittauksesta pelkällä jakolaskulla $\dfrac{9{,}7\,\text{m/s}}{1{,}0\,\text{s}} = 9{,}7\,\text{m/s}^2$ ja toisesta $\dfrac{29{,}3\,\text{m/s}}{3{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$ saadaan lähes sama, joten mittaukset sopivat suoraan origon kautta.
+**Järkevyys:** Tulos on lähellä taulukkoarvoa $9{,}81\,\text{m/s}^2$. Pelkkä jakolasku antaa ensimmäisestä mittauksesta $\dfrac{9{,}7\,\text{m/s}}{1{,}0\,\text{s}} = 9{,}7\,\text{m/s}^2$ ja toisesta $\dfrac{29{,}3\,\text{m/s}}{3{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$. Arvot ovat lähes samat, joten mittaukset sopivat suoralle, joka kulkee origon kautta.
 
 ## fy1-6-L3-01
 **Annettu:** kaksi palloa tyhjiössä, massat $0{,}50\,\text{kg}$ ja $4{,}0\,\text{kg}$, molemmat lähtevät levosta; raskaampi lähtee $0{,}50\,\text{s}$ kevyemmän jälkeen ja on pudonnut $t_2 = 1{,}5\,\text{s}$
@@ -102,13 +102,13 @@
 
 ## fy1-6-L3-02
 **Annettu:** planeetalla ei ole ilmakehää, kivi lähtee levosta, $v_1 = 14{,}8\,\text{m/s}$ hetkellä $t_1 = 4{,}0\,\text{s}$, haluttu nopeus $v_2 = 30{,}0\,\text{m/s}$
-**Kysytty:** aika $t_2$ yksikössä $\text{s}$, jolloin nopeus on $30{,}0\,\text{m/s}$
+**Kysytty:** aika $t_2$ yksikössä $\text{s}$, jonka kuluttua nopeus on $30{,}0\,\text{m/s}$
 **Periaate:** Ilmakehän puuttuessa kivi on vapaassa pudotuksessa, joten nopeus on suoraan verrannollinen aikaan: $v = g\,t$. Planeetan $g$:tä ei tunneta, joten se ratkaistaan ensin annetusta mittauksesta, ja sen avulla lasketaan sitten kysytty aika.
 **Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_1}{t_1} \\ v_2 &= g\,t_2 \\ t_2 &= \dfrac{v_2}{g} \end{aligned}$$
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$ ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $g = \dfrac{14{,}8\,\text{m/s}}{4{,}0\,\text{s}} = 3{,}70\,\text{m/s}^2$ ja $t_2 = \dfrac{30{,}0\,\text{m/s}}{3{,}70\,\text{m/s}^2} = 8{,}108\,\text{s}$
-**Vastaus:** $8{,}1\,\text{s}$, kaksi merkitsevää numeroa, koska aika $4{,}0\,\text{s}$ on annettu kahdella numerolla ja rajoittaa tulosta.
-**Järkevyys:** Nopeus $30{,}0\,\text{m/s}$ on noin kaksi kertaa nopeus $14{,}8\,\text{m/s}$, joten aika on noin kaksi kertaa $4{,}0\,\text{s}$ eli noin $8\,\text{s}$. Tulos $8{,}1\,\text{s}$ vastaa arviota. Planeetan $g = 3{,}70\,\text{m/s}^2$ on Marsin kaltainen.
+**Vastaus:** $8{,}1\,\text{s}$, kaksi merkitsevää numeroa, koska aika $4{,}0\,\text{s}$ on annettu kahdella numerolla ja rajoittaa tuloksen tarkkuutta.
+**Järkevyys:** Nopeus $30{,}0\,\text{m/s}$ on noin kaksi kertaa nopeus $14{,}8\,\text{m/s}$, joten aika on noin kaksi kertaa $4{,}0\,\text{s}$ eli noin $8\,\text{s}$. Tulos $8{,}1\,\text{s}$ vastaa arviota. Planeetan $g = 3{,}70\,\text{m/s}^2$ on lähellä Marsin putoamiskiihtyvyyttä.
 
 ## fy1-6-L3-03
 **Annettu:** mitattu nopeus ilmassa $v_\text{mitattu} = 25{,}0\,\text{m/s}$ hetkellä $t = 3{,}00\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$
@@ -117,7 +117,7 @@
 **Kaava:** $$\begin{aligned} v_\text{vapaa} &= g\,t \\ \Delta v &= v_\text{vapaa} - v_\text{mitattu} \\ &= g\,t - v_\text{mitattu} \end{aligned}$$
 **Muunnokset:** Aika on sekunteina ja nopeudet yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta v = 9{,}81\,\text{m/s}^2 \cdot 3{,}00\,\text{s} - 25{,}0\,\text{m/s} = 29{,}43\,\text{m/s} - 25{,}0\,\text{m/s} = 4{,}43\,\text{m/s}$
-**Vastaus:** $4{,}4\,\text{m/s}$. Aika $3{,}00\,\text{s}$ antaa nopeudelle $29{,}43\,\text{m/s}$ kolme merkitsevää numeroa, mutta erotuksella on yhtä monta desimaalia kuin heikoimmalla luvulla eli mitatulla arvolla $25{,}0\,\text{m/s}$.
+**Vastaus:** $4{,}4\,\text{m/s}$. Aika $3{,}00\,\text{s}$ antaa nopeudelle $29{,}43\,\text{m/s}$ kolme merkitsevää numeroa, mutta erotuksella on yhtä monta desimaalia kuin epätarkimmalla luvulla eli mitatulla arvolla $25{,}0\,\text{m/s}$.
 **Järkevyys:** Erotus on positiivinen, koska ilma hidastaa palloa, ja se on pieni osa nopeudesta: $\dfrac{4{,}4}{29{,}4} \approx 15\,\%$. Kolmen sekunnin pudotuksessa ilmanvastus on jo merkittävä mutta ei hallitseva, mikä sopii pallolle.
 
 ## fy1-6-L1-06
@@ -168,15 +168,15 @@
 **Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
 **Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on katkennut: $v = \dfrac{L}{\Delta t_\text{valo}}$.
 
-Tämä on keskinopeus katkoksen aikana, ja tasaisesti kiihtyvällä liikkeellä se on yhtä suuri kuin nopeus katkoksen puolivälissä, joten kello merkitsee hetken, jolloin katkos on puolivälissä.
+Tämä on keskinopeus katkoksen aikana, ja tasaisesti kiihtyvässä liikkeessä se on yhtä suuri kuin nopeus katkoksen puolivälissä, joten kello merkitsee hetken, jolloin katkos on puolivälissä.
 
 Nopeus kasvaa tasaisesti, joten kiihtyvyys on nopeuden muutos jaettuna ajan muutoksella: $g = \dfrac{\Delta v}{\Delta t}$.
 
-Pudotushetkeä ei tarvita, koska vain aikaero $t_2 - t_1$ ja nopeuksien erotus vaikuttavat tulokseen. Jos pudotushetken kellon lukema on väärä, se siirtää molempia aikoja yhtä paljon ja kumoutuu erotuksessa.
+Pudotushetkeä ei tarvita, koska vain aikaero $t_2 - t_1$ ja nopeuksien erotus vaikuttavat tulokseen. Jos kelloa ei käynnistetä täsmälleen pudotushetkellä, kummankin hetken lukema siirtyy yhtä paljon, ja siirtymä kumoutuu erotuksessa.
 **Kaava:** $$\begin{aligned} v &= \dfrac{L}{\Delta t_\text{valo}} \\ g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_2 - v_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** $L = 5{,}0\,\text{cm} = 0{,}050\,\text{m}$, koska $1\,\text{cm} = 0{,}01\,\text{m}$. $\Delta t_\text{valo,1} = 25{,}0\,\text{ms} = 0{,}0250\,\text{s}$ ja $\Delta t_\text{valo,2} = 11{,}1\,\text{ms} = 0{,}0111\,\text{s}$, koska $1\,\text{ms} = 0{,}001\,\text{s}$.
 **Sijoitus:** $v_1 = \dfrac{0{,}050\,\text{m}}{0{,}0250\,\text{s}} = 2{,}00\,\text{m/s}$ ja $v_2 = \dfrac{0{,}050\,\text{m}}{0{,}0111\,\text{s}} = 4{,}50\,\text{m/s}$. Sitten $g = \dfrac{4{,}50\,\text{m/s} - 2{,}00\,\text{m/s}}{0{,}575\,\text{s} - 0{,}320\,\text{s}} = \dfrac{2{,}50\,\text{m/s}}{0{,}255\,\text{s}} = 9{,}8\,\text{m/s}^2$
-**Vastaus:** $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kappaleen pituus $L = 5{,}0\,\text{cm}$ on annettu kahdella numerolla ja rajoittaa tulosta. Kahden portin kautta saatu $g$ ei vaadi tietoa pudotushetkestä: nopeudet saadaan kappaleen pituudesta ja valon katkeamisajasta, ja kiihtyvyys aikaerosta $t_2 - t_1$.
+**Vastaus:** $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kappaleen pituus $L = 5{,}0\,\text{cm}$ on annettu kahdella numerolla ja rajoittaa tuloksen tarkkuutta. Kahden portin mittauksesta $g$ saadaan, vaikka pudotushetkeä ei tunneta: nopeudet saadaan kappaleen pituudesta ja valon katkeamisajasta, ja kiihtyvyys aikaerosta $t_2 - t_1$.
 **Järkevyys:** Tulos on lähellä tunnettua arvoa $9{,}81\,\text{m/s}^2$. Nopeus $2{,}00\,\text{m/s}$ vaatii vain noin $0{,}20\,\text{s}$ putoamista, vaikka kello näyttää $0{,}320\,\text{s}$: kello on käynnistetty ennen pudotusta, mikä ei haittaa aikaeroa. Nopeus $2{,}00\,\text{m/s}$ vastaa pudotusaikaa $\dfrac{2{,}00\,\text{m/s}}{9{,}81\,\text{m/s}^2} \approx 0{,}204\,\text{s}$ ja nopeus $4{,}50\,\text{m/s}$ aikaa $0{,}459\,\text{s}$, ja niiden ero $0{,}255\,\text{s}$ on sama kuin kellon aikaero.
 
 ## fy1-6-L3-04
@@ -196,11 +196,11 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 ## fy1-6-L3-05
 **Annettu:** kellon lukemat ja nopeudet: $(0{,}65\,\text{s};\ 4{,}9\,\text{m/s})$, $(1{,}65\,\text{s};\ 14{,}7\,\text{m/s})$ ja $(2{,}65\,\text{s};\ 24{,}5\,\text{m/s})$; kappale lähti levosta, kello oli käynnissä jo ennen pudotusta
 **Kysytty:** miksi osamäärät $\dfrac{v}{t}$ eroavat, putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$ ja kellon käynnistyksen ja pudotuksen väli $t_0$ yksikössä $\text{s}$
-**Periaate:** Kaava $v = g\,t$ pätee, kun $t$ on aika pudotuksen alusta. Kellon lukema on $t = t_0 + t_\text{putoaa}$, joten osamäärä $\dfrac{v}{t}$ on liian pieni, ja virhe on suhteellisesti suurin lyhyellä lukemalla. Nopeuden muutos $\Delta v$ ja aikaero $\Delta t$ eivät riipu kellon nollakohdasta, koska $t_0$ kumoutuu erotuksessa. Siksi $g = \dfrac{\Delta v}{\Delta t}$ on oikea menetelmä.
+**Periaate:** Kaava $v = g\,t$ pätee, kun $t$ on aika pudotuksen alusta. Kellon lukema on $t = t_0 + t_\text{putoaa}$, joten osamäärä $\dfrac{v}{t}$ on liian pieni, ja virhe on suhteellisesti suurin, kun lukema on pieni. Nopeuden muutos $\Delta v$ ja aikaero $\Delta t$ eivät riipu kellon nollakohdasta, koska $t_0$ kumoutuu erotuksessa. Siksi $g = \dfrac{\Delta v}{\Delta t}$ on oikea menetelmä.
 **Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_2 - v_1}{t_2 - t_1} \\ t_\text{putoaa} &= \dfrac{v}{g} \\ t_0 &= t - t_\text{putoaa} \\ &= t - \dfrac{v}{g} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja ajat yksikössä $\text{s}$.
 **Sijoitus:** Osamäärät: $\tfrac{4{,}9}{0{,}65} = 7{,}5$, $\tfrac{14{,}7}{1{,}65} = 8{,}9$ ja $\tfrac{24{,}5}{2{,}65} = 9{,}2$ (yksikkö $\text{m/s}^2$), ne lähestyvät arvoa $9{,}8$ kellon lukeman kasvaessa. Kulmakerroin: $g = \dfrac{24{,}5\,\text{m/s} - 4{,}9\,\text{m/s}}{2{,}65\,\text{s} - 0{,}65\,\text{s}} = \dfrac{19{,}6\,\text{m/s}}{2{,}00\,\text{s}} = 9{,}8\,\text{m/s}^2$, ja pareilla $(1)$ ja $(2)$ sekä $(2)$ ja $(3)$ saadaan sama arvo. Todellinen putoamisaika ensimmäisellä rivillä on $\dfrac{4{,}9\,\text{m/s}}{9{,}8\,\text{m/s}^2} = 0{,}50\,\text{s}$, joten $t_0 = 0{,}65\,\text{s} - 0{,}50\,\text{s} = 0{,}15\,\text{s}$.
-**Vastaus:** $t_0 = 0{,}15\,\text{s}$, kaksi desimaalia kuten kellon lukemissa: erotuksessa ratkaisee desimaalien määrä. Putoamiskiihtyvyys on $9{,}8\,\text{m/s}^2$. Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri, ja virhe vaikuttaa eniten lyhyeen lukemaan. Kulmakerroin toimii, koska nopeuden muutos ja aikaero eivät riipu kellon nollakohdasta.
+**Vastaus:** $t_0 = 0{,}15\,\text{s}$, kaksi desimaalia kuten kellon lukemissa: erotuksessa ratkaisee desimaalien määrä. Putoamiskiihtyvyys on $9{,}8\,\text{m/s}^2$. Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri, ja virhe vaikuttaa eniten pieneen lukemaan. Kulmakerroin toimii, koska nopeuden muutos ja aikaero eivät riipu kellon nollakohdasta.
 **Järkevyys:** Kellon virhe on sama kaikilla riveillä: todelliset putoamisajat ovat $0{,}50\,\text{s}$, $1{,}50\,\text{s}$ ja $2{,}50\,\text{s}$, ja $9{,}8 \cdot 2{,}50 = 24{,}5\,\text{m/s}$ vastaa kolmatta riviä. Tulos $9{,}8\,\text{m/s}^2$ on lähellä tunnettua arvoa $9{,}81\,\text{m/s}^2$.
 
 ## fy1-6-L2-08

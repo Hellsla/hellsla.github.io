@@ -334,7 +334,7 @@
           "feedback": "Tämä syntyy, kun $80\\,\\text{km/h}$ sijoitetaan sellaisenaan: $a = 80 : 60 \\approx 1{,}3\\,\\text{m/s}^2$ ja $F \\approx 5{,}3\\cdot10^{5}\\,\\text{N}$. Kilometrit tunnissa on muunnettava: $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$, joten kiihtyvyys tulee $3{,}6$-kertaisesti liian suureksi."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Massa muunnetaan kilogrammoiksi ja nopeus metreiksi sekunnissa, kiihtyvyys on $a = \\Delta v : \\Delta t$ ja voima $F = ma$.",

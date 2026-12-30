@@ -353,7 +353,7 @@
      "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi millisekunniksi, $\\Delta t = 0{,}005\\,\\text{s}$: $F = 310 : 0{,}005 \\approx 6{,}2\\cdot10^{4}\\,\\text{N}$. Aika on kymmenen kertaa liian lyhyt, ja voima tulee kymmenkertaiseksi."
     }
    ],
-   "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+   "reason_prompt": "Miten päättelit vastauksesi?",
    "reasons": [
     {
      "text": "Putoamisnopeus on $v = \\sqrt{2gh}$, liikemäärä $p = mv$ ja keskimääräinen voima $F = \\Delta p : \\Delta t$.",

@@ -87,7 +87,7 @@
 **Muunnokset:** Kaikki pituudet ovat senttimetreinä. Suhteessa yksiköt supistuvat, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta x_\text{A} = \dfrac{5{,}6\,\text{cm} - 5{,}2\,\text{cm}}{2} = 0{,}2\,\text{cm}$ ja $\Delta x_\text{B} = \dfrac{5{,}44\,\text{cm} - 5{,}40\,\text{cm}}{2} = 0{,}02\,\text{cm}$, joten $k = \dfrac{0{,}2\,\text{cm}}{0{,}02\,\text{cm}} = 10$
 **Vastaus:** $10$ kertaa. Erotukset $0{,}4\,\text{cm}$ ja $0{,}04\,\text{cm}$ ovat yhden numeron lukuja, joten suhde annetaan yhdellä merkitsevällä numerolla.
-**Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille. Mittarin A tulokset mahtuvat $0{,}4\,\text{cm}$ levyiselle välille, joka on kymmenen kertaa leveämpi. Hyvä toistettavuus ei silti kerro, onko mittarin B keskiarvo oikea.
+**Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille. Mittarin A tulokset mahtuvat $0{,}4\,\text{cm}$ levyiselle välille, joka on kymmenen kertaa niin leveä. Hyvä toistettavuus ei silti kerro, onko mittarin B keskiarvo oikea.
 
 ## fy1-3-L3-01
 **Annettu:** aloitusviive $\tau_1 = 0{,}18\,\text{s}$ (kello käynnistyy liian myöhään), lopetusviive $\tau_2 = 0{,}12\,\text{s}$ (kello pysähtyy liian myöhään), lukema $t_\text{lukema} = 3{,}44\,\text{s}$
@@ -152,12 +152,12 @@ Väärin kirjattu luku $34{,}2\,\text{s}$ on karkea virhe, joka tarkistetaan ja 
 
 ## fy1-3-L1-08
 **Annettu:** viivaimen pienin asteikkoväli $d_\text{v} = 1{,}0\,\text{mm}$, työntömitan näytön pienin askel $d_\text{t} = 0{,}01\,\text{mm}$
-**Kysytty:** kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus $\Delta x_\text{t}$ kuin viivaimen $\Delta x_\text{v}$
+**Kysytty:** kuinka monta kertaa niin suuri on viivaimen lukeman epävarmuus $\Delta x_\text{v}$ kuin työntömitan $\Delta x_\text{t}$
 **Periaate:** Kummankin lukeman epävarmuudeksi arvioidaan puoli pienintä lukemaväliä. Asteikolta luettaessa lukema sijoitetaan viivojen väliin, ja digitaalinen näyttö pyöristää lukeman lähimpään askeleeseen. Pienempi lukemaväli tarkoittaa pienempää lukemisepävarmuutta, joten työntömitta on tarkempi väline. Tämä on arvio lukemisesta. Mittauksen kokonaisepävarmuuteen voivat vaikuttaa myös mittari ja menetelmä.
 **Kaava:** $$\begin{aligned} \Delta x_\text{v} &= \dfrac{d_\text{v}}{2} \\ \Delta x_\text{t} &= \dfrac{d_\text{t}}{2} \\ \Delta x_\text{v} : \Delta x_\text{t} &= \dfrac{\Delta x_\text{v}}{\Delta x_\text{t}} \end{aligned}$$
 **Muunnokset:** Molemmat välit ovat millimetreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta x_\text{v} = \dfrac{1{,}0\,\text{mm}}{2} = 0{,}5\,\text{mm}$ ja $\Delta x_\text{t} = \dfrac{0{,}01\,\text{mm}}{2} = 0{,}005\,\text{mm}$, joten $0{,}5\,\text{mm} : 0{,}005\,\text{mm} = 100$
-**Vastaus:** $100$ kertaa pienempi. Suhde on tarkka, koska molemmat epävarmuudet on arvioitu samalla säännöllä: puolet lukemavälistä. Työntömitan lukemisepävarmuus on sadasosa viivaimen epävarmuudesta.
+**Vastaus:** $100$ kertaa niin suuri. Suhde on tarkka, koska molemmat epävarmuudet on arvioitu samalla säännöllä: puolet lukemavälistä. Työntömitan lukemisepävarmuus on sadasosa viivaimen epävarmuudesta.
 **Järkevyys:** Suhde on sama kuin lukemavälien suhde $1{,}0\,\text{mm} : 0{,}01\,\text{mm} = 100$, koska puolittaminen supistuu pois. Viivaimella paksuus luetaan puolen millimetrin tarkkuudella ja työntömitalla puolen sadasosamillimetrin tarkkuudella. Tämä vastaa arkikokemusta siitä, että työntömitta on tarkempi.
 
 ## fy1-3-L2-05
@@ -223,7 +223,7 @@ Pelkkä välien erillisyys ei ratkaise, onko ero tilastollisesti merkitsevä. Er
 **Periaate:** Kahden keskiarvon eroa verrataan epävarmuuteen. Jos ero on pienempi kuin epävarmuus, mittaus ei osoita eroa. Se ei kuitenkaan todista, että suureet ovat yhtä suuret. Tulosta ei myöskään saa ilmoittaa tarkemmin kuin epävarmuus sallii.
 **Mallivastaus:** Laskimen antamat keskiarvot ovat $\bar{t}_\text{kevyt} = \dfrac{71{,}5\,\text{s}}{5} = 14{,}30\,\text{s}$ ja $\bar{t}_\text{raskas} = \dfrac{71{,}8\,\text{s}}{5} = 14{,}36\,\text{s}$. Ero on siis $14{,}36\,\text{s} - 14{,}30\,\text{s} = 0{,}06\,\text{s}$. Tämä on kolmasosa epävarmuudesta $0{,}2\,\text{s}$. Sarjan vaihteluväli on suurimman ja pienimmän tuloksen erotus. Kevyellä kuulalla se on $14{,}5\,\text{s} - 14{,}1\,\text{s} = 0{,}4\,\text{s}$ ja raskaalla $14{,}5\,\text{s} - 14{,}2\,\text{s} = 0{,}3\,\text{s}$. Kummankin sarjan vaihteluväli on vähintään viisinkertainen keskiarvojen eroon verrattuna, ja sarjojen tulokset ovat suurelta osin samoilla arvoilla. Siksi ero voi olla pelkkää satunnaisvaihtelua. Oikea päätelmä on, että aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan.
 
-Väite ”raskas heilahtaa hitaammin” ylittää aineiston, koska se pitää epävarmuuden sisällä olevaa eroa todellisena. Väite ”massa ei vaikuta” menee liian pitkälle, koska mittaus ei kykene erottamaan edes pientä todellista eroa. Kymmenen heilahduksen aika $14{,}300\,\text{s}$ on liian tarkka.
+Väite ”raskas heilahtaa hitaammin” ylittää aineiston, koska se pitää epävarmuuden sisällä olevaa eroa todellisena. Väite ”massa ei vaikuta” menee liian pitkälle, koska mittauksella ei voi erottaa pientä todellista eroa. Kymmenen heilahduksen aika $14{,}300\,\text{s}$ on liian tarkka.
 
 Epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, esimerkiksi kymmenen heilahduksen aika $14{,}3\,\text{s} \pm 0{,}2\,\text{s}$ (yhden heilahduksen aika on noin $1{,}43\,\text{s} \pm 0{,}02\,\text{s}$). Eron havaitsemiseksi tarvittaisiin tarkempi ajanotto, esimerkiksi valokenno, tai pitempi mitattu aika.
 
@@ -294,7 +294,7 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 
 **Vastaus:** Suhteellinen poikkeama on $\dfrac{\Delta t}{t} \approx 0{,}0025\,\%$ eli $2{,}5\cdot10^{-5}$ (laskettu arvo $0{,}00246\,\%$), kaksi merkitsevää numeroa, koska poikkeama $60\,\text{ns}$ on annettu kahden numeron tarkkuudella.
 
-**Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi ajoituksen tarkkuus piti varmistaa, ennen kuin tulokseen voitiin luottaa.
+**Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Kulkuaika on noin $40\,000$ kertaa niin pitkä kuin poikkeama $60\,\text{ns}$, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi ajoituksen tarkkuus piti varmistaa, ennen kuin tulokseen voitiin luottaa.
 
 ## fy1-3-L1-10
 **Kysytty:** ammeessa olevan veden massa $m$ suuruusluokkana. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa.

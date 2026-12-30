@@ -11,7 +11,7 @@
 ## fy1-8-L1-02
 **Annettu:** viisi mittausta $12{,}3\,\text{s}$, $12{,}5\,\text{s}$, $12{,}2\,\text{s}$, $12{,}6\,\text{s}$ ja $12{,}4\,\text{s}$
 **Kysytty:** mittausten keskiarvo $\bar{t}$ sekunteina
-**Periaate:** Sattumanvaraiset ajanoton virheet menevät välillä yli ja välillä ali. Kun mittaus toistetaan, virheet kumoavat osin toisensa, joten keskiarvo on parempi arvio kuin yksi mittaus.
+**Periaate:** Satunnaisten ajanottovirheiden takia mitattu aika on välillä liian pitkä ja välillä liian lyhyt. Kun mittaus toistetaan, virheet kumoavat osin toisensa, joten keskiarvo on parempi arvio kuin yksi mittaus.
 **Kaava:** $$\begin{aligned} \bar{t} &= \dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat jo sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** aikojen summa on $62{,}0\,\text{s}$, joten $\bar{t} = \dfrac{62{,}0\,\text{s}}{5} = 12{,}4\,\text{s}$
@@ -41,7 +41,7 @@
 ## fy1-8-L1-05
 **Annettu:** pöytäkirjan rivillä matka $s = 2{,}00\,\text{m}$, aikojen keskiarvo $\bar{t} = 4{,}73\,\text{s}$ ja puolet vaihteluvälistä $\Delta t = 0{,}15\,\text{s}$
 **Kysytty:** ajan suhteellinen epävarmuus $\varepsilon$ prosentteina
-**Periaate:** Suhteellinen epävarmuus kertoo, kuinka suuri osa mitatusta ajasta epävarmuus on. Se saadaan jakamalla pöytäkirjaan kirjattu epävarmuus keskiajalla; matkaa ei tarvita.
+**Periaate:** Suhteellinen epävarmuus kertoo, kuinka suuri osa mitatusta ajasta epävarmuus on. Se saadaan jakamalla pöytäkirjaan kirjattu epävarmuus aikojen keskiarvolla; matkaa ei tarvita.
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta t}{\bar{t}} \end{aligned}$$
 **Muunnokset:** Molemmat ajat ovat sekunteina, joten muunnoksia ei tarvita. Osamäärä kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\varepsilon = \dfrac{0{,}15\,\text{s}}{4{,}73\,\text{s}} = 0{,}0317 = 3{,}2\,\%$
@@ -55,7 +55,7 @@
 **Kaava:** $$\begin{aligned} \bar{t} &= \dfrac{\sum t_i}{5} \\ \Delta t &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ \varepsilon &= \dfrac{\Delta t}{\bar{t}} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Osamäärä kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\bar{t} = \dfrac{40{,}0\,\text{s}}{5} = 8{,}0\,\text{s}$ ja $\Delta t = \dfrac{8{,}2\,\text{s} - 7{,}8\,\text{s}}{2} = 0{,}2\,\text{s}$, joten $\varepsilon = \dfrac{0{,}2\,\text{s}}{8{,}0\,\text{s}} = 0{,}025 = 2{,}5\,\%$
-**Vastaus:** $2{,}5\,\%$ (laskimen arvo). Epävarmuus $0{,}2\,\text{s}$ on yhden numeron karkea arvio, joten raportissa suhteellinen epävarmuus riittää pyöristää yhteen merkitsevään numeroon, noin $3\,\%$.
+**Vastaus:** $2{,}5\,\%$ (laskimen arvo). Epävarmuus $0{,}2\,\text{s}$ on yhden numeron karkea arvio, joten raportissa suhteellinen epävarmuus voidaan pyöristää yhteen merkitsevään numeroon, noin $3\,\%$.
 **Järkevyys:** Kahdeksan sekuntia on 40 kertaa epävarmuus $0{,}2\,\text{s}$, joten osuus on noin $\tfrac{1}{40} = 2{,}5\,\%$. Se on pienempi kuin $4{,}0\,\text{s}$:n mittauksen $5{,}0\,\%$, kuten pitkällä ajalla kuuluukin.
 
 ## fy1-8-L2-02
@@ -81,12 +81,12 @@
 ## fy1-8-L2-04
 **Annettu:** hypoteesin ennustama nopeus $v_\text{enn} = 0{,}500\,\text{m/s}$, mitattu nopeus $v_\text{mit} = 0{,}420\,\text{m/s}$
 **Kysytty:** mitatun arvon poikkeama ennustetusta prosentteina
-**Periaate:** Hypoteesia testataan vertaamalla mittausta sen ennusteeseen. Poikkeama suhteutetaan ennusteeseen, jotta ero voidaan verrata mittauksen epävarmuuteen riippumatta yksiköstä.
+**Periaate:** Hypoteesia testataan vertaamalla mittausta sen ennusteeseen. Poikkeama suhteutetaan ennusteeseen, jotta eroa voidaan verrata mittauksen epävarmuuteen riippumatta yksiköstä.
 **Kaava:** $$\begin{aligned} \delta &= \dfrac{\left| v_\text{enn} - v_\text{mit} \right|}{v_\text{enn}} \end{aligned}$$
-**Muunnokset:** Kummatkin nopeudet ovat yksikössä $\text{m/s}$, joten yksiköt supistuvat. Osamäärä kerrotaan sadalla prosenteiksi.
+**Muunnokset:** Molemmat nopeudet ovat yksikössä $\text{m/s}$, joten yksiköt supistuvat. Osamäärä kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\delta = \dfrac{\left| 0{,}500\,\text{m/s} - 0{,}420\,\text{m/s} \right|}{0{,}500\,\text{m/s}} = \dfrac{0{,}080}{0{,}500} = 0{,}16 = 16\,\%$
 **Vastaus:** $16\,\%$, kaksi merkitsevää numeroa kuten nopeuksien erotuksessa $0{,}080\,\text{m/s}$.
-**Järkevyys:** Mitattu nopeus on alle ennusteen, ja ero $0{,}080\,\text{m/s}$ on noin kuudesosa ennusteesta ($\tfrac{1}{6} \approx 17\,\%$). Jos nopeuden epävarmuus olisi vain muutaman prosentin, ero olisi liian suuri sattumalle, ja hypoteesi olisi syytä hylätä tai tarkistaa.
+**Järkevyys:** Mitattu nopeus on alle ennusteen, ja ero $0{,}080\,\text{m/s}$ on noin kuudesosa ennusteesta ($\tfrac{1}{6} \approx 17\,\%$). Jos nopeuden epävarmuus olisi vain muutaman prosentin, ero olisi liian suuri selittyäkseen sattumalla, ja hypoteesi olisi syytä hylätä tai tarkistaa.
 
 ## fy1-8-L3-01
 **Annettu:** jyrkimmän suoran kulmakerroin $v_\text{max} = 0{,}463\,\text{m/s}$, loivimman $v_\text{min} = 0{,}397\,\text{m/s}$
@@ -96,7 +96,7 @@
 **Muunnokset:** Kulmakertoimet ovat jo samassa yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta v = \dfrac{0{,}463\,\text{m/s} - 0{,}397\,\text{m/s}}{2} = \dfrac{0{,}066\,\text{m/s}}{2} = 0{,}033\,\text{m/s}$
 **Vastaus:** $0{,}033\,\text{m/s}$ (laskettu arvo; erotus $0{,}066\,\text{m/s}$ on kahden numeron luku). Ilmoitettuna epävarmuutena se pyöristetään yhteen merkitsevään numeroon, joten nopeus on $v = 0{,}43\,\text{m/s} \pm 0{,}03\,\text{m/s}$.
-**Järkevyys:** Epävarmuus on noin $\tfrac{0{,}033}{0{,}430} \approx 8\,\%$ nopeudesta, mikä sopii käsikellolla mitatulle liikkeelle. Jos hypoteesi ennustaisi $0{,}50\,\text{m/s}$, se olisi yli kaksi epävarmuutta mitattua arvoa suurempi: väli on $0{,}397$–$0{,}463\,\text{m/s}$, eikä ennuste mahdu siihen.
+**Järkevyys:** Epävarmuus on noin $\tfrac{0{,}033}{0{,}430} \approx 8\,\%$ nopeudesta, mikä sopii käsikellolla mitatulle liikkeelle. Jos hypoteesi ennustaisi $0{,}50\,\text{m/s}$, ennusteen ja mitatun arvon ero olisi yli kaksi kertaa epävarmuuden suuruinen: väli on $0{,}397$–$0{,}463\,\text{m/s}$, eikä ennuste mahdu siihen.
 
 ## fy1-8-L3-02
 **Annettu:** lämpötilat $80{,}0\,{}^\circ\text{C}$ ajanhetkellä $0\,\text{min}$, $68{,}0\,{}^\circ\text{C}$ hetkellä $5{,}0\,\text{min}$, $52{,}0\,{}^\circ\text{C}$ hetkellä $15{,}0\,\text{min}$ ja $47{,}0\,{}^\circ\text{C}$ hetkellä $20{,}0\,\text{min}$
@@ -116,7 +116,7 @@
 **Muunnokset:** Kaikki ajat ovat minuutteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $n = \dfrac{60\,\text{min} - 12\,\text{min}}{6 \cdot 2{,}0\,\text{min}} = \dfrac{48\,\text{min}}{12\,\text{min}} = 4{,}0$
 **Vastaus:** $4$ toistoa. Toistojen määrä on tarkka kokonaisluku, ja tässä jako menee tasan.
-**Järkevyys:** Neljä toistoa kuudella matkalla on 24 mittausta, ja $24 \cdot 2{,}0\,\text{min} = 48\,\text{min}$ sekä valmistelun $12\,\text{min}$ summa on $60\,\text{min}$. Aikaa ei jää käyttämättä, eikä varattu aika ylity.
+**Järkevyys:** Neljä toistoa kuudella matkalla on 24 mittausta, ja $24 \cdot 2{,}0\,\text{min} = 48\,\text{min}$. Kun tähän lisätään valmistelun $12\,\text{min}$, saadaan $60\,\text{min}$. Aikaa ei jää käyttämättä, eikä varattu aika ylity.
 
 ## fy1-8-L1-06
 **Kysytty:** tutkimuksen muutettava muuttuja.
@@ -160,23 +160,23 @@
 ## fy1-8-L2-07
 **Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
 **Kysytty:** auton nopeus $v$ yksikössä $\text{m/s}$ ja se, mitä luku $3{,}3$ kuvaa
-**Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akselilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
+**Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Sovitettu suora kulkee esimerkiksi pisteiden $(2{,}0\,\text{s};\,0{,}60\,\text{m})$ ja $(8{,}0\,\text{s};\,2{,}40\,\text{m})$ kautta. Kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $v = \dfrac{2{,}40\,\text{m} - 0{,}60\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{1{,}80\,\text{m}}{6{,}0\,\text{s}} = 0{,}30\,\text{m/s}$
 **Vastaus:** $0{,}30\,\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa pisteissä. Oppilaan luku $3{,}3$ on käänteisluku: $\dfrac{1}{0{,}30\,\text{m/s}} = 3{,}3\,\text{s/m}$. Oikein piirretyssä kuvaajassa $t$ on vaaka-akselilla, $s$ pystyakselilla, ja akseleilla ovat suure ja yksikkö, esimerkiksi $t\,(\text{s})$ ja $s\,(\text{m})$.
-**Järkevyys:** Mittauspisteet kasvavat noin $0{,}6\,\text{m}$ joka kahden sekunnin välein, eli noin $0{,}3\,\text{m/s}$. Tulos on leluauton nopeuden luokkaa.
+**Järkevyys:** Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$. Tulos on leluauton nopeuden luokkaa.
 ## fy1-8-L3-04
 **Annettu:** $\bar{t}_{50} = 3{,}12\,\text{s} \pm 0{,}04\,\text{s}$, $\bar{t}_{200} = 3{,}08\,\text{s} \pm 0{,}04\,\text{s}$; käsiajanoton epävarmuus $\Delta t_\text{käsi} = 0{,}15\,\text{s}$; pohdinnan väitteet ”koe onnistui hyvin”, ”hypoteesi oli oikein” ja ”virheitä oli vähän”
 **Kysytty:** kuinka moninkertainen $\Delta t_\text{käsi}$ on keskiarvojen erotukseen verrattuna, ja mitä väitteitä aineisto tukee
-**Periaate:** Pohdinta arvioi, mitä tulokset osoittavat ja kuinka luotettavia ne ovat. Keskiarvojen eroa verrataan niiden epävarmuuksiin. Tässä mittausarvojen epävarmuusvälit menevät päällekkäin, joten tämän aineiston perusteella ei voida luotettavasti päätellä, että pallojen vierimisajat poikkeavat toisistaan. Tulosten tulkinnassa on huomioitava myös käsiajanoton epävarmuus. Kokeen ei sanota todistavan hypoteesia varmaksi, eikä lauseen ”virheitä oli vähän” pidä jäädä ilman lukuja.
+**Periaate:** Pohdinta arvioi, mitä tulokset osoittavat ja kuinka luotettavia ne ovat. Keskiarvojen eroa verrataan niiden epävarmuuksiin. Tässä mittausarvojen epävarmuusvälit menevät päällekkäin, joten tämän aineiston perusteella ei voida luotettavasti päätellä, että pallojen vierimisajat poikkeavat toisistaan. Tulosten tulkinnassa on huomioitava myös käsiajanoton epävarmuus. Kokeen ei pidä väittää todistavan hypoteesia, ja väite ”virheitä oli vähän” pitää perustella luvuilla.
 **Kaava:** $$\begin{aligned} d &= \bar{t}_{50} - \bar{t}_{200} \\ k &= \dfrac{\Delta t_\text{käsi}}{d} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $d = 3{,}12\,\text{s} - 3{,}08\,\text{s} = 0{,}04\,\text{s}$, joten $k = \dfrac{0{,}15\,\text{s}}{0{,}04\,\text{s}} = 3{,}75 \approx 3{,}8$. Välit ovat $3{,}08$–$3{,}16\,\text{s}$ ja $3{,}04$–$3{,}12\,\text{s}$, ja ne menevät päällekkäin välillä $3{,}08$–$3{,}12\,\text{s}$.
-**Vastaus:** noin $3{,}8$ kertaa. Erotuksessa on vain yksi merkitsevä numero, joten suhde on karkea. Aineisto ei tue väitettä ”hypoteesi oli oikein”, koska erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$ ja välit menevät päällekkäin; pienempi keskiarvo ei yksin riitä.
+**Vastaus:** noin $3{,}8$-kertainen. Erotuksessa on vain yksi merkitsevä numero, joten suhde on karkea. Aineisto ei tue väitettä ”hypoteesi oli oikein”, koska erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$ ja välit menevät päällekkäin; pienempi keskiarvo ei yksin riitä.
 
-Väite ”virheitä oli vähän” ei myöskään pidä: käsiajanoton epävarmuus on moninkertainen eroon nähden. Väite ”koe onnistui hyvin” on liian vahva, koska koe ei pystynyt osoittamaan eroa.
+Väite ”virheitä oli vähän” ei myöskään pidä paikkaansa: käsiajanoton epävarmuus on moninkertainen eroon nähden. Väite ”koe onnistui hyvin” on liian vahva, koska koe ei pystynyt osoittamaan eroa.
 
 Parempia lauseita: ”Keskiarvojen erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$, joten aineisto ei osoita pallojen kulkuaikojen eroa; tämä ei kuitenkaan todista, ettei massalla ole vaikutusta.” ja ”Käsiajanoton epävarmuus $0{,}15\,\text{s}$ on noin $3{,}8$-kertainen erotukseen nähden, joten jatkossa kannattaa käyttää valokennoa ja lisätä toistoja.”
 **Järkevyys:** Kun käsikellon epävarmuus on moninkertainen mitattuun eroon nähden, pieni ero ($0{,}04\,\text{s}$, noin $1{,}3\,\%$ ajasta) ei erotu luotettavasti mittausvirheestä. Johtopäätös ”ei osoitettavaa eroa” on siksi sopivan varovainen. Poikkeavaa mittausta ei poistettu eikä hypoteesia julistettu varmaksi.
@@ -189,9 +189,9 @@ Parempia lauseita: ”Keskiarvojen erotus $0{,}04\,\text{s}$ on yhtä suuri kuin
 **Sijoitus:** $r = \dfrac{80{,}0\,{}^\circ\text{C} - 74{,}0\,{}^\circ\text{C}}{3{,}0\,\text{min}} = \dfrac{6{,}0\,\text{K}}{3{,}0\,\text{min}} = 2{,}0\,\text{K/min}$. Sitten $T_\text{lasku} \ge \dfrac{1{,}0\,\text{K}}{0{,}050} = 20\,\text{K}$, joten $t = \dfrac{20\,\text{K}}{2{,}0\,\text{K/min}} = 10\,\text{min}$.
 **Vastaus:** vähintään $10\,\text{min}$, kaksi merkitsevää numeroa kuten aikavälissä $3{,}0\,\text{min}$ ja epävarmuudessa $1{,}0\,\text{K}$.
 
-Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta sekä kansi tai ei kantta.
+Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta. Lisäksi kaikissa astioissa on joko kansi tai ei missään.
 
-Käyrät piirretään samaan kuvaajaan, ja niitä verrataan alun kulmakertoimilla (laskunopeus samalla lämpötilan laskulla $T_\text{lasku}$, esimerkiksi ensimmäisen $20\,\text{K}$ laskun aikana) epävarmuus huomioiden.
+Käyrät piirretään samaan kuvaajaan, ja niistä verrataan alun kulmakertoimia eli laskunopeutta yhtä suuren lämpötilan laskun $T_\text{lasku}$ aikana, esimerkiksi ensimmäisen $20\,\text{K}$:n aikana. Epävarmuus otetaan vertailussa huomioon.
 **Järkevyys:** Lämpötilan laskun pitää olla $20\,\text{K}$, mikä on 20 kertaa epävarmuus $1{,}0\,\text{K}$, joten suhteellinen epävarmuus on $\tfrac{1}{20} = 5\,\%$. Todellisuudessa jäähtyminen hidastuu (vrt. aiempi jäähtymistehtävä), ja hitaimmin jäähtyvässä astiassa lasku on pienempi, joten $10\,\text{min}$ on alaraja: jakso kannattaa suunnitella pidemmäksi ja tarkistaa esikokeella.
 
 ## fy1-8-L1-10
@@ -202,4 +202,4 @@ Käyrät piirretään samaan kuvaajaan, ja niitä verrataan alun kulmakertoimill
 **Muunnokset:** $1\,\text{km} = 1000\,\text{m}$, joten $s$ muunnetaan metreistä kilometreiksi jakamalla luvulla $1000$.
 **Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
 **Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio, joka annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy.
-**Järkevyys:** Tarkistus takaisin: $0{,}2\,\text{s} : 4{,}0\,\text{s} = 0{,}05 = 5\,\%$. Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsin ajanotolla matkan täytyy olla pitkä.
+**Järkevyys:** Tarkistus takaisin: $0{,}2\,\text{s} : 4{,}0\,\text{s} = 0{,}05 = 5\,\%$. Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsiajanotolla mitattaessa matkan täytyy olla pitkä.

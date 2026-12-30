@@ -32,7 +32,7 @@ Kaksi suuretta ovat suoraan verrannollisia, jos niiden suhde eli osamäärä on 
 ```pysahdy
 Kärry lähtee nollakohdasta. Se kulkee $3\,\text{s}$:ssa $6\,\text{m}$. Kuinka pitkän matkan se kulkee $9\,\text{s}$:ssa samalla nopeudella?
 ---
-Aika on kolme kertaa pidempi. Siksi myös matka on kolme kertaa pidempi: $18\,\text{m}$. Matka on suoraan verrannollinen aikaan.
+Aika on kolme kertaa niin pitkä. Siksi myös matka on kolme kertaa niin pitkä: $18\,\text{m}$. Matka on suoraan verrannollinen aikaan.
 ```
 
 ### Lineaarinen malli

@@ -383,7 +383,7 @@
           "feedback": "Tämä syntyy, jos etäisyys luetaan $5{,}3 \\cdot 10^{-11}\\,\\text{cm} = 5{,}3 \\cdot 10^{-13}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-4}\\,\\text{N}$, joka on suuruusluokkaa $10^{-3}\\,\\text{N}$. Etäisyyden yksikkö on metri, ei senttimetri."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Voima on $F = k e^2 : r$, koska etäisyyttä ei korotettu toiseen potenssiin.",

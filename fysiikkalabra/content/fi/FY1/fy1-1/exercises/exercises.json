@@ -12,7 +12,7 @@
       "id": "fy1-1-L1-02",
       "level": 1,
       "core": true,
-      "text": "Kuvassa on koon $d$ kymmenpotenssiakseli, jolle on merkitty vetyatomi ja muurahainen. Montako suuruusluokkaa niiden koon välillä on?",
+      "text": "Kuvassa on koon $d$ kymmenpotenssiakseli, jolle on merkitty vetyatomi ja muurahainen. Montako suuruusluokkaa niiden kokojen välillä on?",
       "figure": "fy1-1/scale-marks",
       "answer": 8,
       "unit": "suuruusluokkaa",
@@ -30,7 +30,7 @@
       "id": "fy1-1-L1-04",
       "level": 1,
       "core": true,
-      "text": "Lyijyatomin halkaisija on noin $3{,}5\\cdot10^{-10}\\,\\text{m}$ ja sen ytimen halkaisija noin $1{,}4\\cdot10^{-14}\\,\\text{m}$. Kuinka monta kertaa atomi on ydintään suurempi?",
+      "text": "Lyijyatomin halkaisija on noin $3{,}5\\cdot10^{-10}\\,\\text{m}$ ja sen ytimen halkaisija noin $1{,}4\\cdot10^{-14}\\,\\text{m}$. Kuinka moninkertainen atomin halkaisija on ytimen halkaisijaan verrattuna?",
       "answer": 25000,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -38,7 +38,7 @@
     {
       "id": "fy1-1-L1-05",
       "level": 1,
-      "text": "Hiuksen paksuus on $7{,}0\\cdot10^{-5}\\,\\text{m}$ ja punasolun halkaisija $7{,}5\\cdot10^{-6}\\,\\text{m}$. Kuinka monta kertaa hius on punasolua paksumpi?",
+      "text": "Hiuksen paksuus on $7{,}0\\cdot10^{-5}\\,\\text{m}$ ja punasolun halkaisija $7{,}5\\cdot10^{-6}\\,\\text{m}$. Kuinka moninkertainen hiuksen paksuus on punasolun halkaisijaan verrattuna?",
       "answer": 9.33,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -61,15 +61,15 @@
         },
         {
           "text": "Malli on havainto, joka on toistettu niin monta kertaa, että se pätee varmasti kaikissa oloissa.",
-          "feedback": "Toistettu havainto on edelleen havainto. Malli kuvaa ilmiötä ja tuottaa ennusteita, ja sen paikkansapitävyys on rajattu tiettyihin oloihin: esimerkiksi putoamismalli, joka ei huomioi ilmanvastusta, ei kuvaa höyhenen putoamista."
+          "feedback": "Toistettu havainto on edelleen havainto. Malli kuvaa ilmiötä ja tuottaa ennusteita, ja se pätee vain tietyissä oloissa: esimerkiksi putoamismalli, joka ei huomioi ilmanvastusta, ei kuvaa höyhenen putoamista."
         },
         {
           "text": "Malli on teoria, jota ei voi enää muuttaa sen jälkeen, kun sen on kerran todettu toimivan.",
-          "feedback": "Malli ei ole muuttumaton: sen pätevyysaluetta selvitetään kokeilla ja mittauksilla. Kun uusi mittaus poikkeaa ennusteesta, mallia korjataan tai sen voimassaolo rajataan. Esimerkiksi putoamismalli ilman ilmanvastusta kuvaa kiveä mutta ei höyhentä."
+          "feedback": "Malli ei ole muuttumaton: sen pätevyysaluetta selvitetään kokeilla ja mittauksilla. Kun uusi mittaus poikkeaa ennusteesta, mallia korjataan tai sen pätevyysalue rajataan. Esimerkiksi putoamismalli ilman ilmanvastusta kuvaa kiveä mutta ei höyhentä."
         },
         {
           "text": "Malli on ilmiön täydellinen kuvaus, ja jos mittaus poikkeaa siitä, mittaus on aina virheellinen.",
-          "feedback": "Malli on yksinkertaistus, ei koko totuus. Kun huolellinen mittaus poikkeaa mallin ennusteesta, ratkaisee koe: malli korjataan tai sen voimassaolo rajataan, eikä mittausta hylätä pelkästään siksi, että se ei sovi malliin."
+          "feedback": "Malli on yksinkertaistus, ei koko totuus. Kun huolellinen mittaus poikkeaa mallin ennusteesta, ratkaisee koe: mallia korjataan tai sen pätevyysalue rajataan, eikä mittausta hylätä pelkästään siksi, että se ei sovi malliin."
         }
       ]
     },
@@ -87,7 +87,7 @@
     {
       "id": "fy1-1-L1-08",
       "level": 1,
-      "text": "Hiekanjyvän halkaisijan suuruusluokka on $10^{-3}\\,\\text{m}$ ja viruksen halkaisijan suuruusluokka $10^{-7}\\,\\text{m}$. Kuinka monta kertaa suurempi hiekanjyvä on virusta suuruusluokkien perusteella?",
+      "text": "Hiekanjyvän halkaisijan suuruusluokka on $10^{-3}\\,\\text{m}$ ja viruksen halkaisijan suuruusluokka $10^{-7}\\,\\text{m}$. Kuinka moninkertainen hiekanjyvän halkaisija on viruksen halkaisijaan verrattuna suuruusluokkien perusteella?",
       "kind": [
         "model"
       ],
@@ -98,7 +98,7 @@
     {
       "id": "fy1-1-L1-09",
       "level": 1,
-      "text": "Oletetaan pimennystilanne, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Aurinko ja Kuu näyttävät silloin taivaalla likimain yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$, Kuun halkaisija $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
+      "text": "Oletetaan pimennystilanne, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Aurinko ja Kuu näyttävät silloin taivaalla likimain yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$, Kuun halkaisija $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
       "figure": "fy1-1/eclipse",
       "kind": [
         "concept",
@@ -111,11 +111,11 @@
         {
           "text": "Noin $1{,}5\\cdot10^{11}\\,\\text{m}$",
           "correct": true,
-          "feedback": "Oikein: Auringon halkaisija on $$\\begin{aligned} &1{,}39\\cdot10^{9}\\,\\text{m} : 3{,}47\\cdot10^{6}\\,\\text{m} \\\\ &\\approx400 \\end{aligned}$$ kertaa Kuun halkaisija, joten Aurinko on noin $400$ kertaa Kuuta kauempana: $$\\begin{aligned} &3{,}84\\cdot10^{8}\\,\\text{m}\\cdot400 \\\\ &\\approx1{,}5\\cdot10^{11}\\,\\text{m} \\end{aligned}$$."
+          "feedback": "Oikein: Auringon halkaisija on $$\\begin{aligned} &1{,}39\\cdot10^{9}\\,\\text{m} : 3{,}47\\cdot10^{6}\\,\\text{m} \\\\ &\\approx400 \\end{aligned}$$ kertaa Kuun halkaisija, joten Aurinko on noin $400$ kertaa niin kaukana kuin Kuu: $$\\begin{aligned} &3{,}84\\cdot10^{8}\\,\\text{m}\\cdot400 \\\\ &\\approx1{,}5\\cdot10^{11}\\,\\text{m} \\end{aligned}$$."
         },
         {
           "text": "Noin $1{,}5\\cdot10^{9}\\,\\text{m}$",
-          "feedback": "Tämä on vain noin $4$ kertaa Kuun etäisyys, vaikka Aurinko on noin $400$ kertaa Kuuta suurempi. Niin lähellä Aurinko näyttäisi noin sata kertaa Kuuta suuremmalta, eikä Kuu peittäisi sitä pimennyksessä."
+          "feedback": "Tämä on vain noin $4$ kertaa Kuun etäisyys, vaikka Auringon halkaisija on noin $400$ kertaa Kuun halkaisija. Niin lähellä Aurinko näyttäisi noin sata kertaa niin leveältä kuin Kuu, eikä Kuu peittäisi sitä pimennyksessä."
         },
         {
           "text": "Noin $1{,}5\\cdot10^{8}\\,\\text{m}$",
@@ -142,7 +142,7 @@
     {
       "id": "fy1-1-L1-11",
       "level": 1,
-      "text": "Vetyatomin halkaisija on noin $1\\cdot10^{-10}\\,\\text{m}$ ja hiuksen paksuus noin $7\\cdot10^{-5}\\,\\text{m}$. Vetyatomeja asetetaan vierekkäin jonoon, jonka pituus on hiuksen paksuus. Arvioi ensin päässä, minkä suuruusluokan lukumäärä atomeja jonoon mahtuu.",
+      "text": "Vetyatomin halkaisija on noin $1\\cdot10^{-10}\\,\\text{m}$ ja hiuksen paksuus noin $7\\cdot10^{-5}\\,\\text{m}$. Vetyatomeja asetetaan vierekkäin jonoon, jonka pituus on hiuksen paksuus. Arvioi ensin päässä, mitä suuruusluokkaa jonoon mahtuvien atomien lukumäärä on.",
       "kind": [
         "model",
         "reasoning"
@@ -153,7 +153,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{kpl}$",
-          "feedback": "Tämä vaatisi atomin halkaisijaksi noin $7\\cdot10^{-9}\\,\\text{m}$, eli noin $70$ kertaa vetyatomia suuremman. Virhe: kymmenpotenssien eroksi laskettiin neljä askelta, vaikka $10^{-4}$:stä $10^{-10}$:een on kuusi askelta ($10^{-4}:10^{-10}=10^{6}$)."
+          "feedback": "Tämä vaatisi atomin halkaisijaksi noin $7\\cdot10^{-9}\\,\\text{m}$, eli noin $70$ kertaa vetyatomin halkaisijan. Virhe: kymmenpotenssien eroksi laskettiin neljä askelta, vaikka $10^{-4}$:stä $10^{-10}$:een on kuusi askelta ($10^{-4}:10^{-10}=10^{6}$)."
         },
         {
           "text": "$10^{5}\\,\\text{kpl}$",
@@ -176,7 +176,7 @@
       "id": "fy1-1-L2-01",
       "level": 2,
       "core": true,
-      "text": "Linnunradan halkaisija on noin $1{,}0\\cdot10^{5}$ valovuotta, ja yksi valovuosi on $9{,}46\\cdot10^{15}\\,\\text{m}$. Havaittavan maailmankaikkeuden halkaisija on noin $8{,}8\\cdot10^{26}\\,\\text{m}$. Kuinka monta Linnunradan halkaisijaa mahtuisi rivissä havaittavan maailmankaikkeuden halkaisijalle? Anna vastaus tuhansina.",
+      "text": "Linnunradan halkaisija on noin $1{,}0\\cdot10^{5}$ valovuotta, ja yksi valovuosi on $9{,}46\\cdot10^{15}\\,\\text{m}$. Havaittavan maailmankaikkeuden halkaisija on noin $8{,}8\\cdot10^{26}\\,\\text{m}$. Kuinka monta Linnunrataa mahtuisi peräkkäin havaittavan maailmankaikkeuden halkaisijan matkalle? Anna vastaus tuhansina.",
       "answer": 930.2,
       "unit": "tuhatta",
       "tolerance": 0.02
@@ -200,7 +200,7 @@
     {
       "id": "fy1-1-L2-04",
       "level": 2,
-      "text": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Pallon tilavuus on suoraan verrannollinen halkaisijan kolmanteen potenssiin. Kuinka monta kertaa suurempi Auringon tilavuus on kuin Maan tilavuus? Anna vastaus miljoonina.",
+      "text": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Pallon tilavuus on suoraan verrannollinen halkaisijan kolmanteen potenssiin. Kuinka moninkertainen Auringon tilavuus on Maan tilavuuteen verrattuna? Anna vastaus miljoonina.",
       "answer": 1.31,
       "unit": "miljoonaa kertaa",
       "tolerance": 0.02,
@@ -309,7 +309,7 @@
     {
       "id": "fy1-1-L2-07",
       "level": 2,
-      "text": "Yksi paperiarkki on paljon ohuempi kuin viivaimen asteikkoväli $1\\,\\text{mm}$, joten sen paksuutta ei voi mitata suoraan.\n\nOppilas pinosi samaa kopiopaperia, painoi pinon kevyesti kasaan ja mittasi korkeuden $h$ viivaimella, jolta hän luki tuloksen puolen millimetrin tarkkuudella. Pino, jossa on $N$ arkkia, on $h = dN$ korkea, missä $d$ on yhden arkin paksuus, joten pisteet asettuvat suoralle, joka kulkee origon kautta ja jonka kulmakerroin on $d$.\n\nPiirrä pisteistä kuvaaja ja sovita pisteisiin suora. Lue suoralta pinon korkeus, kun $N = 300$, ja laske yhden arkin paksuus $d$ millimetreinä jakamalla korkeus arkkien määrällä. Selitä, miksi pinon mittaaminen antaa tarkemman tuloksen kuin yhden arkin mittaaminen.",
+      "text": "Yksi paperiarkki on paljon ohuempi kuin viivaimen asteikkoväli $1\\,\\text{mm}$, joten sen paksuutta ei voi mitata suoraan.\n\nOppilas pinosi samaa kopiopaperia, painoi pinon kevyesti kasaan ja mittasi korkeuden $h$ viivaimella, jolta hän luki tuloksen puolen millimetrin tarkkuudella. Kun pinossa on $N$ arkkia, sen korkeus on $h = dN$, missä $d$ on yhden arkin paksuus, joten pisteet asettuvat suoralle, joka kulkee origon kautta ja jonka kulmakerroin on $d$.\n\nPiirrä pisteistä kuvaaja ja sovita pisteisiin suora. Lue suoralta pinon korkeus, kun $N = 300$, ja laske yhden arkin paksuus $d$ millimetreinä jakamalla korkeus arkkien määrällä. Selitä, miksi pinon mittaaminen antaa tarkemman tuloksen kuin yhden arkin mittaaminen.",
       "kind": [
         "experiment",
         "data",
@@ -357,7 +357,7 @@
     {
       "id": "fy1-1-L3-01",
       "level": 3,
-      "text": "Tehdään pienoismalli, jossa Maa on $1{,}0\\,\\text{cm}$ halkaisijaltaan oleva pallo ja kaikki muut etäisyydet piirretään samassa mittakaavassa. Maan etäisyys Auringosta on $1{,}50\\cdot10^{11}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Kuinka kauas pallosta Aurinko olisi pienoismallissa?",
+      "text": "Tehdään pienoismalli, jossa Maa on pallo, jonka halkaisija on $1{,}0\\,\\text{cm}$, ja kaikki etäisyydet piirretään samassa mittakaavassa. Maan etäisyys Auringosta on $1{,}50\\cdot10^{11}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Kuinka kauas pallosta Aurinko olisi pienoismallissa?",
       "answer": 118,
       "unit": "m",
       "tolerance": 0.02
@@ -385,7 +385,7 @@
     {
       "id": "fy1-1-L3-04",
       "level": 3,
-      "text": "Arvioi, kuinka monta sadepisaraa putoaa jalkapallokentälle yhden sadekuuron aikana.\n\nOletukset: kuuro kasvattaa kentälle kertyvän vesikerroksen paksuutta nopeudella $5{,}0\\,\\text{mm/h}$ ja kestää $10\\,\\text{min}$, kentän ala on $6{,}0\\cdot10^{3}\\,\\text{m}^2$ ja jokainen pisara on pallo, jonka halkaisija on $2{,}0\\,\\text{mm}$. Pallon tilavuus on $V = 4\\pi r^{3}/3$.\n\nKuinka monta pisaraa kentälle putoaa miljardeina? Mikä oletuksista vaikuttaa tulokseen eniten, jos sen arvo on $20\\,\\%$ liian suuri, ja miksi? Perustele laskemalla.",
+      "text": "Arvioi, kuinka monta sadepisaraa putoaa jalkapallokentälle yhden sadekuuron aikana.\n\nOletukset: kuuro kasvattaa kentälle kertyvän vesikerroksen paksuutta nopeudella $5{,}0\\,\\text{mm/h}$ ja kestää $10\\,\\text{min}$, kentän ala on $6{,}0\\cdot10^{3}\\,\\text{m}^2$ ja jokainen pisara on pallo, jonka halkaisija on $2{,}0\\,\\text{mm}$. Pallon tilavuus on $V = 4\\pi r^{3}/3$.\n\nKuinka monta miljardia pisaraa kentälle putoaa? Mikä oletuksista vaikuttaa tulokseen eniten, jos sen arvo on $20\\,\\%$ liian suuri, ja miksi? Perustele laskemalla.",
       "figure": "fy1-1/rain-field",
       "kind": [
         "reasoning",
@@ -398,7 +398,7 @@
     {
       "id": "fy1-1-L3-05",
       "level": 3,
-      "text": "Voyager 2 ylitti heliopaussin 5. marraskuuta 2018 etäisyydellä $d_0 = 119{,}0\\,\\text{AU}$ Auringosta (Burlaga ym. 2019, Nature Astronomy), ja sen nopeus Aurinkoon nähden oli silloin $v = 15{,}341\\,\\text{km/s}$. Tasaisen liikkeen mallissa tämä nopeus pysyy vakiona: $d = d_0 + vt$.\n\nOppilas laski mallin ennusteen helmikuulle 2026, jolloin heliopaussin ylityksestä on kulunut $t = 7{,}25\\,\\text{a}$. Oppilaan ratkaisu: ”Matka on $s = vt$ $= 15{,}341\\,\\text{km/s}\\cdot7{,}25$ $= 111{,}2\\,\\text{km}$. Etäisyys on $d = 119{,}0\\,\\text{AU} + 111{,}2\\,\\text{km}$ $\\approx 119{,}0\\,\\text{AU}$. Voyager olisi siis lähes samassa paikassa kuin 2018, joten malli on väärä.”\n\nKäytä arvoja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$ ja $1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$. NASA/JPL:n lennonseurannan mukaan Voyager 2 oli helmikuussa 2026 etäisyydellä $143{,}05\\,\\text{AU}$ Maasta. Koska Maa kiertää Aurinkoa, luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta enintään noin $1\\,\\text{AU}$.\n\nEtsi oppilaan virhe ja laske mallin oikea ennuste etäisyydelle $d$ astronomisina yksikköinä. Kuinka tarkasti ennustetta ja havaintoa voi tällä tiedolla verrata? Selitä, miksi havainto tukee mallia mutta ei todista, että Voyager liikkuu samalla nopeudella aina.",
+      "text": "Voyager 2 ylitti heliopaussin 5. marraskuuta 2018 etäisyydellä $d_0 = 119{,}0\\,\\text{AU}$ Auringosta (Burlaga ym. 2019, Nature Astronomy), ja sen nopeus Aurinkoon nähden oli silloin $v = 15{,}341\\,\\text{km/s}$. Tasaisen liikkeen mallissa tämä nopeus pysyy vakiona: $d = d_0 + vt$.\n\nOppilas laski mallin ennusteen helmikuulle 2026, jolloin heliopaussin ylityksestä on kulunut $t = 7{,}25\\,\\text{a}$. Oppilaan ratkaisu: ”Matka on $s = vt$ $= 15{,}341\\,\\text{km/s}\\cdot7{,}25$ $= 111{,}2\\,\\text{km}$. Etäisyys on $d = 119{,}0\\,\\text{AU} + 111{,}2\\,\\text{km}$ $\\approx 119{,}0\\,\\text{AU}$. Voyager olisi siis lähes samassa paikassa kuin 2018, joten malli on väärä.”\n\nKäytä arvoja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$ ja $1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$. NASA/JPL:n lennonseurannan mukaan Voyager 2 oli helmikuussa 2026 etäisyydellä $143{,}05\\,\\text{AU}$ Maasta. Koska Maa kiertää Aurinkoa, luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta enintään noin $1\\,\\text{AU}$.\n\nEtsi oppilaan virhe ja laske mallin oikea ennuste etäisyydelle $d$ astronomisina yksikköinä. Kuinka tarkasti ennustetta ja havaintoa voi tällä tiedolla verrata? Selitä, miksi havainto tukee mallia mutta ei todista, että Voyager liikkuu aina samalla nopeudella.",
       "kind": [
         "error",
         "model",

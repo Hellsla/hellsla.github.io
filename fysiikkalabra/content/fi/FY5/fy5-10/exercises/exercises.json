@@ -331,7 +331,7 @@
           "feedback": "Tulos syntyy, kun nopeus kerrotaan taajuudella: $\\lambda \\approx 6{,}9 \\cdot 10^{3}\\,\\text{m}$. Aallonpituus ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä: kerrotulla tulolla ei ole aallonpituuden yksikköä."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Aallonpituus on nopeus jaettuna taajuudella, joten pieni taajuus antaa pitkän aallonpituuden.",

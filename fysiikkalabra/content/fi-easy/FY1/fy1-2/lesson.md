@@ -159,7 +159,7 @@ Kun vaihdat yksikköä, suure ei muutu. Vain sen kirjoitustapa muuttuu. Muunnos 
 
 Toiseen suuntaan $1\,\text{m} = 0{,}001\,\text{km}$, joten $350\,\text{m} = 350\cdot0{,}001\,\text{km} = 0{,}35\,\text{km}$. Tarkista tulos aina päättelemällä. Pienemmässä yksikössä lukuarvo on suurempi, koska pieniä yksiköitä tarvitaan enemmän. Pinta-alan yksikkö on kahden pituuden tulo, joten $$\begin{aligned} 1\,\text{km}^2 &= 1000\,\text{m}\cdot1000\,\text{m} \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
 
-Kun sivu on $1000$ kertaa pidempi, pinta-ala on $1000 \cdot 1000$ kertaa suurempi.
+Kun sivu on $1000$ kertaa niin pitkä, pinta-ala on $1000 \cdot 1000$ kertaa niin suuri.
 
 <svg data-fig="km2" viewBox="0 0 600 600" role="img" aria-label="Kaavakuva: neliön sivu on 1 km eli 1000 m. Neliö on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000. Ruutuja on siis 1000 · 1000 = 1 000 000 = 10^6, eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama." style="max-width:100%;font-size:24px">
   <rect x="120" y="80" width="400" height="400" fill="#eef5f9"/>

@@ -376,7 +376,7 @@
           "feedback": "Tämä tulee, kun nopeudeksi otetaan luku $3{,}00\\cdot10^{5}$, mutta pituus on metreinä: $t = nL : (3{,}00\\cdot10^{5}) = 0{,}49\\,\\text{s}$. Luku $3{,}00\\cdot10^{5}$ kuuluu yksikölle $\\text{km/s}$, ei yksikölle $\\text{m/s}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Valo kulkee kuidussa nopeudella $v = c : n$. Siis $t = nL : c$, kun pituus on metreinä.",

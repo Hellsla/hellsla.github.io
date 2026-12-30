@@ -109,19 +109,19 @@ Kappaleen pituus on $4{,}2\cdot10^{5}\,\text{m}$. Mikä on sen suuruusluokka?
 Kerroin 4,2 on yli noin 3, joten suuruusluokka on seuraava kymmenpotenssi, $10^{6}\,\text{m}$.
 ```
 
-Kohteiden koot ovat pyöristettyjä arvoja: ihmiset, muurahaiset ja galaksit eivät ole kaikki samankokoisia. Siksi vertailuun riittää usein suuruusluokka, ja luvuista kannattaa kysyä, kuinka tarkkoja ne ovat.
+Kohteiden koot ovat pyöristettyjä arvoja: ihmiset ovat keskenään erikokoisia, samoin muurahaiset ja galaksit. Siksi vertailuun riittää usein suuruusluokka, ja luvuista kannattaa kysyä, kuinka tarkkoja ne ovat.
 
-## Kaava: Kuinka monta kertaa suurempi?
+## Kaava: Kuinka moninkertainen koko?
 
-Kun halutaan tietää, kuinka monta kertaa jokin on toista suurempi, suurempi koko jaetaan pienemmällä:
+Kun halutaan tietää, kuinka moninkertainen jokin koko on toiseen verrattuna, suurempi koko jaetaan pienemmällä:
 
 ```latex
 k = \frac{d_\text{suurempi}}{d_\text{pienempi}}
 ```
 
-Tässä $k$ on kokojen suhde eli se, kuinka monta kertaa suurempi kohde on. Kummankin koon on oltava samassa yksikössä. Silloin yksikkö supistuu pois, ja $k$ on pelkkä luku.
+Tässä $k$ on kokojen suhde eli se, kuinka moninkertainen suurempi koko on pienempään verrattuna. Kummankin koon on oltava samassa yksikössä. Silloin yksikkö supistuu pois, ja $k$ on pelkkä luku.
 
-Kymmenpotenssien avulla suhteen voi arvioida myös päässä. Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko. Vetyatomi on suuruusluokkaa $10^{-10}\,\text{m}$ ja protoni $10^{-15}\,\text{m}$. Niiden välissä on viisi askelta, joten atomi on noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa protonia suurempi. Askelten määrä on eksponenttien erotus: $-10-(-15) = 5$.
+Kymmenpotenssien avulla suhteen voi arvioida myös päässä. Jokainen askel kymmenpotenssista seuraavaan kymmenkertaistaa koon. Vetyatomi on suuruusluokkaa $10^{-10}\,\text{m}$ ja protoni $10^{-15}\,\text{m}$. Niiden välissä on viisi askelta, joten atomi on noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa niin suuri kuin protoni. Askelten määrä on eksponenttien erotus: $-10-(-15) = 5$.
 
 <svg data-fig="ladder" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Kaaviokuva, ei mittakaavassa: kuusi pylvästä, joissa koko kymmenkertaistuu jokaisella askeleella. Ensimmäinen on 10 potenssiin −15 metriä, protoni, ja viimeinen 10 potenssiin −10 metriä, vetyatomi. Askelia on viisi, joten vetyatomi on noin 10 potenssiin 5 eli satatuhatta kertaa protonia suurempi." style="max-width:100%;font-size:24px">
   <rect x="24" y="206" width="48" height="30" rx="3" fill="#d0e6fb" stroke="#1971c2" stroke-width="2.5"/>
@@ -189,9 +189,9 @@ Kaikki ympärillämme oleva aine koostuu **atomeista**. Atomit voivat liittyä t
   <foreignObject x="389" y="5.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{ei mittakaavassa}$</div></foreignObject>
 </svg>
 
-### Atomi on ydintään kymmeniätuhansia kertoja suurempi
+### Atomi on kymmeniätuhansia kertoja niin suuri kuin sen ydin
 
-Atomin halkaisija on noin $10^{-10}\,\text{m}$, mutta ytimen vain $10^{-15}$–$10^{-14}\,\text{m}$. Suuruusluokkia niiden välillä on neljä tai viisi, joten atomi on kymmeniätuhansia kertoja ydintään suurempi. Jos atomi suurennettaisiin jalkapallostadionin kokoiseksi, ydin olisi sen keskellä herneen kokoinen. Silti ytimessä on yli 99,9 prosenttia atomin massasta. Atomin koon määrää elektronien liikkumisalue, ja ydin on sen keskellä pieni ja hyvin tiheä. Vetyatomin ydin on yksi protoni.
+Atomin halkaisija on noin $10^{-10}\,\text{m}$, mutta ytimen vain $10^{-15}$–$10^{-14}\,\text{m}$. Suuruusluokkia niiden välillä on neljä tai viisi, joten atomi on kymmeniätuhansia kertoja niin suuri kuin sen ydin. Jos atomi suurennettaisiin jalkapallostadionin kokoiseksi, ydin olisi sen keskellä herneen kokoinen. Silti ytimessä on yli 99,9 prosenttia atomin massasta. Atomin koon määrää elektronien liikkumisalue, ja ydin on sen keskellä pieni ja hyvin tiheä. Vetyatomin ydin on yksi protoni.
 
 <svg data-fig="atom-stadium" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Vertauskuva atomista ja sen ytimestä: jos atomi olisi jalkapallostadionin kokoinen, noin 200 metriä, sen ydin olisi keskellä herneen kokoinen, noin 5 millimetriä. Herne on kuvassa piirretty aivan liian suureksi; oikeassa suhteessa se olisi alle pikselin kokoinen. Atomin halkaisija on noin 10 potenssiin −10 metriä ja ytimen noin 10 potenssiin −15 metriä." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-1-atom-stadium.webp" x="6.2" y="11.1" width="591.1" height="336.2" preserveAspectRatio="none"/>
@@ -241,7 +241,7 @@ Aurinkokunnalla ei ole yhtä tarkkaa reunaa. Auringosta virtaa hiukkasia, **auri
 
 ### Kohdetyyppejä, ei portaita
 
-Kaikki tähtitieteelliset kohteet eivät ole portaita samassa sisäkkäisyydessä. Sumut, neutronitähdet ja mustat aukot ovat kohteiden tyyppejä, joita on galaksien sisällä tähtien joukossa. **Sumu** on kaasu- ja pölypilvi; esimerkiksi Orionin sumussa syntyy uusia tähtiä. **Neutronitähti** on jäänne raskaan tähden räjähdyksestä. Sen massa on tavallisesti suurempi kuin Auringon, mutta halkaisija vain noin $20$–$25\,\text{km}$, koska aine on puristunut lähes pelkiksi neutroneiksi.
+Kaikki tähtitieteelliset kohteet eivät ole saman sisäkkäisen rakenteen portaita. Sumut, neutronitähdet ja mustat aukot ovat kohteiden tyyppejä, joita on galaksien sisällä tähtien joukossa. **Sumu** on kaasu- ja pölypilvi; esimerkiksi Orionin sumussa syntyy uusia tähtiä. **Neutronitähti** on jäänne raskaan tähden räjähdyksestä. Sen massa on tavallisesti suurempi kuin Auringon, mutta halkaisija vain noin $20$–$25\,\text{km}$, koska aine on puristunut lähes pelkiksi neutroneiksi.
 
 **Musta aukko** on alue, josta painovoiman takia mikään, ei edes valo, pääse ulos. Sillä ei ole pintaa: sen kooksi ilmoitetaan rajan eli **tapahtumahorisontin** halkaisija, joka kasvaa massan mukana. Linnunradan keskustan mustan aukon massa on noin neljä miljoonaa Auringon massaa ja tapahtumahorisontin halkaisija noin $2{,}5\cdot10^{10}\,\text{m}$. Koko ei siis kerro kohteen tyyppiä: neutronitähti on Maata pienempi, ja tämä musta aukko on Aurinkoa suurempi.
 
@@ -350,7 +350,7 @@ Suuret kappaleet ovat lähes neutraaleja, joten niiden positiiviset ja negatiivi
 
 ## Esimerkki
 
-Vetyatomin halkaisija on noin $1{,}1\cdot10^{-10}\,\text{m}$ ja protonin halkaisija noin $1{,}7\cdot10^{-15}\,\text{m}$. Kuinka monta kertaa vetyatomi on protonia suurempi, ja kuinka monta kymmenpotenssia niiden suuruusluokkien välillä on?
+Vetyatomin halkaisija on noin $1{,}1\cdot10^{-10}\,\text{m}$ ja protonin halkaisija noin $1{,}7\cdot10^{-15}\,\text{m}$. Kuinka monta kertaa niin suuri vetyatomi on kuin protoni, ja kuinka monta kymmenpotenssia niiden suuruusluokkien välillä on?
 
 <!-- vaihe -->
 
@@ -363,7 +363,7 @@ Kysytään kokojen suhdetta $k$ ja kymmenpotenssien askelten määrää.
 
 <!-- vaihe -->
 
-**Periaate.** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä. Askelten määrä on suuruusluokkien eksponenttien erotus.
+**Periaate.** Kysymykseen ”kuinka moninkertainen” vastataan jakolaskulla: suurempi koko jaetaan pienemmällä. Askelten määrä on suuruusluokkien eksponenttien erotus.
 
 <!-- vaihe -->
 
@@ -394,25 +394,25 @@ Laskimella jakolasku $1{,}1\cdot10^{-10} : 1{,}7\cdot10^{-15}$ tehdään kirjoit
 
 <!-- vaihe -->
 
-**Tulos.** Vetyatomi on noin $6{,}5\cdot10^{4}$ eli noin 65 000 kertaa protonia suurempi. Tulos on annettu kahdella merkitsevällä numerolla kuten lähtötiedot. Suuruusluokat ovat $10^{-10}\,\text{m}$ ja $10^{-15}\,\text{m}$, joten askelia on $-10 - (-15) = 5$.
+**Tulos.** Vetyatomi on noin $6{,}5\cdot10^{4}$ eli noin 65 000 kertaa niin suuri kuin protoni. Tulos on annettu kahdella merkitsevällä numerolla kuten lähtötiedot. Suuruusluokat ovat $10^{-10}\,\text{m}$ ja $10^{-15}\,\text{m}$, joten askelia on $-10 - (-15) = 5$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Viisi askelta tarkoittaa noin $10^{5}$ eli satatuhatkertaista kokoa, ja $6{,}5\cdot10^{4}$ on lähellä sitä. Suuruusluokkatarkistus: jos protoni suurennettaisiin millimetrin kokoiseksi, atomi olisi $65\,000\,\text{mm} = 65\,\text{m}$ eli noin kymmenien metrien luokkaa.
+**Järkevyys.** Viisi askelta tarkoittaa noin $10^{5}$ eli satatuhatkertaista kokoa, ja $6{,}5\cdot10^{4}$ on lähellä sitä. Suuruusluokkatarkistus: jos protoni suurennettaisiin millimetrin kokoiseksi, atomi olisi $65\,000\,\text{mm} = 65\,\text{m}$ eli kymmenien metrien luokkaa.
 
 ## Yleinen virhekäsitys
 
-Kymmenpotenssien ero ei ole kokojen ero. Jos kahden kohteen suuruusluokat eroavat kuudella, kokojen suhde on suuruusluokkien perusteella noin $10^{6}$ eli miljoona, ei kuusi. Lisäksi hyvin erikokoiset kohteet eivät kaikki erotu tunnistettavina samassa mittakaavakuvassa, jos ne piirretään oikeassa kokosuhteessa.
+Kymmenpotenssien ero ei ole kokojen ero. Jos kahden kohteen suuruusluokat eroavat kuudella, kokojen suhde on suuruusluokkien perusteella noin $10^{6}$ eli miljoona, ei kuusi. Lisäksi hyvin erikokoisia kohteita ei voi kaikkia tunnistaa samasta kuvasta, jos ne piirretään oikeassa kokosuhteessa.
 
 Neutronitähti ja musta aukko eivät ole galaksia suurempia portaita, vaan kohteita galaksien sisällä. Musta aukko ei myöskään ime kaikkea ympäriltään: kaukana siitä sen painovoima on sama kuin minkä tahansa yhtä suuren massan, ja tähdet voivat kiertää sitä kuten planeetat Aurinkoa.
 
 ## Tiivistelmä
 
 - Fysiikka rakentaa malleja, joista johdetaan ennusteita, ja koe tai mittaus ratkaisee, kestääkö malli.
-- Kymmenpotenssimuoto $a\cdot10^{n}$ kirjoittaa hyvin pienet ja hyvin suuret luvut lyhyesti; yksi askel eksponentissa on kymmenkertainen koko.
-- Suuruusluokka on kymmenpotenssien akselilla lähin kymmenpotenssi. Kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel on kymmenkertainen koko.
+- Kymmenpotenssimuodossa $a\cdot10^{n}$ hyvin pienet ja hyvin suuret luvut voi kirjoittaa lyhyesti; kun eksponentti kasvaa yhdellä, koko kymmenkertaistuu.
+- Suuruusluokka on kymmenpotenssien akselilla lähin kymmenpotenssi. Kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel kymmenkertaistaa koon.
 - Valovuosi on matka, jonka valo kulkee vuodessa, noin $9{,}46\cdot10^{15}\,\text{m}$.
-- Molekyylit koostuvat atomeista, atomit ytimestä ja elektroneista, ydin protoneista ja yleensä myös neutroneista. Protonit ja neutronit koostuvat kvarkeista. Atomi on kymmeniätuhansia kertoja ydintään suurempi.
+- Molekyylit koostuvat atomeista, atomit ytimestä ja elektroneista, ydin protoneista ja yleensä myös neutroneista. Protonit ja neutronit koostuvat kvarkeista. Atomi on kymmeniätuhansia kertoja niin suuri kuin sen ydin.
 - Maa on planeetta, joka kiertää tähteä. Aurinkokunta on yksi planeettakunta Linnunradassa, ja Linnunrata on yksi havaittavan maailmankaikkeuden sadoista miljardeista galakseista.
 - Sumut, neutronitähdet ja mustat aukot ovat kohteiden tyyppejä galaksien sisällä, eivät rakenteiden portaita.
 - Neljä perusvuorovaikutusta ovat gravitaatio, sähkömagneettinen, vahva ja heikko vuorovaikutus. Pienissä mittakaavoissa hallitsevat ytimen ja atomin vuorovaikutukset, suurissa gravitaatio.

@@ -1,6 +1,6 @@
 # Tiheys: $m = \rho V$
 
-> **Miksi** kaksi samankokoista metallikuutiota voi tuntua kädessä aivan eripainoisilta, ja miten tuntemattoman kappaleen aineen voi päätellä pelkästä vaa'asta ja mittalasista?
+> **Miksi** kaksi samankokoista metallikuutiota voi tuntua kädessä aivan eripainoisilta, ja miten tuntemattoman kappaleen aineen voi päätellä pelkän vaa'an ja mittalasin avulla?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion pöydällä vaaka, jonka kupeissa on kaksi samankokoista metallikuutiota, vaalea ja tumma. Vaaka kallistuu tumman kuution puolelle. Vieressä mittalasi, jossa on vettä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-7-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 
-Kappaleen massa $m$ kertoo, kuinka paljon ainetta kappaleessa on, ja sen yksikkö on kilogramma. Tilavuus $V$ kertoo, kuinka suuren tilan kappale vie; sen SI-yksikkö on kuutiometri ($\text{m}^3$). Kaksi samankokoista kappaletta voivat olla massaltaan erisuuria, jos ne ovat eri ainetta: mäntykuutio, jonka tilavuus on $10\,\text{cm}^3$, on kevyt, alumiinikuutio selvästi raskaampi ja rautakuutio raskain.
+Kappaleen massa $m$ kertoo, kuinka paljon ainetta kappaleessa on, ja sen yksikkö on kilogramma. Tilavuus $V$ kertoo, kuinka suuren tilan kappale vie; sen SI-yksikkö on kuutiometri ($\text{m}^3$). Kahden samankokoisen kappaleen massat voivat olla erisuuret, jos kappaleet ovat eri ainetta: mäntykuutio, jonka tilavuus on $10\,\text{cm}^3$, on kevyt, alumiinikuutio selvästi raskaampi ja rautakuutio raskain.
 
 <svg data-fig="cubes" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva: kolme yhtä suurta kuutiota, joiden tilavuus on kullakin 10 cm³, ovat mäntyä, alumiinia ja rautaa. Kuutiot ovat samankokoiset, mutta niiden massat ovat 5,0 g, 27 g ja 79 g. Massaa kuvaavien vaakapylväiden pituudet ovat mittakaavassa: rautakuution pylväs on yli kymmenen kertaa mäntykuution pylvään pituinen." style="max-width:100%;font-size:24px">
   <defs><pattern id="fy17-grain" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#a97a35"/><circle cx="10" cy="8" r="1" fill="#a97a35"/></pattern><linearGradient id="fy17-pine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient></defs>
@@ -55,7 +55,7 @@ Ero syntyy siitä, kuinka tiiviisti ainetta on tilavuuden sisällä. Tätä kuva
 
 ### Massa on suoraan verrannollinen tilavuuteen
 
-Kun mitataan saman aineen erikokoisia paloja, havaitaan säännönmukaisuus: kaksinkertainen tilavuus antaa kaksinkertaisen massan, ja puolet tilavuudesta antaa puolet massasta. Massa on siis **suoraan verrannollinen** tilavuuteen, eli suhde $m : V$ pysyy samana. Tuo vakio suhde on aineen tiheys.
+Kun mitataan saman aineen erikokoisia paloja, havaitaan säännönmukaisuus: kun tilavuus kaksinkertaistuu, myös massa kaksinkertaistuu, ja kun tilavuus puolittuu, massakin puolittuu. Massa on siis **suoraan verrannollinen** tilavuuteen, eli suhde $m : V$ pysyy samana. Tuo vakio suhde on aineen tiheys.
 
 ```pysahdy
 Samasta aineesta tehdyn kappaleen tilavuus kolminkertaistuu. Mitä tapahtuu kappaleen massalle ja aineen tiheydelle?
@@ -268,9 +268,9 @@ m &= \rho a^2 L \\
 
 Moni ajattelee, että suurempi kappale on tiheämpi, koska se on raskaampi. Isompi rautapala on kyllä raskaampi kuin pieni, mutta niiden tiheys on sama: massa ja tilavuus kasvavat yhdessä niin, että suhde $m : V$ ei muutu. Tiheys on aineen ominaisuus, eikä se riipu kappaleen koosta.
 
-Toinen virhe on sekoittaa yksiköt. Jos massa on grammoina mutta tilavuus kuutiometreinä ja tulos luetaan yksikössä $\text{kg/m}^3$, lukuarvo on tuhat kertaa liian suuri. Muunna ensin kaikki yhteen yksikköjärjestelmään: joko $\text{kg}$ ja $\text{m}^3$ tai $\text{g}$ ja $\text{cm}^3$.
+Toinen virhe on sekoittaa yksiköt. Jos massa on grammoina mutta tilavuus kuutiometreinä ja tulos luetaan yksikössä $\text{kg/m}^3$, lukuarvo on tuhatkertainen oikeaan arvoon verrattuna. Muunna ensin kaikki yhteen yksikköjärjestelmään: joko $\text{kg}$ ja $\text{m}^3$ tai $\text{g}$ ja $\text{cm}^3$.
 
-Kolmas virhe on unohtaa tyhjän astian massa. Yksittäisestä punnituksesta se vähennetään ennen tiheyden laskemista; kuvaajasta tiheys luetaan kulmakertoimesta.
+Kolmas virhe on unohtaa tyhjän astian massa. Yksittäisen punnituksen tuloksesta se vähennetään ennen tiheyden laskemista; kuvaajasta tiheys luetaan kulmakertoimesta.
 
 ## Tiivistelmä
 

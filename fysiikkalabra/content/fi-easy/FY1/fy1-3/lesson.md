@@ -115,7 +115,7 @@ Toistetun mittauksen paras arvio on tulosten keskiarvo:
 ```kaavat
 keskiarvo :: \bar{x} = \frac{x_1 + x_2 + \dots + x_n}{n}
 ```
-missä $\bar{x}$ on keskiarvo, $x_1, x_2, \dots, x_n$ ovat yksittäiset mittaustulokset ja $n$ on mittausten lukumäärä. Keskiarvo summaa tulokset ja jakaa summan lukumäärällä. Siksi yhden tuloksen poikkeama vaikuttaa keskiarvoon sitä vähemmän, mitä enemmän mittauksia on.
+missä $\bar{x}$ on keskiarvo, $x_1, x_2, \dots, x_n$ ovat yksittäiset mittaustulokset ja $n$ on mittausten lukumäärä. Keskiarvo saadaan, kun tulosten summa jaetaan mittausten lukumäärällä. Siksi yhden tuloksen poikkeama vaikuttaa keskiarvoon sitä vähemmän, mitä enemmän mittauksia on.
 
 ### Virhearvio
 Tällä kurssilla toistettujen tulosten hajontaa arvioidaan yksinkertaisella likimääräisellä menetelmällä. Hajonta on sama asia kuin satunnaisvirheen suuruus. Arvio on vaihteluvälin puolikas:

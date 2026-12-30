@@ -6,7 +6,7 @@
 **Muunnokset:** Mikrometrin paikalle kirjoitetaan sen arvo millimetreinä, $10^{-3}\,\text{mm}$.
 **Sijoitus:** $l = 82\,\mu\text{m} = 82\cdot 10^{-3}\,\text{mm} = 0{,}082\,\text{mm}$
 **Vastaus:** $0{,}082\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtöarvossa $82\,\mu\text{m}$ (johtava nolla ei ole merkitsevä).
-**Järkevyys:** Millimetri on tuhat kertaa suurempi yksikkö kuin mikrometri, joten lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, mikä sopii kokemukseen.
+**Järkevyys:** Millimetri on tuhat mikrometriä, joten lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, mikä sopii kokemukseen.
 
 ## fy1-2-L1-02
 **Annettu:** Maan ja Kuun etäisyys $s = 3{,}844\cdot10^{5}\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
@@ -25,7 +25,7 @@
 **Kaava:** $$\begin{aligned} A &= l\,w \end{aligned}$$
 **Muunnokset:** Ei tarvita: kumpikin sivu on jo metreinä, joten ala tulee yksikössä $\text{m}\cdot\text{m} = \text{m}^2$.
 **Sijoitus:** $A = 2{,}35\,\text{m}\cdot 0{,}80\,\text{m} = 1{,}88\,\text{m}^2$
-**Vastaus:** $1{,}9\,\text{m}^2$, kaksi merkitsevää numeroa, koska leveys $0{,}80\,\text{m}$ on epätarkin tieto. Leveyden loppunolla on merkitsevä: se kertoo, että leveys on mitattu sadasosametrin tarkkuudella.
+**Vastaus:** $1{,}9\,\text{m}^2$, kaksi merkitsevää numeroa, koska leveys $0{,}80\,\text{m}$ on epätarkin tieto. Leveyden loppunolla on merkitsevä: se kertoo, että leveys on mitattu metrin sadasosan tarkkuudella.
 **Järkevyys:** Pyöristetyillä luvuilla $2\,\text{m}\cdot 0{,}8\,\text{m} = 1{,}6\,\text{m}^2$ ja $2{,}4\,\text{m}\cdot 0{,}8\,\text{m} = 1{,}92\,\text{m}^2$. Tulos $1{,}9\,\text{m}^2$ on näiden välissä, kuten pitää. Neliömetri on pinta-alan yksikkö.
 
 
@@ -53,7 +53,7 @@
 ## fy1-2-L1-06
 **Kysytty:** mikä annetuista yksiköistä on SI-järjestelmän perusyksikkö.
 **Periaate:** SI-järjestelmässä on seitsemän perusyksikköä: metri, kilogramma, sekunti, ampeeri, kelvin, mooli ja kandela. Perusyksiköt on sovittu SI-järjestelmässä, ja muut yksiköt johdetaan niistä tuloina ja osamäärinä, esimerkiksi $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$. Etuliite ei tee uutta yksikköä vaan muodostaa yksikön osan tai monikerran.
-**Mallivastaus:** Kilogramma on massan SI-perusyksikkö. Newton on voiman yksikkö, ja se johdetaan perusyksiköistä tulona ja osamääränä, $\text{kg}\cdot\text{m/s}^2$, joten se on johdannaisyksikkö. Gramma on tuhannesosa kilogrammasta, $1\,\text{g} = 10^{-3}\,\text{kg}$, eli kilogramman desimaalinen osa eikä perusyksikkö; etuliitteet liitetään grammaan, joten kilogramma on tuhat grammaa. Litra ei kuulu SI-yksiköihin, ja tilavuuden SI-yksikkö $\text{m}^3$ johdetaan metristä: $\text{m}\cdot\text{m}\cdot\text{m}$.
+**Mallivastaus:** Kilogramma on massan SI-perusyksikkö. Newton on voiman yksikkö, ja se johdetaan perusyksiköistä tulona ja osamääränä, $\text{kg}\cdot\text{m/s}^2$, joten se on johdannaisyksikkö. Gramma on tuhannesosa kilogrammasta, $1\,\text{g} = 10^{-3}\,\text{kg}$, eikä se ole perusyksikkö; etuliitteet liitetään grammaan, joten kilogramma on tuhat grammaa. Litra ei kuulu SI-yksiköihin, ja tilavuuden SI-yksikkö $\text{m}^3$ johdetaan metristä: $\text{m}\cdot\text{m}\cdot\text{m}$.
 
 ## fy1-2-L1-07
 **Annettu:** nopeus $v = 18\,\text{km/h}$
@@ -95,7 +95,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Muunnokset:** $L = 1{,}0\,\text{mm} = 1{,}0\cdot10^{-3}\,\text{m}$ ja $l = 2{,}0\,\mu\text{m} = 2{,}0\cdot10^{-6}\,\text{m}$.
 **Sijoitus:** $N = \dfrac{1{,}0\cdot10^{-3}\,\text{m}}{2{,}0\cdot10^{-6}\,\text{m}} = 0{,}50\cdot10^{3} = 5{,}0\cdot10^{2} = 500$
 **Vastaus:** $500$ bakteeria, kaksi merkitsevää numeroa kuten lähtöarvoissa $1{,}0\,\text{mm}$ ja $2{,}0\,\mu\text{m}$.
-**Järkevyys:** Millimetri on tuhat mikrometriä, joten $1\,\text{mm}$:iin mahtuisi 1000 mikrometrin mittaista kappaletta. Bakteeri on kaksi mikrometriä pitkä, joten niitä mahtuu puolet siitä, 500.
+**Järkevyys:** Millimetri on tuhat mikrometriä, joten $1\,\text{mm}$:iin mahtuisi tuhat kappaletta, joiden pituus on yksi mikrometri. Bakteeri on kaksi mikrometriä pitkä, joten niitä mahtuu puolet siitä, 500.
 
 ## fy1-2-L2-03
 **Annettu:** pinta-ala $A = 2{,}4\,\text{km}^2$; $1\,\text{ha} = 10\,000\,\text{m}^2$
@@ -130,7 +130,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 ## fy1-2-L2-06
 **Annettu:** taulukosta viiden omenan massat $152{,}4$, $147{,}9$, $160{,}8$, $155{,}3$ ja $158{,}1$; sarakkeen otsikossa yksikkö $\text{kg}$
 **Kysytty:** virhe taulukossa ja omenan keskimassa $m_{\text{ka}}$ kilogrammoina
-**Periaate:** Mittaustulosta arvioidaan aina järkevyydellä. Omenan massa ei voi olla $150\,\text{kg}$, joten otsikon yksikkö on väärin: lukuarvot on mitattu grammoina. Keskiarvo on massojen summa jaettuna lukumäärällä, ja yksikkö korjataan sijoittamalla.
+**Periaate:** Mittaustuloksen järkevyys arvioidaan aina. Omenan massa ei voi olla $150\,\text{kg}$, joten otsikon yksikkö on väärin: lukuarvot on mitattu grammoina. Keskiarvo on massojen summa jaettuna lukumäärällä, ja yksikkö korjataan sijoittamalla.
 **Kaava:** $$\begin{aligned} m_{\text{ka}} &= \dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5} \end{aligned}$$
 **Muunnokset:** Oikea otsikko on $m\,(\text{g})$. Gramman paikalle kirjoitetaan sen arvo kilogrammoina, $1\,\text{g} = 10^{-3}\,\text{kg}$.
 **Sijoitus:** Massojen summa on $$\begin{aligned} &152{,}4\,\text{g} + 147{,}9\,\text{g} + 160{,}8\,\text{g} + 155{,}3\,\text{g} \\ &+ 158{,}1\,\text{g} \\ &= 774{,}5\,\text{g} \end{aligned}$$, joten $m_{\text{ka}} = \dfrac{774{,}5\,\text{g}}{5} = 154{,}9\,\text{g} = 154{,}9\cdot10^{-3}\,\text{kg} = 0{,}1549\,\text{kg}$
@@ -145,7 +145,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Muunnokset:** Yksikkö tarkistetaan sijoittamalla: oppilaan kaavassa $\textsf{l}/\text{s}\cdot\textsf{l} = \textsf{l}^2/\text{s}$, mikä ei ole aikayksikkö, joten kaava on väärä. Sekunnit muunnetaan lopuksi minuuteiksi: $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $t = \dfrac{12\,\textsf{l}}{0{,}20\,\textsf{l}/\text{s}} = 60\,\text{s} = \dfrac{60}{60}\,\text{min} = 1{,}0\,\text{min}$
 **Vastaus:** $1{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten virtaamassa $0{,}20\,\textsf{l}/\text{s}$ ja tilavuudessa $12\,\textsf{l}$. Oppilaan $2{,}4$ ei ole sekunteja vaan yksikössä $\textsf{l}^2/\text{s}$.
-**Järkevyys:** Joka sekunti tulee viidesosa litraa, joten litra täyttyy viidessä sekunnissa ja $12\,\textsf{l}$ kahtatoista kertaa pidemmässä ajassa, $60\,\text{s}$. Täyttöaika on siis minuutin luokkaa, kuten ämpärin täyttämisestä tietää.
+**Järkevyys:** Joka sekunti tulee viidesosa litraa, joten litra täyttyy viidessä sekunnissa ja $12\,\textsf{l}$ kaksitoistakertaisessa ajassa eli $60\,\text{s}$:ssa. Täyttöaika on siis minuutin luokkaa, kuten ämpärin täyttämisestä tietää.
 
 ## fy1-2-L3-01
 **Annettu:** $c = 2{,}998\cdot10^{5}\,\text{km/s}$, $1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$, $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$
@@ -157,7 +157,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Vastaus:** $63\,250\,\text{AU}$, kirjoitettuna $6{,}325\cdot10^{4}\,\text{AU}$, neljä merkitsevää numeroa kuten lähtöarvoissa.
 **Järkevyys:** Valo kulkee yhden AU:n 8,3 minuutissa, ja vuodessa on noin $525\,600$ minuuttia. Suhde $525\,600 : 8{,}3 \approx 63\,000$ vahvistaa tuloksen.
 
-**Mallivastaus b):** Valovuoden pituus on $63\,250\,\text{AU}$, joten $142\,\text{AU}$ on $\dfrac{142}{63\,250} = 0{,}00225$, eli $0{,}225\,\%$ valovuodesta, eli noin yksi $445$:stä osasta. Väite ei pidä paikkaansa. Luku $142$ tuntuu suurelta, koska AU on pieni yksikkö valovuoteen verrattuna: vertailu on tehtävä samassa yksikössä, ei pelkkiä lukuarvoja vertaamalla.
+**Mallivastaus b):** Valovuoden pituus on $63\,250\,\text{AU}$, joten $142\,\text{AU}$ on $\dfrac{142}{63\,250} = 0{,}00225$, eli $0{,}225\,\%$ valovuodesta. Valovuosi on siis noin $445$ kertaa niin pitkä kuin tämä matka. Väite ei pidä paikkaansa. Luku $142$ tuntuu suurelta, koska AU on pieni yksikkö valovuoteen verrattuna: vertailu on tehtävä samassa yksikössä, ei pelkkiä lukuarvoja vertaamalla.
 
 **Itsearviointi b):** Vastauksessani
 
@@ -176,7 +176,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Vastaus:** noin $674{,}4$-kertainen eli $674{,}4$ näytön leveyttä, neljä merkitsevää numeroa kuten tiedoissa $30{,}07\,\text{AU}$, $1{,}496\cdot10^{8}\,\text{km}$ ja $3474\,\text{km}$; näytön leveys $1920\,\text{px}$ on tarkka luku eikä rajoita.
 **Järkevyys:** Neptunus on noin 1,3 miljoonan kuvapisteen päässä, ja 1,3 miljoonaa jaettuna kahdella tuhannella on noin 650. Tulos on samaa suuruusluokkaa. Matkaa ei siis näe kuvassa yhdellä vilkaisulla, vaan sitä on vieritettävä satojen näytönleveyksien verran.
 
-**Mallivastaus b):** Jos näyttöä vieritetään yksi näytön leveys sekunnissa, $674{,}4$ näytön leveyttä vie $674{,}4\,\text{s} = 11{,}2\,\text{min}$. Väite "alle minuutti" on väärä: aikaa kuluu yli kymmenkertaisesti. Mittakaavakuva ei siis sovi etäisyyksien näkemiseen yhdellä silmäyksellä: kun Kuu on yksi kuvapiste, Aurinkokunnan koko ylittää näytön satoja kertoja, ja etäisyydet pitää käydä läpi osissa tai esittää pienemmässä mittakaavassa.
+**Mallivastaus b):** Jos näyttöä vieritetään yksi näytön leveys sekunnissa, $674{,}4$ näytön leveyttä vie $674{,}4\,\text{s} = 11{,}2\,\text{min}$. Väite "alle minuutti" on väärä: aikaa kuluu yli kymmenen minuuttia. Mittakaavakuva ei siis sovi etäisyyksien näkemiseen yhdellä silmäyksellä: kun Kuu on yksi kuvapiste, Aurinkokunta on satojen näytönleveyksien kokoinen, ja etäisyydet pitää käydä läpi osissa tai esittää pienemmässä mittakaavassa.
 
 **Itsearviointi b):** Vastauksessani
 
@@ -234,7 +234,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 
 **Mallivastaus a):** Vanha kilogramma oli yhden esineen massa: Pariisin lähellä BIPM:ssä säilytettävän platina-iridiumkappaleen. Sitä varten valmistettiin myös kansallisia kopioita.
 
-Uudessa määritelmässä Planckin vakiolle on päätetty tarkka lukuarvo $h = 6{,}626\,070\,15\cdot10^{-34}\,\text{J}\,\text{s}$, ja kilogramma seuraa siitä yhdessä metrin ja sekunnin määritelmien kanssa.
+Uudessa määritelmässä Planckin vakiolle on päätetty tarkka lukuarvo $h = 6{,}626\,070\,15\cdot10^{-34}\,\text{J}\,\text{s}$, ja kilogramman suuruus määräytyy siitä yhdessä metrin ja sekunnin määritelmien kanssa.
 
 Kappaleeseen perustuvasta määritelmästä luovuttiin, koska vertailuissa kansallisten kopioiden massat erkanivat kansainvälisen kappaleen massasta. Kukaan ei voinut tietää, mikä kappaleista muuttui, sillä määritelmän mukaan kansainvälisen kappaleen massa oli aina tasan $1\,\text{kg}$.
 
@@ -265,7 +265,7 @@ $$\begin{aligned}
 &= 2{,}5\cdot10^{-6}\,\%
 \end{aligned}$$
 
-**Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$ kertaa suurempi kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
+**Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$-kertainen verrattuna vertailukappaleiden havaittuun eroon $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
 
 **Vastaus:** Yhden milligramman muutos on $0{,}0001\,\%$ eli $10^{-4}\,\%$ massasta. Tulos on yhden merkitsevän numeron tarkkuudella, koska muutos $1\,\text{mg}$ on annettu yhdellä numerolla.
 

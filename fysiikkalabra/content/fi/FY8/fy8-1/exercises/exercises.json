@@ -405,7 +405,7 @@
           "feedback": "Tämä syntyy, kun $550\\,\\text{nm}$ kirjoitetaan väärin metreiksi, $550\\cdot10^{-6}\\,\\text{m}$ ($550\\,\\mu\\text{m}$) luvun $550\\cdot10^{-9}\\,\\text{m}$ sijaan. Silloin fotonin energia olisi tuhannesosa oikeasta ja virraksi tulisi $1{,}9\\cdot10^{24}\\,\\text{s}^{-1}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Fotonin energia on $E = hc/\\lambda$. Fotonivirta saadaan jakamalla teho yhden fotonin energialla, $N = P/E$.",

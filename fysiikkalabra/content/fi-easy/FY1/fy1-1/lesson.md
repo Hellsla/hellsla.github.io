@@ -111,7 +111,7 @@ Kerroin 4,2 on yli 3. Siksi suuruusluokka on seuraava kymmenpotenssi, $10^{6}\,\
 
 Kohteiden koot ovat pyöristettyjä arvoja. Ihmiset, muurahaiset ja galaksit eivät ole kaikki samankokoisia. Siksi vertailuun riittää usein suuruusluokka. Luvuista kannattaa myös kysyä, kuinka tarkkoja ne ovat.
 
-## Kaava: Kuinka monta kertaa suurempi?
+## Kaava: Kuinka monta kertaa niin suuri?
 
 Joskus halutaan tietää, kuinka monta kertaa jokin on toista suurempi. Silloin suurempi koko jaetaan pienemmällä:
 
@@ -119,9 +119,9 @@ Joskus halutaan tietää, kuinka monta kertaa jokin on toista suurempi. Silloin 
 k = \frac{d_\text{suurempi}}{d_\text{pienempi}}
 ```
 
-Tässä $k$ on kokojen suhde. Se kertoo, kuinka monta kertaa suurempi kohde on. Kummankin koon on oltava samassa yksikössä. Silloin yksikkö supistuu pois eli häviää jakolaskussa, ja $k$ on pelkkä luku.
+Tässä $k$ on kokojen suhde. Se kertoo, kuinka monta kertaa niin suuri suurempi kohde on kuin pienempi. Kummankin koon on oltava samassa yksikössä. Silloin yksikkö supistuu pois eli häviää jakolaskussa, ja $k$ on pelkkä luku.
 
-Kymmenpotenssien avulla suhteen voi arvioida myös päässä. Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko. Vetyatomi on suuruusluokkaa $10^{-10}\,\text{m}$ ja protoni $10^{-15}\,\text{m}$. Niiden välissä on viisi askelta. Atomi on siis noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa protonia suurempi. Askelten määrä on eksponenttien erotus: $-10-(-15) = 5$.
+Kymmenpotenssien avulla suhteen voi arvioida myös päässä. Jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko. Vetyatomi on suuruusluokkaa $10^{-10}\,\text{m}$ ja protoni $10^{-15}\,\text{m}$. Niiden välissä on viisi askelta. Atomi on siis noin $10\cdot10\cdot10\cdot10\cdot10 = 10^{5}$ eli satatuhatta kertaa niin suuri kuin protoni. Askelten määrä on eksponenttien erotus: $-10-(-15) = 5$.
 
 <svg data-fig="ladder" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Kaaviokuva, ei mittakaavassa: kuusi pylvästä. Koko kymmenkertaistuu jokaisella askeleella. Ensimmäinen pylväs on 10 potenssiin −15 metriä, protoni. Viimeinen pylväs on 10 potenssiin −10 metriä, vetyatomi. Askelia on viisi. Vetyatomi on siis noin 10 potenssiin 5 eli satatuhatta kertaa protonia suurempi." style="max-width:100%;font-size:24px">
   <rect x="24" y="206" width="48" height="30" rx="3" fill="#d0e6fb" stroke="#1971c2" stroke-width="2.5"/>
@@ -363,7 +363,7 @@ Kysytään kokojen suhdetta $k$ ja kymmenpotenssien askelten määrää.
 
 <!-- vaihe -->
 
-**Periaate.** Kysymys ”kuinka monta kertaa suurempi” on jakolasku. Suurempi koko jaetaan pienemmällä. Askelten määrä on suuruusluokkien eksponenttien erotus.
+**Periaate.** Kysymys ”kuinka monta kertaa niin suuri” on jakolasku. Suurempi koko jaetaan pienemmällä. Askelten määrä on suuruusluokkien eksponenttien erotus.
 
 <!-- vaihe -->
 
@@ -394,7 +394,7 @@ Laskimella jakolasku $1{,}1\cdot10^{-10} : 1{,}7\cdot10^{-15}$ tehdään kirjoit
 
 <!-- vaihe -->
 
-**Tulos.** Vetyatomi on noin $6{,}5\cdot10^{4}$ eli noin 65 000 kertaa protonia suurempi. Tulos on annettu kahdella merkitsevällä numerolla, kuten lähtötiedot. Suuruusluokat ovat $10^{-10}\,\text{m}$ ja $10^{-15}\,\text{m}$. Askelia on siis $-10 - (-15) = 5$.
+**Tulos.** Vetyatomi on noin $6{,}5\cdot10^{4}$ eli noin 65 000 kertaa niin suuri kuin protoni. Tulos on annettu kahdella merkitsevällä numerolla, kuten lähtötiedot. Suuruusluokat ovat $10^{-10}\,\text{m}$ ja $10^{-15}\,\text{m}$. Askelia on siis $-10 - (-15) = 5$.
 
 <!-- vaihe -->
 

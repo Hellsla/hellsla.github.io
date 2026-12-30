@@ -93,7 +93,7 @@
     {
       "id": "fy1-3-L1-08",
       "level": 1,
-      "text": "Levyn paksuus mitataan kahdella välineellä. Toinen on viivain, jonka pienin asteikkoväli on $1{,}0\\,\\text{mm}$. Toinen on digitaalinen työntömitta, jonka näyttö muuttuu $0{,}01\\,\\text{mm}$:n portain. Lukeman epävarmuudeksi arvioidaan kummallakin puoli pienintä lukemaväliä. Kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus kuin viivaimen?",
+      "text": "Levyn paksuus mitataan kahdella välineellä. Toinen on viivain, jonka pienin asteikkoväli on $1{,}0\\,\\text{mm}$. Toinen on digitaalinen työntömitta, jonka näyttö muuttuu $0{,}01\\,\\text{mm}$:n portain. Lukeman epävarmuudeksi arvioidaan kummallakin puoli pienintä lukemaväliä. Kuinka monta kertaa niin suuri on viivaimen lukeman epävarmuus kuin työntömitan?",
       "kind": [
         "model"
       ],
@@ -366,7 +366,7 @@
         },
         {
           "text": "Kevyen kuulan kymmenen heilahduksen aika on $14{,}300\\,\\text{s}$, koska keskiarvo lasketaan viidestä tuloksesta.",
-          "feedback": "Tämä väite on liian tarkka. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamat keskiarvot $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä. Tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä, mutta ne eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
+          "feedback": "Tämä väite on liian tarkka. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamia keskiarvoja $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ ei pyöristetä ennen vertailua, mutta tulos ilmoitetaan pyöristettynä. Tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä, mutta ne eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
         }
       ]
     }
@@ -406,7 +406,7 @@
     {
       "id": "fy1-3-L3-04",
       "level": 3,
-      "text": "Kärryn kulkuaika radan päästä päähän mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Laboratoriopäiväkirjassa on kuudennen mittauksen kohdalla merkintä: ”Katsoin hetkeksi muualle ja pysäytin kellon myöhään.”\n\nSaako tuloksen $2{,}97\\,\\text{s}$ jättää pois? Perustele päiväkirjan merkinnällä ja laske keskiarvo $\\bar{t}$, jota perustellusti käytät.\n\nEntä jos merkintää ei olisi eikä poikkeamalle löytyisi syytä? Laske silloin keskiarvo kaikista kahdeksasta tuloksesta. Vertaa vaihteluvälin puolikasta tuloksen kanssa ja ilman sitä.",
+      "text": "Kärryn kulkuaika radan päästä päähän mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Laboratoriopäiväkirjassa on kuudennen mittauksen kohdalla merkintä: ”Katsoin hetkeksi muualle ja pysäytin kellon myöhään.”\n\nSaako tuloksen $2{,}97\\,\\text{s}$ jättää pois? Perustele päiväkirjan merkinnällä ja laske keskiarvo $\\bar{t}$, jota perustellusti käytät.\n\nEntä jos merkintää ei olisi eikä poikkeamalle löytyisi syytä? Laske silloin keskiarvo kaikista kahdeksasta tuloksesta. Laske vaihteluvälin puolikas kahdesti: kun poikkeava tulos on mukana ja kun se on jätetty pois. Vertaa puolikkaita.",
       "kind": [
         "data",
         "reasoning"

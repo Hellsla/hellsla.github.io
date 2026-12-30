@@ -457,7 +457,7 @@
           "feedback": "Tämä syntyy, kun puoliintumisaika $1{,}25\\cdot10^{9}\\,\\text{a}$ sijoitetaan vuosina: $A = 1{,}4\\cdot10^{11}$ hajoamista vuodessa luetaan becquereleiksi. Becquerel on hajoamista sekunnissa, ja yhdessä vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Ytimien määrä $N$ saadaan massasta ja moolimassasta. Aktiivisuus on $A = \\lambda N$ ja $\\lambda = \\ln 2/T_{1/2}$, kun puoliintumisaika on sekunteina.",

@@ -251,7 +251,7 @@ The cause of the difference is worth looking for, for example in a systematic er
 
 The correct conclusion is that the data do not show that the mass of the ball affects the swing time. The claim "the heavy ball swings more slowly" goes beyond the data, because it treats a difference within the uncertainty as real.
 
-The claim "mass has no effect" goes too far, because the measurement cannot tell apart even a small real difference.
+The claim "mass has no effect" goes too far, because the measurement cannot detect a small real difference.
 
 The time of ten swings $14.300\,\text{s}$ is over-precise, because the uncertainty $0.2\,\text{s}$ allows only a tenth of a second, for example a time of ten swings of $14.3\,\text{s} \pm 0.2\,\text{s}$ (the time of one swing is about $1.43\,\text{s} \pm 0.02\,\text{s}$).
 

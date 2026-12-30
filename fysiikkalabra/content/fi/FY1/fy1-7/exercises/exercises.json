@@ -72,7 +72,7 @@
         },
         {
           "text": "Tiheys puolittuu, koska kappale on nyt puolta pienempi.",
-          "feedback": "Puolittuu massa ja tilavuus, ei tiheys. Tiheys on massan ja tilavuuden suhde, ja kun molemmat pienenevät samassa suhteessa, suhde ei muutu."
+          "feedback": "Massa ja tilavuus puolittuvat, mutta tiheys ei. Tiheys on massan ja tilavuuden suhde, ja kun molemmat pienenevät samassa suhteessa, suhde ei muutu."
         },
         {
           "text": "Tiheys kaksinkertaistuu, koska pala on tiiviimpi.",
@@ -97,7 +97,7 @@
       "choices": [
         {
           "text": "Öljy jää veden päälle, koska öljyn tiheys on pienempi kuin veden.",
-          "feedback": "Oikein: saman tilavuuden öljyssä on vähemmän massaa kuin vedessä ($0{,}92$ kertaa), joten öljy nousee veden päälle. Aineiden tiheyksiä verrataan, ei kappaleiden kokoa.",
+          "feedback": "Oikein: öljyn massa on $0{,}92$ kertaa samantilavuisen vesimäärän massa, joten öljy nousee veden päälle. Aineiden tiheyksiä verrataan, ei kappaleiden kokoa.",
           "correct": true
         },
         {
@@ -144,7 +144,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on.",
+      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$. Arvioi päässä laskien, mikä on huoneen ilman massan suuruusluokka.",
       "kind": [
         "model",
         "reasoning"
@@ -155,7 +155,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Virhe: huoneen korkeudeksi on otettu $0{,}3\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenen kertaa liian pieni), jolloin $V = 18\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{1}\\,\\text{kg}$. Luokkahuone ei ole jalkalistan korkuinen."
+          "feedback": "Virhe: huoneen korkeudeksi on otettu $0{,}3\\,\\text{m}$ eikä $3\\,\\text{m}$ (vain kymmenesosa oikeasta), jolloin $V = 18\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{1}\\,\\text{kg}$. Luokkahuone ei ole jalkalistan korkuinen."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
@@ -164,7 +164,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "Virhe: huoneen korkeudeksi on otettu $30\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenen kertaa liian suuri), jolloin $V = 1800\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{3}\\,\\text{kg}$. Luokan kokoinen huone ei ole kymmenen kerrosta korkea."
+          "feedback": "Virhe: huoneen korkeudeksi on otettu $30\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenkertainen oikeaan verrattuna), jolloin $V = 1800\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{3}\\,\\text{kg}$. Luokan kokoinen huone ei ole kymmenen kerrosta korkea."
         },
         {
           "text": "$10^{5}\\,\\text{kg}$",
@@ -203,7 +203,7 @@
       "unit": "kg/m³",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 1780, "feedback": "Jaoit massan koko lukemalla upotuksen jälkeen. Siinä on mukana myös vesi."}
+        {"value": 1780, "feedback": "Jaoit massan upotuksen jälkeisellä lukemalla. Siinä on mukana myös vesi."}
       ]
     },
     {
@@ -262,7 +262,7 @@
     {
       "id": "fy1-7-L2-06",
       "level": 2,
-      "text": "Nestettä kaadettiin mittalasiin vaiheittain, ja vaaka näytti mittalasin ja nesteen yhteismassan $m_\\text{yht}$ nesteen tilavuuden $V$ funktiona. Piirrä mittauspisteistä kuvaaja ja sovita pisteisiin suora. Mikä on nesteen tiheys yksikössä $\\text{kg/m}^3$? Määritä lisäksi tyhjän mittalasin massa ja selitä, miksi suora ei kulje origon kautta.",
+      "text": "Nestettä kaadettiin mittalasiin vaiheittain. Taulukossa on vaa'an näyttämä mittalasin ja nesteen yhteismassa $m_\\text{yht}$ nesteen eri tilavuuksilla $V$. Piirrä mittauspisteistä kuvaaja ja sovita pisteisiin suora. Mikä on nesteen tiheys yksikössä $\\text{kg/m}^3$? Määritä lisäksi tyhjän mittalasin massa ja selitä, miksi suora ei kulje origon kautta.",
       "kind": [
         "data",
         "graph",
@@ -308,7 +308,7 @@
       "id": "fy1-7-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas määritti metallikappaleen tiheyden vedensiirtomenetelmällä. Kappaleen massa on $107\\,\\text{g}$. Mittalasin lukema oli ennen upotusta $60\\,\\text{ml}$ ja upotuksen jälkeen $72\\,\\text{ml}$.\n\nOppilas laski $\\rho = 107\\,\\text{g} : 72\\,\\text{cm}^3 = 1{,}5\\,\\text{g/cm}^3$ ja päätteli kappaleen olevan kevyttä muovia.\n\nEtsi oppilaan virhe ja laske oikea tiheys yksikössä $\\text{g/cm}^3$. Mikä aine kappale voi olla?",
+      "text": "Oppilas määritti metallikappaleen tiheyden vedensiirtymällä. Kappaleen massa on $107\\,\\text{g}$. Mittalasin lukema oli ennen upotusta $60\\,\\text{ml}$ ja upotuksen jälkeen $72\\,\\text{ml}$.\n\nOppilas laski $\\rho = 107\\,\\text{g} : 72\\,\\text{cm}^3 = 1{,}5\\,\\text{g/cm}^3$ ja päätteli kappaleen olevan kevyttä muovia.\n\nEtsi oppilaan virhe ja laske oikea tiheys yksikössä $\\text{g/cm}^3$. Mikä aine kappale voi olla?",
       "kind": [
         "error",
         "experiment"
@@ -351,7 +351,7 @@
     {
       "id": "fy1-7-L2-09",
       "level": 2,
-      "text": "Lähde: <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" target=\"_blank\" rel=\"noopener\">NASA – Planetary Fact Sheet</a> (luettu 16. marraskuuta 2026)\n\nVoiko planeetan koosta päätellä sen tiheyden? Taulukossa ovat NASAn Planetary Fact Sheet -taulukosta poimitut aurinkokunnan planeettojen massa (Mass), halkaisija (Diameter) ja keskitiheys (Density). Halkaisija on mitattu päiväntasaajalta (<a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html\" target=\"_blank\" rel=\"noopener\">taulukon selitykset</a>). Pallon tilavuus on $V = \\dfrac{\\pi d^3}{6}$, missä $d$ on pallon halkaisija.\n\na) Laske Maan ja Saturnuksen keskitiheys niiden massasta ja halkaisijasta. Vertaa tuloksia NASAn ilmoittamiin keskitiheyksiin. Miksi Saturnuksen ero on paljon suurempi kuin Maan?\n\nb) Eräs opiskelija väittää: ”Mitä suurempi planeetta on, sitä suurempi on sen tiheys.” Arvioi väitettä taulukon avulla.\n\nVastauskenttään tulee kohdan a) Maan keskitiheys yksikössä $\\text{kg/m}^3$.",
+      "text": "Lähde: <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" target=\"_blank\" rel=\"noopener\">NASA – Planetary Fact Sheet</a> (luettu 16. marraskuuta 2026)\n\nVoiko planeetan koosta päätellä sen tiheyden? Taulukossa ovat NASAn Planetary Fact Sheet -taulukosta poimitut aurinkokunnan planeettojen massa (Mass), halkaisija (Diameter) ja keskitiheys (Density). Halkaisija on mitattu päiväntasaajalta (<a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html\" target=\"_blank\" rel=\"noopener\">taulukon selitykset</a>). Pallon tilavuus on $V = \\dfrac{\\pi d^3}{6}$, missä $d$ on pallon halkaisija.\n\na) Laske Maan ja Saturnuksen keskitiheys niiden massasta ja halkaisijasta. Vertaa tuloksia NASAn ilmoittamiin keskitiheyksiin. Miksi ero on Saturnuksella paljon suurempi kuin Maalla?\n\nb) Eräs opiskelija väittää: ”Mitä suurempi planeetta on, sitä suurempi on sen tiheys.” Arvioi väitettä taulukon avulla.\n\nVastauskenttään tulee kohdan a) Maan keskitiheys yksikössä $\\text{kg/m}^3$.",
       "kind": [
         "data",
         "model",
@@ -470,7 +470,7 @@
     {
       "id": "fy1-7-L3-01",
       "level": 3,
-      "text": "Kuparikappaleella ja alumiinikappaleella on sama massa. Kuinka moninkertainen on alumiinikappaleen tilavuus kuparikappaleen tilavuuteen verrattuna? Käytä taulukon tiheyksiä.\n\na) Laske tilavuuksien suhde.\n\nb) Kuparikappale ja alumiinikappale ovat ulkoisilta mitoiltaan samankokoiset ja niillä on sama massa. Kummankin täytyy olla ontto vai vain toisen? Perustele päättelemällä tiheyksien avulla, laskematta uutta lukua.\n\nVastauskenttään tulee kohdan a) tilavuuksien suhde.",
+      "text": "Kuparikappaleella ja alumiinikappaleella on sama massa. Kuinka moninkertainen on alumiinikappaleen tilavuus kuparikappaleen tilavuuteen verrattuna? Käytä taulukon tiheyksiä.\n\na) Laske tilavuuksien suhde.\n\nb) Kuparikappale ja alumiinikappale ovat ulkoisilta mitoiltaan samankokoiset ja niillä on sama massa. Täytyykö kummankin olla ontto vai vain toisen? Perustele tiheyksien avulla ilman uutta laskua.\n\nVastauskenttään tulee kohdan a) tilavuuksien suhde.",
       "answer": 3.32,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -503,7 +503,7 @@
     {
       "id": "fy1-7-L3-04",
       "level": 3,
-      "text": "Oppilas määrittää metallikappaleen tiheyden vedensiirtomenetelmällä. Kappaleen massa on $113\\,\\text{g}$. Mittalasin lukema ennen upotusta on $50{,}0\\,\\text{ml}$ ja upotuksen jälkeen $62{,}0\\,\\text{ml}$.\n\nJälkeenpäin oppilas huomaa, että kappaleen pintaan oli jäänyt ilmakupla, jonka tilavuus on $2{,}0\\,\\text{ml}$.\n\nMikä on kappaleen todellinen tiheys yksikössä $\\text{g/cm}^3$? Laske myös oppilaan alun perin saama tiheys ja sen prosenttivirhe, päättele taulukon perusteella, mitä metallia kumpikin tiheys antaisi ymmärtää kappaleen olevan, ja kerro, miten kupla olisi voitu poistaa tai havaita.",
+      "text": "Oppilas määrittää metallikappaleen tiheyden vedensiirtymällä. Kappaleen massa on $113\\,\\text{g}$. Mittalasin lukema ennen upotusta on $50{,}0\\,\\text{ml}$ ja upotuksen jälkeen $62{,}0\\,\\text{ml}$.\n\nJälkeenpäin oppilas huomaa, että kappaleen pintaan oli jäänyt ilmakupla, jonka tilavuus on $2{,}0\\,\\text{ml}$.\n\nMikä on kappaleen todellinen tiheys yksikössä $\\text{g/cm}^3$? Laske myös oppilaan alun perin saama tiheys ja sen prosenttivirhe. Päättele taulukon perusteella, mihin metalliin kumpikin tiheys viittaa. Kerro lopuksi, miten kupla olisi voitu poistaa tai havaita.",
       "kind": [
         "data",
         "error",

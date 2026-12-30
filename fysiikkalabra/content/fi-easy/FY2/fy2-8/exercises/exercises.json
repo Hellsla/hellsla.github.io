@@ -537,7 +537,7 @@
           "feedback": "Näin käy, jos muunnat $1\\,\\text{kWh}$:n $3600\\,\\text{MJ}$:ksi. Luku $3600$ on sekuntien määrä tunnissa. Energia on $3{,}6\\cdot10^{6}\\,\\text{J} = 3{,}6\\,\\text{MJ}$. Silloin $m = 1{,}7\\cdot10^{6}\\,\\text{kg}$, tuhat tonnia yhdelle talolle vuodessa."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Massa saadaan kertomalla polttoaineen energia lämpöarvolla, $m = HE$.",

@@ -430,7 +430,7 @@
           "feedback": "Tämä syntyy, jos keskitehoksi otetaan $5\\,\\text{kW}$ eli kymmenkertainen teho. Silloin $E = 43\\,800\\,\\text{kWh}$, ja se on $1{,}6\\cdot10^{11}\\,\\text{J}$. Keskiteho on kuitenkin $0{,}5\\,\\text{kW}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Teho $0{,}5\\,\\text{kW}$ kerrotaan vuoden sekunneilla $3{,}2\\cdot10^{7}\\,\\text{s}$, ja tulo on suoraan jouleja.",

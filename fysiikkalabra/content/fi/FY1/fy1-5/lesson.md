@@ -73,7 +73,7 @@ $(t, s)$-kuvaaja on suora, ja suoran kulmakerroin on nopeus:
 ```kaavat
 keskivauhti :: v = \frac{\Delta s}{\Delta t}
 ```
-missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Kaavan nimi MAFY-taulukoissa on keskivauhti, koska siellä $s$ on kuljettu matka. Tässä luvussa $s$ on paikka, joten $\Delta s$ voi olla myös negatiivinen ja sama osamäärä antaa nopeuden etumerkkeineen. Vauhti on sen itseisarvo. Tasaisessa liikkeessä keskivauhti on $|\Delta s| : \Delta t$. Osamäärän $\Delta s : \Delta t$ etumerkki kertoo lisäksi suunnan. Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora, mutta siirtynyt ylös tai alas. Silloin vain matka $\Delta s$, ei paikka $s$, on suoraan verrannollinen aikaan.
+missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ siihen kulunut aika (s). Kaavan nimi MAFY-taulukoissa on keskivauhti, koska siellä $s$ on kuljettu matka. Tässä luvussa $s$ on paikka, joten $\Delta s$ voi olla myös negatiivinen ja sama osamäärä antaa nopeuden etumerkkeineen. Vauhti on sen itseisarvo. Tasaisessa liikkeessä keskivauhti on $|\Delta s| : \Delta t$. Osamäärän $\Delta s : \Delta t$ etumerkki kertoo lisäksi suunnan. Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora, mutta siirtynyt ylös tai alas. Silloin vain matka $\Delta s$, ei paikka $s$, on suoraan verrannollinen aikaan.
 
 <svg data-fig="graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: kaksi tasaista liikettä nopeudella 3 m/s esitetään (t, s)-koordinaatistossa suorina. Alempi suora kulkee origon kautta (alkupaikka 0), ylempi alkaa paikasta s₀ = 5 m ja on alemman suoran kanssa yhdensuuntainen. Alemmalle suoralle on piirretty kulmakolmio: 2 s:n aikana paikka kasvaa 6 m, joten kulmakerroin on 3 m/s eli nopeus." style="max-width:100%;font-size:24px">
   <line x1="165" y1="300" x2="165" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -145,7 +145,7 @@ Voyager 2 -luotain ylitti heliopaussin 5. marraskuuta 2018 etäisyydellä $s_0 =
 - $v = 15{,}341\,\text{km/s}$ ja
 - $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$.
 
-Aikaväli 5. marraskuuta 2018 – 5. marraskuuta 2026 on 8 vuotta, joissa on karkauspäivät 2020 ja 2024: $8 \cdot 365 + 2 = 2922$ vuorokautta.
+Aikaväli 5. marraskuuta 2018 – 5. marraskuuta 2026 on 8 vuotta, joihin sisältyvät vuosien 2020 ja 2024 karkauspäivät: $8 \cdot 365 + 2 = 2922$ vuorokautta.
 
 Kysytään etäisyyttä $s$ Auringosta.
 
@@ -183,14 +183,14 @@ s &= s_0 + v t \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Nopeus $15\,\text{km/s}$ vie vuodessa noin $15\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 4{,}7 \cdot 10^{8}\,\text{km} \approx 3{,}2\,\text{AU}$, joten 8 vuodessa luotain etenee noin $26\,\text{AU}$ ja $119{,}0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
+**Järkevyys.** Nopeudella $15\,\text{km/s}$ luotain etenee vuodessa noin $15\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 4{,}7 \cdot 10^{8}\,\text{km} \approx 3{,}2\,\text{AU}$, joten 8 vuodessa luotain etenee noin $26\,\text{AU}$ ja $119{,}0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
 
 ### Vertailu havaintoon
 Sama malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU}$. NASA/JPL:n Voyager-tilannesivu ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\,\text{AU}$.
 
 Maa kiertää Aurinkoa, joten luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\,\text{AU}$.
 
-Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$, mikä on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$): malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella, ja tarkemmin tämä vertailu ei mallia testaa. Se on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$, mikä on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$): malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella, eikä mallia voi testata tällä vertailulla tarkemmin. Yksi astronominen yksikkö on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika kaksinkertaistuu. Näin käy vain, jos liike alkaa nollakohdasta. Kun kärry on alussa kohdassa $s_0 = 6\,\text{m}$ ja etenee nopeudella $2{,}0\,\text{m/s}$, se on hetkellä $2{,}0\,\text{s}$ paikassa $10\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $14\,\text{m}$, ei $20\,\text{m}$:ssä. Matka sen sijaan kaksinkertaistuu: $4{,}0\,\text{m}$ muuttuu $8{,}0\,\text{m}$:ksi. Toinen virhe on laskea nopeus paikan ja ajan osamääränä $s : t$ eikä paikan muutoksen ja aikavälin osamääränä: nopeus on $\Delta s : \Delta t$, ei $s : t$, kun $s_0 \neq 0$.

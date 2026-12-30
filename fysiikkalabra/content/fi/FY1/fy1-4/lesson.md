@@ -218,7 +218,7 @@ Kuvaajaan kuuluvat akselit, joiden päähän on kirjoitettu suure ja sen yksikk�
 ### Suora sovitetaan, pisteitä ei yhdistetä
 Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden, erityisesti satunnaisvirheen, vuoksi (luku *Mittaaminen ja mittauksen luotettavuus*). Kun pisteisiin sovitetaan fysikaalista mallia, niitä ei siksi yhdistetä murtoviivaksi, sillä viiva seuraisi myös virheitä. Pisteisiin sovitetaan sen sijaan yksi suora, joka kulkee pisteiden joukon keskeltä.
 
-Pelkkien havaintojen näyttämisessä pisteet voidaan kuitenkin yhdistää, esimerkiksi lämpötilan muuttumisessa tunnista toiseen. Silloin väliltä voi arvioida arvon pala kerrallaan, mutta murtoviiva ei ole malli eikä kerro, miksi suure muuttuu.
+Pelkkien havaintojen näyttämisessä pisteet voidaan kuitenkin yhdistää, esimerkiksi lämpötilan muuttumisessa tunnista toiseen. Silloin kahden pisteen väliltä voi arvioida arvon, mutta murtoviiva ei ole malli eikä kerro, miksi suure muuttuu.
 
 Hyvä sovitus on lähellä kaikkia pisteitä, eikä se painotu yhden pisteen mukaan. Pelkkä pisteiden määrä suoran kummallakin puolella ei riitä: myös poikkeamien suuruudella on väliä. Ohjelma valitsee suoran niin, että pisteiden pystysuorien poikkeamien neliöiden summa on mahdollisimman pieni (pienimmän neliösumman menetelmä), joten suuri poikkeama painaa paljon enemmän kuin pieni. Suoran ei tarvitse kulkea yhdenkään pisteen kautta. Jos jokin piste on selvästi muita kauempana suorasta, sen syy kannattaa selvittää, eikä pistettä suljeta automaattisesti pois.
 
@@ -237,10 +237,10 @@ Kun vakiotermi on nolla, suora kulkee origon kautta ja suureet ovat suoraan verr
 
 Mittaukset tukevat mallia vain mitatulla alueella, joten arvon arvioiminen mitattujen pisteiden väliltä (interpolointi) on perusteltua. Jos suoraa jatketaan mitatun alueen ulkopuolelle (ekstrapolointi), oletetaan, että riippuvuus pysyy samanlaisena, ja tulos on vain arvio.
 
-Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
+Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi niin, että päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
 
 ```pysahdy
-Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$, ja pisteisiin sovitettiin suora. Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
+Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$, ja pisteisiin sovitettiin suora. Kumpi suoralta luettu jännitteen $U$ arvo on luotettavampi, arvo kohdassa $x = 6$ vai arvo kohdassa $x = 30$?
 ---
 Kun $x = 6$. Se on mitatulla alueella (interpolointi). Kohdassa $x = 30$ suoraa jatketaan alueen ulkopuolelle (ekstrapolointi), ja tulos on vain arvio.
 ```
@@ -478,7 +478,7 @@ t &= \frac{T - b}{k} \\
 ## Yleinen virhekäsitys
 Moni yhdistää mittauspisteet toisiinsa viivalla, kun pitäisi sovittaa malli, tai pakottaa suoran kulkemaan jonkin mittauspisteen kautta, vaikka siinäkin pisteessä on mittausepävarmuutta. Suora sovitetaan koko pistejoukkoon; se voi kulkea jonkin pisteen kautta, mutta sen ei tarvitse.
 
-Toinen virhe on laskea kulmakerroin kahdesta mittauspisteestä. Tällöin kummankin pisteen virhe vaikuttaa tulokseen, ja jos pisteet ovat vielä lähellä toisiaan, tulos on epävarma. Pisteet luetaan sovitetulta suoralta ja kauas toisistaan.
+Toinen virhe on laskea kulmakerroin kahdesta mittauspisteestä. Tällöin kummankin pisteen virhe vaikuttaa tulokseen, ja jos pisteet ovat vielä lähellä toisiaan, tulos on epävarma. Pisteet luetaan sovitetulta suoralta, ja niiden pitää olla kaukana toisistaan.
 
 Kolmas virhe on olettaa, että suora kulkee aina origon kautta. Jos vakiotermi ei ole nolla, suureet eivät ole suoraan verrannolliset, ja $b$ kertoo, mitä $y$ on silloin, kun $x$ on nolla.
 

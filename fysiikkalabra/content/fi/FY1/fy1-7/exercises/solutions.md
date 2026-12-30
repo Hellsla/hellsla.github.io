@@ -23,7 +23,7 @@
 **Kysytty:** nesteen tilavuus $V$ kuutiosenttimetreinä
 **Periaate:** Tiheys on massa tilavuutta kohti, joten kun massa ja tiheys tunnetaan, tilavuus saadaan jakamalla massa tiheydellä.
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho V &= m \\ V &= \dfrac{m}{\rho} \end{aligned}$$
-**Muunnokset:** Ei tarvita: massa on grammoina ja tiheys $\text{g/cm}^3$, joten gramma supistuu ja jäljelle jää $\text{cm}^3$.
+**Muunnokset:** Ei tarvita: massa on grammoina ja tiheys yksikössä $\text{g/cm}^3$, joten gramma supistuu ja jäljelle jää $\text{cm}^3$.
 **Sijoitus:** $V = \dfrac{316\,\text{g}}{0{,}79\,\tfrac{\text{g}}{\text{cm}^3}} = 400\,\text{cm}^3$
 **Vastaus:** $4{,}0 \cdot 10^2\,\text{cm}^3$, kaksi merkitsevää numeroa, koska tiheys $0{,}79\,\tfrac{\text{g}}{\text{cm}^3}$ tunnetaan kahden numeron tarkkuudella.
 **Järkevyys:** Etanolin tiheys on pienempi kuin veden, joten $316\,\text{g}$ vie enemmän tilaa kuin $316\,\text{g}$ vettä eli $316\,\text{cm}^3$. Tulos $400\,\text{cm}^3$ on suurempi, kuten pitääkin.
@@ -36,7 +36,7 @@
 **Muunnokset:** Ei tarvita: tiheys on yksikössä $\text{kg/m}^3$ ja tilavuus yksikössä $\text{m}^3$, joten massa tulee kilogrammoina.
 **Sijoitus:** $m = 2400\,\tfrac{\text{kg}}{\text{m}^3} \cdot 0{,}75\,\text{m}^3 = 1800\,\text{kg}$
 **Vastaus:** $1{,}8 \cdot 10^3\,\text{kg}$, kaksi merkitsevää numeroa kuten tilavuudessa $0{,}75\,\text{m}^3$.
-**Järkevyys:** Kuutiometrin vesimäärän massa on $1000\,\text{kg}$ ja betoni on noin $2{,}4$ kertaa niin tiheää kuin vesi, joten $1\,\text{m}^3$ betonia on noin $2{,}4\,\text{t}$. Laatta on kolme neljäsosaa kuutiometristä, joten sen massa on noin $1{,}8\,\text{t}$: yli tonnin, kuten betonilaatta.
+**Järkevyys:** Kuutiometrin vesimäärän massa on $1000\,\text{kg}$ ja betoni on noin $2{,}4$ kertaa niin tiheää kuin vesi, joten $1\,\text{m}^3$ betonia on noin $2{,}4\,\text{t}$. Laatta on kolme neljäsosaa kuutiometristä, joten sen massa on noin $1{,}8\,\text{t}$, mikä on suurelle betonilaatalle uskottavaa.
 
 ## fy1-7-L1-05
 **Annettu:** jäälohkon massa $m = 36{,}8\,\text{kg}$ ja tilavuus $V = 0{,}0400\,\text{m}^3$
@@ -69,7 +69,7 @@
 **Järkevyys:** Kahden ja puolen litran vesimäärän massa on $2{,}5\,\text{kg}$. Etanolin tiheys on pienempi kuin veden, joten sen massa on hieman pienempi, noin $0{,}79 \cdot 2{,}5\,\text{kg} \approx 2{,}0\,\text{kg}$.
 
 ## fy1-7-L2-03
-**Annettu:** metallikappaleen massa $m = 89{,}0\,\text{g}$; kuva mittalasista ennen ja jälkeen kappaleen upottamisen
+**Annettu:** metallikappaleen massa $m = 89{,}0\,\text{g}$; kuva mittalasista ennen kappaleen upottamista ja sen jälkeen
 **Kysytty:** kappaleen aineen tiheys $\rho$ yksikössä $\text{kg/m}^3$
 **Periaate:** Upotettu kappale syrjäyttää oman tilavuutensa verran vettä, joten kappaleen tilavuus on veden lukemien erotus. Tiheys on massa tilavuutta kohti.
 **Kuvan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein, pitkät viivat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$.
@@ -110,19 +110,19 @@
 ## fy1-7-L3-02
 **Annettu:** alumiinia $V_1 = 100\,\text{cm}^3$, $\rho_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ ja rautaa $V_2 = 50\,\text{cm}^3$, $\rho_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$; tilavuudet lasketaan yhteen
 **Kysytty:** kappaleen keskimääräinen tiheys $\bar{\rho}$ yksikössä $\text{g/cm}^3$
-**Periaate:** Tiheyksiä ei lasketa yhteen eikä keskiarvoisteta suoraan. Massat ja tilavuudet lasketaan yhteen, ja koko kappaleen tiheys on kokonaismassa jaettuna kokonaistilavuudella.
+**Periaate:** Tiheyksiä ei lasketa yhteen eikä niistä lasketa suoraan keskiarvoa. Massat ja tilavuudet lasketaan yhteen, ja koko kappaleen tiheys on kokonaismassa jaettuna kokonaistilavuudella.
 **Kaava:** $$\begin{aligned} m_i &= \rho_i V_i \\ \bar{\rho} &= \dfrac{m_1 + m_2}{V_1 + V_2} \\ &= \dfrac{\rho_1 V_1 + \rho_2 V_2}{V_1 + V_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat yksiköissä $\text{g}$ ja $\text{cm}^3$.
 **Sijoitus:** Massat ovat $m_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3 = 270\,\text{g}$ ja $m_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3} \cdot 50\,\text{cm}^3 = 393{,}5\,\text{g}$, joten $\bar{\rho} = \dfrac{270\,\text{g} + 393{,}5\,\text{g}}{150\,\text{cm}^3} = 4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$
-**Mallivastaus b):** Tulos on liian suuri. Keskiarvo kohtelee kumpaakin ainetta yhtä painavasti, mutta alumiinia on kaksinkertainen tilavuus. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
+**Mallivastaus b):** Tulos on liian suuri. Tavallisessa keskiarvossa kummallakin aineella on yhtä suuri paino, mutta alumiinin tilavuus on kaksinkertainen raudan tilavuuteen verrattuna. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
 
 **Vastaus:** $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$, kolme merkitsevää numeroa kuten taulukon tiheyksissä $2{,}70\,\text{g/cm}^3$ ja $7{,}87\,\text{g/cm}^3$. Tilavuudet $100\,\text{cm}^3$ ja $50\,\text{cm}^3$ ovat tarkkoja arvoja, joten ne eivät rajoita tarkkuutta.
-**Järkevyys:** Tulos on alumiinin ja raudan tiheyksien välissä, ja lähempänä alumiinia, koska alumiinia on kaksi kertaa niin paljon tilavuutena. Kahden tiheyden tavallinen keskiarvo $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ olisi liian suuri.
+**Järkevyys:** Tulos on alumiinin ja raudan tiheyksien välissä, ja lähempänä alumiinia, koska alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan. Kahden tiheyden tavallinen keskiarvo $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ olisi liian suuri.
 
 **Itsearviointi:** Vastauksessani
 
 - sanon, että tulos on liian suuri
-- perustelen, että alumiinia on kaksi kertaa niin paljon tilavuutena, joten keskitiheyden täytyy olla lähempänä alumiinin kuin raudan tiheyttä
+- perustelen, että alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan, joten keskitiheyden täytyy olla lähempänä alumiinin tiheyttä kuin raudan tiheyttä
 - sanon, että ilmakuplat kasvattavat tilavuutta mutta eivät massaa, joten keskitiheys pienenee
 
 ## fy1-7-L3-03
@@ -133,7 +133,7 @@
 **Muunnokset:** Säde $r = 0{,}50\,\text{mm} = 0{,}50 \cdot 10^{-3}\,\text{m}$, joten $r^2 = 2{,}5 \cdot 10^{-7}\,\text{m}^2$.
 **Sijoitus:** $V = \dfrac{0{,}50\,\text{kg}}{8960\,\tfrac{\text{kg}}{\text{m}^3}} = 5{,}58 \cdot 10^{-5}\,\text{m}^3$ ja $A = \pi \cdot 2{,}5 \cdot 10^{-7}\,\text{m}^2 = 7{,}85 \cdot 10^{-7}\,\text{m}^2$, joten $L = \dfrac{5{,}58 \cdot 10^{-5}\,\text{m}^3}{7{,}85 \cdot 10^{-7}\,\text{m}^2} = 71{,}1\,\text{m}$
 **Vastaus:** $71\,\text{m}$, kaksi merkitsevää numeroa, koska halkaisija $1{,}0\,\text{mm}$ tunnetaan kahden numeron tarkkuudella.
-**Järkevyys:** Puoli kiloa kuparia on tilavuudeltaan vain noin $56\,\text{cm}^3$, eli puoli desilitraa. Ohueksi, tuhannesosametrin paksuiseksi langaksi vedettynä se riittää kymmenien metrien pituudelle, joten $71\,\text{m}$ on uskottava.
+**Järkevyys:** Puoli kiloa kuparia on tilavuudeltaan vain noin $56\,\text{cm}^3$, eli puoli desilitraa. Millimetrin paksuiseksi langaksi vedettynä se riittää kymmeniksi metreiksi, joten $71\,\text{m}$ on uskottava.
 
 ## fy1-7-L1-06
 **Kysytty:** miten tiheys muuttuu, kun tasalaatuinen alumiinipalikka puolitetaan.
@@ -141,8 +141,8 @@
 **Mallivastaus:** Tiheys pysyy samana. Kun palikka puolitetaan, massa $m$ ja tilavuus $V$ puolittuvat, joten suhde $m : V$ ei muutu: kummankin osan tiheys on edelleen $2{,}70\,\text{g/cm}^3$. Tiheys ei riipu kappaleen koosta tai muodosta, vain aineesta.
 
 ## fy1-7-L1-07
-**Kysytty:** mitä tapahtuu, kun ruokaöljyä kaadetaan veteen, kun öljyn tiheys on $920\,\text{kg/m}^3$ ja veden $1000\,\text{kg/m}^3$.
-**Periaate:** Tiheys kertoo, kuinka paljon massaa on yhtä tilavuutta kohti. Pienemmän tiheyden neste on samassa tilavuudessa kevyempää, ja se asettuu tiheämmän nesteen päälle.
+**Kysytty:** mitä tapahtuu, kun ruokaöljyä kaadetaan veteen; öljyn tiheys on $920\,\text{kg/m}^3$ ja veden $1000\,\text{kg/m}^3$.
+**Periaate:** Tiheys kertoo, kuinka paljon massaa on yhtä tilavuutta kohti. Kahdesta samantilavuisesta nestemäärästä kevyempi on se, jonka tiheys on pienempi, ja se asettuu tiheämmän nesteen päälle.
 **Mallivastaus:** Öljyn tiheys $920\,\text{kg/m}^3$ on pienempi kuin veden tiheys $1000\,\text{kg/m}^3$, joten öljy jää veden päälle omaksi kerrokseksi. Samaa kertoo se, että öljyn tiheys on $0{,}92$ kertaa veden tiheys: kuutiometrin öljymäärän massa on $920\,\text{kg}$ ja kuutiometrin vesimäärän $1000\,\text{kg}$. Öljy ei sekoitu veteen, joten tiheys ratkaisee, kumpi neste on päällä; nesteen sakeus tai määrä ei ratkaise asiaa.
 
 ## fy1-7-L1-08
@@ -164,11 +164,11 @@
 **Muunnokset:** Ei tarvita: massa on grammoina ja tilavuus kuutiosenttimetreinä, kuten kysytty yksikkö $\text{g/cm}^3$.
 **Sijoitus:** $\rho = \dfrac{135\,\text{g} - 0\,\text{g}}{50{,}0\,\text{cm}^3 - 0\,\text{cm}^3} = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$
 **Vastaus:** $2{,}7\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Silmämääräinen sovitus vaihtelee, joten noin $2{,}62\text{–}2{,}78\,\text{g/cm}^3$ on hyvä vastaus. Taulukossa alumiinin tiheys on $2{,}70\,\text{g/cm}^3$, joten aine on alumiinia.
-**Järkevyys:** Suora pakotettiin origon kautta, joten tarkistetaan sen sijaan, että pisteet ovat suoran molemmin puolin. Niin ne ovat: kaksi pistettä on suoran alapuolella ja kolme yläpuolella. Tarkistus: $27{,}3\,\text{g} : 10{,}0\,\text{cm}^3 = 2{,}73\,\tfrac{\text{g}}{\text{cm}^3}$ ja $135{,}4\,\text{g} : 50{,}0\,\text{cm}^3 = 2{,}71\,\tfrac{\text{g}}{\text{cm}^3}$, eli jokainen piste antaa lähes saman arvon.
+**Järkevyys:** Suora piirrettiin tarkoituksella origon kautta, joten origo ei kelpaa tarkistukseksi. Tarkistetaan sen sijaan, että pisteet ovat suoran molemmin puolin. Niin ne ovat: kaksi pistettä on suoran alapuolella ja kolme yläpuolella. Tarkistus: $27{,}3\,\text{g} : 10{,}0\,\text{cm}^3 = 2{,}73\,\tfrac{\text{g}}{\text{cm}^3}$ ja $135{,}4\,\text{g} : 50{,}0\,\text{cm}^3 = 2{,}71\,\tfrac{\text{g}}{\text{cm}^3}$, eli jokainen piste antaa lähes saman arvon.
 
 ## fy1-7-L2-06
 **Annettu:** taulukon mittauspisteet $(V;\ m_\text{yht})$: $(20{,}0\,\text{cm}^3;\ 103{,}6\,\text{g})$, $(40{,}0\,\text{cm}^3;\ 121{,}2\,\text{g})$, $(60{,}0\,\text{cm}^3;\ 140{,}5\,\text{g})$, $(80{,}0\,\text{cm}^3;\ 158{,}9\,\text{g})$ ja $(100{,}0\,\text{cm}^3;\ 176{,}8\,\text{g})$
-**Kysytty:** nesteen tiheys $\rho$ yksikössä $\text{kg/m}^3$, tyhjän mittalasin massa $m_0$ ja syy sille, miksi suora ei kulje origon kautta
+**Kysytty:** nesteen tiheys $\rho$ yksikössä $\text{kg/m}^3$, tyhjän mittalasin massa $m_0$ ja syy siihen, miksi suora ei kulje origon kautta
 **Periaate:** Vaaka näyttää mittalasin ja nesteen yhteismassan, joka noudattaa lineaarista mallia $m_\text{yht} = \rho V + m_0$. Nesteen tiheys on suoran kulmakerroin ja tyhjän lasin massa $m_0$ on suoran ja pystyakselin leikkauskohta.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(0\,\text{cm}^3;\ 85\,\text{g})$ ja $(100\,\text{cm}^3;\ 177\,\text{g})$ kautta. Piste $(0\,\text{cm}^3;\ 85\,\text{g})$ on suoran ja pystyakselin leikkauspiste.
 **Kaava:** $$\begin{aligned} m_\text{yht} &= m_0 + \rho V \\ \rho &= \dfrac{\Delta m_\text{yht}}{\Delta V} \\ &= \dfrac{m_2 - m_1}{V_2 - V_1} \\ m_1 &= m_0 + \rho V_1 \\ m_0 &= m_1 - \rho V_1 \end{aligned}$$
@@ -180,17 +180,17 @@
 ## fy1-7-L2-07
 **Annettu:** kappaleen massa $m = 107\,\text{g}$, mittalasin lukemat $V_1 = 60\,\text{ml}$ ja $V_2 = 72\,\text{ml}$; oppilaan tulos $\rho = 1{,}5\,\tfrac{\text{g}}{\text{cm}^3}$
 **Kysytty:** oppilaan virhe, oikea tiheys $\rho$ yksikössä $\text{g/cm}^3$ ja aine
-**Periaate:** Vedensiirtomenetelmässä kappaleen tilavuus on mittalasin lukemien erotus. Mittalasin lukema $V_2$ sisältää myös veden, joka oli lasissa jo ennen upotusta. Tiheys on kappaleen massa jaettuna kappaleen tilavuudella.
+**Periaate:** Vedensiirtymällä mitattu kappaleen tilavuus on mittalasin lukemien erotus. Mittalasin lukema $V_2$ sisältää myös veden, joka oli lasissa jo ennen upotusta. Tiheys on kappaleen massa jaettuna kappaleen tilavuudella.
 **Kaava:** $V = V_2 - V_1$ ja $\rho = \dfrac{m}{V}$
 **Muunnokset:** $V = 72\,\text{ml} - 60\,\text{ml} = 12\,\text{ml} = 12\,\text{cm}^3$, koska $1\,\text{ml} = 1\,\text{cm}^3$.
 **Sijoitus:** $\rho = \dfrac{107\,\text{g}}{12\,\text{cm}^3} = 8{,}92\,\tfrac{\text{g}}{\text{cm}^3}$
-**Vastaus:** Oppilas jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$, eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni. Oikea tiheys on $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska tilavuus $12\,\text{ml}$ on kahden numeron luku. Taulukossa kuparin tiheys on $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$, joten kappale voi olla kuparia, ei muovia.
-**Järkevyys:** Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksankertainen veteen verrattuna, mikä sopii metallille. Tilavuuden lukemien erotus on pienempi kuin kumpikaan lukema, joten erotuksessa on suhteellisesti enemmän epävarmuutta: jos kummankin lukeman epävarmuus on $1\,\text{ml}$, tilavuus on $12 \pm 2\,\text{ml}$ ja tiheys voi olla noin $7{,}6\text{–}10{,}7\,\tfrac{\text{g}}{\text{cm}^3}$.
+**Vastaus:** Oppilas jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$ eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni. Oikea tiheys on $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska tilavuus $12\,\text{ml}$ on kahden numeron luku. Taulukossa kuparin tiheys on $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$, joten kappale voi olla kuparia, ei muovia.
+**Järkevyys:** Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksan kertaa veden tiheys, mikä on metallille tavallista. Tilavuuden lukemien erotus on pienempi kuin kumpikaan lukema, joten erotuksessa on suhteellisesti enemmän epävarmuutta: jos kummankin lukeman epävarmuus on $1\,\text{ml}$, tilavuus on $12 \pm 2\,\text{ml}$ ja tiheys voi olla noin $7{,}6\text{–}10{,}7\,\tfrac{\text{g}}{\text{cm}^3}$.
 
 ## fy1-7-L3-04
 **Annettu:** kappaleen massa $m = 113\,\text{g}$, mittalasin lukemat $V_1 = 50{,}0\,\text{ml}$ ja $V_2 = 62{,}0\,\text{ml}$, ilmakuplan tilavuus $V_\text{k} = 2{,}0\,\text{ml}$; taulukosta kuparin tiheys $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$ ja lyijyn $11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$
 **Kysytty:** kappaleen todellinen tiheys $\rho$ yksikössä $\text{g/cm}^3$, oppilaan saama tiheys $\rho'$, sen prosenttivirhe ja metallit, joihin tiheydet viittaavat
-**Periaate:** Vedensiirtomenetelmässä tilavuus on lukemien erotus $V_2 - V_1$. Kupla syrjäyttää vettä kappaleen mukana, joten erotus sisältää kappaleen tilavuuden ja kuplan tilavuuden. Massa punnitaan erikseen, joten virhe tulee vain tilavuudesta.
+**Periaate:** Vedensiirtymällä mitattu tilavuus on lukemien erotus $V_2 - V_1$. Kupla syrjäyttää vettä kappaleen mukana, joten erotus sisältää kappaleen tilavuuden ja kuplan tilavuuden. Massa punnitaan erikseen, joten virhe tulee vain tilavuudesta.
 **Kaava:** $$\begin{aligned} V' &= V_2 - V_1 \\ V &= V' - V_\text{k} \\ \rho &= \dfrac{m}{V} \\ \rho' &= \dfrac{m}{V'} \\ p &= \dfrac{\rho' - \rho}{\rho} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $1\,\text{ml} = 1\,\text{cm}^3$, joten $V' = 12{,}0\,\text{cm}^3$ ja $V_\text{k} = 2{,}0\,\text{cm}^3$.
 **Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja oppilaan tulos $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}417 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
@@ -198,7 +198,7 @@
 
 Oppilaan tulos $9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on noin $17\,\%$ liian pieni, koska mitattu tilavuus oli liian suuri.
 
-Todellinen tiheys vastaa lyijyä ($11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$), mutta virheellinen tulos on lähempänä kuparia ($8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$), joten kupla voi johtaa väärään metalliin.
+Todellinen tiheys vastaa lyijyä ($11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$), mutta virheellinen tulos on lähempänä kuparia ($8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$), joten kuplan takia metalli voidaan tunnistaa väärin.
 
 Kuplan voi poistaa napauttamalla kappaletta ja sen havaitsee lasin sivusta katsomalla.
 **Järkevyys:** Massa on oikein ja tilavuus liian suuri, joten tiheyden on pakko tulla liian pieneksi, ja niin kävi: $9{,}42 < 11{,}3$. Tarkistus: $0{,}83 \cdot 11{,}3 \approx 9{,}4$.
@@ -224,7 +224,7 @@ Tarkistus: $8{,}96 \cdot 39{,}9\,\text{g} + 2{,}70 \cdot 60{,}1\,\text{g} = 357{
 
 **Kysytty:** kappaleiden järjestys tiheyden $\rho$ mukaan pienimmästä suurimpaan
 
-**Periaate:** Tiheys on massa tilavuutta kohti, $\rho = \dfrac{m}{V}$, joten kappaleita voi verrata vain, kun kaikilla on sama yksikkö. Raskain kappale ei ole välttämättä tihein, koska tiheyteen vaikuttaa myös tilavuus. Muunnetaan kaikki yksikköön $\text{g/cm}^3$ ja lasketaan jokaisen tiheys. Järjestys löytyy laskemalla, aineita ei tarvitse arvata.
+**Periaate:** Tiheys on massa tilavuutta kohti, $\rho = \dfrac{m}{V}$, joten kappaleiden tiheyksiä voi verrata suoraan vain, kun ne on ilmoitettu samassa yksikössä. Raskain kappale ei ole välttämättä tihein, koska tiheyteen vaikuttaa myös tilavuus. Muunnetaan kaikki yksikköön $\text{g/cm}^3$ ja lasketaan jokaisen tiheys. Järjestys löytyy laskemalla, aineita ei tarvitse arvata.
 
 **Mallivastaus:** Muunnokset:
 
@@ -258,7 +258,7 @@ Kappale B kelluisi vedessä ja muut uppoaisivat. Massan mukaan järjestys olisi 
 **Muunnokset:** $1\,\text{cm}^3 = 10^{-6}\,\text{m}^3$, joten $V = 50 \cdot 10^{-6}\,\text{m}^3 = 5{,}0 \cdot 10^{-5}\,\text{m}^3$.
 **Sijoitus:** $m = 8{,}96 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3} \cdot 5{,}0 \cdot 10^{-5}\,\text{m}^3 = 0{,}448\,\text{kg}$
 **Vastaus:** $0{,}45\,\text{kg}$ (tarkemmin $0{,}448\,\text{kg}$), kaksi merkitsevää numeroa kuten tilavuudessa $50\,\text{cm}^3$. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Kupari on noin $9$ kertaa vettä tiheämpää, ja $50\,\text{cm}^3$:n veden massa on $50\,\text{g}$. Kuparia on siis noin $9 \cdot 50\,\text{g} = 450\,\text{g} = 0{,}45\,\text{kg}$.
+**Järkevyys:** Kupari on noin $9$ kertaa niin tiheää kuin vesi, ja $50\,\text{cm}^3$:n veden massa on $50\,\text{g}$. Kuparia on siis noin $9 \cdot 50\,\text{g} = 450\,\text{g} = 0{,}45\,\text{kg}$.
 
 ## fy1-7-L2-09
 **Annettu:** NASAn *Planetary Fact Sheet* -taulukon rivit *Mass* ($10^{24}\,\text{kg}$), *Diameter* ($\text{km}$, mitattu päiväntasaajalta) ja *Density* ($\text{kg/m}^3$), luettu 16. marraskuuta 2026. Pallon tilavuus $V = \dfrac{\pi d^3}{6}$.
@@ -310,9 +310,9 @@ Myös Maa on pyörimisensä vuoksi hieman litistynyt, mutta paljon vähemmän ku
 
 **Mallivastaus b):** Väite ei pidä paikkaansa.
 
-Neljä suurinta planeettaa ovat aineiston harvimmat, ja suurin planeetta Jupiter on noin neljä kertaa harvempi kuin Maa.
+Neljän suurimman planeetan tiheydet ovat aineiston pienimmät, ja suurimman planeetan Jupiterin tiheys on vain noin neljäsosa Maan tiheydestä.
 
-Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
+Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi, mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
 
 Tiheys riippuu ennen kaikkea siitä, mistä aineista planeetta koostuu. Kiviplaneetat ovat kiveä ja metallia, jättiläiset suurimmaksi osaksi kevyitä aineita, kuten vetyä ja heliumia.
 
@@ -327,7 +327,7 @@ Aineistosta ei siis voi päätellä tiheyttä koosta. Kahdeksan planeetan aineis
 - laskin Maan ja Saturnuksen keskitiheyden kaavalla $\rho = 6m : (\pi d^3)$ ja muunsin massan ja halkaisijan SI-yksiköiksi
 - vertasin tuloksia NASAn arvoihin ja sanoin, että Maan ero on pieni ja Saturnuksen noin $10\,\%$
 - selitin Saturnuksen suuremman eron pyörimisen aiheuttamalla litistymisellä: päiväntasaajan halkaisijasta laskettu pallo on liian suuri
-- kumosin väitteen taulukon vastaesimerkeillä, esimerkiksi suurella mutta harvalla Jupiterilla ja pienellä mutta tiheällä Merkuriuksella
+- kumosin väitteen taulukon vastaesimerkeillä, esimerkiksi Jupiterilla, joka on suuri mutta tiheydeltään pieni, ja Merkuriuksella, joka on pieni mutta tiheä
 
 ## fy1-7-L2-10
 **Annettu:** simulaatiosta luetut alumiinikappaleen massat ja tilavuudet. Esimerkkimittaus 16. marraskuuta 2026; omat lukusi riippuvat valitsemistasi massoista.
@@ -380,7 +380,7 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 
 **Vastaus:** Alumiinin tiheys on $\rho \approx 2{,}70\cdot10^{3}\,\text{kg/m}^3$, kolme merkitsevää numeroa kuten tilavuuden lukemissa.
 
-**Järkevyys:** Alumiini on noin $2{,}7$ kertaa vettä tiheämpää, ja alumiinikappale uppoaa simulaation altaassa. Tulos on sama kuin luvun tiheystaulukon arvo $2700\,\text{kg/m}^3$.
+**Järkevyys:** Alumiini on noin $2{,}7$ kertaa niin tiheää kuin vesi, ja alumiinikappale uppoaa simulaation altaassa. Tulos on sama kuin luvun tiheystaulukon arvo $2700\,\text{kg/m}^3$.
 
 **Itsearviointi:** Vastauksessani
 
@@ -391,7 +391,7 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 
 ## fy1-7-L1-10
 **Kysytty:** ilmamassan $m$ suuruusluokka luokkahuoneessa.
-**Periaate:** Ilmalla on tiheys, joten ilmamäärän massa on tiheys kertaa tilavuus, $m = \rho V$. Suuruusluokan arvioimiseen ei tarvita tarkkoja mittoja: riittää, että tilavuus ja tiheys ovat oikeaa kymmenpotenssia.
+**Periaate:** Ilmalla on tiheys, joten ilmamäärän massa on tiheys kertaa tilavuus, $m = \rho V$. Suuruusluokan arvioimiseen ei tarvita tarkkoja mittoja: riittää, että tilavuuden ja tiheyden suuruusluokat ovat oikein.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Lattia-ala $A = 60\,\text{m}^2$ (annettu). Huoneen korkeus $h \approx 3\,\text{m}$ (arkikokemus: oven korkeus on noin $2\,\text{m}$ ja katto on noin puoli oven korkeutta oven yläpuolella, joten $h \approx 3\,\text{m}$; järkevä väli $2{,}5\ldots3{,}5\,\text{m}$). Ilman tiheys $\rho = 1{,}29\,\text{kg/m}^3$ (annettu; normaalipaine ja $0\,{}^\circ\text{C}$; huoneessa lämpimämpää, $15\,{}^\circ\text{C}$:ssa MAFY antaa $1{,}226\,\text{kg/m}^3$).
@@ -404,4 +404,4 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 
 **Vastaus:** $10^{2}\,\text{kg}$.
 
-**Järkevyys:** Eri oletuksilla ($h = 2{,}5\ldots3{,}5\,\text{m}$, $\rho = 1{,}2\ldots1{,}29\,\text{kg/m}^3$) tulos on $180\ldots270\,\text{kg}$ eli aina sama suuruusluokka. Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$), ja se sopii: ilma on tuhat kertaa vettä ohuempaa, mutta huone on iso.
+**Järkevyys:** Eri oletuksilla ($h = 2{,}5\ldots3{,}5\,\text{m}$, $\rho = 1{,}2\ldots1{,}29\,\text{kg/m}^3$) tulos on $180\ldots270\,\text{kg}$ eli aina sama suuruusluokka. Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$), mikä on uskottavaa: ilman tiheys on vain noin tuhannesosa veden tiheydestä, mutta huone on iso.

@@ -93,7 +93,7 @@
     {
       "id": "fy1-3-L1-08",
       "level": 1,
-      "text": "Levyn paksuus mitataan kahdella välineellä: viivaimella, jonka pienin asteikkoväli on $1{,}0\\,\\text{mm}$, ja digitaalisella työntömitalla, jonka näyttö muuttuu $0{,}01\\,\\text{mm}$:n portain. Lukeman epävarmuudeksi arvioidaan kummallakin puoli pienintä lukemaväliä. Kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus kuin viivaimen?",
+      "text": "Levyn paksuus mitataan kahdella välineellä: viivaimella, jonka pienin asteikkoväli on $1{,}0\\,\\text{mm}$, ja digitaalisella työntömitalla, jonka näyttö muuttuu $0{,}01\\,\\text{mm}$:n portain. Lukeman epävarmuudeksi arvioidaan kummallakin puoli pienintä lukemaväliä. Kuinka moninkertainen viivaimen lukeman epävarmuus on työntömitan lukeman epävarmuuteen verrattuna?",
       "kind": [
         "model"
       ],
@@ -116,7 +116,7 @@
     {
       "id": "fy1-3-L1-10",
       "level": 1,
-      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, minkä suuruusluokan massa ammeessa olevalla vedellä on.",
+      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, mitä suuruusluokkaa ammeessa olevan veden massa on.",
       "kind": [
         "model",
         "reasoning"
@@ -289,7 +289,7 @@
     {
       "id": "fy1-3-L2-07",
       "level": 2,
-      "text": "Heilurin heilahdusaika on noin $1{,}5\\,\\text{s}$. Käsin tehdyssä ajanotossa kellon käynnistys ja pysäytys aiheuttavat reaktioajasta yhteensä noin $0{,}2\\,\\text{s}$:n epävarmuuden koko mitattuun aikaan (arvio, joka ei riipu mitatun ajan pituudesta).\n\nSuunnittelet mittauksen, jossa mitataan kerralla $N$ peräkkäistä heilahdusta ja jaetaan aika luvulla $N$.\n\nKuinka monta heilahdusta vähintään on mitattava, jotta heilahdusajan suhteellinen epävarmuus on enintään $1\\,\\%$? Selitä myös, miksi pidemmän ajan mittaaminen pienentää reaktioajan vaikutusta.",
+      "text": "Heilurin heilahdusaika on noin $1{,}5\\,\\text{s}$. Käsin tehdyssä ajanotossa kellon käynnistys ja pysäytys aiheuttavat reaktioajan vuoksi yhteensä noin $0{,}2\\,\\text{s}$:n epävarmuuden koko mitattuun aikaan (arvio, joka ei riipu mitatun ajan pituudesta).\n\nSuunnittelet mittauksen, jossa mitataan kerralla $N$ peräkkäistä heilahdusta ja jaetaan aika luvulla $N$.\n\nKuinka monta heilahdusta vähintään on mitattava, jotta heilahdusajan suhteellinen epävarmuus on enintään $1\\,\\%$? Selitä myös, miksi pidemmän ajan mittaaminen pienentää reaktioajan vaikutusta.",
       "figure": "fy1-3/pendulum-timing",
       "kind": [
         "experiment",
@@ -353,7 +353,7 @@
       "choices": [
         {
           "text": "Raskas kuula heilahtaa hitaammin, koska sen keskiarvo on suurempi.",
-          "feedback": "Ero $14{,}36\\,\\text{s} - 14{,}30\\,\\text{s} = 0{,}06\\,\\text{s}$ on paljon pienempi kuin käsin otetun ajan epävarmuus $0{,}2\\,\\text{s}$. Näin pieni ero voi syntyä pelkästä satunnaisvaihtelusta, joten sitä ei voi pitää todisteena eroavuudesta."
+          "feedback": "Ero $14{,}36\\,\\text{s} - 14{,}30\\,\\text{s} = 0{,}06\\,\\text{s}$ on paljon pienempi kuin käsin otetun ajan epävarmuus $0{,}2\\,\\text{s}$. Näin pieni ero voi syntyä pelkästä satunnaisvaihtelusta, joten sitä ei voi pitää todisteena siitä, että heilahdusajat ovat erisuuret."
         },
         {
           "text": "Aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan, koska keskiarvojen ero on pienempi kuin käsin otetun ajan epävarmuus.",
@@ -366,7 +366,7 @@
         },
         {
           "text": "Kevyen kuulan kymmenen heilahduksen aika on $14{,}300\\,\\text{s}$, koska keskiarvo lasketaan viidestä tuloksesta.",
-          "feedback": "Ylitarkka väite. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamat keskiarvot $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä, koska tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä mutta eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
+          "feedback": "Ylitarkka väite. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamia keskiarvoja $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ käytetään vertailussa pyöristämättöminä, mutta tulos ilmoitetaan vain kymmenesosasekunnin tarkkuudella, koska tulosten epävarmuus on $0{,}2\\,\\text{s}$. Toistot pienentävät satunnaisvirhettä mutta eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
         }
       ]
     }
@@ -406,7 +406,7 @@
     {
       "id": "fy1-3-L3-04",
       "level": 3,
-      "text": "Kärryn kulkuaika radan päästä päähän mitattiin käsikellolla kahdeksan kertaa, ja tulokset ovat taulukossa. Laboratoriopäiväkirjassa on kuudennen mittauksen kohdalla merkintä: ”Katsoin hetkeksi muualle ja pysäytin kellon myöhään.”\n\nSaako tuloksen $2{,}97\\,\\text{s}$ jättää pois? Perustele päiväkirjan merkinnällä ja laske keskiarvo $\\bar{t}$, jota perustellusti käytät.\n\nEntä jos merkintää ei olisi eikä poikkeamalle löytyisi syytä? Laske silloin keskiarvo kaikista kahdeksasta tuloksesta ja vertaa vaihteluvälin puolikasta tuloksen kanssa ja ilman sitä.",
+      "text": "Kärryn kulkuaika radan päästä päähän mitattiin käsikellolla kahdeksan kertaa, ja tulokset ovat taulukossa. Laboratoriopäiväkirjassa on kuudennen mittauksen kohdalla merkintä: ”Katsoin hetkeksi muualle ja pysäytin kellon myöhään.”\n\nSaako tuloksen $2{,}97\\,\\text{s}$ jättää pois? Perustele päiväkirjan merkinnällä ja laske keskiarvo $\\bar{t}$, jota perustellusti käytät.\n\nEntä jos merkintää ei olisi eikä poikkeamalle löytyisi syytä? Laske silloin keskiarvo kaikista kahdeksasta tuloksesta ja vertaa vaihteluvälin puolikkaita, kun poikkeava tulos on mukana ja kun se on jätetty pois.",
       "kind": [
         "data",
         "reasoning"
@@ -459,7 +459,7 @@
     {
       "id": "fy1-3-L3-05",
       "level": 3,
-      "text": "Kaksi ryhmää mittasi saman alumiinikappaleen tiheyden. Ryhmä A sai tulokseksi $\\rho_\\text{A} = 2{,}74\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$ ja ryhmä B tulokseksi $\\rho_\\text{B} = 2{,}60\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$ (epävarmuudet ovat ryhmien arvioita).\n\nOppilas päättelee näin. ”Tulokset eroavat vain $0{,}14\\,\\text{g/cm}^3$ eli noin $5\\,\\%$, joten ne ovat sopusoinnussa.”\n\nEtsi päättelyn virhe ja arvioi epävarmuusväleillä, ovatko tulokset sopusoinnussa. Kuinka suuri on välien väliin jäävä rako?",
+      "text": "Kaksi ryhmää mittasi saman alumiinikappaleen tiheyden. Ryhmä A sai tulokseksi $\\rho_\\text{A} = 2{,}74\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$ ja ryhmä B tulokseksi $\\rho_\\text{B} = 2{,}60\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$ (epävarmuudet ovat ryhmien arvioita).\n\nOppilas päättelee näin. ”Tulokset eroavat vain $0{,}14\\,\\text{g/cm}^3$ eli noin $5\\,\\%$, joten ne ovat sopusoinnussa.”\n\nEtsi päättelyn virhe ja arvioi epävarmuusvälien avulla, ovatko tulokset sopusoinnussa. Kuinka suuri on välien väliin jäävä rako?",
       "kind": [
         "error",
         "reasoning"

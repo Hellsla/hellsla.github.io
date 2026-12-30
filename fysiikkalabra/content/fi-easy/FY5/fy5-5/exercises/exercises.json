@@ -417,7 +417,7 @@
           "feedback": "Säde on jätetty muuntamatta metreiksi ($R = 1737$), jolloin $g \\approx 1{,}6\\cdot10^{6}\\,\\text{m/s}^2$. Etäisyys on neliössä, joten yksikkövirhe $10^{3}$ kasvaa kertoimeksi $10^{6}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Kiihtyvyys on kääntäen verrannollinen etäisyyteen, $g = \\gamma\\tfrac{M}{R}$.",

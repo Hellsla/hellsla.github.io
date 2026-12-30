@@ -400,7 +400,7 @@
           "feedback": "Tämä syntyy, kun kilo-etuliite otetaan kahdesti: $8{,}0\\,\\text{kW}$ kirjoitetaan $8{,}0\\cdot10^{6}\\,\\text{W}$ ja saadaan $E = 5{,}8\\cdot10^{10}\\,\\text{J}$. Kilo tarkoittaa kerrointa $10^{3}$ vain kerran."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Kerrotaan teho ja aika, $8{,}0 \\cdot 2{,}0 = 16$, ja tulos luetaan suoraan jouleiksi.",

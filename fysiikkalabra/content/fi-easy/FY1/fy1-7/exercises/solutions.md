@@ -263,7 +263,7 @@ Kappale B kelluisi vedessä ja muut uppoaisivat. Massan mukaan järjestys olisi 
 **Muunnokset:** $1\,\text{cm}^3 = 10^{-6}\,\text{m}^3$. Siksi $V = 50 \cdot 10^{-6}\,\text{m}^3 = 5{,}0 \cdot 10^{-5}\,\text{m}^3$.
 **Sijoitus:** $m = 8{,}96 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3} \cdot 5{,}0 \cdot 10^{-5}\,\text{m}^3 = 0{,}448\,\text{kg}$
 **Vastaus:** $0{,}45\,\text{kg}$ (tarkemmin $0{,}448\,\text{kg}$). Tilavuus $50\,\text{cm}^3$ on annettu kahdella merkitsevällä numerolla, joten vastauskin on. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Kupari on noin $9$ kertaa vettä tiheämpää. Jos vettä on $50\,\text{cm}^3$, sen massa on $50\,\text{g}$. Kuparia on siis noin $9 \cdot 50\,\text{g} = 450\,\text{g} = 0{,}45\,\text{kg}$.
+**Järkevyys:** Kupari on noin $9$ kertaa niin tiheää kuin vesi. Jos vettä on $50\,\text{cm}^3$, sen massa on $50\,\text{g}$. Kuparia on siis noin $9 \cdot 50\,\text{g} = 450\,\text{g} = 0{,}45\,\text{kg}$.
 
 ## fy1-7-L2-09
 **Annettu:** NASAn *Planetary Fact Sheet* -taulukon rivit *Mass* ($10^{24}\,\text{kg}$), *Diameter* ($\text{km}$, mitattu päiväntasaajalta) ja *Density* ($\text{kg/m}^3$), luettu 16. marraskuuta 2026. Pallon tilavuus $V = \dfrac{\pi d^3}{6}$.
@@ -321,7 +321,7 @@ Myös Maa on pyörimisen takia hieman litistynyt. Maa pyörii kuitenkin hitaammi
 
 **Mallivastaus b):** Väite ei pidä paikkaansa.
 
-Neljä suurinta planeettaa ovat aineiston harvimmat, ja suurin planeetta Jupiter on noin neljä kertaa harvempi kuin Maa.
+Neljän suurimman planeetan tiheydet ovat aineiston pienimmät. Suurimman planeetan Jupiterin tiheys on vain noin neljäsosa Maan tiheydestä.
 
 Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
 
@@ -393,7 +393,7 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 
 **Vastaus:** Alumiinin tiheys on $\rho \approx 2{,}70\cdot10^{3}\,\text{kg/m}^3$, kolme merkitsevää numeroa kuten tilavuuden lukemissa.
 
-**Järkevyys:** Alumiini on noin $2{,}7$ kertaa vettä tiheämpää, ja alumiinikappale uppoaa simulaation altaassa. Tulos on sama kuin luvun tiheystaulukon arvo $2700\,\text{kg/m}^3$.
+**Järkevyys:** Alumiini on noin $2{,}7$ kertaa niin tiheää kuin vesi, ja alumiinikappale uppoaa simulaation altaassa. Tulos on sama kuin luvun tiheystaulukon arvo $2700\,\text{kg/m}^3$.
 
 **Itsearviointi:** Vastauksessani
 
@@ -417,4 +417,4 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 
 **Vastaus:** $10^{2}\,\text{kg}$.
 
-**Järkevyys:** Kokeile muita järkeviä oletuksia ($h = 2{,}5\ldots3{,}5\,\text{m}$, $\rho = 1{,}2\ldots1{,}29\,\text{kg/m}^3$). Tulos on silloin $180\ldots270\,\text{kg}$, eli suuruusluokka on aina sama. Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$). Ilma on tuhat kertaa vettä ohuempaa, mutta huone on iso.
+**Järkevyys:** Kokeile muita järkeviä oletuksia ($h = 2{,}5\ldots3{,}5\,\text{m}$, $\rho = 1{,}2\ldots1{,}29\,\text{kg/m}^3$). Tulos on silloin $180\ldots270\,\text{kg}$, eli suuruusluokka on aina sama. Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$). Ilman tiheys on vain noin tuhannesosa veden tiheydestä, mutta huone on iso.

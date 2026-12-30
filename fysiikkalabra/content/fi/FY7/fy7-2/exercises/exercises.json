@@ -390,7 +390,7 @@
           "feedback": "Tämä tulee, kun massaksi otetaan protonin massa $1{,}673\\cdot10^{-27}\\,\\text{kg}$: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2{,}5\\,\\text{m}$. Massa vaikuttaa tulokseen ($r \\propto \\sqrt{m}$), ja elektronin massa on noin $1840$ kertaa pienempi."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Jännite antaa elektronille liike-energian $eU = \\tfrac{1}{2}mv^2$, josta saadaan vauhti, ja sitten $r = mv : (eB)$.",
