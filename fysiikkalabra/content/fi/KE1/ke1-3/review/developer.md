@@ -1,12 +1,9 @@
 VERDICT: DONE
 
-Luonnos valmis (vain suomi); `check_lesson.py ke1-3` kaikki ok.
-
-- `content/fi/KE1/ke1-3/`: lesson.md (teoria, piirrokset, 3 valokuvaa, vaiheistettu esimerkki), inquiry.json (ennuste, simulaatiokokeet, liekkikoe näytöksenä, siirto, 3 tarkistusta), exit-ticket.json, meta.json, exercises/ (20 tehtävää 8/7/5, 7 kuvatehtävää).
-- `lessons/KE1/ke1-3/`: figures.py, answers.py, lesson-answers.py, sim-spec.md.
-- `assets/sims/ke1/ke1-3/sim.js`, `tests/sims/ke1-3.json`, simulaation esikatselukuva.
-- `assets/pics/ke1/`: kolme valokuvaa ja photos.json.
-- `glossary.json`, `lang/fi.json`, `scripts/ci_durations.json`, `example-names.json`.
-- `docs/audits/2026-12-30-ke1-3/`: lahteet.md, turvatekstit.md.
-
-Avoinna: turvatekstit vaativat opettajan hyväksynnän. Videolinkkiä ei ole. en ja fi-easy kirjoittamatta.
+- figures.py: avausrengas osuu nyt keltaiseen purkaukseen (natrium), Na+:n ulkokuori oranssi, liekkikuvassa suola ja väri (2x2), keltainen ja vaaleanvioletti, spektrin akseliotsikko mahtuu.
+- lesson.md: atomikuva ensimmäisen kappaleen perään; Miksi-ketju (fotoni, energiaero, väri); ilotulituslause ja -kuvateksti; liekkikuvan värit; esimerkin vaiheet, a/b ja järkevyys ilman ryhmiä.
+- inquiry.json: ennusteen ja mallin sanamuodot, liekkikoe vaiheistettu; turvatekstit.md päivitetty.
+- exit-ticket.json: ryhmäväite pois.
+- exercises.json, solutions.md: L3-03 boori, kalium 770 nm, L1-03 järjestysluvut annettu, kielikorjaukset.
+- answers.py: boorin osuuden tarkistus.
+- Ei tehty (päätös): jaksollisen järjestelmän kuva, kuuluu lukuun ke1-4.

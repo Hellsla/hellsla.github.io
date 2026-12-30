@@ -20,8 +20,8 @@
 
 ## ke1-3-L1-03
 **Kysytty:** alkuaine
-**Periaate:** Järjestysluku eli protonien lukumäärä määrää alkuaineen. Kuvan ytimessä on protonien lukumäärä merkittynä.
-**Mallivastaus:** Ytimessä on $13$ protonia, joten järjestysluku on $13$. Jaksollisessa järjestelmässä tämä on alumiini. Elektroneja on $2 + 8 + 3 = 13$, joten atomi on neutraali.
+**Periaate:** Järjestysluku eli protonien lukumäärä määrää alkuaineen. Protonien lukumäärä on merkitty kuvan ytimeen.
+**Mallivastaus:** Ytimessä on $13$ protonia, joten järjestysluku on $13$. Tehtävän tietojen mukaan se on alumiinin järjestysluku. Elektroneja on $2 + 8 + 3 = 13$, joten atomi on neutraali.
 
 ## ke1-3-L1-04
 **Kysytty:** natriumatomin kuorimalli
@@ -32,9 +32,9 @@
 **Annettu:** kuvasta: kuorilla $2$, $8$ ja $5$ elektronia
 **Kysytty:** ulkoelektronien lukumäärä
 **Periaate:** Ulkoelektronit ovat uloimmalla kuorella, jolla on elektroneja.
-**Kaava:** $$\begin{aligned} N_\text{u} &= \text{uloimman kuoren elektronit} \end{aligned}$$
+**Kaava:** $N_\text{u} = N_\text{M}$, missä $N_\text{M}$ on uloimman kuoren eli M-kuoren elektronien lukumäärä.
 **Muunnokset:** Ei tarvita: lasketaan hiukkasten lukumääriä.
-**Sijoitus:** $$\begin{aligned} N_\text{u} &= \text{uloimman kuoren elektronit} \\ &= 5 \end{aligned}$$
+**Sijoitus:** $$\begin{aligned} N_\text{u} &= N_\text{M} \\ &= 5 \end{aligned}$$
 **Vastaus:** $5$ ulkoelektronia. Lukumäärä on tarkka.
 **Järkevyys:** Kuvan uloimmalla kuorella on viisi pistettä, ja $2 + 8 + 5 = 15$ vastaa fosforia.
 
@@ -81,7 +81,7 @@
 ## ke1-3-L2-05
 **Kysytty:** mitä näytteestä X voi päätellä
 **Periaate:** Eri metallit antavat liekille ominaisen värin, joten väriä verrataan tunnettuihin näytteisiin.
-**Mallivastaus:** Näytteen X liekki on karmiininpunainen kuten litiumkloridilla. Näytteessä on todennäköisesti litiumia. Silmämääräinen väriarvio ei ole tarkka mittaus, joten päätelmä kannattaa varmistaa esimerkiksi spektroskoopilla.
+**Mallivastaus:** Näytteen X liekki on karmiininpunainen kuten litiumkloridilla. Näytteessä on todennäköisesti litiumia. Silmämääräinen väriarvio ei ole tarkka mittaus, joten päätelmä kannattaa varmistaa esimerkiksi spektroskoopilla. Päätelmä koskee tutkittuja suoloja: myös esimerkiksi strontium antaa punaisen liekin.
 
 ## ke1-3-L2-06
 **Kysytty:** saman alkuaineen neutraalit isotoopit
@@ -101,19 +101,19 @@
 ## ke1-3-L3-02
 **Kysytty:** miksi päätelmä voi olla väärä ja miten näytettä voisi tutkia
 **Periaate:** Natriumin keltainen väri on niin voimakas, että jo pieni natriummäärä peittää muut värit.
-**Mallivastaus:** Näytteessä voi olla sekä natriumia että kaliumia, ja keltainen peittää kaliumin vaalean violetin värin. Liekkiä voidaan katsoa kobolttilasin läpi, koska se suodattaa keltaisen valon pois. Myös spektroskoopilla eri aineiden viivat näkyvät erillään.
+**Mallivastaus:** Näytteessä voi olla sekä natriumia että kaliumia, ja keltainen peittää kaliumin vaaleanvioletin värin. Liekkiä voidaan katsoa kobolttilasin läpi, koska se suodattaa keltaisen valon pois. Myös spektroskoopilla eri aineiden viivat näkyvät erillään.
 
 ## ke1-3-L3-03
-**Kysytty:** miksi atomimassa ei ole kokonaisluku ja kumpaa isotooppia on enemmän
-**Periaate:** Atomimassa on alkuaineen luonnollisten isotooppien painotettu keskiarvo.
-**Mallivastaus:** Luonnon kloorissa on sekä kloori-35- että kloori-37-atomeja, joten atomimassa on näiden välissä oleva keskiarvo. Koska $35{,}45$ on lähempänä lukua $35$ kuin lukua $37$, kloori-35:tä on enemmän.
+**Kysytty:** miksi boorin atomimassa ei ole kokonaisluku ja kuinka suuri osa atomeista on boori-11:tä
+**Periaate:** Atomimassa on alkuaineen luonnollisten isotooppien painotettu keskiarvo, ja isotoopin atomimassa on lähellä sen massalukua.
+**Mallivastaus:** Luonnon boorissa on sekä boori-10- että boori-11-atomeja, joten atomimassa on näiden massojen painotettu keskiarvo eikä kokonaisluku. Lukujen $10$ ja $11$ väli on $1$, ja $10{,}81$ on $0{,}81$ yksikön päässä luvusta $10$. Siksi noin $0{,}81$ eli noin neljä viidesosaa atomeista on boori-11:tä. Tulos on järkevä, koska atomimassa on lähempänä lukua $11$.
 
 ## ke1-3-L3-04
 **Kysytty:** näytteen X alkuaineet
 **Periaate:** Jokaisella alkuaineella on oma viivaspektrinsä, ja seoksen spektrissä näkyvät kaikkien aineiden viivat.
-**Mallivastaus:** X:ssä on viivat kohdissa $410$, $434$, $486$ ja $656\,\text{nm}$ kuten vedyllä sekä kohdassa $589\,\text{nm}$ kuten natriumilla. Heliumin viivoja ei näy.
+**Mallivastaus:** X:ssä on viivat kohdissa $410$, $434$, $486$ ja $656\,\text{nm}$ kuten vedyllä sekä kohdassa $589\,\text{nm}$ kuten natriumilla. Heliumin viivoja ei näy. Keltainen viiva ei tule heliumista, koska heliumin viivat $447$, $502$ ja $668\,\text{nm}$ puuttuvat.
 
 ## ke1-3-L3-05
 **Kysytty:** näytteiden metallit ja viivojen syy
 **Periaate:** Viivat syntyvät, kun virittynyt elektroni palaa alemmalle energiatasolle. Tasojen erot ovat jokaisella alkuaineella omat.
-**Mallivastaus:** Näytteessä 1 on viivat $610$ ja $671\,\text{nm}$, jotka ovat litiumin viivat. Näytteessä 2 on natriumin viiva $589\,\text{nm}$ ja kaliumin viivat $404$, $766$ ja $769\,\text{nm}$. Jokaisella alkuaineella on omat energiatasonsa, joten valon värit eli viivat ovat erilaisia.
+**Mallivastaus:** Näytteessä 1 on viivat $610$ ja $671\,\text{nm}$, jotka ovat litiumin viivat. Näytteessä 2 on natriumin viiva $589\,\text{nm}$ ja kaliumin viivat $404$, $766$ ja $770\,\text{nm}$. Jokaisella alkuaineella on omat energiatasonsa, joten valon värit eli viivat ovat erilaisia.

@@ -11,7 +11,7 @@ luvussa (teoria, tehtävät, simulaatio) ei ole turvallisuus- eikä kotikoeohjei
 5. Katsojat ovat riittävän kaukana ja sammutusväline on lähellä.
 6. Liekkiin ei kaadeta eikä suihkuteta alkoholia eikä muuta palavaa nestettä, eikä metanolia käytetä.
 7. Aineiden vaaratiedot ja pitoisuudet katsotaan käyttöturvallisuustiedotteista.
-8. Toiminta vahingon sattuessa katsotaan käyttöturvallisuustiedotteista ja koulun ohjeista.
+8. Toimintaohjeet vahingon varalle tarkistetaan käyttöturvallisuustiedotteista ja koulun ohjeista.
 9. Kupari- ja litiumsuolat hävitetään koulun jäteohjeen mukaan.
 10. Liekkikoetta ei tehdä kotona.
 

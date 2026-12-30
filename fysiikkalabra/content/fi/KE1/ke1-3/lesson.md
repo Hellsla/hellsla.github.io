@@ -3,7 +3,7 @@
 > Ilotulite leimahtaa taivaalla punaiseksi, vihreäksi ja keltaiseksi.
 > **Miksi** eri aineet antavat eri värejä?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: yötaivaalla räjähtää punainen, vihreä ja keltainen ilotulite. Suurennuksessa näkyy atomi, jossa on ydin ja sen ympärillä kuorilla elektroneja. Suurennos ei ole mittakaavassa." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: yötaivaalla räjähtää punainen, vihreä ja keltainen ilotulite. Keltaisen ilotulitteen suurennuksessa näkyy natriumatomi, jossa on ydin ja sen ympärillä kuorilla elektroneja. Suurennos ei ole mittakaavassa." class="fig-hero" style="max-width:100%;font-size:24px">
   <rect x="0" y="0" width="1200" height="600" fill="#1f2933"/>
   <circle cx="323.5" cy="120.5" r="1.51288" fill="#ffffff"/>
   <circle cx="504" cy="426.5" r="2.06789" fill="#ffffff"/>
@@ -102,79 +102,79 @@
   <line x1="228" y1="160.5" x2="311" y2="139" stroke="#c92a2a" stroke-width="5" stroke-linecap="round"/>
   <circle cx="322.5" cy="136.5" r="6" fill="#c92a2a"/>
   <circle cx="190" cy="170" r="12" fill="#ffffff"/>
-  <line x1="502.5" y1="276.5" x2="579" y2="292" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="590.5" cy="294.5" r="6" fill="#b2f2bb"/>
-  <line x1="498" y1="287" x2="553.5" y2="321" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="563.5" cy="327.5" r="6" fill="#b2f2bb"/>
-  <line x1="490.5" y1="296" x2="532" y2="348" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="539.5" cy="357.5" r="6" fill="#b2f2bb"/>
-  <line x1="480.5" y1="301.5" x2="503" y2="368.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="507" cy="380" r="6" fill="#b2f2bb"/>
-  <line x1="469" y1="303" x2="467" y2="392.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="466.5" cy="404.5" r="6" fill="#b2f2bb"/>
-  <line x1="458" y1="300.5" x2="430.5" y2="370.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="426" cy="382" r="6" fill="#b2f2bb"/>
-  <line x1="448" y1="294.5" x2="406" y2="342.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="398" cy="351.5" r="6" fill="#b2f2bb"/>
-  <line x1="441" y1="286" x2="373.5" y2="322.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="363" cy="328.5" r="6" fill="#b2f2bb"/>
-  <line x1="437.5" y1="275" x2="359" y2="286.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="347.5" cy="288.5" r="6" fill="#b2f2bb"/>
-  <line x1="437.5" y1="263.5" x2="356" y2="247" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="344.5" cy="244.5" r="6" fill="#b2f2bb"/>
-  <line x1="442" y1="253" x2="373" y2="211" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="363" cy="204.5" r="6" fill="#b2f2bb"/>
-  <line x1="449.5" y1="244" x2="409.5" y2="194" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="402" cy="184.5" r="6" fill="#b2f2bb"/>
-  <line x1="459.5" y1="238.5" x2="435.5" y2="167.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="432" cy="156.5" r="6" fill="#b2f2bb"/>
-  <line x1="471" y1="237" x2="472.5" y2="164" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="473" cy="152" r="6" fill="#b2f2bb"/>
-  <line x1="482" y1="239.5" x2="508" y2="174" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="512" cy="163" r="6" fill="#b2f2bb"/>
-  <line x1="492" y1="245.5" x2="542" y2="188" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="550" cy="179" r="6" fill="#b2f2bb"/>
-  <line x1="499" y1="254" x2="562.5" y2="219.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="573.5" cy="214" r="6" fill="#b2f2bb"/>
-  <line x1="502.5" y1="265" x2="589" y2="252" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="601" cy="250.5" r="6" fill="#b2f2bb"/>
+  <line x1="502.5" y1="276.5" x2="579" y2="292" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="590.5" cy="294.5" r="6" fill="#ffd43b"/>
+  <line x1="498" y1="287" x2="553.5" y2="321" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="563.5" cy="327.5" r="6" fill="#ffd43b"/>
+  <line x1="490.5" y1="296" x2="532" y2="348" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="539.5" cy="357.5" r="6" fill="#ffd43b"/>
+  <line x1="480.5" y1="301.5" x2="503" y2="368.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="507" cy="380" r="6" fill="#ffd43b"/>
+  <line x1="469" y1="303" x2="467" y2="392.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="466.5" cy="404.5" r="6" fill="#ffd43b"/>
+  <line x1="458" y1="300.5" x2="430.5" y2="370.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="426" cy="382" r="6" fill="#ffd43b"/>
+  <line x1="448" y1="294.5" x2="406" y2="342.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="398" cy="351.5" r="6" fill="#ffd43b"/>
+  <line x1="441" y1="286" x2="373.5" y2="322.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="363" cy="328.5" r="6" fill="#ffd43b"/>
+  <line x1="437.5" y1="275" x2="359" y2="286.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="347.5" cy="288.5" r="6" fill="#ffd43b"/>
+  <line x1="437.5" y1="263.5" x2="356" y2="247" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="344.5" cy="244.5" r="6" fill="#ffd43b"/>
+  <line x1="442" y1="253" x2="373" y2="211" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="363" cy="204.5" r="6" fill="#ffd43b"/>
+  <line x1="449.5" y1="244" x2="409.5" y2="194" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="402" cy="184.5" r="6" fill="#ffd43b"/>
+  <line x1="459.5" y1="238.5" x2="435.5" y2="167.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="432" cy="156.5" r="6" fill="#ffd43b"/>
+  <line x1="471" y1="237" x2="472.5" y2="164" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="473" cy="152" r="6" fill="#ffd43b"/>
+  <line x1="482" y1="239.5" x2="508" y2="174" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="512" cy="163" r="6" fill="#ffd43b"/>
+  <line x1="492" y1="245.5" x2="542" y2="188" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="550" cy="179" r="6" fill="#ffd43b"/>
+  <line x1="499" y1="254" x2="562.5" y2="219.5" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="573.5" cy="214" r="6" fill="#ffd43b"/>
+  <line x1="502.5" y1="265" x2="589" y2="252" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="601" cy="250.5" r="6" fill="#ffd43b"/>
   <circle cx="470" cy="270" r="12" fill="#ffffff"/>
-  <line x1="317" y1="85.5" x2="351" y2="95.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="362.5" cy="99.5" r="6" fill="#ffc078"/>
-  <line x1="314.5" y1="91" x2="343.5" y2="113" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="353" cy="120" r="6" fill="#ffc078"/>
-  <line x1="310" y1="95" x2="330.5" y2="127.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="337" cy="137.5" r="6" fill="#ffc078"/>
-  <line x1="304" y1="97.5" x2="315" y2="145" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="317.5" cy="157" r="6" fill="#ffc078"/>
-  <line x1="297.5" y1="98" x2="292.5" y2="138.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="291" cy="150.5" r="6" fill="#ffc078"/>
-  <line x1="292" y1="96" x2="276" y2="127" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="270.5" cy="137.5" r="6" fill="#ffc078"/>
-  <line x1="287" y1="92" x2="256" y2="121" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="247" cy="129" r="6" fill="#ffc078"/>
-  <line x1="283.5" y1="87" x2="243.5" y2="103.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="232.5" cy="108.5" r="6" fill="#ffc078"/>
-  <line x1="282" y1="81" x2="236.5" y2="83" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="224.5" cy="83.5" r="6" fill="#ffc078"/>
-  <line x1="283" y1="74.5" x2="241" y2="61.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="229.5" cy="58" r="6" fill="#ffc078"/>
-  <line x1="285.5" y1="69" x2="257.5" y2="48" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="248" cy="40.5" r="6" fill="#ffc078"/>
-  <line x1="290" y1="65" x2="268" y2="30.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="261.5" cy="20.5" r="6" fill="#ffc078"/>
-  <line x1="296" y1="62.5" x2="287" y2="23.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="284.5" cy="12" r="6" fill="#ffc078"/>
-  <line x1="302.5" y1="62" x2="307" y2="24" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="308.5" cy="12" r="6" fill="#ffc078"/>
-  <line x1="308" y1="64" x2="327" y2="27" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="332.5" cy="16.5" r="6" fill="#ffc078"/>
-  <line x1="313" y1="68" x2="342" y2="41" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="351" cy="32.5" r="6" fill="#ffc078"/>
-  <line x1="316.5" y1="73" x2="360.5" y2="54.5" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="371.5" cy="50" r="6" fill="#ffc078"/>
-  <line x1="318" y1="79" x2="364.5" y2="77" stroke="#ffc078" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="376.5" cy="76" r="6" fill="#ffc078"/>
+  <line x1="317" y1="85.5" x2="351" y2="95.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="362.5" cy="99.5" r="6" fill="#b2f2bb"/>
+  <line x1="314.5" y1="91" x2="343.5" y2="113" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="353" cy="120" r="6" fill="#b2f2bb"/>
+  <line x1="310" y1="95" x2="330.5" y2="127.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="337" cy="137.5" r="6" fill="#b2f2bb"/>
+  <line x1="304" y1="97.5" x2="315" y2="145" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="317.5" cy="157" r="6" fill="#b2f2bb"/>
+  <line x1="297.5" y1="98" x2="292.5" y2="138.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="291" cy="150.5" r="6" fill="#b2f2bb"/>
+  <line x1="292" y1="96" x2="276" y2="127" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="270.5" cy="137.5" r="6" fill="#b2f2bb"/>
+  <line x1="287" y1="92" x2="256" y2="121" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="247" cy="129" r="6" fill="#b2f2bb"/>
+  <line x1="283.5" y1="87" x2="243.5" y2="103.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="232.5" cy="108.5" r="6" fill="#b2f2bb"/>
+  <line x1="282" y1="81" x2="236.5" y2="83" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="224.5" cy="83.5" r="6" fill="#b2f2bb"/>
+  <line x1="283" y1="74.5" x2="241" y2="61.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="229.5" cy="58" r="6" fill="#b2f2bb"/>
+  <line x1="285.5" y1="69" x2="257.5" y2="48" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="248" cy="40.5" r="6" fill="#b2f2bb"/>
+  <line x1="290" y1="65" x2="268" y2="30.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="261.5" cy="20.5" r="6" fill="#b2f2bb"/>
+  <line x1="296" y1="62.5" x2="287" y2="23.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="284.5" cy="12" r="6" fill="#b2f2bb"/>
+  <line x1="302.5" y1="62" x2="307" y2="24" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="308.5" cy="12" r="6" fill="#b2f2bb"/>
+  <line x1="308" y1="64" x2="327" y2="27" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="332.5" cy="16.5" r="6" fill="#b2f2bb"/>
+  <line x1="313" y1="68" x2="342" y2="41" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="351" cy="32.5" r="6" fill="#b2f2bb"/>
+  <line x1="316.5" y1="73" x2="360.5" y2="54.5" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="371.5" cy="50" r="6" fill="#b2f2bb"/>
+  <line x1="318" y1="79" x2="364.5" y2="77" stroke="#b2f2bb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="376.5" cy="76" r="6" fill="#b2f2bb"/>
   <circle cx="300" cy="80" r="12" fill="#ffffff"/>
   <path d="M190,600 Q170,420 190,330" fill="none" stroke="#ffc078" stroke-width="3" stroke-linejoin="round" stroke-dasharray="4 10"/>
   <path d="M470,600 Q450,420 470,420" fill="none" stroke="#ffc078" stroke-width="3" stroke-linejoin="round" stroke-dasharray="4 10"/>
@@ -228,12 +228,6 @@
 
 Atomin keskellä on pieni **ydin**, jossa on **protoneja** ja **neutroneja**. Ydintä ympäröivät **elektronit**. Protonilla on positiivinen varaus ja elektronilla yhtä suuri negatiivinen varaus. Neutronilla ei ole varausta.
 
-| Hiukkanen | Varaus | Massa (protoni $= 1$) | Sijainti |
-|---|---|---|---|
-| protoni | $+1$ | $1$ | ydin |
-| neutroni | $0$ | noin $1$ | ydin |
-| elektroni | $-1$ | noin $\tfrac{1}{1840}$ | ytimen ympärillä |
-
 <svg data-fig="atomin-osat" viewBox="0 0 600 380" role="img" aria-label="Atomin malli, ei mittakaavassa: keskellä ydin, jossa on punaisia protoneja ja harmaita neutroneja, ja ytimen ympärillä kahdella kuorella sinisiä elektroneja." style="max-width:100%;font-size:24px">
   <circle cx="215" cy="190" r="80" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
   <circle cx="215" cy="110" r="11" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
@@ -266,6 +260,12 @@ Atomin keskellä on pieni **ydin**, jossa on **protoneja** ja **neutroneja**. Yd
   <foreignObject x="375" y="255.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ydin}$</div></foreignObject>
   <foreignObject x="350" y="325.5" width="240" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ei mittakaavassa}$</div></foreignObject>
 </svg>
+
+| Hiukkanen | Varaus | Massa (protoni $= 1$) | Sijainti |
+|---|---|---|---|
+| protoni | $+1$ | $1$ | ydin |
+| neutroni | $0$ | noin $1$ | ydin |
+| elektroni | $-1$ | noin $\tfrac{1}{1840}$ | ytimen ympärillä |
 
 ### Atomi on enimmäkseen tyhjää
 
@@ -444,7 +444,7 @@ Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso**, ei k
 
 ### Ioni syntyy, kun elektronien määrä muuttuu
 
-Kun atomi luovuttaa elektronin, sille jää enemmän protoneja kuin elektroneja, ja syntyy **positiivinen ioni**. Kun atomi vastaanottaa elektronin, syntyy **negatiivinen ioni**. Protonien määrä ei muutu, joten alkuaine pysyy samana.
+Kun atomi luovuttaa elektronin, sille jää enemmän protoneja kuin elektroneja, ja syntyy **positiivinen ioni**. Kun atomi vastaanottaa elektronin, syntyy **negatiivinen ioni**. Protonien määrä ei muutu, joten alkuaine pysyy samana. Kuvissa uloimman kuoren elektronit ovat oransseja.
 
 <svg data-fig="ionit" viewBox="0 0 600 600" role="img" aria-label="Ionin synty, malli, ei mittakaavassa. Ylhäällä natriumatomi (2, 8, 1) luovuttaa uloimman elektronin, ja syntyy natriumioni Na plus (2, 8). Alhaalla klooriatomi (2, 8, 7) vastaanottaa elektronin, ja syntyy kloridi-ioni Cl miinus (2, 8, 8)." style="max-width:100%;font-size:24px">
   <circle cx="130" cy="140" r="36" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
@@ -467,14 +467,14 @@ Kun atomi luovuttaa elektronin, sille jää enemmän protoneja kuin elektroneja,
   <circle cx="450" cy="104" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
   <circle cx="450" cy="176" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
   <circle cx="450" cy="140" r="62" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
-  <circle cx="474" cy="83" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="507.5" cy="116.5" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="507" cy="164" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="473.5" cy="197.5" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="426" cy="197" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="392.5" cy="163.5" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="393" cy="116" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="426.5" cy="82.5" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="474" cy="83" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="507.5" cy="116.5" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="507" cy="164" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="473.5" cy="197.5" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="426" cy="197" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="392.5" cy="163.5" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="393" cy="116" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="426.5" cy="82.5" r="8" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
   <circle cx="450" cy="140" r="26" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="409" y="125.5" width="82" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Na}^+$</div></foreignObject>
   <line x1="240" y1="140" x2="335" y2="140" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -541,7 +541,9 @@ Kun atomi luovuttaa elektronin, sille jää enemmän protoneja kuin elektroneja,
 
 Liekki antaa atomille energiaa, ja ulkoelektroni siirtyy ylemmälle energiatasolle. Sanotaan, että atomi on **virittynyt**. Elektroni palaa pian alemmalle tasolle, ja ylimääräinen energia vapautuu valona.
 
-Energiatasojen väliset erot ovat jokaisella alkuaineella omat. Siksi myös valon värit ovat alkuaineelle ominaiset. Kuorimalli kertoo tasoista vain pääpiirteet: tarkemmin energiatasoja on enemmän kuin kuoria.
+Energiatasojen väliset erot ovat jokaisella alkuaineella omat. Kun elektroni palaa alemmalle tasolle, energiaero vapautuu valohiukkasena eli **fotonina**. Fotonin energia ratkaisee valon aallonpituuden eli värin: suuri energiaero näkyy esimerkiksi sinisenä, pieni punaisena. Siksi jokaisella alkuaineella on omat värinsä.
+
+Kuorimalli kertoo energiatasoista vain pääpiirteet: todellisuudessa energiatasoja on enemmän kuin kuoria.
 
 <svg data-fig="viritys" viewBox="0 0 600 380" role="img" aria-label="Kaksi energiatasoa kahdessa vaiheessa. Vasemmalla atomi saa energiaa ja elektroni siirtyy alemmalta energiatasolta ylemmälle. Oikealla elektroni palaa alemmalle tasolle, ja atomi lähettää energian valona." style="max-width:100%;font-size:24px">
   <line x1="300" y1="20" x2="300" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
@@ -569,13 +571,13 @@ Energiatasojen väliset erot ovat jokaisella alkuaineella omat. Siksi myös valo
   <foreignObject x="310" y="330.5" width="280" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{2. valon lähettäminen}$</div></foreignObject>
 </svg>
 
-Myös ilotulitteiden värit syntyvät näin, kun metallisuolojen atomit virittyvät ja lähettävät valoa.
+Ilotulitteiden punainen, vihreä ja keltainen väri syntyvät samalla periaatteella: metallisuoloista syntyvät atomit ja molekyylit virittyvät ja lähettävät valoa.
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-3-fireworks.webp" alt="Valkoisia ja kullanvärisiä ilotulituspurkauksia yötaivaalla."><figcaption>Ilotulitus Washingtonissa heinäkuussa 2026.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-3-fireworks.webp" alt="Valkoisia ja kullanvärisiä ilotulituspurkauksia yötaivaalla."><figcaption>Ilotulitus Washingtonissa heinäkuussa 2026. Valkoinen ja kullanvärinen valo on pääosin kuumien hiukkasten hehkua.</figcaption></figure>
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-3-flames.webp" alt="Neljä Bunsen-polttimen liekkiä vierekkäin: karmiininpunainen, keltainen, vaaleanvioletti ja oranssi."><figcaption>Liekkikoe vasemmalta oikealle: litiumkloridi, natriumkloridi, kaliumkloridi ja kalsiumkloridi.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-3-flames.webp" alt="Neljä Bunsen-polttimen liekkiä vierekkäin: karmiininpunainen, keltainen, vaaleanvioletti ja oranssi."><figcaption>Liekkikoe vasemmalta oikealle: litiumkloridi (karmiininpunainen), natriumkloridi (keltainen), kaliumkloridi (vaaleanvioletti) ja kalsiumkloridi (oranssi).</figcaption></figure>
 
-Kun tällaista valoa katsotaan spektroskoopilla, näkyy erillisiä värillisiä viivoja. Tätä sanotaan **viivaspektriksi**.
+Kun atomien lähettämää valoa katsotaan spektroskoopilla, näkyy erillisiä värillisiä viivoja. Tätä sanotaan **viivaspektriksi**.
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-3-spectrum.webp" alt="Heliumin valon viivaspektri: mustalla taustalla erillisiä violetteja, sinisiä, vihreitä, keltaisia ja punaisia viivoja."><figcaption>Heliumin viivaspektri. Jokainen viiva syntyy tietystä energiatasojen erosta.</figcaption></figure>
 
@@ -685,7 +687,9 @@ Kun $Z$ on $1$–$20$, kuoret täyttyvät järjestyksessä $2$, $8$, $8$, $2$. E
 
 ## Esimerkki
 
-Natriumatomin merkintä on $\ce{^{23}_{11}Na}$ ja kalsiumionin $\ce{^{40}_{20}Ca^2+}$. a) Kuinka monta protonia, neutronia ja elektronia natriumatomissa on, ja miten elektronit jakautuvat kuorille? b) Kuinka monta elektronia kalsiumionissa on, ja miten ne jakautuvat kuorille?
+Natriumatomin merkintä on $\ce{^{23}_{11}Na}$ ja kalsiumionin $\ce{^{40}_{20}Ca^2+}$. a) Kuinka monta protonia, neutronia ja elektronia natriumatomissa on, ja miten elektronit jakautuvat kuorille?
+
+b) Kuinka monta elektronia kalsiumionissa on, ja miten ne jakautuvat kuorille?
 
 <!-- vaihe -->
 
@@ -694,11 +698,11 @@ Natriumatomin merkintä on $\ce{^{23}_{11}Na}$ ja kalsiumionin $\ce{^{40}_{20}Ca
 - natriumatomi: $Z = 11$, $A = 23$, neutraali eli $q = 0$
 - kalsiumioni: $Z = 20$, $q = +2$
 
-Kysytään natriumatomin hiukkasten lukumäärät ja kummankin hiukkasen kuorimalli.
+Kysytään natriumatomin protonien, neutronien ja elektronien lukumäärät, kalsiumionin elektronien lukumäärä sekä kummankin kuorimalli.
 
 <!-- vaihe -->
 
-**Periaate.** Järjestysluku kertoo protonien lukumäärän, ja massaluku on protonien ja neutronien summa. Varaus kertoo, kuinka monta elektronia vähemmän kuin protoneja on. Elektronit täyttävät kuoret järjestyksessä K, L, M, N.
+**Periaate.** Järjestysluku kertoo protonien lukumäärän, ja massaluku on protonien ja neutronien summa. Varaus kertoo, kuinka paljon elektronien lukumäärä poikkeaa protonien lukumäärästä ja kumpaan suuntaan. Elektronit täyttävät kuoret järjestyksessä K, L, M, N.
 
 <!-- vaihe -->
 
@@ -726,7 +730,7 @@ Kalsiumionissa on $18$ elektronia, ja sen kuorimalli on $2$, $8$, $8$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Natriumilla on yksi ulkoelektroni, mikä sopii sen paikkaan jaksollisen järjestelmän ensimmäisessä ryhmässä. Kalsiumioni on luovuttanut kaksi ulkoelektronia, joten se on positiivinen ja sen uloimmalla kuorella on kahdeksan elektronia.
+**Järkevyys.** Natriumin kuorilla on yhteensä $2 + 8 + 1 = 11$ elektronia, yhtä monta kuin ytimessä on protoneja. Kalsiumioni on luovuttanut kaksi ulkoelektronia, joten se on positiivinen ja sen uloimmalla kuorella on kahdeksan elektronia.
 
 ## Yleinen virhekäsitys
 

@@ -6,6 +6,8 @@ from figlib import (Fig, INK, MUTED, WHITE, RULE, GLASS, HEAT, HEAT_LIGHT, HOT, 
 import herolib as H
 
 VIOLET = "#7048e8"
+LIGHT_VIOLET = "#c5b3f6"  # potassium flame: pale violet
+YELLOW = "#ffd43b"        # sodium light: clearly yellow, not the peach of HEAT_LIGHT
 PROTON, NEUTRON, ELECTRON = HOT, ALUMINIUM, COLD
 
 
@@ -37,8 +39,8 @@ def shells(f, cx, cy, counts, radii, symbol=None, er=8, core=22, fill=SAND_LIGHT
 
 
 def hero():
-    f = Fig("ke13-hero", 600, "Kuvitus: yötaivaalla räjähtää punainen, vihreä ja keltainen ilotulite. Suurennuksessa näkyy atomi, "
-            "jossa on ydin ja sen ympärillä kuorilla elektroneja. Suurennos ei ole mittakaavassa.", width=1200, hero=True)
+    f = Fig("ke13-hero", 600, "Kuvitus: yötaivaalla räjähtää punainen, vihreä ja keltainen ilotulite. Keltaisen ilotulitteen suurennuksessa "
+            "näkyy natriumatomi, jossa on ydin ja sen ympärillä kuorilla elektroneja. Suurennos ei ole mittakaavassa.", width=1200, hero=True)
     H.space(f, seed=3, count=60)
     def burst(cx, cy, r, color, k0):
         for k in range(18):
@@ -50,8 +52,8 @@ def hero():
             f.circle(x1 + 12 * math.cos(a), y1 + 12 * math.sin(a), 6, color)
         f.circle(cx, cy, 12, WHITE)
     burst(190, 170, 130, HOT, 1)
-    burst(470, 270, 110, GOOD_LIGHT, 2)
-    burst(300, 80, 60, HEAT_LIGHT, 3)
+    burst(470, 270, 110, YELLOW, 2)
+    burst(300, 80, 60, GOOD_LIGHT, 3)
     for x, y in ((190, 600), (470, 600)):
         f.path(f"M{x},{y} Q{x - 20},{y - 180} {x},{330 if x == 190 else 420}", stroke=HEAT_LIGHT, w=3, extra='stroke-dasharray="4 10"')
     f.circle(470, 270, 26, "none", WHITE, 4)
@@ -133,7 +135,7 @@ def ionit():
             "natriumioni Na plus (2, 8). Alhaalla klooriatomi (2, 8, 7) vastaanottaa elektronin, ja syntyy kloridi-ioni Cl miinus (2, 8, 8).")
     rad = (36, 62, 88)
     shells(f, 130, 140, (2, 8, 1), rad, r"\mathrm{Na}", highlight=True, core=20)
-    shells(f, 450, 140, (2, 8), rad[:2], r"\mathrm{Na}^+", core=26)
+    shells(f, 450, 140, (2, 8), rad[:2], r"\mathrm{Na}^+", highlight=True, core=26)
     f.arrow(240, 140, 350, 140, INK, 3, 16)
     f.tex(295, 105, r"-\,1\,\text{e}^-", "middle", w=120)
     f.circle(295, 185, 9, HEAT, INK, 1.5)
@@ -250,21 +252,25 @@ def flame(f, cx, base, color, h=110):
 
 
 def t_liekki():
-    f = Fig("ke13-liekki", 330, "Liekkikokeen tulokset kuvana (piirros): litiumkloridin liekki on karmiininpunainen, natriumkloridin keltainen, "
+    f = Fig("ke13-liekki", 660, "Liekkikokeen tulokset kuvana (piirros): litiumkloridin liekki on karmiininpunainen, natriumkloridin keltainen, "
             "kaliumkloridin vaaleanvioletti ja tuntemattoman näytteen X liekki karmiininpunainen.")
-    for cx, col, name in ((78, "#c92a2a", r"\text{LiCl}"), (228, HEAT_LIGHT, r"\text{NaCl}"), (378, VIOLET, r"\text{KCl}"), (528, "#c92a2a", r"\text{X}")):
-        flame(f, cx - 10, 210, col, 150)
-        f.tex(cx, 308, name, "middle", w=110)
+    for i, (col, name, seen) in enumerate((("#c92a2a", "LiCl", "karmiininpunainen"), (YELLOW, "NaCl", "keltainen"),
+                                           (LIGHT_VIOLET, "KCl", "vaaleanvioletti"), ("#c92a2a", "X", "karmiininpunainen"))):
+        cx, base, y = 150 + 300 * (i % 2), 170 + 330 * (i // 2), 265 + 330 * (i // 2)
+        flame(f, cx - 10, base, col, 140)
+        f.tex(cx, y, r"\text{%s}" % name, "middle", size=28, w=110)
+        f.tex(cx, y + 36, r"\text{%s}" % seen, "middle", w=280)
+    f.line(300, 24, 300, 630, RULE, 2, "6 6"); f.line(20, 322, 580, 322, RULE, 2, "6 6")
     return f.svg()
 
 
 LINES = {"H": ((410, VIOLET), (434, VIOLET), (486, COLD), (656, HOT)),
-         "He": ((447, COLD), (502, GOOD), (588, HEAT_LIGHT), (668, HOT)),
-         "Na": ((589, HEAT_LIGHT),)}
+         "He": ((447, COLD), (502, GOOD), (588, YELLOW), (668, HOT)),
+         "Na": ((589, YELLOW),)}
 
 
 def t_spektri():
-    f = Fig("ke13-spektri", 360, "Viivaspektrit piirroksena (viivojen paikat pyöristetty): vedyn, heliumin ja natriumin spektrit sekä näytteen X "
+    f = Fig("ke13-spektri", 372, "Viivaspektrit piirroksena (viivojen paikat pyöristetty): vedyn, heliumin ja natriumin spektrit sekä näytteen X "
             "spektri. Näytteessä X näkyvät viivat kohdissa 410, 434, 486, 589 ja 656 nanometriä.")
     sx = lambda lam: 130 + (lam - 400) / 300 * 420
     rows = (("H", LINES["H"]), ("He", LINES["He"]), ("Na", LINES["Na"]), ("X", LINES["H"] + LINES["Na"]))
