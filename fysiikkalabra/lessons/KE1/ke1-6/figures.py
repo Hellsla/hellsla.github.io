@@ -76,9 +76,11 @@ def hero():
         f.path(f"M{x + 40},340 H{x + w - 40} L{x + w},450 H{x} Z", fill, INK, 3)
     for cx in (130, 250, 500, 620, 860, 980):
         f.path(f"M{cx - 34},462 Q{cx},392 {cx + 34},462 Z", WHITE, METAL_EDGE, 2.5)
-    f.rect(40, 500, 1120, 24, SAND, INK, 3, 8)
-    beaker(f, 530, 352, 140, 148, 108)
-    f.path("M548,366 L548,470", stroke=WHITE, w=9, extra='stroke-linecap="round" stroke-opacity="0.8"')
+    for x in (90, 1084):
+        f.rect(x, 528, 26, 60, SAND_DARK, INK, 3)
+    f.rect(40, 498, 1120, 34, SAND, INK, 3, 8)
+    beaker(f, 676, 350, 128, 148, 108)
+    f.path("M694,364 L694,468", stroke=WHITE, w=9, extra='stroke-linecap="round" stroke-opacity="0.8"')
     return f.svg()
 
 
@@ -156,6 +158,8 @@ def dekantointi():
     f.path("M455,70 L455,255 Q455,290 490,290 Q525,290 525,255 L525,70", stroke=INK, w=3)
     f.line(448, 70, 532, 70, INK, 4)
     f.arrow(560, 110, 560, 270, INK, 3, 15)
+    f.path("M444,36 C444,60 530,62 537,42", stroke=INK, w=3, extra='stroke-linecap="round"')
+    f.path("M540,28 L546,48 L527,46 Z", INK)
     f.tex(490, 368, r"\text{sentrifugointi}", "middle", w=220)
     return f.svg()
 
@@ -413,8 +417,8 @@ def t_rf():
 
 
 def t_kolme():
-    f = Fig("ke16-tkolme", 400, "Kromatogrammi: lähtöviivalta vesi on noussut paperia pitkin ja vienyt väriä mukanaan. Paperilla on kolme "
-            "erivärisiä täplää eri korkeuksilla.")
+    f = Fig("ke16-tkolme", 400, "Kromatogrammi: lähtöviivalta vesi on noussut paperia pitkin ja vienyt väriä mukanaan. Paperilla on täpliä eri "
+            "korkeuksilla: ylimpänä oranssi, keskellä violetti ja alimpana sininen.")
     f.rect(230, 30, 140, 340, WHITE, INK, 3)
     f.line(230, 330, 370, 330, INK, 3, "8 6")
     f.line(230, 70, 370, 70, WATER, 4)

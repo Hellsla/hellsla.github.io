@@ -350,7 +350,7 @@
   {
    "id": "ke1-6-L2-06",
    "level": 2,
-   "text": "Kuvassa on kolmen näytteen kromatogrammi. Näytteet 1, 2 ja 3 ajettiin samassa kokeessa. Missä näytteissä voi olla sama väriaine?",
+   "text": "Kuvassa on kolmen näytteen kromatogrammi. Näytteet 1, 2 ja 3 tutkittiin samalla paperilla samassa kokeessa. Missä näytteissä voi olla sama väriaine?",
    "answer": "Näytteissä 1 ja 3",
    "unit": "",
    "tolerance": 0.02,
@@ -433,16 +433,16 @@
      "correct": true
     },
     {
-     "text": "1 suodatus, 2 magneettierotus, 3 haihdutus, 4 korkkimurskan kerääminen pinnalta",
-     "feedback": "Seos on aluksi kuiva, joten sitä ei voi heti suodattaa."
+     "text": "1 magneettierotus, 2 suodatus, 3 korkkimurskan kerääminen pinnalta, 4 haihdutus",
+     "feedback": "Jos seos suodatetaan ennen korkin keräämistä, korkki jää suodatinpaperille hiekan sekaan."
     },
     {
-     "text": "1 haihdutus, 2 suodatus, 3 magneettierotus, 4 dekantointi",
-     "feedback": "Kuivasta seoksesta ei voi haihduttaa mitään, eikä suolaa saada erilleen dekantoimalla."
+     "text": "1 magneettierotus, 2 korkkimurskan kerääminen pinnalta, 3 haihdutus, 4 suodatus",
+     "feedback": "Jos vesi haihdutetaan ennen suodatusta, suola jää taas hiekan sekaan."
     },
     {
-     "text": "1 magneettierotus, 2 suodatus, 3 korkkimurskan kerääminen pinnalta, 4 tislaus",
-     "feedback": "Jos seos suodatetaan ensin, korkki ja hiekka jäävät samalle paperille."
+     "text": "1 magneettierotus, 2 korkkimurskan kerääminen pinnalta, 3 suodatus, 4 dekantointi",
+     "feedback": "Dekantointi erottaa pohjalle laskeutuneen aineen nesteestä. Veteen liuennutta suolaa se ei erota."
     }
    ]
   },
@@ -461,7 +461,7 @@
   {
    "id": "ke1-6-L3-03",
    "level": 3,
-   "text": "Opiskelija erotti $20{,}00\\,\\text{g}$ hiekan ja suolan seosta. Kuivaa hiekkaa saatiin $7{,}10\\,\\text{g}$ ja kuivaa suolaa $12{,}60\\,\\text{g}$. Toisella kerralla samasta määrästä seosta massojen summaksi saatiin $20{,}40\\,\\text{g}$. Miksi massojen summa voi ensimmäisellä kerralla olla seoksen massaa pienempi ja toisella kerralla sitä suurempi?",
+   "text": "Opiskelija erotti toisistaan hiekan ja suolan, joita oli seoksessa yhteensä $20{,}00\\,\\text{g}$. Kuivaa hiekkaa saatiin $7{,}10\\,\\text{g}$ ja kuivaa suolaa $12{,}60\\,\\text{g}$. Toisella kerralla hän otti saman määrän seosta, ja massojen summaksi tuli $20{,}40\\,\\text{g}$. Miksi massojen summa voi ensimmäisellä kerralla olla seoksen massaa pienempi ja toisella kerralla sitä suurempi?",
    "answer": "Ensimmäisessä osa aineesta jäi astioihin tai suodattimeen. Toisessa näyte jäi kosteaksi.",
    "unit": "",
    "tolerance": 0.02,

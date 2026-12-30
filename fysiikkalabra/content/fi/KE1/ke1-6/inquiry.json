@@ -29,7 +29,7 @@
     {
      "text": "Seos, jossa veteen on liuennut aineita kahvista.",
      "correct": true,
-     "feedback": "Juuri näin. Kahvissa on vettä ja siihen kahvista liuenneita aineita. Liuenneet aineet menevät suodattimen läpi veden mukana."
+     "feedback": "Juuri näin. Kahvissa on vettä ja siihen kahvista liuenneita aineita."
     },
     {
      "text": "Puhdas aine, koska suodatin on poistanut muut aineet.",
@@ -94,7 +94,7 @@
     },
     {
      "text": "Vain hiekka.",
-     "feedback": "Myös rautajauhe on liukenematonta, joten se jää suodattimelle. Vertaa simulaation suodatinpaikkaa."
+     "feedback": "Myös rautajauhe on liukenematonta, joten se jää suodattimelle. Katso simulaatiosta, mitä Suodattimella-kohtaan päätyy."
     },
     {
      "text": "Hiekka, rautajauhe ja suola.",
@@ -247,7 +247,7 @@
    ],
    "core": true,
    "title": "Johtopäätös",
-   "prompt": "Selitä kirjaamiesi tulosten perusteella, mitä menetelmiä käyttäisit ja missä järjestyksessä, kun haluat saada talteen rautajauheen, hiekan, suolan ja veden. Perustele järjestys.",
+   "prompt": "Selitä kirjaamiesi tulosten perusteella, mitä menetelmiä käyttäisit ja missä järjestyksessä, kun haluat saada talteen rautajauheen, hiekan, suolan ja veden. Perustele järjestys ja kerro, mihin ominaisuuseroon kukin menetelmä perustuu.",
    "model": "Ensin rautajauhe otetaan magneetilla, koska se on magneettista. Sitten seos suodatetaan: liukenematon hiekka jää suodattimelle ja suolaliuos menee läpi. Lopuksi suolaliuos tislataan, jolloin vesi saadaan talteen vastaanottimeen ja suola jää astiaan. Haihduttamalla vesi häviäisi ilmaan. Tulokset ovat simulaation mallin mukaisia: todellisuudessa osa aineista jää astioihin.",
    "criteria": [
     "Nimesin jokaisen menetelmän ja sen hyödyntämän ominaisuuden.",
@@ -260,7 +260,7 @@
    "stage": "tutki",
    "type": "explain",
    "title": "Koe: mitä tussissa on?",
-   "prompt": "Tee koe kotona tai luokassa. Voit tehdä sen myös myöhemmin.\n\nTarvitset vesiliukoisen mustan tussin, suodatinpaperiliuskan, juomalasin, vettä, viivaimen ja lyijykynän. Kaada lasiin vettä noin $1\\,\\text{cm}$:n korkeudelle.\n\nPiirrä tussilla piste paperiliuskalle. Kasta paperin alareuna veteen niin, että piste jää vedenpinnan yläpuolelle. Kun nostat paperin vedestä, merkitse heti lyijykynällä, mihin asti vesi ehti.\n\nMittaa viivaimella ja kirjaa värit, niiden matkat ja liuottimen matka. Mittaa molemmat matkat lähtöviivasta (pisteestä): aineen matka täplän keskelle ja liuottimen matka liuotinrintamaan (kohtaan, johon vesi ehti).\n\nKäytä liuottimena vain vettä. Älä käytä kotona muita liuottimia. Jos tussia tai vettä joutuu silmään, huuhtele silmää runsaalla vedellä. Kaada vesi lopuksi viemäriin ja laita paperi sekajätteeseen.\n\nKirjoita, mitä havaitsit ja onko tussin väri yksi aine.",
+   "prompt": "Tee koe kotona tai luokassa. Voit tehdä sen myös myöhemmin.\n\nTarvitset vesiliukoisen mustan tussin, suodatinpaperiliuskan, juomalasin, vettä, viivaimen ja lyijykynän. Kaada lasiin vettä noin $1\\,\\text{cm}$:n korkeudelle.\n\nPiirrä lyijykynällä lähtöviiva noin $2\\,\\text{cm}$:n päähän paperin alareunasta ja tee tussilla piste viivalle. Kasta paperin alareuna veteen niin, että piste jää vedenpinnan yläpuolelle. Nosta paperi vedestä, ennen kuin vesi ehtii yläreunaan, ja merkitse heti lyijykynällä, mihin asti vesi ehti.\n\nKirjaa värit. Mittaa viivaimella niiden matkat ja liuottimen matka. Mittaa molemmat matkat lähtöviivasta: aineen matka täplän keskelle ja liuottimen matka liuotinrintamaan (kohtaan, johon vesi ehti).\n\nKäytä liuottimena vain vettä. Älä käytä kotona muita liuottimia. Jos tussia tai vettä joutuu silmään, huuhtele silmää runsaalla vedellä. Kaada vesi lopuksi viemäriin ja laita paperi sekajätteeseen.\n\nKirjoita, mitä havaitsit ja onko tussin väri yksi aine.",
    "model": "Tulos riippuu tussista, paperista ja olosuhteista. Jos väri jakautuu usean värisiksi täpliksi, tussissa on useita väriaineita. Jos näkyy vain yksi täplä, et voi varmuudella sanoa, että väriaineita on vain yksi: kaksi väriainetta voi kulkea yhtä pitkälle.\n\nKunkin täplän kohdalla lasketaan $R_\\mathrm{f} = \\dfrac{s_\\text{aine}}{s_\\text{liuotin}}$. Arvoja verrataan vain saman kokeen sisällä.",
    "criteria": [
     "Kirjasin värit ja niiden matkat sekä liuottimen matkan.",
@@ -413,7 +413,7 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "3. Mitä kromatografiassa verrataan?",
-   "prompt": "Kaksi musteen täplää nousee paperilla eri korkeuksille. Selitä, mitä $R_\\mathrm{f}$-arvo kertoo ja miksi täplät päätyvät eri korkeuksille.",
+   "prompt": "Kaksi musteen täplää nousee paperilla eri korkeuksille. Selitä, mitä $R_\\mathrm{f}$-arvo kertoo ja miksi täplät päätyvät eri korkeuksille. Milloin kahta arvoa saa verrata?",
    "model": "$R_\\mathrm{f}$ on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla, molemmat lähtöviivasta. Aineet kulkevat eri matkat, koska ne eroavat siinä, kuinka hyvin ne kulkevat liuottimen mukana ja kuinka helposti ne tarttuvat paperiin. Kahta $R_\\mathrm{f}$-arvoa voi verrata, kun näytteet ovat olleet samassa kokeessa.",
    "criteria": [
     "Kerroin, että $R_\\mathrm{f}$ on aineen matka jaettuna liuottimen matkalla.",

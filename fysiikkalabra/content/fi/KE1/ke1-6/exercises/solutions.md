@@ -24,10 +24,10 @@
 **Mallivastaus:** Tislaus: liuos keitetään, ja höyrystynyt vesi tiivistetään jäähdyttimessä vastaanottimeen. Suola jää kolviin.
 
 ## ke1-6-L1-06
-**Annettu:** kromatogrammi, jossa on kolme erivärisiä täplää eri korkeuksilla
+**Annettu:** kromatogrammi, jossa on kolme eriväristä täplää eri korkeuksilla
 **Kysytty:** väriaineiden vähimmäismäärä
 **Periaate:** Eri väriaineet kulkevat paperilla eri matkat, joten erillisistä täplistä jokainen on eri väriaine.
-**Kaava:** $N = \text{täplien määrä}$, kun $N$ on väriaineiden vähimmäismäärä
+**Kaava:** Väriaineiden vähimmäismäärä $N$ on sama kuin täplien määrä: $N = \text{täplien määrä}$
 **Muunnokset:** Ei tarvita: lasketaan täpliä.
 **Sijoitus:** $N = 3$
 **Vastaus:** vähintään $3$ väriainetta. Lukumäärä on tarkka.
@@ -63,9 +63,13 @@
 **Annettu:** $m(\text{seos}) = 8{,}00\,\text{g}$, astia ja hiekka $50{,}50\,\text{g}$, tyhjä astia $45{,}30\,\text{g}$
 **Kysytty:** hiekan massaprosentti, yksikkö $\%$
 **Periaate:** Hiekan massa saadaan punnitusten erotuksena, ja massaprosentti on sen osuus seoksen massasta.
-**Kaava:** $$\begin{aligned} &m(\text{hiekka}) \\ &= m(\text{astia+hiekka}) \\ &\quad - m(\text{astia}) \\ &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \end{aligned}$$
+**Kaava:** $$\begin{aligned} &m(\text{hiekka}) \\ &= m(\text{astia+hiekka}) \\ &\quad - m(\text{astia}) \end{aligned}$$
+
+$$\begin{aligned} &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki massat ovat grammoina.
-**Sijoitus:** $$\begin{aligned} m(\text{hiekka}) &= m(\text{astia+hiekka}) \\ &\quad - m(\text{astia}) \\ &= 50{,}50\,\text{g} - 45{,}30\,\text{g} \\ &= 5{,}20\,\text{g} \\ &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \\ &= \dfrac{5{,}20\,\text{g}}{8{,}00\,\text{g}} \cdot 100\,\% \\ &= 65{,}0\,\% \end{aligned}$$
+**Sijoitus:** $$\begin{aligned} m(\text{hiekka}) &= m(\text{astia+hiekka}) \\ &\quad - m(\text{astia}) \\ &= 50{,}50\,\text{g} - 45{,}30\,\text{g} \\ &= 5{,}20\,\text{g} \end{aligned}$$
+
+$$\begin{aligned} &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \\ &= \dfrac{5{,}20\,\text{g}}{8{,}00\,\text{g}} \cdot 100\,\% \\ &= 65{,}0\,\% \end{aligned}$$
 **Vastaus:** $65{,}0\,\%$, kolme merkitsevää numeroa kuten massoissa.
 **Järkevyys:** $5{,}20\,\text{g}$ on vähän yli puolet $8{,}00\,\text{g}$:sta, joten tulos on yli $50\,\%$.
 
@@ -102,7 +106,7 @@
 ## ke1-6-L3-02
 **Kysytty:** menetelmien vertailu
 **Periaate:** Tislaus perustuu siihen, että vesi höyrystyy mutta suola ei. Käänteisosmoosi perustuu siihen, että kalvo läpäisee vesimolekyylit mutta pidättää suurimman osan ioneista.
-**Mallivastaus:** Molemmilla merivedestä saadaan vettä, josta suola on suurimmaksi osaksi tai kokonaan poissa. Tislauksessa vesi keitetään ja höyry tiivistetään, käänteisosmoosissa vesi puristetaan paineella kalvon läpi eikä sitä höyrystetä. Jos energiaa on vähän, suosittelen käänteisosmoosia, koska se kuluttaa yleensä selvästi vähemmän energiaa kuin tislaus.
+**Mallivastaus:** Molemmilla merivedestä saadaan vettä, josta suola on suurimmaksi osaksi tai kokonaan poissa. Tislauksessa vesi keitetään ja höyry tiivistetään, käänteisosmoosissa vesi puristetaan paineella kalvon läpi eikä sitä höyrystetä. Jos energiaa on vähän, suosittelen käänteisosmoosia, koska siinä vettä ei lämmitetä eikä höyrystetä, vaan tarvitaan vain painetta. Siksi se kuluttaa yleensä selvästi vähemmän energiaa kuin tislaus.
 
 ## ke1-6-L3-03
 **Kysytty:** eron syyt
@@ -117,6 +121,6 @@
 ## ke1-6-L3-05
 **Kysytty:** koesuunnitelma
 **Periaate:** Kromatografia erottaa väriaineet, jos ne kulkevat liuottimen mukana eri matkat.
-**Mallivastaus:** Liuotan värikuoren väriä pieneen määrään vettä. Piirrän paperille lähtöviivan lyijykynällä, teen väristä pisteen viivalle ja kastan paperin alareunan veteen niin, että piste jää pinnan yläpuolelle. Kirjaan täplien värit, niiden matkat ja liuottimen matkan ja lasken jokaisen täplän $R_\mathrm{f}$-arvon.
+**Mallivastaus:** Liuotan karkin kuoresta väriä pieneen määrään vettä. Piirrän paperille lähtöviivan lyijykynällä, teen väristä pisteen viivalle ja kastan paperin alareunan veteen niin, että piste jää pinnan yläpuolelle. Kirjaan täplien värit, niiden matkat ja liuottimen matkan ja lasken jokaisen täplän $R_\mathrm{f}$-arvon.
 
 Jos täpliä tulee useita, väriaineita on useita. Jos täpliä on vain yksi, väriaineita voi silti olla useampi, jos ne kulkevat yhtä pitkälle. Käytän liuottimena vain vettä.

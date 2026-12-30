@@ -30,14 +30,16 @@
   <path d="M586,462 Q620,392 654,462 Z" fill="#ffffff" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M826,462 Q860,392 894,462 Z" fill="#ffffff" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M946,462 Q980,392 1014,462 Z" fill="#ffffff" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="40" y="500" width="1120" height="24" rx="8" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
-  <path d="M530,352 L530,488 Q530,500 542,500 L658,500 Q670,500 670,488 L670,352 Z" fill="#eef5f9" stroke-linejoin="round"/>
-  <path d="M532,392 L668,392 L668,488 Q668,498 658,498 L542,498 Q532,498 532,488 Z" fill="#a9d1f0" stroke-linejoin="round"/>
-  <line x1="532" y1="392" x2="668" y2="392" stroke="#2f74b5" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M530,352 L530,488 Q530,500 542,500 L658,500 Q670,500 670,488 L670,352" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="523" y1="352" x2="534" y2="352" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <line x1="666" y1="352" x2="677" y2="352" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M548,366 L548,470" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="90" y="528" width="26" height="60" fill="#e9c98a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="1084" y="528" width="26" height="60" fill="#e9c98a" stroke="#1f2933" stroke-width="3"/>
+  <rect x="40" y="498" width="1120" height="34" rx="8" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <path d="M676,350 L676,486 Q676,498 688,498 L792,498 Q804,498 804,486 L804,350 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M678,390 L802,390 L802,486 Q802,496 792,496 L688,496 Q678,496 678,486 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <line x1="678" y1="390" x2="802" y2="390" stroke="#2f74b5" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M676,350 L676,486 Q676,498 688,498 L792,498 Q804,498 804,486 L804,350" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="669" y1="350" x2="680" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="800" y1="350" x2="811" y2="350" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M694,364 L694,468" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
 </svg>
 
 ## Ydinajatus
@@ -181,18 +183,20 @@ Kun sameaa vettä seisotetaan, vettä tiheämpi liukenematon aine vajoaa vähite
   <line x1="448" y1="70" x2="532" y2="70" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
   <line x1="560" y1="110" x2="560" y2="256" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M560,270 L553,255 L567,255 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M444,36 C444,60 530,62 537,42" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M540,28 L546,48 L527,46 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="380" y="353.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sentrifugointi}$</div></foreignObject>
 </svg>
 
-**Sentrifugoinnissa** näyteputkea pyöritetään nopeasti. Kiinteä aine painuu putken pohjalle paljon nopeammin kuin itsestään. Verinäytteestä erotetaan näin verisolut.
+**Sentrifugoinnissa** näyteputkea pyöritetään nopeasti. Kiinteä aine painuu putken pohjalle paljon nopeammin kuin pelkästään seisottamalla. Verinäytteestä erotetaan näin verisolut.
 
 Jätevedenpuhdistuksessa kiintoainetta erotetaan muun muassa laskeutuksella.
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-puhdistamon-altaat.webp" alt="Ilmakuva jätevedenpuhdistamosta, jossa on useita pyöreitä altaita."><figcaption>Jätevedenpuhdistamo Massachusettsissa ilmasta.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-puhdistamon-altaat.webp" alt="Ilmakuva jätevedenpuhdistamosta, jossa on useita pyöreitä altaita."><figcaption>Ilmakuva jätevedenpuhdistamosta Massachusettsissa.</figcaption></figure>
 
 ### Magneettisuus
 
-Magneetti vetää puoleensa rautaa mutta ei hiekkaa eikä suolaa. Rautajauhe voidaan siksi nostaa seoksesta magneetilla.
+Magneetti vetää puoleensa rautaa mutta ei hiekkaa eikä suolaa. Rautajauhe voidaan siksi nostaa seoksesta magneetilla. Rautajauhetta ei puhalleta.
 
 <svg data-fig="magneetti" viewBox="0 0 600 320" role="img" aria-label="Magneettinen erotus: hevosenkenkämagneetti nostaa rautajauheen hiekan joukosta. Hiekka jää astian pohjalle." style="max-width:100%;font-size:24px">
   <path d="M100,190 L100,278 Q100,290 112,290 L418,290 Q430,290 430,278 L430,190 Z" fill="#eef5f9" stroke-linejoin="round"/>
@@ -432,13 +436,13 @@ Laboratoriossa uutetaan usein **erotussuppilossa** kahdella nesteellä, jotka ei
   <foreignObject x="6" y="141.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{malja}$</div></foreignObject>
 </svg>
 
-Meren äärellä suolaa saadaan altaissa, joissa aurinko ja tuuli haihduttavat veden.
+Meren rannalla suolaa tuotetaan altaissa, joista aurinko ja tuuli haihduttavat veden.
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-6-suola-altaat-rannikolla.webp" alt="Ilmakuva rannikolta, jossa on suorakulmaisia altaita eri väreissä: sinertäviä, vaaleanpunaisia ja ruskehtavia."><figcaption>Merisuolan haihdutusaltaita Margherita di Savoiassa Italiassa. Altaisiin johdetusta merivedestä haihtuu vesi, ja suola jää jäljelle.</figcaption></figure>
 
 Suolaa voidaan saada haihduttamalla myös maan alta pumpatusta suolavedestä.
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-suola-altaat-avaruudesta.webp" alt="Avaruusasemalta otettu kuva suurista altaista kuivan maaston keskellä, osa punertavia."><figcaption>Haihdutusaltaita Botswanassa Kansainväliseltä avaruusasemalta kuvattuina. Pohjan alta pumpattavasta suolavedestä haihdutetaan soodaa ja suolaa. Punainen väri tulee suolaisessa vedessä viihtyvistä levistä.</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-6-suola-altaat-avaruudesta.webp" alt="Avaruusasemalta otettu kuva suurista altaista kuivan maaston keskellä, osa punertavia."><figcaption>Haihdutusaltaita Botswanassa Kansainväliseltä avaruusasemalta kuvattuina. Maan alta pumpattavasta suolavedestä saadaan haihduttamalla soodaa ja suolaa. Punainen väri tulee suolaisessa vedessä viihtyvistä levistä.</figcaption></figure>
 
 **Tislaus** toimii, kun aineet höyrystyvät eri lämpötiloissa. Kun halutaan talteen vesi, liuos keitetään, höyry johdetaan jäähdyttimeen ja se tiivistyy takaisin nesteeksi. Suola jää kolviin.
 
@@ -590,7 +594,7 @@ Tarvitset suojalasit, vaa'an, kaksi keitinlasia, lasisauvan, suppilon, suodatinp
 4. Kuivaa hiekka ja suodatinpaperi, punnitse ne yhdessä ja vähennä paperin massa.
 5. Haihduta suodos maljassa ja kuivaa suola. Anna maljan jäähtyä ennen punnitsemista. Punnitse malja ja suola ja vähennä maljan massa.
 
-Kirjaa seoksen, suodatinpaperin, maljan, kuivan hiekan ja kuivan suolan massa. Vaaka mittaa vain sen massan, joka kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen, ja suodattimeen jäänyt tai roiskunut aine liian pienen. Vertaa hiekan ja suolan massojen summaa seoksen massaan.
+Kirjaa seoksen, suodatinpaperin, maljan, kuivan hiekan ja kuivan suolan massa. Vaaka mittaa vain sen massan, joka kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen, ja suodattimeen jäänyt tai roiskunut aine liian pienen. Vertaa hiekan ja suolan massojen summaa seoksen massaan. Laske lopuksi hiekan massaprosentti.
 
 **Turvallisuus.** Käytä suojalaseja koko työn ajan. Haihdutuksessa käytetään mietoa lämmitystä. Seosta ei haihduteta kuivaksi kovalla lämmöllä, koska suola roiskuu. Kuumaa astiaa käsitellään pihdeillä.
 
@@ -598,13 +602,13 @@ Jos saat palovamman, jäähdytä sitä heti viileällä juoksevalla vedellä. Ke
 
 Tislaus tehdään vain opettajan näytöksenä. Tislauksessa käytetään kiehumakiviä, eikä laitteisto saa olla umpinainen.
 
-Hiekka laitetaan sekajätteeseen ja pieni määrä ruokasuolaliuosta viemäriin koulun ohjeen mukaan. Käytetty suodatinpaperi laitetaan sekajätteeseen hiekan mukana. Rautajauhetta ei puhalleta.
+Hiekka laitetaan sekajätteeseen ja pieni määrä ruokasuolaliuosta viemäriin koulun ohjeen mukaan. Käytetty suodatinpaperi laitetaan sekajätteeseen hiekan mukana.
 
 ### Kromatografia
 
 **Kromatografia** erottaa aineet sen mukaan, kuinka hyvin ne kulkevat liuottimen mukana. Paperikromatografiassa pitkälle nousee aine, joka kulkee helposti liuottimen mukana. Paperiin herkästi tarttuva aine jää alemmas.
 
-Paperille piirretään piste **lähtöviivalle**. Paperin alareuna kastetaan liuottimeen niin, että piste jää pinnan yläpuolelle. Liuotin nousee paperia pitkin ja vie väriaineita mukanaan. Kohtaa, johon liuotin on ehtinyt, sanotaan **liuotinrintamaksi**.
+Paperille piirretään **lähtöviiva** ja sille piste. Paperin alareuna kastetaan liuottimeen niin, että piste jää pinnan yläpuolelle. Liuotin nousee paperia pitkin ja vie väriaineita mukanaan. Kohtaa, johon liuotin on ehtinyt, sanotaan **liuotinrintamaksi**.
 
 <svg data-fig="kromatografia" viewBox="0 0 600 410" role="img" aria-label="Paperikromatografia kolmessa vaiheessa. 1: paperille on piirretty musta piste lähtöviivalle, joka on vedenpinnan yläpuolella. 2: vesi nousee paperia pitkin ja vie väriä mukanaan. 3: väri on jakautunut eri värisiksi täpliksi eri korkeuksille." style="max-width:100%;font-size:24px">
   <path d="M20,200 L20,318 Q20,330 32,330 L138,330 Q150,330 150,318 L150,200 Z" fill="#eef5f9" stroke-linejoin="round"/>
@@ -687,7 +691,7 @@ $R_\mathrm{f}$ riippuu paperista, liuottimesta ja olosuhteista. Siksi vertaa vai
 
 ## Esimerkki
 
-Suolaa ja hiekkaa sisältävää seosta punnittiin $12{,}50\,\text{g}$. Suola liuotettiin veteen, seos suodatettiin, ja hiekka huuhdeltiin ja kuivattiin. Suodos haihdutettiin ja suola kuivattiin. Kuivan hiekan massa oli $4{,}30\,\text{g}$ ja kuivan suolan $8{,}10\,\text{g}$. Mikä on hiekan massaprosentti seoksessa?
+Hiekan ja suolan seosta punnittiin $12{,}50\,\text{g}$. Suola liuotettiin veteen, seos suodatettiin, ja hiekka huuhdeltiin ja kuivattiin. Suodos haihdutettiin ja suola kuivattiin. Kuivan hiekan massa oli $4{,}30\,\text{g}$ ja kuivan suolan $8{,}10\,\text{g}$. Mikä on hiekan massaprosentti seoksessa?
 
 <!-- vaihe -->
 
@@ -701,7 +705,7 @@ Kysytään hiekan massaprosenttia.
 
 <!-- vaihe -->
 
-**Periaate.** Suodatus erottaa liukenemattoman hiekan liuenneesta suolasta, koska niiden hiukkaskoko on eri. Massaprosentti saadaan, kun hiekan massaa verrataan koko seoksen massaan.
+**Periaate.** Suodatus erottaa liukenemattoman hiekan liuenneesta suolasta, koska niiden hiukkaset ovat eri kokoisia. Massaprosentti saadaan, kun hiekan massaa verrataan koko seoksen massaan.
 
 <!-- vaihe -->
 
@@ -731,21 +735,21 @@ Kysytään hiekan massaprosenttia.
 
 <!-- vaihe -->
 
-**Tulos.** Hiekan massaprosentti on $34{,}4\,\%$. Kolme merkitsevää numeroa vastaa punnitun hiekan massaa.
+**Tulos.** Hiekan massaprosentti on $34{,}4\,\%$. Vastauksessa on kolme merkitsevää numeroa, kuten hiekan massassa.
 
 <!-- vaihe -->
 
 **Järkevyys.** Noin kolmasosa seoksesta on hiekkaa, ja tulos on välillä $0\,\%$–$100\,\%$.
 
-Hiekan ja suolan massojen summa on $12{,}40\,\text{g}$. Siitä puuttuu $0{,}10\,\text{g}$, koska osa aineesta voi jäädä suodattimeen tai astioihin.
+Hiekan ja suolan massojen summa on $12{,}40\,\text{g}$. Se on $0{,}10\,\text{g}$ vähemmän kuin seoksen massa, koska osa aineesta voi jäädä suodattimeen tai astioihin.
 
 ## Yleinen virhekäsitys
 
-Suodatus ei poista veteen liuenneita aineita. Kirkas suodos ei siksi ole puhdasta eikä juotavaa vettä.
+Suodatus ei poista veteen liuenneita aineita. Kirkaskaan suodos ei siksi ole varmasti puhdasta tai juotavaa vettä.
 
 Haihdutuksessa vesi höyrystyy, mutta liuennut suola jää astiaan. Erottaminen ei ole kemiallinen reaktio.
 
-Sama aine ei anna aina samaa $R_\mathrm{f}$-arvoa: arvo riippuu kokeen olosuhteista.
+Aineen $R_\mathrm{f}$-arvo ei ole aina sama, koska se riippuu kokeen olosuhteista.
 
 ## Tiivistelmä
 

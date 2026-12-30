@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 01ed9aa687d7f216
+CONTENT-HASH: 52fe6c3aa4a7d0fb
 
 ## Blocking
 
 ## Polish
-- exercises.json:258 — mass percent, a slot goal, is calculated in only one exercise (L2-02) and no level 1 task — add a one-formula level 1 task with the next free id.
-- exercises.json:493 — L3-04 states the solubility that answers its own "miksi", so it is not level 3 — ask the student to choose the solvent from a small solubility table and plan both steps.
-- exercises.json:403 — L2-07 repeats the lesson's opening coffee phenomenon, whose retrieval feedback already explains the filtering — use another context (for example yrttihauduke in a siivilä).
-- solutions.md:35 — "$N = N_\text{täplät}$" is an empty formula — keep the principle and the count in words if check_solutions.py allows it.
-- solutions.md:115 — "Liuottimena käytetään vain vettä; kotona ei muita liuottimia" is clumsy and does not belong in a plan that is not carried out — "Käytän liuottimena vettä."
+- lessons/KE1/ke1-6/figures.py:416 — the description of the L1-06 figure says "kolme ... täplää", which is the answer, and "kolme erivärisiä" is ungrammatical — list the spots instead: "Paperilla on täpliä eri korkeuksilla: ylimpänä oranssi, keskellä violetti ja alimpana sininen."
+- content/fi/KE1/ke1-6/exercises/solutions.md:27 — "kolme erivärisiä täplää" — "kolme eriväristä täplää".
+- content/fi/KE1/ke1-6/exercises/solutions.md:105 — the recommendation does not say why reverse osmosis needs less energy — "... koska vettä ei tarvitse höyrystää, joten se kuluttaa yleensä selvästi vähemmän energiaa kuin tislaus."
+- content/fi/KE1/ke1-6/exercises/exercises.json:418 — L3-01 is easier than level 3: a dry mixture rules out the distractors starting with suodatus or haihdutus at once — make all distractors start with magneettierotus and differ in the order or method of steps 2–4.
 
 ## Checked
 - 8 + 7 + 5 exercises; none copies the worked example's numbers.
-- Choice feedback names the misconception behind each wrong option.
-- Figures for L1-02 to L1-07, L2 and L3-01 are needed, legible and do not mark the answer.
-- L2-04 apparatus has one visible error (thermometer in the liquid).
+- Choice feedback names the error behind each wrong option.
+- Task figures are needed, legible at 390 px and do not mark the answer visually.
+- L2-04 apparatus has one visible error (thermometer bulb in the liquid).
+- Mass percent practised at level 1 (L1-08) and level 2 (L2-02).
+- L3-04 has a solubility table the student must interpret.
 - L2-01 and L2-02 solutions can be followed step by step.
