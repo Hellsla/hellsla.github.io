@@ -473,7 +473,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The radiation does not stop; its dose rate decreases to the order of magnitude of the background, and farther out it can no longer be distinguished from the random variation of the background. The reasoning is wrong, but distance is a good means of protection."
+              "detail": "The radiation does not stop; its dose rate decreases to the order of magnitude of the background, and farther out it can no longer be distinguished from the random variation of the background with this counting time. The reasoning is wrong, but distance is a good means of protection."
             }
           ]
         }

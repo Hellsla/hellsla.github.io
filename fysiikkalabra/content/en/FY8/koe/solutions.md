@@ -623,7 +623,7 @@ The state of an electron confined around the nucleus is a standing wave, and onl
 **Substitution:** $\Delta N_\text{net} = \sqrt{870 + 80} = 31$ and $\dfrac{31}{870 - 80} = \dfrac{31}{790} \approx 0.039$
 **Answer:** The relative uncertainty is about $3.9\,\%$. The points are well on a line, so the model fits the measured range $0\text{–}24\,\text{mm}$, but the result $32\,\text{mm}$ is extrapolation outside the measured range.
 
-The model assumes a narrow beam of radiation of one energy; real radiation also contains scattered radiation, and in a thick shield the attenuation may differ from this. For safety the shield should be chosen thicker than the value calculated with the model, for example $35\,\text{mm}$ thick, or the measurement should be repeated at greater thicknesses.
+The model assumes a narrow beam of radiation of one energy; real radiation also contains scattered radiation, and in a thick shield the attenuation may differ from this. For safety the shield should be chosen thicker than the thickness calculated with the model, for example $35\,\text{mm}$ thick, or the measurement should be repeated at greater thicknesses.
 **Reasonableness:** The uncertainty decreases as the number grows: four times the measuring time would quadruple the number of pulses and halve the relative uncertainty.
 
 ### Yleisiä virheitä

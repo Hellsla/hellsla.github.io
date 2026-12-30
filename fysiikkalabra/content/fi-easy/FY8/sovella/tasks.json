@@ -473,7 +473,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Säteily ei lopu. Sen annosnopeus pienenee taustan suuruusluokkaan, eikä sitä kauempana enää erota taustan satunnaisesta vaihtelusta. Päättely on väärä, mutta etäisyys on silti hyvä suojautumiskeino."
+              "detail": "Säteily ei lopu. Sen annosnopeus pienenee taustan suuruusluokkaan, eikä sitä kauempana tällä laskenta-ajalla enää erota taustan satunnaisesta vaihtelusta. Päättely on väärä, mutta etäisyys on silti hyvä suojautumiskeino."
             }
           ]
         }
