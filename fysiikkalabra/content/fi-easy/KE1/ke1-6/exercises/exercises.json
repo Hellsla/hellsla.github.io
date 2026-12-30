@@ -188,7 +188,7 @@
       "choices": [
         {
           "text": "Aineet eivät muutu toisiksi aineiksi.",
-          "feedback": "Oikein: erottaminen on fysikaalista.",
+          "feedback": "Oikein: erottaminen on fysikaalista, eli uusia aineita ei synny.",
           "correct": true
         },
         {
@@ -462,7 +462,7 @@
       "id": "ke1-6-L3-03",
       "level": 3,
       "text": "Opiskelija erotti toisistaan hiekan ja suolan. Seosta oli yhteensä $20{,}00\\,\\text{g}$. Kuivaa hiekkaa saatiin $7{,}10\\,\\text{g}$ ja kuivaa suolaa $12{,}60\\,\\text{g}$. Toisella kerralla hän otti saman määrän seosta, ja massojen summaksi tuli $20{,}40\\,\\text{g}$. Miksi massojen summa voi ensimmäisellä kerralla olla pienempi kuin seoksen massa ja toisella kerralla suurempi?",
-      "answer": "Ensimmäisessä osa aineesta jäi astioihin tai suodattimeen. Toisessa näyte jäi kosteaksi.",
+      "answer": "Ensimmäisellä kerralla osa aineesta jäi astioihin tai suodattimeen. Toisella kerralla näyte jäi kosteaksi.",
       "unit": "",
       "tolerance": 0.02,
       "kind": [
@@ -473,7 +473,7 @@
     {
       "id": "ke1-6-L3-04",
       "level": 3,
-      "text": "Appelsiinin kuoriraasteessa on tuoksuaineita, sokeria ja liukenematonta kuitua. Taulukossa näkyy, miten aineet liukenevat veteen ja etanoliin. Haluat liuoksen, jossa on tuoksuaineita mutta mahdollisimman vähän sokeria. Kumman liuottimen valitset? Miten saat raasteen erilleen liuoksesta? Perustele.",
+      "text": "Appelsiinin raastetussa kuoressa (kuoriraasteessa) on tuoksuaineita, sokeria ja liukenematonta kuitua. Taulukossa näkyy, miten aineet liukenevat veteen ja etanoliin. Haluat liuoksen, jossa on tuoksuaineita mutta mahdollisimman vähän sokeria. Kumman liuottimen valitset? Miten saat raasteen erilleen liuoksesta? Perustele.",
       "answer": "Etanoli. Raaste suodatetaan pois.",
       "unit": "",
       "tolerance": 0.02,

@@ -130,7 +130,7 @@
     {
       "id": "ke1-6-L1-05",
       "level": 1,
-      "text": "Pure water is to be collected from salt water. Which method is suitable?",
+      "text": "You want to collect pure water from salt water. Which method is suitable?",
       "answer": "distillation",
       "unit": "",
       "tolerance": 0.02,
@@ -161,7 +161,7 @@
     {
       "id": "ke1-6-L1-06",
       "level": 1,
-      "text": "The picture shows the chromatogram of a sample. At least how many different dyes does the sample contain according to it?",
+      "text": "The picture shows the chromatogram of a sample. According to the chromatogram, what is the smallest number of different dyes in the sample?",
       "answer": 3,
       "unit": "",
       "tolerance": 0.02,
@@ -238,7 +238,7 @@
     {
       "id": "ke1-6-L2-02",
       "level": 2,
-      "text": "A mixture of sand and salt weighed $8.00\\,\\text{g}$. The salt was dissolved in water and the sand was filtered, rinsed and dried. The dry sand was weighed in a vessel: the vessel and sand together $50.50\\,\\text{g}$, the empty vessel $45.30\\,\\text{g}$. What is the mass percentage of sand in the mixture?",
+      "text": "A mixture of sand and salt weighed $8.00\\,\\text{g}$. The salt was dissolved in water and the sand was filtered, rinsed and dried. The dry sand was weighed in a vessel: the vessel with the sand weighed $50.50\\,\\text{g}$ and the empty vessel $45.30\\,\\text{g}$. What is the mass percentage of sand in the mixture?",
       "answer": 65.0,
       "unit": "%",
       "tolerance": 0.02,
@@ -350,7 +350,7 @@
     {
       "id": "ke1-6-L2-06",
       "level": 2,
-      "text": "The picture shows the chromatogram of three samples. Samples 1, 2 and 3 were studied on the same paper in the same experiment. In which samples can there be the same dye?",
+      "text": "The picture shows the chromatogram of three samples. Samples 1, 2 and 3 were studied on the same paper in the same experiment. Which samples may contain the same dye?",
       "answer": "In samples 1 and 3",
       "unit": "",
       "tolerance": 0.02,
@@ -449,7 +449,7 @@
     {
       "id": "ke1-6-L3-02",
       "level": 3,
-      "text": "Drinking water is wanted on an island from seawater. Compare distillation and reverse osmosis: what do they have in common and how do they differ? Which would you recommend if there is little energy? Justify.",
+      "text": "The people on an island want to get drinking water from seawater. Compare distillation and reverse osmosis: what do they have in common and how do they differ? Which would you recommend if there is little energy? Justify.",
       "answer": "Both remove the salt. Reverse osmosis usually uses less energy.",
       "unit": "",
       "tolerance": 0.02,
@@ -461,7 +461,7 @@
     {
       "id": "ke1-6-L3-03",
       "level": 3,
-      "text": "A student separated sand and salt, of which the mixture contained a total of $20.00\\,\\text{g}$. The dry sand obtained was $7.10\\,\\text{g}$ and the dry salt $12.60\\,\\text{g}$. The second time the student took the same amount of mixture, and the masses added up to $20.40\\,\\text{g}$. Why can the sum of the masses be smaller than the mass of the mixture the first time and larger than it the second time?",
+      "text": "A student separated a mixture of sand and salt with a total mass of $20.00\\,\\text{g}$. The dry sand obtained was $7.10\\,\\text{g}$ and the dry salt $12.60\\,\\text{g}$. The second time the student took the same amount of mixture, and the masses added up to $20.40\\,\\text{g}$. Why can the sum of the masses be smaller than the mass of the mixture the first time and larger than it the second time?",
       "answer": "The first time some of the material was left in the vessels or on the filter. The second time the sample was left damp.",
       "unit": "",
       "tolerance": 0.02,

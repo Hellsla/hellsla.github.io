@@ -34,7 +34,7 @@
 **Järkevyys:** Täpliä voi olla vähemmän kuin väriaineita, jos kaksi väriainetta kulkee yhtä pitkälle. Siksi vastaus on vähimmäismäärä eli pienin mahdollinen määrä.
 
 ## ke1-6-L1-07
-**Kysytty:** aineiden kohtalo erottamisessa
+**Kysytty:** mitä aineille tapahtuu erottamisessa
 **Periaate:** Erottaminen perustuu ominaisuuseroihin, eikä se ole kemiallinen reaktio.
 **Mallivastaus:** Aineet eivät muutu toisiksi aineiksi. Ne siirtyvät eri paikkoihin. Jokainen aine pysyy omana aineenaan.
 

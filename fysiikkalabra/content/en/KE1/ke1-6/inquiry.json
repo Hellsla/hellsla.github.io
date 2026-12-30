@@ -94,7 +94,7 @@
         },
         {
           "text": "Only sand.",
-          "feedback": "Iron powder is also undissolved, so it stays on the filter. Look in the simulation at what ends up under On the filter."
+          "feedback": "Iron powder is also undissolved, so it stays on the filter. Look in the simulation at what ends up under *On the filter*."
         },
         {
           "text": "Sand, iron powder and salt.",
@@ -121,7 +121,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 1: what each method separates",
-      "intro": "Press *Initial state*: the vessel holds the whole mixture, and nothing has been separated yet. Choose filtration for *method 1* and record. Then change it to magnetic separation and record again. What does each one take from the mixture?",
+      "intro": "Press *Set up*: the vessel holds the whole mixture, and nothing has been separated yet. Choose filtration for *method 1* and record. Then change it to magnetic separation and record again. What does each one take from the mixture?",
       "initial": {
         "m1": "none",
         "m2": "none",
@@ -163,15 +163,15 @@
       "measure": [
         {
           "key": "astia",
-          "label": "in the vessel"
+          "label": "vessel"
         },
         {
           "key": "suodatin",
-          "label": "on the filter"
+          "label": "filter"
         },
         {
           "key": "magneetti",
-          "label": "on the magnet"
+          "label": "magnet"
         }
       ],
       "min": 2
@@ -182,7 +182,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 2: where the water goes",
-      "intro": "Press *Initial state*: methods 1 and 2 are magnetic separation and filtration. Choose evaporation for *method 3* and record. Then choose distillation and record again. What difference do you see?",
+      "intro": "Press *Set up*: methods 1 and 2 are magnetic separation and filtration. Choose evaporation for *method 3* and record. Then choose distillation and record again. What difference do you see?",
       "initial": {
         "m1": "magnet",
         "m2": "filter",
@@ -224,15 +224,15 @@
       "measure": [
         {
           "key": "astia",
-          "label": "in the vessel"
+          "label": "vessel"
         },
         {
           "key": "vastaanotin",
-          "label": "in the receiver"
+          "label": "receiver"
         },
         {
           "key": "ilma",
-          "label": "in the air"
+          "label": "air"
         }
       ],
       "min": 2

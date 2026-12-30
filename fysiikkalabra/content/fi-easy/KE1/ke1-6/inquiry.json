@@ -371,7 +371,7 @@
         {
           "text": "Liuennut suola on niin pieninä osina, että se menee suodatinpaperin läpi.",
           "correct": true,
-          "feedback": "Oikein. Liuennut suola on jakautunut veteen ioneina, ja ne mahtuvat paperin huokosista."
+          "feedback": "Oikein. Liuennut suola on jakautunut veteen ioneina, ja ne mahtuvat paperin huokosista eli pienistä rei'istä."
         },
         {
           "text": "Suola on niin tiheää, ettei se jää paperille.",
@@ -414,7 +414,7 @@
       "type": "explain",
       "title": "3. Mitä kromatografiassa verrataan?",
       "prompt": "Kaksi musteen täplää nousee paperilla eri korkeuksille. Selitä, mitä $R_\\mathrm{f}$-arvo kertoo ja miksi täplät päätyvät eri korkeuksille. Milloin kahta arvoa saa verrata?",
-      "model": "$R_\\mathrm{f}$ on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla. Molemmat matkat mitataan lähtöviivasta. Aineet kulkevat eripituisen matkan, koska ne kulkevat liuottimen mukana eri tavoin ja tarttuvat paperiin eri tavoin. Kahta $R_\\mathrm{f}$-arvoa voi verrata, kun näytteet ovat olleet samassa kokeessa.",
+      "model": "$R_\\mathrm{f}$ on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla. Molemmat matkat mitataan lähtöviivasta. Aineet kulkevat eripituisen matkan, koska toiset kulkevat liuottimen mukana paremmin, ja toiset tarttuvat paperiin helpommin. Kahta $R_\\mathrm{f}$-arvoa voi verrata, kun näytteet ovat olleet samassa kokeessa.",
       "criteria": [
         "Kerroin, että $R_\\mathrm{f}$ on aineen matka jaettuna liuottimen matkalla.",
         "Kerroin, että aineet kulkevat liuottimen mukana eri tavoin.",

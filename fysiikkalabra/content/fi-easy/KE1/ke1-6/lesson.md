@@ -189,7 +189,7 @@ Jätevedenpuhdistamolla likaisesta vedestä erotetaan kiinteitä aineita. Yksi t
 
 ### Magneettisuus
 
-Magneetti vetää rautaa puoleensa, mutta se ei vedä hiekkaa eikä suolaa. Siksi rautajauhe voidaan nostaa seoksesta magneetilla. Rautajauhetta ei puhalleta.
+Magneetti vetää rautaa puoleensa, mutta se ei vedä hiekkaa eikä suolaa. Siksi rautajauhe voidaan nostaa seoksesta magneetilla. Älä puhalla rautajauhetta.
 
 <svg data-fig="magneetti" viewBox="0 0 600 320" role="img" aria-label="Magneettinen erotus: hevosenkenkämagneetti nostaa rautajauheen hiekan joukosta. Hiekka jää astian pohjalle." style="max-width:100%;font-size:24px">
   <path d="M100,190 L100,278 Q100,290 112,290 L418,290 Q430,290 430,278 L430,190 Z" fill="#eef5f9" stroke-linejoin="round"/>
@@ -493,7 +493,7 @@ Jäähdytysvesi ohjataan jäähdyttimeen alapäästä. Näin vaippa eli jäähdy
 
 ### Kalvo: käänteisosmoosi
 
-**Käänteisosmoosissa** vettä puristetaan paineella **puoliläpäisevän kalvon** läpi. Puoliläpäisevä kalvo on kalvo, joka päästää vain osan aineista läpi. Kalvo päästää vesimolekyylit läpi mutta pidättää suurimman osan liuenneista ioneista eli sähkövarauksellisista hiukkasista. Näin merivedestä saadaan makeaa eli suolatonta vettä.
+**Käänteisosmoosissa** vettä puristetaan paineella **puoliläpäisevän kalvon** läpi. Puoliläpäisevä kalvo on kalvo, joka päästää vain osan aineista läpi. Kalvo päästää vesimolekyylit läpi mutta pidättää suurimman osan liuenneista ioneista eli sähkövarauksellisista hiukkasista. Näin merivedestä saadaan makeaa vettä eli vettä, jossa on vain vähän suolaa.
 
 <svg data-fig="kalvo" viewBox="0 0 600 360" role="img" aria-label="Käänteisosmoosi mallina, ei mittakaavassa: kalvo jakaa astian kahteen osaan. Vasemmalla on merivettä. Siinä on vesimolekyylien lisäksi natrium- ja kloridi-ioneja. Merivettä puristetaan paineella. Vesimolekyylit kulkevat kalvon läpi oikealle, ja suurin osa ioneista jää vasemmalle." style="max-width:100%;font-size:24px">
   <rect x="100" y="60" width="410" height="220" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
@@ -593,7 +593,7 @@ Kirjoita muistiin seoksen, suodatinpaperin, maljan, kuivan hiekan ja kuivan suol
 
 Jos saat palovamman, jäähdytä sitä heti viileällä juoksevalla vedellä. Kerro opettajalle. Jos silmään roiskuu, huuhtele silmää heti runsaalla vedellä. Kerro opettajalle.
 
-Tislaus tehdään vain opettajan näytöksenä eli opettaja näyttää sen. Tislauksessa käytetään kiehumakiviä. Laitteisto ei saa olla umpinainen.
+Vain opettaja tekee tislauksen ja näyttää sen muille. Tislauksessa käytetään kiehumakiviä. Laitteisto ei saa olla umpinainen.
 
 Hiekka laitetaan sekajätteeseen. Pieni määrä ruokasuolaliuosta kaadetaan viemäriin koulun ohjeen mukaan. Käytetty suodatinpaperi laitetaan sekajätteeseen hiekan mukana.
 
@@ -601,7 +601,7 @@ Hiekka laitetaan sekajätteeseen. Pieni määrä ruokasuolaliuosta kaadetaan vie
 
 **Kromatografia** erottaa aineet sen mukaan, kuinka hyvin ne kulkevat liuottimen mukana. Paperikromatografiassa aine, joka kulkee helposti liuottimen mukana, nousee pitkälle. Aine, joka tarttuu helposti paperiin, jää alemmas.
 
-Paperille piirretään **lähtöviiva**. Viivalle tehdään piste. Paperin alareuna kastetaan liuottimeen niin, että piste jää nesteen pinnan yläpuolelle. Liuotin nousee paperia pitkin ja vie väriaineita mukanaan. Kohtaa, johon liuotin on ehtinyt, sanotaan **liuotinrintamaksi**.
+Paperille piirretään **lähtöviiva**. Viivalle tehdään piste. Paperin alareuna kastetaan liuottimeen niin, että piste jää nesteen pinnan yläpuolelle. Liuotin nousee paperia pitkin ja vie väriaineita mukanaan. Kohtaa, johon liuotin on ehtinyt, sanotaan **liuotinrintamaksi**. Valmista paperia, jossa näkyvät väritäplät, sanotaan kromatogrammiksi.
 
 <svg data-fig="kromatografia" viewBox="0 0 600 410" role="img" aria-label="Paperikromatografia kolmessa vaiheessa. 1: paperille on piirretty musta piste lähtöviivalle, joka on vedenpinnan yläpuolella. 2: vesi nousee paperia pitkin ja vie väriä mukanaan. 3: väri on jakautunut eri värisiksi täpliksi eri korkeuksille." style="max-width:100%;font-size:24px">
   <path d="M20,200 L20,318 Q20,330 32,330 L138,330 Q150,330 150,318 L150,200 Z" fill="#eef5f9" stroke-linejoin="round"/>
@@ -746,7 +746,7 @@ Aineen $R_\mathrm{f}$-arvo ei ole aina sama. Se riippuu kokeen olosuhteista.
 
 ## Tiivistelmä
 
-- Seoksen osat erotetaan toisistaan niiden ominaisuuserojen avulla. Aineet eivät muutu toisiksi.
+- Seoksen osat erotetaan toisistaan niiden ominaisuuserojen avulla. Aineet eivät muutu toisiksi aineiksi.
 - Suodatus erottaa liukenemattoman aineen nesteestä. Liuenneet aineet menevät suodoksen mukana.
 - Haihdutuksessa liuennut kiinteä aine jää jäljelle. Tislauksessa myös liuotin saadaan talteen.
 - Massaprosentti on aineen massa jaettuna seoksen massalla, kerrottuna $100\,\%$:lla.

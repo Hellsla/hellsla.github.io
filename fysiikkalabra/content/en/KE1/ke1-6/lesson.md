@@ -116,7 +116,7 @@ Filtration separates only undissolved particles. Salt dissolved in water passes 
 
 ### Density: sedimentation, decanting and centrifugation
 
-When cloudy water is left to stand, an undissolved substance that is denser than water gradually sinks to the bottom. This is called **sedimentation**. The clear liquid can then be carefully poured off from above the residue. This is **decanting**.
+When cloudy water is left to stand, an undissolved substance that is denser than water gradually sinks to the bottom. This is called **sedimentation**. The clear liquid can then be carefully poured off from above the settled solid (the residue). This is **decanting**.
 
 <svg data-fig="dekantointi" viewBox="0 0 600 390" role="img" aria-label="On the left, decanting: the clear liquid is carefully poured into another vessel, and the residue settled at the bottom stays in the tilted vessel. On the right, centrifugation: a sloping tube goes round a vertical axis, with the bottom of the tube pointing away from the axis, and the solid is pressed outwards to the bottom of the tube." style="max-width:100%;font-size:24px">
   <g transform="rotate(52 130 130)">
@@ -189,7 +189,7 @@ In wastewater treatment, solids are separated by sedimentation, among other meth
 
 ### Magnetism
 
-A magnet attracts iron but not sand or salt. Iron powder can therefore be lifted out of a mixture with a magnet. Iron powder is not blown on.
+A magnet attracts iron but not sand or salt. Iron powder can therefore be lifted out of a mixture with a magnet. Do not blow on the iron powder.
 
 <svg data-fig="magneetti" viewBox="0 0 600 320" role="img" aria-label="Magnetic separation: a horseshoe magnet lifts iron powder out of sand. The sand stays at the bottom of the vessel." style="max-width:100%;font-size:24px">
   <path d="M100,190 L100,278 Q100,290 112,290 L418,290 Q430,290 430,278 L430,190 Z" fill="#eef5f9" stroke-linejoin="round"/>
@@ -566,7 +566,7 @@ When seawater is purified, reverse osmosis usually uses clearly less energy than
 
 ### Mass percentage
 
-When the parts of a mixture have been separated and weighed, their proportions are obtained as **mass percentages**. The mass percentage tells how large a share of the mass of the mixture is a particular substance:
+When the parts of a mixture have been separated and weighed, their proportions are obtained as **mass percentages**. The mass percentage tells what share of the mixture's mass a particular substance makes up:
 
 ```latex
 \begin{aligned}
@@ -589,13 +589,13 @@ You need safety goggles, a balance, two beakers, a glass rod, a funnel, filter p
 
 Record the masses of the mixture, the filter paper, the dish, the dry sand and the dry salt. The balance measures only the mass that is on the pan. A sample left damp gives too large a result, and material left on the filter or splashed out gives too small a result. Compare the sum of the masses of the sand and the salt with the mass of the mixture. Finally, calculate the mass percentage of sand.
 
-**Safety.** Wear safety goggles for the whole of the work. Use gentle heating for the evaporation. The mixture is not evaporated to dryness on strong heat, because the salt spatters. A hot vessel is handled with tongs.
+**Safety.** Wear safety goggles for the whole of the work. Use gentle heating for the evaporation. Do not evaporate the mixture to dryness on strong heat, because the salt spatters. A hot vessel is handled with tongs.
 
 If you get a burn, cool it immediately with cool running water. Tell the teacher. If something splashes into your eye, rinse the eye immediately with plenty of water. Tell the teacher.
 
 Distillation is done only as a demonstration by the teacher. Boiling chips are used in the distillation, and the apparatus must not be closed.
 
-The sand is put in mixed waste and a small amount of table salt solution down the drain according to the school's instructions. The used filter paper is put in mixed waste with the sand.
+Follow the school's instructions: the sand goes into mixed waste, and the small amount of table salt solution is poured down the drain. The used filter paper goes into mixed waste with the sand.
 
 ### Chromatography
 
