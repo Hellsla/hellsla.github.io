@@ -94,15 +94,15 @@
      "id": "e",
      "kind": "choice",
      "points": 2,
-     "text": "The width of a conductor in a microchip is $45\\,\\text{nm}$. What is the width in metres?",
+     "text": "The Sun is $1.50 \\cdot 10^{11}\\,\\text{m}$ from the Earth. The nearest other star, Proxima Centauri, is $4.0 \\cdot 10^{16}\\,\\text{m}$ away. How many times as far away as the Sun is Proxima Centauri? Choose the order of magnitude.",
      "options": [
-      "$4.5 \\cdot 10^{-11}\\,\\text{m}$",
-      "$4.5 \\cdot 10^{-8}\\,\\text{m}$",
-      "$4.5 \\cdot 10^{-6}\\,\\text{m}$",
-      "$4.5 \\cdot 10^{-5}\\,\\text{m}$"
+      "$10^{3}$",
+      "$10^{5}$",
+      "$10^{9}$",
+      "$10^{27}$"
      ],
      "correct": 1,
-     "tag": "math"
+     "tag": "concept"
     },
     {
      "id": "f",
@@ -165,15 +165,15 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "The masses and volumes of four objects are: A $40\\,\\text{g}$ and $50\\,\\text{cm}^3$, B $270\\,\\text{g}$ and $100\\,\\text{cm}^3$, C $1.0\\,\\text{kg}$ and $0.50\\,\\text{dm}^3$, D $79\\,\\text{g}$ and $10\\,\\text{cm}^3$. In what order are the densities of the objects from smallest to greatest?",
+     "text": "A student wants to find out how the bounce height of a ball depends on the drop height. Which experimental setup suits this best?",
      "options": [
-      "A, B, C, D",
-      "A, C, B, D",
-      "C, A, B, D",
-      "D, B, C, A"
+      "Drop the same ball five times from a height of one metre and measure the bounce height each time.",
+      "Drop five different balls, each from a different height, and measure the bounce heights.",
+      "Drop the same ball from different heights so that the floor material changes every time.",
+      "Drop the same ball onto the same floor from five different heights, several times from each, and measure the bounce heights."
      ],
-     "correct": 1,
-     "tag": "math"
+     "correct": 3,
+     "tag": "experiment"
     }
    ],
    "skills": [
@@ -182,7 +182,8 @@
     "fy1-3",
     "fy1-5",
     "fy1-6",
-    "fy1-7"
+    "fy1-7",
+    "fy1-8"
    ],
    "links": {
     "concept": "fy1-1",

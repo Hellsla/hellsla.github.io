@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bf7f7fd86b756f72
+CONTENT-HASH: 7ec2f2dbad19f2cb
 
 ## Blocking
 None.
 
 ## Polish
-- "Nimesin ensimmäisen puutteen" ei sano, että puutteen pitää olla aiheellinen: opiskelija voi rastittaa asiaan kuulumattoman puutteen (esim. rampin pituus), enintään 8/15 p. A detail on the ticks would restore the condition.
-- s3: "Toinen voisi toistaa kokeen kuvauksen avulla" reads as a fact, not as something to check; the "niin tarkasti, että" link is lost.
+- Carried over, unchanged text: the "Nimesin ensimmäisen puutteen" tick does not require a relevant flaw; s3 "Toinen voisi toistaa kokeen kuvauksen avulla" reads as a fact.
 
 ## Checked
-- Delta over origin/main: the point criteria became yes/no ticks. Not a new full review; earlier audit points not re-judged.
-- Point totals per task are unchanged (script comparison). Texts are teacher-approved and were not edited.
-- The fi-easy ticks use short sentences and are understandable; exceptions are under Polish.
-- s1 to s3 ticks and details read; generic keyed tick texts read from lang/.
-- practice.py hash bf7f7fd86b756f72.
+- Round 1 delta: the diff, packet head, solutions s1 a-c and common mistakes, the s1 task and its data.
+- Fits recomputed: t >= 0.4 s gives 0.7998 m/s, so the figure in the common mistake is right.
+- Follow-up: only the diff of the rewritten "Kuvaajan lukeminen" sentence; the Important finding is resolved.
+- Delta: only the diff of the "Kuvaajan lukeminen" wording in s1 b; clear, and the earlier Polish point on it is resolved.

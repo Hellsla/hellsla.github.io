@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c96aaa6921771998
+CONTENT-HASH: 55b9cc58064873a4
 
 ## Blocking
 
@@ -11,9 +11,6 @@ CONTENT-HASH: c96aaa6921771998
 - inquiry.json:544 — the prompt does not ask about "ero 5" or rounded sizes (line 546) — word the criteria to what is asked.
 
 ## Checked
-- Full read; both slot goals and the opening question are answered in one lesson's workload (extras optional).
-- Predictions precede evidence and the recorded n values can refute them; option feedback, including the new 'this is what happens in the model' wording, repairs or names evidence.
-- Sim change: the object named in the readout now keeps its canvas label; 390 px captures legible, readout repeats the small labels.
-- Theory figures sit by their paragraphs and are legible in the captures opened.
-- Worked example is staged and followable.
-- Checks use misconception-based distractors, numeric solutions are complete, exit ticket tests the core idea.
+- Texts (lesson.md, inquiry.json, exit-ticket.json) are unchanged since the last PASS (git diff from 8b537b012a); not re-read in full, so the earlier Polish items stand.
+- Changed simulation pictures viewed in the preview: lead nucleus, DNA, blue whale, Large Magellanic Cloud (390 px, whale and Cloud also 1280 px): recognisable, labels and sizes legible.
+- The change is drawing only: no readout, control or experiment value changes, so predictions, experiments and feedback are unaffected; inquiry and layout tests pass.

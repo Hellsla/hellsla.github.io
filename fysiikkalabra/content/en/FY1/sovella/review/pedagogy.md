@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0cb1603e1d0bd689
+CONTENT-HASH: 4259e29c10507610
 
 ## Blocking
 None.
 
 ## Polish
-- "I named a first weakness…" does not say the weakness must be a relevant one, so an irrelevant one (the ramp length) can honestly be ticked, up to 8 of 15 points. The prompt and solution still carry the condition; a detail such as "only a relevant weakness counts" would restore it.
+- Carried over, unchanged text: the "I named a first weakness" tick does not require a relevant weakness.
 
 ## Checked
-- Delta over origin/main: the point criteria became yes/no ticks. Not a new full review; earlier audit points not re-judged.
-- Point totals per task are unchanged (script comparison). Texts are teacher-approved and were not edited.
-- The English ticks match the Finnish acts and read as checkable first-person statements.
-- s1 to s3 ticks and details read; generic keyed tick texts read from lang/.
-- practice.py hash 0cb1603e1d0bd689.
+- Delta only (round 1): the diff, packet head, solutions s1 a-c and common mistakes, the s1 task and its data.
+- Fits recomputed: t >= 0.4 s gives 0.7998 m/s, so the new figure in the common mistake is right.
+- The points read from the line match the data at 0.6 and 2.0 s.
+- Delta: only the diff of the "Reading the graph" wording in s1 b; clear, and the earlier Polish point on it is resolved.

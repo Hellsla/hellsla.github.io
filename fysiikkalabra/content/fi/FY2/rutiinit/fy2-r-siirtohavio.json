@@ -4,8 +4,8 @@
  "variantit": {
   "perille": {
    "tilanne": {
-    "sahko": "Sähköverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ sähköenergiaa.",
-    "kaukolampo": "Kaukolämpöverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ lämpöenergiaa."
+    "sahko": "Sähköverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ sähköenergiaa. Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö.",
+    "kaukolampo": "Kaukolämpöverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ lämpöenergiaa. Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö."
    },
    "kysymys": "Kuinka paljon energiaa tulee perille? Anna vastaus megawattitunteina.",
    "kuva_alt": "Energiavirtakuva. Sähköverkossa lähtevästä energiasta 96 % tulee perille ja 4 % häviää. Kaukolämpöverkossa 91 % tulee perille ja 9 % häviää.",
@@ -21,8 +21,8 @@
   },
   "havio": {
    "tilanne": {
-    "sahko": "Sähköverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ sähköenergiaa.",
-    "kaukolampo": "Kaukolämpöverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ lämpöenergiaa."
+    "sahko": "Sähköverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ sähköenergiaa. Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö.",
+    "kaukolampo": "Kaukolämpöverkko saa voimalaitokselta ${{e}}\\,\\text{MWh}$ lämpöenergiaa. Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö."
    },
    "kysymys": "Kuinka paljon energiaa häviää matkalla? Anna vastaus megawattitunteina.",
    "kuva_alt": "Energiavirtakuva. Sähköverkossa lähtevästä energiasta 96 % tulee perille ja 4 % häviää. Kaukolämpöverkossa 91 % tulee perille ja 9 % häviää.",
@@ -38,8 +38,8 @@
   },
   "lahetys": {
    "tilanne": {
-    "sahko": "Sähköverkko toimittaa käyttäjille ${{d}}\\,\\text{MWh}$ sähköenergiaa.",
-    "kaukolampo": "Kaukolämpöverkko toimittaa käyttäjille ${{d}}\\,\\text{MWh}$ lämpöenergiaa."
+    "sahko": "Sähköverkko toimittaa käyttäjille ${{d}}\\,\\text{MWh}$ sähköenergiaa. Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö.",
+    "kaukolampo": "Kaukolämpöverkko toimittaa käyttäjille ${{d}}\\,\\text{MWh}$ lämpöenergiaa. Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö."
    },
    "kysymys": "Kuinka paljon energiaa verkkoon pitää syöttää? Anna vastaus megawattitunteina.",
    "kuva_alt": "Energiavirtakuva. Sähköverkossa lähtevästä energiasta 96 % tulee perille ja 4 % häviää. Kaukolämpöverkossa 91 % tulee perille ja 9 % häviää.",

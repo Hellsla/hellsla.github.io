@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e28c2d1d159b4e71
+CONTENT-HASH: d49720f85aaad5ad
 
 ## Blocking
 None
 
 ## Polish
-- lesson.md:343 — bodies are "lähes neutraaleja", then "niissä on yhtä paljon" positive and negative charge — "lähes yhtä paljon".
-- lesson.md:343 and lesson.md:346 — "hiukkasten välillä": the comparison with gravitation holds for charged particles only; the list above gives the condition — "varattujen hiukkasten välillä".
-- lesson.md:208 — "tähden energia syntyy" in fusion reads as energy being created — "vapautuu".
-- figures.json:35 — the object-types aria-label says each step is a tenfold size, but the ticks are a hundredfold apart — "satakertainen".
-- figures.json:23 — a pea of about 5 mm; 200 m and the lesson's hydrogen values give about 3 mm — "muutama millimetri".
+None
 
 ## Checked
-- Compared with the Finnish in full: same claims and conditions; a script found no difference in inquiry.json numbers, answers or correct options. The added example (170 → 10²) and the AU definition (150 million km) are right.
-- All lesson and inquiry numbers recomputed in one script with own formulas: 6,47·10⁴; Δn 5 and 8; midpoint −4; 12 732 km; 57 917; all mistake values. They agree with lesson-answers.py.
-- Astronomical values: Sgr A* horizon 2,54·10¹⁰ m from 4,3·10⁶ solar masses, 93 billion ly, 120 AU = 1,8·10¹³ m, Sun/Earth 109, proton–proton force ratio 1,2·10³⁶.
-- Simulation change: only label selection changed; the filter cannot empty the list, and sizes, positions and simState are untouched.
-- Run in the browser at 360 px: each of the 43 menu jumps makes its own object the nearest one, its name label is shown, no labels overlap, no page errors. Not run at 1280 px in this language; the Finnish page, with the same code and object names, passed there.
-- Experiments: the initial states −9, 7,7 and 27,5 give water, Earth and the universe; n = −10, −15, −18, 7, 9, 13, 21, 27, −35 and −4 as the questions need.
-- Changed texts (model feedback of both predictions, "exponent of the view width", shortened reasonableness check): right; L is an exponent, not an order of magnitude (10^7,7 is of the order 10⁸).
-- Every choice task has exactly one correct option; distractors, feedback, solutions and model answers are right.
-- Structure of matter, astronomical structures and the four interactions are qualitative and inside the FY1 scope notes; exit ticket and summary agree with the theory.
+- Checked against fi (the Finnish lesson was reviewed in full in this round; this language's packet was not read whole).
+- inquiry.json and exit-ticket.json: every number occurs as often as in the Finnish text; correct options, answers, tolerances, mistake values and initial states are identical.
+- lesson.md: no Finnish number outside the figures is missing; the additions are right (170 is of the order 10²; 1 AU is about 150 million km).
+- Text changes since this language's last PASS: positions of figure labels and one figure description (one scale interval = a hundredfold size), which is right.
+- Simulation object names in lang/fi-easy.json that touch the change match the Finnish ones.
+- Simulation change since the last PASS (8 hunks): only drawings changed; sizes, positions, controls and simState are untouched.
+- Lead nucleus: exactly 82 of 208 nucleons are red, helium 2 of 4, by a seeded shuffle; the old rule gave only roughly that share.
+- DNA: depth sign reversed, so the helix is now right-handed like B-DNA (derived from the parametrisation and seen in the capture).
+- Large Magellanic Cloud: bar and irregular star clouds instead of a two-armed spiral, right for the galaxy; drawn at 1,3·10²⁰ m between the Orion Arm and the Milky Way. The blue whale is now under the water surface.
+- The simulation code is shared; it was run in the browser on the Finnish page only.

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2de4413b30b5f34d
+CONTENT-HASH: 1910cead47be9b0b
 
 ## Blocking
 None.
 
 ## Polish
-- Grid lines are faint at 360 px (carried over; figure unchanged).
+- fi-easy situations (all variants): "Kuvassa on moottorin ottama energia $E_\text{o}$, ... Siinä nuolen paksuus kertoo ..." says the picture holds the energies, and "Siinä" sits far from "Kuvassa". Clearer: "Kuvan nuolet ovat moottorin ottama energia $E_\text{o}$, hyötyenergia $E_\text{a}$ ja häviöt $E_\text{h}$. Nuolen paksuus kertoo, kuinka paljon energiaa on."
+- The picture's grid lines are faint when scaled to phone width (carried over).
 
 ## Checked
-Delta re-review: read `git diff` of fi-easy in place in the solution steps against the Finnish. The HEAD copy gives the previous PASS hash, and in the working tree only the fi-easy file of this template differs. No new capture or full packet read.
-
-"Nuolen paksuus on verrannollinen energiaan. Siksi nuolten paksuuksien suhde (ruutuina) on sama kuin energioiden suhde." is correct in all three variants, matches the Finnish, and is clearer than the former "ruutujen suhde". It follows from the situation's "nuolen paksuus kertoo, kuinka paljon energiaa on".
+Delta. Read the diff file (en situation texts: word order of the repeated sentence) and grepped the sentence in the en template. "The picture shows the energy $E_\text{o}$ taken in by the motor, the useful energy $E_\text{a}$ and the losses $E_\text{h}$" now attaches the symbol to the energy, not the motor. Meaning, labels and what the student must read from the arrows are unchanged; no answer disclosed. No picture or page preview. Hash as given by the caller.
