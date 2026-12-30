@@ -1,15 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 6f892124f19a6e7a
+CONTENT-HASH: 08567f7fc45398c9
 
 ## Blocking
-- None.
 
 ## Polish
-- content/fi-easy/KE1/ke1-3/inquiry.json:228 (liekkikoe, criteria; carried over, same in Finnish) — a student without the demonstration does only step 1 and cannot meet "Vertasin tuntematonta näytettä…". — "Jos näin näytöksen, vertasin tuntematonta näytettä tunnettuihin väreihin."
-- Experiment status after Alkutila (shared interface text; carried over) — "anna simulaation pyöriä" although this simulation has no motion. — Drop that clause for static simulations.
+- content/fi-easy/KE1/ke1-3/lesson.md:600 — "alkeisvarauksen kerrannaisena" on S2-lukijalle vaikea ja selittämätön — "Tässä $q$ on ionin varaus. Yhden protonin varaus on $+1$, joten varaus voi olla esimerkiksi $+2$."
+- content/fi-easy/KE1/ke1-3/lesson.md:582 — "karmiininpunainen" ei selity (myös inquiry.json:229) — lisää ensimmäiseen kohtaan "karmiininpunainen (tumma, vähän violettiin vivahtava punainen)".
+- content/fi-easy/KE1/ke1-3/inquiry.json:228 — Turvallisuuskappale on selvästi yli 120 sanaa — jaa kahdeksi: näytöksen varotoimet; tiedotteet, vahingot, jätteet ja "ei kotona".
+- content/fi-easy/KE1/ke1-3/inquiry.json:228 — Ilman näytöstä tehdään vain kohta 1, mutta kaksi kriteeriä koskee tuntematonta näytettä — lisää niihin "(jos näit näytöksen)".
+- content/fi-easy/KE1/ke1-3/inquiry.json (pred-1-palaute) — "alkuaineen merkki" ei ole taulukossa (vain Z, A, varaus) — "Myös simulaation näyttämä alkuaineen merkki pysyy samana."
 
 ## Checked
-- Retrieval prompt: "atomeista eli pienistä rakenneosista" explains the word for an S2 reader and does not disclose the answer about the nucleus.
-- Model assumptions: "Osa rakennettavista ytimistä ei ole luonnossa pysyviä (ne hajoavat)" matches the Finnish meaning and fixes the earlier ambiguity.
-- Flame test prompt: "eikä värin arviointi ole tarkka mittaus" is correct and reads better without the repeated "silmällä".
-- The rest of the lesson is unchanged since the passed version.
+- Aloituskysymykseen vastataan teoriassa, ja pohdintatehtävä testaa sen.
+- Ennuste sitoudutaan ennen koetta; mallin lukemat voivat kumota väärät vaihtoehdot.
+- Kokeissa muut hiukkasmäärät on lukittu.
+- Vaiheistettu esimerkki, seitsemän vaihetta.
+- Tärkeät käsitteet (5) ja sanaston termit ovat yhdenmukaisia.
+- Vaikeita sanoja selitetään enimmäkseen heti; lauseet ovat lyhyitä.
+- Kuvat luettavia 390 px:ssä, leveä asettelu toimii 1280 px:ssä.
+- Tarkistustehtävien häiriöt ja kriteerit ovat toimivia.
+- Työmäärä sopii yhdelle tunnille.
+- Paketin mukaan check_lesson.py:tä ei ollut ajettu.
