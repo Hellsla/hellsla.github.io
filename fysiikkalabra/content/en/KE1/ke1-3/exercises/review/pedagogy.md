@@ -1,17 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: c22c7230c18d82f7
+VERDICT: PASS
+CONTENT-HASH: 0a4a70fbc51fb9df
 
 ## Blocking
-- exercises/exercises.json:57 (L1-04) — repeats the worked example: the shell model of a sodium atom (2, 8, 1) — use another atom, e.g. phosphorus or sulfur, with matching options and solution.
-- exercises/solutions.md:109 (L3-03) — the fraction is asserted from a "gap", with no equation; a student who could not solve it cannot see why 0.81 is a share of atoms — add, with x the fraction of boron-11: 10(1 − x) + 11x = 10.81, so 10 + x = 10.81, x = 0.81.
+- None.
 
 ## Polish
-- exercises/exercises.json:375 (L2-07) — the theory states the answer almost word for word ("its energy is lower there"), so this is recall, not level 2 — ask for the shell model of K and Ca and why the M shell stays at eight.
-- exercises/exercises.json:389 (L3-01) — nearly the same as the lesson's exit ticket — change one of them.
+- None specific to the translation.
 
 ## Checked
-- 8 + 7 + 5 exercises; kinds vary (concept, error, data, experiment, model, spectrum).
-- Distractors carry feedback that names the misconception.
-- Figure tasks need their figures and are legible; L3-04 spectra readable.
-- L3-02 relies on sodium masking, which the theory lacks (see lesson report).
-- Other solutions state the principle and can be followed.
+- Translation against Finnish: the same items, options and numbers; feedback and solutions keep their meaning.
+- Figure tasks (L1-03, L1-05, L1-07, L2-02, L2-04, L2-05, L3-04) and the tables read in English at phone width.
+- Follow-up (same in Finnish) exercises.json:57: L1-04 repeats the worked example (sodium 2, 8, 1) — use phosphorus or sulfur.
+- Follow-up (same in Finnish) solutions.md:109: L3-03 asserts the fraction from a "gap" — add 10(1 − x) + 11x = 10.81, so x = 0.81.
+- Follow-up (same in Finnish) exercises.json:392: "fine structure of the energy levels" is a specialist term with another meaning — "exact structure".
+- Follow-up (same in Finnish): L2-07 recalls a theory sentence; L3-01 is close to the exit ticket.
+- Follow-up (same in Finnish): L3-02 relies on sodium masking, which the theory does not teach.

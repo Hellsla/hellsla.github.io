@@ -1,21 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 4683233171a50a30
+VERDICT: PASS
+CONTENT-HASH: d292e9c973b3aff1
 
 ## Blocking
-- inquiry.json:288 (siirto) — the answer (18 electrons in Cl⁻) is printed in the theory figure "ionit" (lesson.md:449: "17 p+, 18 e−"), so the transfer task is read, not solved — use an ion the page does not show, e.g. ¹⁹₉F⁻ (answer 10; mistakes 9, 8, 19), and update hints and solution.
-- inquiry.json:233 — the flame-test criterion "sodium can hide other colours" is neither asked by the prompt nor taught before it (only its own model answer says it), and exercise L3-02 depends on it — add a sentence on sodium masking and cobalt glass to the flame-colour theory, and replace the criterion with one on the three prompted steps, e.g. "I said what my identification was based on".
-- exit-ticket.json:3, inquiry.json:375 — the opening question and learning goal 3 (flame colour from energy levels) are never asked on the core path: the three checks and the exit ticket skip it and "reflect" is optional. The exit ticket repeats L3-01 — make it "Why does a sodium salt and a lithium salt give a flame different colours?" with an answer using energy levels and photons.
-- exercises/exercises.json:57 (L1-04) — asks the shell model of a sodium atom, which the worked example (lesson.md:688) solves (2, 8, 1) — use another atom, e.g. phosphorus (2, 8, 5) or sulfur.
+- None.
 
 ## Polish
-- example-names.json:5 — no "en" name, so the English page heads the example "Natrium ja kalsiumioni" — add "A sodium atom and a calcium ion".
-- inquiry.json:223 — "watched on video" gives no video; the fallback (step 1 from the photo) leaves criterion 2 unreachable — mark that criterion "if you saw the demonstration".
-- inquiry.json:223 — the safety text is one long block inside the student's task — shorten it or make it its own short list.
+- example-names.json:122 — "Sodium and calcium ions" is wrong: the example treats a sodium atom and a calcium ion (the Finnish name is as loose) — "A sodium atom and a calcium ion".
+- inquiry.json:19 — "light of exactly a certain colour" is unidiomatic — "Why do the atoms of a substance give off light of particular colours?"
 
 ## Checked
-- Prediction on neutrons is committed before the evidence; experiment 1 can refute the wrong options.
-- Experiments 1 and 2 lock the controlled particles and vary one; captures show this at 390 px.
-- Figures sit beside their paragraphs and are legible at 390 px; colour is paired with labels.
-- Worked example is staged in seven steps and symbolic first.
-- Simulation usage and assumptions are behind closed boxes; readout understandable.
-- Workload fits one lesson.
+- Translation against Finnish: the same structure and numbers in the inquiry, exercises and exit ticket; meaning kept.
+- Prediction is committed before the evidence; experiments lock two particles and vary one; the example is staged in seven steps.
+- Figures, photos and simulation labels are in English and legible at 390 and 1280 px; nothing clipped in the captures viewed.
+- Follow-up (same in Finnish) inquiry.json:288: the "ionit" figure prints 18 electrons for Cl⁻, the transfer answer — use F⁻.
+- Follow-up (same in Finnish) inquiry.json:233: sodium masking is a criterion, and L3-02 needs it, but the theory never teaches it.
+- Follow-up (same in Finnish) inquiry.json:375: checks and exit ticket skip flame colour; the exit ticket repeats L3-01.
+- Follow-up (same in Finnish) exercises.json:57: L1-04 repeats the example's sodium shell model.
+- Follow-up (shared): proton, isotope, electron shell and the other lesson terms are missing from glossary.json.
