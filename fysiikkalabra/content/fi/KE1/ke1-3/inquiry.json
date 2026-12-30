@@ -312,7 +312,7 @@
           "feedback": "$19$ on massaluku, joka kertoo, montako protonia ja neutronia on yhteensä."
         }
       ],
-      "solution": "**Annettu:** $\\ce{^{19}_{9}F^-}$: järjestysluku $Z = 9$ ja varaus $q = -1$\n\n**Kysytty:** elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Varaus on protonien ja elektronien lukumäärien erotus. Negatiivisessa ionissa elektroneja on enemmän kuin protoneja.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 9 - (-1) \\\\ &= 10 \\end{aligned}$$\n\n**Vastaus:** $10$ elektronia. Lukumäärä on tarkka, koska se lasketaan merkinnästä.\n\n**Järkevyys:** Elektroneja on yksi enemmän kuin protoneja, joten ionin varaus on $-1$. Kuoret $2$, $8$ sopivat tähän."
+      "solution": "**Annettu:** $\\ce{^{19}_{9}F^-}$: järjestysluku $Z = 9$ ja varaus $q = -1$\n\n**Kysytty:** elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Varaus on protonien ja elektronien lukumäärien erotus. Negatiivisessa ionissa elektroneja on enemmän kuin protoneja.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 9 - (-1) \\\\ &= 10 \\end{aligned}$$\n\n**Vastaus:** $10$ elektronia. Lukumäärä on tarkka, koska se lasketaan merkinnästä.\n\n**Järkevyys:** Elektroneja on yksi enemmän kuin protoneja, joten ionin varaus on $-1$. Kymmenen elektronia täyttää kaksi kuorta: K-kuorella on $2$ ja L-kuorella $8$ elektronia."
     },
     {
       "id": "harjoitukset",

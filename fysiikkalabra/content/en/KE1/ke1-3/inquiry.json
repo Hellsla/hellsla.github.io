@@ -312,7 +312,7 @@
           "feedback": "$19$ is the mass number, which tells you how many protons and neutrons there are in total."
         }
       ],
-      "solution": "**Given:** $\\ce{^{19}_{9}F^-}$: atomic number $Z = 9$ and charge $q = -1$\n\n**Asked:** number of electrons $N_\\mathrm{e}$\n\n**Principle:** The charge is the difference between the numbers of protons and electrons. A negative ion has more electrons than protons.\n\n**Formula:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Conversions:** None needed: particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 9 - (-1) \\\\ &= 10 \\end{aligned}$$\n\n**Answer:** $10$ electrons. The number is exact because it is worked out from the notation.\n\n**Sense check:** There is one more electron than protons, so the charge of the ion is $-1$. The shells $2$, $8$ fit this."
+      "solution": "**Given:** $\\ce{^{19}_{9}F^-}$: atomic number $Z = 9$ and charge $q = -1$\n\n**Asked:** number of electrons $N_\\mathrm{e}$\n\n**Principle:** The charge is the difference between the numbers of protons and electrons. A negative ion has more electrons than protons.\n\n**Formula:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Conversions:** None needed: particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 9 - (-1) \\\\ &= 10 \\end{aligned}$$\n\n**Answer:** $10$ electrons. The number is exact because it is worked out from the notation.\n\n**Sense check:** There is one more electron than protons, so the charge of the ion is $-1$. Ten electrons fill two shells: $2$ are in the K shell and $8$ in the L shell."
     },
     {
       "id": "harjoitukset",
