@@ -18,8 +18,8 @@
       "id": "pr-paino",
       "stage": "herata",
       "type": "choice",
-      "title": "Kertaa: painovoima",
-      "prompt": "Repun massa on $10\\,\\text{kg}$. Kuinka suuri painovoima $G = mg$ reppuun vaikuttaa?",
+      "title": "Kertaa: paino",
+      "prompt": "Repun massa on $10\\,\\text{kg}$. Kuinka suuri on repun paino $G = mg$?",
       "choices": [
         {
           "text": "$10\\,\\text{N}$",
@@ -129,7 +129,7 @@
       "type": "sim",
       "text": "Simulaatiossa laatikkoa vedetään vakiovoimalla. Säädä voimaa, matkaa ja aikaa, paina *Vedä* ja seuraa, miten $(s,F)$-kuvaajan pinta-ala täyttyy. Arvot $W$ ja $P$ ovat simulaation laskemia mallin arvoja, eivät mittauksia oikeasta laatikosta.",
       "howto": "*Nopeus* muuttaa vain animaation tahtia: laatikko kulkee matkan $s$ simuloidussa ajassa $t$, ja $W$ ja $P$ pysyvät samoina.",
-      "model": "Laatikko liikkuu vakiovauhdilla: kitkavoima on yhtä suuri kuin vetävä voima. Vetävän voiman tekemä työ kasvattaa laatikon ja lattian sisäenergiaa, eli pinnat lämpenevät. Simulaatio laskee arvot kaavoista $W = Fs$ ja $P = W/t$, joten se näyttää mallin seuraukset, ei mittaa niitä."
+      "model": "Laatikko liikkuu vakiovauhdilla: kitkavoima on yhtä suuri kuin vetävä voima. Vetävän voiman tekemä työ kasvattaa laatikon ja lattian sisäenergiaa, eli pinnat lämpenevät. Simulaatio laskee arvot kaavoista $W = Fs$ ja $P = W/t$, joten ne kertovat, mitä malli ennustaa. Ne eivät ole mittaustuloksia."
     },
     {
       "id": "exp-1",

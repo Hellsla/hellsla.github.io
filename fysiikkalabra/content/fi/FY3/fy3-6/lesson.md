@@ -27,7 +27,7 @@ Rannan hiekka kuumenee vettä nopeammin. Tärkeä syy on, että veden ominaislä
 </svg>
 
 ```pysahdy
-Samaan määrään vettä ja hiekkaa siirtyy yhtä paljon energiaa, ja massat ovat yhtä suuret. Kumpi lämpenee enemmän, ja miksi?
+Vettä ja hiekkaa on yhtä suuri massa, ja kumpaankin siirtyy yhtä paljon energiaa. Kumpi lämpenee enemmän, ja miksi?
 ---
 Hiekka. Sen ominaislämpökapasiteetti on noin viidesosa veden arvosta, joten sen lämpötilan nousu on noin viisinkertainen veteen verrattuna.
 ```

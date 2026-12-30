@@ -49,7 +49,7 @@ $$
 **Kysytty:** hyötysuhde $\eta$ prosentteina
 **Periaate:** Aggregaatti on lämpövoimakone: bensiinin energiasta vain osa muuttuu sähköksi, ja hyötysuhde kertoo tämän osuuden. Molemmat energiat on annettu samassa yksikössä.
 **Kaava:** $\eta = \dfrac{W}{Q_1}$
-**Muunnokset:** Kummatkin energiat ovat kilowattitunteina, joten yksikkö supistuu eikä jouleiksi muuntamista tarvita. Desimaaliluku muutetaan prosenteiksi kertomalla sadalla.
+**Muunnokset:** Molemmat energiat ovat kilowattitunteina, joten yksikkö supistuu eikä jouleiksi muuntamista tarvita. Desimaaliluku muutetaan prosenteiksi kertomalla sadalla.
 **Sijoitus:** $\eta = \dfrac{2{,}60\,\text{kWh}}{12{,}0\,\text{kWh}} = 0{,}2167 = 21{,}67\,\%$
 **Vastaus:** $21{,}7\,\%$, kolme merkitsevää numeroa. Molemmat energiat ($2{,}60\,\text{kWh}$ ja $12{,}0\,\text{kWh}$) on annettu kolmella numerolla.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten lämpövoimakoneella pitääkin. Pieni moottori jää alle automoottorin noin $30\,\%$:n. Energiatase: loput $$\begin{aligned} &12{,}0\,\text{kWh} - 2{,}60\,\text{kWh} \\ &= 9{,}4\,\text{kWh} \end{aligned}$$ siirtyy lämpönä ympäristöön, ja $\tfrac{9{,}4}{12{,}0} \approx 78\,\%$ täydentää hyötysuhteen sataan prosenttiin.

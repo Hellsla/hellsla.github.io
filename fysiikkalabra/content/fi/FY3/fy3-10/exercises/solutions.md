@@ -218,7 +218,7 @@ Tilavuus on suoraan verrannollinen kelvinlämpötilaan ja kääntäen verrannoll
 ## fy3-10-L1-09
 **Annettu:** $m = 0{,}500\,\text{kg}$, $V = 10{,}0\,\textsf{l}$, $T = 293\,\text{K}$, $R = 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$; taulukosta (MAFY-taulukko, alkuaineiden atomimassat ja moolimassat, argon) $M = 39{,}95\,\text{g/mol}$
 **Kysytty:** kaasun paine $p$ megapascaleina
-**Periaate:** Kaasu on pullossa suljettuna ja noudattaa ideaalikaasun tilanyhtälöä $pV = nRT$. Ainemäärä saadaan massasta ja moolimassasta, koska yksi mooli argonia painaa $M$.
+**Periaate:** Kaasu on pullossa suljettuna ja noudattaa ideaalikaasun tilanyhtälöä $pV = nRT$. Ainemäärä saadaan massasta ja moolimassasta, koska $M$ on yhden argonmoolin massa.
 **Kaava:** $$\begin{aligned} n &= \dfrac{m}{M} \\ pV &= nRT \\ p &= \dfrac{nRT}{V} \\ &= \dfrac{mRT}{MV} \end{aligned}$$
 **Muunnokset:** $0{,}500\,\text{kg} = 500\,\text{g}$, koska $1\,\text{kg} = 1000\,\text{g}$. $10{,}0\,\textsf{l} = 10{,}0 \cdot 0{,}001\,\text{m}^3 = 0{,}0100\,\text{m}^3$. Lopuksi $1\,\text{MPa} = 10^6\,\text{Pa}$.
 **Sijoitus:** $n = \dfrac{500\,\text{g}}{39{,}95\,\text{g/mol}} = 12{,}516\,\text{mol}$ ja $p = \dfrac{12{,}516\,\text{mol} \cdot 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 293\,\text{K}}{0{,}0100\,\text{m}^3} = 3{,}047 \cdot 10^{6}\,\text{Pa}$
