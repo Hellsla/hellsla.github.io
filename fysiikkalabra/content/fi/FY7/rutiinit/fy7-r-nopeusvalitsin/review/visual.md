@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd12075b1e5fc0dd
+CONTENT-HASH: 99fff0725ef32774
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] figure includes a mass-spectrometer chamber and a dimension the task never mentions; crop to the selector.
+None.
 
 ## Checked
-- caps/fi-fy7-r-nopeusvalitsin.png (360 px, solution open, all variants); delta after the previous PASS.
-- Hash same at start and end.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5
