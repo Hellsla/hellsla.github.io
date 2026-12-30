@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5caf15aeab6cf274
+CONTENT-HASH: d42343da1ab89937
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 5caf15aeab6cf274
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+batch delta review: solutions L90; clear, natural and consistent.

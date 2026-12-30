@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3e101afd88bbc09d
+CONTENT-HASH: bc8216949a0d6ced
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 7 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 5.6 mm interpolation recomputed.
+- batch delta review: 1 changed row of kieli-fy8 R3 read in context; meaning and conditions unchanged, consistent with the answer; 39/5.5 = 7.1, so about seven times as thick.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 65f8ae5c8170fd2f
+CONTENT-HASH: d0d693e6fa65d834
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 4 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; recomputed E_k = 1.04 eV.
+- batch delta review: 2 changed rows of kieli-fy8 R3 read in context; meaning and conditions unchanged, consistent with the answer; the absorption condition (level difference, or at least the ionisation energy) is unchanged.

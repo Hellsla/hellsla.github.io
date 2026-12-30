@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d880fc984ea84284
+CONTENT-HASH: 4367dbc818c7888e
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: d880fc984ea84284
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+batch delta review: L2-11 choice feedback 'tähän verrattuna'; clear, natural and consistent.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c2c27b189c1a2fda
+CONTENT-HASH: 7313fca654da5a92
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: c2c27b189c1a2fda
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+batch delta review: L2-05 'a)-kohdan'; clear, natural and consistent.

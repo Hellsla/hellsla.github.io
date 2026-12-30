@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: a9507a4df11aeaa5
+CONTENT-HASH: 773ec4c66b079652
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 3 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; conclusion model and criteria answer the clarified prompt; red LED 17.8 mA at 2.20 V recomputed.
+- batch delta review: 2 changed rows of kieli-fy8 R3 read in context; meaning and conditions unchanged, consistent with the answer; 28.9/55.5 = 0.52 V, threshold 1.88 V recomputed; model answer and criteria answer the clarified prompt.

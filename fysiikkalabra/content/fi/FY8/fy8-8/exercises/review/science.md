@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 44642f19cd9c9e20
+CONTENT-HASH: de9de80a327cbc1d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 2 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.
+- batch delta review: 1 changed row of kieli-fy8 R3 read in context; meaning and conditions unchanged, consistent with the answer; 661.7 keV / 2.2545 eV = 2.93e5 checked.
