@@ -478,7 +478,7 @@ Polttoaineeseen päätyi laserien ottamasta energiasta vain $\dfrac{2{,}05\,\tex
 
 Lisäksi vapautunutta energiaa ei muutettu sähköksi. Oletetaan, että energia otettaisiin talteen lämpönä ja lämpövoimala muuttaisi siitä kolmasosan sähköksi. Silloin sähköä saataisiin noin $\tfrac{1}{3} \cdot 3{,}15\,\text{MJ} = 1{,}05\,\text{MJ}$. Se on noin $0{,}35\,\%$ eli alle puoli prosenttia energiasta, joka otettiin verkosta.
 
-Koko laitteisto kulutti siis noin satakertaisen määrän energiaa fuusiossa vapautuneeseen verrattuna. Voimalassa fuusiosta saadun sähköenergian pitäisi olla selvästi suurempi kuin sähköenergia, jonka laitteisto ottaa. Lisäksi laukauksia pitäisi toistaa jatkuvasti.
+Koko laitteisto kulutti siis noin sata kertaa niin paljon energiaa kuin fuusiossa vapautui. Voimalassa fuusiosta saadun sähköenergian pitäisi olla selvästi suurempi kuin sähköenergia, jonka laitteisto ottaa. Lisäksi laukauksia pitäisi toistaa jatkuvasti.
 
 ### e)
 **Kysytty:** mitä keksityssä otsikossa pitäisi täsmentää ja miksi tulos ei riko energian säilymistä

@@ -283,7 +283,7 @@
           "feedback": "Vastukset ovat samat, mutta niiden jännitteet ovat erilaiset. Sarjassa kummankin yli on $6{,}0\\,\\text{V}$, rinnan $12\\,\\text{V}$. Teho on verrannollinen jännitteen neliöön. Kertaa luvussa *Vastusten sarja- ja rinnankytkennät*."
         },
         {
-          "text": "Rinnankytkentä lämmittää nelinkertaisella teholla sarjaankytkentään verrattuna.",
+          "text": "Rinnankytkentä lämmittää neljä kertaa niin suurella teholla kuin sarjaankytkentä.",
           "feedback": "Oikein. Rinnan kummankin vastuksen yli on $12\\,\\text{V}$, joten $P = 2 \\cdot \\tfrac{(12\\,\\text{V})^2}{6{,}0\\,\\Omega} = 48\\,\\text{W}$. Sarjassa $P = \\tfrac{(12\\,\\text{V})^2}{12\\,\\Omega} = 12\\,\\text{W}$.",
           "correct": true
         }

@@ -1225,7 +1225,7 @@ Ydin tehdään ohuista, toisistaan eristetyistä rautalevyistä, jotta ytimeen s
 ### d)
 **Annettu:** $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$ (tehollisia arvoja), jännite ja virta samassa vaiheessa
 **Kysytty:** huippuarvot $u_0$ ja $i_0$; keskitehon tarkistus
-**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Koska $\sin^2$:n keskiarvo on $\tfrac12$, keskiteho on $\tfrac12 u_0 i_0$.
+**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Koska $\sin^2$:n keskiarvo on $\tfrac12$, keskiteho on $\tfrac12 u_0 i_0$.
 **Kaava:** $u_0 = \sqrt{2}\,U_1$, $i_0 = \sqrt{2}\,I_1$ ja $P = \tfrac12 u_0 i_0$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$

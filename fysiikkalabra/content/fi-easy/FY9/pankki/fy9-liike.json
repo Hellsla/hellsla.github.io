@@ -976,7 +976,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** pallo on huipulla ja $v = 0$. Kysytään kiihtyvyys.",
         "**Periaate:** vain painovoima vaikuttaa. Siksi $\\Sigma\\overline{F} = m\\overline{g}$ ja $\\overline{a} = \\overline{g}$ koko lennon ajan.",
-        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Nopeuden suunta vaihtuu ylöspäin osoittavasta alaspäin osoittavaksi, koska kiihtyvyys ei ole nolla."
+        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Ensin nopeus osoittaa ylöspäin ja sitten alaspäin, koska kiihtyvyys ei ole nolla."
       ]
     }
   ]

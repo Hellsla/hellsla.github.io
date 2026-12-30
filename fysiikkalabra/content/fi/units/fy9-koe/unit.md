@@ -417,7 +417,7 @@ Esimerkki: putoamiskiihtyvyyden määritys. Mittaat pudotusajan $t$ eri korkeuks
 - Tulosta ei verrata kokemukseen, jolloin selvä laskuvirhe jää huomaamatta.
 - Vastaukseksi jää pelkkä luku tai ohjelman antama tulos, eikä siitä näy, mikä malli pätee ja miksi.
 - Tehtävän sana jää huomaamatta: *selitä*-tehtävään vastataan laskemalla tai *osoita*-tehtävään antamalla vain tulos.
-- Vastaukseksi jätetään enemmän tehtäviä kuin sallittu, ja kokeen pisteiksi lasketaan pienin mahdollinen pistesumma.
+- Vastaukseksi jätetään enemmän tehtäviä kuin sallittu, jolloin arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin.
 
 ## Kertaa tarvittaessa {Kertaa}
 

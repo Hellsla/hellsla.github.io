@@ -1186,7 +1186,7 @@ N_2 &= 4600 \cdot \dfrac{5{,}0\,\text{V}}{230\,\text{V}} \\
 \end{aligned}
 $$
 **Vastaus:** Toisiokäämissä on noin $100$ kierrosta. Kierrosluku on kokonaisluku. Tulos on laskettu jännitteestä, jossa on kaksi merkitsevää numeroa.
-**Järkevyys:** Ensiöjännite on $46$-kertainen toisiojännitteeseen verrattuna ($230/5{,}0 = 46$), joten ensiökäämissä on $46$ kertaa niin paljon kierroksia kuin toisiokäämissä: $4600/46 = 100$.
+**Järkevyys:** Ensiöjännite on $46$ kertaa niin suuri kuin toisiojännite ($230/5{,}0 = 46$), joten ensiökäämissä on $46$ kertaa niin paljon kierroksia kuin toisiokäämissä: $4600/46 = 100$.
 
 ### b)
 **Annettu:** $U_2 = 5{,}0\,\text{V}$, $I_2 = 2{,}0\,\text{A}$, $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$; jännite ja virta ovat samassa vaiheessa
@@ -1225,7 +1225,7 @@ Ydin tehdään ohuista, toisistaan eristetyistä rautalevyistä. Silloin ytimeen
 ### d)
 **Annettu:** $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$ (tehollisia arvoja), jännite ja virta samassa vaiheessa
 **Kysytty:** huippuarvot $u_0$ ja $i_0$; keskitehon tarkistus
-**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Funktion $\sin^2$ keskiarvo on $\tfrac12$, joten keskiteho on $\tfrac12 u_0 i_0$.
+**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Funktion $\sin^2$ keskiarvo on $\tfrac12$, joten keskiteho on $\tfrac12 u_0 i_0$.
 **Kaava:** $u_0 = \sqrt{2}\,U_1$, $i_0 = \sqrt{2}\,I_1$ ja $P = \tfrac12 u_0 i_0$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$

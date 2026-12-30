@@ -117,7 +117,7 @@ $$, $g = 9{,}81\,\text{m/s}^2$
 **Periaate:** Geostationaarisen satelliitin kiertoaika on sama kuin Maan pyörähdysaika. Siksi sen rata on päiväntasaajan yläpuolella tietyllä etäisyydellä. Napojen yli kiertävän radan korkeuden voi valita (luku *Satelliitit ja planeetat ympyräradalla*).
 **Mallivastaus:** Ehdotuksessa on hyvä puoli. Geostationaarinen satelliitti näkee saman alueen koko ajan. Sillä voi siis seurata jatkuvasti esimerkiksi pilvien liikettä. Tarkkoihin mittauksiin pohjoisilta alueilta se sopii kuitenkin huonosti. Syitä on kaksi.
 
-Ensimmäinen syy: satelliitti on $35\,800\,\text{km}$:n korkeudella. Se on noin $\tfrac{35\,800}{830} \approx 43$-kertaisella korkeudella napojen yli kiertävään satelliittiin verrattuna. Kun satelliitti katsoo Suomea vinosti, etäisyys on vielä suurempi, yli $38\,000\,\text{km}$. Siksi samalla mittalaitteella yksityiskohdat näkyvät paljon epätarkempina.
+Ensimmäinen syy: satelliitti on $35\,800\,\text{km}$:n korkeudella. Se on noin $\tfrac{35\,800}{830} \approx 43$ kertaa niin korkealla kuin satelliitti, joka kiertää napojen yli. Kun satelliitti katsoo Suomea vinosti, etäisyys on vielä suurempi, yli $38\,000\,\text{km}$. Siksi samalla mittalaitteella yksityiskohdat näkyvät paljon epätarkempina.
 
 Toinen syy: geostationaarinen rata on päiväntasaajan tasossa. Siksi satelliitti näkee Suomen hyvin vinosta kulmasta, matalalla horisontin yllä. Napa-alueita se ei näe ollenkaan. Napojen yli kiertävä satelliitti kulkee noin $830\,\text{km}$:n korkeudella pohjoisten alueiden yli jokaisella kierroksella. Siksi molempia ratoja käytetään. Geostationaarisia satelliitteja käytetään jatkuvaan seurantaan ja napojen yli kiertäviä tarkkoihin mittauksiin.
 

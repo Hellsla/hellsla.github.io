@@ -478,7 +478,7 @@
     "**Kuvasta:** Ylempi taso on $E_\\text{y} = -0{,}850\\,\\text{eV}$ ($n = 4$) ja alempi $E_\\text{a} = -3{,}40\\,\\text{eV}$ ($n = 2$).",
     "**Periaate:** Fotonin energia on tasojen erotus: $hf = E_\\text{y} - E_\\text{a}$.",
     "**Sijoitus:** $hf = -0{,}850\\,\\text{eV} - (-3{,}40\\,\\text{eV}) = 2{,}55\\,\\text{eV}$.",
-    "**Järkevyys:** Energia on näkyvän valon alueella. Aallonpituus on noin $486\\,\\text{nm}$. Se on vetyspektrin sininen viiva."
+    "**Järkevyys:** Energia on näkyvän valon alueella. Aallonpituus on noin $486\\,\\text{nm}$. Se on vetyspektrin syaani (sinivihreä) viiva."
    ]
   },
   {
@@ -893,7 +893,7 @@
     "**Massaero:** Lähtöaineiden massa on $2{,}01355\\,\\text{u} + 3{,}01550\\,\\text{u} = 5{,}02905\\,\\text{u}$. Tuotteiden massa on $4{,}00151\\,\\text{u} + 1{,}00866\\,\\text{u} = 5{,}01017\\,\\text{u}$. Siis $\\Delta m = 0{,}01888\\,\\text{u}$.",
     "**Periaate:** Vapautuva energia on $E = \\Delta mc^2$. Yhtä atomimassayksikköä vastaa energia $931{,}5\\,\\text{MeV}$.",
     "**Sijoitus:** $E = 0{,}01888\\,\\text{u} \\cdot 931{,}5\\,\\dfrac{\\text{MeV}}{\\text{u}} = 17{,}6\\,\\text{MeV}$.",
-    "**Järkevyys:** Tulos on noin $17{,}6\\,\\text{MeV}$. Se on deuteriumin ja tritiumin fuusion tunnettu energia. Sitä käytetään fuusiovoimaloiden suunnittelussa. Ydinreaktiossa vapautuu noin miljoonakertainen määrä energiaa kemialliseen reaktioon verrattuna."
+    "**Järkevyys:** Tulos on noin $17{,}6\\,\\text{MeV}$. Se on deuteriumin ja tritiumin fuusion tunnettu energia. Sitä käytetään fuusiovoimaloiden suunnittelussa. Ydinreaktiossa vapautuu noin miljoona kertaa niin paljon energiaa kuin kemiallisessa reaktiossa."
    ]
   },
   {

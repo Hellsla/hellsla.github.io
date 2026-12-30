@@ -721,7 +721,7 @@
      "hints": [
       "Jos hidastuvuus on vakio, millainen liike on kyseessä? Mikä yhtälö yhdistää nopeuden, hidastuvuuden ja matkan ilman aikaa?",
       "Tasaisesti hidastuvassa liikkeessä pysähtyvälle pyörälle pätee $v^2 = 2as$. Ratkaise tästä $s$ ja katso, miten $s$ riippuu nopeudesta $v$.",
-      "Mitä jarrutusmatkalle tapahtuu, kun nopeus kaksinkertaistuu? Valitse akseleiksi suureet, joilla riippuvuus on suora. Minkä pisteen kautta suora kulkee, kun nopeus on nolla?"
+      "Mitä jarrutusmatkalle tapahtuu, kun nopeus kaksinkertaistuu? Valitse akseleiksi suureet, joilla riippuvuus on suora. Kuinka pitkä jarrutusmatka on, kun nopeus on nolla? Minkä pisteen kautta suoran pitää siis kulkea?"
      ],
      "criteria": [
       {

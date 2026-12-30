@@ -471,7 +471,7 @@ Q &= 2100\,\text{J/(kg}\cdot\text{K)} \\
 \end{aligned}
 $$
 **Vastaus:** $Q \approx 53{,}9\,\text{kJ}$, kolme merkitsevää numeroa kuten lähtötiedot.
-**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vaatii yli kymmenkertaisen energian jään lämmittämiseen verrattuna ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
+**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vaatii yli kymmenen kertaa niin paljon energiaa kuin jään lämmittäminen ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
 
 ### b)
 **Annettu:** $m_\text{v} = 0{,}200\,\text{kg}$, $\Delta T_\text{v} = 24{,}0\,\text{K}$ (lämpötilasta $24{,}0\,{}^\circ\text{C}$ lämpötilaan $0\,{}^\circ\text{C}$), $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$
