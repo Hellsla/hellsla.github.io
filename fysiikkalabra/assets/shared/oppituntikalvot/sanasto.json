@@ -1026,5 +1026,14 @@
   "central-solenoid": {"en": "central solenoid", "fi": "keskussolenoidi"},
   "disruption": {"en": "disruption", "fi": "disruptio (plasman romahdus)", "match": "disruptions?"},
   "current-drive": {"en": "non-inductive current drive", "fi": "ei-induktiivinen virranajo"},
-  "bootstrap-current": {"en": "bootstrap current", "fi": "bootstrap-virta"}
+  "bootstrap-current": {"en": "bootstrap current", "fi": "bootstrap-virta"},
+  "fusion-gain": {"en": "fusion gain", "fi": "fuusiovahvistus"},
+  "scientific-breakeven": {"en": "scientific breakeven", "fi": "tieteellinen nollapiste"},
+  "burning-plasma": {"en": "burning plasma", "fi": "palava plasma"},
+  "divertor": {"en": "divertor", "fi": "diverttori"},
+  "vacuum-vessel": {"en": "vacuum vessel", "fi": "tyhjiöastia"},
+  "blanket": {"en": "blanket", "fi": "vaippa"},
+  "cryostat": {"en": "cryostat", "fi": "kryostaatti"},
+  "superconducting": {"en": "superconducting", "fi": "suprajohtava"},
+  "tritium-breeding": {"en": "breeding", "fi": "hyötäminen", "match": "breed(?:ing)?"}
 }
