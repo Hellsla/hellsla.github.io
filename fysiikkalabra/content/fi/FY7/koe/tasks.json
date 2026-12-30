@@ -293,7 +293,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Tulos $(1{,}74 \\pm 0{,}08) \\cdot 10^{11}\\,\\text{C/kg}$, ja tunnettu arvo on tällä välillä: mittaustulos on sopusoinnussa tunnetun arvon kanssa."
+       "detail": "Tulos on $(1{,}74 \\pm 0{,}08) \\cdot 10^{11}\\,\\text{C/kg}$, ja tunnettu arvo on tällä välillä: mittaustulos on sopusoinnussa tunnetun arvon kanssa."
       }
      ]
     },
@@ -440,7 +440,7 @@
      "id": "d",
      "kind": "word",
      "points": 4,
-     "text": "Selitä energian säilymisen avulla, miksi induktiovirran suunta ei voi olla päinvastainen ja mihin sauvan vetämiseen käytetty energia päätyy.",
+     "text": "Selitä energian säilymisen avulla, miksi induktiovirran suunta ei voi olla päinvastainen ja mihin vetoteho päätyy.",
      "criteria": [
       {
        "text": "Kirjoitin, että päinvastaisessa suunnassa magneettinen voima työntäisi sauvaa eteenpäin, sauva kiihtyisi ja virta kasvaisi.",
