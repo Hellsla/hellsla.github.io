@@ -97,7 +97,7 @@ t &= \dfrac{c_\text{i} m \Delta T + s m}{P}
 $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\text{J}}{\text{s}}} \\ &= 177.5\,\text{s} \end{aligned}$$
 
 **Answer:** $180\,\text{s}$, two significant figures, because the mass $0.40\,\text{kg}$ and the temperature change $10\,\text{K}$ have two figures; the power and the table values do not limit the precision further.
-**Reasonableness:** Warming the ice takes only $8400 / 142\,000 \approx 6\,\%$ of the total energy, and the rest is used for melting. Estimate: $0.4\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 134\,\text{kJ}$ and $134\,\text{kJ} / 0.8\,\tfrac{\text{kJ}}{\text{s}} \approx 170\,\text{s}$. About three minutes is a sensible time for a device the size of a kettle.
+**Reasonableness:** Warming the ice takes only $8400 / 142\,000 \approx 6\,\%$ of the total energy, and the rest is used for melting. Estimate: $0.4\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 134\,\text{kJ}$ and $134\,\text{kJ} / 0.8\,\tfrac{\text{kJ}}{\text{s}} \approx 170\,\text{s}$. About three minutes is a sensible time for an $800\,\text{W}$ heater.
 
 ## fy3-14-L2-04
 **Given:** water $m_\text{w} = 0.200\,\text{kg}$, $T_\text{w} = 30.0\,{}^\circ\text{C}$; ice $m_\text{i} = 0.0500\,\text{kg}$, $T_\text{i} = 0\,{}^\circ\text{C}$; final state $T = 8.1\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$

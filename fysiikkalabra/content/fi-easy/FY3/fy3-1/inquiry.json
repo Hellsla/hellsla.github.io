@@ -237,7 +237,7 @@
           },
           {
             "text": "$9{,}0\\,\\text{N}$",
-            "feedback": "Kerroit venymän ja venymän yhtä newtonia kohti ($5{,}6 \\cdot 1{,}6$), vaikka pitää jakaa. Kysy: kuinka monta $1{,}6\\,\\text{cm}$:n venymää mahtuu $5{,}6\\,\\text{cm}$:iin? Vastaus on 3,5, siis $3{,}5\\,\\text{N}$."
+            "feedback": "Kerroit venymän luvulla, joka kertoo venymän yhtä newtonia kohti ($5{,}6 \\cdot 1{,}6$). Sillä pitää kuitenkin jakaa. Kysy: kuinka monta $1{,}6\\,\\text{cm}$:n venymää mahtuu $5{,}6\\,\\text{cm}$:iin? Vastaus on 3,5, siis $3{,}5\\,\\text{N}$."
           }
         ]
       },

@@ -141,7 +141,7 @@ $$\begin{aligned}
 \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
 \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
 \end{aligned}$$
-**Vastaus:** $1{,}7$, kaksi merkitsevää numeroa kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: vesi on alussa huonetta $60{,}0\,\text{K}$ lämpimämpi ja lopussa vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu: ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ ja viimeisenä $5{,}8 : 34{,}4 \approx 0{,}17$ osaa tunnin alun lämpötilaerosta. Veden lämpötila lähestyy huoneen lämpötilaa, mutta vesi ei jäähdy sitä kylmemmäksi.
+**Vastaus:** $1{,}7$, kaksi merkitsevää numeroa kuten laskussa $5{,}8\,\text{K}$. Selitys: vesi on alussa huonetta $60{,}0\,\text{K}$ lämpimämpi ja lopussa vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu: ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ ja viimeisenä $5{,}8 : 34{,}4 \approx 0{,}17$ osaa tunnin alun lämpötilaerosta. Veden lämpötila lähestyy huoneen lämpötilaa, mutta vesi ei jäähdy sitä kylmemmäksi.
 **Järkevyys:** Jäähtyvän veden lasku hidastuu, joten suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: lämpötila laskee eri tunteina $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$, eli lasku pienenee koko ajan. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-07
