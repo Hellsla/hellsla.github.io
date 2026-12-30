@@ -1015,5 +1015,6 @@
   "number-density": {"en": "number density", "fi": "hiukkastiheys"},
   "confinement-time": {"en": "energy confinement time", "fi": "energian koossapitoaika"},
   "triple-product": {"en": "triple product", "fi": "kolmitulo"},
-  "ignition": {"en": "ignition", "fi": "syttyminen"}
+  "ignition": {"en": "ignition", "fi": "syttyminen"},
+  "stationary-state": {"en": "stationary state", "fi": "stationaarinen tila", "match": "stationary states?"}
 }
