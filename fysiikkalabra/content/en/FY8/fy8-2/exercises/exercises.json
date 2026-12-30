@@ -137,7 +137,7 @@
     {
       "id": "fy8-2-L2-02",
       "level": 2,
-      "text": "A model atom has three energy states: the ground state $0$ and the excited states $1.85\\,\\text{eV}$ and $4.00\\,\\text{eV}$. A hot gas of such atoms emits three different lines. What is the wavelength of the longest of the lines? Give the answer in nanometres.",
+      "text": "A model atom has three energy states: the ground state $0$ and the excited states $1.85\\,\\text{eV}$ and $4.00\\,\\text{eV}$. A hot gas of such atoms emits three different lines. What is the longest wavelength of these lines? Give the answer in nanometres.",
       "answer": 670,
       "unit": "nm",
       "tolerance": 0.02,

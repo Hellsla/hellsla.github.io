@@ -459,8 +459,8 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa likimai
 
 ### d)
 **Kysytty:** miksi reaktio vapauttaa energiaa ja miksi lämpötilan on oltava korkea
-**Periaate:** Energia vapautuu, kun reaktio vie ytimet kohti tiukemmin sidottua tilaa. Silloin massa pienenee. Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan, kunnes ne tulevat vahvan vuorovaikutuksen kantaman sisälle.
-**Mallivastaus:** Helium-4:n sidosenergia nukleonia kohti on $7{,}07\,\text{MeV}$. Se on selvästi suurempi kuin deuteriumin ($1{,}11\,\text{MeV}$) ja tritiumin ($2{,}83\,\text{MeV}$). Reaktion lopputila on tiukemmin sidottu, joten sen massa on pienempi. Massaero $0{,}0189\,\text{u}$ vapautuu energiana ($17{,}6\,\text{MeV}$).
+**Periaate:** Energia vapautuu, kun reaktio vie ytimet kohti tiiviimmin sidottua tilaa. Silloin massa pienenee. Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan, kunnes ne tulevat vahvan vuorovaikutuksen kantaman sisälle.
+**Mallivastaus:** Helium-4:n sidosenergia nukleonia kohti on $7{,}07\,\text{MeV}$. Se on selvästi suurempi kuin deuteriumin ($1{,}11\,\text{MeV}$) ja tritiumin ($2{,}83\,\text{MeV}$). Reaktion lopputila on tiiviimmin sidottu, joten sen massa on pienempi. Massaero $0{,}0189\,\text{u}$ vapautuu energiana ($17{,}6\,\text{MeV}$).
 
 Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisiaan sähköisesti. Vahva vuorovaikutus sitoo ytimet vasta noin $10^{-15}\,\text{m}$:n etäisyydellä. Ytimien on siis päästävä hyvin lähelle toisiaan. Siihen tarvitaan suuri liike-energia eli korkea lämpötila, noin sata miljoonaa kelviniä. Silloin kaasu on plasmaa. Plasma on kaasu, jonka atomit ovat menettäneet elektroninsa.
 

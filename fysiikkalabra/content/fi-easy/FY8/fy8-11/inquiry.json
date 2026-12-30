@@ -331,13 +331,13 @@
       "prompt": "Miksi energiaa vapautuu sekä silloin, kun uraaniydin jakautuu, että silloin, kun vety-ytimet yhtyvät heliumiksi?",
       "choices": [
         {
-          "text": "Kummassakin tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden.",
+          "text": "Kummassakin tuotteiden nukleonit ovat tiiviimmin sidottuja kuin lähtöaineiden.",
           "correct": true,
           "feedback": "Oikein. Sidosenergia nukleonia kohti on suurimmillaan keskiraskailla ytimillä. Kun raskas ydin jakautuu tai kevyet ytimet yhtyvät, siirrytään kuvaajalla ylöspäin. Silloin massa pienenee ja energiaa vapautuu."
         },
         {
           "text": "Kummassakin osa nukleoneista muuttuu energiaksi.",
-          "feedback": "Nukleonien määrä säilyy molemmissa reaktioissa. Energia vapautuu, koska tuotteiden nukleonit ovat tiukemmin sidottuja ja niiden kokonaismassa on siksi pienempi."
+          "feedback": "Nukleonien määrä säilyy molemmissa reaktioissa. Energia vapautuu, koska tuotteiden nukleonit ovat tiiviimmin sidottuja ja niiden kokonaismassa on siksi pienempi."
         },
         {
           "text": "Raskaissa ytimissä on vähemmän sidosenergiaa kuin kevyissä.",

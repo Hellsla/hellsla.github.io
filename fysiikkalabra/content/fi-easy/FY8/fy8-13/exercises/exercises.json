@@ -246,7 +246,7 @@
     {
       "id": "fy8-13-L2-07",
       "level": 2,
-      "text": "Alfasäteilevää ainetta on kertynyt työntekijän maksaan. Maksan massa on $1{,}8\\,\\text{kg}$. Maksa absorboi alfasäteilystä vuodessa energian $0{,}63\\,\\text{mJ}$. Kysytään maksan ekvivalenttiannosta.\n\nOppilaan ratkaisu: $D = \\dfrac{0{,}63\\,\\text{mJ}}{1{,}8\\,\\text{kg}} = 0{,}35\\,\\text{mGy}$. Gray ja sievert ovat sama asia, joten ekvivalenttiannos on $0{,}35\\,\\text{mSv}$.\n\na) Mikä oppilaan päättelyssä on virheellistä? Selitä.\n\nb) Laske maksan oikea ekvivalenttiannos. Alfasäteilyn painotuskerroin on $20$. Anna vastaus millisieverteinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Alfasäteilevää ainetta on kertynyt työntekijän maksaan. Maksan massa on $1{,}8\\,\\text{kg}$. Maksa absorboi alfasäteilystä vuodessa energian $0{,}63\\,\\text{mJ}$. Kysytään maksan ekvivalenttiannosta.\n\nOpiskelijan ratkaisu: $D = \\dfrac{0{,}63\\,\\text{mJ}}{1{,}8\\,\\text{kg}} = 0{,}35\\,\\text{mGy}$. Gray ja sievert ovat sama asia, joten ekvivalenttiannos on $0{,}35\\,\\text{mSv}$.\n\na) Mikä opiskelijan päättelyssä on virheellistä? Selitä.\n\nb) Laske maksan oikea ekvivalenttiannos. Alfasäteilyn painotuskerroin on $20$. Anna vastaus millisieverteinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "error"
       ],

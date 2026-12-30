@@ -347,11 +347,11 @@ b) Suora antaa etäisyydellä $28\,\text{Mpc}$ nopeuden $68{,}45 \cdot 28\,\text
 **Järkevyys:** Jokaisen pisteen suhde $\tfrac{v}{d}$ on $66$–$81\,\tfrac{\text{km/s}}{\text{Mpc}}$. Kahdeksalla yhdeksästä se on $66$–$70\,\tfrac{\text{km/s}}{\text{Mpc}}$, joten tulos $68\,\tfrac{\text{km/s}}{\text{Mpc}}$ on niiden välissä. Se on lähellä Hubblen vakion tunnettua arvoa $67$–$70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 ## fy8-16-L2-06
-**Annettu:** $\lambda_0 = 486{,}1\,\text{nm}$, $\lambda = 505{,}5\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$; oppilaan tulos $d = 8{,}4 \cdot 10^{5}\,\text{Mpc}$
+**Annettu:** $\lambda_0 = 486{,}1\,\text{nm}$, $\lambda = 505{,}5\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$; opiskelijan tulos $d = 8{,}4 \cdot 10^{5}\,\text{Mpc}$
 
-**Kysytty:** a) oppilaan virhe; b) galaksin etäisyys $d$ megaparsekeina
+**Kysytty:** a) opiskelijan virhe; b) galaksin etäisyys $d$ megaparsekeina
 
-**Periaate:** Oppilaan punasiirtymä $z$ ja nopeus $v = c\,z$ ovat oikein, koska $z$ on pieni. Virhe on viimeisessä vaiheessa. Hubblen ja Lemaîtren laki on $v = H_0\,d$. Etäisyys saadaan siis jakamalla nopeus Hubblen vakiolla, ei kertomalla. Kertolasku antaa yksikön $\tfrac{\text{km}^2}{\text{s}^2\,\text{Mpc}}$. Se ei ole etäisyyden yksikkö.
+**Periaate:** Opiskelijan punasiirtymä $z$ ja nopeus $v = c\,z$ ovat oikein, koska $z$ on pieni. Virhe on viimeisessä vaiheessa. Hubblen ja Lemaîtren laki on $v = H_0\,d$. Etäisyys saadaan siis jakamalla nopeus Hubblen vakiolla, ei kertomalla. Kertolasku antaa yksikön $\tfrac{\text{km}^2}{\text{s}^2\,\text{Mpc}}$. Se ei ole etäisyyden yksikkö.
 
 **Kaava:** $z = \dfrac{\lambda - \lambda_0}{\lambda_0}$ ja $$
 \begin{aligned}
@@ -365,16 +365,16 @@ $$
 
 **Sijoitus:** $z = \dfrac{505{,}5\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{19{,}4\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}03991$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}03991 = 11\,965\,\text{km/s}$ ja $d = \dfrac{11\,965\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 170{,}9\,\text{Mpc}$
 
-**Vastaus:** $1{,}7 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\,\tfrac{\text{km/s}}{\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla. Oppilaan virhe oli kertoa nopeus Hubblen vakiolla jakamisen sijasta.
+**Vastaus:** $1{,}7 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\,\tfrac{\text{km/s}}{\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla. Opiskelijan virhe oli kertoa nopeus Hubblen vakiolla jakamisen sijasta.
 
-**Järkevyys:** Tarkistus kertomalla: $70\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 170{,}9\,\text{Mpc} \approx 11\,960\,\text{km/s}$. Se on sama kuin nopeus. Oppilaan tulos $8{,}4 \cdot 10^{5}\,\text{Mpc}$ on noin $4900$ kertaa liian suuri. Nopeus $12\,000\,\text{km/s}$ on vain $4\,\%$ valon nopeudesta. Galaksin pitää siis olla satojen eikä satojentuhansien megaparsekien päässä.
+**Järkevyys:** Tarkistus kertomalla: $70\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 170{,}9\,\text{Mpc} \approx 11\,960\,\text{km/s}$. Se on sama kuin nopeus. Opiskelijan tulos $8{,}4 \cdot 10^{5}\,\text{Mpc}$ on noin $4900$ kertaa liian suuri. Nopeus $12\,000\,\text{km/s}$ on vain $4\,\%$ valon nopeudesta. Galaksin pitää siis olla satojen eikä satojentuhansien megaparsekien päässä.
 
 ## fy8-16-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä ja mikä korjaus on oikea.
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä ja mikä korjaus on oikea.
 
 **Periaate:** Alkuräjähdys ei ollut räjähdys avaruuden tietyssä kohdassa. Avaruus itse alkoi laajeta kaikkialla. Laajenemisessa kaukaisten galaksien väliset etäisyydet kasvavat keskimäärin samassa suhteessa. Siksi jokaisesta galaksista katsoen muut galaksit loittonevat samalla tavalla. Nopeus on verrannollinen etäisyyteen, $v = H_0\,d$. Laajenemisella ei ole keskipistettä eikä reunaa.
 
-**Mallivastaus:** Oppilaan havainto on oikein, mutta johtopäätös on väärä. Se, että galaksit loittonevat meistä joka suunnassa, ei tee Linnunradasta keskipistettä. Avaruus laajenee kaikkialla. Jokaisesta galaksista katsoen muut loittonevat samalla tavalla, eikä keskipistettä ole. Jos räjähdyksellä olisi paikka, loittoneminen näyttäisi eri galakseista erilaiselta. Havainnot eivät tue sitä. Hubblen ja Lemaîtren lain mukaan kaukaiset galaksit loittonevat nopeammin, eivät hitaammin.
+**Mallivastaus:** Opiskelijan havainto on oikein, mutta johtopäätös on väärä. Se, että galaksit loittonevat meistä joka suunnassa, ei tee Linnunradasta keskipistettä. Avaruus laajenee kaikkialla. Jokaisesta galaksista katsoen muut loittonevat samalla tavalla, eikä keskipistettä ole. Jos räjähdyksellä olisi paikka, loittoneminen näyttäisi eri galakseista erilaiselta. Havainnot eivät tue sitä. Hubblen ja Lemaîtren lain mukaan kaukaiset galaksit loittonevat nopeammin, eivät hitaammin.
 
 Väite hitaammasta loittonemisesta kaukana on siis väärä. Myös väite väsyvästä valosta on väärä, koska galaksien väliset etäisyydet todella kasvavat avaruuden laajetessa.
 
