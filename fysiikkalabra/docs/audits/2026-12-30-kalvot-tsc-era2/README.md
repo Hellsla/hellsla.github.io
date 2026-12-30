@@ -1,7 +1,7 @@
 # TSC:n kalvot, erä 2: oppitunnit 5–9 (työjono 120.2)
 
 Sama tyyli ja rakenne kuin erässä 1: englanti + suomalainen sanastopalkki, T näyttää suomeksi, ”Vihko”-tyyli.
-Vain kalvot; verkkosivuja ei muutettu. Faktat, luvut ja tehtävät ovat oppitunnin omasta sisällöstä, eikä koulun
+Verkkosivuista muutettiin vain oppitunnin 9 esimerkkilämpötilat. Faktat, luvut ja tehtävät ovat oppitunnin omasta sisällöstä, eikä koulun
 pajan laitteita tai määriä nimetä. **Mitään ei julkaista ennen kuin olet katsonut kuvat ja termit;** PR pidetään
 luonnoksena.
 
@@ -19,7 +19,7 @@ suomennokset `suomennokset.md`.
 
 Piirrokset ovat uusia, paitsi oppitunnin 9 pieni osa sivun omista kuvista. Sivun kuvien suurennetut tekstit
 menivät kalvolla päällekkäin, joten kytkentä-, vuokaavio- ja pistekuvaajat on piirretty esityksille uudestaan.
-Sivujen välillä on ero: oppitunnin 6 turvaohje sanoo ”vesi enintään 50 °C”, mutta oppitunnin 9 esimerkkiaineisto alkaa 60 °C:sta. Kalvot noudattavat sivuja; ratkaisu on sinun. Kaikkia sivun tehtäviä ei ole kalvoilla; ne jäävät sivulle.
+Oppitunnin 9 esimerkkilämpötilat on laskettu sivulla ja kalvoilla 10 astetta (B 1175), koska oppitunnin 6 turvaohje rajaa veden 50 °C:seen; tiedekatselmus `katselmointi-science.md`. Kaikkia sivun tehtäviä ei ole kalvoilla; ne jäävät sivulle.
 
 ## Testit
 `test_oppituntikalvot.py --deck`: oppitunnit 5–9 kukin 323/0. `--shard common`: 949/0. Kalvojen testit ajettu uudelleen korjausten jälkeen. Yksi varoitus: oppitunnin 5
@@ -29,4 +29,4 @@ kalvosta 10 on 46 % tyhjää. Olen katsonut kaikkien kalvojen kuvat englanniksi 
 1. **Epävarmat suomennokset:** ulostulo (output), turvamarginaali (margin);
    ks. `termit.md`.
 2. **T-näkymä:** kuvien tekstit ja puhekehykset (”I predict that …”) jäävät englanniksi kuten erässä 1.
-3. Arvioijia (tiede, visuaalinen) ei ajettu.
+3. Kalvoille ei ajettu arvioijia (tiede, visuaalinen).
