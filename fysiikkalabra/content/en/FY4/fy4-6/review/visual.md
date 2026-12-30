@@ -1,10 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: e1a8ba9c06ac4626
+VERDICT: PASS
+CONTENT-HASH: 6087bcd81a1d687b
 
 ## Blocking
-- [Major] inquiry.json, activity koe-oikea, model-answer table, third row — the new row name "mass $2\times$" (rendered "2×") uses the × sign, which the notation rule forbids (\cdot only, never \times; teacher 2026-10-28), and reads as an unfinished product — replace with "double mass" (the table stacks on a phone, so the longer name fits).
 
 ## Polish
 
 ## Checked
-- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.
+- batch delta review: koe-oikea wording only; diff, plus the Finnish 390 and 1280 px captures of the same component; no English capture opened in this round (no rendering, per the task); the × row name is gone ("with a weight on top").

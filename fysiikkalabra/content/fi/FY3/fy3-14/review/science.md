@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f1aa69c12953becc
+CONTENT-HASH: 2fa9ccbc6e4ac02b
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: activity koe-oikea. Recomputed from the example data: 17.68 kJ given off, 4.01 kJ to warm the meltwater, 13.68 kJ for melting, s = 342 kJ/kg, 2.7 % above 333 kJ/kg; 2 g of water in 40 g lowers s by 5 %. The energy balance and the directions of both errors are right. The prompt now asks for s and the reason for the difference, as the criteria and step 7 do.
+batch delta review: the record prompt now asks what the difference from the table value may be due to; this fits the model answer, which lists several possible causes in both directions, and claims no single certain cause. Example data recomputed: 17.7 kJ, 4.0 kJ, 13.7 kJ, s = 342 kJ/kg. No physics claim changed.

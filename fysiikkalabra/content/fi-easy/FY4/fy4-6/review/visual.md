@@ -1,10 +1,10 @@
-VERDICT: FAIL
-CONTENT-HASH: 32dc7e2db1f12ffe
+VERDICT: PASS
+CONTENT-HASH: cbf3c72d8cdfb3d6
 
 ## Blocking
-- [Major] inquiry.json, activity koe-oikea, model-answer table, third row — the new row name "massa $2\times$" (rendered "2×") uses the × sign, which the notation rule forbids (\cdot only, never \times; teacher 2026-10-28), and reads as an unfinished product — replace with "kaksinkertainen massa" (the table stacks on a phone, so the longer name fits).
 
 ## Polish
+- [Minor] koe-oikea model-answer table — the heading "tulos $F$ (N)" differs from step 4 "laske keskiarvo" — use "keskiarvo $F$ (N)".
 
 ## Checked
-- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.
+- batch delta review: koe-oikea wording only; diff, plus the Finnish 390 and 1280 px captures, which show the same changed strings; no fi-easy capture opened in this round; the × row name is gone.

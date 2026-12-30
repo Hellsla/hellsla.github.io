@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e1a8ba9c06ac4626
+CONTENT-HASH: 6087bcd81a1d687b
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: activity koe-oikea. The added sentence that m includes the weights is right (N = mg for the block and weights together). Recomputed with g = 9.81 m/s²: means 1.17, 1.17 and 2.33 N, mu = 0.30 in all three rows. The shorter row labels keep their meaning. The criterion on mu for each situation matches step 6.
+batch delta review: the record prompt now asks for the readings and the coefficient for each situation, as step 6 and the criteria do. The row for the block with a weight on top (0.800 kg in total) agrees with step 6, where m includes the weights, and with "mass doubled". Recomputed: means 1.17 N, 1.17 N, 2.33 N; coefficients 0.297 in all three, rounded 0.30.

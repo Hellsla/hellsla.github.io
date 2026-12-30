@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 32dc7e2db1f12ffe
+CONTENT-HASH: cbf3c72d8cdfb3d6
 
 ## Blocking
 
 ## Polish
-- The record prompt asks for $m$, three readings and $\mu$ without saying "for each situation", which the second criterion now requires.
+- Column "tulos $F$" is vaguer than "keskiarvo $F$", the word step 4 uses.
 
 ## Checked
-batch delta review: koe-oikea diff (mass includes the weights; shorter table row names; criteria observable, mu required for each situation).
+batch delta review: the koe-oikea record prompt now asks for readings and mu in each situation (matches step 6 and criterion 2); the renamed table row matches the weights in the task and the 0.400 to 0.800 kg mass; no new disclosure.
