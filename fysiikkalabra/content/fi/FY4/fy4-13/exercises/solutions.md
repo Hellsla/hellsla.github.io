@@ -247,7 +247,7 @@ a alas
 **Järkevyys:** Tarkistus: loppunopeus on $at \approx 2{,}1\,\text{m/s}$ ja keskinopeus $1{,}05\,\text{m/s}$, jolloin $1{,}05\,\text{m/s} \cdot 0{,}857\,\text{s} \approx 0{,}90\,\text{m}$. Vapaasti putoava punnus ($a = g$) kulkisi saman matkan ajassa $0{,}43\,\text{s}$, joten $0{,}86\,\text{s}$ on järkevästi pidempi.
 
 ## fy4-13-L1-06
-**Kysytty:** miten langan jännitysvoima $T$ ja punnuksen paino $G_2$ suhtautuvat toisiinsa, kun punnus laskee kiihtyen.
+**Kysytty:** onko langan jännitysvoima $T$ pienempi, yhtä suuri vai suurempi kuin punnuksen paino $G_2$, kun punnus laskee kiihtyen.
 **Periaate:** Newtonin toisen lain mukaan kappaleen kokonaisvoima osoittaa kiihtyvyyden suuntaan. Punnus kiihtyy alas, joten sen kokonaisvoima osoittaa alas. Punnukseen vaikuttavat vain paino alas ja langan jännitysvoima ylös.
 **Mallivastaus:** Punnukselle pätee $G_2 - T = m_2 a$, ja koska $a > 0$ alaspäin, $G_2 - T > 0$. Jännitysvoima on siis pienempi kuin punnuksen paino. Lanka ei kannattele koko painoa, koska punnus kiihtyy alas eikä ole levossa.
 

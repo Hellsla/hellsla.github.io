@@ -239,7 +239,7 @@ akselit 0
 **Järkevyys:** Työntövoimat ovat yhteensä $205\,\text{N}$, mikä on suurempi kuin kitka $150\,\text{N}$, joten kokonaisvoima osoittaa työntämisen suuntaan ja kaappi kiihtyy. Jos työntövoimat olisivat yhteensä alle $150\,\text{N}$, kaappi hidastuisi tai pysyisi paikallaan. Kokonaisvoima ei ole voimien suuruuksien summa $355\,\text{N}$.
 
 ## fy4-5-L1-08
-**Kysytty:** miten lattian tukivoima $N$ suhtautuu laatikon painoon $G$, kun laatikkoa vedetään narulla vinosti ylöspäin eikä se liiku.
+**Kysytty:** onko lattian tukivoima $N$ yhtä suuri kuin laatikon paino $G$ vai sitä suurempi tai pienempi, kun laatikkoa vedetään narulla vinosti ylöspäin eikä se liiku.
 **Periaate:** Laatikko on levossa, joten Newtonin toisen lain mukaan voimien summa on nolla myös pystysuunnassa. Pystysuunnassa on kolme voimaa: paino alas sekä tukivoima ja narun jännitysvoiman pystykomponentti ylös.
 **Mallivastaus:** Pystysuunnan yhtälö on $N + T\sin\alpha - G = 0$, joten $N = G - T\sin\alpha$. Narun pystykomponentti kannattelee osan painosta, ja lattian tarvitsee tukea vain loppuosa, joten tukivoima on painoa pienempi.
 
