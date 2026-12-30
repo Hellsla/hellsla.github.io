@@ -1047,3 +1047,7 @@ Luettelossa ei ole makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eikä
 - Ulkoasu ja kieli: kaksi estävää riviä, fy6-12/5 ja fy6-12/10, korjattu; kaikki kolme roolia katselmoivat korjaukset.
 - Kaikki FY6:n luvut, tehtäväsarjat, koe, Sovella ja rutiinit: kolme PASS-katselmointia kaikilla kielillä.
 - Avoimeksi jäi (ei estä): fy6-12:n kuvaajan tekstivastine "kentänvoimakkuus"; fy6-16:n kalvokuvan vaihtoehdot "1,7 kertaa nopeammin" ja "3 kertaa nopeammin" (kuvan muutos vaatii opettajan hyväksynnän); "sisäenergiaksi muuttuva teho" (fy6-6, kokeen ratkaisut; kaikki kielet).
+
+## Odottavat rivit (B)
+
+84 riviä: `turvallisuus.md` 39, `asia.md` 12, `kielirivit-b1192.md` 31. Kaksi riviä (fy6-2/4 ja fy6-2/5) on tarpeettomia termipäätöksen jälkeen.
