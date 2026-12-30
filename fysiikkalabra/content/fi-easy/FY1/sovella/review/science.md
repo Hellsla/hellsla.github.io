@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bf7f7fd86b756f72
+CONTENT-HASH: 7ec2f2dbad19f2cb
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-s1 d, tick 1: the interval is 0.4-2.0 s only, though part b also accepts points from 0.6 s (as before).
-- fy1-s1 b: the solution accepts a slope from a software fit, but the graph_read tick asks for two points read from the line (shared text, not changed here).
+- fy1-s1 b (carried over, not changed here): "Hyväksytään myös" accepts a slope from a software fit, but the shared graph_read tick asks for two points read from the line.
 
 ## Checked
-- Delta review of the rubric only, against main: every other field of tasks.json is unchanged (compared by script), and solutions.md and the shared criteria texts are the same as on main. No page or capture was viewed.
-- Points: every tick is 1 point, each part has the same points as before, total 41 (12 + 15 + 14).
-- Recomputed from the task tables: fit 0.800 m/s (t from 0.4 s) and 0.799 m/s (t from 0.6 s), constant term -0.16 m, 7.8 m at 10 s; means 2.37 s and 2.40 s, half ranges 0.08 s and 0.07 s, difference 0.03 s. The ticks agree.
-- s1: each tick is asked by its part and shown in the model answer.
-- s2 a: four weaknesses, each with a reason and a fix, as the task asks. b and c agree with the solution, also when the standard error is used.
-- s3: the seven 2-point criteria are each split into two acts; the only content dropped is the word "correctly" for the calculated result.
-- Translation: every tick was read against the Finnish one; act, numbers, units, tags and keys agree.
+- Mode: delta. The whole change since the last PASS is one passage in solutions.md, fy1-s1 part b ("reading the graph"). Read: the diff, the part b solution and the fy1-s1 table. The packet, the other tasks, the figures and the pages were not opened.
+- The passage says that the values are to be taken from the line, not from the table, although the measurement points are at almost the same places as the points read from the line. This is correct, and it is the right reason for a slope of a fitted line.
+- Recomputed from the task table with my own least-squares fit (t from 0.4 s): slope 0.7998 m/s; the line gives 0.319 m at 0.6 s and 1.439 m at 2.0 s, the table 0.3209 m and 1.4396 m. The points read, 0.32 m and 1.44 m, are on the line to reading precision, and "almost" is true.
+- 1.12 m / 1.4 s = 0.80 m/s is unchanged and correct. No number, condition or criterion changed, and en and fi-easy say the same.
+- Hash the same at the start and the end.

@@ -59,9 +59,9 @@
   const groups = [];
   const register = (g) => { const i = groups.findIndex((x) => x.name === g.name); if (i >= 0) groups[i] = g; else groups.push(g); };
 
-  const collect = (scope) => {
+  const collect = (scope, compact) => {
     const data = {};
-    groups.forEach((g) => { const p = g.collect(scope); if (p && Object.keys(p).length) data[g.name] = p; });
+    groups.forEach((g) => { const p = g.collect(scope, compact); if (p && Object.keys(p).length) data[g.name] = p; });
     return Object.keys(data).length ? data : null;
   };
   const validate = (text) => {

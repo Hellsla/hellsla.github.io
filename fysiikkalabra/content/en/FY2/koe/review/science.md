@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 801922441707d636
+CONTENT-HASH: 6ec7c50cea401242
 
 ## Blocking
 None.
@@ -8,8 +8,9 @@ None.
 - Carried from the earlier reports, outside this delta (C): k6 d) criteria 2 (timing) and 6 (wind is not steady) lie close to each other; k4 e) "Ero on todellinen vain, jos ..."; k1 j) radiation balance terms.
 
 ## Checked
-- Delta over the previous PASS (hash 27dc2aff7cb1f68d, commit 3ae07b3ff4). The git diff of the exam folder shows one content change: the principle of the solution of k7 a). "In every transformation" is now "In every transformation of this chain". Other tasks were not judged again.
-- The old sentence was a general law and false as one (an energy transformation need not produce heat). The new one is limited to the cycling chain, where it holds: muscles (about three quarters to heat), transmission friction, air and rolling resistance, and losses on the way uphill and downhill.
-- It agrees with the model answer after it and with the four criteria of k7 a) (4 p); energy conservation is still stated. The unlimited sentence is not left elsewhere in the exam folder.
-- "Becomes heat" is the wording allowed in FY2.
-- No number, unit, answer or criterion changed. `practice.py check FY2/koe`: OK, 7 tasks, 120 points.
+- Delta over the previous PASS (hash 801922441707d636). The version before the edit gives exactly that hash, and the git diff of the exam folder and lessons/FY2/koe shows one change: the formula step of the solution of k2 b). "P = E/t ⇒ t = E/P" on one line is now two aligned lines without the arrow.
+- Both equations are unchanged and correct: t = E/P follows from P = E/t. P is the power taken from the grid and E the energy taken from the grid, as the principle, the substitution and the criteria of k2 b) say.
+- Recomputed from the task text with a separate script: battery 0.60 · 64 kWh = 38.4 kWh; grid 42.7 kWh; time 3.88 h (also from the rounded 42.7 kWh); 0.88 h ≈ 53 min; price 5.12 €; loss 4.3 kWh; 11 kW · 4 h = 44 kWh. All agree with the solution, the answer key and the rubric.
+- Read: the diff, the solution of k2 a)–d) with its common mistakes, and the task text and criteria of k2 b). The other tasks were not judged again.
+- Not checked: the rendered page (the change is one of layout; the visual reviewer judges it).
+- `practice.py check FY2/koe`: OK, 7 tasks, 120 points.

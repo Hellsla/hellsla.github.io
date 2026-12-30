@@ -1,8 +1,8 @@
 {
  "fy1-1": {
-  "hash": "b1ad30c4e731bd2f",
+  "hash": "9cbef06c158721d1",
   "title": "Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet",
-  "bytes": 8762,
+  "bytes": 8270,
   "settled": true
  },
  "fy1-2": {
@@ -12,9 +12,9 @@
   "settled": true
  },
  "fy1-3": {
-  "hash": "3b7b4dff35d47839",
+  "hash": "e75553d341afa02c",
   "title": "Mittaaminen ja mittauksen luotettavuus",
-  "bytes": 4278,
+  "bytes": 4268,
   "settled": true
  },
  "fy1-4": {
@@ -30,7 +30,7 @@
   "settled": true
  },
  "fy1-6": {
-  "hash": "1ab604f0ecb4e6fb",
+  "hash": "082d562ca7d60435",
   "title": "Putoamiskiihtyvyys: v = gt",
   "bytes": 3856,
   "settled": true

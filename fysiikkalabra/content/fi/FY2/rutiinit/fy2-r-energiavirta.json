@@ -4,9 +4,9 @@
  "variantit": {
   "hyoty": {
    "tilanne": {
-    "leluauto": "Leluauton pieni sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
-    "tuuletin": "Pienen pöytätuulettimen sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
-    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan."
+    "leluauto": "Leluauton pieni sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "tuuletin": "Pienen pöytätuulettimen sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan."
    },
    "kysymys": "Kuinka paljon hyötyenergiaa moottori antaa? Anna vastaus jouleina.",
    "kuva_alt": "Energiavirtakuvio ruutupaperilla. Vasemmalta moottoriin tuleva nuoli E o on 8 ruutua paksu. Oikealle lähtevä vihreä nuoli E a on 2 ruutua paksu ja alas kaartuva oranssi nuoli E h on 6 ruutua paksu.",
@@ -22,9 +22,9 @@
   },
   "havio": {
    "tilanne": {
-    "leluauto": "Leluauton pieni sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
-    "tuuletin": "Pienen pöytätuulettimen sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
-    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan."
+    "leluauto": "Leluauton pieni sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "tuuletin": "Pienen pöytätuulettimen sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan."
    },
    "kysymys": "Kuinka paljon energiaa menee häviöihin? Anna vastaus jouleina.",
    "kuva_alt": "Energiavirtakuvio ruutupaperilla. Vasemmalta moottoriin tuleva nuoli E o on 8 ruutua paksu. Oikealle lähtevä vihreä nuoli E a on 2 ruutua paksu ja alas kaartuva oranssi nuoli E h on 6 ruutua paksu.",
@@ -40,9 +40,9 @@
   },
   "otto": {
    "tilanne": {
-    "leluauto": "Leluauton pieni sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
-    "tuuletin": "Pienen pöytätuulettimen sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
-    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan."
+    "leluauto": "Leluauton pieni sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "tuuletin": "Pienen pöytätuulettimen sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin ottaman energian $E_\\text{o}$, hyötyenergian $E_\\text{a}$ ja häviöt $E_\\text{h}$: nuolen paksuus on suoraan verrannollinen energiaan."
    },
    "kysymys": "Kuinka paljon sähköenergiaa moottori ottaa? Anna vastaus jouleina.",
    "kuva_alt": "Energiavirtakuvio ruutupaperilla. Vasemmalta moottoriin tuleva nuoli E o on 8 ruutua paksu. Oikealle lähtevä vihreä nuoli E a on 2 ruutua paksu ja alas kaartuva oranssi nuoli E h on 6 ruutua paksu.",
