@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6262a867dc8beec6
+CONTENT-HASH: 42e7617a4985a331
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] koe-kcl data table, 1280 px (shared tablefit) — narrow cells break "back-ground" and "alu-minium" — widen the first column in the shared component.
 
 ## Checked
-- batch delta review: all eight fy8-12 figure captures at 390 px, sim-390, fig-row-1280 (reworded ionising sentence beside figure); changed wording judged from the diff.
+- Delta: new activity koe-kcl; other changes judged from the diff. Own captures of the opened box and model answer, 390 and 1280 px (en).
+- stage-tutki-390-3: closed Optional box, surrounding layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 4
