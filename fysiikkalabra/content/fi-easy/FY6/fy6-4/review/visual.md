@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c10bf44f6b8c307
+CONTENT-HASH: 472d90fba3cb27f8
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json oikea-koe model: the display sum splits the sentence, leaving its comma inside the box — write the sum inline, as for the voltages.
-- [Minor] inquiry.json oikea-koe step 3: "napajännite" is not explained here — add "eli pariston napojen välinen jännite".
 
 ## Checked
-- batch delta review: diff text read; table layout judged from the Finnish opened-box captures (puhelin390 and kannettava1280 -mallivastaus, same table structure); this language's page not re-captured.
+- Delta: the added safety sentence, read in the packet source/diff; "Irrota paristo aina ennen kuin muutat kytkentää tai siirrät virtamittaria." is clear and natural.
+- Opened only docs/audits/2026-12-30-117-5-kokeet-fy5-fy6/fy6-4-puhelin390.png (Finnish page, same component) for the layout; no fi-easy capture was opened.
+- check_layout.py fy6-4 --width 360: the fi-easy page OK.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

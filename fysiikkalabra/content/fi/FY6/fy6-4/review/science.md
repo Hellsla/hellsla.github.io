@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1af6eeae401e364e
+CONTENT-HASH: 3eacfd8f9e946576
 
 ## Blocking
 None.
@@ -8,4 +8,8 @@ None.
 None.
 
 ## Checked
-batch delta review: optional experiment `oikea-koe`; the previous blocking item (battery bullet) is corrected: every real battery's voltage drops as the current grows, a weak one's more. Recomputed: nominal series 9.4 mA, parallel 30.0 + 13.6 = 43.6 mA; example data 1.40 + 3.07 = 4.47 V, 29.1 + 13.2 = 42.3 mA against 42.4 mA measured, resistances within about 1 % of nominal, internal resistance about 2 ohm; largest power 0.135 W < 0.25 W; meter ranges, safety text and criteria right.
+- Delta: the only change is one sentence added at the end of the safety paragraph of the real experiment (`oikea-koe`, inquiry.json); no other text, number or symbol in the diff changed.
+- The sentence (disconnect the battery before changing the connections or moving the ammeter) is correct: moving an ammeter means opening the circuit, and a misplaced low-resistance ammeter could short the battery.
+- It agrees with the steps: step 4 disconnects the battery before the parallel connection, and step 5 needs the ammeter moved between the branches and the battery lead.
+- It agrees with the other safety sentences (ammeter in series, no direct wire between the terminals).
+- Numbers were not recomputed this round: none changed since the version passed earlier.
