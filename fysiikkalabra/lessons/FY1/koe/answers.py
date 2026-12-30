@@ -15,7 +15,7 @@ def fit(xs, ys, origin=False):
 out = {}
 # fy1-k1: Osa 1 checks of the options that need a number
 out["k1-f"] = 12.6 / 0.75                                   # km/h, 16,8 -> 17
-out["k1-j"] = {"A": 40 / 50, "B": 270 / 100, "C": 1000 / 500, "D": 79 / 10}   # g/cm^3
+out["k1-e"] = 4.0e16 / 1.50e11                              # Proxima Centauri / Sun, order 10^5
 # fy1-k2: the candle
 T2 = [0, 10, 20, 30, 40, 50]; L2 = [15.0, 13.9, 12.6, 11.5, 10.4, 9.1]
 k2, b2 = fit(T2, L2)
