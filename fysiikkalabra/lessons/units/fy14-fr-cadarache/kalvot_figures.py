@@ -53,17 +53,8 @@ def floors():
     return f.svg()
 
 
-def map_clear():
-    """The page's map with the north arrow and the Toulon label moved clear of the other words and the coast."""
-    m = fr.page_of("fy14-fr-cadarache")
-    at = m.P
-    m.P = lambda lon, lat: at(5.90, 43.27) if (lon, lat) == (5.93, 43.34) else at(lon, lat)
-    m.PLACES = [p if p[0] != "Toulon" else ("Toulon", p[1], p[2], "end", 0, 62) for p in m.PLACES]
-    return m.FIGURES["map"]().replace("l'", "l{'}")
-
-
 countries = table("Countries with de, du and des: de Finlande, d'Inde, d'Italie, du Japon, du Canada, des États-Unis.",
                   [["de Finlande", "du Japon"], ["d'Inde", "du Canada"], ["d'Italie", "des États-Unis"]], [440, 500], size=58, rh=130, colours=[COLD, HOT])
 
-FIGURES = {"hero": hero, "labs": two_labs, "west": west, "floors": floors, "countries": countries, "map": map_clear, "plan": lambda: page.FIGURES["plan"]().replace("l'", "l{'}").replace(r"\text{la bibliothèque}", r"\small\text{la bibliothèque}"),
+FIGURES = {"hero": hero, "labs": two_labs, "west": west, "floors": floors, "countries": countries, "map": lambda: page.FIGURES["map"]().replace("l'", "l{'}"), "plan": lambda: page.FIGURES["plan"]().replace("l'", "l{'}").replace(r"\text{la bibliothèque}", r"\small\text{la bibliothèque}"),
            "site": photo("iter-site-aerial-2", "The ITER buildings seen from a distance in 2022, near the CEA Cadarache research centre.", 1600, 1067)}

@@ -54,9 +54,9 @@ Yksi erillinen tarkastaja luki kaikki viisi sarjaa (noin 149 k). Oikeinkirjoituk
 
 Sivun `fy14-fr-bonjour/unit.md` nasaali- ja sidontasääntö korjattiin myöhemmin samoiksi kuin kalvoissa (delta-katselmoinnit science, pedagogy, visual: PASS).
 
-## Ehdotus: sivun kartta (`kartta-nyt-uusi.png`)
+## Sivun kartta (hyväksytty, valtuutus B 910, rivi B 1219)
 
-Sivun kartassa N-nuoli koskee nimeä Aix-en-Provence ja Toulon on rantaviivalla. Sivun kuvaa ei ole muutettu. Ehdotettu muutos `lessons/units/fy14-fr-cadarache/figures.py`:hyn: Toulon-nimi kokonaan maalle pisteen yläpuolelle (`("Toulon", 5.928, 43.124, "middle", -4, -48)`), nuoli kohtaan `P(5.90, 43.27)` (nyt `P(5.93, 43.34)`) ja ”ITER et Cadarache” irti jokiviivasta (`f.tex(x + 150, y + 74, …)`). Kalvojen kartta on ennallaan (nuoli siirretty, Toulon pisteen alla rantaviivalla).
+`kartta-nyt-uusi.png`: muutos on viety sivun kuvaan (`figures.py`, `unit.md`), ja kalvo käyttää samaa kuvaa. Sivun katselmoinnit ovat vanhentuneet, kunnes `approve-figures` on ajettu (kun B 1219 on mainissa).
 
 ## Sama yleistys muualla (ei muutettu)
 
