@@ -214,7 +214,10 @@ POINTS = r"""() => { const s = document.querySelector('.slide.cur'); if (!s.clas
   if (fi.length !== en.length) out.push('formulas while translating: ' + fi.length + ' of ' + en.length);
   fi.forEach((t, i) => { if (/\d\.\d/.test(t)) out.push('decimal point while translating: ' + t);
     else if (/\d\.\d/.test(en[i] || '') && !/\d,\d/.test(t)) out.push('no decimal comma: ' + t); });
-  if (en.some(t => /\d,\d/.test(t) && !/\d\.\d/.test(t) && !/\d,\d{3}/.test(t))) out.push('decimal comma in English');
+  /* read from the TeX: a list "n = 1, 2, 3" has a space after its comma, a decimal comma has none (fy5-13) */
+  const tex = [...s.querySelectorAll('.math annotation')].filter(e => !e.closest('.fi-m')).map(e => e.textContent);
+  if (tex.length < en.length) out.push('no TeX source for ' + (en.length - tex.length) + ' formulas');
+  if (tex.some(t => /\d(\{,\}|,)\d/.test(t) && !/\d(\{,\}|,)\d{3}/.test(t))) out.push('decimal comma in English');
   return out; }"""
 
 
@@ -582,6 +585,8 @@ def sim_ready(pg):
 MENUS = r"""() => [...document.querySelectorAll('select')].filter(s => s.clientWidth && s.selectedIndex >= 0).map(s => {
   const c = getComputedStyle(s), x = document.createElement('canvas').getContext('2d'); x.font = c.fontWeight + ' ' + c.fontSize + ' ' + c.fontFamily;
   const t = s.options[s.selectedIndex].text, over = x.measureText(t).width - (s.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) - parseFloat(c.fontSize));
+  const u = s.nextElementSibling;          // words too long for the smallest type stand whole under the menu (simu.js)
+  if (u && u.className === 'chosen' && u.textContent === t && u.getClientRects().length && u.scrollWidth <= u.clientWidth + 1) return '';
   return over > 1 ? t + ' cut by ' + Math.round(over) + ' px' : ''; }).filter(Boolean)"""
 
 

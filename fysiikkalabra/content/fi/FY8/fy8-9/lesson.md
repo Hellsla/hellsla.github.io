@@ -37,7 +37,7 @@ Koska jokaisella ytimellä on sama hajoamistodennäköisyys, tietyssä ajassa ha
 **Puoliintumisaika** $T_{1/2}$ on aika, jonka kuluessa näytteen hajoamattomista ytimistä hajoaa keskimäärin puolet: yksittäinen ydin hajoaa sen aikana todennäköisyydellä $\tfrac{1}{2}$. Seuraavan puoliintumisajan aikana hajoaa puolet *jäljellä olevista*, joten kahden puoliintumisajan kuluttua jäljellä on neljäsosa eikä nolla. Puoliintumisaika on isotoopin ominaisuus, joka ei riipu näytteen koosta eikä siitä, milloin ajanotto aloitetaan. Taulukossa on puoliintumisaikoja; yksikkö $\text{d}$ on vuorokausi ja $\text{a}$ vuosi.
 
 ```pysahdy
-Näytteessä on aluksi $8000$ hajoamatonta ydintä ja sen puoliintumisaika on $2\,\text{h}$. Noin kuinka monta hajoamatonta ydintä on jäljellä $6\,\text{h}$:n kuluttua?
+Näytteessä on aluksi $8000$ hajoamatonta ydintä ja sen puoliintumisaika on $2\,\text{h}$. Kuinka monta hajoamatonta ydintä on suunnilleen jäljellä $6\,\text{h}$:n kuluttua?
 ---
 $6\,\text{h}$ on kolme puoliintumisaikaa, joten määrä puolittuu kolme kertaa: $8000 \cdot \left(\tfrac{1}{2}\right)^3 = 1000$.
 ```

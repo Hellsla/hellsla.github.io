@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 6262a867dc8beec6
+CONTENT-HASH: 9670a91353240a19
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Batch delta review: only the diff and what it touches were judged; the earlier full review stands. A visible-light photon (1.7–3.3 eV) is below the 12.6 eV of water, so "a single photon cannot ionise it, even if the light is bright" is right and now carries its condition; the attenuation law now states its conditions (narrow beam, hardly any scattered photons, constant μ for one material and photon energy) and the summary says the same; the reworded feedback keeps its numbers and still says why each option is wrong, with exactly one correct option in both predictions.
+- batch delta review: safety line, time estimate, task question and the three criteria judged. "Other radioactive sources" now agrees with KCl being a weak source, and the question no longer gives its own answer away (previous Polish fixed). Five measurements of 5 min make 25 min, so about 30 min with set-up is right. The question matches step 6, the model answer (mostly beta radiation) and the criteria; NaCl stays as the control. Net rates recomputed: 0.6, 42.8, 39.8, 2.0 per min. Hash identical at the start and the end.

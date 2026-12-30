@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 27dfd8534896421b
+CONTENT-HASH: aebae655ade52b0c
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 27dfd8534896421b
 (none)
 
 ## Checked
-- batch delta review: contact-1 (sim, figures), stage-selita-390-1, fig-row-1280 (reworded energy sentence renders well).
+- batch delta review: own 390 px element captures of the current preview page: Ennuste 2 prompt and options; natural wording, maths renders, no clipping, no KaTeX errors, page width 390 px.

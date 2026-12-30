@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dd4b3f09103cd8d8
+CONTENT-HASH: 6087bcd81a1d687b
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- delta review of the `aineisto` task: the table now defines $m$ as the total mass of the block and the weights, which is the mass that $N = mg$ needs; it settles the previous polish item.
-- solution's free-body diagram: the object is now the block with its weights as one rectangle, consistent with $G = N = 1.00 \cdot 9.81 = 9.81\,\text{N}$; the force between block and weights is internal and rightly absent. Pull and sliding friction $3.5\,\text{N}$ each, net force zero at constant velocity; equations match.
-- ratios 0.347, 0.357, 0.347, 0.352 and mean 0.350 recomputed; answer 0.3504 and the common-mistake value 3.4375 (mean of $F/m$) are right.
-- "Free-body diagram" agrees with the term in the rest of the lesson; no "force diagram" is left in its text files.
-- the Finnish table header says the same (block and weights together).
+batch delta review: the record prompt now asks for the readings and the coefficient for each situation, as step 6 and the criteria do. The row for the block with a weight on top (0.800 kg in total) agrees with step 6, where m includes the weights, and with "mass doubled". Recomputed: means 1.17 N, 1.17 N, 2.33 N; coefficients 0.297 in all three, rounded 0.30.
