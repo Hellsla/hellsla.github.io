@@ -371,14 +371,14 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "optional": true,
       "prompt": "Selitä, miksi sanotaan, ettei energiaa voi kuluttaa loppuun, vaikka bensiinitankki tyhjenee. Käytä esimerkkinä auton ajamista ja sanoja energiaketju ja lämpöenergia.",
       "criteria": [
-        "Sanon, että energia ei katoa vaan muuttaa muotoa.",
-        "Kuvaan ketjun: kemiallinen energia, liike-energia, lämpöenergia.",
-        "Sanon, että lopulta suuri osa on lämpöenergiaa, joka siirtyy lämpönä ympäristöön ja hajaantuu.",
-        "Selitän, miksi hajaantunut lämpöenergia ei ole enää helposti hyödynnettävissä."
+        "Sanoin, että energia ei katoa vaan muuttaa muotoa.",
+        "Kuvasin ketjun: kemiallinen energia, liike-energia, lämpöenergia.",
+        "Sanoin, että lopulta suuri osa on lämpöenergiaa, joka siirtyy lämpönä ympäristöön ja hajaantuu.",
+        "Selitin, miksi hajaantunut lämpöenergia ei ole enää helposti hyödynnettävissä."
       ],
       "model": "Auton moottorissa bensiinin kemiallinen energia muuttuu liikkeeksi ja lämpöenergiaksi. Ajaessa ilmanvastus, renkaat ja jarrut muuttavat liikkeen energian lämpöenergiaksi, joka hajaantuu ilmaan ja tiehen. Energiaa ei siis katoa: ketjun alussa ja lopussa sitä on yhtä paljon. Tankki tyhjenee, koska energia on muuttunut muotoon, jota ei enää helposti saa kerättyä takaisin käyttöön. Siksi energiaa tarvitaan jatkuvasti uutta, esimerkiksi polttoaineesta tai Auringosta."
     },

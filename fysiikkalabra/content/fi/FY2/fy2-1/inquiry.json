@@ -328,10 +328,10 @@
       "title": "Johtopäätös kokeista",
       "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Miten energiat muuttuivat, kun kitka oli mukana? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
-        "Sanon, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
-        "Sanon, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",
-        "Sanon, että kokonaisenergia, jossa lämpöenergia on mukana, pysyy samana, ja että energia muuttuu muotoa mutta ei katoa.",
-        "Käytän taulukkojen lukuja ja sanon, että ne ovat simulaation mallin arvoja eivätkä mittauksia."
+        "Sanoin, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
+        "Sanoin, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",
+        "Sanoin, että kokonaisenergia, jossa lämpöenergia on mukana, pysyy samana, ja että energia muuttaa muotoa mutta ei katoa.",
+        "Käytin taulukkojen lukuja ja sanoin, että ne ovat simulaation mallin arvoja eivätkä mittauksia."
       ],
       "model": "Simulaation mallin arvojen mukaan kokonaisenergia pysyi kitkattomassa half-pipessä koko ajan samana, $981\\,\\text{J}$. Hetkellä $1{,}0\\,\\text{s}$ oli $E_\\text{p} = 63\\,\\text{J}$ ja $E_\\text{k} = 918\\,\\text{J}$, hetkellä $2{,}0\\,\\text{s}$ vastaavasti $862\\,\\text{J}$ ja $119\\,\\text{J}$ ja hetkellä $3{,}0\\,\\text{s}$ $424\\,\\text{J}$ ja $557\\,\\text{J}$. Kun potentiaalienergia pieneni, liike-energia kasvoi saman verran. Pienen kitkan kanssa mekaaninen energia $E_\\text{p} + E_\\text{k}$ pieneni: se oli $981\\,\\text{J}$ hetkellä $0\\,\\text{s}$, $469\\,\\text{J}$ hetkellä $8{,}0\\,\\text{s}$ ja $143\\,\\text{J}$ hetkellä $16{,}0\\,\\text{s}$. Lämpöenergia kasvoi samalla nollasta $512\\,\\text{J}$:iin ja $838\\,\\text{J}$:iin, joten kokonaisenergia pysyi $981\\,\\text{J}$:na. Energia ei siis kadonnut vaan muuttui kitkassa lämpöenergiaksi. Luvut ovat mallin arvoja, eivät mittauksia."
     },
@@ -448,7 +448,7 @@
         },
         {
           "text": "Sähköenergiana.",
-          "feedback": "Sähköenergia on voimalan lopputulos, ei lähtökohta: generaattori tuottaa sitä vasta lopussa. Polttoaineen energia on atomiytimiin sitoutunutta ydinenergiaa."
+          "feedback": "Sähköenergia on voimalan energiaketjun viimeinen vaihe, ei lähtökohta: generaattori tuottaa sitä vasta lopussa. Polttoaineen energia on atomiytimiin sitoutunutta ydinenergiaa."
         }
       ]
     },
@@ -511,10 +511,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä omin sanoin, miksi pomppiva pallo pysähtyy lopulta, vaikka energia ei katoa. Kerro, mitkä energialajit liittyvät tapahtumaan ja mitä energian säilymislaki sanoo.",
       "criteria": [
-        "Sanon, että pallon potentiaalienergia muuttuu putoamisessa liike-energiaksi ja että jokaisessa pompussa osa mekaanisesta energiasta muuttuu lämpöenergiaksi.",
-        "Sanon, että pysähtyneen pallon mekaaninen energia on muuttunut lämpöenergiaksi, joka on levinnyt palloon, lattiaan ja ilmaan.",
-        "Sanon, että eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, eli kokonaisenergia pysyy samana.",
-        "Sanon, että kun energiaa sanotaan kuluvan, se tarkoittaa muuttumista muotoon, jota on vaikea hyödyntää."
+        "Sanoin, että pallon potentiaalienergia muuttuu putoamisessa liike-energiaksi ja että jokaisessa pompussa osa mekaanisesta energiasta muuttuu lämpöenergiaksi.",
+        "Sanoin, että pysähtyneen pallon mekaaninen energia on muuttunut lämpöenergiaksi, joka on levinnyt palloon, lattiaan ja ilmaan.",
+        "Sanoin, että eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, eli kokonaisenergia pysyy samana.",
+        "Sanoin, että kun energiaa sanotaan kuluvan, se tarkoittaa muuttumista muotoon, jota on vaikea hyödyntää."
       ],
       "model": "Ennen pudotusta pallo on korkealla, ja sillä on potentiaalienergiaa. Putoamisen aikana potentiaalienergia muuttuu liike-energiaksi, ja törmäyksessä lattiaan osa liike-energiasta muuttuu lämpöenergiaksi, jolloin pallo ja lattia lämpenevät hieman. Siksi seuraava pomppu on aina matalampi. Lopulta pallon mekaaninen energia on kokonaan muuttunut lämpöenergiaksi, jolloin pallo on levossa. Energia ei kuitenkaan ole kadonnut: pallon, lattian ja ilman muodostamassa eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, joten kokonaisenergia on sama kuin alussa. Energian kuluminen tarkoittaa tässä sitä, että hyödyllinen mekaaninen energia on muuttunut ympäristöön levinneeksi lämpöenergiaksi."
     },

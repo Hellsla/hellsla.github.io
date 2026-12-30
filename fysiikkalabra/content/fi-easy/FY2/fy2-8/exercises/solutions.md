@@ -254,7 +254,7 @@ Päästökerroin ei kerro esimerkiksi sitä, että tuulisähkö riippuu sääst�
 ## fy2-8-L2-08
 **Kysytty:** mitä päätelmää taulukon aineisto tukee, kun epävarmuus $\Delta m = 10\,\text{kt}$ otetaan huomioon.
 **Periaate:** Kahden mittausarvon eron voi pitää todellisena vasta, kun ero on selvästi suurempi kuin arvojen epävarmuus. Aineisto näyttää vain sen, mitä siinä on. Se ei kerro syytä. Aineiston ulkopuolelle ennustaminen on epävarmaa. Päätelmä pitää tehdä oikean sarakkeen luvuista.
-**Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$. Se on kymmenkertainen epävarmuuteen $10\,\text{kt}$ verrattuna, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään. Ne eivät mene päällekkäin. Muut päätelmät eivät kestä.
+**Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$. Se on kymmenkertainen epävarmuuteen $10\,\text{kt}$ verrattuna, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään. Ne eivät mene päällekkäin. Muut päätelmät eivät kestä tarkastelua.
 
 Ero $520\,\text{kt} - 515\,\text{kt} = 5\,\text{kt}$ jää epävarmuuden $10\,\text{kt}$ sisään. Siksi vuosien $2020$ ja $2021$ välistä pienenemistä ei voi osoittaa. Taulukossa ei ole tietoa polttoaineesta, joten syytä ei voi päätellä. Ennuste vuodelle $2034$ jatkaisi suoraa $10$ vuotta viiden vuoden aineiston ulkopuolelle. Tuotanto $1000\,\text{GWh}$ on eri sarakkeessa kuin päästö.
 

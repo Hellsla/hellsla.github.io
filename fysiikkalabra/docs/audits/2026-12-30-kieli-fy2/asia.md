@@ -1,10 +1,11 @@
 # FY2: rivit, jotka opettaja päättää erikseen
 
-Näissä muuttuisi asiasisältö tai ohje, ei vain kieli. Mitään näistä ei ole tehty. Numerot ovat tiedostosta `README.md`.
+Näissä muuttuisi asiasisältö tai ohje, ei vain kieli. Näitä sisältömuutoksia ei ole tehty. Numerot ovat tiedostosta `README.md`.
 
 | Nro | Paikka | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |
 | fy2-2/35 | exercises/solutions.md:130<br>fy2-2-L3-03 | `Ero uraaniin on valtava, mikä sopii siihen, että ydinenergiaa vapautuu samasta ainemäärästä paljon enemmän kuin palamisessa.` | `Ero uraaniin on valtava, mikä sopii siihen, että ydinreaktioissa vapautuu samasta massasta ainetta paljon enemmän energiaa kuin palamisessa.` | ainemäärä on eri suure; asiasisältö |
+| fy2-3/22 | inquiry.json:195<br>activities[koe-2].intro | `Katso energiaa $E_\text{A}$ kilowattitunteina.` | `Seuraa kilowattitunteina ilmoitettua energiaa $E_\text{A}$ ja etsi käyttöaika, jolla se on $1\,\text{kWh}$.` | ohje ei kerro tavoitetta. Kielen osuus on tehty (”Seuraa kilowattitunteina ilmoitettua energiaa”); uusi tavoite ”etsi käyttöaika, jolla se on 1 kWh” muuttaisi ohjetta |
 | fy2-5/16 | inquiry.json:405<br>activities[tarkistus-3].prompt | `Kymmenen kilon säkki puupellettejä ja kymmenen kilon bensiinikanisteri poltetaan. Kumpi vapauttaa enemmän energiaa, ja kuinka paljon?` | `Poltetaan kymmenen kilogrammaa puupellettejä ja kymmenen kilogrammaa bensiiniä. Kummasta vapautuu enemmän energiaa, ja kuinka moninkertainen määrä?` | säkki ja kanisteri palavat; pyyntö epäselvä |
 | fy2-6/12 | inquiry.json:233<br>activities[virhe].choices[2].feedback | `Jos teho laskettaisiin oikein, saataisiin $1{,}6\,\text{MW}$; kertolasku antaa väärän suureen, koska energia kerrottiin ajalla tehon sijaan.` | `Jos teho laskettaisiin oikein, saataisiin $1{,}6\,\text{MW}$. Kertolaskun tulos ei ole teho lainkaan: energia pitää jakaa ajalla, ei kertoa.` | "tehon sijaan" kääntää merkityksen |
 | fy2-6/32 | exercises/exercises.json:390<br>level3[fy2-6-L3-04].text | `Perustele taulukon luvuilla ja ota kantaa myös sunnuntaihin.` | `Perustele taulukon luvuilla ja selitä myös, mitä b-kohdan tulos kertoo sunnuntaista.` | "ota kantaa sunnuntaihin" epäselvä pyyntö |

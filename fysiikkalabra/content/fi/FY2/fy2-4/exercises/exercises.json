@@ -306,7 +306,7 @@
     {
       "id": "fy2-4-L2-08",
       "level": 2,
-      "text": "Sähkömoottori ottaa sähköverkosta tasaisesti tehon $2{,}5\\,\\text{kW}$ ja käy $4{,}0\\,\\text{min}$. Sinä aikana se antaa liike-energiaa $360\\,\\text{kJ}$. Oppilas laski moottorin hyötysuhteen näin:\n\nRivi 1: teho $P_\\text{o} = 2{,}5\\,\\text{kW} = 2500\\,\\text{W}$ ja aika $t = 4{,}0\\,\\text{min} = 240\\,\\text{s}$.\n\nRivi 2: otettu energia $E_\\text{o} = P_\\text{o} \\cdot t$, eli $E_\\text{o} = 2500\\,\\text{W} \\cdot 240\\,\\text{s}$, joten $E_\\text{o} = 600\\,\\text{kJ}$.\n\nRivi 3: häviöenergia $E_\\text{h} = E_\\text{o} - E_\\text{a}$, eli $E_\\text{h} = 600\\,\\text{kJ} - 360\\,\\text{kJ}$, joten $E_\\text{h} = 240\\,\\text{kJ}$.\n\nRivi 4: hyötysuhde $\\eta = E_\\text{o} : E_\\text{a}$, eli $\\eta = 600\\,\\text{kJ} : 360\\,\\text{kJ}$, joten $\\eta = 1{,}67 = 167\\,\\%$.\n\nMikä rivi on väärin?",
+      "text": "Sähkömoottori ottaa sähköverkosta tasaisesti tehon $2{,}5\\,\\text{kW}$ ja käy $4{,}0\\,\\text{min}$. Sinä aikana se antaa liike-energiaa $360\\,\\text{kJ}$. Opiskelija laski moottorin hyötysuhteen näin:\n\nRivi 1: teho $P_\\text{o} = 2{,}5\\,\\text{kW} = 2500\\,\\text{W}$ ja aika $t = 4{,}0\\,\\text{min} = 240\\,\\text{s}$.\n\nRivi 2: otettu energia $E_\\text{o} = P_\\text{o} \\cdot t$, eli $E_\\text{o} = 2500\\,\\text{W} \\cdot 240\\,\\text{s}$, joten $E_\\text{o} = 600\\,\\text{kJ}$.\n\nRivi 3: häviöenergia $E_\\text{h} = E_\\text{o} - E_\\text{a}$, eli $E_\\text{h} = 600\\,\\text{kJ} - 360\\,\\text{kJ}$, joten $E_\\text{h} = 240\\,\\text{kJ}$.\n\nRivi 4: hyötysuhde $\\eta = E_\\text{o} : E_\\text{a}$, eli $\\eta = 600\\,\\text{kJ} : 360\\,\\text{kJ}$, joten $\\eta = 1{,}67 = 167\\,\\%$.\n\nMikä rivi on väärin?",
       "kind": [
         "error",
         "reasoning"
@@ -317,7 +317,7 @@
       "choices": [
         {
           "text": "Rivi 1: tehon ja ajan muunnokset",
-          "feedback": "Rivi 1 on oikein: $1\\,\\text{kW} = 1000\\,\\text{W}$, joten $2{,}5\\,\\text{kW} = 2500\\,\\text{W}$, ja $1\\,\\text{min} = 60\\,\\text{s}$, joten $4{,}0\\,\\text{min} = 240\\,\\text{s}$. Jos muunnoksen luulee virheelliseksi, sekoittaa minuutin ja sekunnin suhteen (esimerkiksi luulee minuutissa olevan $100\\,\\text{s}$)."
+          "feedback": "Rivi 1 on oikein: $1\\,\\text{kW} = 1000\\,\\text{W}$, joten $2{,}5\\,\\text{kW} = 2500\\,\\text{W}$, ja $1\\,\\text{min} = 60\\,\\text{s}$, joten $4{,}0\\,\\text{min} = 240\\,\\text{s}$. Jos muunnos näyttää sinusta väärältä, tarkista minuutin ja sekunnin suhde: minuutissa on 60 sekuntia, ei $100\\,\\text{s}$."
         },
         {
           "text": "Rivi 2: otetun energian laskeminen",
@@ -449,7 +449,7 @@
     {
       "id": "fy2-4-L3-05",
       "level": 3,
-      "text": "Esimerkkimittauksessa oppilas seurasi ledilampun energian muuttumista. Sähkömittari näytti lampun ottaman sähköenergian $E_\\text{o}$, ja lämpömittaus antoi lampusta ympäristöön siirtyneen lämpöenergian $E_\\text{h}$. Lamppu palaa tasaisella teholla. Oppilas päätteli: ”Viimeisellä rivillä $\\eta = \\dfrac{E_\\text{h}}{E_\\text{o}} = \\dfrac{1510\\,\\text{J}}{2160\\,\\text{J}} = 0{,}70 = 70\\,\\%$, joten lampun hyötysuhde on $70\\,\\%$.”\n\nEtsi oppilaan virhe ja laske lampun oikea hyötysuhde prosentteina. Lamppu palaa kotona $3{,}0\\,\\text{h}$ vuorokaudessa koko vuoden ($365$ vuorokautta). Määritä taulukon avulla lampun ottama teho ja laske, kuinka paljon sähköenergiaa muuttuu vuodessa lämpöenergiaksi. Anna vastaus kilowattitunteina. Laske myös lämpöenergiaksi muuttuvan sähkön hinta, kun sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Perustele, miksi oppilaan $70\\,\\%$ on silti hyödyllinen luku tähän laskuun.",
+      "text": "Esimerkkimittauksessa opiskelija seurasi ledilampun energian muuttumista. Sähkömittari näytti lampun ottaman sähköenergian $E_\\text{o}$, ja lämpömittaus antoi lampusta ympäristöön siirtyneen lämpöenergian $E_\\text{h}$. Lamppu palaa tasaisella teholla. Opiskelija päätteli: ”Viimeisellä rivillä $\\eta = \\dfrac{E_\\text{h}}{E_\\text{o}} = \\dfrac{1510\\,\\text{J}}{2160\\,\\text{J}} = 0{,}70 = 70\\,\\%$, joten lampun hyötysuhde on $70\\,\\%$.”\n\nEtsi opiskelijan virhe ja laske lampun oikea hyötysuhde prosentteina. Lamppu palaa kotona $3{,}0\\,\\text{h}$ vuorokaudessa koko vuoden ($365$ vuorokautta). Määritä taulukon avulla lampun ottama teho ja laske, kuinka paljon sähköenergiaa muuttuu vuodessa lämpöenergiaksi. Anna vastaus kilowattitunteina. Laske myös lämpöenergiaksi muuttuvan sähkön hinta, kun sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Perustele, miksi opiskelijan $70\\,\\%$ on silti hyödyllinen luku tähän laskuun.",
       "kind": [
         "data",
         "model",

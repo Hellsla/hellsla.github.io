@@ -80,7 +80,7 @@
   "aika-tulo": "Energian ja tehon tulo ei ole aika. Ratkaise aika kaavasta $P=\\Delta E/\\Delta t$: jaa energia teholla.",
   "aika-watit": "Muunsit tehon watteiksi, mutta energia jäi kilojouleiksi. Käytä samaa etuliitettä kummassakin: $\\text{kJ}:\\text{kW}=\\text{s}$.",
   "teho-min-ei-muunnosta": "Aika on vielä minuutteina. Muunna se sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, jolloin jakajassa on $60\\,\\Delta t$.",
-  "teho-min-kerrottu-60": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla ajan luku 60:llä, ja se tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",
+  "teho-min-kerrottu-60": "Käytit kerrointa 60 väärin päin. Minuutit muutetaan sekunneiksi kertomalla aika luvulla 60, ja sekunteina ilmoitettu aika tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",
   "teho-min-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$."
  }
 }

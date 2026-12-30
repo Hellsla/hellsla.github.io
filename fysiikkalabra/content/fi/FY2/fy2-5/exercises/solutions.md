@@ -182,15 +182,15 @@ $$
 **Järkevyys:** Lämpöarvojen suhde on $14{,}7 : 10{,}4 = 1{,}41$, joten kostean puun massa on noin $1{,}41$-kertainen: $1{,}41 \cdot 13{,}61\,\text{kg} = 19{,}2\,\text{kg}$. Kostea puu antaa vähemmän energiaa kilogrammaa kohti, joten massaa tarvitaan enemmän, ja erotus on positiivinen.
 
 ## fy2-5-L2-06
-**Kysytty:** missä oppilaan laskussa on virhe ja mikä on oikea tulos
+**Kysytty:** missä opiskelijan laskussa on virhe ja mikä on oikea tulos
 **Periaate:** Lämpöarvo on energia kilogrammaa kohti, joten kaavassa $E = Hm$ massa pitää sijoittaa kilogrammoina. Tonni ei ole kilogramma, vaan $1\,\text{t} = 1000\,\text{kg}$.
-**Mallivastaus:** Oppilas sijoitti massan tonneina, vaikka lämpöarvo on yksikössä $\text{MJ/kg}$. Oikein $3{,}0\,\text{t} = 3{,}0 \cdot 1000\,\text{kg} = 3000\,\text{kg}$ ja $$
+**Mallivastaus:** Opiskelija sijoitti massan tonneina, vaikka lämpöarvo on yksikössä $\text{MJ/kg}$. Oikein $3{,}0\,\text{t} = 3{,}0 \cdot 1000\,\text{kg} = 3000\,\text{kg}$ ja $$
 \begin{aligned}
 E &= Hm \\
 &= 26\,\tfrac{\text{MJ}}{\text{kg}} \cdot 3000\,\text{kg} \\
 &= 78\,000\,\text{MJ}
 \end{aligned}
-$$. Oppilaan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihiilen lämpöarvo ja vastauksen yksikkö $\text{MJ}$ olivat oikein. Tuhatkertainen virhe näkyy myös arviosta: yksi kilogramma kivihiiltä antaa jo $26\,\text{MJ}$, joten kolme tonnia antaa paljon enemmän kuin $78\,\text{MJ}$.
+$$. Opiskelijan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihiilen lämpöarvo ja vastauksen yksikkö $\text{MJ}$ olivat oikein. Tuhatkertainen virhe näkyy myös arviosta: yksi kilogramma kivihiiltä antaa jo $26\,\text{MJ}$, joten kolme tonnia antaa paljon enemmän kuin $78\,\text{MJ}$.
 
 ## fy2-5-L2-07
 **Annettu:** taulukko $(t, m)$, pellettien lämpöarvo $H = 17\,\tfrac{\text{MJ}}{\text{kg}}$; pelletit palavat tasaisesti
@@ -205,7 +205,7 @@ Miinusmerkki kertoo, että massa pienenee, joten pellettejä palaa $0{,}065\,\tf
 **Muunnokset:** $1\,\text{min} = 60\,\text{s}$, joten $0{,}065\,\tfrac{\text{kg}}{\text{min}} = 0{,}065\,\text{kg} : 60\,\text{s}$. Lämpöarvo on $17\,\tfrac{\text{MJ}}{\text{kg}} = 17 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}}$, ja $1\,\text{W} = 1\,\tfrac{\text{J}}{\text{s}}$.
 **Sijoitus:** $P = 17 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}} \cdot \dfrac{0{,}065\,\text{kg}}{60\,\text{s}} = 18\,417\,\text{W} = 18{,}4\,\text{kW}$
 **Vastaus:** $18\,\text{kW}$, kaksi merkitsevää numeroa kuten lämpöarvossa $17\,\tfrac{\text{MJ}}{\text{kg}}$.
-**Järkevyys:** Minuutissa palaa $0{,}065\,\text{kg}$, jolloin vapautuu $17\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}065\,\text{kg} = 1{,}1\,\text{MJ}$. Se on $1{,}1\,\text{MJ} : 60\,\text{s} = 0{,}018\,\text{MJ/s} = 18\,\text{kW}$, mikä sopii omakotitalon pellettikattilan polttoaineteholle. Teho on vapautuva teho, ei talon saama hyötyteho.
+**Järkevyys:** Minuutissa palaa $0{,}065\,\text{kg}$, jolloin vapautuu $17\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}065\,\text{kg} = 1{,}1\,\text{MJ}$. Se on $1{,}1\,\text{MJ} : 60\,\text{s} = 0{,}018\,\text{MJ/s} = 18\,\text{kW}$, mikä sopii omakotitalon pellettikattilan polttoainetehoksi. Teho on vapautuva teho, ei talon saama hyötyteho.
 
 ## fy2-5-L3-04
 **Annettu:** taulukon kuukausienergiat (summa alla); pelletit $H_\text{p} = 17\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta_\text{p} = 85\,\% = 0{,}85$; öljy $H_\text{ö} = 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta_\text{ö} = 90\,\% = 0{,}90$; huonon säädön hyötysuhde $\eta_\text{p}' = 0{,}70$

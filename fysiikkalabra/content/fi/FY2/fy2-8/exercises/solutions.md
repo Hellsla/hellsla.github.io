@@ -254,7 +254,7 @@ Päästöjen pieneneminen hidastaa kasvua mutta ei käännä pitoisuutta laskuun
 ## fy2-8-L2-08
 **Kysytty:** mitä päätelmää taulukon aineisto tukee, kun epävarmuus $\Delta m = 10\,\text{kt}$ otetaan huomioon.
 **Periaate:** Kahden mittausarvon eron voi pitää todellisena vasta, kun se on selvästi suurempi kuin arvojen epävarmuus. Aineisto näyttää vain sen, mitä siinä on: se ei kerro syytä, ja sen ulkopuolelle ennustaminen on epävarmaa. Päätelmä pitää tehdä oikean sarakkeen luvuista.
-**Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$, mikä on kymmenkertainen epävarmuuteen $10\,\text{kt}$ nähden, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään, eivätkä ne mene päällekkäin. Muut päätelmät eivät kestä.
+**Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$, mikä on kymmenkertainen epävarmuuteen $10\,\text{kt}$ nähden, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään, eivätkä ne mene päällekkäin. Muut päätelmät eivät kestä tarkastelua.
 
 Ero $520\,\text{kt} - 515\,\text{kt} = 5\,\text{kt}$ jää epävarmuuden $10\,\text{kt}$ sisään, joten vuosien $2020$ ja $2021$ välistä pienenemistä ei voi osoittaa. Taulukossa ei ole tietoa polttoaineesta, joten syytä ei voi päätellä. Ennuste vuodelle $2034$ jatkaisi suoraa $10$ vuotta viiden vuoden aineiston ulkopuolelle.
 
@@ -310,7 +310,7 @@ d) Päästökerroin kertoo vain kasvihuonekaasupäästön tuotettua sähköenerg
 ## fy2-8-L2-11
 **Annettu:** taulukosta tuulivoima $P_\text{t}$, tuotanto $P$ ja kulutetun sähkön päästöarvio $e$ kolmena hetkenä (Fingrid, Sähköjärjestelmän tila, näkymä Tänään, luettu 16. marraskuuta 2026), sekä energia $E = 10\,\text{kWh}$
 **Kysytty:** a) tuulivoiman osuus tuotannosta prosentteina; b) päästö $m$ yksikössä $\text{g}$ jokaisena hetkenä (vastauskenttään klo 10:00); c) miksi $e$ on pienin, kun tuulivoiman osuus on suurin
-**Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Vertaamme kolmea hetkeä, joissa kulutettu energia $10\,\text{kWh}$ on sama, joten päästön ero tulee vain $e$:stä.
+**Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Verrataan kolmea ajankohtaa, joina kulutettu energia $10\,\text{kWh}$ on sama, joten päästöjen ero johtuu vain päästöarviosta $e$.
 **Kaava:** osuus $= \dfrac{P_\text{t}}{P} \cdot 100\,\%$ ja $m = eE$
 **Muunnokset:** Osuudessa yksikkö $\text{MW}$ supistuu pois. Päästö saadaan suoraan grammoina, koska $\text{g/kWh} \cdot \text{kWh} = \text{g}$.
 **Sijoitus:**

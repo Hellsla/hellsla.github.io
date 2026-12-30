@@ -252,7 +252,7 @@
     {
       "id": "fy2-5-L2-06",
       "level": 2,
-      "text": "Oppilas laski tehtävän: ”Voimalaitos polttaa $3{,}0\\,\\text{t}$ kivihiiltä, jonka lämpöarvo on $26\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Energia on $E = Hm = 26 \\cdot 3{,}0\\,\\text{MJ} = 78\\,\\text{MJ}$.” Missä oppilaan virhe on?",
+      "text": "Opiskelija laski tehtävän: ”Voimalaitos polttaa $3{,}0\\,\\text{t}$ kivihiiltä, jonka lämpöarvo on $26\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Energia on $E = Hm = 26 \\cdot 3{,}0\\,\\text{MJ} = 78\\,\\text{MJ}$.” Missä opiskelijan virhe on?",
       "kind": [
         "error",
         "concept"

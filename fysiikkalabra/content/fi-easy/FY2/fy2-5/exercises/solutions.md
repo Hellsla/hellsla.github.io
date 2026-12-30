@@ -182,9 +182,9 @@ $$
 **Järkevyys:** Lämpöarvojen suhde on $14{,}7 : 10{,}4 = 1{,}41$. Kostean puun massa on siis noin $1{,}41$ kertaa niin suuri: $1{,}41 \cdot 13{,}61\,\text{kg} = 19{,}2\,\text{kg}$. Kostea puu antaa vähemmän energiaa kilogrammaa kohti, joten massaa tarvitaan enemmän. Erotus on positiivinen.
 
 ## fy2-5-L2-06
-**Kysytty:** missä oppilaan laskussa on virhe ja mikä on oikea tulos
+**Kysytty:** missä opiskelijan laskussa on virhe ja mikä on oikea tulos
 **Periaate:** Lämpöarvo on energia yhtä kilogrammaa kohti. Siksi kaavassa $E = Hm$ massa pitää sijoittaa kilogrammoina. Tonni ei ole kilogramma: $1\,\text{t} = 1000\,\text{kg}$.
-**Mallivastaus:** Oppilas sijoitti massan tonneina, vaikka lämpöarvon yksikkö on $\text{MJ/kg}$. Oikein $3{,}0\,\text{t} = 3{,}0 \cdot 1000\,\text{kg} = 3000\,\text{kg}$ ja $$
+**Mallivastaus:** Opiskelija sijoitti massan tonneina, vaikka lämpöarvon yksikkö on $\text{MJ/kg}$. Oikein $3{,}0\,\text{t} = 3{,}0 \cdot 1000\,\text{kg} = 3000\,\text{kg}$ ja $$
 \begin{aligned}
 E &= Hm \\
 &= 26\,\tfrac{\text{MJ}}{\text{kg}} \cdot 3000\,\text{kg} \\
@@ -192,7 +192,7 @@ E &= Hm \\
 \end{aligned}
 $$.
 
-Oppilaan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihiilen lämpöarvo ja vastauksen yksikkö $\text{MJ}$ olivat oikein.
+Opiskelijan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihiilen lämpöarvo ja vastauksen yksikkö $\text{MJ}$ olivat oikein.
 
 Tuhatkertaisen virheen huomaa myös arviosta: yksi kilogramma kivihiiltä antaa jo $26\,\text{MJ}$. Kolme tonnia antaa siis paljon enemmän kuin $78\,\text{MJ}$.
 

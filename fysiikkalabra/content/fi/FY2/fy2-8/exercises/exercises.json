@@ -521,7 +521,7 @@
       "choices": [
         {
           "text": "$10^{2}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, jos lasketaan vain yhden kuukauden kulutus eli $\\tfrac{20\\,000\\,\\text{kWh}}{12}$. Silloin $m = 142\\,\\text{kg}$. Tehtävässä kysytään koko vuoden kulutusta, joten massa on kaksitoistakertainen."
+          "feedback": "Saat tämän tuloksen, jos lasket vain yhden kuukauden kulutuksen eli $\\tfrac{20\\,000\\,\\text{kWh}}{12}$. Silloin $m = 142\\,\\text{kg}$. Tehtävässä kysytään koko vuoden kulutusta, joten massa on kaksitoistakertainen."
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
@@ -530,11 +530,11 @@
         },
         {
           "text": "$10^{4}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, jos muunnetaan $1\\,\\text{kWh} = 36\\,\\text{MJ}$ eikä $3{,}6\\,\\text{MJ}$. Silloin $m = \\tfrac{20\\,000 \\cdot 36\\,\\text{MJ}}{0{,}90 \\cdot 47\\,\\text{MJ/kg}} = 1{,}7\\cdot10^{4}\\,\\text{kg}$. Yksi kilowattitunti on $1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\cdot10^{6}\\,\\text{J}$."
+          "feedback": "Saat tämän tuloksen, jos käytät muunnosta $1\\,\\text{kWh} = 36\\,\\text{MJ}$ eikä $3{,}6\\,\\text{MJ}$. Silloin $m = \\tfrac{20\\,000 \\cdot 36\\,\\text{MJ}}{0{,}90 \\cdot 47\\,\\text{MJ/kg}} = 1{,}7\\cdot10^{4}\\,\\text{kg}$. Yksi kilowattitunti on $1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\cdot10^{6}\\,\\text{J}$."
         },
         {
           "text": "$10^{6}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, jos $1\\,\\text{kWh}$ muunnetaan $3600\\,\\text{MJ}$:ksi, vaikka $3600$ on sekuntien määrä tunnissa ja energia on $3{,}6\\cdot10^{6}\\,\\text{J} = 3{,}6\\,\\text{MJ}$. Silloin $m = 1{,}7\\cdot10^{6}\\,\\text{kg}$ eli yli tuhat tonnia vuodessa yhtä taloa kohti."
+          "feedback": "Saat tämän tuloksen, jos muunnat arvon $1\\,\\text{kWh}$ arvoksi $3600\\,\\text{MJ}$, vaikka $3600$ on sekuntien määrä tunnissa ja energia on $3{,}6\\cdot10^{6}\\,\\text{J} = 3{,}6\\,\\text{MJ}$. Silloin $m = 1{,}7\\cdot10^{6}\\,\\text{kg}$ eli yli tuhat tonnia vuodessa yhtä taloa kohti."
         }
       ],
       "reason_prompt": "Miten päättelit vastauksesi?",

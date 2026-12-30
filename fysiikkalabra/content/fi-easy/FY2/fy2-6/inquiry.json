@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Oppilas oppii vertailemaan energiantuotantotapoja suuruusluokkien avulla. Hän tarkastelee yhden voimalan tehoa, vuosienergiaa $E = P \\cdot t$ ja Suomen sähköntuotannon jakaumaa. Hän oppii erottamaan sääriippuvaisen, säädettävän ja tasaisen tuotannon.",
+  "contribution": "Opiskelija oppii vertailemaan energiantuotantotapoja suuruusluokkien avulla. Hän tarkastelee yhden voimalan tehoa, vuosienergiaa $E = P \\cdot t$ ja Suomen sähköntuotannon jakaumaa. Hän oppii erottamaan sääriippuvaisen, säädettävän ja tasaisen tuotannon.",
   "learn": [
     "laskemaan voimalan vuosienergian tai keskitehon kaavalla $E = P \\cdot t$.",
     "luokittelemaan voimaloita sääriippuvuuden, säädettävyyden ja tasaisen käytön perusteella ja perustelemaan luokittelun.",
@@ -380,10 +380,10 @@
       "title": "5. Selitä ja vertaile",
       "prompt": "Vertaile ydinvoimaa ja tuulivoimaa vähintään kolmella kriteerillä (esimerkiksi teho, säädettävyys, varastoitavuus, ympäristö). Kumpi sopii perusvoimaksi? Perustele.",
       "criteria": [
-        "Vertailen vähintään kolmea kriteeriä.",
-        "Sanon, että ydinvoima käy tasaisesti ja tuulivoima vaihtelee sään mukaan.",
-        "Perustelen perusvoiman valinnan sillä, että tuotanto on ennustettavaa.",
-        "Mainitsen ainakin yhden ympäristövaikutuksen kummastakin."
+        "Vertailin vähintään kolmea kriteeriä.",
+        "Sanoin, että ydinvoima käy tasaisesti ja tuulivoima vaihtelee sään mukaan.",
+        "Perustelin perusvoiman valinnan sillä, että tuotanto on ennustettavaa.",
+        "Mainitsin ainakin yhden ympäristövaikutuksen kummastakin."
       ],
       "model": "Ydinvoimalan yksikköteho on suuri (Olkiluoto 3 noin $1600\\,\\text{MW}$). Se käy tasaisesti lähes nimellisteholla, joten sen vuosituotanto on suuri. Tuulivoimala on pienempi (noin $5\\,\\text{MW}$). Sen teho vaihtelee tuulen mukaan, joten keskiteho on vain osa nimellistehosta. Kumpikaan ei sovi tuotannon nopeaan lisäämiseen. Ydinvoimalaa ajetaan yleensä tasaisella teholla. Tuulivoimalasta ei saa enempää kuin tuuli antaa. Ydinvoima sopii perusvoimaksi, koska sen tuotanto on tasaista ja ennustettavaa. Tuulivoima ei tuota hiilidioksidia käytössä. Ydinvoima synnyttää radioaktiivista jätettä, joka on varastoitava turvallisesti."
     },

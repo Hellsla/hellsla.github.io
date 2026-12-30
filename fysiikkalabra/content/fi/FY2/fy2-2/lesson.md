@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 ### Energia muuttuu muodosta toiseen
-Energia on suure, jonka avulla kuvataan, mitä systeemissä voi tapahtua. Se esiintyy eri muodoissa, kuten mekaanisena, kemiallisena, sähköisenä, lämpöenergiana, säteilynä ja ydinenergiana (luku *Energialajit ja energian säilyminen*). Arjessa energia kulkee harvoin yhdessä muodossa: se muuttuu muodosta toiseen vaiheiden ketjussa.
+Energia on suure, jonka avulla kuvataan, mitä systeemissä voi tapahtua. Se esiintyy eri muodoissa, kuten mekaanisena energiana, kemiallisena energiana, sähköenergiana, lämpöenergiana, säteilyenergiana ja ydinenergiana (luku *Energialajit ja energian säilyminen*). Arjessa energia kulkee harvoin yhdessä muodossa: se muuttuu muodosta toiseen vaiheiden ketjussa.
 
 Pyöräilijän ketju alkaa Auringosta. Säteilyenergia sitoutuu kasvissa kemialliseksi energiaksi, ja se päätyy kauraan ja aamupuuroon. Lihakset muuttavat puuron kemiallisesta energiasta osan pyörän liikkeeksi, ja pysähtyessä liike-energia muuttuu lopulta renkaiden, jarrujen ja ilman lämpöenergiaksi.
 

@@ -77,7 +77,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Vertaa kahden laitteen energiamittareita ja kuvaajan suoria: kumpi muuntaa energiaa nopeammin, kumpi enemmän?",
-      "howto": "Valitse laitteet A ja B valikoista ja säädä kummankin käyttöaikaa liukusäätimellä (vetämällä 15 minuutin välein, nuolinäppäimillä minuutin välein), enintään vuorokausi eli $1440\\,\\text{min}$. Energiamittarin kiekko pyörii sitä nopeammin, mitä suurempi laitteen teho on. Kuvaajassa on kummankin laitteen energia ajan funktiona: yhtenäinen viiva päättyy laitteen käyttöaikaan, ja katkoviiva jatkaa samaa suoraa. Lukemissa energia on jouleina ja kilowattitunteina. Valinta *Nopeus* vaikuttaa vain siihen, kuinka nopeasti kiekot pyörivät.",
+      "howto": "Valitse laitteet A ja B valikoista ja säädä kummankin käyttöaikaa liukusäätimellä. Vetämällä aika muuttuu 15 minuutin askelin ja nuolinäppäimillä minuutin askelin. Käyttöaika voi olla enintään vuorokausi eli $1440\\,\\text{min}$. Energiamittarin kiekko pyörii sitä nopeammin, mitä suurempi laitteen teho on. Kuvaajassa on kummankin laitteen energia ajan funktiona: yhtenäinen viiva päättyy laitteen käyttöaikaan, ja katkoviiva jatkaa samaa suoraa. Lukemissa energia on jouleina ja kilowattitunteina. Valinta *Nopeus* vaikuttaa vain siihen, kuinka nopeasti kiekot pyörivät.",
       "model": "Laitteiden tehot ovat tyypillisiä pyöristettyjä arvoja, eivät minkään tietyn laitteen mittauksia: lamppu $10\\,\\text{W}$, televisio $80\\,\\text{W}$, jääkaappi $100\\,\\text{W}$, tosteri $1000\\,\\text{W}$, hiustenkuivain $1800\\,\\text{W}$, vedenkeitin $2000\\,\\text{W}$ ja sähkökiuas $8000\\,\\text{W}$. Malli olettaa, että laite käy koko käyttöajan tasaisella teholla. Todellinen jääkaappi käy vain osan ajasta, ja kiukaan tai keittimen termostaatti katkaisee virran välillä. Energiamittarin kiekko pyörii samalla tavalla kuin vanhoissa sähkömittareissa: sama määrä kierroksia jokaista kilowattituntia kohti. Simulaation lukemat ovat mallin arvoja, eivät mittauksia.",
       "calc": "Kun laite käy tasaisella teholla $P$ ajan $t$, se muuntaa energian $E = P\\,t$. Simulaatio muuntaa ensin minuutit sekunneiksi, $1\\,\\text{min} = 60\\,\\text{s}$, ja kilowattitunnit saadaan sijoittamalla $1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J}$. Kuvaajan suoran kulmakerroin on teho: energia kasvaa joka tunnissa määrän $P \\cdot 1\\,\\text{h}$."
     },
@@ -192,7 +192,7 @@
       "type": "experiment",
       "title": "Koe 2: kilowattitunti",
       "optional": true,
-      "intro": "Laite A on vedenkeitin ($2000\\,\\text{W}$). Muuta vain sen käyttöaikaa $t_\\text{A}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla. Katso energiaa $E_\\text{A}$ kilowattitunteina.",
+      "intro": "Laite A on vedenkeitin ($2000\\,\\text{W}$). Muuta vain sen käyttöaikaa $t_\\text{A}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla. Seuraa kilowattitunteina ilmoitettua energiaa $E_\\text{A}$.",
       "initial": {
         "A": "keitin",
         "tA": 10,
@@ -392,7 +392,7 @@
         {
           "text": "B on päällä kaksi kertaa niin kauan kuin A, ja energiaa kuluu yhtä paljon.",
           "correct": true,
-          "feedback": "Oikein. Energia on teho kertaa aika, $E = Pt$. Kun energia on sama, puolet pienempi teho tarvitsee kaksinkertaisen ajan. Teho kertoo, kuinka nopeasti energiaa muuntuu, ei kuinka paljon sitä kuluu yhteensä."
+          "feedback": "Oikein. Energia on teho kertaa aika, $E = Pt$. Kun energia on sama, laite, jonka teho on puolet pienempi, tarvitsee kaksinkertaisen ajan. Teho kertoo, kuinka nopeasti energiaa muuntuu, ei kuinka paljon sitä kuluu yhteensä."
         },
         {
           "text": "B kuluttaa puolet vähemmän energiaa, koska sen teho on puolet pienempi.",
@@ -464,13 +464,13 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "5. Selitä ja siirrä",
+      "title": "5. Selitä ja sovella",
       "prompt": "Perhe haluaa pienentää sähkölaskuaan. Selitä, miksi sekä laitteen teho että käyttöaika pitää ottaa huomioon, ja anna kaksi keinoa vähentää kulutusta. Toisen keinon pitää koskea pientä laitetta, joka on päällä pitkään.",
       "criteria": [
-        "Sanon, että energia on teho kertaa aika, $E = P\\,t$.",
-        "Mainitsen, että laskun suuruus riippuu kWh-määrästä ja hinnasta.",
-        "Annan kaksi keinoa: esimerkiksi pienempi teho tai lyhyempi käyttöaika.",
-        "Mainitsen valmiustilan tai pitkään päällä olevan pienen laitteen."
+        "Sanoin, että energia on teho kertaa aika, $E = P\\,t$.",
+        "Mainitsin, että laskun suuruus riippuu kWh-määrästä ja hinnasta.",
+        "Annoin kaksi keinoa: esimerkiksi pienempi teho tai lyhyempi käyttöaika.",
+        "Mainitsin valmiustilan tai pitkään päällä olevan pienen laitteen."
       ],
       "model": "Sähkölaskun kulutuksesta riippuva osa on kulutettu energia kilowattitunteina kertaa hinta, ja energia on teho kertaa aika. Siksi suuri teho lyhyen aikaa, kuten hiustenkuivain, ja pieni teho pitkään, kuten valmiustilassa oleva laite, voivat kuluttaa yhtä paljon. Kulutusta voi vähentää valitsemalla pienitehoisen laitteen, esimerkiksi $8\\,\\text{W}$:n LED-lampun $60\\,\\text{W}$:n hehkulampun tilalle, tai lyhentämällä aikaa sammuttamalla valo ja laitteet, joita ei käytetä. Valmiustilan voi katkaista virtakytkimestä.",
       "optional": true

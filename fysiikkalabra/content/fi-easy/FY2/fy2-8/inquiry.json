@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Kurssin päätösluku. Siinä käsitellään kasvihuoneilmiötä laadullisesti ja polttoaineiden yhteyttä ilmastonmuutokseen. Tuotantotapoja verrataan elinkaaren päästökertoimilla ($m = e \\cdot E$). Näin oppilas osaa punnita kestävyyskeskustelun perusteita.",
+  "contribution": "Kurssin päätösluku. Siinä käsitellään kasvihuoneilmiötä laadullisesti ja polttoaineiden yhteyttä ilmastonmuutokseen. Tuotantotapoja verrataan elinkaaren päästökertoimilla ($m = e \\cdot E$). Näin opiskelija osaa punnita kestävyyskeskustelun perusteita.",
   "learn": [
     "selittämään kasvihuoneilmiön ja sen, miksi fossiilisten polttoaineiden polttaminen voimistaa sitä.",
     "laskemaan päästön päästökertoimen ja energian avulla ja vertailemaan tuotantotapoja.",

@@ -108,7 +108,7 @@ Fossiilisen polttoaineen hiili on ollut maan alla miljoonia vuosia, joten sen po
 <figure class="unit-photo"><img src="pics/fy2/europe-at-night.webp" alt="Yöllinen Eurooppa ylhäältä: tummalla maalla on tiheästi oransseja valopisteitä ja suurten kaupunkien kirkkaita valoalueita."><figcaption>Luoteis-Eurooppa yöllä kansainväliseltä avaruusasemalta kuvattuna vuonna 2011. Kaupunkien valot näkyvät avaruuteen asti.</figcaption></figure>
 
 ### Tuotantotapoja verrataan elinkaaren päästöillä
-Päästöjä syntyy muustakin kuin polttamisesta. Voimala on rakennettava teräksestä, betonista ja kuparista, polttoaine on kaivettava tai kerättävä ja kuljetettava, ja lopuksi voimala puretaan. Siksi tuotantotapoja verrataan **elinkaaren päästöillä**: kaikkien vaiheiden päästöt lasketaan yhteen ja jaetaan koko elinkaarella tuotetulla energialla.
+Päästöjä syntyy muustakin kuin polttamisesta. Voimala on rakennettava teräksestä, betonista ja kuparista, polttoaine on kaivettava tai kerättävä ja kuljetettava, ja lopuksi voimala puretaan. Siksi tuotantotapoja verrataan **elinkaaren päästöillä**: kaikkien vaiheiden päästöt lasketaan yhteen ja jaetaan koko elinkaaren aikana tuotetulla energialla.
 
 ```pysahdy
 Tuulivoimala ei polta mitään. Miksi sen elinkaaren päästöt eivät silti ole nolla?

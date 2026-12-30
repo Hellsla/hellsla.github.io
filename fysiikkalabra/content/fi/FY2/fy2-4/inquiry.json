@@ -448,10 +448,10 @@
       "title": "4. Selitä",
       "prompt": "Hehkulampun hyötysuhde jää selvästi alle $100\\,\\%$, vaikka energia ei häviä mihinkään. Selitä, miksi.",
       "criteria": [
-        "Sanon, että energia säilyy: otettu energia on hyötyenergian ja häviöiden summa.",
-        "Sanon, että hehkulampussa suurin osa sähköenergiasta muuttuu lämpöenergiaksi eikä valoksi.",
-        "Sanon, että lämpö on tässä häviö, koska lampun tehtävä on valaista.",
-        "Annan esimerkin luvuilla, esimerkiksi $60\\,\\text{W}$ otettu teho, $3\\,\\text{W}$ valoa ja $57\\,\\text{W}$ lämpöä."
+        "Sanoin, että energia säilyy: otettu energia on hyötyenergian ja häviöiden summa.",
+        "Sanoin, että hehkulampussa suurin osa sähköenergiasta muuttuu lämpöenergiaksi eikä valoksi.",
+        "Sanoin, että lämpö on tässä häviö, koska lampun tehtävä on valaista.",
+        "Annoin esimerkin luvuilla, esimerkiksi $60\\,\\text{W}$ otettu teho, $3\\,\\text{W}$ valoa ja $57\\,\\text{W}$ lämpöä."
       ],
       "model": "Energia säilyy, joten hehkulampun ottama energia jakautuu hyötyenergiaan eli valoon ja häviöihin. Lampussa sähkövirta lämmittää hehkulankaa hyvin kuumaksi, ja vain pieni osa energiasta lähtee valona. Esimerkiksi $60\\,\\text{W}$:n lampusta valoa on noin $3\\,\\text{W}$ ja loput $57\\,\\text{W}$ on lämpöä, joka leviää ympäristöön. Lämpö on tässä häviötä, koska lampun tehtävä on valaista. Hyötysuhde $3\\,\\text{W} : 60\\,\\text{W} = 5\\,\\%$ on alle $100\\,\\%$, koska hyötyenergia on vain osa otetusta energiasta. Energiaa ei katoa, joten tehot summautuvat: $3\\,\\text{W} + 57\\,\\text{W} = 60\\,\\text{W}$.",
       "optional": true

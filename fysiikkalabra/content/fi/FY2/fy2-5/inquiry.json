@@ -405,10 +405,10 @@
       "prompt": "Kymmenen kilon säkki puupellettejä ja kymmenen kilon bensiinikanisteri poltetaan. Kumpi vapauttaa enemmän energiaa, ja kuinka paljon? Selitä myös, miksi vapautunut energia ei ole sama asia kuin hyödyksi saatu energia.",
       "model": "Pelletin lämpöarvo on noin $17\\,\\text{MJ/kg}$ ja bensiinin noin $43\\,\\text{MJ/kg}$. Lain $E = Hm$ mukaan pelleteistä vapautuu $17\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$ ja bensiinistä $43\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 430\\,\\text{MJ}$, joten bensiinistä vapautuu noin $2{,}5$ kertaa niin paljon energiaa kuin pelleteistä. Vapautuneesta energiasta vain osa muuttuu hyödylliseen muotoon, koska osa lämmöstä poistuu kattilasta tai moottorista ympäristöön esimerkiksi savukaasujen mukana. Hyödyn osuus lasketaan hyötysuhteella.",
       "criteria": [
-        "Käytän lakia $E = Hm$ ja massaa kilogrammoina.",
-        "Sanon, että bensiinistä vapautuu enemmän, koska sen lämpöarvo on suurempi.",
-        "Selitän, että osa vapautuneesta energiasta menee hukkaan eikä ole hyötyä.",
-        "Mainitsen hyötysuhteen."
+        "Käytin lakia $E = Hm$ ja massaa kilogrammoina.",
+        "Sanoin, että bensiinistä vapautuu enemmän, koska sen lämpöarvo on suurempi.",
+        "Selitin, että osa vapautuneesta energiasta menee hukkaan eikä ole hyötyä.",
+        "Mainitsin hyötysuhteen."
       ]
     },
     {

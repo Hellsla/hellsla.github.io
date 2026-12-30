@@ -214,7 +214,7 @@ $$, ja $p = \dfrac{100\,\text{J}}{700\,\text{J}} \cdot 100\,\% = 14{,}3\,\%$
 ## fy2-1-L3-01
 **Annettu:** huipulla A $E_\text{p,A} = 2{,}4\,\text{kJ}$ ja $E_\text{k,A} = 0$ (pulkka lähtee levosta); pohjalla C $E_\text{p,C} = 0$ ja $E_\text{k,C} = 1{,}8\,\text{kJ}$; B on rinteen korkeuden puolivälissä, joten $E_\text{p,B} = \tfrac{1}{2} E_\text{p,A}$; kummallakin rinneosalla muuttuu lämpöenergiaksi yhtä paljon energiaa
 **Kysytty:** liike-energia kohdassa B, $E_\text{k,B}$ yksikössä $\text{J}$
-**Periaate:** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Koko laskussa lämpöenergiaksi muuttuu se, minkä mekaaninen energia menettää. Koska kitka muuttaa kummallakin yhtä pitkällä rinneosalla yhtä paljon energiaa, tästä lämpöenergiasta puolet on syntynyt jo kohtaan B mennessä. Sen jälkeen energiatase kirjoitetaan kohtien A ja B välille.
+**Periaate:** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Koko laskussa lämpöenergiaksi muuttuu yhtä paljon energiaa kuin mekaaninen energia pienenee. Koska kitka muuttaa kummallakin yhtä pitkällä rinneosalla yhtä paljon energiaa, tästä lämpöenergiasta puolet on syntynyt jo kohtaan B mennessä. Sen jälkeen energiatase kirjoitetaan kohtien A ja B välille.
 **Kaava:** Koko laskussa $E_\text{p,A} = E_\text{k,C} + E_\text{lämpö,AC}$, joten $E_\text{lämpö,AC} = E_\text{p,A} - E_\text{k,C}$ ja $E_\text{lämpö,AB} = \tfrac{1}{2}E_\text{lämpö,AC}$. Kohtien A ja B välillä $$
 \begin{aligned}
 E_\text{p,A} &= E_\text{p,B} + E_\text{k,B} \\

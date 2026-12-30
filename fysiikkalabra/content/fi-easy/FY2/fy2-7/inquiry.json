@@ -392,7 +392,7 @@
       "type": "explain",
       "title": "4. Selitä ja perustele",
       "optional": true,
-      "prompt": "Tuulivoimaa syntyy yöllä, kun sähköä ei tarvita paljon. Selitä, miten energiaa voidaan siirtää ajassa. Selitä myös, miksi varastoinnissakaan kaikki energia ei tule takaisin.",
+      "prompt": "Tuulivoimalat tuottavat sähköä myös yöllä, jolloin sähköä ei tarvita paljon. Selitä, miten energiaa voidaan siirtää ajassa. Selitä myös, miksi varastoinnissakaan kaikki energia ei tule takaisin.",
       "criteria": [
         "Nimesin ainakin yhden varaston (akku, pumppuvoimala tai lämpövarasto) ja sanoin, mikä energialaji siinä varastoituu.",
         "Selitin, että energia otetaan varastoon silloin kun sitä on liikaa ja otetaan käyttöön myöhemmin.",

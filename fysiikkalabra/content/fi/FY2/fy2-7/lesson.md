@@ -12,7 +12,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään: voimalaitos 
 
 ### Sähköverkko
 
-**Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat sähkö kulkee kantaverkon voimalinjoissa, joiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin $20\,\text{kV}$:iin ja lopuksi pienjänniteverkon $0{,}4\,\text{kV}$:iin, josta kodin pistorasiat saavat $230\,\text{V}$. Jännitteen muuttaminen tapahtuu muuntajissa.
+**Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat sähkö kulkee kantaverkon voimalinjoissa, joiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin $20\,\text{kV}$:iin ja lopuksi pienjänniteverkon $0{,}4\,\text{kV}$:iin, josta kodin pistorasiat saavat $230\,\text{V}$. Jännitettä muutetaan muuntajilla.
 
 <svg data-fig="grid" viewBox="0 0 600 332" role="img" aria-label="Kaavakuva sähköverkon reitistä voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja muuntaja, joka nostaa jännitteen; kantaverkon voimalinja (110–400 kV); sähköasema, jonka muuntaja laskee jännitteen 20 kV:iin; jakeluverkon pylväät (20 kV); pylväsmuuntaja, joka laskee jännitteen 0,4 kV:iin; ja koti (pistorasiassa 230 V). Alla oranssi nuoli kuvaa energian kulkua voimalaitokselta kotiin. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-7-grid.webp" x="0" y="-1.2" width="600" height="338.8" preserveAspectRatio="none"/>

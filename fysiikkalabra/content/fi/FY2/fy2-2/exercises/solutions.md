@@ -139,7 +139,7 @@ $$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jä�
 **Kysytty:** pussin pähkinöiden energia $E$ kilojouleina
 **Periaate:** Energia on suoraan verrannollinen massaan. Pussissa on puolet sadasta grammasta, joten siinä on puolet sadan gramman energiasta.
 **Kaava:** Energia on suoraan verrannollinen massaan: $\dfrac{E}{m} = \dfrac{E_{100}}{m_{100}}$, josta $E = \dfrac{m}{m_{100}} \cdot E_{100}$, missä $m_{100}$ on sadan gramman massa
-**Muunnokset:** Ei tarvita: energia on annettu kilojouleina kuten kysytty.
+**Muunnokset:** Ei tarvita: energia on annettu kilojouleina, ja vastaus kysytään samassa yksikössä.
 **Sijoitus:** $E = \dfrac{50\,\text{g}}{100\,\text{g}} \cdot 2400\,\text{kJ} = 0{,}50 \cdot 2400\,\text{kJ} = 1200\,\text{kJ}$
 **Vastaus:** $1200\,\text{kJ}$ eli $1{,}2\,\text{MJ}$, kaksi merkitsevää numeroa kuten tiedoissa $50\,\text{g}$ ja $2400\,\text{kJ}$.
 **Järkevyys:** Pussissa on vähemmän pähkinöitä kuin sadassa grammassa, joten energia on pienempi kuin $2400\,\text{kJ}$. Tulos on noin kahdeksasosa ($12\,\%$) päivän ruoan $10\,\text{MJ}$:sta, mikä sopii pähkinöiden suureen energiatiheyteen.
@@ -185,17 +185,17 @@ $$ ja $E = s \cdot E_\text{km}$, josta $s = E : E_\text{km}$
 **Järkevyys:** Aamupala on noin kuudesosa päivän ruoan $10\,\text{MJ}$:sta, mikä on tavallinen osuus. Arvio: $1600 : 200 = 8$, joten noin seitsemän kilometriä on oikea suuruusluokka.
 
 ## fy2-2-L2-06
-**Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; oppilaan tulos $1650{,}85\,\text{kJ}$
-**Kysytty:** oppilaan virhe ja oikea energia $E$ megajouleina
-**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin, joten $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä eikä niiden lukuarvoja voi laskea suoraan yhteen. Oppilas laski lukuarvot yhteen ja liitti summaan yhden yksikön.
+**Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; opiskelijan tulos $1650{,}85\,\text{kJ}$
+**Kysytty:** opiskelijan virhe ja oikea energia $E$ megajouleina
+**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin, joten $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä eikä niiden lukuarvoja voi laskea suoraan yhteen. Opiskelija laski lukuarvot yhteen ja liitti summaan yhden yksikön.
 **Kaava:** $$\begin{aligned} E &= E_\text{aamu} + E_\text{lounas} \\
 &+ E_\text{väli}
 \end{aligned}
 $$
 **Muunnokset:** Muunnetaan kilojoulet megajouleiksi: $1200\,\text{kJ} = 1200 : 1000\,\text{MJ} = 1{,}2\,\text{MJ}$ ja $450\,\text{kJ} = 0{,}45\,\text{MJ}$.
 **Sijoitus:** $E = 0{,}85\,\text{MJ} + 1{,}2\,\text{MJ} + 0{,}45\,\text{MJ} = 2{,}5\,\text{MJ}$
-**Vastaus:** Oikea energia on $2{,}5\,\text{MJ}$. Oppilaan $1650{,}85\,\text{kJ}$ on vain $1{,}65\,\text{MJ}$, joten se on liian pieni: aamupalan $0{,}85\,\text{MJ}$ on oppilaan laskussa muuttunut $0{,}85\,\text{kJ}$:ksi eli tuhannesosaksi todellisesta ($850\,\text{kJ}$).
-**Järkevyys:** Oikea summa on suurempi kuin kumpikaan kahdesta suurimmasta osasta, ja sen kilojoulemuoto on $2500\,\text{kJ}$, mikä on yli oppilaan tuloksen. Tulos on noin neljäsosa päivän tarpeesta $10\,\text{MJ}$, mikä sopii kolmelle kevyelle aterialle.
+**Vastaus:** Oikea energia on $2{,}5\,\text{MJ}$. Opiskelijan $1650{,}85\,\text{kJ}$ on vain $1{,}65\,\text{MJ}$, joten se on liian pieni: aamupalan $0{,}85\,\text{MJ}$ on opiskelijan laskussa muuttunut $0{,}85\,\text{kJ}$:ksi eli tuhannesosaksi todellisesta ($850\,\text{kJ}$).
+**Järkevyys:** Oikea summa on suurempi kuin kumpikaan kahdesta suurimmasta osasta, ja sen kilojoulemuoto on $2500\,\text{kJ}$, mikä on yli opiskelijan tuloksen. Tulos on noin neljäsosa päivän tarpeesta $10\,\text{MJ}$, mikä sopii kolmelle kevyelle aterialle.
 
 ## fy2-2-L2-07
 **Annettu:** taulukon mittauspisteet $(s;\ E)$: $(1{,}0\,\text{km};\ 262\,\text{kJ})$, $(2{,}0\,\text{km};\ 498\,\text{kJ})$, $(3{,}0\,\text{km};\ 771\,\text{kJ})$, $(4{,}0\,\text{km};\ 1003\,\text{kJ})$ ja $(5{,}0\,\text{km};\ 1262\,\text{kJ})$; suklaalevyn energia $E_\text{suklaa} = 1{,}5\,\text{MJ}$

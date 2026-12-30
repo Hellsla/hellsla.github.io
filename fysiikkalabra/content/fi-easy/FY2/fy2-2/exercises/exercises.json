@@ -270,7 +270,7 @@
       "id": "fy2-2-L2-06",
       "level": 2,
       "core": true,
-      "text": "Oppilas laskee aamupalan, lounaan ja välipalan energian yhteen: aamupala $0{,}85\\,\\text{MJ}$, lounas $1200\\,\\text{kJ}$ ja välipala $450\\,\\text{kJ}$. Hän kirjoittaa: ”$0{,}85 + 1200 + 450 = 1650{,}85\\,\\text{kJ}$.” Etsi virhe ja laske oikea yhteenlaskettu energia megajouleina. Selitä, miksi oppilaan tulos ei voi olla oikein.",
+      "text": "Opiskelija laskee aamupalan, lounaan ja välipalan energian yhteen: aamupala $0{,}85\\,\\text{MJ}$, lounas $1200\\,\\text{kJ}$ ja välipala $450\\,\\text{kJ}$. Hän kirjoittaa: ”$0{,}85 + 1200 + 450 = 1650{,}85\\,\\text{kJ}$.” Etsi virhe ja laske oikea yhteenlaskettu energia megajouleina. Selitä, miksi opiskelijan tulos ei voi olla oikein.",
       "kind": [
         "error"
       ],
@@ -278,7 +278,7 @@
       "unit": "MJ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.65085, "feedback": "Sama virhe kuin oppilaalla. Muuta ensin samaan yksikköön."}
+        {"value": 1.65085, "feedback": "Sama virhe kuin opiskelijalla. Muuta ensin samaan yksikköön."}
       ]
     },
     {

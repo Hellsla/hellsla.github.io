@@ -160,7 +160,7 @@ Jyrkkyys ei ole kokonaisenergia, koska kokonaisenergia luetaan suoran korkeudest
 ## fy2-3-L2-05
 **Annettu:** taulukon laitteet: jääkaappi $100\,\text{W}$ ja $8{,}0\,\text{h}$, televisio $80\,\text{W}$ ja $3{,}5\,\text{h}$, kannettava tietokone $50\,\text{W}$ ja $6{,}0\,\text{h}$, vedenkeitin $2000\,\text{W}$ ja $0{,}20\,\text{h}$, hiustenkuivain $1800\,\text{W}$ ja $0{,}10\,\text{h}$
 **Kysytty:** vuorokauden kokonaisenergia $E$ kilowattitunteina sekä eniten energiaa kuluttava laite
-**Periaate:** Jokainen laite käy tasaisella teholla, joten sen energia on teho kertaa aika, $E = P\,t$. Kokonaisenergia on laitteiden energioiden summa. Eniten kuluttaa se laite, jonka tulo $P\,t$ on suurin, ei välttämättä suurimman tehon laite.
+**Periaate:** Jokainen laite käy tasaisella teholla, joten sen energia on teho kertaa aika, $E = P\,t$. Kokonaisenergia on laitteiden energioiden summa. Eniten kuluttaa se laite, jonka tulo $P\,t$ on suurin, eikä se välttämättä ole laite, jonka teho on suurin.
 **Kaava:** $E = P\,t$ ja $E_\text{yht} = E_1 + E_2 + \dots$, joten $E_\text{yht} = P_1\,t_1 + P_2\,t_2 + \dots$
 **Muunnokset:** Lasketaan wattitunteina ja muunnetaan lopuksi: $1\,\text{Wh} = 10^{-3}\,\text{kWh}$.
 **Sijoitus:**
@@ -180,14 +180,14 @@ $$, joten $E_\text{yht} = 1960 \cdot 10^{-3}\,\text{kWh} = 1{,}96\,\text{kWh}$.
 **Järkevyys:** Keittimen ja kuivaimen tehot ovat suurimmat, mutta laitteet käyvät vain lyhyen aikaa ja kuluttavat yhteensä $0{,}58\,\text{kWh}$. Vuorokauden kulutus on muutaman kilowattitunnin luokkaa, mikä sopii kotitaloudelle, jonka vuosikulutus on tuhansia kilowattitunteja.
 
 ## fy2-3-L2-06
-**Annettu:** oppilaan ratkaisu $E = 2{,}0\,\text{kW} \cdot 90 = 180\,\text{kWh}$, teho $P = 2{,}0\,\text{kW}$, aika $t = 90\,\text{min}$
+**Annettu:** opiskelijan ratkaisu $E = 2{,}0\,\text{kW} \cdot 90 = 180\,\text{kWh}$, teho $P = 2{,}0\,\text{kW}$, aika $t = 90\,\text{min}$
 **Kysytty:** virhe ratkaisussa ja oikea energia $E$ kilowattitunteina
-**Periaate:** Kaava $E = P\,t$ antaa tuloksen kilowattitunteina vain, jos aika on tunteina. Oppilas kertoi kilowatit minuuteilla mutta nimesi tuloksen kilowattitunneiksi, joten yksikkö ei täsmää. Tulos $180\,\text{kWh}$ on myös epäuskottava: se vastaisi uunia, joka käy $90\,\text{h}$.
+**Periaate:** Kaava $E = P\,t$ antaa tuloksen kilowattitunteina vain, jos aika on tunteina. Opiskelija kertoi kilowatit minuuteilla mutta nimesi tuloksen kilowattitunneiksi, joten yksikkö ei täsmää. Tulos $180\,\text{kWh}$ on myös epäuskottava: se vastaisi uunia, joka käy $90\,\text{h}$.
 **Kaava:** $E = P\,t$
 **Muunnokset:** $1\,\text{min} = 1\,\text{h} : 60$, joten $90\,\text{min} = 90 \cdot (1\,\text{h} : 60) = 1{,}5\,\text{h}$.
 **Sijoitus:** $E = 2{,}0\,\text{kW} \cdot 1{,}5\,\text{h} = 3{,}0\,\text{kWh}$
 **Vastaus:** $3{,}0\,\text{kWh}$, kaksi merkitsevää numeroa kuten tehossa. Virhe oli se, että aikaa ei muunnettu tunneiksi.
-**Järkevyys:** Tunnissa uuni kuluttaa $2{,}0\,\text{kWh}$, joten puolessatoista tunnissa kuluu puolitoista kertaa niin paljon, $3{,}0\,\text{kWh}$. Oppilaan tulos olisi $60$-kertainen, koska minuutteja on $60$ kertaa niin monta kuin tunteja.
+**Järkevyys:** Tunnissa uuni kuluttaa $2{,}0\,\text{kWh}$, joten puolessatoista tunnissa kuluu puolitoista kertaa niin paljon, $3{,}0\,\text{kWh}$. Opiskelijan tulos olisi $60$-kertainen, koska minuutteja on $60$ kertaa niin monta kuin tunteja.
 
 ## fy2-3-L2-07
 **Annettu:** taulukon mittauspisteet $(t;\ E)$: $(0\,\text{min};\ 0{,}00\,\text{kWh})$, $(10\,\text{min};\ 0{,}31\,\text{kWh})$, $(20\,\text{min};\ 0{,}59\,\text{kWh})$, $(30\,\text{min};\ 0{,}91\,\text{kWh})$, $(40\,\text{min};\ 1{,}19\,\text{kWh})$ ja $(50\,\text{min};\ 1{,}51\,\text{kWh})$
