@@ -64,5 +64,60 @@
     "checked": "2026-12-30",
     "width": 1440,
     "height": 360
+  },
+  "ke1-5-granite.webp": {
+    "title": "Bianco Sardo Granit mit polierter Oberfläche",
+    "creator": "The stone gate",
+    "source": "https://commons.wikimedia.org/wiki/File:Bianco_Sardo_Granit_mit_polierter_Oberfl%C3%A4che.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Muunnettu WebP:ksi",
+    "checked": "2026-12-30",
+    "width": 1140,
+    "height": 640
+  },
+  "ke1-5-fe-s-mixture.webp": {
+    "title": "Fe-S mixture 05",
+    "creator": "Asoult",
+    "source": "https://commons.wikimedia.org/wiki/File:Fe-S_mixture_05.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Rajattu ylä- ja alareunasta, WebP",
+    "checked": "2026-12-30",
+    "width": 1350,
+    "height": 1440
+  },
+  "ke1-5-fe-s-magnet.webp": {
+    "title": "Fe-S mixture 01",
+    "creator": "Asoult",
+    "source": "https://commons.wikimedia.org/wiki/File:Fe-S_mixture_01.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Rajattu yläreunasta niin, että käsi jää pois, WebP",
+    "checked": "2026-12-30",
+    "width": 1280,
+    "height": 1314
+  },
+  "ke1-5-iron-sulfide.webp": {
+    "title": "Iron(II) sulfide sample",
+    "creator": "Benjah-bmm27",
+    "source": "https://commons.wikimedia.org/wiki/File:Iron(II)-sulfide-sample.jpg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Rajattu vasemmasta reunasta, WebP",
+    "checked": "2026-12-30",
+    "width": 903,
+    "height": 720
+  },
+  "ke1-5-sea-ice.webp": {
+    "title": "Melt ponds on Arctic sea ice (Operation IceBridge, GSFC_20171208_Archive_e000266)",
+    "creator": "NASA",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000266",
+    "licence": "public domain",
+    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "edit": "Muunnettu WebP:ksi",
+    "checked": "2026-12-30",
+    "width": 985,
+    "height": 1260
   }
 }
