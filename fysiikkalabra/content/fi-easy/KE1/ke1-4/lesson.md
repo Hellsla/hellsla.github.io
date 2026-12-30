@@ -493,7 +493,7 @@ Ryhmän $1$ atomi luovuttaa tyypillisesti yhden elektronin ($\ce{Na+}$) ja ryhm�
 
 ### Reaktiivisuus muuttuu ryhmässä
 
-**Alkalimetallit** reagoivat veden kanssa. Silloin syntyy vetykaasua ja emäksinen liuos. Kun litium pannaan veteen, se kuplii rauhallisesti. Natrium sulaa palloksi ja liikkuu vilkkaasti veden pinnalla. Myös natriumin reaktiossa vety voi syttyä. Kalium reagoi niin rajusti, että vety syttyy ja liekki on violetti. Reaktiivisuus tarkoittaa, kuinka herkästi aine reagoi. Alkalimetalleilla reaktiivisuus kasvaa ryhmässä alaspäin.
+**Alkalimetallit** reagoivat veden kanssa. Silloin syntyy vetykaasua ja emäksinen liuos. Emäksisen liuoksen pH on yli 7. Kun litium pannaan veteen, se kuplii rauhallisesti. Natrium sulaa palloksi ja liikkuu vilkkaasti veden pinnalla. Myös natriumin reaktiossa vety voi syttyä. Kalium reagoi niin rajusti, että vety syttyy ja liekki on violetti. Reaktiivisuus tarkoittaa, kuinka herkästi aine reagoi. Alkalimetalleilla reaktiivisuus kasvaa ryhmässä alaspäin.
 
 Alkalimetallien ja veden reaktiota ei saa kokeilla itse. Kokeen 4 taulukossa on havaintoja reaktioista.
 
@@ -579,7 +579,7 @@ $$\begin{aligned} N_\mathrm{e} &= Z = 20 \\ N_\mathrm{u} &= G = 2 \end{aligned}$
 
 Kalsium on ryhmän $2$ metalli eli maa-alkalimetalli. Se muodostaa tyypillisesti ionin $\ce{Ca^2+}$.
 
-Kohdassa b alkuaine on jalokaasu, koska se on kaasu, joka ei reagoi. Kolme kuorta kertoo, että se on jaksossa $3$.
+Kohdassa b alkuaine on jalokaasu, koska se on kaasu, joka ei juuri reagoi. Kolme kuorta kertoo, että se on jaksossa $3$.
 
 <!-- vaihe -->
 

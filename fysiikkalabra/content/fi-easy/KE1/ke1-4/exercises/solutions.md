@@ -65,7 +65,7 @@
 
 ## ke1-4-L2-03
 **Kysytty:** rikin tyypillinen ioni
-**Periaate:** Atomi saa usein jalokaasun elektronirakenteen eli yhtä täyden uloimman kuoren. Ryhmän $16$ atomilla on kuusi ulkoelektronia, joten siltä puuttuu kaksi.
+**Periaate:** Atomi saa usein jalokaasun elektronirakenteen. Silloin uloimmalla kuorella on yleensä kahdeksan elektronia. Ryhmän $16$ atomilla on kuusi ulkoelektronia, joten siltä puuttuu kaksi.
 **Mallivastaus:** Rikkiatomi vastaanottaa kaksi elektronia, ja syntyy ioni $\ce{S^2-}$.
 
 ## ke1-4-L2-04
@@ -125,5 +125,5 @@ Mitattu arvo on $72{,}63\,\text{u}$. Ensimmäinen arvio on noin $0{,}8\,\text{u}
 
 ## ke1-4-L3-05
 **Kysytty:** selitys mallin rajalle
-**Periaate:** Paikka kertoo atomin elektronirakenteesta. Aineen ominaisuudet riippuvat eli määräytyvät myös siitä, miten atomit ovat järjestyneet ja sitoutuneet toisiinsa.
+**Periaate:** Paikka kertoo atomin elektronirakenteesta. Aineen ominaisuudet riippuvat myös siitä, miten atomit ovat järjestyneet ja sitoutuneet toisiinsa.
 **Mallivastaus:** Grafiitti ja timantti ovat kumpikin hiiltä, joten niiden paikka on sama. Atomit ovat niissä liittyneet toisiinsa eri tavoin, ja siksi ominaisuudet eroavat.

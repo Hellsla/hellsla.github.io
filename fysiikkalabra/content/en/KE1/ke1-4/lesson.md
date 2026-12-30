@@ -156,7 +156,7 @@ The horizontal rows are **periods** and the vertical columns **groups**. The gro
   <foreignObject x="70" y="339.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{period 3: dashed line}$</div></foreignObject>
 </svg>
 
-The period number tells in how many electron shells an atom has electrons. For example, the elements of period $3$ have electrons in three shells. Elements in the same group have similar properties.
+The period number tells you how many electron shells the atom's electrons occupy. For example, the elements of period $3$ have electrons in three shells. Elements in the same group have similar properties.
 
 ### Groups have their own names
 
@@ -538,7 +538,7 @@ The order is not based on atomic mass. Argon ($Z = 18$, atomic mass $39.95\,\tex
 
 In 1869 Dmitri Mendeleev arranged the elements mainly by atomic mass and left empty places for elements that were not yet known. He predicted their properties from their positions.
 
-Position gives the general lines but does not tell everything. Carbon, for example, occurs as graphite, which conducts electricity, and as diamond, which does not.
+Position shows the general trends, but it does not tell everything. Carbon, for example, occurs as graphite, which conducts electricity, and as diamond, which does not.
 
 ## Worked example
 

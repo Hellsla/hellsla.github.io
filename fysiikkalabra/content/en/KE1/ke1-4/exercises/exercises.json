@@ -17,17 +17,17 @@
       "id": "ke1-4-L1-02",
       "level": 1,
       "text": "Which element has the symbol $\\ce{K}$?",
-      "answer": "kalium",
+      "answer": "potassium",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "kalium",
+          "text": "potassium",
           "feedback": "Correct: potassium is a metal in group $1$, period $4$.",
           "correct": true
         },
         {
-          "text": "kalsium",
+          "text": "calcium",
           "feedback": "The symbol of calcium is $\\ce{Ca}$."
         },
         {
@@ -35,7 +35,7 @@
           "feedback": "The symbol of krypton is $\\ce{Kr}$."
         },
         {
-          "text": "kupari",
+          "text": "copper",
           "feedback": "The symbol of copper is $\\ce{Cu}$."
         }
       ],
@@ -117,25 +117,25 @@
       "id": "ke1-4-L1-06",
       "level": 1,
       "text": "What is the common name of the elements in group $17$?",
-      "answer": "halogeenit",
+      "answer": "halogens",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "halogeenit",
+          "text": "halogens",
           "feedback": "Correct: chlorine and bromine, for example, are halogens.",
           "correct": true
         },
         {
-          "text": "jalokaasut",
+          "text": "noble gases",
           "feedback": "The noble gases are in group $18$."
         },
         {
-          "text": "alkalimetallit",
+          "text": "alkali metals",
           "feedback": "The alkali metals are in group $1$."
         },
         {
-          "text": "maa-alkalimetallit",
+          "text": "alkaline earth metals",
           "feedback": "The alkaline earth metals are in group $2$."
         }
       ],

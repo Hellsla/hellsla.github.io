@@ -129,7 +129,7 @@
       "measure": [
         {
           "key": "jakso",
-          "label": "jakso",
+          "label": "period",
           "decimals": 0
         },
         {
@@ -139,7 +139,7 @@
         },
         {
           "key": "ulko",
-          "label": "ulkoelektroneja",
+          "label": "outer electrons",
           "decimals": 0
         }
       ],
@@ -178,7 +178,7 @@
         },
         {
           "key": "ulko",
-          "label": "ulkoelektroneja",
+          "label": "outer electrons",
           "decimals": 0
         }
       ],
@@ -207,7 +207,7 @@
       "type": "explain",
       "core": true,
       "title": "Experiment 3: does it conduct electricity?",
-      "prompt": "Can you tell a metal and a non-metal apart by their electrical conductivity? Do the experiment in pairs in class. The circuit has a battery, a resistor, an LED and a test point for the sample, and the LED is connected the right way round.\n\n1. Touch the sample with the two leads: aluminium, copper, iron, zinc, sulfur, graphite and silicon.\n2. For each, record the substance, its position in the periodic table, its appearance and whether the LED lights up. You can find the positions of iron, copper and zinc in the periodic table of the MAFY table book.\n3. Decide whether conductivity alone is enough for classification.\n\nIf you do not do the experiment, use the table in the theory section.\n\n*Safety:* Use only a battery (at most $9\\,\\text{V}$), not mains electricity. The samples are not ground into powder, and the pieces of silicon and sulfur are kept whole. Wear safety goggles and wash your hands after the experiment. Return the samples to the teacher. If a sample crumbles, do not touch it, but tell the teacher.",
+      "prompt": "Can you tell a metal and a non-metal apart by their electrical conductivity? Do the experiment in pairs in class. The circuit has a battery, a resistor, an LED and a test point for the sample, and the LED is connected the right way round.\n\n1. Touch the sample with the two leads: aluminium, copper, iron, zinc, sulfur, graphite and silicon.\n2. For each, record the substance, its position in the periodic table, its appearance and whether the LED lights up. You can find the positions of iron, copper and zinc in the periodic table of the MAFY table book.\n3. Decide whether conductivity alone is enough for classification.\n\nIf you do not do the experiment, use the table in the theory section.\n\n*Safety:* Use only a battery (at most $9\\,\\text{V}$), not mains electricity. Do not grind the samples into powder, and keep the pieces of silicon and sulfur whole. Wear safety goggles and wash your hands after the experiment. Return the samples to the teacher. If a sample crumbles, do not touch it, but tell the teacher.",
       "model": "The metals (aluminium, copper, iron and zinc) conduct electricity. Sulfur is a non-metal and does not conduct. Graphite conducts although it is carbon, that is, a non-metal. Silicon is a semimetal and a semiconductor, so the LED may glow only faintly or stay dark. Conductivity alone is not enough for classification, and an oxidised surface or a poor contact can mislead.",
       "criteria": [
         "I recorded the samples and whether the LED lights up.",
@@ -221,7 +221,7 @@
       "type": "explain",
       "core": true,
       "title": "Experiment 4: alkali metals and water",
-      "prompt": "How do lithium, sodium and potassium react with water? You must not try this yourself. The table lists observations of the reactions in cold water. If the teacher shows a video, compare it with the table.\n\n| Metal | What is seen? |\n|---|---|\n| lithium | bubbles steadily |\n| sodium | reacts more violently than lithium, and the hydrogen may catch fire |\n| potassium | reacts violently, and the hydrogen burns with a violet flame |\n\nIn every reaction hydrogen gas is released and a basic solution is formed.\n\nSource: Wikipedia, articles Alkali metal and Potassium (accessed 30 December 2026).\n\n1. Put the metals in order of how violently they react and compare the order with their position in the group.\n2. Write down what is formed in the reaction.\n3. Predict how rubidium would behave, and justify the prediction with its position.",
+      "prompt": "How do lithium, sodium and potassium react with water? You must not try this yourself. The table lists observations of the reactions in cold water. If the teacher shows a video, compare it with the table.\n\n| Metal | What is seen? |\n|---|---|\n| lithium | bubbles steadily |\n| sodium | reacts more violently than lithium, and the hydrogen may catch fire |\n| potassium | reacts violently, and the hydrogen catches fire and the flame is violet |\n\nIn every reaction hydrogen gas is released and a basic solution is formed.\n\nSource: Wikipedia, articles Alkali metal and Potassium (accessed 30 December 2026).\n\n1. Put the metals in order of how violently they react and compare the order with their position in the group.\n2. Write down what is formed in the reaction.\n3. Predict how rubidium would behave, and justify the prediction with its position.",
       "model": "Lithium reacts the most calmly, sodium more violently and potassium the most violently, so the violence of the reaction increases down the group. In every reaction hydrogen gas and a basic solution are formed. Rubidium is below potassium, so it would react even more violently.",
       "criteria": [
         "I compared how violently they react with the positions of the metals in the group.",

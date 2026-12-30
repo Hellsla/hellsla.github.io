@@ -98,7 +98,7 @@
       "type": "sim",
       "text": "Valitse alkuaine. Katso sen paikka järjestelmässä ja sen kuorimalli.",
       "howto": "Valitse alkuaine liukusäätimellä tai napsauta sen ruutua. Valikosta voit korostaa ryhmän tai jakson. Voit myös värittää metallit, epämetallit ja puolimetallit.",
-      "model": "Taulukossa ovat pääryhmien alkuaineet $1$–$20$. Kuorimalli ei ole mittakaavassa eli oikeassa koossa. Kuoret eivät ole elektronien ratoja. Atomimassat ovat keskiarvoja luonnon isotooppiseoksesta. Isotoopit ovat saman alkuaineen atomeja, joilla on eri määrä neutroneja.",
+      "model": "Taulukossa ovat pääryhmien alkuaineet $1$–$20$. Kuorimalli ei ole mittakaavassa: kokojen suhteet eivät ole oikeat. Kuoret eivät ole elektronien ratoja. Atomimassat ovat keskiarvoja luonnon isotooppiseoksesta. Isotoopit ovat saman alkuaineen atomeja, joilla on eri määrä neutroneja.",
       "calc": "Jakso kertoo kuorien määrän. Ulkoelektronit ovat uloimmalla kuorella. Elektronit täyttävät kuoret järjestyksessä K, L, M, N."
     },
     {
@@ -150,7 +150,7 @@
       "stage": "tutki",
       "type": "experiment",
       "core": true,
-      "title": "Koe 2: kulje jakson poikki",
+      "title": "Koe 2: käy läpi yksi jakso",
       "intro": "Miten ulkoelektronien määrä muuttuu jaksossa $3$? Paina ensin *Alkutila*. Silloin valittuna on natrium. Kirjaa lukemat. Valitse sitten järjestysluvut $12$, $13$, $17$ ja $18$. Kirjaa jokaisen lukemat. Mikä yhteys on ryhmän numerolla ja ulkoelektroneilla?",
       "initial": {
         "z": 11,
@@ -207,7 +207,7 @@
       "type": "explain",
       "core": true,
       "title": "Koe 3: johtaako se sähköä?",
-      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Sähkönjohtokyky kertoo, miten hyvin aine johtaa sähköä. Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta. LED on kytketty oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella. Näytteet ovat alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta näytteestä aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED. Raudan, kuparin ja sinkin paikan löydätte MAFY-taulukkokirjan jaksollisesta järjestelmästä.\n3. Päätelkää, riittääkö pelkkä johtavuus luokitteluun.\n\nJos koetta ei tehdä, käyttäkää teorian taulukkoa.\n\n*Turvallisuus:* Käyttäkää vain paristoa (enintään $9\\,\\text{V}$). Älkää käyttäkö verkkovirtaa. Näytteitä ei jauheta. Pii- ja rikkikappaleet pidetään ehjinä. Käyttäkää suojalaseja. Peskää kädet kokeen jälkeen. Palauttakaa näytteet opettajalle. Jos näyte murenee, älkää koskeko siihen. Kertokaa siitä opettajalle.",
+      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Sähkönjohtokyky kertoo, miten hyvin aine johtaa sähköä. Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta. LED on kytketty oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella. Näytteet ovat alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta näytteestä aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED. Raudan, kuparin ja sinkin paikan löydätte MAFY-taulukkokirjan jaksollisesta järjestelmästä.\n3. Päätelkää, riittääkö pelkkä johtavuus luokitteluun.\n\nJos koetta ei tehdä, käyttäkää teorian taulukkoa.\n\n*Turvallisuus:* Käyttäkää vain paristoa (enintään $9\\,\\text{V}$). Älkää käyttäkö verkkovirtaa. Älkää jauhako näytteitä. Pitäkää pii- ja rikkikappaleet ehjinä. Käyttäkää suojalaseja. Peskää kädet kokeen jälkeen. Palauttakaa näytteet opettajalle. Jos näyte murenee, älkää koskeko siihen. Kertokaa siitä opettajalle.",
       "model": "Metallit (alumiini, kupari, rauta ja sinkki) johtavat sähköä. Rikki on epämetalli eikä johda sähköä. Grafiitti johtaa, vaikka se on hiiltä eli epämetalli. Pii on puolimetalli ja puolijohde eli aine, joka johtaa sähköä vain jonkin verran. Siksi LED voi palaa vain heikosti tai jäädä pimeäksi. Pelkkä johtavuus ei riitä luokitteluun. Myös hapettunut pinta tai huono kosketus voi johtaa harhaan.",
       "criteria": [
         "Kirjasin näytteet ja sen, palaako LED.",
@@ -221,7 +221,7 @@
       "type": "explain",
       "core": true,
       "title": "Koe 4: alkalimetallit ja vesi",
-      "prompt": "Miten litium, natrium ja kalium reagoivat veden kanssa? Niitä ei saa kokeilla itse. Taulukossa on havaintoja reaktioista kylmässä vedessä. Jos opettaja näyttää videon, verratkaa sitä taulukkoon.\n\n| Metalli | Mitä nähdään? |\n|---|---|\n| litium | kuplii tasaisesti |\n| natrium | reagoi rajummin kuin litium, ja vety voi syttyä |\n| kalium | reagoi rajusti, ja vety syttyy violetilla liekillä |\n\nJokaisessa reaktiossa vapautuu vetykaasua ja syntyy emäksinen liuos.\n\nLähde: Wikipedia, artikkelit Alkali metal ja Potassium (luettu 30.12.2026).\n\n1. Järjestäkää metallit reaktion rajuuden mukaan. Verratkaa järjestystä metallien paikkaan ryhmässä.\n2. Kirjatkaa, mitä reaktiossa syntyy.\n3. Ennustakaa, miten rubidium käyttäytyisi. Perustelkaa ennuste sen paikalla.",
+      "prompt": "Miten litium, natrium ja kalium reagoivat veden kanssa? Niitä ei saa kokeilla itse. Taulukossa on havaintoja reaktioista kylmässä vedessä. Jos opettaja näyttää videon, verratkaa sitä taulukkoon.\n\n| Metalli | Mitä nähdään? |\n|---|---|\n| litium | kuplii tasaisesti |\n| natrium | reagoi rajummin kuin litium, ja vety voi syttyä |\n| kalium | reagoi rajusti, ja vety syttyy palamaan ja liekki on violetti |\n\nJokaisessa reaktiossa vapautuu vetykaasua ja syntyy emäksinen liuos.\n\nLähde: Wikipedia, artikkelit Alkali metal ja Potassium (luettu 30.12.2026).\n\n1. Järjestäkää metallit reaktion rajuuden mukaan. Verratkaa järjestystä metallien paikkaan ryhmässä.\n2. Kirjatkaa, mitä reaktiossa syntyy.\n3. Ennustakaa, miten rubidium käyttäytyisi. Perustelkaa ennuste sen paikalla.",
       "model": "Litium reagoi rauhallisimmin, natrium rajummin ja kalium rajuimmin. Rajuus kasvaa siis ryhmässä alaspäin. Jokaisessa reaktiossa syntyy vetykaasua ja emäksinen liuos. Rubidium on kaliumin alapuolella, joten se reagoisi vielä rajummin.",
       "criteria": [
         "Vertasin reaktioiden rajuutta ja metallien paikkaa ryhmässä.",
@@ -286,7 +286,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Ioni uudesta alkuaineesta",
-      "prompt": "Barium $\\ce{Ba}$ on ryhmässä $2$. Sen järjestysluku on $56$. Kuinka monta elektronia on bariumin tyypillisessä ionissa? Ioni on atomi, jolla on sähkövaraus.",
+      "prompt": "Barium $\\ce{Ba}$ on ryhmässä $2$. Sen järjestysluku on $56$. Kuinka monta elektronia on bariumin tyypillisessä ionissa? Tässä ioni on atomi, jolla on sähkövaraus.",
       "answer": 54,
       "unit": "",
       "tolerance": 0.002,
