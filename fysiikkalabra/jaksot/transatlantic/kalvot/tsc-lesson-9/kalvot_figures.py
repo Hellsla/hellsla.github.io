@@ -99,12 +99,12 @@ def title_fig():
 
 
 def cooling():
-    data = (60.0, 56.0, 53.0, 50.0, 47.0, 44.5)
-    X, Y = (lambda m: 130 + m * 100), (lambda v: 420 - (v - 40) * 14)
+    data = (50.0, 46.0, 43.0, 40.0, 37.0, 34.5)
+    X, Y = (lambda m: 130 + m * 100), (lambda v: 420 - (v - 30) * 14)
     out = [line(130, 420, 1180, 420, INK, 6), line(130, 420, 130, 50, INK, 6)]
     for m in (0, 2, 4, 6, 8, 10):
         out += [line(X(m), 420, X(m), 434, INK, 5), t(X(m), 465, str(m), 34, 90)]
-    for v in (40, 45, 50, 55, 60, 65):
+    for v in (30, 35, 40, 45, 50, 55):
         out += [line(116, Y(v), 130, Y(v), INK, 5), t(70, Y(v), str(v), 34, 90)]
     pts = [(X(2 * i), Y(v)) for i, v in enumerate(data)]
     d = f"M{pts[0][0]},{pts[0][1]}"
@@ -114,7 +114,7 @@ def cooling():
     out.append(path(d, stroke=BLUE, width=6))
     out += [circle(X(2 * i), Y(v), 14, PINK, NAVY, 4) for i, v in enumerate(data)]
     out += [t(650, 515, "time (min)", 36, 300, True), t(200, 25, "temperature (°C)", 36, 340, True)]
-    return svg(1220, 545, "Temperature of a cooling cup from 60.0 degrees Celsius at 0 minutes to 44.5 degrees at 10 minutes, six readings.", *out)
+    return svg(1220, 545, "Temperature of a cooling cup from 50.0 degrees Celsius at 0 minutes to 34.5 degrees at 10 minutes, six readings.", *out)
 
 
 def table():
