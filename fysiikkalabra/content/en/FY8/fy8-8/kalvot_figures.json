@@ -1,6 +1,6 @@
 {
- "Savuilmaisin halkileikattuna: kahden metallilevyn välisessä kammiossa pieni americiumnäyte lähettää alfahiukkasia ilmaan.": "A smoke detector cut open: in a chamber between two metal plates a small americium sample emits alpha particles into the air.",
- "americium-241": "americium-241",
+ "Savuilmaisin halkileikattuna: kahden metallilevyn välisessä kammiossa pieni amerikiumnäyte lähettää alfahiukkasia ilmaan.": "A smoke detector cut open: in a chamber between two metal plates a small americium sample emits alpha particles into the air.",
+ "amerikium-241": "americium-241",
  "Savuilmaisimen kammio kahdessa tilanteessa. Puhtaassa ilmassa alfahiukkaset ionisoivat ilmaa levyjen välissä ja virta kulkee. Kun kammiossa on savua, virta pienenee ja hälytin soi.": "The chamber of a smoke detector in two situations. In clean air alpha particles ionise the air between the plates and a current flows. When there is smoke in the chamber, the current drops and the alarm sounds.",
  "puhdas ilma: ilma johtaa hieman sähköä": "clean air: the air conducts slightly",
  "savua: virta pienenee, hälytin soi": "smoke: current drops, alarm sounds",
@@ -18,7 +18,7 @@
  "Cesium-137:n beeta miinus -hajoaminen: elektroni ja antineutriino lähtevät, ja viritystilaan jäänyt tytärydin lähettää gammafotonin.": "Beta minus decay of caesium-137: an electron and an antineutrino leave, and the daughter nucleus left in an excited state emits a gamma photon.",
  "Cs": "Cs",
  "kaavakuva": "schematic",
- "Ennen hajoamista americium-241-ydin, josta lähtee alfahiukkanen. Vastauksen mukana näkyy tytärydin, ja sen jälkeen viritystilaan jäänyt tytärydin lähettää gammafotonin.": "Before the decay, an americium-241 nucleus from which an alpha particle leaves. With the answer the daughter nucleus is shown, and after that the daughter nucleus left in an excited state emits a gamma photon.",
+ "Ennen hajoamista amerikium-241-ydin, josta lähtee alfahiukkanen. Vastauksen mukana näkyy tytärydin, ja sen jälkeen viritystilaan jäänyt tytärydin lähettää gammafotonin.": "Before the decay, an americium-241 nucleus from which an alpha particle leaves. With the answer the daughter nucleus is shown, and after that the daughter nucleus left in an excited state emits a gamma photon.",
  "Am": "Am",
  "neutroneja: ": "neutrons: ",
  "liian vähän": "too few",

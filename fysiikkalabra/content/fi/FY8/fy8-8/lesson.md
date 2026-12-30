@@ -2,7 +2,7 @@
 
 > **Miksi** savuilmaisimen pienestä amerikiumnäytteestä lähtee jatkuvasti hiukkasia, ja mitä amerikiumytimelle tapahtuu, kun hiukkanen lähtee?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: olohuoneen katossa on valkoinen pyöreä savuilmaisin, josta osa on piirretty auki. Sisällä kahden metallilevyn välisessä kammiossa on pieni americiumnäyte, josta lähtee lyhyitä violetteja hiukkasratoja ilmaan. Huoneessa on ikkuna ja kattovalaisin." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: olohuoneen katossa on valkoinen pyöreä savuilmaisin, josta osa on piirretty auki. Sisällä kahden metallilevyn välisessä kammiossa on pieni amerikiumnäyte, josta lähtee lyhyitä violetteja hiukkasratoja ilmaan. Huoneessa on ikkuna ja kattovalaisin." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-8-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
