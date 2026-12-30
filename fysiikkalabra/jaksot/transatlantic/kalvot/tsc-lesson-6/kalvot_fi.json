@@ -1,0 +1,352 @@
+{
+ "title": "Tehtävän suunnittelu",
+ "page": "../transatlantic-lesson-6.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 6",
+   "fig": "kalvo/title",
+   "keys": [
+    "Valitse **tehtäväprojekti**",
+    "Rajaa se yhteen **kysymykseen**",
+    "Kirjoita **suunnitelma**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten todellisesta ongelmasta tehdään tutkimusprojekti?",
+   "left": [
+    {
+     "fig": "kalvo/flow",
+     "f": false
+    },
+    {
+     "p": "Aloita ihmisestä, jolla on ongelma, älä laitteesta.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "problem",
+   "title": "Ongelmasta kysymykseen",
+   "left": [
+    {
+     "fig": "kalvo/user",
+     "f": false
+    },
+    {
+     "p": "**Käyttäjällä** on ongelma; **tarve** on se, mikä auttaisi. Esimerkiksi Kuu-asuinmoduulin miehistö tarvitsee lämpimät huoneet vähällä energialla.",
+     "f": false
+    },
+    {
+     "p": "Se on vielä liian laaja testattavaksi. **Tutkimuskysymys** rajaa sen pieneksi.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "abc",
+   "title": "Mihin mittaus voi vastata?",
+   "left": [
+    {
+     "fig": "kalvo/letters",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Miten teemme hyvän asuinmoduulin?"
+      },
+      {
+       "text": "Miten seinämateriaali vaikuttaa siihen, kuinka nopeasti lämmin vesi jäähtyy kupissa $10\\,\\text{min}$:ssa?",
+       "right": true
+      },
+      {
+       "text": "Parantaako tekoäly lennonjohtoa?"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Yhtä asiaa muutetaan, yhtä mitataan. A: ei mittausta eikä käyttäjää. C: ”paremmalla” ei ole lukuarvoa.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "variables",
+   "title": "Muuttujat ja vertailukelpoinen koe",
+   "left": [
+    {
+     "fig": "kalvo/vars",
+     "f": false
+    },
+    {
+     "p": "Muuta yhtä asiaa (**muutettava muuttuja**), mittaa yhtä (**mitattava muuttuja**) ja pidä muut samoina (**vakioitavat muuttujat**).",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hypothesis",
+   "title": "Hypoteesilla on perustelu",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "”If I [change], then [measurement] will [rise, fall or stay the same], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "$$P=\\frac{kA\\,\\Delta T}{d}$$",
+     "f": "g1"
+    },
+    {
+     "p": "Pienempi $k$ tai suurempi $d$ antaa pienemmän lämpötehon $P$. Väärästäkin hypoteesista oppii jotain.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "scope",
+   "title": "Onko se riittävän pieni?",
+   "left": [
+    {
+     "p": "Ajot = asetukset × toistot",
+     "f": false
+    },
+    {
+     "p": "Kierrokset = ajot ÷ yhtäaikaiset ajot",
+     "f": false
+    },
+    {
+     "p": "Aika = kierrokset × yhden kierroksen minuutit",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/clock",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "count",
+   "title": "Laske ennen kuin aloitat",
+   "left": [
+    {
+     "fig": "kalvo/grid",
+     "f": false
+    },
+    {
+     "p": "Kuusi materiaalia, neljä paksuutta, viisi toistoa. Kolme kuppia yhtä aikaa, $13\\,\\text{min}$ kierrosta kohti. Kauanko kestää?",
+     "f": false
+    },
+    {
+     "p": "$120$ ajoa, $40$ kierrosta, $520\\,\\text{min}$: ei mahdu. Kolme materiaalia ja kolme toistoa: $9$ ajoa, $39\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "big",
+   "title": "Liian laaja suunnitelma",
+   "left": [
+    {
+     "fig": "kalvo/base",
+     "f": false
+    },
+    {
+     "p": "”Mars-tukikohdan malli, jossa on lämmitys, sähkö, ilmankierto ja kasvit.” Mikä siinä on vikana?",
+     "f": false
+    },
+    {
+     "p": "Siinä ei ole mitattavaa kysymystä, ja neljä järjestelmää muuttuu yhtä aikaa. **Pienempi:** yksi tarve, lämmön säilyttäminen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "shrink",
+   "title": "Näin rajaat projektin",
+   "left": [
+    {
+     "fig": "kalvo/funnel",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Pidä yksi käyttäjä ja yksi tarve.",
+      "Muuta yhtä asiaa ja mittaa yhtä.",
+      "Käytä mallia tai simulaatiota, jos oikeita olosuhteita ei voi järjestää.",
+      "Laske ajot ja minuutit ja karsi, kunnes ne mahtuvat noin $40\\,\\text{min}$:iin."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "choose",
+   "title": "Valitse tehtäväprojekti",
+   "left": [
+    {
+     "fig": "kalvo/projects",
+     "f": false
+    },
+    {
+     "p": "Mikä projekti herättää eniten uteliaisuutta? Aloita sen pienimmästä ensimmäisestä versiosta.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Suunnittele turvallisesti",
+   "left": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Vesi on lämmintä, ei koskaan yli $50\\,{}^\\circ\\text{C}$ eikä kiehuvaa. Pöydälle ei tuoda vedenkeitintä.",
+      "Sähköosat toimivat paristoilla tai USB:llä, enintään $5\\,\\text{V}$. Ei verkkovirtaa eikä juottamista.",
+      "Kokeet tehdään pöydällä tai lattialla. Mitään ei heitetä eikä pudoteta korkealta.",
+      "Epävarma? Muuta suunnitelmaa tai kysy opettajalta."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "proposal",
+   "title": "Tehtäväsuunnitelma: kahdeksan osaa",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Yksi sivu. Oppitunnilla 7 rakennetaan luonnoksen ja luettelon mukaan, oppitunnilla 8 tehdään testaussuunnitelman koe.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "review",
+   "title": "Arvioi toisen ryhmän suunnitelma",
+   "left": [
+    {
+     "fig": "kalvo/review",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Nimeääkö kysymys yhden muutettavan ja yhden mitattavan asian yksikköineen?",
+      "Mahtuvatko ajot ja minuutit noin $40\\,\\text{min}$:iin?",
+      "Onko jokaisella tehtävä oppitunneilla 7 ja 8?"
+     ],
+     "f": false
+    },
+    {
+     "p": "”I like [part]. I do not understand [part]. Could you [change]?”",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "fig": "kalvo/pendulum",
+     "f": false
+    },
+    {
+     "list": [
+      "Miten heilurin pituus vaikuttaa jaksonaikaan? Nimeä muutettava, mitattava ja yksi vakioitava muuttuja.",
+      "$2$ asetusta, $3$ toistoa, $5\\,\\text{min}$ ajoa kohti, yksi kerrallaan: kauanko?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Pituus; jaksonaika; punnuksen massa tai lähtökulma. $6\\cdot 5\\,\\text{min}=30\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Minkä projektin valitsit, ja miksi?",
+      "Tutkimuskysymyksesi ja mitä karsit sen rajaamiseksi.",
+      "Saamasi palaute ja mitä muutit. Käytä sanaa ”because”.",
+      "Mitä sinun pitää tuoda oppitunnille 7?"
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

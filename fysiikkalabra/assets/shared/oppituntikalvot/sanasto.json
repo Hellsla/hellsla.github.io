@@ -1026,5 +1026,12 @@
  "fault": {"en": "fault", "fi": "vika"},
  "threshold": {"en": "threshold", "fi": "kynnysarvo"},
  "test-log": {"en": "test log", "fi": "testiloki"},
- "supply-source": {"en": "supply", "fi": "syöttö", "match": "supply"}
+ "supply-source": {"en": "supply", "fi": "syöttö", "match": "supply"},
+ "mission-project": {"en": "Mission Project", "fi": "tehtäväprojekti"},
+ "user-need": {"en": "need", "fi": "tarve", "match": "needs?"},
+ "user-person": {"en": "user", "fi": "käyttäjä"},
+ "proposal": {"en": "proposal", "fi": "suunnitelma"},
+ "run-test": {"en": "run", "fi": "ajo", "match": "runs"},
+ "repeat-run": {"en": "repeat", "fi": "toisto", "match": "repeats"},
+ "setting": {"en": "setting", "fi": "asetus", "match": "settings"}
 }
