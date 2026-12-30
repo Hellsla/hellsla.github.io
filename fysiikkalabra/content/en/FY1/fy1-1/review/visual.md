@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9921ce3544babd63
+CONTENT-HASH: d78b6cbe1b7dfc96
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json, correct-choice feedback of Predictions 1 and 2: "This is exactly what happens in the model" introduces fixed sizes, where nothing happens. Use "These are the values in the model:".
+- none
 
 ## Checked
-- batch delta review: sim-390, sim-1280, t25/t50/t100, open-ennusta-1280-1, fig-1..10-390, fig-row-1280.
+- en packet header; en sim-390, sim-t25/t50/t100-390, sim-1280, sim-t25/t50/t100-1280: no clipping or overflow.
+- The changed pictures are language-neutral; their close-up renders were checked on the fi page.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
