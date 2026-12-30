@@ -168,7 +168,7 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
   - `scripts/check_layout.py`: pohdintatehtävän avatun vastauksen leikkautunut laskurivi jäi huomaamatta puhelimella (fy7-7 `exit-ticket.json`, elementti `#exit details.answer .eq-row`; korjattu sisällössä #2223).
   - `scripts/mathlayout.py` `display_chains`: sana ”ja” katoaa, kun sitä edeltävä laskurivi jaetaan riveille mutta seuraava kaava jää tekstiin (sama kohta, `.answer-body`).
-- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n, FY7:n ja FY14:n iso alaindeksi F_B.
+- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n ja FY7:n iso alaindeksi F_B (FY14 korjattu #2233:ssa).
 - 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; opettaja hyväksyi ehdotukset 1–13 ja 15 (B 1169, `docs/audits/2026-12-30-117-4-ehdotukset/README.md`). Tehty: FY1 (#2226), FY4 ja FY5 (#2224), FY6 ja FY7 (#2223). Kesken: FY3 (#1761) ja FY8 (#2222).
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.

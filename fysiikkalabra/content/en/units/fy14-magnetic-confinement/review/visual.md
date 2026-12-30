@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5b39c9be51b00485
+CONTENT-HASH: e8fb7d13dd5a5906
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] example 2, Reasonableness (not part of this change) — the value in "(mv²/2 = 1.67·10⁻¹⁵ J ≈ 10 keV)" renders as a separate block, leaving "(" and ")" on different lines at both widths — reword without parentheses, e.g. "the deuteron in the worked example, about 10 keV".
+- [Minor] outside the delta, simulation with the electric field on (before and after alike) — the F_E arrow is so short that it is hidden by the particle and only its label shows, over the trail — give the arrow a visible minimum length or note that it is small.
 
 ## Checked
-- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("cm"). Not a full review.
-- Built page preview/en/fy14-magnetic-confinement.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
-- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
+- Delta review of one change in assets/sims/fy14/magnetic/sim.js (force label F_B to F_m with the electric field on), not a full review.
+- Opened in docs/audits/2026-12-30-fy14-pienet-2/: sim-sahkokentta-jalkeen-390.png, sim-sahkokentta-jalkeen-1280.png (the two after-images), sim-sahkokentta-ennen-390.png; also contact-1 and sim-390-1 (field off, label F unchanged).
+- F_m: overline, upright subscript, red, legible, clear of the other labels at both widths; no page text or figure on this unit refers to F_B.
 
 ## Scores (delta; unchanged content not re-judged)
-illustrations 4 · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English wording) 4 · accessibility 4
