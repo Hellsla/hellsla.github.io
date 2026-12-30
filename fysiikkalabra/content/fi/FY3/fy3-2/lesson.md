@@ -45,7 +45,7 @@ Putoavan punnuksen painon tekemä työ pyöritti siipipyörää ja kasvatti vede
   <foreignObject x="81" y="289.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi lämpenee}$</div></foreignObject>
 </svg>
 
-Kun teet kappaleeseen työtä, energiaa siirtyy: nostetun kappaleen energia kasvaa, jousi venyy ja tallentaa energiaa, ja kitkaa vastaan tehty työ lämmittää pintoja. Energia ei katoa, vaan vaihtaa muotoa. Teho kertoo, kuinka nopeasti työ tehdään. Portaat ylös kävellen ja juosten teet saman työn, mutta juosten teho on suurempi. Kiukaan $6\,\text{kW}$:n teho tarkoittaa, että se muuttaa joka sekunti 6000 joulea sähköenergiaa sisäenergiaksi, joka siirtyy lämpönä kiviin ja ilmaan.
+Kun teet kappaleeseen työtä, energiaa siirtyy: nostetun kappaleen energia kasvaa, jousi venyy ja tallentaa energiaa, ja kitkaa vastaan tehty työ lämmittää pintoja. Energia ei katoa, vaan vaihtaa muotoa. Teho kertoo, kuinka nopeasti työ tehdään. Teet saman työn, kun nouset portaat kävellen tai juosten, mutta juostessa teho on suurempi. Kiukaan $6\,\text{kW}$:n teho tarkoittaa, että se muuttaa joka sekunti 6000 joulea sähköenergiaa sisäenergiaksi, joka siirtyy lämpönä kiviin ja ilmaan.
 
 <figure class="unit-photo"><img src="pics/fy3/crane-lifting-load.webp" alt="Nosturin koukussa roikkuu harmaa betoniastia rakenteilla olevan rakennuksen katon alla, ja kaksi työntekijää ohjaa sitä."><figcaption>Nosturi nostaa betoniastiaa rakennustyömaalla. Kun kuorma nousee, nostovoima tekee työtä ja kuorman potentiaalienergia kasvaa.</figcaption></figure>
 

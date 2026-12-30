@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: dc1937e8a8ec35db
+CONTENT-HASH: be1634a8475d4660
 
-Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), fi-easy fy9-kaasut: answer tolerance of Sovella s11 b (0.03 to 0.02); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- s11 b: question, hints, rubric and answer field still fit; 43,8 t and the two-figure 43 t and 44 t are accepted. Diff and task read; no captures needed (no text changed).
+- 13 changed fi-easy rows in the list read.
+- Criteria, barge definitions, s6 c and s10 rows read; sentences short.

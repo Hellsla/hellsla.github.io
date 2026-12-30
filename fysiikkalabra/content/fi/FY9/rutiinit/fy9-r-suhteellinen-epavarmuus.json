@@ -57,7 +57,7 @@
  "virheet": {
   "se-pros-ei-muunnosta": "Yksiköt ovat eri: $\\Delta x$ on millimetreinä ja $x$ senttimetreinä. Muunna samaan yksikköön ennen jakoa.",
   "se-pros-kaanteinen": "Jako on väärin päin. Epävarmuus $\\Delta x$ jaetaan mitatulla arvolla $x$.",
-  "se-abs-ei-prosentteja": "Prosentti puuttuu: ${{eps}}\\,\\%$ on sadasosia, joten se jaetaan luvulla $100$.",
+  "se-abs-ei-prosentteja": "Prosenttimuunnos puuttuu: ${{eps}}\\,\\%$ on sadasosia, joten lukuarvo jaetaan luvulla $100$.",
   "se-abs-ei-muunnosta": "Tulos on senttimetreinä. Muunna se millimetreiksi.",
   "se-x-ei-muunnosta": "Yksiköt ja prosentti jäivät muuntamatta. Muuta prosentti sadasosiksi ja millimetrit senttimetreiksi.",
   "se-x-kertolasku": "Kerroit epävarmuudet keskenään. Pituus on $x=\\Delta x/\\varepsilon$."

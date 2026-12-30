@@ -83,7 +83,7 @@
     {
       "id": "fy3-4-L1-08",
       "level": 1,
-      "text": "Oppilas väittää: ”Järvessä $10\\,\\text{m}$:n syvyydessä kokonaispaine on kaksi kertaa niin suuri kuin $5\\,\\text{m}$:n syvyydessä, koska syvyys on kaksinkertainen.” Mikä virhe päättelyssä on?",
+      "text": "Opiskelija väittää: ”Järvessä $10\\,\\text{m}$:n syvyydessä kokonaispaine on kaksi kertaa niin suuri kuin $5\\,\\text{m}$:n syvyydessä, koska syvyys on kaksinkertainen.” Mikä virhe päättelyssä on?",
       "kind": [
         "error",
         "concept"
@@ -99,7 +99,7 @@
         },
         {
           "text": "Paine ei riipu syvyydestä, koska nesteen paine määräytyy vain tiheydestä ja ilmanpaineesta.",
-          "feedback": "Väärin: paine kasvaa syvyyden mukana, koska syvemmällä päällä on enemmän vettä. Hydrostaattinen paine on $\\rho g h$."
+          "feedback": "Väärin: paine kasvaa syvyyden mukana, koska syvemmällä yläpuolella on enemmän vettä. Hydrostaattinen paine on $\\rho g h$."
         },
         {
           "text": "Syvemmällä vesi on kevyempää, joten paine kasvaa hitaammin kuin syvyys kasvaa.",
@@ -125,11 +125,11 @@
       "choices": [
         {
           "text": "$10^{5}\\,\\text{Pa}$",
-          "feedback": "Tämä on ilmanpaineen suuruusluokka, ja se vastaa vain noin $10\\,\\text{m}$:n vesipatsasta. Paine kasvaa syvyyden mukana, ja $1{,}0\\,\\text{km}$ on sata kertaa syvempi kuin $10\\,\\text{m}$."
+          "feedback": "Tämä on ilmanpaineen suuruusluokka, ja se vastaa vain noin $10\\,\\text{m}$:n vesipatsasta. Paine kasvaa syvyyden mukana, ja $1{,}0\\,\\text{km}$ on satakertainen syvyys $10\\,\\text{m}$:iin verrattuna."
         },
         {
           "text": "$10^{6}\\,\\text{Pa}$",
-          "feedback": "Tämä vastaa noin $100\\,\\text{m}$:n syvyyttä, eli kilometri on muunnettu metreiksi kymmenen kertaa liian pieneksi. Syvyys $1{,}0\\,\\text{km}$ on $1000\\,\\text{m}$, joten paine on kymmenen kertaa suurempi."
+          "feedback": "Tämä vastaa noin $100\\,\\text{m}$:n syvyyttä, eli kilometri on muunnettu metreiksi kymmenen kertaa liian pieneksi. Syvyys $1{,}0\\,\\text{km}$ on $1000\\,\\text{m}$, joten paine on kymmenkertainen."
         },
         {
           "text": "$10^{7}\\,\\text{Pa}$",
@@ -151,7 +151,7 @@
       "unit": "kPa",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Tiheyksiä: Nesteiden tiheyksiä*."
+        "Arvo löytyy MAFY-taulukosta *Tiheyksiä: Nesteiden tiheyksiä*."
       ]
     }
   ],
@@ -323,7 +323,7 @@
     {
       "id": "fy3-4-L2-09",
       "level": 2,
-      "text": "Ilmakehä painaa jokaista pintaa ilmanpaineella. Kämmen on vaakasuorassa, ja sen pinta-ala on noin $100\\,\\text{cm}^2$. Paine on voima jaettuna pinta-alalla, $p = F/A$. Arvioi ensin päässä, minkä suuruusluokan voimalla ilmakehä painaa kämmenen päältä. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Ilmakehä painaa jokaista pintaa ilmanpaineella. Kämmen on vaakasuorassa, ja sen pinta-ala on noin $100\\,\\text{cm}^2$. Paine on voima jaettuna pinta-alalla, $p = F/A$. Arvioi päässälaskuna, minkä suuruusluokan voimalla ilmakehä painaa kämmentä ylhäältä päin. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -376,7 +376,7 @@
     {
       "id": "fy3-4-L3-01",
       "level": 3,
-      "text": "Retkeilijän massa on rinkan kanssa $85\\,\\text{kg}$. Upottava hanki kantaa, jos paine siihen on enintään $6{,}0\\,\\text{kPa}$. Kävellessä retkeilijä on hetkittäin vain yhden jalan varassa. Kuinka suuri yhden lumikengän pinta-alan on vähintään oltava, jotta hän ei uppoa?",
+      "text": "Retkeilijän massa on rinkan kanssa $85\\,\\text{kg}$. Pehmeä hanki kantaa, jos siihen kohdistuva paine on enintään $6{,}0\\,\\text{kPa}$. Kävellessä retkeilijä on hetkittäin vain yhden jalan varassa. Kuinka suuri yhden lumikengän pinta-alan on vähintään oltava, jotta hän ei uppoa?",
       "answer": 0.14,
       "unit": "m²",
       "tolerance": 0.02
@@ -447,7 +447,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Padon pystysuora betonimuuri pidättää $20{,}0\\,\\text{m}$:n syvyistä vettä. Tarkastellaan muurin yhden metrin levyistä kaistaa, joka jaetaan neljään yhtä korkeaan osaan; osan ala on sen korkeus kertaa leveys. Ilmanpaine vaikuttaa muuriin molemmin puolin, joten se jätetään huomiotta. Paine kasvaa syvyyden mukana lineaarisesti, joten osaan kohdistuva voima lasketaan osan ylä- ja alareunan paineiden keskiarvolla kerrottuna osan alalla. Veden tiheys on $1000\\,\\text{kg/m}^3$ ja $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske veden paine jokaisen osan ylä- ja alareunassa.\n\nb) Laske veden voima ylimpään ja alimpaan osaan.\n\nc) Laske kaikkien osien voimien summa ja tarkista se laskemalla koko kaistan voima koko muurin ylä- ja alareunan paineiden keskiarvolla.\n\nd) Perustele voimien suhteella, miksi padon muuri tehdään alaosastaan paksummaksi kuin yläosastaan.\n\nVastauskenttään tulee kohdan b) alimpaan osaan kohdistuva voima kilonewtoneina.",
+      "text": "Padon pystysuoran betonimuurin takana on vettä, jonka syvyys on $20{,}0\\,\\text{m}$. Tarkastellaan muurin yhden metrin levyistä kaistaa, joka jaetaan neljään yhtä korkeaan osaan; osan ala on sen korkeus kertaa leveys. Ilmanpaine vaikuttaa muuriin molemmin puolin, joten se jätetään huomiotta. Paine kasvaa syvyyden mukana lineaarisesti. Siksi osaan kohdistuva voima saadaan, kun osan ylä- ja alareunan paineiden keskiarvo kerrotaan osan alalla. Veden tiheys on $1000\\,\\text{kg/m}^3$ ja $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske veden paine jokaisen osan ylä- ja alareunassa.\n\nb) Laske veden voima ylimpään ja alimpaan osaan.\n\nc) Laske kaikkien osien voimien summa ja tarkista se laskemalla koko kaistan voima koko muurin ylä- ja alareunan paineiden keskiarvolla.\n\nd) Perustele voimien suhteella, miksi padon muuri tehdään alaosastaan paksummaksi kuin yläosastaan.\n\nVastauskenttään tulee kohdan b) alimpaan osaan kohdistuva voima kilonewtoneina.",
       "answer": 858,
       "unit": "kN",
       "tolerance": 0.02,

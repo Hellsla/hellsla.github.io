@@ -64,7 +64,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka pitkä kielen värähtelevän osan on oltava, jotta kieli soi H-säveltä $123{,}5\\,\\text{Hz}$? Kuinka kaukana satulasta nauha on?",
+     "text": "Kuinka pitkä kielen värähtelevän osan on oltava, jotta kielestä kuuluu H-sävel, jonka taajuus on $123{,}5\\,\\text{Hz}$? Kuinka kaukana satulasta nauha on?",
      "hints": [
        "Mikä kielessä pysyy samana, kun kieltä painetaan nauhaa vasten, ja mikä muuttuu? Mikä siitä seuraa aallon nopeudelle?",
        "Kieli ja sen kireys eivät muutu, joten aallon nopeus $v$ on sama kuin a-kohdassa. Lyhentyneen osan perustaajuus on $f' = \\dfrac{v}{2L'}$.",
@@ -272,7 +272,7 @@
      },
      "criteria": [
       {
-       "text": "Perustelee kaksi vaihetta: paikallaan oleva seinä vastaanottaa liikkuvan lähteen äänen ja heijastaa sen paikallaan olevana lähteenä, jonka ääntä lepakko kuulee lähestyvänä kuulijana.",
+       "text": "Perustelee kaksi vaihetta: paikallaan oleva seinä vastaanottaa liikkuvan lähteen äänen ja heijastaa sen paikallaan olevana lähteenä, jonka äänen lepakko kuulee lähestyvänä kuulijana.",
        "tag": "concept",
        "points": 2
       },
@@ -299,7 +299,7 @@
      "points": 3,
      "text": "Selitä, miksi lepakko ei voisi havaita hyttystä, jos se käyttäisi kuuloalueen ääntä, jonka taajuus on $3\\,\\text{kHz}$.",
      "hints": [
-       "Mitä aallonpituudelle tapahtuu, kun taajuus on kymmenesosa? Miten aallonpituus suhtautuu hyttysen kokoon kummassakin tapauksessa?",
+       "Mitä aallonpituudelle tapahtuu, kun taajuus pienenee kymmenesosaan? Miten aallonpituus suhtautuu hyttysen kokoon kummassakin tapauksessa?",
        "Aallonpituus on $\\lambda = \\dfrac{v}{f}$. Aalto taipuu esteen ohi eli diffraktoituu sitä enemmän, mitä suurempi aallonpituus on esteeseen verrattuna.",
        "Laske aallonpituus taajuuksilla $3\\,\\text{kHz}$ ja $30{,}0\\,\\text{kHz}$ ja vertaa niitä hyttysen pituuteen $5\\,\\text{mm}$. Mieti, kummalle aallolle hyttynen on tuntuva este."
      ],
@@ -347,7 +347,7 @@
      "points": 4,
      "text": "Esitä heilurin jaksonaika langan pituuden funktiona kuvaajana. Onko jaksonaika suoraan verrannollinen pituuteen? Perustele kuvaajan avulla.",
      "hints": [
-       "Mikä mittaustuloksista on jaksonaika, ja miten saat sen taulukon aikojen avulla? Mitä pisteiden pitäisi tehdä kuvaajassa, jos kaksi suuretta olisi suoraan verrannollisia?",
+       "Mikä mittaustuloksista on jaksonaika, ja miten saat sen taulukon aikojen avulla? Miten pisteiden pitäisi sijoittua kuvaajaan, jos kaksi suuretta olisi suoraan verrannollisia?",
        "Jaksonaika on yhden heilahduksen aika, $T = \\dfrac{t_{10}}{10}$. Piirrä pituus $l$ vaaka-akselille ja jaksonaika $T$ pystyakselille. Akselit alkavat nollasta.",
        "Laske $T$ jokaiselle pituudelle ja piirrä pisteet. Jos $T$ olisi suoraan verrannollinen pituuteen, mitä pisteille tapahtuisi pituuden kaksinkertaistuessa tai nelinkertaistuessa? Tarkista kuvaajasta."
      ],
@@ -403,7 +403,7 @@
      "points": 6,
      "text": "Määritä kuvaajasta putoamiskiihtyvyys. Vertaa tulosta arvoon $9{,}81\\,\\text{m/s}^2$.",
      "hints": [
-       "Mitä suoran kulmakerroin kertoo? Mitä suuretta sitä vastaava kerroin sisältää teorian yhtälössä?",
+       "Mitä suoran kulmakerroin kertoo? Mikä suure sisältyy sitä vastaavaan kertoimeen teorian yhtälössä?",
        "Vertaa suoran yhtälöä $T^2 = kl$ teorian yhtälöön $T^2 = \\dfrac{4\\pi^2}{g}\\,l$.",
        "Lue suoralta (ei mittauspisteistä) kaksi kaukana toisistaan olevaa pistettä ja laske kulmakerroin $k = \\dfrac{\\Delta (T^2)}{\\Delta l}$. Ratkaise $g$ symbolein ja sijoita sitten. Vertaa tulosta arvoon $9{,}81\\,\\text{m/s}^2$ prosentteina."
      ],
@@ -568,7 +568,7 @@
      "id": "c",
      "kind": "word",
      "points": 5,
-     "text": "Arvioi väite 3. Kuinka pitkä altistus on sallittu melun nyrkkisäännön mukaan, ja mitä muuttaisivat kuulonsuojaimet, joiden vaimennus on $20\\,\\text{dB}$?",
+     "text": "Arvioi väite 3. Kuinka pitkä altistus on sallittu melun nyrkkisäännön mukaan, ja miten sallittu aika muuttuisi, jos käytössä olisivat kuulonsuojaimet, joiden vaimennus on $20\\,\\text{dB}$?",
      "hints": [
        "Mikä taso on nyrkkisäännön vertailuraja, ja kuinka paljon sen yläpuolella oleva taso lyhentää sallittua altistusaikaa?",
        "Nyrkkisäännön mukaan sallittu aika on\n$$\nt_\\text{sall} = \\dfrac{t_0}{2^{\\,n}}, \\quad n = \\dfrac{L - 85\\,\\text{dB}}{3\\,\\text{dB}}\n$$\nja $t_0 = 8\\,\\text{h}$.",
@@ -586,7 +586,7 @@
        "detail": "$n = 5$, joten $$\n\\begin{aligned}\nt_\\text{sall} &= 8\\,\\text{h} : 32 \\\\\n&= 0{,}25\\,\\text{h} \\\\\n&= 15\\,\\text{min}\n\\end{aligned}\n$$"
       },
       {
-       "text": "Selittää, että $15\\,\\text{dB}$ tarkoittaa intensiteettiä $10^{1{,}5} \\approx 32$-kertaisena, joten sama kuulolle haitallinen annos kertyy noin $\\tfrac{1}{32}$-osassa ajasta.",
+       "text": "Selittää, että $15\\,\\text{dB}$ tarkoittaa intensiteetin kasvua $10^{1{,}5} \\approx 32$-kertaiseksi, joten sama kuulolle haitallinen annos kertyy noin $\\tfrac{1}{32}$-osassa ajasta.",
        "tag": "concept",
        "points": 1
       },
@@ -629,7 +629,7 @@
      "points": 4,
      "text": "Laske äänen nopeus mittausten keskiarvosta ja arvioi tuloksen epävarmuus.",
      "hints": [
-       "Minkä matkan ääni kulkee, ennen kuin ryhmä kuulee kaiun? Millä ajalla se kuljetaan, kun käytät kaikkia viittä mittausta?",
+       "Minkä matkan ääni kulkee, ennen kuin ryhmä kuulee kaiun? Kuinka pitkä aika matkaan kuluu, kun käytät kaikkia viittä mittausta?",
        "Ääni kulkee seinälle ja takaisin, joten $v = \\dfrac{2d}{\\bar{t}}$. Ajan epävarmuuden arvio on $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$.",
        "Laske ensin viiden ajan keskiarvo $\\bar{t}$ ja ajan epävarmuus $\\Delta t$. Laske suhteellinen epävarmuus $\\dfrac{\\Delta t}{\\bar{t}}$ ja käytä sitä nopeuden epävarmuuden arvioon."
      ],
@@ -1029,7 +1029,7 @@
      "points": 4,
      "text": "Generaattorin taajuutta nostetaan arvosta $343\\,\\text{Hz}$. Millä pienimmällä taajuudella pisteessä $\\text{P}$ kuuluu taas voimakas ääni?",
      "hints": [
-       "Mikä ehto matkaerolle pitää täyttyä voimakkaalle äänelle? Mikä pysyy samana, kun taajuutta nostetaan, matkaero vai aallonpituus?",
+       "Minkä ehdon matkaeron pitää täyttää, jotta ääni on voimakas? Mikä pysyy samana, kun taajuutta nostetaan, matkaero vai aallonpituus?",
        "Voimakas ääni, kun $\\Delta s = n\\lambda$, ja $\\lambda = \\dfrac{v}{f}$. Matkaero $\\Delta s$ riippuu vain pisteiden paikoista, joten se ei muutu.",
        "Ratkaise ehdosta taajuus: $f = \\dfrac{nv}{\\Delta s}$. Valitse pienin kokonaisluku $n$, jolla taajuus on suurempi kuin $343\\,\\text{Hz}$."
      ],
@@ -1079,7 +1079,7 @@
     "fy5-10"
    ],
    "figure": "fy5-13/kuvio-tehtava",
-   "text": "Opiskelija tutkii seisovaa aaltoa narussa. Narun toinen pää on kiinni täryttäjässä, ja toinen kulkee väkipyörän yli. Sen päässä riippuu punnus. Täryttäjän ja väkipyörän välinen osa värähtelee seisovana aaltona, kun täryttäjän taajuus on $50\\,\\text{Hz}$. Kuvassa naru on viivaimen päällä. Täryttäjän ja väkipyörän kohdat ovat narun päät, ja punnus ja naru pysyvät samoina koko tehtävän ajan.",
+   "text": "Opiskelija tutkii seisovaa aaltoa narussa. Narun toinen pää on kiinni täryttäjässä, ja toinen kulkee väkipyörän yli. Sen päässä riippuu punnus. Täryttäjän ja väkipyörän välinen osa värähtelee seisovana aaltona, kun täryttäjän taajuus on $50\\,\\text{Hz}$. Kuvassa naru on viivaimen päällä. Narun värähtelevän osan päät ovat täryttäjän ja väkipyörän kohdalla, ja punnus ja naru pysyvät samoina koko tehtävän ajan.",
    "parts": [
     {
      "id": "a",
@@ -1201,7 +1201,7 @@
      "points": 3,
      "text": "Täryttäjän taajuudeksi asetetaan $20\\,\\text{Hz}$. Syntyykö narussa selvä seisova aalto? Perustele.",
      "hints": [
-       "Mitä ehtoa narun päissä täytyy vaatia, jotta naruun syntyy seisova aalto? Mitä se asettaa narun pituuden ja aallonpituuden suhteelle?",
+       "Minkä ehdon narun päiden on täytettävä, jotta naruun syntyy seisova aalto? Mitä siitä seuraa narun pituuden ja aallonpituuden suhteelle?",
        "Seisova aalto syntyy ominaistaajuuksilla $f_n = n\\dfrac{v}{2L}$, $n = 1, 2, 3, \\ldots$",
        "Laske kaksi alinta ominaistaajuutta $f_1$ ja $f_2$ b-kohdan nopeudella ja narun pituudella. Vertaa niitä taajuuteen $20\\,\\text{Hz}$."
      ],

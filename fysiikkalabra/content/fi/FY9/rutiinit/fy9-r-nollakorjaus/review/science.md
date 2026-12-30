@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b477e747119b5aea
-Round: 1
+CONTENT-HASH: 67b14da6f8025747
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None from this change.
+None.
 
 ## Checked
-- Bar of chocolate instead of a bag of flour: true mass 100–187 g, realistic; the same change in fi, en, fi-easy.
-- m = x − z and the reasonableness line still hold.
-- All 25 tests and 900 rows recomputed: 0 deviations. Numbers unchanged.
+- A zero error shifts every reading by the same amount; the ruler starts at its end and the screw's far end is read: right.

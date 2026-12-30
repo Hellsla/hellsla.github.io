@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6d7e592893cf8120
+CONTENT-HASH: e1382c1b8e8731bb
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: 300 K → 600 K doubles p, V halved doubles p with unchanged mean speed, 250 K = −23,15 ≈ −23 °C, 293/283 ≈ 1,035; "mallissa käy juuri näin" fits a simulated value; system figure (gas, dashed boundary, vessel, V, T, p arrows) is right; one correct option each.
+Delta: muuttuneet rivit ja kalvot; paine 2-kertainen ja nopeus 1,41-kertainen, kun T kaksinkertaistuu; kuvan $p = 0$ -teksti on yhä nollapisteen yläpuolella, yksi oikea vaihtoehto.

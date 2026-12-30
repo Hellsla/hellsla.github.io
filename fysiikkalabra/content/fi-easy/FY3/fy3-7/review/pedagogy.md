@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 37d507270ada11cd
+CONTENT-HASH: 76553bbc60f18289
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-7/inquiry.json (palaute 'Mikään ei muutu') — syy-yhteyssana 'Siksi' katosi. — 'Siksi vesi kiehuu normaalissa ilmanpaineessa pois nopeammin.'
+None.
 
 ## Checked
-- batch delta review: piston explanation, deposition term, summary conditions, explain prompt with matching criterion, added figure description; figures legible.
+Lesson-rivit, ennusteet, check-2 ja check-3:n kriteerit sekä mallivastaus.

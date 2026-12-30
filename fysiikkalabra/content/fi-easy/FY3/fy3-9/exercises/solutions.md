@@ -175,7 +175,7 @@ p &= kT \\
 ## fy3-9-L2-06
 **Annettu:** taulukosta $V = 10{,}0$; $20{,}0$; $30{,}0$; $40{,}0\,\text{ml}$ ja $p = 200$; $109$; $75{,}0$; $57{,}1\,\text{kPa}$, lämpötila vakio; letkun ja mittarin ilman tilavuus $V_\text{h}$ on vakio mutta tuntematon
 **Kysytty:** a) tulon $pV$ käyttäytyminen ja virheen laji; b) tilavuus $V_\text{h}$ millilitroina
-**Periaate:** Ruiskussa ja letkussa on suljettua ilmaa yhteensä tilavuus $V + V_\text{h}$. Lämpötila ja ilman määrä pysyvät samoina. Siksi Boylen laki pätee koko ilmalle: $p\,(V + V_\text{h})$ on vakio. Oppilas laski tulon vain ruiskun tilavuudella.
+**Periaate:** Ruiskussa ja letkussa on suljettua ilmaa yhteensä tilavuus $V + V_\text{h}$. Lämpötila ja ilman määrä pysyvät samoina. Siksi Boylen laki pätee koko ilmalle: $p\,(V + V_\text{h})$ on vakio. Opiskelija laski tulon vain ruiskun tilavuudella.
 **Kuvaajan lukeminen:** Taulukosta lasketaan jokaisen rivin tulo $pV$. Kohtaan b) valitaan ensimmäinen rivi $(10{,}0\,\text{ml};\ 200\,\text{kPa})$ ja viimeinen rivi $(40{,}0\,\text{ml};\ 57{,}1\,\text{kPa})$.
 **Mallivastaus a):** Tulot ovat $pV = 2000$; $2180$; $2250$; $2284\,\text{kPa}\cdot\text{ml}$. Ne kasvavat tilavuuden mukana. Ilmaa on nimittäin aina $V_\text{h}$ enemmän kuin asteikolta luetaan. Kun $V$ on pieni, tämä lisätilavuus on suuri osa kokonaistilavuudesta. Silloin tulo $pV$ jää todellista pienemmäksi.
 
@@ -269,7 +269,7 @@ h &= \dfrac{399{,}5\,\text{kPa} - 101\,\text{kPa}}{9{,}81\,\tfrac{\text{kPa}}{\t
 \end{aligned}$$
 
 **Vastaus:** $h \approx 30\,\text{m}$, kaksi merkitsevää numeroa kuten rajatilavuudessa $1{,}5\,\textsf{l}$. Jos käytetään pintaa vastaavaa tuloa $101\,\text{kPa} \cdot 6{,}0\,\textsf{l} = 606\,\text{kPa}\cdot\textsf{l}$, tulos on $31\,\text{m}$. Se on saman suuruinen.
-**Mallivastaus c):** Paineen suhde on $399{,}5 : 101 \approx 4{,}0$. Paine on siis nelinkertainen pintaan verrattuna. Kolmenkymmenen metrin vesipatsas lisää painetta noin $3 \cdot 101\,\text{kPa}$. Siihen lisätään vielä ilmanpaine. Tilavuuksien suhde on $6{,}0\,\textsf{l} : 1{,}5\,\textsf{l} = 4{,}0$, eli tilavuus on neljäsosa. Suhteet ovat käänteiset, kuten Boylen laki vaatii.
+**Mallivastaus c):** Paineen suhde on $399{,}5 : 101 \approx 4{,}0$. Paine on siis nelinkertainen pintaan verrattuna. Kolmenkymmenen metrin vesipatsas lisää painetta noin $3 \cdot 101\,\text{kPa}$. Siihen lisätään vielä ilmanpaine. Tilavuuksien suhde on $6{,}0\,\textsf{l} : 1{,}5\,\textsf{l} = 4{,}0$, eli tilavuus on neljäsosa. Suhteet ovat yhtä suuret, kuten Boylen laki vaatii.
 **Järkevyys:** Taulukon rivi $h = 20{,}0\,\text{m}$ antaa paineen $297\,\text{kPa}$. Se on noin kolminkertainen ilmanpaine, ja tilavuus $2{,}0\,\textsf{l}$ on kolmasosa. Jokainen lisätty $10\,\text{m}$ lisää painetta noin $98\,\text{kPa}$ eli noin ilmanpaineen verran. Syvyydessä $30\,\text{m}$ paine on siis noin $4$-kertainen ja tilavuus neljäsosa, $6{,}0\,\textsf{l} : 4 = 1{,}5\,\textsf{l}$.
 
 Syvyys $30\,\text{m}$ on taulukon syvimmän rivin $20\,\text{m}$ alapuolella. Kyseessä on siis jatkaminen mitatun alueen ulkopuolelle. Sen luotettavuus perustuu oletukseen vakiolämpötilasta ja vakioilmamäärästä.

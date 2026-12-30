@@ -23,7 +23,7 @@ A &= \dfrac{3{,}0 \cdot 10^{-7}\,\Omega\cdot\text{m} \cdot 1{,}10\,\text{m}}{11{
 \end{aligned}
 $$ ja $h = \dfrac{2{,}933 \cdot 10^{-8}\,\text{m}^2}{3{,}0 \cdot 10^{-3}\,\text{m}} = 9{,}78 \cdot 10^{-6}\,\text{m} = 9{,}78\,\mu\text{m}$
 **Vastaus:** Raidan paksuus on $h \approx 9{,}8\,\mu\text{m}$ eli noin sadasosamillimetri, kaksi merkitsevää numeroa kuten resistiivisyys ja leveys.
-**Järkevyys:** Lasin pintaan painettu johdinraita on hyvin ohut kalvo, joten mikrometrien paksuus on uskottava. Jos raita olisi millimetrin paksuinen, sen resistanssi olisi sata kertaa pienempi, ja virta olisi liian suuri.
+**Järkevyys:** Lasin pintaan painettu johdinraita on hyvin ohut kalvo, joten mikrometrien paksuus on uskottava. Jos raita olisi millimetrin paksuinen, sen resistanssi olisi vain noin sadasosa tästä, ja virta olisi liian suuri.
 
 ### c)
 **Kysytty:** miten virta ja teho muuttuvat, kun yksi raita katkeaa, ja lämpeneekö lasi ehjien raitojen kohdalta yhtä hyvin
@@ -48,7 +48,7 @@ Lämmittimen virta pienenee arvoon $9 \cdot 1{,}20\,\text{A} = 10{,}8\,\text{A}$
 $$, ja $\tfrac{(12{,}38\,\text{V})^2}{1{,}125\,\Omega} \approx 136\,\text{W}$, sama tulos. Teho on noin $84\,\%$ moottorin käydessä saadusta, koska teho on verrannollinen jännitteen neliöön ja $\left(\tfrac{12{,}38}{13{,}5}\right)^2 \approx 0{,}84$. Moottorin käydessä laturi pitää jännitteen korkeampana.
 
 ### Yleisiä virheitä
-- a-kohdassa raidan resistanssiksi lasketaan koko lämmittimen resistanssi $\tfrac{13{,}5\,\text{V}}{12{,}0\,\text{A}} = 1{,}125\,\Omega$, tai raidat oletetaan sarjaan, jolloin resistanssi jaetaan kymmenellä väärään suuntaan.
+- a-kohdassa raidan resistanssiksi lasketaan koko lämmittimen resistanssi $\tfrac{13{,}5\,\text{V}}{12{,}0\,\text{A}} = 1{,}125\,\Omega$, tai raidat oletetaan sarjaan, jolloin koko lämmittimen resistanssi jaetaan kymmenellä, vaikka se pitäisi kertoa.
 - b-kohdassa millimetrejä ei muuteta metreiksi, tai poikkipinta-alaksi otetaan $\pi r^2$, vaikka raita on litteä.
 - c-kohdassa oletetaan, että muiden raitojen virta kasvaa, koska kokonaisvirta ”jakautuu” yhdeksälle.
 - d-kohdassa sisäinen resistanssi unohdetaan tai teho lasketaan lähdejännitteellä $\tfrac{(12{,}6\,\text{V})^2}{1{,}125\,\Omega} = 141\,\text{W}$.
@@ -66,7 +66,7 @@ $$, ja $\tfrac{(12{,}38\,\text{V})^2}{1{,}125\,\Omega} \approx 136\,\text{W}$, s
 **Muunnokset:** $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh}$ ja $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$
 **Sijoitus:** $W = 36\,\text{V} \cdot 10{,}4\,\text{Ah} = 374{,}4\,\text{Wh} = 374{,}4 \cdot 3600\,\text{J} = 1{,}348 \cdot 10^{6}\,\text{J}$
 **Vastaus:** $W \approx 374\,\text{Wh} \approx 1{,}35\,\text{MJ}$, kolme merkitsevää numeroa kuten kapasiteetti $10{,}4\,\text{Ah}$.
-**Järkevyys:** Puhelimen akussa on noin $15\,\text{Wh}$ ja kannettavan tietokoneen akussa noin $50\,\text{Wh}$, joten potkulaudan akku on muutaman kannettavan akun suuruinen, mikä sopii ajoneuvolle.
+**Järkevyys:** Puhelimen akussa on noin $15\,\text{Wh}$ ja kannettavan tietokoneen akussa noin $50\,\text{Wh}$, joten potkulaudan akussa on energiaa yhtä paljon kuin seitsemässä tai kahdeksassa kannettavan akussa, mikä sopii ajoneuvolle.
 
 ### b)
 **Annettu:** kapasiteetti $Q = 10{,}4\,\text{Ah}$, keskimääräinen virta $I = 7{,}5\,\text{A}$, nopeus $v = 20\,\text{km/h}$
@@ -285,7 +285,7 @@ Jännitehäviö on verrannollinen virtaan, kun $E$ ja $R_\text{s}$ ovat vakioita
 </svg>
 
 **Vastaus:** Oikosulkuvirta olisi noin $I_\text{k} \approx 6{,}3\,\text{A}$, kaksi merkitsevää numeroa kuten sisäinen resistanssi. Sitä ei mitattu, koska oikosulussa paristot kuumenisivat nopeasti ja voisivat vahingoittua. Tulos on vain arvio: se on ekstrapolaatio yli kuusinkertaiseen virtaan mittausalueen ulkopuolelle, ja se olettaa, että sisäinen resistanssi pysyy samana myös suurilla virroilla.
-**Järkevyys:** Kuvaajasta jatketun suoran leikkauskohta on samassa kohdassa, noin $6{,}3\,\text{A}$. Uuden AA-pariston oikosulkuvirta on muutamia ampeereja, joten tulos on uskottava. Todellisuudessa paristojen kemia ei ehdi seurata suurta virtaa, ja jännite laskee enemmän kuin malli ennustaa, joten todellinen virta jäisi todennäköisesti pienemmäksi.
+**Järkevyys:** Kuvaajasta jatketun suoran leikkauskohta on samassa kohdassa, noin $6{,}3\,\text{A}$. Uuden AA-pariston oikosulkuvirta on muutamia ampeereja, joten tulos on uskottava. Todellisuudessa paristojen kemialliset reaktiot eivät ehdi tuottaa niin suurta virtaa, ja jännite laskee enemmän kuin malli ennustaa, joten todellinen virta jäisi todennäköisesti pienemmäksi.
 
 ### d)
 **Annettu:** lampun resistanssi $R = 3{,}6\,\Omega$, $E \approx 4{,}63\,\text{V}$ ja $R_\text{s} \approx 0{,}733\,\Omega$ (b-kohta)
@@ -392,7 +392,7 @@ Virtamittari pidetään sarjassa ja jännitemittari vastuksen rinnalla, ja mitta
 
 ### Yleisiä virheitä
 - a-kohdassa virheraja lasketaan pelkästä prosenttiosuudesta, jolloin numeroiden osuus $n \cdot r$ unohtuu ja virheraja jää liian pieneksi.
-- a-kohdassa milliampeereja ei muuteta ampeereiksi, jolloin resistanssi on tuhatkertaisesti väärin.
+- a-kohdassa milliampeereja ei muuteta ampeereiksi, jolloin resistanssiksi saadaan tuhannesosa oikeasta.
 - b-kohdassa johtopäätös hyväksytään, koska luvut kasvavat, vertaamatta eroa virherajoihin.
 - c-kohdassa ehdotetaan vain mittausten toistamista samalla tavalla, mikä ei pienennä mittarin virherajaa.
 
@@ -424,7 +424,7 @@ $$ ja $t = \dfrac{6{,}914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\te
 **Muunnokset:** $1{,}6\,\text{kWh} = 1600\,\text{Wh}$, $1\,\text{vrk} = 24\,\text{h}$ ja $14\,\text{snt/kWh} = 0{,}14\,\text{€/kWh}$
 **Sijoitus:** $P = \dfrac{1600\,\text{Wh}}{24\,\text{h}} = 66{,}7\,\text{W}$, vuodessa $365 \cdot 1{,}6\,\text{kWh} = 584\,\text{kWh}$ ja $K = 0{,}14\,\tfrac{\text{€}}{\text{kWh}} \cdot 584\,\text{kWh} = 81{,}8\,\text{€}$
 **Vastaus:** Häviöiden keskimääräinen teho on $P \approx 67\,\text{W}$, ja häviöt maksavat noin $82\,\text{€}$ vuodessa. Tarkkuus on kaksi merkitsevää numeroa kuten häviö $1{,}6\,\text{kWh}$ ja hinta $14\,\text{snt/kWh}$.
-**Järkevyys:** Häviöteho on vain $2\,\%$ vastuksen tehosta, mutta se jatkuu vuorokauden ympäri, joten vuodessa kertyy kuukauden lämpimän veden verran energiaa. Talvella häviölämpö lämmittää taloa, joten se ei mene kokonaan hukkaan.
+**Järkevyys:** Häviöteho on vain $2\,\%$ vastuksen tehosta, mutta se jatkuu vuorokauden ympäri, joten vuodessa häviöihin kuluu yhtä paljon energiaa kuin noin $30$ täyden varaajan lämmittämiseen. Talvella häviölämpö lämmittää taloa, joten se ei mene kokonaan hukkaan.
 
 ### c)
 **Annettu:** teho $P = 3{,}0\,\text{kW}$ jännitteellä $U = 230\,\text{V}$, uusi jännite $U' = 220\,\text{V}$, resistanssi oletetaan samaksi
@@ -454,7 +454,7 @@ $$
 **Järkevyys:** Suihku maksaa noin $2{,}33\,\text{kWh} \cdot 0{,}14\,\tfrac{\text{€}}{\text{kWh}} \approx 33\,\text{snt}$. Täysi varaaja ($19{,}2\,\text{kWh}$) riittää noin $\tfrac{19{,}2}{2{,}33} \approx 8$ tällaiseen suihkuun; samaan tulokseen päästään, kun huomataan, että suihkuveteen tarvitaan $70\,{}^\circ\text{C}$:n vettä noin $36\,\text{l}$.
 
 ### Yleisiä virheitä
-- a-kohdassa teho jätetään kilowateiksi ja energia jouleiksi, jolloin aika on tuhatkertaisesti väärin, tai lämpötilan muutokseksi otetaan $70\,{}^\circ\text{C}$.
+- a-kohdassa teho jätetään kilowateiksi ja energia jouleiksi, jolloin ajaksi saadaan tuhatkertainen arvo, tai lämpötilan muutokseksi otetaan $70\,{}^\circ\text{C}$.
 - b-kohdassa häviöteho lasketaan jakamalla $1{,}6\,\text{kWh}$ vuorokauden sekunneilla ja jätetään yksiköt sekaisin.
 - c-kohdassa teho oletetaan suoraan verrannolliseksi jännitteeseen, jolloin saadaan $2{,}87\,\text{kW}$.
 - d-kohdassa lämpötilan muutokseksi otetaan $70\,{}^\circ\text{C} - 40\,{}^\circ\text{C}$, tai litroja ei muuteta kilogrammoiksi.
@@ -552,7 +552,7 @@ $$
 - a-kohdassa resistanssi otetaan käyrän kulmakertoimesta tai lasketaan $R = I/U$, jolloin tulos on käänteisluku $0{,}105\,\text{S}$ eikä resistanssi.
 - b-kohdassa oletetaan, että lamppu noudattaa Ohmin lakia ja resistanssi pysyy samana, tai selitykseksi sanotaan vain ”käyrä kaartuu” ilman lämpenemistä.
 - c-kohdassa vastus kytketään lampun kanssa rinnan, tai vastuksen jännitteeksi otetaan $4{,}0\,\text{V}$ eikä $1{,}0\,\text{V}$.
-- d-kohdassa vastuksen tehoksi lasketaan $R I^2$ väärällä virralla, tai lampun osuus jaetaan vastuksen tehosta ($0{,}75 : 0{,}25 = 3{,}0$) eikä kokonaistehosta.
+- d-kohdassa vastuksen tehoksi lasketaan $R I^2$ väärällä virralla, tai lampun teho jaetaan vastuksen teholla ($0{,}75 : 0{,}25 = 3{,}0$) eikä kokonaisteholla.
 
 ### Hyväksytään myös
 - c-kohdassa vastuksen resistanssi voidaan laskea myös koko piirin resistanssista: $$

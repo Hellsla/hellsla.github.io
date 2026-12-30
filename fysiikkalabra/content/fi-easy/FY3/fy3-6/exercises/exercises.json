@@ -263,7 +263,7 @@
     {
       "id": "fy3-6-L2-07",
       "level": 2,
-      "text": "Eristettyyn astiaan, jossa on $0{,}50\\,\\text{kg}$ vettä lämpötilassa $20\\,{}^\\circ\\text{C}$, pudotetaan $0{,}20\\,\\text{kg}$:n kuparikappale. Kappaleen lämpötila on $100\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti ja lämpöhäviöt jätetään huomiotta.\n\nOppilaan ratkaisu: ”Lämpötilat tasoittuvat, joten loppulämpötila on alkulämpötilojen keskiarvo: $(100 + 20) : 2 = 60\\,{}^\\circ\\text{C}$.” Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Selitä, miksi oppilaan ratkaisu on väärä.\n\nb) Laske oikea loppulämpötila.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Eristettyyn astiaan, jossa on $0{,}50\\,\\text{kg}$ vettä lämpötilassa $20\\,{}^\\circ\\text{C}$, pudotetaan $0{,}20\\,\\text{kg}$:n kuparikappale. Kappaleen lämpötila on $100\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti ja lämpöhäviöt jätetään huomiotta.\n\nOpiskelijan ratkaisu: ”Lämpötilat tasoittuvat, joten loppulämpötila on alkulämpötilojen keskiarvo: $(100 + 20) : 2 = 60\\,{}^\\circ\\text{C}$.” Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Selitä, miksi opiskelijan ratkaisu on väärä.\n\nb) Laske oikea loppulämpötila.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "error"
       ],
@@ -274,7 +274,7 @@
     {
       "id": "fy3-6-L2-08",
       "level": 2,
-      "text": "Uunista otettu $3{,}0\\,\\text{kg}$:n rautalevy jäähtyy lämpötilasta $220\\,{}^\\circ\\text{C}$ lämpötilaan $40\\,{}^\\circ\\text{C}$. Raudan ominaislämpökapasiteetti on $450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Oppilas selvittää, kuinka paljon energiaa levyn ja ympäristön välillä siirtyy ja mihin suuntaan.\n\nRivi 1: $\\Delta T = 40\\,{}^\\circ\\text{C} - 220\\,{}^\\circ\\text{C}$, eli $\\Delta T = -180\\,\\text{K}$.\n\nRivi 2: $Q = c m \\Delta T$.\n\nRivi 3: $Q = 450 \\cdot 3{,}0 \\cdot (-180)$, eli $Q = -243\\,000\\,\\text{J}$.\n\nRivi 4: $Q$ on negatiivinen, joten levy luovuttaa ympäristöön $243\\,\\text{kJ}$.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.",
+      "text": "Uunista otettu $3{,}0\\,\\text{kg}$:n rautalevy jäähtyy lämpötilasta $220\\,{}^\\circ\\text{C}$ lämpötilaan $40\\,{}^\\circ\\text{C}$. Raudan ominaislämpökapasiteetti on $450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Opiskelija selvittää, kuinka paljon energiaa levyn ja ympäristön välillä siirtyy ja mihin suuntaan.\n\nRivi 1: $\\Delta T = 40\\,{}^\\circ\\text{C} - 220\\,{}^\\circ\\text{C}$, eli $\\Delta T = -180\\,\\text{K}$.\n\nRivi 2: $Q = c m \\Delta T$.\n\nRivi 3: $Q = 450 \\cdot 3{,}0 \\cdot (-180)$, eli $Q = -243\\,000\\,\\text{J}$.\n\nRivi 4: $Q$ on negatiivinen, joten levy luovuttaa ympäristöön $243\\,\\text{kJ}$.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.",
       "kind": [
         "error",
         "reasoning"

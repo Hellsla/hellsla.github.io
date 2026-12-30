@@ -104,7 +104,7 @@
       "unit": "MW",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Ominaislämpökapasiteetteja: Nesteet*."
+        "Arvo löytyy MAFY-taulukosta *Ominaislämpökapasiteetteja: Nesteet*."
       ]
     }
   ],
@@ -224,7 +224,7 @@
     {
       "id": "fy3-15-L2-07",
       "level": 2,
-      "text": "Lauhdevoimalaitoksen kattilan hyötysuhde on 0,920, höyrykierron 0,410 ja generaattorin 0,970.\n\nOppilaan ratkaisu: ”Hyötysuhteet lasketaan yhteen, koska kaikki vaiheet vaikuttavat tulokseen: $0{,}920 + 0{,}410 + 0{,}970 = 2{,}30$. Laitoksen hyötysuhde on siis $230\\,\\%$.”\n\na) Selitä, miksi oppilaan ratkaisu on väärä.\n\nb) Laske laitoksen oikea hyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon prosentteina.",
+      "text": "Lauhdevoimalaitoksen kattilan hyötysuhde on 0,920, höyrykierron 0,410 ja generaattorin 0,970.\n\nOpiskelijan ratkaisu: ”Hyötysuhteet lasketaan yhteen, koska kaikki vaiheet vaikuttavat tulokseen: $0{,}920 + 0{,}410 + 0{,}970 = 2{,}30$. Laitoksen hyötysuhde on siis $230\\,\\%$.”\n\na) Selitä, miksi opiskelijan ratkaisu on väärä.\n\nb) Laske laitoksen oikea hyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon prosentteina.",
       "kind": [
         "error"
       ],
@@ -295,11 +295,11 @@
         },
         {
           "text": "$10^{4}\\,\\text{t}$",
-          "feedback": "Tulos syntyy, kun lämpöarvoksi luetaan $2{,}5\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ eli kymmenesosa oikeasta. Silloin hiiltä tarvittaisiin kymmenkertaisesti, noin $17\\,000\\,\\text{t}$. Lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}} = 2{,}5 \\cdot 10^{7}\\,\\tfrac{\\text{J}}{\\text{kg}}$."
+          "feedback": "Tulos syntyy, kun lämpöarvoksi luetaan $2{,}5\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ eli kymmenesosa oikeasta. Silloin hiiltä tarvittaisiin kymmenkertainen määrä, noin $17\\,000\\,\\text{t}$. Lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}} = 2{,}5 \\cdot 10^{7}\\,\\tfrac{\\text{J}}{\\text{kg}}$."
         },
         {
           "text": "$10^{6}\\,\\text{t}$",
-          "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan tuhat kertaa pienemmäksi, kilojouleina eikä megajouleina. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
+          "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan kilojouleina eikä megajouleina. Silloin lämpöarvo on vain tuhannesosa oikeasta. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
         }
       ],
       "reason_prompt": "Miten päättelit vastauksesi?",
@@ -344,7 +344,7 @@
     {
       "id": "fy3-15-L3-03",
       "level": 3,
-      "text": "Talon lämmittämiseen tarvitaan $100\\,\\text{kWh}$ lämpöä.\n\nSähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400, ja voimajohdoissa ja muuntajissa siitä menetetään $5{,}0\\,\\%$, joten talon sähkömittariin tulee $0{,}950 \\cdot 0{,}400 = 0{,}380$ osa polttoaineen energiasta. Talossa on ilmalämpöpumppu, jonka lämpökerroin on 3,00.\n\nKuinka paljon polttoaineen energiaa pumpun lämmitys vaatii voimalaitoksessa? Anna vastaus kilowattitunteina.\n\nVertaa tulosta öljykattilaan (hyötysuhde 0,900) ja suoraan sähkölämmitykseen, jossa sähkö muuttuu lämmitysenergiaksi ilman lämpöpumppua, ja päättele, mikä tavoista säästää polttoainetta eniten.",
+      "text": "Talon lämmittämiseen tarvitaan $100\\,\\text{kWh}$ lämpöä.\n\nSähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400, ja voimajohdoissa ja muuntajissa siitä menetetään $5{,}0\\,\\%$, joten talon sähkömittarille tulee polttoaineen energiasta osuus $0{,}950 \\cdot 0{,}400 = 0{,}380$. Talossa on ilmalämpöpumppu, jonka lämpökerroin on 3,00.\n\nKuinka paljon polttoaineen energiaa pumpun lämmitys vaatii voimalaitoksessa? Anna vastaus kilowattitunteina.\n\nVertaa tulosta öljykattilaan (hyötysuhde 0,900) ja suoraan sähkölämmitykseen, jossa sähkö muuttuu lämmitysenergiaksi ilman lämpöpumppua, ja päättele, mikä tavoista säästää polttoainetta eniten.",
       "answer": 87.7,
       "unit": "kWh",
       "tolerance": 0.02
@@ -352,7 +352,7 @@
     {
       "id": "fy3-15-L3-04",
       "level": 3,
-      "text": "Kaupunki tarvitsee sähköä $100\\,\\text{MW}$ ja kaukolämpöä $200\\,\\text{MW}$. Vaihtoehto A: sähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400, ja lämpö lämpökattilassa, jonka hyötysuhde on 0,900. Vaihtoehto B: sähkö ja lämpö tuotetaan yhteistuotantolaitoksessa, jonka sähköhyötysuhde on 0,320 ja jonka kaukolämpöteho on 0,560-kertainen polttoaineteho. Laitoksen lämpö ei riitä koko kaukolämpötarpeeseen, joten puuttuva osa tuotetaan samanlaisessa lämpökattilassa kuin vaihtoehdossa A. Kaikki luvut ovat esimerkkiaineistoa.\n\na) Laske vaihtoehdon A yhteenlaskettu polttoaineteho.\n\nb) Laske vaihtoehdon B yhteenlaskettu polttoaineteho.\n\nc) Kuinka paljon polttoaineteho on vaihtoehdossa B pienempi kuin vaihtoehdossa A? Perustele, mistä säästö syntyy.\n\nAnna c)-kohdan polttoainetehojen erotus vastauslaatikkoon megawatteina.",
+      "text": "Kaupunki tarvitsee sähköä $100\\,\\text{MW}$ ja kaukolämpöä $200\\,\\text{MW}$. Vaihtoehto A: sähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400, ja lämpö lämpökattilassa, jonka hyötysuhde on 0,900. Vaihtoehto B: sähkö ja lämpö tuotetaan yhteistuotantolaitoksessa, jonka sähköhyötysuhde on 0,320 ja jonka kaukolämpöteho on 0,560-kertainen polttoainetehoon verrattuna. Laitoksen lämpö ei riitä koko kaukolämpötarpeeseen, joten puuttuva osa tuotetaan samanlaisessa lämpökattilassa kuin vaihtoehdossa A. Kaikki luvut ovat esimerkkiaineistoa.\n\na) Laske vaihtoehdon A yhteenlaskettu polttoaineteho.\n\nb) Laske vaihtoehdon B yhteenlaskettu polttoaineteho.\n\nc) Kuinka paljon polttoaineteho on vaihtoehdossa B pienempi kuin vaihtoehdossa A? Perustele, mistä säästö syntyy.\n\nAnna c)-kohdan polttoainetehojen erotus vastauslaatikkoon megawatteina.",
       "kind": [
         "model",
         "reasoning"

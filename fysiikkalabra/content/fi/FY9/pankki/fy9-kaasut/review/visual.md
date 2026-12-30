@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 28f8d961c7769a1a
+CONTENT-HASH: f319f110a19e17c8
 
-Delta review (24.12.2026, d92d32ba7 against origin/main): one answer tolerance (three languages); nothing displayed changes; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,8 +10,8 @@ None.
 None.
 
 ## Checked
-- Source diff (pankki-kaasut.diff), fi, en, fi-easy.
-- No capture of this bank was supplied or opened; no layout risk from the change.
+- Read 24 changed task-bank rows (en, fi, fi-easy) in tasks p-1, p-4, p-5, p-7, p-11, p-12, p-13, p-15, p-16, p-19, p-20, p-22, p-23, p-24, p-25, p-27, p-28: questions, choices, feedback and solutions for language and LaTeX.
+- Task-bank pages have no captures: judged from the old/new list, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

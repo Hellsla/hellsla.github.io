@@ -67,7 +67,7 @@
         {
           "text": "Lämpötila nousee ensin ja laskee sitten, koska energiaa tarvitaan alussa eniten.",
           "figure": "fy3-7/pick-melt-hump",
-          "feedback": "Lämpötila ei muutu sulamisen aikana, ei nousuna eikä laskuna. Se alkaa nousta vasta, kun kaikki jää on sulanut."
+          "feedback": "Lämpötila ei nouse eikä laske sulamisen aikana. Se alkaa nousta vasta, kun kaikki jää on sulanut."
         },
         {
           "text": "Lämpötila pysyy samana, koska energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia.",
@@ -124,13 +124,13 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Aineiden olomuodon muutokset: Nesteet*."
+        "Arvo löytyy MAFY-taulukosta *Aineiden olomuodon muutokset: Nesteet*."
       ]
     },
     {
       "id": "fy3-7-L1-10",
       "level": 1,
-      "text": "Kauppa myy jääpusseja, joiden jään massa on noin $2{,}0\\,\\text{kg}$. Jää on $0\\,{}^\\circ\\text{C}$:ssa, ja se sulaa kokonaan vedeksi. Hae jään ominaissulamislämpö MAFY-taulukosta (mafytaulukot.fi).\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä $Q = sm$ pussillisen sulattamiseen tarvitaan.",
+      "text": "Kaupassa myydään jääpusseja, joissa on noin $2{,}0\\,\\text{kg}$ jäätä. Jään lämpötila on $0\\,{}^\\circ\\text{C}$, ja se sulaa kokonaan vedeksi. Hae jään ominaissulamislämpö MAFY-taulukosta (mafytaulukot.fi).\n\nArvioi päässälaskuna, mitä suuruusluokkaa on lämpömäärä $Q = sm$, joka tarvitaan pussin jään sulattamiseen.",
       "lookup": "MAFY",
       "kind": [
         "model",
@@ -159,7 +159,7 @@
         }
       ],
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Aineiden olomuodon muutokset: Nesteet* (vesi)."
+        "Arvo löytyy MAFY-taulukosta *Aineiden olomuodon muutokset: Nesteet* (vesi)."
       ]
     }
   ],
@@ -205,7 +205,7 @@
         "data",
         "experiment"
       ],
-      "text": "Oppilas lämmittää $0{,}250\\,\\text{kg}$ jäätä $600\\,\\text{W}$:n uppokuumentimella ja mittaa lämpötilan $T$ ajan $t$ funktiona (taulukko, esimerkkiaineisto). Oleta, että kaikki kuumentimen energia siirtyy jäähän ja siitä syntyvään veteen.\n\na) Selitä taulukon avulla, mitä aineelle tapahtuu eri vaiheissa ja miksi lämpötila ei nouse noin hetkien $20\\,\\text{s}$ ja $150\\,\\text{s}$ välillä.\n\nb) Määritä sulamiseen kuluva aika taulukosta ja laske sen avulla jään ominaissulamislämpö. Taulukon rivit $20\\,\\text{s}$ ja $150\\,\\text{s}$ ovat jo tasanteen sisällä: arvioi nousujen kulmakertoimista, milloin lämpötila tarkalleen saavuttaa $0\\,{}^\\circ\\text{C}$ ja milloin se alkaa taas nousta.\n\nKirjoita vastauslaatikkoon kohdan b) ominaissulamislämpö yksikössä $\\text{kJ/kg}$.",
+      "text": "Opiskelija lämmittää $0{,}250\\,\\text{kg}$ jäätä $600\\,\\text{W}$:n uppokuumentimella ja mittaa lämpötilan $T$ ajan $t$ funktiona (taulukko, esimerkkiaineisto). Oleta, että kaikki kuumentimen energia siirtyy jäähän ja siitä syntyvään veteen.\n\na) Selitä taulukon avulla, mitä aineelle tapahtuu eri vaiheissa ja miksi lämpötila ei nouse noin hetkien $20\\,\\text{s}$ ja $150\\,\\text{s}$ välillä.\n\nb) Määritä sulamiseen kuluva aika taulukosta ja laske sen avulla jään ominaissulamislämpö. Taulukon rivit $20\\,\\text{s}$ ja $150\\,\\text{s}$ ovat jo tasanteen sisällä: arvioi nousujen kulmakertoimista, milloin lämpötila tarkalleen saavuttaa $0\\,{}^\\circ\\text{C}$ ja milloin se alkaa taas nousta.\n\nKirjoita vastauslaatikkoon kohdan b) ominaissulamislämpö yksikössä $\\text{kJ/kg}$.",
       "answer": 334,
       "unit": "kJ/kg",
       "tolerance": 0.05,
@@ -261,7 +261,7 @@
       "kind": [
         "error"
       ],
-      "text": "Oppilas keittää vettä avoimessa kattilassa sähköhellalla. Vesi kiehuu, ja hän kirjoittaa muistiin: ”Kun nostan hellan tehoa, kiehuva vesi lämpenee yli $100\\,{}^\\circ\\text{C}$:n, koska veteen siirtyy enemmän energiaa, ja siksi se höyrystyy nopeammin.” Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Hellan teho on $3{,}0\\,\\text{kW}$. Kuinka monta kilogrammaa vettä kiehuu pois $5{,}0\\,\\text{min}$:ssa, kun kaikki hellan energia siirtyy veteen?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Opiskelija keittää vettä avoimessa kattilassa sähköhellalla. Vesi kiehuu, ja hän kirjoittaa muistiin: ”Kun nostan hellan tehoa, kiehuva vesi lämpenee yli $100\\,{}^\\circ\\text{C}$:n, koska veteen siirtyy enemmän energiaa, ja siksi se höyrystyy nopeammin.” Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Hellan teho on $3{,}0\\,\\text{kW}$. Kuinka monta kilogrammaa vettä kiehuu pois $5{,}0\\,\\text{min}$:ssa, kun kaikki hellan energia siirtyy veteen?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "answer": 0.4,
       "unit": "kg",
       "tolerance": 0.02
@@ -273,7 +273,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Taulukossa on veden kiehumispiste $T_\\text{k}$ eri paineissa $p$ (vesihöyrytaulukko, arvot pyöristetty). Kattilassa keitetään vettä avoimena korkealla vuoristossa, jossa ilmanpaine on $60{,}0\\,\\text{kPa}$. Normaali ilmanpaine on $101{,}3\\,\\text{kPa}$.\n\na) Arvioi kiehumispiste paineessa $60{,}0\\,\\text{kPa}$ taulukon kahden viereisen rivin avulla. Kuinka monta kelviniä alempana vesi kiehuu paineessa $60{,}0\\,\\text{kPa}$ kuin normaalipaineessa?\n\nb) Selitä, miksi ruoka kypsyy vuoristossa hitaammin, vaikka vesi kiehuu koko ajan ja hella antaa saman tehon.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+      "text": "Taulukossa on veden kiehumispiste $T_\\text{k}$ eri paineissa $p$ (vesihöyrytaulukko, arvot pyöristetty). Vettä keitetään avoimessa kattilassa korkealla vuoristossa, jossa ilmanpaine on $60{,}0\\,\\text{kPa}$. Normaali ilmanpaine on $101{,}3\\,\\text{kPa}$.\n\na) Arvioi kiehumispiste paineessa $60{,}0\\,\\text{kPa}$ taulukon kahden viereisen rivin avulla. Kuinka monta kelviniä matalampi veden kiehumispiste on paineessa $60{,}0\\,\\text{kPa}$ kuin normaalipaineessa?\n\nb) Selitä, miksi ruoka kypsyy vuoristossa hitaammin, vaikka vesi kiehuu koko ajan ja hella antaa saman tehon.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
       "answer": 14.4,
       "unit": "K",
       "tolerance": 0.04,
@@ -310,7 +310,7 @@
     {
       "id": "fy3-7-L2-08",
       "level": 2,
-      "text": "Neljää vesierää lämmitetään tai niiden olomuoto muuttuu. Veden ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$, ominaishöyrystymislämpö $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$ ja ominaislämpökapasiteetti $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\nKattila: $0{,}60\\,\\text{kg}$ vettä lämpenee lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $100\\,{}^\\circ\\text{C}$.\n\nKiehuva vesi: $0{,}10\\,\\text{kg}$ vettä höyrystyy lämpötilassa $100\\,{}^\\circ\\text{C}$.\n\nTeekannu: $1{,}0\\,\\text{kg}$ vettä lämpenee lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $40\\,{}^\\circ\\text{C}$.\n\nJääpussi: $0{,}50\\,\\text{kg}$ jäätä sulaa vedeksi lämpötilassa $0\\,{}^\\circ\\text{C}$.\n\nLaske kuhunkin erään tarvittava lämpömäärä $Q$ ja järjestä erät.",
+      "text": "Neljä vesierää lämpenee tai muuttaa olomuotoaan. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$, ominaishöyrystymislämpö $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$ ja ominaislämpökapasiteetti $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\nKattila: $0{,}60\\,\\text{kg}$ vettä lämpenee lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $100\\,{}^\\circ\\text{C}$.\n\nKiehuva vesi: $0{,}10\\,\\text{kg}$ vettä höyrystyy lämpötilassa $100\\,{}^\\circ\\text{C}$.\n\nTeekannu: $1{,}0\\,\\text{kg}$ vettä lämpenee lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $40\\,{}^\\circ\\text{C}$.\n\nJääpussi: $0{,}50\\,\\text{kg}$ jäätä sulaa vedeksi lämpötilassa $0\\,{}^\\circ\\text{C}$.\n\nLaske kunkin erän tarvitsema lämpömäärä $Q$ ja järjestä erät.",
       "kind": [
         "concept",
         "reasoning"
@@ -389,7 +389,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Kynttilän valmistuksessa käytetty steariini on sulatettu $0{,}100\\,\\text{kg}$:n erä, joka jäähtyy ja jähmettyy ilmassa. Lämpötila $T$ mitataan ajan $t$ funktiona (taulukko, esimerkkiaineisto). Steariini luovuttaa ympäristöön koko ajan saman tehon. Nestemäisen steariinin ominaislämpökapasiteetti on $2200\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Määritä steariinin jähmettymislämpötila taulukosta.\n\nb) Laske nestemäisen steariinin jäähtymisestä ympäristöön luovutettu teho $P$.\n\nc) Arvioi taulukosta jähmettymisen alku- ja loppuhetki ja laske jähmettymisessä vapautuva energia sekä steariinin ominaisjähmettymislämpö (sama kuin ominaissulamislämpö). Perustele, miksi lämpötila ei laske jähmettymisen aikana.\n\nKirjoita vastauslaatikkoon kohdan c) jähmettymisessä vapautuva energia yksikössä $\\text{kJ}$.",
+      "text": "Kynttilöiden valmistusta varten on sulatettu $0{,}100\\,\\text{kg}$ steariinia, joka jäähtyy ja jähmettyy ilmassa. Lämpötila $T$ mitataan ajan $t$ funktiona (taulukko, esimerkkiaineisto). Steariini luovuttaa energiaa ympäristöön koko ajan samalla teholla. Nestemäisen steariinin ominaislämpökapasiteetti on $2200\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Määritä steariinin jähmettymislämpötila taulukosta.\n\nb) Laske nestemäisen steariinin jäähtymisen avulla teho $P$, jolla steariini luovuttaa energiaa ympäristöön.\n\nc) Arvioi taulukosta jähmettymisen alku- ja loppuhetki ja laske jähmettymisessä vapautuva energia sekä steariinin ominaisjähmettymislämpö (sama kuin ominaissulamislämpö). Perustele, miksi lämpötila ei laske jähmettymisen aikana.\n\nKirjoita vastauslaatikkoon kohdan c) jähmettymisessä vapautuva energia yksikössä $\\text{kJ}$.",
       "answer": 20,
       "unit": "kJ",
       "tolerance": 0.08,

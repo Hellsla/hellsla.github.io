@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 85fe58ce8b2b59ab
+CONTENT-HASH: 6c3385f1c86e43df
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+None.
 
 ## Checked
-- unit.md: $T = \theta + 273{,}15\,\text{K}$ ja sen ympärillä oleva teksti ($T$ kelvineinä, $\theta$ celsiusasteina); docs/fy9/kaavanimet.tsv:n rivi vastaa.
+- 42 changed fi rows in the list read.
+- Temperature-table rows of s9 and s10 compared value by value with the old ones; hints s6, s7, s10 ask the same; criteria tickable.

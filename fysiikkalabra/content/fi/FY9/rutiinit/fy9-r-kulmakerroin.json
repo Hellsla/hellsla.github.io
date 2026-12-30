@@ -11,7 +11,7 @@
    "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{m/s}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $t_1={{t1}}\\,\\text{s}$, $s_1={{s1}}\\,\\text{m}$, $t_2={{t2}}\\,\\text{s}$, $s_2={{s2}}\\,\\text{m}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{m/s}$.",
-    "**Periaate.** Suoran kulmakerroin on pystysuuntaisen muutoksen suhde vaakasuuntaiseen muutokseen kahden suoran pisteen välillä. Molemmat pisteet otetaan mukaan erotuksina.",
+    "**Periaate.** Suoran kulmakerroin on pystysuuntaisen muutoksen suhde vaakasuuntaiseen muutokseen suoran kahden pisteen välillä. Muutokset lasketaan pisteiden koordinaattien erotuksina.",
     "**Kaava.** $k=\\dfrac{s_2-s_1}{t_2-t_1}$",
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{s}$.",
     "**Sijoitus.** $k=\\dfrac{ {{s2}}\\,\\text{m}-{{s1}}\\,\\text{m} }{ {{t2}}\\,\\text{s}-{{t1}}\\,\\text{s} }$",
@@ -28,7 +28,7 @@
    "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{m/kg}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $l_1={{l1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$, $l_2={{l2}}\\,\\text{m}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{m/kg}$.",
-    "**Periaate.** Suoran kulmakerroin on pystysuuntaisen muutoksen suhde vaakasuuntaiseen muutokseen kahden suoran pisteen välillä. Molemmat pisteet otetaan mukaan erotuksina.",
+    "**Periaate.** Suoran kulmakerroin on pystysuuntaisen muutoksen suhde vaakasuuntaiseen muutokseen suoran kahden pisteen välillä. Muutokset lasketaan pisteiden koordinaattien erotuksina.",
     "**Kaava.** $k=\\dfrac{l_2-l_1}{m_2-m_1}$",
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{kg}$.",
     "**Sijoitus.** $k=\\dfrac{ {{l2}}\\,\\text{m}-{{l1}}\\,\\text{m} }{ {{m2}}\\,\\text{kg}-{{m1}}\\,\\text{kg} }$",
@@ -45,7 +45,7 @@
    "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{K/min}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $t_1={{t1}}\\,\\text{min}$, $T_1={{tl1}}\\,\\text{K}$, $t_2={{t2}}\\,\\text{min}$, $T_2={{tl2}}\\,\\text{K}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{K/min}$.",
-    "**Periaate.** Suoran kulmakerroin on pystysuuntaisen muutoksen suhde vaakasuuntaiseen muutokseen kahden suoran pisteen välillä. Molemmat pisteet otetaan mukaan erotuksina.",
+    "**Periaate.** Suoran kulmakerroin on pystysuuntaisen muutoksen suhde vaakasuuntaiseen muutokseen suoran kahden pisteen välillä. Muutokset lasketaan pisteiden koordinaattien erotuksina.",
     "**Kaava.** $k=\\dfrac{T_2-T_1}{t_2-t_1}$",
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{K}$ ja $\\text{min}$.",
     "**Sijoitus.** $k=\\dfrac{ {{tl2}}\\,\\text{K}-{{tl1}}\\,\\text{K} }{ {{t2}}\\,\\text{min}-{{t1}}\\,\\text{min} }$",
@@ -55,14 +55,14 @@
   }
  },
  "virheet": {
-  "nopeus-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $s$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
-  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "nopeus-kaanteinen": "Tulos on kulmakertoimen käänteisluku. Kulmakerroin on suureen $s$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
+  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske pisteiden koordinaattien erotukset.",
   "nopeus-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus.",
-  "jousi-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $l$ muutos jaettuna suureen $m$ muutoksella, ei toisin päin.",
-  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "jousi-kaanteinen": "Tulos on kulmakertoimen käänteisluku. Kulmakerroin on suureen $l$ muutos jaettuna suureen $m$ muutoksella, ei toisin päin.",
+  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske pisteiden koordinaattien erotukset.",
   "jousi-vain-x2": "Jakajassa on vain $m_2$. Jakajaan tulee erotus $m_2-m_1$, kuten osoittajassa on erotus.",
-  "lampotila-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $T$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
-  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "lampotila-kaanteinen": "Tulos on kulmakertoimen käänteisluku. Kulmakerroin on suureen $T$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
+  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske pisteiden koordinaattien erotukset.",
   "lampotila-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus."
  }
 }

@@ -4,7 +4,7 @@
  "variantit": {
   "dp-lahestyy": {
    "tilanne": {
-    "juna": "Suurnopeusjuna soittaa vihellintä, jonka taajuus on ${{f0}}\\,\\text{Hz}$. Juna lähestyy radan vieressä seisovaa kuuntelijaa nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "juna": "Suurnopeusjuna antaa äänimerkin, jonka taajuus on ${{f0}}\\,\\text{Hz}$. Juna lähestyy radan vieressä seisovaa kuuntelijaa nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
     "kilpa": "Kilpa-auton moottorin äänen taajuus on ${{f0}}\\,\\text{Hz}$. Auto lähestyy kilparadan vieressä seisovaa katsojaa nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Laske havaittu taajuus.",
@@ -20,13 +20,13 @@
   },
   "dp-loittonee": {
    "tilanne": {
-    "juna": "Suurnopeusjuna soittaa vihellintä, jonka taajuus on ${{f0}}\\,\\text{Hz}$. Juna loittonee radan vieressä seisovasta kuuntelijasta nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "juna": "Suurnopeusjuna antaa äänimerkin, jonka taajuus on ${{f0}}\\,\\text{Hz}$. Juna loittonee radan vieressä seisovasta kuuntelijasta nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
     "kilpa": "Kilpa-auton moottorin äänen taajuus on ${{f0}}\\,\\text{Hz}$. Auto loittonee kilparadan vieressä seisovasta katsojasta nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Laske havaittu taajuus.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: havaittu taajuus $f$.",
-    "**Periaate.** Äänilähde liikkuu pois päin havaitsijasta, joten aaltorintamat ovat lähteen takana harvemmassa.",
+    "**Periaate.** Äänilähde liikkuu poispäin havaitsijasta, joten aaltorintamat ovat lähteen takana harvemmassa.",
     "**Kaava.** $f=f_0\\,\\dfrac{v}{v+v_\\text{L}}$",
     "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
     "**Sijoitus.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}+{{vl}}\\,\\text{m/s} }$",

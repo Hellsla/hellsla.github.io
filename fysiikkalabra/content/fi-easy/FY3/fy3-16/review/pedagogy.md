@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4c3f67117162f219
+CONTENT-HASH: 20cf4e5b1df38901
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: added model-or-measurement question is answered by the model answer and covered by a criterion; figures legible.
+Otsikko, menneen ajan kriteerit ja kuvan tekstivärin rivi.

@@ -67,7 +67,7 @@ $$ ja $n = \dfrac{1{,}874 \cdot 10^{-8}\,\text{C}}{1{,}602 \cdot 10^{-19}\,\text
 
 ### Yleisiä virheitä
 - Kulman sinissä käytetään koko etäisyyttä $8{,}0\,\text{cm}$ eikä puolta etäisyydestä. Silloin voimasta tulee kaksi kertaa liian suuri.
-- Sähköinen voima piirretään lankaa pitkin tai kohti toista palloa, vaikka samanmerkkiset varaukset hylkivät.
+- Sähköinen voima piirretään lankaa pitkin tai kohti toista palloa, vaikka samanmerkkiset varaukset hylkivät toisiaan.
 - Coulombin laista unohtuu etäisyyden neliö, tai etäisyys sijoitetaan senttimetreinä.
 - c-kohdassa ajatellaan, että varaus siirtyy kokonaan kolmanteen palloon tai pysyy ennallaan. Samanlaiset pallot kuitenkin jakavat varauksen tasan.
 - c-kohdassa ajatellaan, että palloon, jonka varaus on suurempi, vaikuttaa suurempi voima.
@@ -124,7 +124,7 @@ $$. Energia on pieni. Marginaali eli turvavara läpilyöntiin on kuitenkin vain 
 **Muunnokset:** Ei tarvita, koska suureet ovat SI-yksiköissä. Lopuksi $1\,\text{J} = 1000\,\text{mJ}$.
 **Sijoitus:** $C' = 5{,}6 \cdot 1{,}845 \cdot 10^{-10}\,\text{F} = 1{,}033 \cdot 10^{-9}\,\text{F}$, $U' = \dfrac{8{,}30 \cdot 10^{-7}\,\text{C}}{1{,}033 \cdot 10^{-9}\,\text{F}} = 803{,}6\,\text{V}$ ja $W' = \tfrac12 \cdot 8{,}30 \cdot 10^{-7}\,\text{C} \cdot 803{,}6\,\text{V} = 3{,}335 \cdot 10^{-4}\,\text{J} = 0{,}334\,\text{mJ}$
 **Vastaus:** $U' \approx 8{,}0 \cdot 10^{2}\,\text{V}$ ja $W' \approx 0{,}33\,\text{mJ}$. Vastauksessa on kaksi merkitsevää numeroa kuten arvossa $\varepsilon_\text{r} = 5{,}6$.
-**Järkevyys:** Sekä jännite että energia pienenevät $5{,}6$-kertaisesti: $\tfrac{4500\,\text{V}}{5{,}6} \approx 804\,\text{V}$ ja $\tfrac{1{,}87\,\text{mJ}}{5{,}6} \approx 0{,}33\,\text{mJ}$. Lasin sisällä kenttä on $\tfrac{804\,\text{V}}{0{,}00300\,\text{m}} \approx 0{,}27\,\text{MV/m}$. Se on paljon pienempi kuin lasin läpilyöntilujuus $14\,\text{MV/m}$.
+**Järkevyys:** Sekä jännite että energia jaetaan luvulla $5{,}6$: $\tfrac{4500\,\text{V}}{5{,}6} \approx 804\,\text{V}$ ja $\tfrac{1{,}87\,\text{mJ}}{5{,}6} \approx 0{,}33\,\text{mJ}$. Lasin sisällä kenttä on $\tfrac{804\,\text{V}}{0{,}00300\,\text{m}} \approx 0{,}27\,\text{MV/m}$. Se on paljon pienempi kuin lasin läpilyöntilujuus $14\,\text{MV/m}$.
 
 ### d)
 **Kysytty:** mihin energia meni, ja voiko irrotetun kondensaattorin levyihin koskea
@@ -578,7 +578,7 @@ E &= \dfrac{250\,\text{V} - 50\,\text{V}}{0{,}050\,\text{m} - 0{,}010\,\text{m}}
 \end{aligned}
 $$
 **Vastaus:** $E = 5{,}0\,\text{kV/m}$. Kenttä osoittaa positiivisesta levystä negatiiviseen levyyn. Potentiaali pienenee siihen suuntaan, eli $x$-akselia vastaan. Tuloksessa on kaksi merkitsevää numeroa, kuten luetuissa arvoissa.
-**Järkevyys:** Koko levyvälillä $250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$. Tulos on sama, kuten homogeenisessa kentässä pitääkin. Levyt ovat tyhjiössä, joten ilman läpilyönti ei rajoita kenttää. Vertailuksi: kenttä on vain noin $0{,}2\,\%$ ilman läpilyöntikentästä, noin $3\,\text{MV/m}$, joten se on helppo tuottaa.
+**Järkevyys:** Koko levyvälillä $250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$. Tulos on sama, kuten homogeenisessa kentässä pitääkin. Levyt ovat tyhjiössä, joten ilman läpilyönti ei rajoita kenttää. Vertailuksi: kenttä on vain noin $0{,}2\,\%$ ilman läpilyöntilujuudesta, noin $3\,\text{MV/m}$, joten se on helppo tuottaa.
 
 ### b)
 **Annettu:** $E = 5{,}0\,\text{kV/m}$ a-kohdasta. Alfahiukkasen varaus on $q = +2e = 2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C}$ ja massa $m = 6{,}645 \cdot 10^{-27}\,\text{kg}$. Vain sähköinen voima vaikuttaa.

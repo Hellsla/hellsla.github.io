@@ -6,7 +6,7 @@
    "tilanne": {
     "ilmapallo": "Ilmapallo tuodaan kylmästä lämpimään. Sen tilavuus on aluksi $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Lämpimässä ilman lämpötila on $ {{tb}}\\,\\text{K}$. Paine pysyy vakiona ja ilmamäärä ennallaan.",
     "manta": "Sylinterissä on kaasua, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Kaasua lämmitetään männän liikkuessa vapaasti, kunnes lämpötila on $ {{tb}}\\,\\text{K}$. Paine pysyy vakiona.",
-    "astia": "Joustavan kannen sulkemassa astiassa on ilmaa, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Astia lämmitetään lämpötilaan $ {{tb}}\\,\\text{K}$ kannen liikkuessa vapaasti. Paine pysyy vakiona."
+    "astia": "Joustavalla kannella suljetussa astiassa on ilmaa, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Astia lämmitetään lämpötilaan $ {{tb}}\\,\\text{K}$ kannen liikkuessa vapaasti. Paine pysyy vakiona."
    },
    "kysymys": "Laske kaasun tilavuus lämmityksen jälkeen yksikössä $\\text{L}$.",
    "ratkaisu": [

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 33f3fcd8107c1adf
+CONTENT-HASH: 32fb0633e85ec4b6
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Järkevyys-rivit P/U ≈ I ja UI ≈ P tarkistavat vain laskun; teho-mA-variantin suuruusluokkatarkistus on parempi malli.
-- Moottori nostaa kuormaa: sähkö- ja mekaaninen teho sekoittuvat, mutta kysytty on sähköteho.
+None.
 
 ## Checked
-Kierros 2: ei Blocking-kohtia aiemmin; pohjan ja tekstien muutokset luettu (watteina, yksikkö), ei uusia ongelmia. Hash alussa ja lopussa sama.
+- 2 changed template rows read.
+- significant figures checked against the template (U 2, I 3 in mA variant).

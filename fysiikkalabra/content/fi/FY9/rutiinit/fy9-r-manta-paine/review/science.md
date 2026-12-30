@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bea533113ccb1954
+CONTENT-HASH: c6bc0b2d90e1e576
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-
 None.
 
 ## Polish
-
-- `mp-m-ei-muunnosta` now means kPa converted, cm² not. "Muunna myös neliösenttimetrit neliömetreiksi" would name only that slip.
+None.
 
 ## Checked
-
-- Delta review, round 2: the earlier Blocking item is fixed. The `mp-m-ei-g` feedback now names both the units and the division by g. It is true for a student who left g out (Δp·A/10) and for one who converted nothing (Δp·A/g), whose values are only 1.9 % apart. fi, en and fi-easy agree.
-- Δp in pascals and A in square metres give m = Δp·A/g in kilograms: right.
-- Changed error formula `mp-m-ei-muunnosta` (Δp·1000·A/g): right for kPa converted and cm² not converted.
-- Round 1, formulas unchanged since: all 900 rows and 12 tests recomputed with my own formulas, 0 mismatches.
+- Force balance of the piston at rest: gas force = air-pressure force + weight; forces are no longer mixed with pressures.

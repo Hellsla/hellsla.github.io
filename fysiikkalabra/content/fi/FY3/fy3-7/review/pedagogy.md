@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a119d8217d0478c5
+CONTENT-HASH: 89d85ef571955e17
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: härmistyminen, summary conditions, piston note and the model/measurement request (with criterion and model answer) are clear; figures and simulation legible.
+Lesson-rivit, ennusteet, kokeiden ohjeet, check-kohdat, mallivastaus ja kalvojen uudet rivit (kielen osalta).

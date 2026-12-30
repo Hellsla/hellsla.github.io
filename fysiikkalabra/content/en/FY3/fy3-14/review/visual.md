@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f7fd036f4b7dc9b3
+CONTENT-HASH: adff3e7a7e61da79
 
 ## Blocking
+None.
 
 ## Polish
+- inquiry.json koe-oikea: table value $333\,\text{kJ/kg}$, elsewhere in the chapter $334$ -> use one value and match the percentage.
 
 ## Checked
-- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.
+koe-oikea avattuna mallivastauksineen 390 px.

@@ -475,7 +475,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka suuri teho muuttuu jatkojohdossa sisäenergiaksi?",
+          "text": "Kuinka suurella teholla sähköenergiaa muuttuu jatkojohdossa sisäenergiaksi?",
           "answer": {
             "value": 114.0,
             "unit": "W",
@@ -1027,7 +1027,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri teho muuttuu renkaassa keskimäärin sisäenergiaksi?",
+          "text": "Kuinka suurella teholla sähköenergiaa muuttuu renkaassa keskimäärin sisäenergiaksi?",
           "answer": {
             "value": 1.06,
             "unit": "mW",
@@ -1060,7 +1060,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa, rengasta katsotaan ylhäältä. Mihin suuntaan renkaan virta kiertää, ja miksi? Miksi virta ei estä vuota muuttumasta kokonaan? Mistä renkaan sisäenergia on peräisin?",
+          "text": "Rengasta katsotaan ylhäältä hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa. Mihin suuntaan renkaan virta kiertää, ja miksi? Miksi virta ei estä vuota muuttumasta kokonaan? Mistä renkaan sisäenergia on peräisin?",
           "criteria": [
             {
               "text": "Lenzin laki: induktiovirran oma magneettikenttä vastustaa vuon muutosta. Vuo ylöspäin kasvaa. Siksi renkaan oma kenttä osoittaa renkaan sisällä alaspäin.",
@@ -1406,7 +1406,7 @@
           "text": "Tiedotteen mukaan kallioperän lämpö tulee radioaktiivisista hajoamisista. Selitä, miten hajoaminen lämmittää kalliota.",
           "criteria": [
             {
-              "text": "Hajoamisessa vapautuu energiaa. Se on hiukkasten ja säteilyn liike-energiaa.",
+              "text": "Hajoamisessa vapautuu energiaa. Se on hiukkasten liike-energiaa ja gammasäteilyn energiaa.",
               "tag": "concept",
               "points": 1
             },
