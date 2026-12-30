@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3554d4078d8cc113
+CONTENT-HASH: 2c39552645bea408
 
 ## Blocking
 
@@ -10,6 +10,7 @@ CONTENT-HASH: 3554d4078d8cc113
 - content/fi-easy/FY8/fy8-12/inquiry.json:274 — viisi 5 minuutin mittausta vie noin puoli tuntia, eikä kestoa sanota — "Varaa noin 30 minuuttia."
 
 ## Checked
-- Full packet, round 1: learning path, predictions before the experiments, guided sim experiments, staged example, hints and mistake feedback, checks and exit ticket fit the slot.
-- Figures and simulation (contact sheets 1-2) legible at phone width; the rest of the lesson text raised no new finding.
-- koe-kcl (captures): optional, after the conclusion inside Lisää tutkittavaa; controls background, table salt, paper and aluminium; can refute a beta conclusion; example data and troubleshooting open only after the student's answer; fits 390 px.
+- Delta round 2: only the last troubleshooting bullet of the KCl model answer changed.
+- The new bullet is grammatical and clearer: the meter's unsuitability for beta radiation is now a separate cause from another nearby source.
+- The model answer still opens only after the student's own answer; no change to prompt, criteria, data or activity order.
+- The earlier polish items are unchanged and do not block.
