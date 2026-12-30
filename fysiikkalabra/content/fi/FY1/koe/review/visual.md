@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e665e54eb7580443
+CONTENT-HASH: 15aaddd92a9dd9ae
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fi-360 capture — the coordinate pairs break after the semicolon on a phone — keep each pair together if the renderer allows it.
+- [Minor] fi-360 capture (earlier) — coordinate pairs break after the semicolon on a phone — keep each pair together if the renderer allows it.
 
 ## Checked
-- Mode delta (text only): diff of the reworded "reading the graph" sentences in solutions.md; the earlier Important finding is fixed.
-- No new captures; layout judgement and Polish note rest on the previous captures of this step. The rest of the page was not re-reviewed.
+- Mode: delta (parts 1 e, 1 j, solutions, common-errors line).
+- koe-1e-fi, koe-1j-fi, koe-1ej-ratkaisu-fi at 390 and 1280 opened: powers and fraction render, nothing clipped, approved Finnish has no errors.
+- Coordinate-pair note rests on earlier captures.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

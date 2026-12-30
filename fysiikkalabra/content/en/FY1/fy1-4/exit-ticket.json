@@ -6,5 +6,9 @@
   {
     "q": "The line fitted to the measurements crosses the $y$-axis at $b = 80\\,\\text{g}$. What does $b$ tell you, when $y$ is the combined mass of a measuring cylinder and a liquid and $x$ is the volume of the liquid? Is the mass directly proportional to the volume?",
     "a": "The constant term $b$ is the combined mass when there is $0\\,\\text{ml}$ of liquid, that is, the mass of the empty measuring cylinder, $80\\,\\text{g}$. The combined mass is not directly proportional to the volume, because the line does not pass through the origin: doubling the volume does not double the combined mass."
+  },
+  {
+    "q": "A straight line has been fitted to measurement points. At the beginning and the end of the series the points are above the line, and in the middle they are below it. What can you conclude from this?",
+    "a": "A linear model does not fit. Random error would scatter the points on both sides of the line without any pattern, but here the deviations depend on where you are: the points form a curve. A different kind of model has to be found for the dependence."
   }
 ]

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fc743feab16724c4
+CONTENT-HASH: 48e70d6801fa137d
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY1/fy1-4/inquiry.json:134,154,188 — the intros now say "record the simulation readings", but the button is still "Record measurement" (shared lang file) — a student will find it; align the wording if the label is ever revised.
+- Still open, not rechecked: inquiry.json:134,154,188 say "record the simulation readings" but the button reads "Record measurement".
 
 ## Checked
-- batch delta review: the three experiment intros stay clear (what to vary, record three times, include the smallest d); nothing disclosed; consistent with the commit order.
+Mode: delta. Third exit question (fy1-4): asks the student to interpret a pattern in the deviations, answer hidden until opened, answer explains why random error would not do this; builds on the residual idea the lesson's investigation already works with. Readable at 390 px.
