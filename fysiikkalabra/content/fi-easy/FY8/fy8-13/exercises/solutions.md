@@ -345,9 +345,9 @@ $$. Tämä perustuu vain uloimpaan mittaukseen, ja keskiarvomenetelmä antaa hie
 ## fy8-13-L2-07
 **Annettu:** maksan massa $m = 1{,}8\,\text{kg}$, absorboitunut energia $E = 0{,}63\,\text{mJ}$, alfasäteilyn painotuskerroin $w_\text{R} = 20$
 
-**Kysytty:** a) oppilaan virhe, b) maksan ekvivalenttiannos $H_\text{T}$ millisieverteinä
+**Kysytty:** a) opiskelijan virhe, b) maksan ekvivalenttiannos $H_\text{T}$ millisieverteinä
 
-**Periaate:** Oppilaan absorboitunut annos $0{,}35\,\text{mGy}$ on oikein. Ekvivalenttiannosta varten se pitää kuitenkin kertoa säteilyn painotuskertoimella. Alfasäteily vaurioittaa soluja samalla absorboituneella annoksella $20$ kertaa enemmän kuin gammasäteily.
+**Periaate:** Opiskelijan absorboitunut annos $0{,}35\,\text{mGy}$ on oikein. Ekvivalenttiannosta varten se pitää kuitenkin kertoa säteilyn painotuskertoimella. Alfasäteily vaurioittaa soluja samalla absorboituneella annoksella $20$ kertaa enemmän kuin gammasäteily.
 
 **Kaava:** $D = \dfrac{E}{m}$ ja $H_\text{T} = w_\text{R} D$
 
@@ -357,7 +357,7 @@ $$. Tämä perustuu vain uloimpaan mittaukseen, ja keskiarvomenetelmä antaa hie
 
 **Vastaus:** $7{,}0\,\text{mSv}$. Vastauksessa on kaksi merkitsevää numeroa, kuten energiassa $0{,}63\,\text{mJ}$ ja massassa $1{,}8\,\text{kg}$.
 
-**Mallivastaus kohtaan a):** Gray ja sievert eivät ole sama asia, vaikka molemmat ovat muotoa $\tfrac{\text{J}}{\text{kg}}$. Gray mittaa absorboitunutta energiaa massaa kohti. Sievert ottaa huomioon säteilylajin. Alfasäteilyn painotuskerroin on $20$, joten oppilaan olisi pitänyt kertoa annos luvulla $20$. Hänen vastauksensa $0{,}35\,\text{mSv}$ on $20$ kertaa liian pieni.
+**Mallivastaus kohtaan a):** Gray ja sievert eivät ole sama asia, vaikka molemmat ovat muotoa $\tfrac{\text{J}}{\text{kg}}$. Gray mittaa absorboitunutta energiaa massaa kohti. Sievert ottaa huomioon säteilylajin. Alfasäteilyn painotuskerroin on $20$, joten opiskelijan olisi pitänyt kertoa annos luvulla $20$. Hänen vastauksensa $0{,}35\,\text{mSv}$ on $20$ kertaa liian pieni.
 
 **Järkevyys:** Ekvivalenttiannos $7{,}0\,\text{mSv}$ on $20$-kertainen absorboituneeseen annokseen $0{,}35\,\text{mGy}$ verrattuna, kuten alfasäteilylle kuuluu. Gammasäteilystä sama absorboitunut annos antaisi vain $0{,}35\,\text{mSv}$.
 
@@ -461,7 +461,7 @@ Järkevyys: $2\,\text{mSv}$ on noin kolmasosa suomalaisen keskimääräisestä v
 
 **Periaate:** Annokset eri lähteistä lasketaan yhteen. Siksi osuus saadaan jakamalla lähteen annos kokonaisannoksella. Kun annosnopeus pysyy samana, annos on annosnopeus kertaa aika, $H = \dot{H} t$. Tämä on vain arvio, koska mittari ei näytä koko annosta.
 
-**Mallivastaus a):** Valitset itse, mitkä lähteet kirjaat. Esimerkissä suurin lähde on sisäilman radon $4\,\text{mSv}$. Toiseksi suurin on muu luonnon säteily (maaperä ja rakennusaineet, ruoka ja avaruudesta tuleva säteily) $1{,}1\,\text{mSv}$. Kolmas on lääketieteellinen käyttö $0{,}76\,\text{mSv}$. Raportin mukaan radonin osuus on noin kaksi kolmasosaa kokonaisannoksesta.
+**Mallivastaus a):** Raportista kirjataan kolme suurinta lähdettä. Suurin lähde on sisäilman radon $4\,\text{mSv}$. Toiseksi suurin on muu luonnon säteily (maaperä ja rakennusaineet, ruoka ja avaruudesta tuleva säteily) $1{,}1\,\text{mSv}$. Kolmas on lääketieteellinen käyttö $0{,}76\,\text{mSv}$. Raportin mukaan radonin osuus on noin kaksi kolmasosaa kokonaisannoksesta.
 
 **Kaava:** $\text{osuus} = \dfrac{H_\text{radon}}{H_\text{yht}} \cdot 100\,\%$ ja $H = \dot{H} t$
 

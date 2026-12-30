@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: a4443ce80b2a5dee
+CONTENT-HASH: f31230ed19977a8b
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] exercises/solutions.md, fy8-9-L2-09 Answer — the sentence "noin $71\,\text{s}$, …" starts in lower case under the heading — write "Noin …".
 
 ## Checked
-- Delta: own 390 px capture from the built preview, solution open, fy8-9-L2-09: the new answer and uncertainty sentence.
-- The square root, $\pm 5\,\text{s}$ and decimals render; no clipping, page width 390.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: all changed Finnish rows of this part read in the diff; captures opened: contact-1.

@@ -69,7 +69,7 @@
         },
         {
           "text": "Jokainen fotoni kulkee kuulan tavoin vain toisen raon kautta, ja raidat syntyvät raon reunoista heijastuneista fotoneista.",
-          "feedback": "Kuulamallissa osumat jakautuisivat kahden rakokuvion summaksi eikä tummia raitoja syntyisi. Havaitut tummat raidat, joihin osuu lähes lainkaan fotoneja, eivät sovi tähän malliin."
+          "feedback": "Kuulamallissa osumat jakautuisivat kahden rakokuvion summaksi eikä tummia raitoja syntyisi. Havaitut tummat raidat, joihin ei osu juuri lainkaan fotoneja, eivät sovi tähän malliin."
         }
       ]
     },
@@ -84,7 +84,7 @@
     {
       "id": "fy8-4-L1-08",
       "level": 1,
-      "text": "Oppilas väittää: ”Fotonilla ei ole massaa, joten sillä ei ole liikemäärää. Siksi valo ei voi työntää peiliä, johon se heijastuu.” Mikä oppilaan päättelyssä on virheellistä?",
+      "text": "Opiskelija väittää: ”Fotonilla ei ole massaa, joten sillä ei ole liikemäärää. Siksi valo ei voi työntää peiliä, johon se heijastuu.” Mikä opiskelijan päättelyssä on virheellistä?",
       "kind": [
         "error",
         "concept"
@@ -95,7 +95,7 @@
       "choices": [
         {
           "text": "Fotonilla on pieni nollasta poikkeava massa, ja juuri massa tekee siitä liikemäärän kantajan, joka työntää peiliä.",
-          "feedback": "Fotonilla ei ole massaa. Sen liikemäärä johtuu energiasta, ei massasta, joten korjaus ei saa lisätä fotonille massaa."
+          "feedback": "Fotonilla ei ole massaa. Sen liikemäärä johtuu energiasta, ei massasta, joten opiskelijan päättelyä ei voi korjata antamalla fotonille massaa."
         },
         {
           "text": "Peiliä työntää valon lämpö eikä fotonien liikemäärä, joten liikemäärää ei tarvita työnnön selittämiseen.",
@@ -137,7 +137,7 @@
       "unit": "%",
       "tolerance": 0.03,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Hiukkasten ominaisuuksia*."
+        "Arvo löytyy MAFY-taulukosta *Hiukkasten ominaisuuksia*."
       ]
     },
     {
@@ -215,7 +215,7 @@
     {
       "id": "fy8-4-L2-05",
       "level": 2,
-      "text": "Kaksoisrakokokeessa yksittäiset fotonit rekisteröidään varjostimella, joka on jaettu seitsemään yhtä leveään kaistaan. Taulukossa on kunkin kaistan osumamäärä, kun osumia on kertynyt yhteensä $N = 50$, $N = 500$ ja $N = 5000$. Kaista 4 on varjostimen keskellä.\n\na) Laske kaistan 4 osumien osuus kaikista osumista prosentteina kullakin kolmella $N$:n arvolla.\n\nb) Kuinka moninkertainen osumamäärä kaistalla 4 on kaistaan 3 verrattuna, kun $N = 5000$?\n\nc) Mikä pienin taulukon $N$:n arvo riittää siihen, että kirkkaat ja tummat kaistat erottuvat selvästi toisistaan? Perustele osumamäärillä.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kaksoisrakokokeessa yksittäiset fotonit rekisteröidään varjostimella, joka on jaettu seitsemään yhtä leveään kaistaan. Taulukossa on kunkin kaistan osumamäärä, kun osumia on kertynyt yhteensä $N = 50$, $N = 500$ ja $N = 5000$. Kaista 4 on varjostimen keskellä.\n\na) Laske kaistan 4 osumien osuus kaikista osumista prosentteina kullakin kolmella $N$:n arvolla.\n\nb) Kuinka moninkertainen osumamäärä kaistalla 4 on kaistaan 3 verrattuna, kun $N = 5000$?\n\nc) Mikä on pienin taulukon $N$:n arvo, jolla kirkkaat ja tummat kaistat erottuvat selvästi toisistaan? Perustele osumamäärillä.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"
@@ -323,7 +323,7 @@
     {
       "id": "fy8-4-L2-07",
       "level": 2,
-      "text": "Oppilas laskee punaisen laserin fotonivirran näin: ”Aallonpituus on $633\\,\\text{nm}$ ja teho $2{,}0\\,\\text{mW}$. Yhden fotonin energia on $hf = \\dfrac{hc}{\\lambda}$. Sijoitan aallonpituudeksi $633$ ja saan $hf = 3{,}14 \\cdot 10^{-28}\\,\\text{J}$. Fotoneja tulee sekunnissa $\\dfrac{N}{t} = \\dfrac{P}{hf} = 6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$.”\n\na) Missä oppilaan laskussa on virhe? Mistä voi päätellä jo ennen laskua, ettei tulos $6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$ voi olla oikea? Vertaa luvussa mainittuun $1\\,\\text{mW}$:n laserosoittimeen, joka lähettää noin $3 \\cdot 10^{15}$ fotonia sekunnissa.\n\nb) Laske fotonien lukumäärä sekunnissa oikein.\n\nAnna b)-kohdan tulos vastauslaatikkoon yksikössä $10^{15}\\,\\tfrac{1}{\\text{s}}$.",
+      "text": "Opiskelija laskee punaisen laserin fotonivirran näin: ”Aallonpituus on $633\\,\\text{nm}$ ja teho $2{,}0\\,\\text{mW}$. Yhden fotonin energia on $hf = \\dfrac{hc}{\\lambda}$. Sijoitan aallonpituudeksi $633$ ja saan $hf = 3{,}14 \\cdot 10^{-28}\\,\\text{J}$. Fotoneja tulee sekunnissa $\\dfrac{N}{t} = \\dfrac{P}{hf} = 6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$.”\n\na) Missä opiskelijan laskussa on virhe? Mistä voi päätellä jo ennen laskua, ettei tulos $6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$ voi olla oikea? Vertaa luvussa mainittuun $1\\,\\text{mW}$:n laserosoittimeen, joka lähettää noin $3 \\cdot 10^{15}$ fotonia sekunnissa.\n\nb) Laske fotonien lukumäärä sekunnissa oikein.\n\nAnna b)-kohdan tulos vastauslaatikkoon yksikössä $10^{15}\\,\\tfrac{1}{\\text{s}}$.",
       "kind": [
         "error"
       ],
@@ -338,7 +338,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Röntgenfotoni, jonka energia on $17{,}4\\,\\text{keV}$, siroaa grafiitin lähes vapaasta, aluksi levossa olevasta elektronista. Sironnassa elektroni saa liike-energian $0{,}55\\,\\text{keV}$. Arvot ovat esimerkkiarvoja.\n\nMiten sironneen fotonin aallonpituus $\\lambda'$ vertautuu tulevan fotonin aallonpituuteen $\\lambda$?",
+      "text": "Röntgenfotoni, jonka energia on $17{,}4\\,\\text{keV}$, siroaa grafiitin lähes vapaasta, aluksi levossa olevasta elektronista. Sironnassa elektroni saa liike-energian $0{,}55\\,\\text{keV}$. Arvot ovat esimerkkiarvoja.\n\nOnko sironneen fotonin aallonpituus $\\lambda'$ lyhyempi, yhtä suuri vai pidempi kuin tulevan fotonin aallonpituus $\\lambda$?",
       "answer": "Aallonpituus $\\lambda'$ on pidempi kuin $\\lambda$.",
       "unit": "",
       "tolerance": 0.02,
@@ -357,7 +357,7 @@
           "feedback": "Tämä on aaltomallin ennuste, jota mittaukset eivät tue. Compton havaitsi, että sironneen säteilyn aallonpituus muuttuu ja muutos kasvaa sirontakulman mukana."
         }
       ],
-      "reason_prompt": "Mikä perustelu selittää vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Sironneen fotonin energia on pienempi kuin tulevan, ja fotonin energia on suoraan verrannollinen sen aallonpituuteen.",
@@ -396,7 +396,7 @@
     {
       "id": "fy8-4-L3-01",
       "level": 3,
-      "text": "Laserjäähdytyksessä natriumatomia vastaan suunnataan laservaloa, jonka aallonpituus on $589\\,\\text{nm}$. Atomi imee fotonin kerrallaan, ja jokainen fotoni pienentää atomin liikemäärää fotonin liikemäärän verran.\n\nNatriumatomin massa on $3{,}82 \\cdot 10^{-26}\\,\\text{kg}$, ja sen nopeus on aluksi $3{,}00 \\cdot 10^{2}\\,\\text{m/s}$.\n\nKuinka monta fotonia atomin on imettävä, jotta se pysähtyy? Oleta, että kaikki fotonit tulevat suoraan vastaan, ja jätä atomin uudelleen lähettämien fotonien vaikutus huomiotta, koska ne lähtevät satunnaisiin suuntiin. Anna vastaus yksikössä $10^{4}$.",
+      "text": "Laserjäähdytyksessä natriumatomia vastaan suunnataan laservaloa, jonka aallonpituus on $589\\,\\text{nm}$. Atomi absorboi yhden fotonin kerrallaan, ja jokainen fotoni pienentää atomin liikemäärää fotonin liikemäärän verran.\n\nNatriumatomin massa on $3{,}82 \\cdot 10^{-26}\\,\\text{kg}$, ja sen nopeus on aluksi $3{,}00 \\cdot 10^{2}\\,\\text{m/s}$.\n\nKuinka monta fotonia atomin on absorboitava, jotta se pysähtyy? Oleta, että kaikki fotonit tulevat suoraan vastaan, ja jätä atomin uudelleen lähettämien fotonien vaikutus huomiotta, koska ne lähtevät satunnaisiin suuntiin. Anna vastaus yksikössä $10^{4}$.",
       "answer": 1.02,
       "unit": "10⁴",
       "tolerance": 0.02

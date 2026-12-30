@@ -194,7 +194,7 @@
       "kind": [
         "data"
       ],
-      "text": "Oppilaat mittasivat barium-$137\\text{m}$-näytteen pulssimääriä Geiger-mittarilla. Mittaus kesti $400\\,\\text{s}$, ja pulsseja laskettiin $10\\,\\text{s}$:n jaksoissa (esimerkkiaineisto). Taustasäteily mitattiin erikseen ilman näytettä. Sitä tuli keskimäärin $8$ pulssia $10\\,\\text{s}$:n jaksossa.\n\na) Vähennä taustan osuus jokaisesta mittaustuloksesta ja laske nettopulssimäärät. Nettopulssimäärä on näytteen oma pulssimäärä ilman taustaa.\n\nb) Määritä näytteen puoliintumisaika nettopulssimäärien avulla. Voit käyttää tätä tietoa: $320\\,\\text{s}$:n kohdalla nettopulssimäärä on pudonnut hieman alle neljäsosaan alkuarvostaan. Se on noin $23\\,\\%$ alkuarvosta.\n\nVastauslaatikkoon tulee kohdan b) tulos sekunteina.",
+      "text": "Opiskelijat mittasivat barium-$137\\text{m}$-näytteen pulssimääriä Geiger-mittarilla. Mittaus kesti $400\\,\\text{s}$, ja pulsseja laskettiin $10\\,\\text{s}$:n jaksoissa (esimerkkiaineisto). Taustasäteily mitattiin erikseen ilman näytettä. Sitä tuli keskimäärin $8$ pulssia $10\\,\\text{s}$:n jaksossa.\n\na) Vähennä taustan osuus jokaisesta mittaustuloksesta ja laske nettopulssimäärät. Nettopulssimäärä on näytteen oma pulssimäärä ilman taustaa.\n\nb) Määritä näytteen puoliintumisaika nettopulssimäärien avulla. Voit käyttää tätä tietoa: $320\\,\\text{s}$:n kohdalla nettopulssimäärä on pudonnut hieman alle neljäsosaan alkuarvostaan. Se on noin $23\\,\\%$ alkuarvosta.\n\nVastauslaatikkoon tulee kohdan b) tulos sekunteina.",
       "answer": 149,
       "unit": "s",
       "tolerance": 0.06,
@@ -259,7 +259,7 @@
         "data",
         "error"
       ],
-      "text": "Radioaktiivisen näytteen pulssimääriä mitattiin $30\\,\\text{s}$:n välein, ja pulsseja laskettiin $10\\,\\text{s}$:n jaksoissa (esimerkkiaineisto). Taustasäteilyä tuli erikseen mitattuna $20$ pulssia $10\\,\\text{s}$:n jaksossa.\n\nOppilas ratkaisi puoliintumisajan näin: ”Alussa pulssimäärä on $200$, joten puolet siitä on $100$. Taulukon mukaan pulssimäärä on $100$ noin $70\\,\\text{s}$:n kohdalla, joten puoliintumisaika on $70\\,\\text{s}$.”\n\na) Määritä näytteen puoliintumisaika oikein niin, että vähennät taustan.\n\nb) Selitä, miksi oppilaan tulos on liian suuri.\n\nVastauslaatikkoon tulee kohdan a) tulos sekunteina.",
+      "text": "Radioaktiivisen näytteen pulssimääriä mitattiin $30\\,\\text{s}$:n välein, ja pulsseja laskettiin $10\\,\\text{s}$:n jaksoissa (esimerkkiaineisto). Taustasäteilyä tuli erikseen mitattuna $20$ pulssia $10\\,\\text{s}$:n jaksossa.\n\nOpiskelija ratkaisi puoliintumisajan näin: ”Alussa pulssimäärä on $200$, joten puolet siitä on $100$. Taulukon mukaan pulssimäärä on $100$ noin $70\\,\\text{s}$:n kohdalla, joten puoliintumisaika on $70\\,\\text{s}$.”\n\na) Määritä näytteen puoliintumisaika oikein niin, että vähennät taustan.\n\nb) Selitä, miksi opiskelijan tulos on liian suuri.\n\nVastauslaatikkoon tulee kohdan a) tulos sekunteina.",
       "answer": 60,
       "unit": "s",
       "tolerance": 0.05,
@@ -311,7 +311,7 @@
         "data",
         "experiment"
       ],
-      "text": "Taustasäteily mitattiin Geiger-mittarilla ilman näytettä kymmenessä peräkkäisessä $10\\,\\text{s}$:n jaksossa (esimerkkiaineisto). Pulssimäärien summa on $80$. Sen jälkeen mittarin lähelle tuotiin radioaktiivinen näyte. Yhdessä $10\\,\\text{s}$:n jaksossa saatiin $340$ pulssia.\n\na) Laske taustan keskimääräinen pulssimäärä $10\\,\\text{s}$:n jaksossa.\n\nb) Laske näytteen aiheuttama nettopulssitaajuus pulsseina sekunnissa.\n\nc) Pulssimäärä vaihtelee satunnaisesti. Vaihtelua kuvaava keskihajonta on noin $\\sqrt{N}$. Siksi tulos ilmoitetaan muodossa $N \\pm \\sqrt{N}$. Laske pulssimäärän $340$ suhteellinen vaihtelu prosentteina. Arvioi, miksi taustan vaihtelu $5$–$11$ pulssia ei muuta nettotulosta merkittävästi.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Taustasäteily mitattiin Geiger-mittarilla ilman näytettä kymmenessä peräkkäisessä $10\\,\\text{s}$:n jaksossa (esimerkkiaineisto). Pulssimäärien summa on $80$. Sen jälkeen mittarin lähelle tuotiin radioaktiivinen näyte. Yhdessä $10\\,\\text{s}$:n jaksossa saatiin $340$ pulssia.\n\na) Laske taustan keskimääräinen pulssimäärä $10\\,\\text{s}$:n jaksossa.\n\nb) Laske näytteen aiheuttama nettopulssitaajuus pulsseina sekunnissa.\n\nc) Pulssimäärä vaihtelee satunnaisesti. Vaihtelua kuvaava keskihajonta on noin $\\sqrt{N}$. Siksi tulos ilmoitetaan muodossa $N \\pm \\sqrt{N}$. Laske pulssimäärän $340$ suhteellinen vaihtelu prosentteina. Perustele, miksi taustan vaihtelu $5$–$11$ pulssia ei muuta nettotulosta merkittävästi.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "answer": 33.2,
       "unit": "1/s",
       "tolerance": 0.02,

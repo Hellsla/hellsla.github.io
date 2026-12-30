@@ -72,7 +72,7 @@
         {
           "text": "Gray mittaa absorboitunutta energiaa massaa kohti, ja sievert painottaa sitä säteilylajin ja kudoksen mukaan.",
           "correct": true,
-          "feedback": "Oikein: absorboitunut annos $D = \\tfrac{E}{m}$ on fysikaalinen suure. Ekvivalenttiannoksessa sen kertoo säteilyn painotuskerroin $w_\\text{R}$ ja efektiivisessä annoksessa vielä kudoksen painotuskerroin $w_\\text{T}$, joten sievert kuvaa keskimääräistä pitkän aikavälin terveysriskiä."
+          "feedback": "Oikein: absorboitunut annos $D = \\tfrac{E}{m}$ on fysikaalinen suure. Kun se kerrotaan säteilyn painotuskertoimella $w_\\text{R}$, saadaan ekvivalenttiannos, ja kun lisäksi otetaan huomioon kudoksen painotuskerroin $w_\\text{T}$, saadaan efektiivinen annos. Siksi sievert kuvaa keskimääräistä pitkän aikavälin terveysriskiä."
         },
         {
           "text": "Gray kuvaa vain gammasäteilyä ja sievert vain alfasäteilyä, koska säteilylajit absorboituvat eri tavalla.",
@@ -119,7 +119,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{J}$",
-          "feedback": "Oikein: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, joten $E = Dm = 420\\,\\text{J}$. Kerroin 4,2 on yli noin $3$ ($\\sqrt{10} \\approx 3{,}2$), joten suuruusluokka on $10^{3}\\,\\text{J}$.",
+          "feedback": "Oikein: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, joten $E = Dm = 420\\,\\text{J}$. Kerroin 4,2 on suurempi kuin raja, joka on noin $3$ ($\\sqrt{10} \\approx 3{,}2$), joten suuruusluokka on $10^{3}\\,\\text{J}$.",
           "correct": true
         },
         {
@@ -133,12 +133,12 @@
     {
       "id": "fy8-13-L2-01",
       "level": 2,
-      "text": "Kilpirauhasen radiojoditutkimuksessa, jossa käytetään beetasäteilyä lähettävää jodi-131:tä, potilaan kilpirauhanen, jonka massa on $20\\,\\text{g}$, absorboi beetasäteilystä energiaa $0{,}60\\,\\text{mJ}$. Beetasäteilyn painotuskerroin on $1$ ja kilpirauhasen kudoksen painotuskerroin $0{,}04$. Muut kudokset eivät saa annosta. Kuinka suuri on potilaan efektiivinen annos? Anna vastaus millisieverteinä.",
+      "text": "Kilpirauhasen radiojoditutkimuksessa käytetään beetasäteilyä lähettävää jodi-131:tä. Potilaan kilpirauhasen massa on $20\\,\\text{g}$, ja se absorboi beetasäteilystä energiaa $0{,}60\\,\\text{mJ}$. Beetasäteilyn painotuskerroin on $1$ ja kilpirauhasen kudoksen painotuskerroin $0{,}04$. Muut kudokset eivät saa annosta. Kuinka suuri on potilaan efektiivinen annos? Anna vastaus millisieverteinä.",
       "answer": 1.2,
       "unit": "mSv",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 30, "feedback": "Laskit annoksen kilpirauhaseen. Efektiivinen annos huomioi myös, mitä kudosta säteilytettiin."}
+        {"value": 30, "feedback": "Laskit kilpirauhasen ekvivalenttiannoksen. Efektiivisessä annoksessa otetaan huomioon myös, mikä kudos sai säteilyä."}
       ]
     },
     {
@@ -157,7 +157,7 @@
     {
       "id": "fy8-13-L2-03",
       "level": 2,
-      "text": "STUKin mukaan suomalaisten asuntojen keskimääräinen radonpitoisuus on $94\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$, ja siitä aiheutuu keskimäärin noin $4{,}0\\,\\text{mSv}$ efektiivinen annos vuodessa.\n\nKuinka suuren vuosiannoksen radonista saa asukas, jonka kodin pitoisuus on asuntojen viitearvo $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$? Oletetaan, että annos on suoraan verrannollinen pitoisuuteen ja että asukas viettää kotona yhtä paljon aikaa kuin keskimäärin. Anna vastaus millisieverteinä.",
+      "text": "STUKin mukaan suomalaisten asuntojen keskimääräinen radonpitoisuus on $94\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$, ja siitä aiheutuu keskimäärin noin $4{,}0\\,\\text{mSv}$:n efektiivinen annos vuodessa.\n\nKuinka suuren vuosiannoksen radonista saa asukas, jonka kodin pitoisuus on asuntojen viitearvo $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$? Oletetaan, että annos on suoraan verrannollinen pitoisuuteen ja että asukas viettää kotona yhtä paljon aikaa kuin keskimäärin. Anna vastaus millisieverteinä.",
       "answer": 13,
       "unit": "mSv",
       "tolerance": 0.02
@@ -246,7 +246,7 @@
     {
       "id": "fy8-13-L2-07",
       "level": 2,
-      "text": "Alfasäteilevää ainetta on kertynyt työntekijän maksaan, jonka massa on $1{,}8\\,\\text{kg}$. Maksa absorboi alfasäteilystä vuodessa energian $0{,}63\\,\\text{mJ}$. Kysytään maksan ekvivalenttiannosta.\n\nOppilaan ratkaisu: $D = \\dfrac{0{,}63\\,\\text{mJ}}{1{,}8\\,\\text{kg}} = 0{,}35\\,\\text{mGy}$. Gray ja sievert ovat sama asia, joten ekvivalenttiannos on $0{,}35\\,\\text{mSv}$.\n\na) Mikä oppilaan päättelyssä on virheellistä? Selitä.\n\nb) Laske maksan oikea ekvivalenttiannos. Alfasäteilyn painotuskerroin on $20$. Anna vastaus millisieverteinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Alfasäteilevää ainetta on kertynyt työntekijän maksaan, jonka massa on $1{,}8\\,\\text{kg}$. Maksa absorboi alfasäteilystä vuodessa energian $0{,}63\\,\\text{mJ}$. Kysytään maksan ekvivalenttiannosta.\n\nOpiskelijan ratkaisu: $D = \\dfrac{0{,}63\\,\\text{mJ}}{1{,}8\\,\\text{kg}} = 0{,}35\\,\\text{mGy}$. Gray ja sievert ovat sama asia, joten ekvivalenttiannos on $0{,}35\\,\\text{mSv}$.\n\na) Mikä opiskelijan päättelyssä on virheellistä? Selitä.\n\nb) Laske maksan oikea ekvivalenttiannos. Alfasäteilyn painotuskerroin on $20$. Anna vastaus millisieverteinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "error"
       ],
@@ -318,7 +318,7 @@
     {
       "id": "fy8-13-L3-01",
       "level": 3,
-      "text": "Gammasäteilylähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä ilman suojaa $80\\,\\mu\\text{Sv/h}$.\n\nTyö kestää $30\\,\\text{min}$, ja sen voi tehdä kahdella tavalla: A) $2{,}0\\,\\text{m}$:n päässä lähteestä ilman suojaa tai B) $1{,}0\\,\\text{m}$:n päässä $18\\,\\text{mm}$:n lyijysuojan takana. Lyijyn puoliintumispaksuus on $6{,}0\\,\\text{mm}$.\n\nLaske annos tavalla A miinus annos tavalla B. Anna vastaus mikrosieverteinä etumerkin kanssa: positiivinen erotus tarkoittaa, että tapa B antaa pienemmän annoksen.",
+      "text": "Gammasäteilylähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä ilman suojaa $80\\,\\mu\\text{Sv/h}$.\n\nTyö kestää $30\\,\\text{min}$, ja sen voi tehdä kahdella tavalla: A) $2{,}0\\,\\text{m}$:n päässä lähteestä ilman suojaa tai B) $1{,}0\\,\\text{m}$:n päässä $18\\,\\text{mm}$:n lyijysuojan takana. Lyijyn puoliintumispaksuus on $6{,}0\\,\\text{mm}$.\n\nLaske annosten erotus vähentämällä tavan A annoksesta tavan B annos. Anna vastaus mikrosieverteinä etumerkin kanssa: positiivinen erotus tarkoittaa, että tapa B antaa pienemmän annoksen.",
       "answer": 5.0,
       "unit": "µSv",
       "tolerance": 0.02,
@@ -340,7 +340,7 @@
     {
       "id": "fy8-13-L3-03",
       "level": 3,
-      "text": "Kaivostyöntekijän keuhkojen absorboitunut annos radonin hajoamistuotteiden alfasäteilystä on vuodessa $0{,}10\\,\\text{mGy}$. Lisäksi hänen koko kehonsa saa kallion gammasäteilystä tasaisesti absorboituneen annoksen $0{,}50\\,\\text{mGy}$. Alfasäteilyn painotuskerroin on $20$, gammasäteilyn $1$ ja keuhkojen kudoksen painotuskerroin $0{,}12$.\n\nKuinka suuri on työntekijän efektiivinen annos näistä kahdesta lähteestä yhteensä? Anna vastaus millisieverteinä.",
+      "text": "Kaivostyöntekijän keuhkojen absorboitunut annos radonin hajoamistuotteiden alfasäteilystä on vuodessa $0{,}10\\,\\text{mGy}$. Lisäksi hänen koko kehonsa saa kallion gammasäteilystä tasaisesti absorboituneen annoksen $0{,}50\\,\\text{mGy}$. Alfasäteilyn painotuskerroin on $20$, gammasäteilyn $1$ ja keuhkojen painotuskerroin (kudoksen painotuskerroin) $0{,}12$.\n\nKuinka suuri on työntekijän efektiivinen annos näistä kahdesta lähteestä yhteensä? Anna vastaus millisieverteinä.",
       "answer": 0.74,
       "unit": "mSv",
       "tolerance": 0.02,
@@ -351,7 +351,7 @@
     {
       "id": "fy8-13-L3-04",
       "level": 3,
-      "text": "Omakotitalon asukas mittautti sisäilman radonpitoisuuden. Pitoisuus mitattiin neljässä kolmen kuukauden jaksossa vuoden ympäri (taulukko, esimerkkiaineisto).\n\nSuomalaisten asuntojen keskimääräinen radonpitoisuus $94\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$ aiheuttaa keskimäärin $4{,}0\\,\\text{mSv}$ efektiivisen annoksen vuodessa (STUK-A263, 2020). Oletetaan, että radonannos on suoraan verrannollinen pitoisuuteen ja että asukas oleskelee kotona $80\\,\\%$ siitä ajasta, jonka suomalainen keskimäärin oleskelee kotona. Asuntojen radonin viitearvo on $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$.\n\na) Laske vuoden keskipitoisuus.\n\nb) Laske asukkaan radonista saama efektiivinen vuosiannos.\n\nc) Selitä, miksi talvella mitattu pitoisuus yliarvioi vuosiannoksen ja miksi virallinen radonmittaus tehdään silti lämmityskaudella. Ylittääkö vuoden keskipitoisuus viitearvon?\n\nd) Asukas haluaa pienentää radonannoksensa radonkorjauksella enintään arvoon $2{,}0\\,\\text{mSv}$ vuodessa. Kuinka suuri vuoden keskipitoisuus saa korjauksen jälkeen enintään olla? Anna vastaus yksikössä $\\tfrac{\\text{Bq}}{\\text{m}^3}$.\n\nVastauslaatikkoon tulee kohdan d) tulos.",
+      "text": "Omakotitalon asukas mittautti sisäilman radonpitoisuuden. Pitoisuus mitattiin neljässä kolmen kuukauden jaksossa vuoden ympäri (taulukko, esimerkkiaineisto).\n\nSuomalaisten asuntojen keskimääräinen radonpitoisuus $94\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$ aiheuttaa keskimäärin $4{,}0\\,\\text{mSv}$:n efektiivisen annoksen vuodessa (STUK-A263, 2020). Oletetaan, että radonannos on suoraan verrannollinen pitoisuuteen ja että asukas oleskelee kotona $80\\,\\%$ siitä ajasta, jonka suomalainen keskimäärin oleskelee kotona. Asuntojen radonin viitearvo on $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$.\n\na) Laske vuoden keskipitoisuus.\n\nb) Laske asukkaan radonista saama efektiivinen vuosiannos.\n\nc) Selitä, miksi talvella mitatusta pitoisuudesta laskettu vuosiannos on liian suuri ja miksi virallinen radonmittaus tehdään silti lämmityskaudella. Ylittääkö vuoden keskipitoisuus viitearvon?\n\nd) Asukas haluaa pienentää radonannoksensa radonkorjauksella enintään arvoon $2{,}0\\,\\text{mSv}$ vuodessa. Kuinka suuri vuoden keskipitoisuus saa korjauksen jälkeen enintään olla? Anna vastaus yksikössä $\\tfrac{\\text{Bq}}{\\text{m}^3}$.\n\nVastauslaatikkoon tulee kohdan d) tulos.",
       "kind": [
         "data",
         "model",
@@ -389,7 +389,7 @@
     {
       "id": "fy8-13-L3-05",
       "level": 3,
-      "text": "Teollisuuslaitoksessa käytetään gammasäteilylähdettä. Betoniseinän paksuuden vaikutus mitattiin annosnopeudelle $1{,}0\\,\\text{m}$:n etäisyydellä lähteestä (taulukko, esimerkkiaineisto).\n\nHuoltotyöntekijän työpiste on seinän takana $2{,}0\\,\\text{m}$:n etäisyydellä lähteestä, ja seinän paksuus on $10\\,\\text{cm}$. Työntekijän annos saa vuoron aikana olla enintään $25\\,\\mu\\text{Sv}$ (esimerkkiarvo). Oletetaan, että lähde on pistemäinen ja että betonin vaimennus noudattaa puoliintumispaksuuden lakia.\n\na) Arvioi betonin puoliintumispaksuus taulukosta.\n\nb) Laske annosnopeus työpisteessä.\n\nc) Kuinka kauan työntekijä saa työskennellä vuoron aikana? Anna vastaus tunteina.\n\nd) Mainitse yksi oletus, joka voi tehdä lasketusta työajasta liian pitkän, ja kerro, miten työaika kannattaa siksi valita.\n\nVastauslaatikkoon tulee kohdan c) tulos.",
+      "text": "Teollisuuslaitoksessa käytetään gammasäteilylähdettä. Betoniseinän paksuuden vaikutus annosnopeuteen mitattiin $1{,}0\\,\\text{m}$:n etäisyydellä lähteestä (taulukko, esimerkkiaineisto).\n\nHuoltotyöntekijän työpiste on seinän takana $2{,}0\\,\\text{m}$:n etäisyydellä lähteestä, ja seinän paksuus on $10\\,\\text{cm}$. Työntekijän annos saa vuoron aikana olla enintään $25\\,\\mu\\text{Sv}$ (esimerkkiarvo). Oletetaan, että lähde on pistemäinen ja että betonin vaimennus noudattaa puoliintumispaksuuden lakia.\n\na) Arvioi betonin puoliintumispaksuus taulukosta.\n\nb) Laske annosnopeus työpisteessä.\n\nc) Kuinka kauan työntekijä saa työskennellä vuoron aikana? Anna vastaus tunteina.\n\nd) Mainitse yksi oletus, joka voi tehdä lasketusta työajasta liian pitkän, ja kerro, miten työaika kannattaa siksi valita.\n\nVastauslaatikkoon tulee kohdan c) tulos.",
       "kind": [
         "data",
         "model"

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b1b50ab5e1de0762
+CONTENT-HASH: dc20d7f422d838db
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- delta: reworded He–Ne caption at 390 px (stage-selita-390-5); layout around it intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.

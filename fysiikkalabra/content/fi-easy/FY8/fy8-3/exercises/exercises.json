@@ -239,7 +239,7 @@
     {
       "id": "fy8-3-L2-07",
       "level": 2,
-      "text": "Oppilas ratkaisee tehtävän: ”Vetyatomin elektroni siirtyy tasolta $n = 5$ perustilaan. Radalla $n = 5$ elektroni on $5^2 = 25$ kertaa kauempana ytimestä kuin perustilassa. Siksi syntyvän fotonin energia on $25$ kertaa perustilan ionisaatioenergia $13{,}6\\,\\text{eV}$ eli $340\\,\\text{eV}$.” Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Laske fotonin energia oikein.\n\nVastaa laatikkoon kohdan b) tulos elektronivoltteina.",
+      "text": "Opiskelija ratkaisee tehtävän: ”Vetyatomin elektroni siirtyy tasolta $n = 5$ perustilaan. Radalla $n = 5$ elektroni on $5^2 = 25$ kertaa kauempana ytimestä kuin perustilassa. Siksi syntyvän fotonin energia on $25$ kertaa perustilan ionisaatioenergia $13{,}6\\,\\text{eV}$ eli $340\\,\\text{eV}$.” Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Laske fotonin energia oikein.\n\nVastaa laatikkoon kohdan b) tulos elektronivoltteina.",
       "kind": [
         "error"
       ],

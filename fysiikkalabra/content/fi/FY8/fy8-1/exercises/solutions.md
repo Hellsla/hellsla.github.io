@@ -33,14 +33,14 @@ $$. Näkyvän valon fotonien energiat ovat noin $1{,}7$–$3{,}3\,\text{eV}$, ja
 **Muunnokset:** $f = 2{,}45\,\text{GHz} = 2{,}45 \cdot 10^{9}\,\text{Hz}$
 **Sijoitus:** $E = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}45 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 1{,}623 \cdot 10^{-24}\,\text{J}$
 **Vastaus:** $1{,}62 \cdot 10^{-24}\,\text{J}$, kolme merkitsevää numeroa kuten taajuudessa $2{,}45\,\text{GHz}$.
-**Järkevyys:** Taajuus on noin $2 \cdot 10^{5}$ kertaa pienempi kuin näkyvän valon taajuus (noin $5 \cdot 10^{14}\,\text{Hz}$), joten fotonin energiankin on oltava sen verran pienempi kuin noin $3 \cdot 10^{-19}\,\text{J}$: $3 \cdot 10^{-19}\,\text{J} : (2 \cdot 10^{5}) \approx 1{,}5 \cdot 10^{-24}\,\text{J}$. Mikroaaltofotoni ei siksi irrota elektroneja eikä riko molekyylejä.
+**Järkevyys:** Näkyvän valon taajuus (noin $5 \cdot 10^{14}\,\text{Hz}$) on noin $2 \cdot 10^{5}$ kertaa niin suuri kuin mikroaaltojen taajuus, joten mikroaaltofotonin energia saadaan jakamalla näkyvän valon fotonin energia, noin $3 \cdot 10^{-19}\,\text{J}$, samalla luvulla: $3 \cdot 10^{-19}\,\text{J} : (2 \cdot 10^{5}) \approx 1{,}5 \cdot 10^{-24}\,\text{J}$. Mikroaaltofotoni ei siksi irrota elektroneja eikä riko molekyylejä.
 
 ## fy8-1-L1-03
 **Annettu:** fotonin energia $E = 3{,}2 \cdot 10^{-19}\,\text{J}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** energia $E$ elektronivoltteina
 **Periaate:** Elektronivoltti on energian yksikkö kuten joule: $1\,\text{eV}$ on elektronin energian muutos $1\,\text{V}$:n jännitteen yli. Energia muunnetaan sijoittamalla yhtälö $1\,\text{J} = \tfrac{1}{1{,}602 \cdot 10^{-19}}\,\text{eV}$.
 **Kaava:** $E\,(\text{eV}) = \dfrac{E\,(\text{J})}{1{,}602 \cdot 10^{-19}\,\text{J}} \cdot 1\,\text{eV}$
-**Muunnokset:** Muunnos joulesta elektronivolteiksi on itse tehtävä; muita muunnoksia ei tarvita.
+**Muunnokset:** Tehtävässä kysytään juuri muunnosta jouleista elektronivolteiksi; muita muunnoksia ei tarvita.
 **Sijoitus:** $E = \dfrac{3{,}2 \cdot 10^{-19}\,\text{J}}{1{,}602 \cdot 10^{-19}\,\text{J}} \cdot 1\,\text{eV} = 1{,}998\,\text{eV}$
 **Vastaus:** $2{,}0\,\text{eV}$, kaksi merkitsevää numeroa kuten energiassa $3{,}2 \cdot 10^{-19}\,\text{J}$.
 **Järkevyys:** $1{,}6 \cdot 10^{-19}\,\text{J}$ on yksi elektronivoltti, ja annettu energia on tämän kaksinkertainen, joten tuloksen on oltava noin $2\,\text{eV}$. Se on suunnilleen oranssin ja punaisen valon rajalla olevan fotonin energia.
@@ -142,8 +142,8 @@ Lampun B fotonin energia $2{,}25\,\text{eV}$ on pienempi kuin irrotustyö $2{,}5
 
 ## fy8-1-L2-01
 **Annettu:** cesiumin irrotustyö $W = 2{,}14\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** pisin irrottava aallonpituus eli raja-aallonpituus $\lambda_0$ nanometreinä
-**Periaate:** Elektroni irtoaa vain, jos yhden fotonin energia on vähintään irrotustyön suuruinen. Fotonin energia pienenee, kun aallonpituus kasvaa, joten pisin irrottava aallonpituus on se, jolla fotonin energia on täsmälleen $W$ ja liike-energia nolla.
+**Kysytty:** pisin aallonpituus, jolla elektroneja irtoaa, eli raja-aallonpituus $\lambda_0$ nanometreinä
+**Periaate:** Elektroni irtoaa vain, jos yhden fotonin energia on vähintään irrotustyön suuruinen. Fotonin energia pienenee, kun aallonpituus kasvaa, joten pisimmällä aallonpituudella, jolla elektroneja vielä irtoaa, fotonin energia on täsmälleen $W$ ja liike-energia nolla.
 **Kaava:** $$\begin{aligned} E &= hf_0 \\
 c &= f_0\lambda_0 \\
 E &= W \\
@@ -236,8 +236,8 @@ $$, joten $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text
 ## fy8-1-L2-05
 **Annettu:** taulukko $(\lambda, U_\text{s})$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $E_\text{k,max} = eU_\text{s}$
 **Kysytty:** Planckin vakio $h$ yksikössä $\text{J}\,\text{s}$ (sekä rajataajuus $f_0$ ja irrotustyö $W$)
-**Periaate:** Valosähköisen yhtälön $hf = W + eU_\text{s}$ mukaan $U_\text{s} = \tfrac{h}{e}f - \tfrac{W}{e}$ on taajuuden suoran yhtälö. Suoran kulmakerroin on $\tfrac{h}{e}$, ja se leikkaa taajuusakselin rajataajuudella, jossa $U_\text{s} = 0$. Mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten kulmakerroin luetaan sovitetulta suoralta.
-**Kuvaajan lukeminen:** Taajuudet ovat $f = \tfrac{c}{\lambda}$: $8{,}21$, $7{,}40$, $6{,}88$, $6{,}38$ ja $5{,}94$ yksikössä $10^{14}\,\text{Hz}$. Pisteiden läpi sovitetaan suora, joka kulkee pisteiden lomassa. Suoralta valitaan kaksi kaukana toisistaan olevaa pistettä, esimerkiksi $(6{,}0 \cdot 10^{14}\,\text{Hz};\ 0{,}179\,\text{V})$ ja $(8{,}0 \cdot 10^{14}\,\text{Hz};\ 1{,}018\,\text{V})$. Rajataajuus luetaan kohdasta, jossa suora leikkaa taajuusakselin.
+**Periaate:** Valosähköisen yhtälön $hf = W + eU_\text{s}$ mukaan $U_\text{s} = \tfrac{h}{e}f - \tfrac{W}{e}$ on suoran yhtälö, kun muuttujana on taajuus. Suoran kulmakerroin on $\tfrac{h}{e}$, ja se leikkaa taajuusakselin rajataajuudella, jossa $U_\text{s} = 0$. Mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten kulmakerroin luetaan sovitetulta suoralta.
+**Kuvaajan lukeminen:** Taajuudet ovat $f = \tfrac{c}{\lambda}$: $8{,}21$, $7{,}40$, $6{,}88$, $6{,}38$ ja $5{,}94$ yksikössä $10^{14}\,\text{Hz}$. Pisteisiin sovitetaan suora, joka kulkee mahdollisimman läheltä kaikkia pisteitä. Suoralta valitaan kaksi kaukana toisistaan olevaa pistettä, esimerkiksi $(6{,}0 \cdot 10^{14}\,\text{Hz};\ 0{,}179\,\text{V})$ ja $(8{,}0 \cdot 10^{14}\,\text{Hz};\ 1{,}018\,\text{V})$. Rajataajuus luetaan kohdasta, jossa suora leikkaa taajuusakselin.
 **Kaava:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
 E_\text{k,max} &= eU_\text{s} \\
 U_\text{s} &= \dfrac{h}{e}f - \dfrac{W}{e} \\
@@ -278,7 +278,7 @@ $$, ja kaikki mitatut aallonpituudet $365$–$505\,\text{nm}$ ovat sitä lyhyemp
 ## fy8-1-L2-07
 **Annettu:** pisteet $(6{,}5 \cdot 10^{14}\,\text{Hz};\ 0{,}55\,\text{eV})$, $(8{,}0 \cdot 10^{14}\,\text{Hz};\ 1{,}17\,\text{eV})$ ja $(9{,}5 \cdot 10^{14}\,\text{Hz};\ 1{,}79\,\text{eV})$; opiskelijan lukema $-2{,}1\,\text{eV}$
 **Kysytty:** a) opiskelijan virhe, b) irrotustyö $W$ elektronivoltteina
-**Periaate:** Valosähköisen yhtälön mukaan $E_\text{k,max} = hf - W$ on taajuuden suora. Kun $f = 0$, $E_\text{k,max} = -W$, joten pystyakselin leikkauspiste kertoo irrotustyön vastaluvun. Rajataajuudella $E_\text{k,max} = 0$, joten rajataajuus luetaan kohdasta, jossa suora leikkaa vaaka-akselin eli taajuusakselin.
+**Periaate:** Valosähköisen yhtälön mukaan $E_\text{k,max} = hf - W$ on taajuuden funktiona suora. Kun $f = 0$, $E_\text{k,max} = -W$, joten pystyakselin leikkauspiste kertoo irrotustyön vastaluvun. Rajataajuudella $E_\text{k,max} = 0$, joten rajataajuus luetaan kohdasta, jossa suora leikkaa vaaka-akselin eli taajuusakselin.
 **Kuvaajan lukeminen:** Opiskelijan lukema $-2{,}1\,\text{eV}$ on pystyakselin leikkauspiste, ja sen yksikkö on energian yksikkö eV, ei taajuuden yksikkö Hz. Rajataajuus on vaaka-akselin leikkauspiste. Suoran kulmakerroin lasketaan ensimmäisestä ja viimeisestä pisteestä.
 **Kaava:** $$\begin{aligned} E_\text{k,max} &= hf - W \\
 k &= \dfrac{E_3 - E_1}{f_3 - f_1} = h \\
@@ -469,17 +469,17 @@ $$
 &= 387{,}499\,\text{nm}
 \end{aligned}
 $$
-**Vastaus:** $\lambda_0 \approx 387\,\text{nm}$, kolme merkitsevää numeroa kuten irrotustyössä $3{,}20\,\text{eV}$. Irrotustyö $3{,}20\,\text{eV}$ on MAFY-taulukon *Irrotustöitä* arvo kalsiumille; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 5\,\%$ tarkkuudella.
+**Vastaus:** $\lambda_0 \approx 387\,\text{nm}$, kolme merkitsevää numeroa kuten irrotustyössä $3{,}20\,\text{eV}$. Irrotustyö $3{,}20\,\text{eV}$ on MAFY-taulukon *Irrotustöitä* arvo kalsiumille; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 5\,\%$:n tarkkuudella.
 **Järkevyys:** Pika-arvio: $$
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 3{,}20\,\text{eV} &\approx 388\,\text{nm}
 \end{aligned}
-$$. Raja-aallonpituus on juuri violetin näkyvän valon rajan, noin $400\,\text{nm}$, alapuolella eli ultraviolettialueella: tavallinen näkyvä valo ei irrota kalsiumista elektroneja, mutta UV-A:n lyhytaaltoinen pää irrottaa.
+$$. Raja-aallonpituus on hieman lyhyempi kuin näkyvän valon lyhin aallonpituus, noin $400\,\text{nm}$, eli se on ultraviolettialueella: tavallinen näkyvä valo ei irrota kalsiumista elektroneja, mutta UV-A:n lyhytaaltoinen pää irrottaa.
 
 ## fy8-1-L2-08
-**Annettu:** kuvaaja, jossa metallin A ja B suurin liike-energia $E_\text{k,max}$ taajuuden $f$ funktiona; valon taajuus $f = 12 \cdot 10^{14}\,\text{Hz}$
-**Kysytty:** metallin A irtoavien elektronien suurin liike-energia $E_\text{k,max}$ elektronivoltteina
-**Periaate:** Kuvaajan suora esittää valosähköistä yhtälöä $E_\text{k,max} = hf - W$. Kun taajuus tunnetaan, suurin liike-energia luetaan suoralta suoraan pystyakselilta.
+**Annettu:** kuvaaja, jossa on metalleista A ja B irtoavien elektronien suurin liike-energia $E_\text{k,max}$ taajuuden $f$ funktiona; valon taajuus $f = 12 \cdot 10^{14}\,\text{Hz}$
+**Kysytty:** metallista A irtoavien elektronien suurin liike-energia $E_\text{k,max}$ elektronivoltteina
+**Periaate:** Kuvaajan suora esittää valosähköistä yhtälöä $E_\text{k,max} = hf - W$. Kun taajuus tunnetaan, suurin liike-energia luetaan pystyakselilta suoran avulla.
 **Kuvaajan lukeminen:** Vaaka-akselilta etsitään taajuus $12 \cdot 10^{14}\,\text{Hz}$ ja noustaan pystysuoraan metallin A suoralle. Suora kohtaa tämän pystyviivan ruudukkoviivojen $2\,\text{eV}$ ja $3\,\text{eV}$ välissä, kolmen kymmenesosan verran alempana kuin $3\,\text{eV}$, eli lukema on noin $2{,}7\,\text{eV}$.
 **Kaava:** Tarkistus lasketaan: $E_\text{k,max} = hf - W = h\,(f - f_0)$, missä suoran kulmakerroin on $h = 4{,}136 \cdot 10^{-15}\,\text{eV}\,\text{s}$ eli $0{,}4136\,\text{eV}$ jokaista $10^{14}\,\text{Hz}$ kohti ja metallin A suora alkaa vaaka-akselilta rajataajuudelta $f_0 \approx 5{,}6 \cdot 10^{14}\,\text{Hz}$.
 **Muunnokset:** Taajuudet lasketaan yksikössä $10^{14}\,\text{Hz}$, jolloin kulmakerroin on $0{,}4136\,\text{eV}$ ja tulos tulee suoraan elektronivoltteina.
@@ -528,7 +528,7 @@ hf_0 &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5{,}562 \cdot 10^{14}\,
 **Mallivastaus d):** Klassisen aaltomallin mukaan valon energia tulisi pinnalle tasaisesti ja kirkkaampi valo antaisi elektroneille enemmän energiaa. Silloin riittävän kirkas valo irrottaisi elektroneja millä tahansa aallonpituudella, ja intensiteetin kasvattaminen kasvattaisi liike-energiaa. Havainnot ovat toiset: pitkäaaltoinen valo ei irrota elektroneja millään intensiteetillä, ja intensiteetti muuttaa vain virtaa eikä suurinta liike-energiaa.
 
 Fotonimallissa energia tulee $hf$:n kokoisina annoksina, ja yksi annos luovutetaan yhdelle elektronille. Tästä seuraavat raja $hf \geq W$ ja liike-energian riippuvuus taajuudesta.
-**Vastaus:** $hf_0 \approx 2{,}3\,\text{eV}$, kaksi merkitsevää numeroa, koska aallonpituus luetaan liukusäätimestä noin $\pm 10\,\text{nm}$ tarkkuudella. Lukemat $530\,\text{nm}$–$550\,\text{nm}$ antavat $2{,}25\,\text{eV}$–$2{,}34\,\text{eV}$.
+**Vastaus:** $hf_0 \approx 2{,}3\,\text{eV}$, kaksi merkitsevää numeroa, koska aallonpituus luetaan liukusäätimestä noin $\pm 10\,\text{nm}$:n tarkkuudella. Lukemat $530\,\text{nm}$–$550\,\text{nm}$ antavat $2{,}25\,\text{eV}$–$2{,}34\,\text{eV}$.
 **Järkevyys:** Pikalaskulla $$\begin{aligned}
 1240\,\text{eV}\,\text{nm} : 539\,\text{nm} &\approx 2{,}3\,\text{eV}
 \end{aligned}$$. Tulos on sama kuin natriumin irrotustyö $2{,}3\,\text{eV}$ simulaation mallissa, kuten pitää, koska raja on se taajuus, jolla $hf = W$. Raja on vihreän valon alueella, kuten natriumin raja-aallonpituus $525\,\text{nm}$ teoriassa.

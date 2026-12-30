@@ -245,9 +245,9 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 **Järkevyys:** Alkuarvon puolikas on $\tfrac{283}{2} = 141{,}5$. Taulukossa nettopulssimäärä on $170$ hetkellä $120\,\text{s}$ ja $135$ hetkellä $160\,\text{s}$. Puolittuminen tapahtuu siis noin $150\,\text{s}$:n kohdalla. Se sopii tulokseen. Pisteet eivät ole tarkalleen käyrällä, koska pulssimäärät vaihtelevat satunnaisesti.
 
 ## fy8-9-L2-06
-**Annettu:** taulukon pulssimäärät $10\,\text{s}$:n jaksoissa, tausta $20$ pulssia $10\,\text{s}$:n jaksossa, oppilaan tulos $70\,\text{s}$
+**Annettu:** taulukon pulssimäärät $10\,\text{s}$:n jaksoissa, tausta $20$ pulssia $10\,\text{s}$:n jaksossa, opiskelijan tulos $70\,\text{s}$
 
-**Kysytty:** a) puoliintumisaika $T_{1/2}$ sekunteina, b) miksi oppilaan tulos on liian suuri
+**Kysytty:** a) puoliintumisaika $T_{1/2}$ sekunteina, b) miksi opiskelijan tulos on liian suuri
 
 **Periaate:** Vain näytteen aiheuttama nettopulssimäärä pienenee hajoamislain mukaan. Tausta pysyy samana koko mittauksen ajan. Siksi se pitää vähentää, ennen kuin etsii puolittumista.
 
@@ -261,7 +261,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Järkevyys:** a) Tulos $60\,\text{s}$ sopii taulukkoon: nettomäärä $88$ on lähellä alkuarvon puolikasta $90$.
 
-**Selitys kohtaan b):** Oppilas puolitti mitatun kokonaispulssimäärän $200$. Siitä $20$ pulssia on taustaa, ja tausta ei hajoa. Siksi kokonaismäärä ei puolitu samassa ajassa kuin nettomäärä: kun nettomäärä on $90$, kokonaismäärä on vielä $110$. Mitattu määrä saavuttaa arvon $100$ vasta myöhemmin, noin $70\,\text{s}$:n kohdalla. Siksi tulos on liian suuri.
+**Selitys kohtaan b):** Opiskelija puolitti mitatun kokonaispulssimäärän $200$. Siitä $20$ pulssia on taustaa, ja tausta ei hajoa. Siksi kokonaismäärä ei puolitu samassa ajassa kuin nettomäärä: kun nettomäärä on $90$, kokonaismäärä on vielä $110$. Mitattu määrä saavuttaa arvon $100$ vasta myöhemmin, noin $70\,\text{s}$:n kohdalla. Siksi tulos on liian suuri.
 
 Tausta hidastaa kokonaispulssimäärän pienenemistä ja siirtää kokonaismäärän puolittumisen myöhemmäksi.
 

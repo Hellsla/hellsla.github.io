@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: da82a8a9e7bc03b5
+CONTENT-HASH: 4367dbc818c7888e
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: own 390 px element captures of the built preview (fi), solutions opened: fy8-1-L1-10 (387,499 nm chain, answer 387 nm, reasonableness).
-- Aligned rows; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: changed feedback (L2[10]) read in the packet diff; text only.

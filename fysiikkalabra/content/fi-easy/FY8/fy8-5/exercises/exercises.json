@@ -253,7 +253,7 @@
       "id": "fy8-5-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas katsoo vetyatomin $1\\text{s}$-orbitaalin kuvaa. Kuvan raja on $90\\,\\%$:n raja. Oppilas päättelee: ”Raja on seinä. Elektroni pysyy aina rajan sisällä, joten yksikään mittaus ei osu sen ulkopuolelle.” Simulaatiossa $2000$:sta mittauksesta kuitenkin $205$ osuu rajan ulkopuolelle. Mikä on oppilaan päättelyn virhe?",
+      "text": "Opiskelija katsoo vetyatomin $1\\text{s}$-orbitaalin kuvaa. Kuvan raja on $90\\,\\%$:n raja. Opiskelija päättelee: ”Raja on seinä. Elektroni pysyy aina rajan sisällä, joten yksikään mittaus ei osu sen ulkopuolelle.” Simulaatiossa $2000$:sta mittauksesta kuitenkin $205$ osuu rajan ulkopuolelle. Mikä on opiskelijan päättelyn virhe?",
       "kind": [
         "error",
         "concept"

@@ -479,7 +479,7 @@ In part c) the dose rate is $\dot{H} = 0.10\,\mu\text{Sv/h}$ and the time $t = 8
 
 **Principle:** The parts of the effective dose are added together, so a share is the dose of one source divided by the total dose. At a constant dose rate the dose is the dose rate times the time, $H = \dot{H} t$. The assumption of a constant dose rate only suits an estimate: the meter does not show all of the dose.
 
-**Model answer on part a):** You choose which sources you write down. In the example the largest source is indoor radon $4\,\text{mSv}$, the second is other natural radiation (ground and building materials, food and cosmic radiation) $1.1\,\text{mSv}$ and the third is medical use $0.76\,\text{mSv}$. According to the report, radon is about two thirds of the total dose.
+**Model answer on part a):** The three largest sources are written down from the report. The largest source is indoor radon $4\,\text{mSv}$, the second is other natural radiation (ground and building materials, food and cosmic radiation) $1.1\,\text{mSv}$ and the third is medical use $0.76\,\text{mSv}$. According to the report, radon is about two thirds of the total dose.
 
 **Formula:** $\text{share} = \dfrac{H_\text{radon}}{H_\text{total}} \cdot 100\,\%$ and $H = \dot{H} t$
 

@@ -118,7 +118,7 @@
     {
       "id": "fy8-8-L1-08",
       "level": 1,
-      "text": "Koboltti-60 ${}^{60}_{27}\\text{Co}$ hajoaa beeta miinus -hajoamisella viritystilaiseen nikkeli-60-ytimeen, joka purkaa viritysenergiansa lähettämällä gammafotonin.\n\na) Kuinka monta protonia on ytimessä gammafotonin lähdön jälkeen?\n\nb) Perustele lyhyesti, miksi gammafotonin lähtö ei muuta ytimen protonien eikä neutronien määrää.\n\nA-kohdan tulos kirjoitetaan vastauskenttään.",
+      "text": "Koboltti-60 ${}^{60}_{27}\\text{Co}$ hajoaa beeta miinus -hajoamisella viritystilassa olevaksi nikkeli-60-ytimeksi, joka purkaa viritysenergiansa lähettämällä gammafotonin.\n\na) Kuinka monta protonia on ytimessä gammafotonin lähdön jälkeen?\n\nb) Perustele lyhyesti, miksi gammafotonin lähtö ei muuta ytimen protonien eikä neutronien määrää.\n\nA-kohdan tulos kirjoitetaan vastauskenttään.",
       "kind": [
         "concept",
         "reasoning"
@@ -139,7 +139,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.4949, "feedback": "Fotonin energia ei ole ylemmän tason energia. Mille tasolle ydin siirtyy?"},
-        {"value": 0.9306, "feedback": "Fotonin energia syntyy kahden tason erosta, ei yhdestä tasosta."}
+        {"value": 0.9306, "feedback": "Fotonin energia on kahden tason energioiden erotus, ei yhden tason energia."}
       ]
     },
     {
@@ -165,7 +165,7 @@
     {
       "id": "fy8-8-L2-03",
       "level": 2,
-      "text": "Cesium-137:n hajoamisessa syntyvän gammafotonin energia on $661{,}7\\,\\text{keV}$. Vihreän valon aallonpituus on $550\\,\\text{nm}$. Kuinka monta kertaa suurempi gammafotonin energia on kuin vihreän valon fotonin energia ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$)?",
+      "text": "Cesium-137:n hajoamisessa syntyvän gammafotonin energia on $661{,}7\\,\\text{keV}$. Vihreän valon aallonpituus on $550\\,\\text{nm}$. Kuinka moninkertainen gammafotonin energia on vihreän valon fotonin energiaan verrattuna ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$)?",
       "answer": 293000,
       "unit": "",
       "tolerance": 0.02
@@ -192,7 +192,7 @@
     {
       "id": "fy8-8-L2-05",
       "level": 2,
-      "text": "Taulukossa on kuuden radioaktiivisen ytimen protoniluku $Z$ ja neutroniluku $N$ ennen hajoamista sekä tytärytimen luvut $Z'$ ja $N'$ hajoamisen jälkeen. Luvut ovat ytimien pääasiallisista hajoamistavoista (NNDC NuDat 3).\n\na) Päättele jokaisen rivin hajoamistapa: alfa-, beeta miinus -, beeta plus - tai gammahajoaminen.\n\nb) Laske, kuinka monessa riveistä ydin hajoaa beeta miinus -hajoamisella.\n\nc) (vapaaehtoinen) Mitä pitäisi lisäksi havaita, jotta voisit päätellä Na-22:n rivin hajoamisen olleen juuri $\\beta^{+}$-hajoaminen?\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
+      "text": "Taulukossa on kuuden radioaktiivisen ytimen protoniluku $Z$ ja neutroniluku $N$ ennen hajoamista sekä tytärytimen luvut $Z'$ ja $N'$ hajoamisen jälkeen. Luvut vastaavat ytimien pääasiallisia hajoamistapoja (NNDC NuDat 3).\n\na) Päättele jokaisen rivin hajoamistapa: alfa-, beeta miinus -, beeta plus - tai gammahajoaminen.\n\nb) Laske, kuinka monella rivillä ydin hajoaa beeta miinus -hajoamisella.\n\nc) (vapaaehtoinen) Mitä pitäisi lisäksi havaita, jotta voisit päätellä Na-22:n rivin hajoamisen olleen juuri $\\beta^{+}$-hajoaminen?\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
       "kind": [
         "data",
         "reasoning"
@@ -259,7 +259,7 @@
     {
       "id": "fy8-8-L2-06",
       "level": 2,
-      "text": "Oppilas kirjoitti americium-241:n alfahajoamisen yhtälöksi ${}^{241}_{95}\\text{Am} \\to {}^{237}_{94}\\text{Np} + {}^{4}_{2}\\text{He}$ ja perusteli: ”Alfahiukkanen on yksi hiukkanen, joten järjestysluku pienenee yhdellä.”\n\na) Etsi oppilaan virhe tarkistamalla, säilyvätkö massaluku ja varausluku yhtälössä.\n\nb) Kirjoita oikea hajoamisyhtälö ja laske, kuinka monta neutronia tytärytimessä on.\n\nB-kohdan neutronien määrä kirjoitetaan vastauskenttään.",
+      "text": "Opiskelija kirjoitti amerikium-241:n alfahajoamisen yhtälöksi ${}^{241}_{95}\\text{Am} \\to {}^{237}_{94}\\text{Np} + {}^{4}_{2}\\text{He}$ ja perusteli: ”Alfahiukkanen on yksi hiukkanen, joten järjestysluku pienenee yhdellä.”\n\na) Etsi opiskelijan virhe tarkistamalla, säilyvätkö massaluku ja varausluku yhtälössä.\n\nb) Kirjoita oikea hajoamisyhtälö ja laske, kuinka monta neutronia tytärytimessä on.\n\nB-kohdan neutronien määrä kirjoitetaan vastauskenttään.",
       "kind": [
         "error",
         "concept"
@@ -273,7 +273,7 @@
       "id": "fy8-8-L2-07",
       "level": 2,
       "core": true,
-      "text": "Gammaspektrometri jakaa ilmaisimen pulssit kanaviin pulssin korkeuden mukaan, joten sen kanavanumero riippuu lineaarisesti fotonin energiasta. Energia-asteikko saadaan kalibroimalla laite lähteillä, joiden gammaviivojen energiat tunnetaan. Taulukossa on neljän viivan piikin kohdan kanavanumero (esimerkkiaineisto, energiat NNDC NuDat 3). Tuntemattoman lähteen piikki osuu kanavalle $1531$.\n\na) Piirrä kuvaaja, jossa $E_\\gamma$ on kanavanumeron funktiona, ja sovita pisteisiin suora.\n\nb) Lue suoralta tuntemattoman piikin energia $E_\\gamma$ kiloelektronivoltteina.\n\nc) Selitä, miksi suoran sovittaminen on parempi kuin kahden pisteen yhdistäminen.\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
+      "text": "Gammaspektrometri jakaa ilmaisimen pulssit kanaviin pulssin korkeuden mukaan, joten pulssin kanavanumero riippuu lineaarisesti fotonin energiasta. Energia-asteikko saadaan kalibroimalla laite lähteillä, joiden gammaviivojen energiat tunnetaan. Taulukossa on neljän tunnetun gammaviivan energia ja sen kanavan numero, johon viivan piikki osuu (esimerkkiaineisto, energiat NNDC NuDat 3). Tuntemattoman lähteen piikki osuu kanavalle $1531$.\n\na) Piirrä kuvaaja, jossa $E_\\gamma$ on kanavanumeron funktiona, ja sovita pisteisiin suora.\n\nb) Lue suoralta tuntemattoman piikin energia $E_\\gamma$ kiloelektronivoltteina.\n\nc) Selitä, miksi suoran sovittaminen on parempi kuin kahden pisteen yhdistäminen.\n\nB-kohdan tulos kirjoitetaan vastauskenttään.",
       "kind": [
         "experiment",
         "data",
@@ -344,7 +344,7 @@
         },
         {
           "text": "Yhtälöissä ei ole virhettä",
-          "feedback": "Tarkista jokaisesta rivistä varausluvut: laske alaindeksien summa nuolen kummallakin puolella."
+          "feedback": "Tarkista jokaisen rivin varausluvut: laske alaindeksien summa nuolen kummallakin puolella."
         }
       ]
     },
@@ -520,7 +520,7 @@
         "model"
       ],
       "figure": "fy8-8/spectrum",
-      "text": "Kuvassa on koboltti-60-lähteen gammaspektri (kaavamainen), ja taulukossa on kaksi heikkoa lisäpiikkiä (esimerkkiaineisto). Beeta miinus -hajoamisen jälkeen nikkeli-60-ydin on ylimmällä viritystasolla C. Sen alapuolella on kaksi muuta viritystasoa: alin taso A ja taso B niiden välissä.\n\nVahvat piikit ovat siirtymät C → A ja A → perustila, mutta kuvasta ei näe, kumpi on kumpi. Heikko piikki $826{,}1\\,\\text{keV}$ on siirtymä B → A ja heikko piikki $347{,}1\\,\\text{keV}$ on siirtymä C → B.\n\na) Päättele tasojen A, B ja C energiat perustilan yläpuolella. Perustele, kumpi vahvoista piikeistä on siirtymä A → perustila, ja piirrä tasokaavio siirtymineen.\n\nb) Laske energia, jolla ydin lähettäisi fotonin siirtyessään suoraan tasolta C perustilaan.\n\nc) Laske tämän fotonin aallonpituus pikometreinä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\nC-kohdan tulos kirjoitetaan vastauskenttään.",
+      "text": "Kuvassa on koboltti-60-lähteen gammaspektri (kaavamainen), ja taulukossa on kaksi heikkoa lisäpiikkiä (esimerkkiaineisto). Beeta miinus -hajoamisen jälkeen nikkeli-60-ydin on ylimmällä viritystasolla C. Sen alapuolella on kaksi muuta viritystasoa: alin taso A ja taso B niiden välissä.\n\nVahvat piikit ovat siirtymät C → A ja A → perustila, mutta kuvasta ei näe, kumpi on kumpi. Heikko piikki $826{,}1\\,\\text{keV}$ on siirtymä B → A ja heikko piikki $347{,}1\\,\\text{keV}$ on siirtymä C → B.\n\na) Päättele tasojen A, B ja C energiat perustilan yläpuolella. Perustele, kumpi vahvoista piikeistä on siirtymä A → perustila, ja piirrä tasokaavio siirtymineen.\n\nb) Laske sen fotonin energia, jonka ydin lähettäisi siirtyessään suoraan tasolta C perustilaan.\n\nc) Laske tämän fotonin aallonpituus pikometreinä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\nC-kohdan tulos kirjoitetaan vastauskenttään.",
       "answer": 0.495,
       "unit": "pm",
       "tolerance": 0.02,

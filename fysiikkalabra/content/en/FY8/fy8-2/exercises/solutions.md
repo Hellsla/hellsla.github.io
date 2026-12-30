@@ -93,7 +93,7 @@ $$ and $\lambda = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{4.0851 \cdot
 
 ## fy8-2-L2-02
 **Given:** the energy states of the model atom $E_1 = 0$, $E_2 = 1.85\,\text{eV}$ and $E_3 = 4.00\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the wavelength $\lambda_\text{max}$ of the longest line in nanometres
+**Find:** the longest wavelength of the lines, $\lambda_\text{max}$, in nanometres
 **Principle:** Every pair of states gives one line, whose photon energy is the difference between the states. The wavelength is inversely proportional to the energy, so the longest wavelength comes from the smallest difference. The differences are $E_2 - E_1 = 1.85\,\text{eV}$, $E_3 - E_2 = 2.15\,\text{eV}$ and $E_3 - E_1 = 4.00\,\text{eV}$, so the smallest is $1.85\,\text{eV}$.
 **Formula:** $$\begin{aligned} \Delta E_\text{min} &= hf_\text{min} \\
 c &= f_\text{min}\lambda_\text{max} \\
@@ -110,7 +110,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$ and $\lambda_\text{max} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{2.9637 \cdot 10^{-19}\,\text{J}} = 6.7027 \cdot 10^{-7}\,\text{m} = 670.27\,\text{nm}$
 **Answer:** $670\,\text{nm}$, three significant figures like the energy $1.85\,\text{eV}$.
-**Reasonableness:** The other lines are $\tfrac{1240}{2.15}\,\text{nm} \approx 577\,\text{nm}$ and $\tfrac{1240}{4.00}\,\text{nm} \approx 310\,\text{nm}$, both shorter. The longest line is red, as is right for the photon with the smallest energy.
+**Reasonableness:** The other lines are $\tfrac{1240}{2.15}\,\text{nm} \approx 577\,\text{nm}$ and $\tfrac{1240}{4.00}\,\text{nm} \approx 310\,\text{nm}$, both shorter. The line with the longest wavelength is red, as is right for the photon with the smallest energy.
 
 ## fy8-2-L2-03
 **Given:** the energy of the ground state of the hydrogen atom $E_1 = -13.6\,\text{eV}$ and of the next state $E_2 = -3.40\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$

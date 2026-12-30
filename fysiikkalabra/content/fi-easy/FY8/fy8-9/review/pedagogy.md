@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 286fd74fcd59d3cb
-
-Round: 1
-Mode: delta
+CONTENT-HASH: 9c2022fcd7d2edb3
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- batch delta review: the reworded stop-and-think question ("Kuinka monta ... on suunnilleen jäljellä") is clear natural Finnish and matches its worked answer.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

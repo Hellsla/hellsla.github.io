@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5e2e8dc3328a0ade
+CONTENT-HASH: a1819b6426e99d6c
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json, safety line: "muita" comes before the only allowed source is named. Suggestion: "Käytä säteilylähteenä vain kaliumkloridia."
+- [Minor] inquiry.json koe-kcl model: "paperi ei pysäytä säteilyä mutta" -> "paperi ei pysäytä säteilyä, mutta".
 
 ## Checked
-- batch delta review: docs/audits/2026-12-30-117-5-kokeet-fy7-fy8/fy8-12-puhelin-390-mallivastaus.png (opened optional activity, model answer and self-assessment at 390 px); changed wording, numbers and criteria render correctly, natural language, nothing clipped.
+- batch delta review: koe-kcl activity read against its place in Tutki; rendered with model answer and self-check open at 390 px (no page overflow).
