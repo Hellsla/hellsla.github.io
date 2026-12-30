@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["pinch"], ["target-gain"]],
+  "why": [["plasma"]],
+  "p1": [["plasma"], ["pinch", "left3"]],
+  "pinches": [["z-pinch", "g1"], ["theta-pinch", "g1"]],
+  "unstable": [["instability", "left3"], ["pinch"]],
+  "inertial": [["inertial-confinement", "g1"], ["inertia", "g1"]],
+  "p2": [["laser"]],
+  "gain": [["target-gain"], ["ignition", "g2"]],
+  "record": [["target-gain"]],
+  "example": [["target-gain"]],
+  "solution": [["target-gain"]],
+  "needed": [["laser"]],
+  "compact": [["spherical-tokamak"], ["aspect-ratio"], ["superconducting", "g1"]],
+  "private": [["claim", "g1"]],
+  "sort": [["claim", "left3"]],
+  "back": [["pinch", "left2"], ["laser", "left2"]]
+}}

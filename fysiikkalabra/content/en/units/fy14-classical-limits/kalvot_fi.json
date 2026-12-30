@@ -1,0 +1,418 @@
+{
+ "title": "Kun klassisen fysiikan vastaukset loppuivat",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Lämpösäteily** ja **musta kappale**",
+    "**Wienin laki**",
+    "Planckin **energiapaketit**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Hehku, joka mursi fysiikan",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miten hehkuva metallinpala voi murtaa vuoden 1900 fysiikan?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuonna 1900 lordi Kelvin varoitti kahdesta pilvestä klassisen fysiikan yllä. Toinen koski energian jakautumista, myös kuuman uunin sisällä olevassa valossa. Kysy: mikä ympärilläsi hehkuu ja minkä värisenä?"
+  },
+  {
+   "type": "teoria",
+   "id": "thermal",
+   "title": "Lämpösäteily",
+   "left": [
+    {
+     "p": "Jokainen kappale lähettää **lämpösäteilyä**. Kylmä lähettää enimmäkseen näkymätöntä **infrapunaa**; kuuma myös hehkuu.",
+     "f": false
+    },
+    {
+     "p": "**Musta kappale** absorboi kaiken siihen osuvan säteilyn, joten siitä lähtevä säteily on sen omaa lämpösäteilyä.",
+     "f": "g1"
+    },
+    {
+     "p": "Pieni reikä kuuman uunin seinässä on erittäin hyvä musta kappale.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/oven",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Aurinkoa ja hehkulangan lankaa pidetään usein mustina kappaleina, vaikka se on niille yksinkertaistus."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Kuumempi hehku",
+   "left": [
+    {
+     "p": "Musta kappale kuumennetaan $4000\\,\\text{K}$:sta $6000\\,\\text{K}$:iin. **Mitä tapahtuu aallonpituudelle $\\lambda_\\text{max}$, jolla se säteilee voimakkaimmin?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Se lyhenee.",
+       "right": true
+      },
+      {
+       "text": "Se pitenee."
+      },
+      {
+       "text": "Se pysyy; vain kirkkaus kasvaa."
+      }
+     ]
+    },
+    {
+     "p": "**A.** Huippu siirtyy lyhyempiin aaltoihin, kohti sinistä ja violettia.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "curves",
+   "title": "Käyrien lukeminen",
+   "left": [
+    {
+     "fig": "kalvo/curves",
+     "f": false
+    },
+    {
+     "p": "**Mikä muuttuu, kun lämpötila nousee?** Korkeus ja huippu.",
+     "f": false
+    },
+    {
+     "p": "Korkeampi joka aallonpituudella; huippu siirtyy $724\\,\\text{nm}$:stä $483\\,\\text{nm}$:iin.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Käyrät ovat mallin arvoja Planckin laista, joka sopii Berliinissä noin vuonna 1900 tehtyihin mittauksiin. Rauta hehkuu ensin punaisena, sitten oranssina, lopulta valkoisena: punainen on viileimmän hehkun väri."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "wien",
+   "title": "Wienin laki",
+   "left": [
+    {
+     "math": "\\lambda_\\text{max}\\, T = b",
+     "f": false
+    },
+    {
+     "p": "$b = 2{,}898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}$; $T$ kelvineinä.",
+     "f": false
+    },
+    {
+     "p": "Auringon pinta, noin $5800\\,\\text{K}$: huippu lähellä $500\\,\\text{nm}$:ää, näkyvällä alueella.",
+     "f": "g1"
+    },
+    {
+     "p": "Ihosi, noin $300\\,\\text{K}$: huippu lähellä $10\\,\\mu\\text{m}$:ä, infrapunassa.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spectrum",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "waves",
+   "title": "Aallot uunissa",
+   "left": [
+    {
+     "p": "Klassinen fysiikka: uunin säteily muodostaa **seisovia aaltoja** kuin kitaran kieli.",
+     "f": false
+    },
+    {
+     "p": "Mitä lyhyempi aalto, sitä **useampi aaltomuoto** mahtuu uuniin.",
+     "f": "g1"
+    },
+    {
+     "p": "Lämpötilassa $T$ **jokainen aaltomuoto** saa saman keskimääräisen energian.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/standing",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Energian jakaminen",
+   "left": [
+    {
+     "p": "Jokainen aaltomuoto saa yhtä suuren osan. **Mitä tämä ennustaa hyvin lyhyille aallonpituuksille?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Teho putoaa nollaan."
+      },
+      {
+       "text": "Teho kasvaa kasvamistaan.",
+       "right": true
+      },
+      {
+       "text": "Teho on kaikkialla sama."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Yhä enemmän aaltomuotoja, jokaisella sama osuus.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/standing",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "catastrophe",
+   "title": "Ultraviolettikatastrofi",
+   "left": [
+    {
+     "fig": "kalvo/catastrophe",
+     "f": false
+    },
+    {
+     "p": "**Missä käyrät eroavat, ja miksi se on epäonnistuminen?**",
+     "f": false
+    },
+    {
+     "p": "Lyhyillä aalloilla klassinen teho kasvaa rajatta; mitattu teho putoaa nollaan.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Rayleigh (1900) ja Jeans (1905) täydensivät klassisen laskun; vuonna 1911 Ehrenfest antoi epäonnistumiselle nimen. Kokonaisenergia olisi ääretön: jokainen lämmin uuni hukuttaisi huoneen röntgensäteilyyn."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "planck",
+   "title": "Energiapaketit",
+   "left": [
+    {
+     "p": "Planck 14.12.1900: uunin seinät luovuttavat ja ottavat energiaa vain **paketteina**.",
+     "f": false
+    },
+    {
+     "math": "E = hf",
+     "f": false
+    },
+    {
+     "p": "**Planckin vakio** $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": false
+    },
+    {
+     "p": "Lyhyellä aallolla on suuri taajuus, joten sen paketti on **suuri**.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/packets",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "19.10.1900 Planck oli esittänyt kaavan, joka sopi Berliinin mittauksiin kaikilla aallonpituuksilla. Hän kutsui paketteja epätoivon teoksi."
+  },
+  {
+   "type": "pohdi",
+   "id": "fix",
+   "title": "Miksi se toimii?",
+   "left": [
+    {
+     "fig": "kalvo/packets",
+     "f": false
+    },
+    {
+     "p": "**Miksi paketit $E = hf$ poistavat ultraviolettikatastrofin?**",
+     "f": false
+    },
+    {
+     "p": "Tarjolla oleva lämpöenergia, noin $k_\\text{B}T$, on pieni: lyhyet aallot saavat harvoin kokonaisen paketin.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Planck kvantitti seinien energianvaihdon; Einstein otti paketit vakavasti valon hiukkasina vuonna 1905."
+  },
+  {
+   "type": "esimerkki",
+   "id": "lamp",
+   "title": "Hehkulamppu",
+   "left": [
+    {
+     "p": "Volframilanka on noin $2700\\,\\text{K}$:ssa. **Missä sen huippu on, ja kuinka suuri yksi paketti siellä on (eV)? Näkyykö huippu?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bulb",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "lamp-sol",
+   "title": "Wien ja Planck",
+   "left": [
+    {
+     "math": "\\lambda_\\text{max} = \\frac{b}{T} = \\frac{2{,}898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}}{2700\\,\\text{K}} = 1{,}073 \\cdot 10^{-6}\\,\\text{m}",
+     "f": "g1"
+    },
+    {
+     "math": "E = \\frac{hc}{\\lambda_\\text{max}} = \\frac{1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\cdot\\text{m}}{1{,}073 \\cdot 10^{-6}\\,\\text{m}} = 1{,}851 \\cdot 10^{-19}\\,\\text{J}",
+     "f": "g2"
+    },
+    {
+     "p": "$1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$",
+     "f": "g2"
+    },
+    {
+     "answer": "$\\lambda_\\text{max} \\approx 1{,}07\\,\\mu\\text{m}$, **infrapunaa**; $E \\approx 1{,}16\\,\\text{eV}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bulb",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Näkyvän valon fotonilla on 1,7–3,3 eV. Noin puolet Auringon pinnan lämpötilasta antaa noin kaksinkertaisen huippuaallonpituuden: 1070 nm sopii."
+  },
+  {
+   "type": "sovella",
+   "id": "skin",
+   "title": "Ihon infrapunasäteily",
+   "left": [
+    {
+     "p": "Otsan säteilyn huippu on $\\lambda_\\text{max} = 9{,}4\\,\\mu\\text{m}$. **Laske lämpötila kelvineinä.**",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{b}{\\lambda_\\text{max}} = \\frac{2{,}898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}}{9{,}4 \\cdot 10^{-6}\\,\\text{m}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$T \\approx 308\\,\\text{K}$, noin $35\\,{}^\\circ\\text{C}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/forehead",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "Opiskelija laskee $400\\,{}^\\circ\\text{C}$:n pizzauunin huipun:",
+     "f": false
+    },
+    {
+     "math": "\\lambda_\\text{max} = \\frac{2{,}898 \\cdot 10^{-3}\\,\\text{m}\\cdot\\text{K}}{400} = 7{,}2\\,\\mu\\text{m}",
+     "f": false
+    },
+    {
+     "p": "**Mikä on vialla?**",
+     "f": false
+    },
+    {
+     "p": "Tarvitaan kelvinit: $673\\,\\text{K}$, joten $\\lambda_\\text{max} \\approx 4{,}3\\,\\mu\\text{m}$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pizza",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "p": "**Miksi vuoden 1900 paras fysiikka ei pystynyt selittämään kuuman metallin hehkua? Mitä se selitti hyvin?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Se jakoi energian tasan kaikille aalloille ja ennusti rajattoman tehon lyhyillä aalloilla. Planck: energia tulee paketteina.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Klassinen fysiikka selitti hyvin planeettojen liikkeen, sähkön ja valon aaltona sekä jopa säteilyn pitkäaaltoisen pään. Nimeä alussa listaamasi hehkuva esine: mikä oli kuumin?"
+  }
+ ]
+}
