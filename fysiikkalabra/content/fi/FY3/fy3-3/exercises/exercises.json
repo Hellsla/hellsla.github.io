@@ -37,7 +37,7 @@
           "correct": true
         },
         {
-          "text": "Se nelinkertaistuu, koska hiukkaset liikkuvat kaksi kertaa nopeammin.",
+          "text": "Se nelinkertaistuu, koska hiukkasten nopeus kaksinkertaistuu.",
           "feedback": "Hiukkasten nopeus ei kaksinkertaistu. Kelvinlämpötilaan on verrannollinen keskimääräinen liike-energia, ja se kaksinkertaistuu."
         },
         {
@@ -150,28 +150,28 @@
         },
         {
           "text": "$c$ on yksikössä $\\text{kPa} \\cdot \\text{K}$.",
-          "feedback": "Tämä kertoo yksiköt keskenään, vaikka $c$ saadaan jakamalla: $c = \\dfrac{p}{T}$. Silloin tulo $c\\,T$ olisi yksikössä $\\text{kPa} \\cdot \\text{K}^2$, eikä se ole paine."
+          "feedback": "Tässä yksiköt on kerrottu keskenään, vaikka $c$ saadaan jakamalla: $c = \\dfrac{p}{T}$. Silloin tulo $c\\,T$ olisi yksikössä $\\text{kPa} \\cdot \\text{K}^2$, eikä se ole paine."
         },
         {
           "text": "$c$ on yksikössä $\\tfrac{\\text{K}}{\\text{kPa}}$.",
-          "feedback": "Tämä kääntää jakolaskun väärinpäin: $c$ on paine jaettuna lämpötilalla, ei lämpötila jaettuna paineella. Silloin tulo $c\\,T$ olisi yksikössä $\\tfrac{\\text{K}^2}{\\text{kPa}}$, ei kilopascaleina."
+          "feedback": "Jakolasku on väärin päin: $c$ on paine jaettuna lämpötilalla, ei lämpötila jaettuna paineella. Silloin tulo $c\\,T$ olisi yksikössä $\\tfrac{\\text{K}^2}{\\text{kPa}}$, ei kilopascaleina."
         },
         {
           "text": "$c$ on yksikössä $\\text{kPa}$.",
-          "feedback": "Tämä unohtaa lämpötilan yksikön. Jos $c$ olisi kilopascaleina, tulo $c\\,T$ olisi yksikössä $\\text{kPa} \\cdot \\text{K}$. Kelvinin täytyy supistua pois, joten $c$:ssä on oltava jakajana kelvin."
+          "feedback": "Tästä puuttuu lämpötilan yksikkö. Jos $c$ olisi kilopascaleina, tulo $c\\,T$ olisi yksikössä $\\text{kPa} \\cdot \\text{K}$. Kelvinin täytyy supistua pois, joten $c$:ssä on oltava jakajana kelvin."
         }
       ]
     },
     {
       "id": "fy3-3-L1-10",
       "level": 1,
-      "text": "Nestemäistä typpeä käytetään kaasun ja aineiden jäähdyttämiseen. Hae typen kiehumispiste normaalipaineessa MAFY-taulukosta (mafytaulukot.fi). Mikä on nestetypen lämpötila kelvineinä?",
+      "text": "Nestemäistä typpeä käytetään kaasujen ja muiden aineiden jäähdyttämiseen. Hae typen kiehumispiste normaalipaineessa MAFY-taulukosta (mafytaulukot.fi). Mikä on nestetypen lämpötila kelvineinä?",
       "lookup": "MAFY",
       "answer": 77.15,
       "unit": "K",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Aineiden olomuodon muutokset: Kaasut*."
+        "Arvo löytyy MAFY-taulukosta *Aineiden olomuodon muutokset: Kaasut*."
       ]
     }
   ],
@@ -206,7 +206,7 @@
       "id": "fy3-3-L2-04",
       "level": 2,
       "core": true,
-      "text": "Kuun yöpuolen lämpötila on $-173\\,{}^\\circ\\text{C}$ ja päiväpuolen $127\\,{}^\\circ\\text{C}$. Kuinka monta kertaa suurempi päiväpuolen kelvinlämpötila on kuin yöpuolen kelvinlämpötila?",
+      "text": "Kuun yöpuolen lämpötila on $-173\\,{}^\\circ\\text{C}$ ja päiväpuolen $127\\,{}^\\circ\\text{C}$. Kuinka moninkertainen päiväpuolen kelvinlämpötila on yöpuolen kelvinlämpötilaan verrattuna?",
       "answer": 4.0,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -214,7 +214,7 @@
     {
       "id": "fy3-3-L2-05",
       "level": 2,
-      "text": "Lämpömittaria A verrataan kalibroinnissa tarkkaan vertailulämpömittariin. Molemmat pidetään samassa vesihauteessa eri lämpötiloissa. Taulukko on esimerkkiaineistoa.\n\na) Laske mittarin A lukeman keskimääräinen ero vertailulukemaan, $\\theta_\\text{A} - \\theta_\\text{vert}$, kelvineinä.\n\nb) Onko ero systemaattinen vai satunnainen? Perustele taulukon avulla. Systemaattinen virhe poikkeaa joka mittauksessa samaan suuntaan, satunnainen virhe vaihtelee suuntaan ja toiseen.\n\nc) Mittari A näyttää kylpyveden lämpötilaksi $38{,}6\\,{}^\\circ\\text{C}$. Mikä on lämpötila korjattuna?\n\nSyötä vastauslaatikkoon kohdan a) tulos.",
+      "text": "Lämpömittaria A verrataan kalibroinnissa tarkkaan vertailulämpömittariin. Molemmat pidetään samassa vesihauteessa eri lämpötiloissa. Taulukko on esimerkkiaineistoa.\n\na) Laske mittarin A lukeman keskimääräinen ero vertailulukemaan, $\\theta_\\text{A} - \\theta_\\text{vert}$, kelvineinä.\n\nb) Onko ero systemaattinen vai satunnainen? Perustele taulukon avulla. Systemaattinen virhe on joka mittauksessa samansuuntainen, mutta satunnaisen virheen suunta vaihtelee.\n\nc) Mittari A näyttää kylpyveden lämpötilaksi $38{,}6\\,{}^\\circ\\text{C}$. Mikä on lämpötila korjattuna?\n\nSyötä vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "data",
         "error"
@@ -255,7 +255,7 @@
     {
       "id": "fy3-3-L2-06",
       "level": 2,
-      "text": "Kuumaa vettä kaadettiin termospulloon, ja veden lämpötila mitattiin tunnin välein. Huoneen lämpötila oli koko ajan $20{,}0\\,{}^\\circ\\text{C}$. Taulukko on esimerkkiaineistoa.\n\na) Laske veden lämpötilan lasku ensimmäisen tunnin aikana ja viimeisen tunnin aikana.\n\nb) Kuinka monta kertaa suurempi lasku oli ensimmäisellä tunnilla kuin viimeisellä?\n\nc) Selitä taulukon avulla, miksi lämpötilan lasku hidastuu, kun vesi lähestyy huoneen lämpötilaa. Vihje: laske kunkin tunnin lasku jaettuna tunnin alun lämpötilaerolla huoneeseen.\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
+      "text": "Kuumaa vettä kaadettiin termospulloon, ja veden lämpötila mitattiin tunnin välein. Huoneen lämpötila oli koko ajan $20{,}0\\,{}^\\circ\\text{C}$. Taulukko on esimerkkiaineistoa.\n\na) Laske veden lämpötilan lasku ensimmäisen tunnin aikana ja viimeisen tunnin aikana.\n\nb) Kuinka moninkertainen ensimmäisen tunnin lasku oli viimeisen tunnin laskuun verrattuna?\n\nc) Selitä taulukon avulla, miksi lämpötilan lasku hidastuu, kun vesi lähestyy huoneen lämpötilaa. Vihje: jaa kunkin tunnin lasku sillä veden ja huoneen lämpötilaerolla, joka vallitsi tunnin alussa.\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -296,7 +296,7 @@
     {
       "id": "fy3-3-L2-07",
       "level": 2,
-      "text": "Opiskelija siirtää huoneenlämpöisen nestelämpömittarin kuumaan veteen, jonka lämpötila pidetään vakiona, ja lukee mittarin lukeman $10\\,\\text{s}$ välein. Lukema vakiintuu arvoon $60{,}2\\,{}^\\circ\\text{C}$. Taulukko on esimerkkiaineistoa.\n\na) Valitse taulukon ajoista aikaisin, jolla lukema poikkeaa vakiintuneesta lukemasta alle $0{,}5\\,\\text{K}$. Kuinka monta sekuntia mittaria pitää vähintään pitää vedessä ennen lukemista?\n\nb) Selitä, miksi liian aikaisin luettu lukema on liian pieni ja mitä mittari silloin mittaa.\n\nSyötä vastauslaatikkoon kohdan a) tulos.",
+      "text": "Opiskelija siirtää huoneenlämpöisen nestelämpömittarin kuumaan veteen, jonka lämpötila pidetään vakiona, ja kirjaa mittarin lukeman $10\\,\\text{s}$:n välein. Lukema vakiintuu arvoon $60{,}2\\,{}^\\circ\\text{C}$. Taulukko on esimerkkiaineistoa.\n\na) Valitse taulukon ajoista aikaisin, jolla lukema poikkeaa vakiintuneesta lukemasta alle $0{,}5\\,\\text{K}$. Kuinka monta sekuntia mittarin on vähintään oltava vedessä, ennen kuin sen lukemaa voi käyttää?\n\nb) Selitä, miksi liian aikaisin luettu lukema on liian pieni ja mitä mittari silloin mittaa.\n\nSyötä vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "experiment",
         "data"
@@ -380,7 +380,7 @@
     {
       "id": "fy3-3-L3-04",
       "level": 3,
-      "text": "Henkilön kehon lämpötilaa mitattiin viisi kertaa kolmella menetelmällä lyhyessä ajassa. Suuhun asetettava digitaalinen lämpömittari on tässä viitemenetelmä. Taulukko on esimerkkiaineistoa.\n\na) Laske kunkin menetelmän lukemien keskiarvo. Kirjoita summa ennen jakamista. Muut kohdat tarkistat ratkaisusta.\n\nb) Laske, kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\\theta_\\text{suu} - \\theta_\\text{otsa}$, kelvineinä.\n\nc) Arvioi kunkin menetelmän hajontaa lukemien vaihteluvälin puolikkaalla. Onko otsamittarin ero systemaattista vai satunnaista virhettä? Perustele. Systemaattinen virhe poikkeaa joka mittauksessa samaan suuntaan, satunnainen virhe vaihtelee suuntaan ja toiseen.\n\nd) Henkilön lämpötila on suuhun mitattuna $37{,}6\\,{}^\\circ\\text{C}$, ja kuumeen raja on $37{,}5\\,{}^\\circ\\text{C}$. Oleta, että otsamittarin ero on aina sama. Mitä otsamittari näyttäisi keskimäärin, ja havaittaisiinko kuume?\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
+      "text": "Henkilön kehon lämpötilaa mitattiin viisi kertaa kolmella menetelmällä lyhyessä ajassa. Suuhun asetettava digitaalinen lämpömittari on tässä viitemenetelmä. Taulukko on esimerkkiaineistoa.\n\na) Laske kunkin menetelmän lukemien keskiarvo. Kirjoita summa ennen jakamista. Muut kohdat tarkistat ratkaisusta.\n\nb) Laske, kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\\theta_\\text{suu} - \\theta_\\text{otsa}$, kelvineinä.\n\nc) Arvioi kunkin menetelmän hajontaa lukemien vaihteluvälin puolikkaalla. Onko otsamittarin ero systemaattista vai satunnaista virhettä? Perustele. Systemaattinen virhe on joka mittauksessa samansuuntainen, mutta satunnaisen virheen suunta vaihtelee.\n\nd) Henkilön lämpötila on suuhun mitattuna $37{,}6\\,{}^\\circ\\text{C}$, ja kuumeen raja on $37{,}5\\,{}^\\circ\\text{C}$. Oleta, että otsamittarin ero on aina sama. Mitä otsamittari näyttäisi keskimäärin, ja havaittaisiinko kuume?\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "error",

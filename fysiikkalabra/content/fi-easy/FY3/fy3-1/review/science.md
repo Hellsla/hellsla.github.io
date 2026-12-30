@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 47d68225ef076c85
+CONTENT-HASH: c2f159aa6e359150
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the newton meter measures the weight when held still (condition added), the bottle's own mass is left out of the 1,5 kg reading, and the Moon-astronaut interaction is named. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+Delta, kierros 2: check-3:n malli: 1,62/9,81 ≈ 1/6, vertailukohta on saman kappaleen paino Maassa.

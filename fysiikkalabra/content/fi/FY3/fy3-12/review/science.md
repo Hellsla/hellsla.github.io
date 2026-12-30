@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4636a59a5302afef
+CONTENT-HASH: 479bcb2e263d79bf
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: only the prompt's request to say whether the numbers are model values changed; the model answer's last sentence and criterion 4 answer it; 3,6/1,2 = 3,0 K.
+Kierroksen 2 muutokset: vapaat elektronit kuljettavat suurimman osan energiasta metallissa; 1,4544 kW · 24 h = 34,9 kWh; taseet 390 ja 236,4 + 3,6 = 240,0 W/m².

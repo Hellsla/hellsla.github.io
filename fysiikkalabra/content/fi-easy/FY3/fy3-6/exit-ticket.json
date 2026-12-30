@@ -5,6 +5,6 @@
   },
   {
     "q": "Kilo vettä ja kilo rautaa saavat saunassa saman lämpömäärän. Kumman lämpötila nousee enemmän ja suunnilleen kuinka moninkertaisesti? ($c_\\text{vesi} = 4190$ ja $c_\\text{rauta} = 450\\,\\text{J/(kg}\\cdot\\text{K)}$)",
-    "a": "Raudan. Sen ominaislämpökapasiteetti $450\\,\\text{J/(kg}\\cdot\\text{K)}$ on noin yhdeksäsosa veden arvosta $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, joten sama lämpömäärä nostaa raudan lämpötilaa noin yhdeksän kertaa enemmän."
+    "a": "Raudan. Sen ominaislämpökapasiteetti $450\\,\\text{J/(kg}\\cdot\\text{K)}$ on noin yhdeksäsosa veden arvosta $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, joten raudan lämpötilan nousu on noin yhdeksänkertainen veteen verrattuna."
   }
 ]

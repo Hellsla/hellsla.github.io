@@ -375,13 +375,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Löylyvettä heitetään $25\\,\\text{kg}$:n kiuaskiville. Selitä energian säilymisen ja olomuodon muutoksen avulla, miksi kivien lämpötila laskee heti. Selitä myös, miksi löyly tuntuu kuumalta iholla. Miksi tämä ei toimisi, jos veden höyrystyminen ei vaatisi energiaa?",
       "criteria": [
-        "Sanon, että vesi saa energian kivistä, joten kivien sisäenergia ja lämpötila pienenevät.",
-        "Selitän, että suurin osa energiasta kuluu höyrystymiseen, $Q = rm$. Selitän myös, että höyrystymisen aikana lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa.",
-        "Selitän, että höyry tiivistyy iholle ja luovuttaa saman energian, jonka se otti höyrystyessään. Siksi ihon lämpeneminen on suurta.",
-        "Totean, että jos höyrystyminen ei vaatisi energiaa, kivet jäähtyisivät vain veden lämmittämiseen kuluvan pienen energian verran (esimerkiksi $0{,}20\\,\\text{kg}$:lla $20\\,{}^\\circ\\text{C}$:n vettä noin $13\\,\\%$)."
+        "Kerroin, että vesi saa energian kivistä, joten kivien sisäenergia ja lämpötila pienenevät.",
+        "Selitin, että suurin osa energiasta kuluu höyrystymiseen, $Q = rm$. Selitin myös, että höyrystymisen aikana lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa.",
+        "Selitin, että höyry tiivistyy iholle ja luovuttaa saman energian, jonka se otti höyrystyessään. Siksi ihon lämpeneminen on suurta.",
+        "Totesin, että jos höyrystyminen ei vaatisi energiaa, kivet jäähtyisivät vain veden lämmittämiseen kuluvan pienen energian verran (esimerkiksi $0{,}20\\,\\text{kg}$:lla $20\\,{}^\\circ\\text{C}$:n vettä noin $13\\,\\%$)."
       ],
       "model": "Löylyvesi saa tarvitsemansa energian kuumista kivistä. Kivien sisäenergia ja lämpötila siis pienenevät. Esimerkiksi $0{,}20\\,\\text{kg}$:n veden lämmittäminen $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii vain $67\\,\\text{kJ}$. Höyrystyminen vaatii $452\\,\\text{kJ}$, koska jokaisen kilogramman höyrystäminen vie $2260\\,\\text{kJ}$. Höyrystymisen aikana vesi pysyy $100\\,{}^\\circ\\text{C}$:ssa. Energia kuluu olomuodon muutokseen eikä nosta lämpötilaa. Siksi kivet jäähtyvät. Kun höyry tiivistyy iholle, se luovuttaa takaisin saman energian, jonka se otti höyrystyessään. Siksi iho lämpenee voimakkaasti. Jos höyrystyminen ei vaatisi energiaa, kivien lämpötila laskisi paljon vähemmän. Höyry ei toisi iholle juuri mitään lisäenergiaa.",
       "optional": true

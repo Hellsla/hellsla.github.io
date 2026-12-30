@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4adc806193efb0d7
+CONTENT-HASH: 8eee7d0c3e253de2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "about 85 %" is correct (20.04 kJ of 23.55 kJ); the old "almost half" was wrong.
-- Judged from the packet diff; captures not opened.
+L1-04, L2-02 ja ratkaisujen tarkkuusperustelut.

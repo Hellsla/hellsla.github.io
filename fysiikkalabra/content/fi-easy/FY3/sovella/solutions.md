@@ -201,7 +201,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Vesi on $17\,{}^\cir
 **Muunnokset:** $\Delta p_\text{s} = 200\,\text{bar} - 50\,\text{bar} = 150\,\text{bar} = 150 \cdot 100\,\text{kPa} = 15\,000\,\text{kPa}$. Tilavuudet voivat jäädä litroiksi.
 **Sijoitus:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12{,}0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ ja $t = \dfrac{725\,\textsf{l}}{20\,\textsf{l}/\text{min}} = 36\,\text{min}$
 **Vastaus:** $t \approx 36\,\text{min}$. Vastauksessa on kaksi merkitsevää numeroa kuten kulutuksessa $20\,\textsf{l}/\text{min}$.
-**Järkevyys:** Pinnalla sama ilma riittäisi $2{,}5$ kertaa pidempään, noin $89\,\text{min}$. Syvyydessä jokainen hengenveto vie $2{,}5$-kertaisen ilmamäärän. Noin puolen tunnin sukellus vastaa tavallisia harrastajien sukelluksia.
+**Järkevyys:** Pinnalla sama ilma riittäisi $2{,}5$-kertaisen ajan, noin $89\,\text{min}$. Syvyydessä jokainen hengenveto vie $2{,}5$-kertaisen ilmamäärän. Noin puolen tunnin sukellus vastaa tavallisia harrastajien sukelluksia.
 
 ### d)
 **Kysytty:** kaksi oletusta, niiden vaikutuksen suunta ja tuloksen käyttö

@@ -11,7 +11,7 @@
    "kysymys": "Kuinka paljon pituus kasvaa talvesta kesään? Anna vastaus millimetreinä.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Kysytty: $\\Delta l$. Annettu: lämpötilan muutos $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$, kerroin $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja pituus $l_0={{l}}\\,\\text{m}$.",
-    "**Periaate.** Pituus muuttuu verrannollisena alkupituuteen ja lämpötilan muutokseen.",
+    "**Periaate.** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan muutokseen.",
     "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$.",
     "**Muunnokset.** Tulos muutetaan lopuksi millimetreiksi. Lämpötilan muutos on: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",
     "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$",
@@ -21,7 +21,7 @@
   }
  },
  "virheet": {
-  "miinus": "Talven lämpötila on pakkasella. Muutos on loppu- ja alkulämpötilan erotus, joten pakkasasteiden lukuarvo lisätään.",
+  "miinus": "Talvella on pakkasta. Muutos on loppu- ja alkulämpötilan erotus, joten pakkasasteiden lukuarvo lisätään.",
   "vain-kesa": "Muutos lasketaan talven lämpötilasta, ei nollasta asteesta."
  }
 }

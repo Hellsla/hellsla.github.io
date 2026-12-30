@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0ab49834e99cbe52
+CONTENT-HASH: 663e7bb6b323a3bc
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-10/exercises/exercises.json:353 — L2-10 ei sano, mitä lopuksi tehdään — lisää loppuun "Valitse suuruusluokka."
-- content/fi-easy/FY3/fy3-10/exercises/solutions.md:199 — "ainemäärä pieneni enemmän kuin paine" vertaa eri suureita — "Siksi ainemäärä pieneni suhteessa enemmän kuin paine."
+None.
 
 ## Checked
-- Delta: välituloksiin lisätyt numerot ovat johdonmukaisia; vastaukset ennallaan.
-- Uusi lämpötilaperustelu nimeää syyn. Kuvakaappauksia ei avattu.
+L1-08:n ja L2-07:n palautteet sekä ratkaisujen suhdeilmaukset.

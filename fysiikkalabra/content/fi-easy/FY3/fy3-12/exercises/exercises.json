@@ -140,7 +140,7 @@
     {
       "id": "fy3-12-L1-09",
       "level": 1,
-      "text": "Hirsimökin seinä on tehty männystä. Seinä on yksi hirsikerros. Seinän pinta-ala on $10\\,\\text{m}^2$ ja paksuus $d = 0{,}20\\,\\text{m}$. Seinän U-arvoa arvioidaan kaavalla $U = \\dfrac{\\lambda}{d}$. Kaava ei ota huomioon seinän pintojen lämmönvastusta. Todellinen U-arvo on siksi hieman pienempi. Siinä $\\lambda$ on aineen lämmönjohtavuus. Se kertoo, kuinka hyvin aine johtaa lämpöä. Mökissä on $20\\,{}^\\circ\\text{C}$ ja ulkona $-10\\,{}^\\circ\\text{C}$.\n\nHae männyn lämmönjohtavuus MAFY-taulukosta (mafytaulukot.fi). Kuinka suuri lämpöteho johtuu seinän läpi ulos?",
+      "text": "Hirsimökin seinä on tehty männystä. Seinä on yksi hirsikerros. Seinän pinta-ala on $10\\,\\text{m}^2$ ja paksuus $d = 0{,}20\\,\\text{m}$. Seinän U-arvoa arvioidaan kaavalla $U = \\dfrac{\\lambda}{d}$. Siinä $\\lambda$ on aineen lämmönjohtavuus. Se kertoo, kuinka hyvin aine johtaa lämpöä. Kaava ei ota huomioon seinän pintojen lämmönvastusta. Todellinen U-arvo on siksi hieman pienempi. Mökissä on $20\\,{}^\\circ\\text{C}$ ja ulkona $-10\\,{}^\\circ\\text{C}$.\n\nHae männyn lämmönjohtavuus MAFY-taulukosta (mafytaulukot.fi). Kuinka suuri lämpöteho johtuu seinän läpi ulos?",
       "lookup": "MAFY",
       "answer": 210,
       "unit": "W",
@@ -187,7 +187,7 @@
     {
       "id": "fy3-12-L2-05",
       "level": 2,
-      "text": "Kaksi samanlaista kuppia täytetään $0{,}25\\,\\text{kg}$:lla kuumaa vettä. Veden lämpötila on $80{,}0\\,{}^\\circ\\text{C}$. Kuppi A on avoin, ja kupissa B on kansi. Kupit ovat samassa huoneessa. Lämpötilat mitataan viiden minuutin välein (esimerkkiaineisto). Kupin oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Laske, kuinka suuri keskimääräinen lämpöteho kannen ansiosta jää karkaamatta ensimmäisten $10\\,\\text{min}$ aikana.\n\nb) Mitä kansi estää avoimessa kupissa? Miksi kupin B vesi silti jäähtyy?\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kaksi samanlaista kuppia täytetään $0{,}25\\,\\text{kg}$:lla kuumaa vettä. Veden lämpötila on $80{,}0\\,{}^\\circ\\text{C}$. Kuppi A on avoin, ja kupissa B on kansi. Kupit ovat samassa huoneessa. Lämpötilat mitataan viiden minuutin välein (esimerkkiaineisto). Kupin oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Laske, kuinka suuri keskimääräinen lämpöteho kannen ansiosta jää karkaamatta ensimmäisten $10\\,\\text{min}$ aikana.\n\nb) Minkä ilmiön kansi estää kupissa B? Miksi kupin B vesi silti jäähtyy?\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"
@@ -234,7 +234,7 @@
     {
       "id": "fy3-12-L2-06",
       "level": 2,
-      "text": "Oppilas laskee, kuinka suuri lämpöteho johtuu ikkunan läpi. Ikkunan pinta-ala on $1{,}6\\,\\text{m}^2$ ja U-arvo $1{,}0\\,\\text{W/(m}^2\\cdot\\text{K)}$. Sisällä on $21\\,{}^\\circ\\text{C}$ ja ulkona $-15\\,{}^\\circ\\text{C}$. Oppilaan ratkaisu on: ”Lämpötilaero on $21\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 6\\,\\text{K}$, joten $P = UA\\Delta T$ $= 1{,}0 \\cdot 1{,}6 \\cdot 6\\,\\text{W} = 9{,}6\\,\\text{W}$.”\n\na) Missä oppilaan ratkaisun virhe on? Miten huomaisit jo pyöristetyillä luvuilla, että tulos on liian pieni?\n\nb) Laske ikkunan läpi johtuva lämpöteho oikein.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Opiskelija laskee, kuinka suuri lämpöteho johtuu ikkunan läpi. Ikkunan pinta-ala on $1{,}6\\,\\text{m}^2$ ja U-arvo $1{,}0\\,\\text{W/(m}^2\\cdot\\text{K)}$. Sisällä on $21\\,{}^\\circ\\text{C}$ ja ulkona $-15\\,{}^\\circ\\text{C}$. Opiskelijan ratkaisu on: ”Lämpötilaero on $21\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 6\\,\\text{K}$, joten $P = UA\\Delta T$ $= 1{,}0 \\cdot 1{,}6 \\cdot 6\\,\\text{W} = 9{,}6\\,\\text{W}$.”\n\na) Missä opiskelijan ratkaisun virhe on? Miten huomaisit jo pyöristetyillä luvuilla, että tulos on liian pieni?\n\nb) Laske ikkunan läpi johtuva lämpöteho oikein.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "error"
       ],
@@ -246,7 +246,7 @@
       "id": "fy3-12-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilaat tutkivat seinäpaneelin eristyskykyä. Paneelin pinta-ala on $0{,}50\\,\\text{m}^2$. Paneelin sisäpuolta lämmitetään sähkövastuksella, joka pitää lämpötilat vakioina. Oppilaat mittaavat paneelin läpi johtuvan tehon $P$ eri lämpötilaeroilla $\\Delta T$ (esimerkkiaineisto).\n\na) Piirrä pisteet $(\\Delta T, P)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Perustele, miksi suoran kuuluu kulkea origon kautta. Suora kulkee likimain pisteen $(50{,}0\\,\\text{K};\\ 8{,}75\\,\\text{W})$ kautta. Määritä suoran kulmakertoimesta paneelin U-arvo.\n\nb) Mitä se kertoo tehon ja lämpötilaeron välisestä riippuvuudesta, että pisteet asettuvat suoralle? Miksi lämpötilojen oli pysyttävä vakioina mittauksen ajan?\n\nAnna a)-kohdan U-arvo vastauslaatikkoon.",
+      "text": "Opiskelijat tutkivat seinäpaneelin eristyskykyä. Paneelin pinta-ala on $0{,}50\\,\\text{m}^2$. Paneelin sisäpuolta lämmitetään sähkövastuksella, joka pitää lämpötilat vakioina. Opiskelijat mittaavat paneelin läpi johtuvan tehon $P$ eri lämpötilaeroilla $\\Delta T$ (esimerkkiaineisto).\n\na) Piirrä pisteet $(\\Delta T, P)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Perustele, miksi suoran kuuluu kulkea origon kautta. Suora kulkee likimain pisteen $(50{,}0\\,\\text{K};\\ 8{,}75\\,\\text{W})$ kautta. Määritä suoran kulmakertoimesta paneelin U-arvo.\n\nb) Mitä se kertoo tehon ja lämpötilaeron välisestä riippuvuudesta, että pisteet asettuvat suoralle? Miksi lämpötilojen oli pysyttävä vakioina mittauksen ajan?\n\nAnna a)-kohdan U-arvo vastauslaatikkoon.",
       "kind": [
         "data",
         "experiment",

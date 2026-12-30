@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Luvun *Kaasujen tilanmuutokset ja Boylen laki* kaasulait koskivat suljettua kaasumäärää. Nyt verrataan eri kaasumääriä ja eri kaasuja. Kun jäykkä, ensin tyhjäksi pumpattu $5{,}00$ litran lasipallo täytetään paineessa $101\,\text{kPa}$ ja lämpötilassa $20\,{}^\circ\text{C}$ vuorotellen heliumilla, typellä, ilmalla ja hiilidioksidilla, kaasujen massat ovat esimerkkipunnituksessa (keksityt arvot, joissa on punnituksen hajontaa) hyvin erilaiset: $0{,}83\,\text{g}$, $5{,}78\,\text{g}$, $6{,}02\,\text{g}$ ja $9{,}10\,\text{g}$. Kun kunkin massa jaetaan kaasun moolimassalla, tulos on kuitenkin joka kerta noin $0{,}207\,\text{mol}$. Samassa paineessa ja lämpötilassa yhtä suuressa tilavuudessa on siis yhtä paljon kaasua, olipa kaasu mitä tahansa. Heliumpallo on kevyempi, koska heliumhiukkaset ovat kevyempiä, ei siksi, että kaasua olisi vähemmän.
+Luvun *Kaasujen tilanmuutokset ja Boylen laki* kaasulait koskivat suljettua kaasumäärää. Nyt verrataan eri kaasumääriä ja eri kaasuja. Jäykkä $5{,}00$ litran lasipallo pumpataan ensin tyhjäksi ja täytetään sitten vuorotellen heliumilla, typellä, ilmalla ja hiilidioksidilla. Paine on joka kerta $101\,\text{kPa}$ ja lämpötila $20\,{}^\circ\text{C}$. Kaasujen massat ovat esimerkkipunnituksessa (keksityt arvot, joissa on punnituksen hajontaa) hyvin erilaiset: $0{,}83\,\text{g}$, $5{,}78\,\text{g}$, $6{,}02\,\text{g}$ ja $9{,}10\,\text{g}$. Kun kunkin massa jaetaan kaasun moolimassalla, tulos on kuitenkin joka kerta noin $0{,}207\,\text{mol}$. Samassa paineessa ja lämpötilassa yhtä suuressa tilavuudessa on siis yhtä paljon kaasua, olipa kaasu mitä tahansa. Heliumpallo on kevyempi, koska heliumhiukkaset ovat kevyempiä, ei siksi, että kaasua olisi vähemmän.
 
 <svg data-fig="helium-ilma" viewBox="0 0 600 326" role="img" aria-label="Havainnekuva, hiukkaset kuvattu suurennettuina: kaksi yhtä suurta kaasupalloa samassa paineessa ja lämpötilassa. Kummassakin on yhtä monta hiukkasta ja ainemäärä n = 0,21 mol. Heliumpallon kaasun massa on m = 0,83 g ja ilmapallon m = 6,0 g, koska ilman hiukkaset ovat raskaampia. Nuolet näyttävät hiukkasten liikkeen mittakaavassa: kevyet heliumhiukkaset liikkuvat samassa lämpötilassa nopeammin, nuolen pituus on nopeuden suhde 2,7 : 1." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-10-helium-ilma.webp" x="3.7" y="-1.2" width="594.1" height="331.7" preserveAspectRatio="none"/>
@@ -48,7 +48,7 @@ Heliumin moolimassa on $4{,}00\,\text{g/mol}$. Kuinka monta moolia on $8{,}0\,\t
 Ainemäärä on $n = m/M$, joten $n = 8{,}0\,\text{g}/4{,}00\,\text{g/mol} = 2{,}0\,\text{mol}$.
 ```
 
-Ideaalikaasu on mikromalli. Siinä hiukkaset ajatellaan pistemäisiksi, ja ne vaikuttavat toisiinsa ja astian seinämiin vain törmätessään. Siksi hiukkasten välisten vuorovaikutusten energia on mallissa merkityksetön, ja kelvinlämpötila on suoraan verrannollinen hiukkasten keskimääräiseen liike-energiaan. Paine syntyy seinämiin osuvista törmäyksistä, ja se kasvaa, kun hiukkasia on enemmän, kun ne liikkuvat nopeammin eli lämpötila on korkeampi tai kun tilavuus on pienempi. Todelliset kaasut noudattavat mallia hyvin tavallisissa oloissa. Malli alkaa pettää suurissa paineissa ja matalissa lämpötiloissa, kun hiukkaset ovat lähellä toisiaan ja niiden välinen vetovoima tiivistää kaasun nesteeksi.
+Ideaalikaasu on mikromalli. Siinä hiukkaset ajatellaan pistemäisiksi, ja ne vaikuttavat toisiinsa ja astian seinämiin vain törmätessään. Siksi hiukkasten välisten vuorovaikutusten energia on mallissa merkityksetön, ja kelvinlämpötila on suoraan verrannollinen hiukkasten keskimääräiseen liike-energiaan. Paine syntyy hiukkasten törmäyksistä seinämiin, ja se kasvaa, kun hiukkasia on enemmän, kun ne liikkuvat nopeammin eli lämpötila on korkeampi tai kun tilavuus on pienempi. Todelliset kaasut noudattavat mallia hyvin tavallisissa oloissa. Malli alkaa pettää suurissa paineissa ja matalissa lämpötiloissa, kun hiukkaset ovat lähellä toisiaan ja niiden välinen vetovoima tiivistää kaasun nesteeksi.
 
 ## Kaava: Ideaalikaasun tilanyhtälö
 Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama: paine kerrottuna tilavuudella ja jaettuna ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräisellä ainemäärällä $0{,}2071\,\text{mol}$ se on
@@ -87,7 +87,7 @@ Tärkeintä on käsitellä yksiköt johdonmukaisesti koko laskun ajan.
 
 Kun tilanyhtälö ratkaistaan paineen suhteen, nähdään, että paine kaksinkertaistuu, kun hiukkasten lukumäärä tai kelvinlämpötila kaksinkertaistuu tai kun tilavuus puolittuu. Paine on siis suoraan verrannollinen hiukkasten lukumäärään ja kelvinlämpötilaan ja kääntäen verrannollinen tilavuuteen, eli $p \propto NT/V$.
 
-<svg data-fig="paine-ja-tekijat" viewBox="0 0 600 300" role="img" aria-label="Kaavakuva neljästä männällä suljetusta kaasusylinteristä, hiukkaset suurennettuina. Vasemmalta oikealle: lähtötilassa hiukkasmäärä N, lämpötila T ja tilavuus V, ja paine on p. Paine on 2p, kun hiukkasia on kaksi kertaa enemmän (2N), kun kelvinlämpötila on kaksinkertainen (2T) eli hiukkaset liikkuvat nopeammin, tai kun mäntä on painettu puoleen tilavuuteen (V/2). Nuolten pituus kuvaa hiukkasten nopeutta." style="max-width:100%;font-size:24px">
+<svg data-fig="paine-ja-tekijat" viewBox="0 0 600 300" role="img" aria-label="Kaavakuva neljästä männällä suljetusta kaasusylinteristä, hiukkaset suurennettuina. Vasemmalta oikealle: lähtötilassa hiukkasmäärä N, lämpötila T ja tilavuus V, ja paine on p. Paine on 2p, kun hiukkasia on kaksi kertaa niin paljon (2N), kun kelvinlämpötila on kaksinkertainen (2T) eli hiukkaset liikkuvat nopeammin, tai kun mäntä on painettu puoleen tilavuuteen (V/2). Nuolten pituus kuvaa hiukkasten nopeutta." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-10-paine-ja-tekijat.webp" x="1.2" y="0" width="597" height="307.2" preserveAspectRatio="none"/>
   <foreignObject x="36" y="211.5" width="78" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$N,\ T,\ V$</div></foreignObject>
   <foreignObject x="65" y="251.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$p$</div></foreignObject>
@@ -102,10 +102,10 @@ Kun tilanyhtälö ratkaistaan paineen suhteen, nähdään, että paine kaksinker
 ```pysahdy
 Kaasun kelvinlämpötila kaksinkertaistuu ja tilavuus kaksinkertaistuu. Hiukkasmäärä pysyy samana. Mitä paineelle tapahtuu?
 ---
-Paine ei muutu, koska $p \propto NT/V$ ja kaksi tekijää 2 supistuu pois.
+Paine ei muutu, koska $p \propto NT/V$: osoittajan ja nimittäjän tekijät 2 supistuvat pois.
 ```
 
-Simulaatiossa voit tutkia tätä hiukkasten tasolla: muuta hiukkasten määrää, lämpötilaa ja tilavuutta ja vertaa seinämistä mitattua painetta tilanyhtälön ennusteeseen, jonka lasket itse. Hiukkasten keskinäiset törmäykset eivät muuta painetta keskimäärin, joten ne on jätetty simulaatiosta pois. Simulaatiossa paine näytetään suhteessa vertailutilaan ($p/p_\text{ref}$), ei pascaleina. Vertailutila on $N = 100$ hiukkasta, $T = 300\,\text{K}$ ja koko tilavuus ($V = 100\,\%$); siinä $p/p_\text{ref} = 1$, ja arvo 2 tarkoittaa kaksinkertaista vertailupaineeseen verrattuna. Hiukkasmäärä $N$ kuvaa kaasun määrää.
+Simulaatiossa voit tutkia tätä hiukkasten tasolla: muuta hiukkasten määrää, lämpötilaa ja tilavuutta ja vertaa seinämistä mitattua painetta tilanyhtälön ennusteeseen, jonka lasket itse. Hiukkasten keskinäiset törmäykset eivät muuta painetta keskimäärin, joten ne on jätetty simulaatiosta pois. Simulaatiossa paine näytetään suhteessa vertailutilaan ($p/p_\text{ref}$), ei pascaleina. Vertailutila on $N = 100$ hiukkasta, $T = 300\,\text{K}$ ja koko tilavuus ($V = 100\,\%$); siinä $p/p_\text{ref} = 1$, ja arvo 2 tarkoittaa, että paine on kaksinkertainen vertailupaineeseen verrattuna. Hiukkasmäärä $N$ kuvaa kaasun määrää.
 
 <!-- sim -->
 
@@ -170,14 +170,14 @@ Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. A
 
 <!-- vaihe -->
 
-**Järkevyys.** Yksi mooli kaasua vie huoneenlämmössä ja normaalipaineessa noin $24\,\textsf{l}$, joten $5{,}0\,\textsf{l}$ tilavuudessa on noin $5{,}0\,\textsf{l} : 24\,\textsf{l/mol} \approx 0{,}21\,\text{mol}$ kaasua. Samankokoisessa ilmapallossa on yhtä monta moolia ilmaa, mutta sen massa on noin $0{,}2073\,\text{mol} \cdot 29\,\text{g/mol} \approx 6{,}0\,\text{g}$. Heliumpallo on kevyempi, koska heliumhiukkaset ovat kevyempiä, ei siksi, että kaasua olisi vähemmän.
+**Järkevyys.** Yksi mooli kaasua vie huoneenlämmössä ja normaalipaineessa noin $24\,\textsf{l}$, joten $5{,}0\,\textsf{l}$:n tilavuudessa on noin $5{,}0\,\textsf{l} : 24\,\textsf{l/mol} \approx 0{,}21\,\text{mol}$ kaasua. Samankokoisessa ilmapallossa on yhtä monta moolia ilmaa, mutta sen massa on noin $0{,}2073\,\text{mol} \cdot 29\,\text{g/mol} \approx 6{,}0\,\text{g}$. Heliumpallo on kevyempi, koska heliumhiukkaset ovat kevyempiä, ei siksi, että kaasua olisi vähemmän.
 
 ## Yleinen virhekäsitys
 Tilanyhtälön laskuissa toistuu kolme virhettä:
 
 - **Celsiusasteet.** Lämpötila on tilanyhtälössä aina kelvineinä. Esimerkiksi $0\,{}^\circ\text{C}$ antaisi paineeksi nollan, mutta kaasulla on paine myös jäätymispisteessä.
-- **Sekoitetut yksiköt.** Jos paine on kilopascaleina mutta tilavuus kuutiometreinä tai paine pascaleina mutta tilavuus litroina, tulos on tuhatkertaisesti väärä. Varminta on muuttaa kaikki suureet perusyksiköiksi: paine pascaleiksi, tilavuus kuutiometreiksi ja lämpötila kelvineiksi.
-- **Raskas kaasu.** Moni ajattelee, että raskaampaa kaasua mahtuu samaan tilavuuteen vähemmän moolia. Ainemäärä riippuu kuitenkin vain paineesta, tilavuudesta ja lämpötilasta, ei kaasun laadusta. Massa sen sijaan riippuu moolimassasta.
+- **Sekoitetut yksiköt.** Jos paine on kilopascaleina mutta tilavuus kuutiometreinä tai paine pascaleina mutta tilavuus litroina, tulos on tuhannesosa oikeasta tai tuhatkertainen. Varminta on muuttaa kaikki suureet perusyksiköiksi: paine pascaleiksi, tilavuus kuutiometreiksi ja lämpötila kelvineiksi.
+- **Raskas kaasu.** Moni ajattelee, että raskaampaa kaasua mahtuu samaan tilavuuteen vähemmän mooleja. Ainemäärä riippuu kuitenkin vain paineesta, tilavuudesta ja lämpötilasta, ei kaasun laadusta. Massa sen sijaan riippuu moolimassasta.
 
 ## Tiivistelmä
 - Ideaalikaasun tilanyhtälö on $pV = nRT$, missä $R = 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$ ja $T$ on kelvineinä.

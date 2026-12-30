@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6d7e592893cf8120
+CONTENT-HASH: e1382c1b8e8731bb
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY3/fy3-3/inquiry.json:85 — the wrong option says "Kokeessa teoria-arvo" while the correct one now says "Mallissa käy juuri näin". — "Mallissa teoria-arvo kasvaa 50:stä 100:aan …"
+None.
 
 ## Checked
-- batch delta review: case endings, units and "Mallissa" feedback read well; rounded example answer consistent; figures and simulation legible.
+Lesson-rivit, pumpputehtävä, ennuste, johtopäätös, check-3 ja kalvojen muuttuneet rivit.
