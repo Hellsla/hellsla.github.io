@@ -435,10 +435,10 @@ Electrons are arranged in the **shells** K, L, M and N. A shell is an **energy l
   <circle cx="430" cy="405" r="20" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="395" y="390.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}$</div></foreignObject>
   <foreignObject x="5" y="230.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
-  <foreignObject x="205" y="230.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2.\ 4$</div></foreignObject>
-  <foreignObject x="410" y="230.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2.\ 8.\ 1$</div></foreignObject>
-  <foreignObject x="75" y="515.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2.\ 8.\ 7$</div></foreignObject>
-  <foreignObject x="345" y="515.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2.\ 8.\ 8.\ 2$</div></foreignObject>
+  <foreignObject x="205" y="230.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2,\ 4$</div></foreignObject>
+  <foreignObject x="410" y="230.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2,\ 8,\ 1$</div></foreignObject>
+  <foreignObject x="75" y="515.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2,\ 8,\ 7$</div></foreignObject>
+  <foreignObject x="345" y="515.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2,\ 8,\ 8,\ 2$</div></foreignObject>
   <line x1="20" y1="278" x2="580" y2="278" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
 </svg>
 
@@ -481,8 +481,8 @@ When an atom gives up an electron, it is left with more protons than electrons, 
   <path d="M350,140 L334,147 L334,133 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="235" y="90.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-\,1\,\text{e}^-$</div></foreignObject>
   <circle cx="295" cy="185" r="9" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
-  <foreignObject x="20" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$11\,\text{p}^+.\ 11\,\text{e}^-$</div></foreignObject>
-  <foreignObject x="340" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$11\,\text{p}^+.\ 10\,\text{e}^-$</div></foreignObject>
+  <foreignObject x="20" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$11\,\text{p}^+,\ 11\,\text{e}^-$</div></foreignObject>
+  <foreignObject x="340" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$11\,\text{p}^+,\ 10\,\text{e}^-$</div></foreignObject>
   <line x1="20" y1="292" x2="580" y2="292" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <circle cx="130" cy="430" r="36" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
   <circle cx="130" cy="394" r="8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
@@ -533,8 +533,8 @@ When an atom gives up an electron, it is left with more protons than electrons, 
   <path d="M340,430 L324,437 L324,423 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="235" y="380.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+\,1\,\text{e}^-$</div></foreignObject>
   <circle cx="290" cy="470" r="9" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
-  <foreignObject x="20" y="533.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$17\,\text{p}^+.\ 17\,\text{e}^-$</div></foreignObject>
-  <foreignObject x="340" y="533.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$17\,\text{p}^+.\ 18\,\text{e}^-$</div></foreignObject>
+  <foreignObject x="20" y="533.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$17\,\text{p}^+,\ 17\,\text{e}^-$</div></foreignObject>
+  <foreignObject x="340" y="533.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$17\,\text{p}^+,\ 18\,\text{e}^-$</div></foreignObject>
 </svg>
 
 ### Flame colour comes from the electrons of atoms

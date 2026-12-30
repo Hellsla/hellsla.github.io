@@ -1,6 +1,7 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py ke1-3` writes them into lesson.md.
 Atom pictures are models and say so ("ei mittakaavassa"). Proton red, neutron grey, electron blue."""
 import math
+import figlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, GLASS, HEAT, HEAT_LIGHT, HOT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT,
                     ALUMINIUM, METAL_EDGE, IRON, SAND_LIGHT, SAND, n)
 import herolib as H
@@ -9,6 +10,12 @@ VIOLET = "#7048e8"
 LIGHT_VIOLET = "#c5b3f6"  # potassium flame: pale violet
 YELLOW = "#ffd43b"        # sodium light: clearly yellow, not the peach of HEAT_LIGHT
 PROTON, NEUTRON, ELECTRON = HOT, ALUMINIUM, COLD
+
+
+def comma():
+    """The comma between list items in a label. figlib turns {,} into the language's decimal sign, so a language with a
+    decimal point gets a plain comma; the Finnish label keeps {,}."""
+    return "{,}" if figlib.DECIMAL == "{,}" else ","
 
 
 def nucleons(f, cx, cy, p, q, r):
@@ -124,8 +131,8 @@ def kuorimallit():
     for x, y, sym, counts, rad in ((90, 130, "H", (1,), (44,)), (290, 130, "C", (2, 4), (38, 62)), (495, 130, "Na", (2, 8, 1), (36, 62, 88)),
                                    (160, 405, "Cl", (2, 8, 7), (36, 62, 88)), (430, 405, "Ca", (2, 8, 8, 2), (32, 54, 76, 98))):
         shells(f, x, y, counts, rad, r"\mathrm{%s}" % sym, er=8, core=20, highlight=True)
-    for x, y, t in ((90, 245, "1"), (290, 245, "2{,}\\ 4"), (495, 245, "2{,}\\ 8{,}\\ 1"), (160, 530, "2{,}\\ 8{,}\\ 7"), (430, 530, "2{,}\\ 8{,}\\ 8{,}\\ 2")):
-        f.tex(x, y, t, "middle", w=170)
+    for x, y, counts in ((90, 245, (1,)), (290, 245, (2, 4)), (495, 245, (2, 8, 1)), (160, 530, (2, 8, 7)), (430, 530, (2, 8, 8, 2))):
+        f.tex(x, y, (comma() + "\\ ").join(str(c) for c in counts), "middle", w=170)
     f.line(20, 278, 580, 278, RULE, 2, "6 6")
     return f.svg()
 
@@ -139,16 +146,16 @@ def ionit():
     f.arrow(240, 140, 350, 140, INK, 3, 16)
     f.tex(295, 105, r"-\,1\,\text{e}^-", "middle", w=120)
     f.circle(295, 185, 9, HEAT, INK, 1.5)
-    f.tex(130, 252, r"11\,\text{p}^+{,}\ 11\,\text{e}^-", "middle", w=220)
-    f.tex(450, 252, r"11\,\text{p}^+{,}\ 10\,\text{e}^-", "middle", w=220)
+    f.tex(130, 252, r"11\,\text{p}^+" + comma() + r"\ 11\,\text{e}^-", "middle", w=220)
+    f.tex(450, 252, r"11\,\text{p}^+" + comma() + r"\ 10\,\text{e}^-", "middle", w=220)
     f.line(20, 292, 580, 292, RULE, 2, "6 6")
     shells(f, 130, 430, (2, 8, 7), rad, r"\mathrm{Cl}", highlight=True, core=20)
     shells(f, 450, 430, (2, 8, 8), rad, r"\mathrm{Cl}^-", highlight=True, core=26)
     f.arrow(240, 430, 340, 430, INK, 3, 16)
     f.tex(290, 395, r"+\,1\,\text{e}^-", "middle", w=110)
     f.circle(290, 470, 9, HEAT, INK, 1.5)
-    f.tex(130, 548, r"17\,\text{p}^+{,}\ 17\,\text{e}^-", "middle", w=220)
-    f.tex(450, 548, r"17\,\text{p}^+{,}\ 18\,\text{e}^-", "middle", w=220)
+    f.tex(130, 548, r"17\,\text{p}^+" + comma() + r"\ 17\,\text{e}^-", "middle", w=220)
+    f.tex(450, 548, r"17\,\text{p}^+" + comma() + r"\ 18\,\text{e}^-", "middle", w=220)
     return f.svg()
 
 

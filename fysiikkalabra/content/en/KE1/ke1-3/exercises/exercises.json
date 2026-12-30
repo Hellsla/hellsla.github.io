@@ -25,12 +25,12 @@
       "id": "ke1-3-L1-03",
       "level": 1,
       "text": "The atomic numbers of the elements are: magnesium $12$, aluminium $13$, silicon $14$ and phosphorus $15$. The shell model in the picture shows one of these elements. Which element is it?",
-      "answer": "alumiini",
+      "answer": "aluminium",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "alumiini",
+          "text": "aluminium",
           "feedback": "Correct: the nucleus has $13$ protons, and atomic number $13$ belongs to aluminium.",
           "correct": true
         },
@@ -39,11 +39,11 @@
           "feedback": "The atomic number of magnesium is $12$. Count the protons in the nucleus in the picture."
         },
         {
-          "text": "fosfori",
+          "text": "phosphorus",
           "feedback": "The atomic number of phosphorus is $15$. The nucleus in the picture has $13$ protons."
         },
         {
-          "text": "pii",
+          "text": "silicon",
           "feedback": "The atomic number of silicon is $14$. The nucleus in the picture has $13$ protons."
         }
       ],
@@ -156,21 +156,21 @@
       "id": "ke1-3-L1-08",
       "level": 1,
       "text": "Which particle in an atom has no charge?",
-      "answer": "neutroni",
+      "answer": "neutron",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "neutroni",
+          "text": "neutron",
           "feedback": "Correct: the neutron has no charge.",
           "correct": true
         },
         {
-          "text": "protoni",
+          "text": "proton",
           "feedback": "The proton has a positive charge."
         },
         {
-          "text": "elektroni",
+          "text": "electron",
           "feedback": "The electron has a negative charge."
         }
       ],
@@ -472,15 +472,15 @@
         ],
         "rows": [
           [
-            "litium",
+            "lithium",
             "610, 671"
           ],
           [
-            "natrium",
+            "sodium",
             "589"
           ],
           [
-            "kalium",
+            "potassium",
             "404, 766, 770"
           ],
           [

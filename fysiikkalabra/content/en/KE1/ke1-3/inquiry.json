@@ -82,7 +82,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 1: neutrons and the element",
-      "intro": "Does the number of neutrons change the element? Press *Reset*: the nucleus has six protons and six neutrons, with six electrons around it. Record the readings. Then add a neutron and record them again. Do this with at least two numbers of neutrons. Which readings change and which stay the same?",
+      "intro": "Does the number of neutrons change the element? Press *Set up*: the nucleus has six protons and six neutrons, with six electrons around it. Record the readings. Then add a neutron and record them again. Do this with at least two numbers of neutrons. Which readings change and which stay the same?",
       "initial": {
         "p": 6,
         "n": 6,
@@ -95,9 +95,9 @@
       "vary": "n",
       "vary_decimals": 0,
       "names": {
-        "p": "protonit",
-        "n": "neutronit",
-        "e": "elektronit"
+        "p": "protons",
+        "n": "neutrons",
+        "e": "electrons"
       },
       "measure": [
         {
@@ -112,7 +112,7 @@
         },
         {
           "key": "q",
-          "label": "varaus",
+          "label": "charge",
           "decimals": 0
         }
       ],
@@ -124,7 +124,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 2: electrons and charge",
-      "intro": "What happens when a sodium atom loses an electron? Press *Reset*: the atom has $11$ protons, $12$ neutrons and $11$ electrons. Record the readings. Then take away one electron and record them again. See how the electrons in the shells and the charge change.",
+      "intro": "What happens when a sodium atom loses an electron? Press *Set up*: the atom has $11$ protons, $12$ neutrons and $11$ electrons. Record the readings. Then take away one electron and record them again. See how the electrons in the shells and the charge change.",
       "initial": {
         "p": 11,
         "n": 12,
@@ -137,9 +137,9 @@
       "vary": "e",
       "vary_decimals": 0,
       "names": {
-        "p": "protonit",
-        "n": "neutronit",
-        "e": "elektronit"
+        "p": "protons",
+        "n": "neutrons",
+        "e": "electrons"
       },
       "measure": [
         {
@@ -154,7 +154,7 @@
         },
         {
           "key": "q",
-          "label": "varaus",
+          "label": "charge",
           "decimals": 0
         }
       ],
@@ -166,7 +166,7 @@
       "type": "experiment",
       "optional": true,
       "title": "More to investigate: protons",
-      "intro": "How does the number of protons affect the element? Press *Reset*. Then add one proton at a time and record at least two readings. What always changes when the number of protons changes?",
+      "intro": "How does the number of protons affect the element? Press *Set up*. Then add one proton at a time and record at least two readings. What always changes when the number of protons changes?",
       "initial": {
         "p": 6,
         "n": 6,
@@ -179,9 +179,9 @@
       "vary": "p",
       "vary_decimals": 0,
       "names": {
-        "p": "protonit",
-        "n": "neutronit",
-        "e": "elektronit"
+        "p": "protons",
+        "n": "neutrons",
+        "e": "electrons"
       },
       "measure": [
         {
@@ -196,7 +196,7 @@
         },
         {
           "key": "q",
-          "label": "varaus",
+          "label": "charge",
           "decimals": 0
         }
       ],
