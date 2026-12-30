@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 87b52e753021a22c
+CONTENT-HASH: cfe02b7d076a386d
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 87b52e753021a22c
 (none)
 
 ## Checked
-- batch delta review: rows 577-588 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
-- Opened: 390 px crops fy4-16-fi row 585 (mont5.png), fy4-16-fi row 587 (mont5.png).
+- batch delta review, round 3: inquiry.json pred-2 correct-option feedback; opened the rebuilt page at 390 px (scratchpad/kv/r3m.png, crop fy4-16-inq): natural, no raw LaTeX or overflow.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

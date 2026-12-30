@@ -1,15 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 64ec48c28aaba55c
+VERDICT: PASS
+CONTENT-HASH: 34d147e132da0894
 
 ## Blocking
-- [Major] exercises.json, the task of row 589 — "Oppilas laski nosteen näin:" still says oppilas although the same task and its solution now say opiskelija (B 1192) — two words for one person inside one question — replace with "Opiskelija laski nosteen näin:".
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: rows 589-604 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
-- Opened: 390 px crops fy4-17-fi-ex row 599 (mont5.png), fy4-17-fi-ex row 593 (mont5.png); the unchanged "Oppila…" line on the built page (oppm.png, fy4-17).
+- batch delta review, round 3: the Opiskelija/Opiskelijan line (crop fy4-17-0); opened at 390 px from the rebuilt page (scratchpad/kv/r3m.png): correct, no raw LaTeX or overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
