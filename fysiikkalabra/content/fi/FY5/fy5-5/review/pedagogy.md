@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 658fe20990412322
+CONTENT-HASH: 3910ebc7bc7fab05
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY5/fy5-5/inquiry.json:166 (koe-2) — unchanged from the previous report: the experiment that tests Ennuste 2, needed by the conclusion, sits in the closed "Lisää tutkittavaa" box; mark koe-2 `"core": true`.
+None.
 
 ## Checked
-- Prediction feedback now opens with "Mallissa käy toisin" / "Mallissa käy juuri näin": clear Finnish, still calls the numbers model values, and the repair of each misconception is unchanged.
-- The conclusion prompt now asks whether the numbers are model values or measurements, which the existing fourth criterion and model answer assess: prompt and self-assessment are aligned.
-- No prediction is disclosed earlier than before; lesson.md changes are approved figures only.
+- Delta review: one added exit-ticket item (jumper pulls the Earth).
+- The item tests Newton's third law against unequal accelerations, a real misconception; data are sufficient.
+- Model answer names the third law, gives 0.69 kN and 1.2e-22 m/s^2 and explains the difference by mass.

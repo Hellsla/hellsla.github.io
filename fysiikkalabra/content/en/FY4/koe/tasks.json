@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the main content of the module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the main content of the module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, buoyancy, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -153,14 +153,14 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Cart A, of mass $2.0\\,\\text{kg}$, moves at $3.0\\,\\text{m/s}$ and collides with a stationary cart B of mass $1.0\\,\\text{kg}$. The carts stick together and move on together. What fraction of the kinetic energy of cart A is the kinetic energy of the carts together after the collision?",
+     "text": "An aluminium weight has a volume of $2.0\\,\\text{dm}^3$ and a mass of $5.4\\,\\text{kg}$. It hangs at rest from a string, completely under water, without touching the bottom of the container. With how large a force does the string pull the weight? The density of water is $1000\\,\\text{kg/m}^3$.",
      "options": [
-      "$33\\,\\%$",
-      "$44\\,\\%$",
-      "$67\\,\\%$",
-      "$100\\,\\%$"
+      "$20\\,\\text{N}$",
+      "$33\\,\\text{N}$",
+      "$53\\,\\text{N}$",
+      "$73\\,\\text{N}$"
      ],
-     "correct": 2,
+     "correct": 1,
      "tag": "math"
     },
     {
@@ -187,7 +187,7 @@
     "fy4-6",
     "fy4-8",
     "fy4-9",
-    "fy4-10",
+    "fy4-17",
     "fy4-11"
    ],
    "links": {

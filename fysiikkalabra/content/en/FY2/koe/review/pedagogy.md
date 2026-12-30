@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 801922441707d636
+CONTENT-HASH: 6ec7c50cea401242
 
-Delta over the previous PASS (27dc2aff7cb1f68d): one solution sentence on energy transformations narrowed ('of this chain' added).
+Delta over the previous PASS (801922441707d636): in one solution (part b, charging time) the formula rearrangement is split from one inline line into a two-line aligned block.
 
 ## Blocking
 None.
@@ -13,7 +13,8 @@ None.
 - k3-d, first tick: 'wood that has grown from the atmosphere' is unclear.
 - solutions k1 j: radiation balance model and effective radiation temperature are beyond FY2.
 - k6 table head 'at $3$': write '03:00'.
+- solutions k2-b: 'Conversions' uses 0.88 h before 3.88 h has been calculated (older than this change).
 
 ## Checked
-- The change limits the heat claim to the chain described, which is more accurate and matches the model answer; no task text, rubric or answer changed.
-- Rest of the exam not rejudged; polish carried over. Captures not reopened.
+- The same two equations, P = E/t then t = E/P, now on separate lines: easier to follow on a phone, same layout as part a. No task text, rubric or answer changed.
+- Read: the diff, the packet head, solutions.md around parts a-c, the previous report. Rest not rejudged, polish carried over; captures not opened.

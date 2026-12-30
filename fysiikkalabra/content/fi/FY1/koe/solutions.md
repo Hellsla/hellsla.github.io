@@ -13,7 +13,7 @@
 **Perustelu:** Tulo $\rho V$ on massa, joten $\dfrac{m}{\rho V}$ on yksikötön luku. Lausekkeen $\dfrac{m\,s}{\rho V t}$ yksikkö on siis sama kuin osamäärän $\dfrac{s}{t}$ eli $\text{m/s}$. Muiden lausekkeiden yksiköt ovat: $\dfrac{\rho V}{m\,t}$ antaa $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ antaa $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ ja $\dfrac{m\,t}{\rho V s}$ antaa $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
-**Perustelu:** Etuliite nano on $10^{-9}$, joten $45\,\text{nm} = 45 \cdot 10^{-9}\,\text{m}$ eli $4{,}5 \cdot 10^{-8}\,\text{m}$. Vaihtoehto $4{,}5 \cdot 10^{-5}\,\text{m}$ syntyy, jos nano sekoitetaan mikroon ($10^{-6}$).
+**Perustelu:** $\dfrac{4{,}0 \cdot 10^{16}\,\text{m}}{1{,}50 \cdot 10^{11}\,\text{m}} \approx 2{,}7 \cdot 10^{5}$, joten suuruusluokka on $10^{5}$. Vaihtoehdossa $10^{27}$ eksponentit on laskettu yhteen eikä vähennetty. $10^{3}$ ja $10^{9}$ eivät vastaa suhdetta: tähtien väliset etäisyydet ovat satojatuhansia kertoja Maan ja Auringon etäisyyttä suurempia.
 
 ### f)
 **Perustelu:** $\dfrac{12{,}6\,\text{km}}{0{,}75\,\text{h}} = 16{,}8\,\text{km/h}$. Aika on annettu kahdella merkitsevällä numerolla, joten tulos ilmoitetaan kahdella: $17\,\text{km/h}$. Vastaus $16{,}80\,\text{km/h}$ väittää tuloksen tunnetuksi paljon tarkemmin kuin lähtötiedot sallivat, ja $20\,\text{km/h}$ on pyöristetty liikaa.
@@ -32,13 +32,13 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Lukema $6\,\t
 **Perustelu:** Ilman ilmanvastusta kaikki kappaleet putoavat samalla kiihtyvyydellä $g$ massasta riippumatta, joten molempien nopeus on $$\begin{aligned} v &= gt \\ &= 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}5\,\text{s} \\ &\approx 4{,}9\,\text{m/s} \end{aligned}$$. Ajatus, että raskas kappale putoaa nopeammin, on yleinen virhekäsitys.
 
 ### j)
-**Perustelu:** Lasketaan tiheydet samassa yksikössä $\text{g/cm}^3$. A: $40\,\text{g} : 50\,\text{cm}^3 = 0{,}80\,\text{g/cm}^3$. B: $270\,\text{g} : 100\,\text{cm}^3 = 2{,}70\,\text{g/cm}^3$. C: $0{,}50\,\text{dm}^3 = 500\,\text{cm}^3$, joten $1000\,\text{g} : 500\,\text{cm}^3 = 2{,}0\,\text{g/cm}^3$. D: $79\,\text{g} : 10\,\text{cm}^3 = 7{,}9\,\text{g/cm}^3$. Järjestys on A, C, B, D. Suurin massa ei tarkoita suurinta tiheyttä.
+**Perustelu:** Tutkittava riippuvuus on pomppukorkeus pudotuskorkeuden funktiona, joten pudotuskorkeutta muutetaan ja muut tekijät (pallo ja lattia) pidetään samoina. Toistot pienentävät satunnaisvirheen vaikutusta. Pelkät toistot yhdeltä korkeudelta eivät kerro riippuvuudesta mitään. Jos myös pallo tai lattia vaihtuu, ei tiedetä, mistä erot johtuvat.
 
 ### Yleisiä virheitä
 - Kohdassa d verrataan vain kirjaimia eikä yksiköitä, tai unohdetaan, että $\rho V$ on massa.
 - Kohdassa f tulos ilmoitetaan laskimen kaikilla numeroilla.
 - Kohdassa h kuvaajan lukema $s$ luetaan nopeudeksi.
-- Kohdassa j tilavuudet jätetään muuntamatta samaan yksikköön.
+- Kohdassa j muutetaan useaa tekijää yhtä aikaa.
 
 ## fy1-k2
 
@@ -102,7 +102,7 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Lukema $6\,\t
 **Annettu:** a-kohdan suora
 **Kysytty:** lyheneminen minuutissa eli suoran kulmakertoimen itseisarvo, ja mallin yhtälö
 **Periaate:** Pisteet ovat suoralla, joten pituus muuttuu tasaisesti: malli on $L = kt + b$. Kulmakerroin $k$ kertoo pituuden muutoksen minuutissa, ja se lasketaan suoralta kahdesta kaukana toisistaan olevasta pisteestä.
-**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0\,\text{min};\ 15{,}0\,\text{cm})$ ja $(51\,\text{min};\ 9{,}0\,\text{cm})$. Ne ovat suoran pisteitä, eivät mittauspisteitä. Vakiotermi on $b = 15{,}0\,\text{cm}$.
+**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0\,\text{min};\ 15{,}0\,\text{cm})$ ja $(51\,\text{min};\ 9{,}0\,\text{cm})$. Molemmat pisteet ovat suoralla. Ensimmäinen niistä on samalla ensimmäinen mittauspiste, mutta toinen ei ole mittauspiste. Vakiotermi on $b = 15{,}0\,\text{cm}$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta L}{\Delta t} \\ &= \dfrac{L_2 - L_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lyheneminen kysytään yksikössä $\text{cm/min}$.
 **Sijoitus:** $k = \dfrac{9{,}0\,\text{cm} - 15{,}0\,\text{cm}}{51\,\text{min} - 0\,\text{min}} = \dfrac{-6{,}0\,\text{cm}}{51\,\text{min}} \approx -0{,}118\,\tfrac{\text{cm}}{\text{min}}$

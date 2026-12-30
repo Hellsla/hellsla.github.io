@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c3240176a611f1f9
+CONTENT-HASH: 3ab2a1910a6d377b
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/fy1-3/inquiry.json:87 — carried over: "Mihin suuntaan keskiarvo asettuu" asks for a direction, but the options are places.
+- content/fi/FY1/fy1-3/inquiry.json:87 — carried over: "Mihin suuntaan keskiarvo asettuu" asks for a direction, but the options are places — "Mihin keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?"
 
 ## Checked
-- batch delta review: third decimal in the difference-from-true column lets the small but nonzero n = 40 difference show, consistent with feedback ("under 0.01 s", -0.22 s); no disclosure, column label unchanged.
+- Full review (simulation code changed): a shown zero in the readout now has no sign; the large axis ticks now sit under the numbers. Both make the model easier to read and disclose nothing.
+- Captures at 390 and 1280 px: simulation, controls and readout legible; experiments beside the simulation.
+- Predictions precede evidence; experiments lock the controlled variables and can refute both predictions; option feedback repairs misconceptions.
+- Inquiry path, checks and exit ticket match the slot goals; workload fits one lesson with the extra items optional.

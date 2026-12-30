@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c03bd3af76396c5e
+CONTENT-HASH: bd76bd7833f60a8a
 
 ## Blocking
-None.
 
 ## Polish
-- solutions.md, k6 e: the task asks which method is worth improving, the answer says both can be improved. Name one with its reason. Stands from the previous report.
-- solutions.md, k7 d: F in the work principle is the net force, in part c the helmet's force. Say so, or write ΣF. Stands from the previous report.
-- solutions.md, k1 c: "auton rakenteesta" speaks of one car; the damage concerns both vehicles ("autojen rakenteista").
-- tasks.json, k4 statement: the block passes through the light gate: "läpi", not "ohi". Stands from the previous report.
 
 ## Checked
-- Delta review: the changes since the last review (git) are the intro, option c of k1 and its solution, and k6 c. The rest of the clear-Finnish wording was not re-read in full; the figures did not change.
-- k1 c: option "F₁ > F₂, because the car's velocity changes more" is still wrong (equal forces by the third law), so exactly one option is correct. The solution explains the larger change by a = F/m with other forces neglected, and says that damage also depends on structures: right, and no longer a claim the data cannot support.
-- k6 c: "two large numbers" (447 and 275 N·s) is right and agrees with part e and the rubric.
-- Intro: the request to assess reasonableness is gone, and no criterion of the exam gives points for it, so the marking stays consistent.
-- Compared by script with the English exam, which was read in full this round: same answers, tolerances, correct options, points and numbers; one sentence of k5 c gives the same two numbers in another order.
-- Own script from the task data: all 20 answers of k2–k7 inside their tolerances (for example k4 μ 0.249, 0.234–0.265; k5 0.60 m/s, 16.2 kJ, 27 kN; k6 2.46 m/s, 0.309 m, 0.294 m; k7 603 m/s², 3063 N, 2280 m/s²). k1 f, h and i recomputed: at most 196 N, 14 m/s, 67 %. Criteria sum to each part; 120 points in all.
-- practice.py check OK. Hash the same at the start and the end.
+- Delta review of part 1 i, the intro and the skills list only; the rest of the exam is unchanged since the previous PASS and was not read again.
+- Recomputed: G = 5.4 kg · 9.81 m/s² = 52.97 N; buoyant force 1000 kg/m³ · 2.0 · 10⁻³ m³ · 9.81 m/s² = 19.62 N; T = 33.35 N ≈ 33 N. answers.py gives the same.
+- Exactly one correct option, 33 N (index 1); the distractors 20 N (buoyant force alone), 53 N (buoyancy forgotten) and 73 N (72.6 N, wrong direction) come from the errors the solution names.
+- Model: at rest, fully submerged, not touching the bottom, so only weight, string force and buoyant force act; T + F = G is right.
+- Data: 5.4 kg / 2.0 dm³ = 2700 kg/m³, the density of aluminium.
+- Scope: buoyancy is chapter fy4-17 of FY4; the intro and the skills list name it, and the symbol of the buoyant force is the chapter's own.
+- Numbers, options and correct index are the same in the three languages.

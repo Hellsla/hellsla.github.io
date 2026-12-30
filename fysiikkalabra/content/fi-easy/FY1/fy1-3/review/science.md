@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9d46706f8523b2d9
+CONTENT-HASH: db056ed73f5ee35c
 
 ## Blocking
 (none)
 
 ## Polish
-- assets/sims/fy1/fy1-3/sim.js:71 — at n = 40 the simulation's readout shows the difference as −0,000 s while the table shows 0,000 s — drop the sign of a value that rounds to zero.
-- assets/sims/fy1/fy1-3/sim.js:176 — the long axis ticks stand at 1.4, 1.8, 2.2 … s but the numbers at 1.6, 2.0, 2.4 … s (positions are right) — start the long ticks at 1.6 s.
-- inquiry.json:178, 490, 562 — "kumoavat toisensa" — write "kumoavat osin toisensa", as the theory does.
+- assets/sims/fy1/fy1-3/sim.js:71 — in 23 of 3640 slider states the shown mean and the shown mean − T differ by 0,001 s, because a tie at 0,0005 s rounds differently (e.g. sat 0,05 s, sys −0,30 s, n = 20: 2,111 s and −0,288 s); no experiment row is affected — optional: compute the shown difference from the rounded mean.
 
 ## Checked
-- batch delta review: only `"decimals": 3` on experiment 1's `vir` column changed. Run in the built page (n = 1, 5, 10, 40): the column shows −0.220, 0.076, 0.067 and 0.000 s, the same precision as the simulation's readout; raw value at n = 40 is −0.0005 s. Means 2.18, 2.48, 2.47, 2.40 s and half-ranges 0, 0.25, 0.25, 0.26 s. The question's one correct option and all feedback (−0.22 s at n = 1, under 0.01 s at n = 40, half-range about 0.25 s) still agree with the table. The earlier remark on over-fine figures is settled. Hash the same at the start and the end.
+- Checked against fi (targeted reads of the translated sources; the physics itself was judged and recomputed in the fi review, hash 3ab2a1910a6d377b).
+- Numbers: every number in lesson.md, inquiry.json and exit-ticket.json occurs equally often as in fi.
+- inquiry.json: correct options, answers, tolerances, mistake values, initial states, locks and measured keys identical to fi.
+- Text read against fi: theory, conditions, misconception, summary and the main tasks make the same claims; the shortened sentences keep every condition (usually, constant error, found cause).
+- Simulation strings (lang/fi-easy.json): sliders, mean, half-range and mean − T name the same quantities and units as fi.
+- Simulation change: a mean − T that would show as zero is now printed as 0,000 without a sign (all 3640 slider states recomputed: no signed zero left); long ticks now sit under the numbers 1,6…3,2 s. The model is unchanged and matches the text.
+- tests/sims/fy1-3.json against c7e0cf7: all 45 old assertions are identical, one is added; nothing was removed or loosened.

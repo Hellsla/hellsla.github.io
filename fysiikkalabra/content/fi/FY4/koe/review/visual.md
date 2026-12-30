@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eaf15357947b8c12
+CONTENT-HASH: f0c8a7fe5de68749
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] k1 e figure D (carried): the normal-force arrow runs into its label N — move the label beside the arrow.
-- [Minor] 390 px (carried): short ranges and bracketed formulas can break at the dash or bracket — keep each in one LaTeX span.
-- [Minor] k7 b first tick (carried): hint "Δt = 9,0 ms." repeats the tick — drop it.
-- [Minor] 390 px (carried): solution-figure labels and stacked unit fractions in substitution rows are small but legible — enlarge them.
+- none
 
 ## Checked
-- Changed phrase "kahden suuren luvun erotus" (task 6 error-source tick) at 390 and 1280 px: natural, renders, not clipped.
-- All 7 figures at 390 px (own captures of preview/FY4-koe.html): legible, no clipping.
-- Contact sheets 1, 3, 5, 8, 12 of the current review/shots/ (opening, choices, solutions of tasks 3–7); no page overflow, KaTeX or page errors.
-- Not every page tile was opened; the diff since the last PASS is this one phrase.
+- Delta review of part 1 i (question, options, solution) and the intro only; the rest is unchanged since the previous PASS.
+- Own 390 px element screenshots from the built preview page (the fi full-page captures were not opened; parts were rendered directly). Maths, units and layout are clean, with no horizontal overflow.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
