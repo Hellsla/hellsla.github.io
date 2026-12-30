@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ba349df474c7926d
+CONTENT-HASH: c884170b7a177d76
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: round 2; the neutral atoms' masses are now $m$, the symbol of both beta decay formulas, their explanation and the summary; no $M$ is left in lesson.md; the electron bookkeeping is right. Hash the same at start and end.
+batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed the Fe-56/H-2 ratio 7,9 and 931,9 MeV; conditions on fission and fusion kept.

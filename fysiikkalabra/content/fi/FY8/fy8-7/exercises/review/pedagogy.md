@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d6c1572642956270
+CONTENT-HASH: 19b5a5ed6a20d0ab
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta review of the changed lines only; no captures opened (plain prose changes).
-- Correct-option feedback now compares the upper and lower laser levels, matching the option text and the lesson condition N2 > N1; it repairs the earlier "ground state" wording, which is wrong for a four-level laser.
-- No answer disclosed early and the task demand is unchanged.
+batch delta review: changed Finnish wording of fy8-7 exercises and solutions; clarity, fit with model answers and criteria, one right choice.

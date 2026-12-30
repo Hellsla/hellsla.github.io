@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 69656b95548c1985
+CONTENT-HASH: 96dfc2965bec798e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: only the changed lines and what they touch were judged.
-- L3-04, reading the graph: one verb form (antavat → antaa); no physics changed. Refitted from the listed points: slope −0.02285 1/a, intercept 10.311; the two end points give −0.02268 1/a, so "suunnilleen saman suoran" holds.
-- Hash the same at start and end.
+batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed 939,6 : 200, the factors 10^7 and 2,8 million and the 250 a; the zero of time in L3-04 agrees between task, solution and answer.

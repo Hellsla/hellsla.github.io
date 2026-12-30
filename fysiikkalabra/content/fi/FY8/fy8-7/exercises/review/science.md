@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d6c1572642956270
+CONTENT-HASH: 19b5a5ed6a20d0ab
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Round: 1.
-- Delta review: the feedback of the right option in the population inversion task.
-- N₂ and N₁ are the upper and lower laser levels; the lower one need not be the ground state (four-level laser), so the new wording is right and the old one was too narrow.
-- It agrees with the option, the glossary, the lesson's summary and the model answer. Exactly one option is right.
-- Hash the same at start and end.
+- batch delta review: every changed row read; ratios 1.60, 92 000, 1.7 and 3.0, quantum efficiency 82.2 % and unavoidable 1.44 W recomputed.

@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6c04c6eb60604dc4
+CONTENT-HASH: 5561ec6eae33836c
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi/FY8/fy8-3/lesson.md:63 — "Poikkeus on ionisaatio" now follows a premise that already excludes ionisation — "Toisin on ionisaatiossa: fotoni, jonka energia on vähintään ionisaatioenergia, voi irrottaa elektronin …".
+- none
 
 ## Checked
-- Delta only: the absorption sentence now says whose electron is bound; the condition, the two-level difference and the ionisation exception follow as before.
-- Consistent with the absorption figure, predictions and experiments as approved; nothing is disclosed before the student acts.
+batch delta review: changed Finnish wording of fy8-3 lesson, inquiry and other changed lesson files; clarity, fit with model answers and criteria, one right choice.

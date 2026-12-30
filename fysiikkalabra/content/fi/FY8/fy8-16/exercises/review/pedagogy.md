@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 369bce76b40bc4f6
-
-Round: 2
-Mode: delta
+CONTENT-HASH: ff35aa53fa798141
 
 ## Blocking
 
 ## Polish
+- exercises.json level3[4].text: "laskee samassa suhteessa kuin avaruus venyy" can read as linear; "kun avaruus venyy $k$-kertaiseksi, lämpötila laskee $k$:nteen osaan".
 
 ## Checked
-- Delta: "niin kauan kuin" without a comma is correct; the reasoning is unchanged.
-- Hash identical at start and end.
+batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).

@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ad452207b54fa00a
+CONTENT-HASH: 3b55c367c53ad2db
 
 ## Blocking
-- None.
 
 ## Polish
-- The card mixes D, H_T, H_E and reading a dose-rate curve; the graph variant is a different skill and could be its own card.
-- kuva variant: only three thicknesses, soon memorised; only t varies.
-- fi ht/he "paljas luku" would read better as "yksikötön luku"; en ht Reasonableness "the number of its equivalent dose" is awkward.
+- variantit.ht.ratkaisu[6]: now restates the method instead of checking; "joten ekvivalenttiannoksen lukuarvon pitää olla $w_\text{R}$-kertainen absorboituneen annoksen lukuarvoon verrattuna".
 
 ## Checked
-- Delta review: kuva_alt in fi, en, fi-easy; the rest of the fi diff only reorders keys (compared value by value).
-- Grid points (0; 80), (5; 40), (10; 20), (15; 10), (20; 5) match the picture; decimal and pair separators fit each language. The student must still pick the wall thickness and multiply by time, so the answer is not given away. The previous alt-text polish is resolved.
+batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).

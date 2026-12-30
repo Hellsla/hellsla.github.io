@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8fa284fcddbdf9cf
+CONTENT-HASH: d881bdaefd8ca007
 
 ## Blocking
 
 ## Polish
+- solutions L343: "Myös päinvastaiset tasovälit" -> "Myös samat tasovälit päinvastaisessa järjestyksessä".
 
 ## Checked
-- Delta only: the two-figure justification now gives the size of the reading error's effect (about 0.02 eV) instead of the unexplained loss of leading digits; a student can follow it.
-- A reading error of 2–3 nm changes the difference by roughly this much; the answer 0.79 eV, level and demand are unchanged.
+batch delta review: changed Finnish wording of fy8-2 exercises and solutions; clarity, fit with model answers and criteria, one right choice.

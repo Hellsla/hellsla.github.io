@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 6ff35d6a614ba412
+CONTENT-HASH: 29aa0e979e25bedc
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: word order of the pysähdy question only; 6 h is three half-lives, 8000 · (1/2)³ = 1000 recomputed, and the question and answer still agree.
+batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; the Cs/Tc half-life ratio (about 44 000) and its turned-round direction confirmed.

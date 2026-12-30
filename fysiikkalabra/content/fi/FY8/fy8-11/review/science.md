@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: aebae655ade52b0c
+CONTENT-HASH: 8ec41627b3e67e27
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: word order of the growth prediction only; 1000 · 1,04³⁰ = 3243 recomputed, so "noin 3000" is still the only correct option and the feedback numbers agree.
+batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; fusion/fission per nucleon 4,1 recomputed; "tiiviimmin sidottu" keeps the direction of the mass change.

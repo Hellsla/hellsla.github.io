@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 1f5a82ac3f0d83e9
+CONTENT-HASH: 656eda6f991b8cd4
 
 ## Blocking
-None.
 
 ## Polish
-- inquiry.json:360 — "Miksi kuuman ohuen kaasun spektri koostuu erillisistä viivoista" while lesson.md now says "atomikaasu" — "Miksi kuuman ohuen atomikaasun spektri koostuu erillisistä viivoista …".
+- none
 
 ## Checked
-batch delta review: "Mallissa käy juuri näin / toisin" feedback, atomikaasu and fluorescence "yleensä" qualifications, flame-photo alt against the photo, howto sentence, figure captures and the 390 px simulation; clear and consistent; Round: 1.
+batch delta review: changed Finnish wording of fy8-2 lesson, inquiry and other changed lesson files; clarity, fit with model answers and criteria, one right choice.

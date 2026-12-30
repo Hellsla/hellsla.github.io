@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d18c92edf737fe28
+CONTENT-HASH: b6d0120315fb4cec
 
 ## Blocking
 
 ## Polish
-- lesson.md, "heikennyslaki": the new sentence about a narrow beam stands after the unit sentence; it reads slightly better as a paragraph of its own.
+- lesson.md L231: add the comparison: "noin seitsemän kertaa niin paksu kuin lyijykerros".
 
 ## Checked
-- batch delta review: feedback openings, the reworded photon, narrow-beam and summary sentences and the recoloured figures (captures at 390 px; each colour has a letter or name label) are clear and consistent.
+batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).

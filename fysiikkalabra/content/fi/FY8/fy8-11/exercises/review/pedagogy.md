@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 69656b95548c1985
-
-Round: 2
-Mode: delta
+CONTENT-HASH: 96dfc2965bec798e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: "Kaksi ... pistettä ... antaa" is the correct singular agreement with a numeral subject.
-- Hash identical at start and end.
+batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).

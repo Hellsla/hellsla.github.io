@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 95b233c0b6237328
+CONTENT-HASH: 74880ac7fc74f77f
 
 ## Blocking
 
 ## Polish
+- solutions L269: "jäi tekijän $10^{9}$ verran liian pieneksi" -> "oli vain miljardisosa oikeasta".
 
 ## Checked
-- Delta only: L2-06 now justifies three figures from the scatter (at most 0.04 pm) and the fit uncertainty (about 0.02 pm); both agree with the five data points.
-- L3-05 shows one more figure of p_e (1.5748), so rounding to 1.57 is unambiguous; tasks, answers and levels are unchanged.
+batch delta review: changed Finnish wording of fy8-4 exercises and solutions; clarity, fit with model answers and criteria, one right choice.

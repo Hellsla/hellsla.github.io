@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fb63e5cc67620093
+CONTENT-HASH: 4f9076e275d6fcb5
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta review of the changed lines only; no captures opened (plain prose changes).
-- L2-10: the answer about 0.10 V with its precision reason is followable and agrees with the task (answer 0.095 V, relative tolerance 0.1 accepts 0.10 V).
-- The calculator value 0.095 V is still shown, so the reasonableness line that uses it stays consistent.
+batch delta review: changed Finnish wording of fy8-6 exercises and solutions; clarity, fit with model answers and criteria, one right choice.

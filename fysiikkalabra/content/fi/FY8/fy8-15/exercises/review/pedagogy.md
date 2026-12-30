@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 727b751723405385
+CONTENT-HASH: 49bf03730101bda3
 
 ## Blocking
 
 ## Polish
+- solutions.md L33: "vastakkainen kuin" -> "Antiprotonin varauksen on oltava protonin varaukselle $+e$ vastakkainen".
 
 ## Checked
-- Delta: lambda decay answer 37,841 MeV now matches the three-decimal data and the solution's Vastaus; tolerance unchanged in relative terms.
-- The existing mistake value 177,4 still matches the pion-omitted error.
-- Spelling fixes (omegabaryoni, vety-ytimeen, antileptoni) are correct and applied consistently.
+batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).

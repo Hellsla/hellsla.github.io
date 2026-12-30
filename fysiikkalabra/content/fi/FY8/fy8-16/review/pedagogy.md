@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ab54be25964658bb
-
-Round: 1
-Mode: delta
+CONTENT-HASH: 6b5157eed85e6eb7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: Ennuste 2 no longer gives away Ennuste 1 (distance–speed relation) in its prompt or distractor; the shortened distractor stays a plausible misconception and its feedback still answers it.
+batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
