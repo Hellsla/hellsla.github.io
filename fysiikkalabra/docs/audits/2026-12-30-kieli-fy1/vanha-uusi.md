@@ -3,7 +3,7 @@
 Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, lopuksi selkosuomi ja englanti.
 
 
-## fy1-1 (115)
+## fy1-1 (116)
 
 - **fy1-1/1** inquiry.json, contribution
   - VANHA: Fysiikka rakentaa malleja ja testaa ne mittauksilla, ja kohteiden koot käsitetään kymmenpotensseina: koko kirjoitetaan muodossa $a\cdot10^{n}$, kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja jokainen kymmenpotenssin askel on kymmenkertainen koko.
@@ -290,6 +290,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-1/96** solutions.md, ## fy1-1-L3-02
   - VANHA: **Periaate:** Ensin kunkin koon suuruusluokka: kerroin on alle noin 3 jokaisessa luvussa, joten suuruusluokan eksponentti on lukuun kirjoitettu eksponentti.
   - UUSI: **Periaate:** Ensin määritetään kunkin koon suuruusluokka: kerroin on jokaisessa luvussa alle noin 3, joten suuruusluokan eksponentti on sama kuin luvun eksponentti.
+- **fy1-1/97** solutions.md, ## fy1-1-L3-02
+  - VANHA: Sitten kahden koon ero on eksponenttien erotus.
+  - UUSI: Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
 - **fy1-1/98** solutions.md, ## fy1-1-L3-03
   - VANHA: **Periaate:** Sama kuva suurentaa kaikkia pituuksia samalla kertoimella $M$.
   - UUSI: **Periaate:** Samassa kuvassa kaikki pituudet on suurennettu samalla kertoimella $M$.
@@ -351,7 +354,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - VANHA: 5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa suurempi}
   - UUSI: 5\ \text{askelta} \Rightarrow 10^{5} = 100\,000\ \text{kertaa niin suuri}
 
-## fy1-2 (54)
+## fy1-2 (55)
 
 - **fy1-2/1** inquiry.json, prior / 1
   - VANHA: Koot vaihtelevat Planckin pituudesta havaittavaan maailmankaikkeuteen yli kuudellakymmenellä kymmenpotenssilla (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)
@@ -374,6 +377,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-2/7** inquiry.json, simulaatio / howto
   - VANHA: Vieritä kuvaa vetämällä, hiiren pyörällä tai nuolinäppäimillä (Shift suurentaa askelta) tai nuolipainikkeilla: mitä pidempään painiketta pidät, sitä nopeammin kuva vierii.
   - UUSI: Vieritä kuvaa vetämällä, hiiren pyörällä, nuolinäppäimillä (Shift suurentaa askelta) tai nuolipainikkeilla: mitä pidempään pidät painiketta painettuna, sitä nopeammin kuva vierii.
+- **fy1-2/8** inquiry.json, simulaatio / howto
+  - VANHA: *Matkusta valon nopeudella* lähettää valopulssin näkymän keskikohdasta; *Nopeus* kertoo, millä moninkertaisella tahdilla aika kuluu (1-, 100- tai 10 000-kertainen), ja kulunut aika sekä kuljettu matka näkyvät luvuissa.
+  - UUSI: *Matkusta valon nopeudella* lähettää valopulssin näkymän keskikohdasta; *Nopeus* kertoo, kuinka moninkertaisella nopeudella aika kuluu (1-, 100- tai 10 000-kertainen), ja kulunut aika sekä kuljettu matka näkyvät luvuissa.
 - **fy1-2/9** inquiry.json, koe-1 / intro
   - VANHA: Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*.
   - UUSI: Siirrä liukusäädintä, kunnes sen otsikossa oleva eksponentti on täsmälleen haluttu, esimerkiksi $n = 8{,}00$, ja paina *Kirjaa mittaus*. Tee samoin muilla kahdella arvolla.
@@ -516,7 +522,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - VANHA: Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakoväli on eri tiheä.
   - UUSI: Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakovälit ovat eripituiset.
 
-## fy1-3 (66)
+## fy1-3 (67)
 
 - **fy1-3/1** inquiry.json, learn / 3
   - VANHA: korjaamaan systemaattisen virheen ja arvioimaan, onko mittaus toistettava ja oikea.
@@ -530,6 +536,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-3/4** inquiry.json, pred-1 / prompt
   - VANHA: Miten keskiarvo suhtautuu oikeaan aikaan, kun mittauksia on yhä enemmän?
   - UUSI: Mitä keskiarvon ja oikean ajan erolle tapahtuu, kun mittauksia on yhä enemmän?
+- **fy1-3/5** inquiry.json, pred-2 / prompt
+  - VANHA: Mihin suuntaan keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+  - UUSI: Mihin keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
 - **fy1-3/6** inquiry.json, pred-2 / choices / b / text
   - VANHA: Oikean ajan yläpuolelle, ja ero jää pysyvästi.
   - UUSI: Oikean ajan yläpuolelle, ja ero jää pysyväksi.
@@ -1074,7 +1083,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - VANHA: Muunnos: kilometriä tunnissa metreiksi sekunnissa jakamalla 3,6:lla.
   - UUSI: Muunnos: kilometrit tunnissa muunnetaan metreiksi sekunnissa jakamalla luvulla 3,6.
 
-## fy1-6 (50)
+## fy1-6 (52)
 
 - **fy1-6/1** exit-ticket.json, [0].q
   - VANHA: Kuinka suuri on levosta pudotetun kiven nopeus $3{,}0\,\text{s}$:n kuluttua, ja kuinka monta kertaa suurempi nopeus olisi Maassa samassa ajassa, kun ilmanvastusta ei oteta huomioon?
@@ -1097,6 +1106,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-6/7** inquiry.json, exp-2 intro
   - VANHA: Alkutila valitsee tyhjiön ja hetken $t = 3{,}0\,\text{s}$ ja asettaa pallon A massaksi $1{,}0\,\text{kg}$.
   - UUSI: Alkutilassa pallot ovat tyhjiössä, hetki on $t = 3{,}0\,\text{s}$ ja pallon A massa on $1{,}0\,\text{kg}$.
+- **fy1-6/8** inquiry.json, exp-2 question.choices[2].feedback
+  - VANHA: Sarake $v_\text{B}$ pysyy samana kaikilla riveillä, ei pienene.
+  - UUSI: Sarake $v_\text{B}$ ei pienene, vaan sen luku on sama kaikilla riveillä.
 - **fy1-6/9** inquiry.json, exp-3 intro
   - VANHA: Alkutila valitsee ilman ja hetken $t = 4{,}0\,\text{s}$ ja asettaa pallon A massaksi $1{,}0\,\text{kg}$.
   - UUSI: Alkutilassa pallot ovat ilmassa, hetki on $t = 4{,}0\,\text{s}$ ja pallon A massa on $1{,}0\,\text{kg}$.
@@ -1130,6 +1142,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-6/19** lesson.md, ### Massa ei vaikuta putoamiseen
   - VANHA: Tässä luvussa se otetaan koetulokseksi, jonka tutkit itse.
   - UUSI: Se, ettei massa vaikuta, on tässä luvussa koetulos, jonka tutkit itse.
+- **fy1-6/20** lesson.md, ## Kaava: Vapaan pudotuksen nopeus
+  - VANHA: Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu: se on nopeuden muutos jaettuna aikavälillä, jossa muutos tapahtuu.
+  - UUSI: Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu: se on nopeuden muutos jaettuna aikavälillä, jonka aikana muutos tapahtuu.
 - **fy1-6/21** lesson.md, ## Kaava: Vapaan pudotuksen nopeus
   - VANHA: missä $a$ on kiihtyvyys ($\text{m/s}^2$), $\Delta v$ nopeuden muutos ($\text{m/s}$) aikavälillä $\Delta t$ ($\text{s}$).
   - UUSI: missä $a$ on kiihtyvyys ($\text{m/s}^2$) ja $\Delta v$ nopeuden muutos ($\text{m/s}$) aikavälillä $\Delta t$ ($\text{s}$).
@@ -1422,8 +1437,11 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - VANHA: Kuva mittalasista ennen ja jälkeen metallikappaleen upottamisen.
   - UUSI: Kuva mittalasista ennen metallikappaleen upottamista ja sen jälkeen.
 
-## fy1-8 (55)
+## fy1-8 (60)
 
+- **fy1-8/1** exit-ticket.json, [0].q
+  - VANHA: Kuinka pitkä aika pitää vähintään mitata, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
 - **fy1-8/2** exit-ticket.json, [1].q
   - VANHA: miksi epätavalliselta näyttävää mittausta ei poisteta hiljaa?
   - UUSI: miksi epätavalliselta näyttävää mittausta ei saa poistaa kertomatta siitä?
@@ -1436,6 +1454,12 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-8/5** inquiry.json, ennuste-1 choices[3].feedback
   - VANHA: Se arvioidaan epävarmuudella ja sitä pienennetään toistoilla ja pidemmällä mittausajalla.
   - UUSI: Vaihtelun suuruutta kuvataan epävarmuudella, ja sen vaikutusta pienennetään toistoilla ja pidemmällä mittausajalla.
+- **fy1-8/6** inquiry.json, poytakirja-kysymys question.choices[0].feedback
+  - VANHA: Kolmella pisimmällä matkalla nopeus ei kasva lainkaan, joten ero ei näytä muutokselta vaan mittauksen heitolta.
+  - UUSI: Kolmella pisimmällä matkalla nopeus ei kasva lainkaan, joten ero ei näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta.
+- **fy1-8/7** inquiry.json, poytakirja-kysymys question.choices[2].feedback
+  - VANHA: Puolet vaihteluvälistä $\Delta t$ kertoo, kuinka paljon tulos voi heittää, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
+  - UUSI: Puolet vaihteluvälistä $\Delta t$ kertoo, kuinka paljon tulos voi vaihdella, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
 - **fy1-8/8** inquiry.json, graafi text
   - VANHA: Kuvaajassa ovat ryhmän B keskiajat ja matkat.
   - UUSI: Kuvaajassa ovat ryhmän B mittaamien aikojen keskiarvot ja matkat.
@@ -1484,6 +1508,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-8/24** lesson.md, ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
   - VANHA: Epävarmuuden $\Delta t = 0{,}2\,\text{s}$ ja rajan $5\,\%$ yhdistelmällä aikaa pitää olla vähintään $4\,\text{s}$.
   - UUSI: Kun epävarmuus on $\Delta t = 0{,}2\,\text{s}$ ja raja $5\,\%$, mitattavan ajan pitää olla vähintään $4\,\text{s}$.
+- **fy1-8/25** lesson.md, ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
+  - VANHA: Kuinka pitkä aika vähintään pitää mitata?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
 - **fy1-8/26** lesson.md, ## Esimerkki
   - VANHA: Ajanmittauksen suhteellinen epävarmuus halutaan enintään $5{,}0\,\%$.
   - UUSI: Ajanmittauksen suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\,\%$.
@@ -1586,6 +1613,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - **fy1-8/60** kalvot.json, poytakirja left[2].p
   - VANHA: Älä poista outoa mittausta **hiljaa**: merkitse se ja kirjaa, mitä tapahtui.
   - UUSI: Älä poista outoa mittausta **kertomatta siitä**: merkitse se ja kirjaa, mitä tapahtui.
+- **fy1-8/61** kalvot.json, pysahdy-eps left[0].p
+  - VANHA: Kuinka pitkä aika vähintään pitää mitata?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
 - **fy1-8/62** kalvot.json, esim1 left[1].p
   - VANHA: Ajanmittauksen suhteellinen epävarmuus halutaan enintään $5{,}0\,\%$.
   - UUSI: Ajanmittauksen suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\,\%$.
@@ -1656,8 +1686,11 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - VANHA: Laske b-kohdan mallilla pallon nopeus $1{,}2\,\text{s}$ kuluttua kilometreinä tunnissa.
   - UUSI: Laske b-kohdan mallilla pallon nopeus $1{,}2\,\text{s}$:n kuluttua kilometreinä tunnissa.
 
-## Sovella itsenäisesti (8)
+## Sovella itsenäisesti (9)
 
+- **sovella/1** solutions.md, ## fy1-s1 ### c)
+  - VANHA: Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta: pallon reunan paikka voi heittää kuvapisteen tai kaksi.
+  - UUSI: Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta: pallon reunan paikka voi poiketa todellisesta kuvapisteen tai kaksi.
 - **sovella/2** solutions.md, ## fy1-s1 ### c)
   - VANHA: Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapisteen osina, mutta reuna on liikkuvassa pallossa hieman sumea.
   - UUSI: Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä ja voi antaa paikan kuvapistettä tarkemmin, mutta reuna on liikkuvassa pallossa hieman sumea.
@@ -2012,6 +2045,30 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - content/fi-easy/FY1/fy1-1/inquiry.json
   - VANHA: Kuinka monta kertaa Auringon halkaisija on neutronitähden halkaisijaa suurempi?
   - UUSI: Kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija?
+- content/fi-easy/FY1/fy1-1/exercises/solutions.md
+  - VANHA: Sitten kahden koon ero on eksponenttien erotus.
+  - UUSI: Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
+- content/fi-easy/FY1/fy1-3/inquiry.json
+  - VANHA: Mihin suuntaan keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+  - UUSI: Mihin keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?
+- content/fi-easy/FY1/fy1-6/inquiry.json
+  - VANHA: Sarake $v_\text{B}$ pysyy samana kaikilla riveillä, ei pienene.
+  - UUSI: Sarake $v_\text{B}$ ei pienene, vaan sen luku on sama kaikilla riveillä.
+- content/fi-easy/FY1/fy1-8/exit-ticket.json
+  - VANHA: Kuinka pitkä aika pitää vähintään mitata, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
+- content/fi-easy/FY1/fy1-8/inquiry.json
+  - VANHA: kertoo, kuinka paljon tulos voi heittää.
+  - UUSI: kertoo, kuinka paljon tulos voi vaihdella.
+- content/fi-easy/FY1/sovella/solutions.md
+  - VANHA: Pallon reunan paikka voi heittää kuvapisteen tai kaksi.
+  - UUSI: Pallon reunan paikka voi poiketa todellisesta kuvapisteen tai kaksi.
+- content/fi-easy/FY1/fy1-8/inquiry.json
+  - VANHA: Ero ei siis näytä muutokselta vaan mittauksen heitolta.
+  - UUSI: Ero ei siis näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta.
+- content/fi-easy/FY1/fy1-8/lesson.md
+  - VANHA: Kuinka pitkä aika pitää vähintään mitata?
+  - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
 
 ## Englanti
 
