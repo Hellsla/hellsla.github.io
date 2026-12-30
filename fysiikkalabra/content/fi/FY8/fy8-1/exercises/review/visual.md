@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d880fc984ea84284
+CONTENT-HASH: 4367dbc818c7888e
 
 ## Blocking
 
 ## Polish
-- [Minor] level2[10].choices[1].feedback: "joten kysytty virta on tähän verrattuna kymmenentuhatkertainen."
 
 ## Checked
-batch delta review: open-exercises-L2-1280-15; diff rows.
+batch delta review: changed feedback (L2[10]) read in the packet diff; text only.

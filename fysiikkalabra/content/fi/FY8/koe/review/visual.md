@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bfa2c640720fc0a1
+CONTENT-HASH: 5a52d17c1fa86411
 
 ## Blocking
 
 ## Polish
-- [Minor] koe/solutions.md L43 — "kemiallisten sidosten energian muutos kemiallisessa reaktiossa" repeats "kemiallinen" — "… niin suuri kuin kemiallisten sidosten energian muutos."
 
 ## Checked
-- batch delta review: all changed rows of solutions.md and tasks.json read in the diff; captures opened: contact-1, contact-5.
+batch delta review: changed rationale in koe/solutions.md read in the diff; text only.

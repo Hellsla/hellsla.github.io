@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ce5ff0f425ebc414
+CONTENT-HASH: ac6dee986261656e
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L370: "... on $14\,\text{nm}$ lyhyempi kuin $450\,\text{nm}$."
 
 ## Checked
-batch delta review: open-exercises-L3-1280-7; diff rows.
+batch delta review: changed reading-of-graph sentence in solutions.md read in the diff; text only.

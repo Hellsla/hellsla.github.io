@@ -1,10 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: eba5056fa5fd87ef
+VERDICT: PASS
+CONTENT-HASH: 773ec4c66b079652
 
 ## Blocking
-- [Major] inquiry.json activities[6].question.hints[2]: clumsy "pienennetään määrällä". Write: "... kun jännitettä pienennetään $28{,}9\,\text{mA} : 55{,}5\,\tfrac{\text{mA}}{\text{V}}$ verran."
 
 ## Polish
 
 ## Checked
-batch delta review: contact-2; diff rows, including B 910 instructions.
+batch delta review: koe-2 hint and johtopaatos criterion read with prompt and model answer, which they match; opened stage-tutki-390-3 (hint closed there, judged from source).

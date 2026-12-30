@@ -1,10 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: a2b34f18b450ee05
+VERDICT: PASS
+CONTENT-HASH: d554876b8cc67ddd
 
 ## Blocking
-- [Major] solutions.md L216: "-kertainen" without comparator. Write: "punaisen valon fotonin energia on noin $92\,000$-kertainen kubitin tilojen energiaeroon verrattuna".
 
 ## Polish
 
 ## Checked
-batch delta review: open-exercises-L3-1280-3; solutions.md lines.
+batch delta review: changed answer line read in source; text only.
