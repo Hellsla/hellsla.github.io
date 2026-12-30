@@ -64,7 +64,7 @@
        {"p": "**Avaruus itse laajenee:** kaukaisten galaksien väliset etäisyydet kasvavat keskimäärin samassa suhteessa.", "f": false},
        {"p": "Laajenemisella **ei ole keskipistettä** eikä reunaa."},
        {"p": "Galaksit ja tähdet eivät itse laajene, koska painovoima pitää ne koossa."},
-       {"p": "Laajeneminen venyttää myös valon aallonpituutta matkan aikana: siitä syntyy **punasiirtymä**."}
+       {"p": "Laajeneminen venyttää myös valon aallonpituutta matkan aikana: näin syntyy **punasiirtymä**."}
      ],
      "right": [{"fig": "kalvo/expansion", "f": false}]},
 
@@ -126,7 +126,7 @@
 
     {"type": "pohdi", "id": "pimea", "title": "Miksi galaksin laitamien tähdet kiertävät niin nopeasti?",
      "left": [
-       {"p": "Tähdet ja kaasu kiertävät galaksin keskustaa. Näkyvän aineen painovoiman perusteella kaukana ratanopeuden pitäisi pienentyä. Mitattu nopeus pysyy kuitenkin lähes vakiona.", "f": false},
+       {"p": "Tähdet ja kaasu kiertävät galaksin keskustaa. Näkyvän aineen painovoiman perusteella ratanopeuden pitäisi pienentyä kaukana keskustasta. Mitattu nopeus pysyy kuitenkin lähes vakiona.", "f": false},
        {"p": "Galakseissa on paljon enemmän massaa kuin näkyy: **pimeää ainetta**.", "f": "p"},
        {"p": "Maailmankaikkeuden laajeneminen kiihtyy. Syytä kutsutaan **pimeäksi energiaksi**.", "f": "e"}
      ],
@@ -137,7 +137,7 @@
      "left": [
        {"p": "Miksi kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin, ja miten siirtymä riippuu galaksin etäisyydestä?", "f": false},
        {"p": "Avaruus laajenee valon matkan aikana ja venyttää valon aallonpituutta."},
-       {"p": "Mitä kauempana galaksi on, sitä kauemmin valo matkaa ja sitä enemmän se venyy."},
+       {"p": "Mitä kauempana galaksi on, sitä kauemmin valo on matkalla ja sitä enemmän sen aallonpituus venyy."},
        {"p": "Menneisyydessä galaksit olivat lähempänä toisiaan."}
      ],
      "right": [{"img": "pics/fy8/hubble-deep-field.webp", "alt": "Hubblen ultrasyvä kenttä: musta taivas täynnä erilaisia galakseja.", "f": false}],

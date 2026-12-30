@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ba349df474c7926d
+CONTENT-HASH: 9b836630bcfaea82
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: round 2; the neutral atoms' masses are now $m$, the symbol of both beta decay formulas, their explanation and the summary; no $M$ is left in lesson.md; the electron bookkeeping is right. Hash the same at start and end.
+- batch delta review: 6 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

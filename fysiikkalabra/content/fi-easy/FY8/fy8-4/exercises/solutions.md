@@ -211,7 +211,7 @@ $$ ja elektronivoltteina $E = \dfrac{4{,}905 \cdot 10^{-19}\,\text{J}}{1{,}602 \
 **Järkevyys:** Aallonpituuden $500\,\text{nm}$ fotonin energia on noin $2{,}5\,\text{eV}$. Aallonpituus $405\,\text{nm}$ on noin $0{,}81$-kertainen siihen verrattuna. Energia on siis noin $2{,}5\,\text{eV} : 0{,}81 \approx 3{,}1\,\text{eV}$. Violetin valon fotonilla on enemmän energiaa kuin vihreän, kuten pitääkin.
 
 ## fy8-4-L1-08
-**Kysytty:** mikä oppilaan päättelyssä on väärin.
+**Kysytty:** mikä opiskelijan päättelyssä on väärin.
 **Periaate:** Fotonin liikemäärä ei tule massasta vaan energiasta: $p = \tfrac{E}{c} = \tfrac{h}{\lambda}$. Liikemäärä säilyy. Kun fotoni heijastuu, fotonin menettämä liikemäärä siirtyy peiliin.
 **Mallivastaus:** Virhe on oletus, että liikemäärä vaatii massaa. Fotonilla ei ole massaa, mutta sillä on liikemäärä. Liikemäärä riippuu fotonin energiasta. Kun fotoni heijastuu peilistä, sen liikemäärä kääntyy vastakkaiseksi. Peili saa liikemäärän muutoksen verran liikemäärää. Valo siis työntää peiliä. Työntöä ei selitä lämpö eikä fotonin massa. Liikemäärä ei myöskään katoa heijastuksessa.
 
@@ -248,7 +248,7 @@ Suoran kulmakerroin on siis $k \approx 2{,}43\,\text{pm}$ (sovituksesta tarkemmi
 
 ## fy8-4-L2-07
 **Annettu:** laserin aallonpituus $\lambda = 633\,\text{nm}$ ja teho $P = 2{,}0\,\text{mW}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$
-**Kysytty:** a) missä oppilaan virhe on ja b) fotonien määrä sekunnissa $\tfrac{N}{t}$ yksikössä $10^{15}\,\tfrac{1}{\text{s}}$
+**Kysytty:** a) missä opiskelijan virhe on ja b) fotonien määrä sekunnissa $\tfrac{N}{t}$ yksikössä $10^{15}\,\tfrac{1}{\text{s}}$
 **Periaate:** Teho on sekunnissa lähtevien fotonien energia yhteensä. Siksi $\tfrac{N}{t} = \tfrac{P}{hf}$ ja $hf = \tfrac{hc}{\lambda}$. Kaavassa aallonpituus on metreinä, koska $h$ ja $c$ ovat SI-yksiköissä.
 **Kaava:** $P = \dfrac{N}{t} \cdot hf$ ja $$
 \begin{aligned}
@@ -258,7 +258,7 @@ hf &= \dfrac{hc}{\lambda} \\
 \dfrac{N}{t} &= \dfrac{P\lambda}{hc}
 \end{aligned}
 $$
-**Muunnokset:** Oppilas sijoitti aallonpituuden nanometreinä: $633\,\text{nm} = 633 \cdot 10^{-9}\,\text{m}$. Virhe on $10^{-9}$-kertainen fotonin energiassa. Teho: $2{,}0\,\text{mW} = 2{,}0 \cdot 10^{-3}\,\text{W}$.
+**Muunnokset:** Opiskelija sijoitti aallonpituuden nanometreinä: $633\,\text{nm} = 633 \cdot 10^{-9}\,\text{m}$. Virhe on $10^{-9}$-kertainen fotonin energiassa. Teho: $2{,}0\,\text{mW} = 2{,}0 \cdot 10^{-3}\,\text{W}$.
 **Sijoitus:** $$
 \begin{aligned}
 &hf \\
@@ -266,8 +266,8 @@ $$
 &= 3{,}138 \cdot 10^{-19}\,\text{J}
 \end{aligned}
 $$ ja $\dfrac{N}{t} = \dfrac{2{,}0 \cdot 10^{-3}\,\text{J/s}}{3{,}138 \cdot 10^{-19}\,\text{J}} = 6{,}37 \cdot 10^{15}\,\tfrac{1}{\text{s}}$
-**Vastaus:** a) Oppilas sijoitti aallonpituuden nanometreinä metrien sijaan. Nimittäjässä oli $633$ eikä $633 \cdot 10^{-9}$. Fotonin energia jäi $10^{9}$ kertaa liian pieneksi ($3{,}14 \cdot 10^{-28}\,\text{J}$ oikean arvon $3{,}14 \cdot 10^{-19}\,\text{J}$ sijaan). Fotonien määrä sekunnissa tuli siksi $10^{9}$ kertaa liian suureksi. b) $6{,}4 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$.
-**Järkevyys:** Luvun $1\,\text{mW}$:n laserosoitin lähettää noin $3 \cdot 10^{15}$ fotonia sekunnissa. Teho $2{,}0\,\text{mW}$ antaa siis noin $2 \cdot 3 \cdot 10^{15}\,\tfrac{1}{\text{s}} = 6 \cdot 10^{15}\,\tfrac{1}{\text{s}}$. Se sopii tulokseen. Oppilaan luku $6{,}4 \cdot 10^{24}\,\tfrac{1}{\text{s}}$ olisi miljardi kertaa suurempi. Jo siitä näkee, että luku on väärin.
+**Vastaus:** a) Opiskelija sijoitti aallonpituuden nanometreinä metrien sijaan. Nimittäjässä oli $633$ eikä $633 \cdot 10^{-9}$. Fotonin energia jäi $10^{9}$ kertaa liian pieneksi ($3{,}14 \cdot 10^{-28}\,\text{J}$ oikean arvon $3{,}14 \cdot 10^{-19}\,\text{J}$ sijaan). Fotonien määrä sekunnissa tuli siksi $10^{9}$ kertaa liian suureksi. b) $6{,}4 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$.
+**Järkevyys:** Luvun $1\,\text{mW}$:n laserosoitin lähettää noin $3 \cdot 10^{15}$ fotonia sekunnissa. Teho $2{,}0\,\text{mW}$ antaa siis noin $2 \cdot 3 \cdot 10^{15}\,\tfrac{1}{\text{s}} = 6 \cdot 10^{15}\,\tfrac{1}{\text{s}}$. Se sopii tulokseen. Opiskelijan luku $6{,}4 \cdot 10^{24}\,\tfrac{1}{\text{s}}$ olisi miljardi kertaa suurempi. Jo siitä näkee, että luku on väärin.
 
 ## fy8-4-L2-08
 **Kysytty:** onko sironneen fotonin aallonpituus $\lambda'$ pidempi, lyhyempi vai yhtä suuri kuin tulevan fotonin aallonpituus $\lambda$, ja mikä perustelu sen selittää.

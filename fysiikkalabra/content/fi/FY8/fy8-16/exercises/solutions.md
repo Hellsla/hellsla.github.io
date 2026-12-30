@@ -52,7 +52,7 @@ $$. Nopeus on paljon pienempi kuin valon nopeus, kuten pienellä punasiirtymäll
 
 **Vastaus:** $8{,}4 \cdot 10^{3}\,\text{km/s}$, kaksi merkitsevää numeroa kuten Hubblen vakiossa $70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
-**Järkevyys:** Jokaista megaparsekia kohti nopeus kasvaa $70\,\text{km/s}$, joten $100\,\text{Mpc}$:n päässä nopeus on $7000\,\text{km/s}$ ja $120\,\text{Mpc}$:n päässä hieman enemmän. Nopeus on alle $3\,\%$ valon nopeudesta.
+**Järkevyys:** Nopeus kasvaa $70\,\text{km/s}$ jokaista megaparsekia kohti, joten $100\,\text{Mpc}$:n päässä nopeus on $7000\,\text{km/s}$ ja $120\,\text{Mpc}$:n päässä hieman enemmän. Nopeus on alle $3\,\%$ valon nopeudesta.
 
 ## fy8-16-L1-04
 **Annettu:** etääntymisnopeus $v = 5250\,\text{km/s}$, Hubblen vakio $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$
@@ -100,7 +100,7 @@ $$
 
 **Vastaus:** $1{,}17 \cdot 10^{-3}\,\text{eV}$, kolme merkitsevää numeroa kuten aallonpituudessa $1{,}06\,\text{mm}$.
 
-**Järkevyys:** Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\,\text{eV}$ ja aallonpituus noin $500\,\text{nm}$. Taustasäteilyn aallonpituus on noin $2000$ kertaa pidempi, joten energia on noin $2000$ kertaa pienempi: $2\,\text{eV} : 2000 = 1 \cdot 10^{-3}\,\text{eV}$.
+**Järkevyys:** Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\,\text{eV}$ ja aallonpituus noin $500\,\text{nm}$. Taustasäteilyn aallonpituus on noin $2000$-kertainen, joten fotonin energia on noin $2000$:s osa näkyvän valon fotonin energiasta: $2\,\text{eV} : 2000 = 1 \cdot 10^{-3}\,\text{eV}$.
 
 ## fy8-16-L2-01
 **Annettu:** $\text{H}\alpha$-viiva laboratoriossa $\lambda_0 = 656{,}3\,\text{nm}$ ja galaksin spektrissä $\lambda = 671{,}0\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
@@ -155,7 +155,7 @@ $$
 
 **Kysytty:** fotonin energia $E$ säteilyn vapautuessa elektronivoltteina
 
-**Periaate:** Laajeneminen on venyttänyt jokaisen aallonpituuden $1100$-kertaiseksi, joten vapautuessaan aallonpituus oli $1100$ kertaa lyhyempi kuin nyt. Fotonin energia saadaan aallonpituudesta, kuten luvussa *Valosähköinen ilmiö ja fotoni*.
+**Periaate:** Laajeneminen on venyttänyt jokaisen aallonpituuden $1100$-kertaiseksi, joten säteilyn vapautuessa aallonpituus oli $1100$:s osa nykyisestä. Fotonin energia saadaan aallonpituudesta, kuten luvussa *Valosähköinen ilmiö ja fotoni*.
 
 **Kaava:** $\lambda = \dfrac{\lambda_\text{nyt}}{1100}$ ja $$
 \begin{aligned}
@@ -180,7 +180,7 @@ $$
 
 **Vastaus:** $1{,}3\,\text{eV}$, kaksi merkitsevää numeroa kuten venymiskertoimessa $1100$.
 
-**Järkevyys:** Aallonpituus $964\,\text{nm}$ on lähi-infrapunaa, hieman näkyvän valon rajan $1{,}7\,\text{eV}$ alapuolella. Tyypillinen fotoni oli siis paljon heikompi kuin vedyn ionisoimiseen tarvittava $13{,}6\,\text{eV}$. Fotoneja on kuitenkin valtavasti enemmän kuin atomeja, joten atomit pysyivät ionisoituina niin kauan kuin harvinaisia yli $13{,}6\,\text{eV}$:n fotoneja riitti.
+**Järkevyys:** Aallonpituus $964\,\text{nm}$ on lähi-infrapunaa, hieman näkyvän valon rajan $1{,}7\,\text{eV}$ alapuolella. Tyypillisen fotonin energia oli siis paljon pienempi kuin vedyn ionisoimiseen tarvittava $13{,}6\,\text{eV}$. Fotoneja oli kuitenkin valtavasti enemmän kuin atomeja, joten atomit pysyivät ionisoituina niin kauan kuin harvinaisia yli $13{,}6\,\text{eV}$:n fotoneja riitti.
 
 Kun lämpötila laski noin $3000\,\text{K}$:iin, niitä oli liian vähän, elektronit sitoutuivat atomeihin ja valo pääsi kulkemaan vapaasti.
 
@@ -189,7 +189,7 @@ Kun lämpötila laski noin $3000\,\text{K}$:iin, niitä oli liian vähän, elekt
 
 **Kysytty:** galaksin B etäisyys $d_\text{B}$ megaparsekeina
 
-**Periaate:** Hubblen ja Lemaîtren lain mukaan kaikilla galakseilla on sama Hubblen vakio, joten nopeuden ja etäisyyden suhde on sama: kuinka monta kertaa nopeammin galaksi loittonee, niin monta kertaa kauempana se on. Galaksien oma liike jätetään huomiotta.
+**Periaate:** Hubblen ja Lemaîtren lain mukaan kaikilla galakseilla on sama Hubblen vakio, joten nopeuden ja etäisyyden suhde on sama: kuinka moninkertainen galaksin etääntymisnopeus on, niin moninkertainen on myös sen etäisyys. Galaksien oma liike jätetään huomiotta.
 
 **Kaava:** $v = H_0\,d$ ja $$
 \begin{aligned}
@@ -206,14 +206,14 @@ $$
 
 **Vastaus:** $161\,\text{Mpc}$, kolme merkitsevää numeroa kuten annetuissa etäisyydessä ja nopeuksissa.
 
-**Järkevyys:** Galaksi B loittonee noin neljä kertaa nopeammin, joten sen pitää olla noin neljä kertaa kauempana: $4 \cdot 42\,\text{Mpc} \approx 170\,\text{Mpc}$. Galaksista A saatu Hubblen vakio on $2950 : 42{,}0 \approx 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, tunnettu arvo.
+**Järkevyys:** Galaksi B loittonee noin neljä kertaa niin nopeasti kuin galaksi A, joten sen pitää olla noin neljä kertaa niin kaukana: $4 \cdot 42\,\text{Mpc} \approx 170\,\text{Mpc}$. Galaksista A saatu Hubblen vakio on $2950 : 42{,}0 \approx 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, tunnettu arvo.
 
 ## fy8-16-L3-01
 **Annettu:** protoneja seitsemän jokaista neutronia kohti, kaikki neutronit helium-4-ytimissä (kaksi protonia ja kaksi neutronia), protonin ja neutronin massat yhtä suuret
 
 **Kysytty:** heliumin osuus ytimien kokonaismassasta prosentteina
 
-**Periaate:** Koska protonin ja neutronin massat oletetaan yhtä suuriksi, massaosuus on sama kuin nukleonien osuus. Jokaista heliumytimen kahta neutronia kohti heliumytimeen tarvitaan kaksi protonia, joten heliumissa on kaksinkertainen määrä nukleoneja neutroneihin verrattuna. Nukleonien kokonaismäärä ei muutu fuusiossa.
+**Periaate:** Koska protonin ja neutronin massat oletetaan yhtä suuriksi, massaosuus on sama kuin nukleonien osuus. Heliumytimessä on kahden neutronin lisäksi kaksi protonia, joten heliumissa on kaksinkertainen määrä nukleoneja neutroneihin verrattuna. Nukleonien kokonaismäärä ei muutu fuusiossa.
 
 **Kaava:** Olkoon $m$ nukleonin massa. $m_\text{He} = 2n\,m$ ja $$
 \begin{aligned}
@@ -236,7 +236,7 @@ $$
 
 **Kysytty:** reaktiossa $3\,{}^{4}_{2}\text{He} \to {}^{12}_{6}\text{C}$ vapautuva energia $Q$ megaelektronivoltteina
 
-**Periaate:** Fuusiossa vapautuu energiaa, kun syntyvä ydin on lähtöytimiä tiiviimmin sidottu ja siksi kevyempi kuin ne yhteensä (luku *Massavaje ja ytimen sidosenergia*). Atomimassat käyvät, koska elektroneja on molemmin puolin kuusi.
+**Periaate:** Fuusiossa vapautuu energiaa, kun syntyvä ydin on lähtöytimiä tiiviimmin sidottu ja siksi kevyempi kuin ne yhteensä (luku *Massavaje ja ytimen sidosenergia*). Laskussa voi käyttää atomimassoja, koska elektroneja on molemmin puolin kuusi.
 
 **Kaava:** $Q = \Delta m\,c^2$ ja $$
 \begin{aligned}
@@ -287,9 +287,9 @@ $$ ja $9000 : 70 \approx 130$.
 ## fy8-16-L1-06
 **Kysytty:** mikä aiheuttaa kaukaisten galaksien spektriviivojen siirtymän pidempiin aallonpituuksiin eli punasiirtymän.
 
-**Periaate:** Maailmankaikkeuden avaruus laajenee, ja laajeneminen venyttää avaruudessa kulkevaa valoa. Valon aallonpituus kasvaa samassa suhteessa kuin avaruus venyy matkan aikana, joten punasiirtymä $z = \tfrac{\Delta\lambda}{\lambda_0}$ on sama osuus jokaisen viivan omasta aallonpituudesta.
+**Periaate:** Avaruus laajenee, ja laajeneminen venyttää avaruudessa kulkevan valon aallonpituutta. Valon aallonpituus kasvaa samassa suhteessa kuin avaruus venyy matkan aikana, joten punasiirtymä $z = \tfrac{\Delta\lambda}{\lambda_0}$ on sama osuus jokaisen viivan omasta aallonpituudesta.
 
-**Mallivastaus:** Punasiirtymän syy on avaruuden laajeneminen: kun avaruus venyy valon matkan aikana, myös valon aallonpituus venyy, ja kaikki spektriviivat siirtyvät pidemmille aallonpituuksille. Galaksin väri tai tähtien lämpötila ei selitä sitä, koska siirtymä koskee yhtä suurena osuutena jokaista viivaa. Pöly ja kaasu poistavat valoa vain tietyiltä aallonpituuksilta, mutta eivät siirrä viivojen paikkaa.
+**Mallivastaus:** Punasiirtymän syy on avaruuden laajeneminen: kun avaruus venyy valon matkan aikana, myös valon aallonpituus venyy, ja kaikki spektriviivat siirtyvät pidemmille aallonpituuksille. Galaksin väri tai tähtien lämpötila ei selitä sitä, koska siirtymä on jokaisella viivalla yhtä suuri osuus viivan aallonpituudesta. Pöly ja kaasu poistavat valoa vain tietyiltä aallonpituuksilta, mutta eivät siirrä viivojen paikkaa.
 
 Galaksien liike avaruuden läpi (Doppler-ilmiö) ei selitä kaukaisten galaksien siirtymää, koska se kuvaa vain galaksin omaa liikettä, kun taas siirtymä syntyy avaruuden laajenemisesta ja kasvaa etäisyyden mukana.
 
@@ -311,7 +311,7 @@ Galaksien liike avaruuden läpi (Doppler-ilmiö) ei selitä kaukaisten galaksien
 **Järkevyys:** Tarkistus kertomalla: $69{,}2\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 185\,\text{Mpc} = 12\,800\,\text{km/s}$. Arvo on lähellä Hubblen vakion tunnettua arvoa $70\,\tfrac{\text{km/s}}{\text{Mpc}}$, ja yhden galaksin mittauksessa pieni ero johtuu mittausepävarmuudesta ja galaksin omasta liikkeestä.
 
 ## fy8-16-L1-08
-**Kysytty:** mistä kosmisen taustasäteilyn lähes tasainen säteily joka suunnasta on peräisin.
+**Kysytty:** mistä joka suunnasta lähes tasaisesti tuleva kosminen taustasäteily on peräisin.
 
 **Periaate:** Noin $380\,000$ vuotta alkuräjähdyksen jälkeen protonit ja elektronit muodostivat atomeja. Fotonit eivät enää sironneet jatkuvasti vapaista elektroneista, joten maailmankaikkeus muuttui läpinäkyväksi ja säteily pääsi kulkemaan vapaasti. Se tulee joka suunnasta, koska kuuma ja tiheä maailmankaikkeus oli kaikkialla samanlainen. Laajeneminen on sittemmin venyttänyt sen aallonpituudet noin $1100$-kertaisiksi, joten nyt säteily on mikroaaltoja, joiden lämpötila on $2{,}725\,\text{K}$.
 
@@ -338,18 +338,18 @@ $$
 **Muunnokset:** Ei tarvita: etäisyys on megaparsekeina ja nopeus kilometreinä sekunnissa, joten kulmakerroin saadaan suoraan yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 **Sijoitus:** Summat ovat $\sum d\,v = 11\,439\,330\,\tfrac{\text{km}}{\text{s}}\,\text{Mpc}$ ja $\sum d^{2} = 167\,127\,\text{Mpc}^{2}$, joten $H_0 = \dfrac{11\,439\,330}{167\,127}\,\tfrac{\text{km/s}}{\text{Mpc}} = 68{,}45\,\tfrac{\text{km/s}}{\text{Mpc}}$.
-b) Suora antaa etäisyydellä $28\,\text{Mpc}$ nopeuden $68{,}45 \cdot 28\,\text{km/s} = 1917\,\text{km/s}$, mutta mitattu on $2260\,\text{km/s}$. Poikkeama on $343\,\text{km/s}$ eli $18\,\%$. Muiden pisteiden poikkeama on enintään $3\,\%$ suoran arvosta.
+b) Suoran mukaan nopeus etäisyydellä $28\,\text{Mpc}$ olisi $68{,}45 \cdot 28\,\text{km/s} = 1917\,\text{km/s}$, mutta mitattu nopeus on $2260\,\text{km/s}$. Poikkeama on $343\,\text{km/s}$ eli $18\,\%$. Muiden pisteiden poikkeama on enintään $3\,\%$ suoran arvosta.
 
-**Vastaus:** $68\,\tfrac{\text{km/s}}{\text{Mpc}}$ (tarkemmin $68{,}4\,\tfrac{\text{km/s}}{\text{Mpc}}$), kaksi merkitsevää numeroa. b) Eniten poikkeaa lähin galaksi $28\,\text{Mpc}$:n päässä. Poikkeama johtuu galaksin omasta liikkeestä, tyypillisesti muutamia satoja kilometrejä sekunnissa: lähellä laajenemisnopeus on pieni, joten sama oma liike on siellä suuri osa nopeudesta, kaukana pieni.
+**Vastaus:** $68\,\tfrac{\text{km/s}}{\text{Mpc}}$ (tarkemmin $68{,}4\,\tfrac{\text{km/s}}{\text{Mpc}}$), kaksi merkitsevää numeroa. b) Eniten poikkeaa lähin galaksi $28\,\text{Mpc}$:n päässä. Poikkeama johtuu galaksin omasta liikkeestä, jonka nopeus on tyypillisesti muutamia satoja kilometrejä sekunnissa. Lähellä laajenemisnopeus on pieni, joten oma liike on suuri osa galaksin nopeudesta. Kaukana sen osuus on pieni.
 
 **Järkevyys:** Jokaisen pisteen suhde $\tfrac{v}{d}$ on $66$–$81\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja kahdeksalla yhdeksästä $66$–$70\,\tfrac{\text{km/s}}{\text{Mpc}}$, joten tulos $68\,\tfrac{\text{km/s}}{\text{Mpc}}$ on niiden välissä. Se on lähellä Hubblen vakion tunnettua arvoa $67$–$70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 ## fy8-16-L2-06
-**Annettu:** $\lambda_0 = 486{,}1\,\text{nm}$, $\lambda = 505{,}5\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$; oppilaan tulos $d = 8{,}4 \cdot 10^{5}\,\text{Mpc}$
+**Annettu:** $\lambda_0 = 486{,}1\,\text{nm}$, $\lambda = 505{,}5\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$; opiskelijan tulos $d = 8{,}4 \cdot 10^{5}\,\text{Mpc}$
 
-**Kysytty:** a) oppilaan virhe; b) galaksin etäisyys $d$ megaparsekeina
+**Kysytty:** a) opiskelijan virhe; b) galaksin etäisyys $d$ megaparsekeina
 
-**Periaate:** Oppilaan punasiirtymä $z$ ja nopeus $v = c\,z$ ovat oikein, koska $z$ on pieni. Virhe on viimeisessä vaiheessa: Hubblen ja Lemaîtren laki on $v = H_0\,d$, joten etäisyys saadaan jakamalla nopeus Hubblen vakiolla, ei kertomalla. Kertolasku antaa yksikön $\tfrac{\text{km}^2}{\text{s}^2\,\text{Mpc}}$, joka ei ole etäisyyden yksikkö.
+**Periaate:** Opiskelijan punasiirtymä $z$ ja nopeus $v = c\,z$ ovat oikein, koska $z$ on pieni. Virhe on viimeisessä vaiheessa: Hubblen ja Lemaîtren laki on $v = H_0\,d$, joten etäisyys saadaan jakamalla nopeus Hubblen vakiolla, ei kertomalla. Kertolasku antaa yksikön $\tfrac{\text{km}^2}{\text{s}^2\,\text{Mpc}}$, joka ei ole etäisyyden yksikkö.
 
 **Kaava:** $z = \dfrac{\lambda - \lambda_0}{\lambda_0}$ ja $$
 \begin{aligned}
@@ -363,16 +363,16 @@ $$
 
 **Sijoitus:** $z = \dfrac{505{,}5\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{19{,}4\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}03991$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}03991 = 11\,965\,\text{km/s}$ ja $d = \dfrac{11\,965\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 170{,}9\,\text{Mpc}$
 
-**Vastaus:** $1{,}7 \cdot 10^{2}\,\text{Mpc}$, kaksi merkitsevää numeroa kuten Hubblen vakiossa $70\,\tfrac{\text{km/s}}{\text{Mpc}}$. Oppilaan virhe oli kertoa nopeus Hubblen vakiolla jakamisen sijasta.
+**Vastaus:** $1{,}7 \cdot 10^{2}\,\text{Mpc}$, kaksi merkitsevää numeroa kuten Hubblen vakiossa $70\,\tfrac{\text{km/s}}{\text{Mpc}}$. Opiskelijan virhe oli kertoa nopeus Hubblen vakiolla jakamisen sijasta.
 
-**Järkevyys:** Tarkistus kertomalla: $70\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 170{,}9\,\text{Mpc} \approx 11\,960\,\text{km/s}$, sama kuin nopeus. Oppilaan tulos $8{,}4 \cdot 10^{5}\,\text{Mpc}$ on noin $4900$ kertaa liian suuri: nopeus $12\,000\,\text{km/s}$ on vain $4\,\%$ valon nopeudesta, joten galaksin pitää olla satojen eikä satojentuhansien megaparsekien päässä.
+**Järkevyys:** Tarkistus kertomalla: $70\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 170{,}9\,\text{Mpc} \approx 11\,960\,\text{km/s}$, sama kuin nopeus. Opiskelijan tulos $8{,}4 \cdot 10^{5}\,\text{Mpc}$ on noin $4900$-kertainen oikeaan verrattuna: nopeus $12\,000\,\text{km/s}$ on vain $4\,\%$ valon nopeudesta, joten galaksin pitää olla satojen eikä satojentuhansien megaparsekien päässä.
 
 ## fy8-16-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä ja mikä korjaus on oikea.
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä ja mikä korjaus on oikea.
 
 **Periaate:** Alkuräjähdys ei ollut räjähdys avaruuden tietyssä kohdassa, vaan avaruus itse alkoi laajeta kaikkialla. Laajenemisessa kaukaisten galaksien väliset etäisyydet kasvavat keskimäärin samassa suhteessa, joten jokaisesta galaksista katsoen muut galaksit loittonevat samalla tavalla: nopeus on verrannollinen etäisyyteen, $v = H_0\,d$. Siksi laajenemisella ei ole keskipistettä eikä reunaa.
 
-**Mallivastaus:** Oppilaan havainto on oikein, mutta johtopäätös on väärä: se, että galaksit loittonevat meistä joka suunnassa, ei tee Linnunradasta keskipistettä. Avaruus laajenee kaikkialla, joten jokaisesta galaksista katsoen muut loittonevat samalla tavalla eikä keskipistettä ole. Jos räjähdyksellä olisi paikka, loittoneminen näyttäisi eri galakseista erilaiselta, mutta havainnot eivät tue sitä.
+**Mallivastaus:** Opiskelijan havainto on oikea, mutta johtopäätös on väärä: se, että galaksit loittonevat meistä joka suunnassa, ei tee Linnunradasta keskipistettä. Avaruus laajenee kaikkialla, joten jokaisesta galaksista katsoen muut loittonevat samalla tavalla eikä keskipistettä ole. Jos räjähdys olisi tapahtunut tietyssä paikassa, loittoneminen näyttäisi eri galakseista katsottuna erilaiselta, mutta havainnot eivät tue sitä.
 
 Hubblen ja Lemaîtren lain mukaan kaukaiset galaksit loittonevat nopeammin, eivät hitaammin, joten väite hitaammasta loittonemisesta kaukana on virheellinen. Väite väsyvästä valosta on myös väärä, koska galaksien väliset etäisyydet todella kasvavat avaruuden laajetessa.
 
@@ -404,14 +404,14 @@ $$\begin{aligned}
 
 Galaksin B etäisyys on noin $3{,}0$-kertainen galaksin A etäisyyteen verrattuna, kaksi merkitsevää numeroa kuten siirtymässä $6{,}6\,\text{nm}$. Molemmat punasiirtymät ovat alle $0{,}1$, joten $v = cz$ pätee. Väärät vaihtoehdot: siirtymien vertaaminen nanometreinä antaa $14{,}6 : 6{,}6 \approx 2{,}2$, mitattujen aallonpituuksien vertaaminen $500{,}7 : 662{,}9 \approx 0{,}76$ ja käänteinen riippuvuus $0{,}010056 : 0{,}030035 \approx 0{,}33$.
 
-Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin $1\,\%$ omasta aallonpituudestaan, joten B loittonee noin kolme kertaa nopeammin ja on siksi noin kolme kertaa kauempana.
+Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin $1\,\%$ omasta aallonpituudestaan, joten B loittonee noin kolme kertaa niin nopeasti kuin A ja on siksi noin kolme kertaa niin kaukana.
 
 ## fy8-16-L3-04
 **Annettu:** esimerkkiaineisto: ratanopeudet $v_\text{hav}$ ja mallin nopeudet $v_\text{näk}$ seitsemällä etäisyydellä $r = 2$–$30\,\text{kpc}$ taulukossa; $r = 10\,\text{kpc}$: $v_\text{hav} = 207\,\text{km/s}$, $v_\text{näk} = 185\,\text{km/s}$; $r = 30\,\text{kpc}$: $v_\text{hav} = 213\,\text{km/s}$, $v_\text{näk} = 113\,\text{km/s}$
 
 **Kysytty:** a) nopeuksien suhteelliset muutokset välillä $10$–$30\,\text{kpc}$; b) suhde $\tfrac{v_\text{hav}}{v_\text{näk}}$ etäisyydellä $30\,\text{kpc}$; c) tulkinta massasta ja pimeästä aineesta
 
-**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä, koska ulompana radan sisään jäävä massa ei enää kasva mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta, joka vaikuttaa tähtiin painovoimallaan.
+**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä, koska etäisyyden kasvaessa radan sisään jäävä massa ei enää juuri kasvaisi. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta, joka vaikuttaa tähtiin painovoimallaan.
 
 **Kaava:** Suhteellinen muutos on $\dfrac{v_{30} - v_{10}}{v_{10}} \cdot 100\,\%$, ja nopeuksien suhde on $q = \dfrac{v_\text{hav}}{v_\text{näk}}$
 
@@ -419,7 +419,7 @@ Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin 
 
 **Sijoitus:** a) Havaittu: $\dfrac{213 - 207}{207} \cdot 100\,\% = +2{,}9\,\%$. Malli: $\dfrac{113 - 185}{185} \cdot 100\,\% = -38{,}9\,\%$. b) $\dfrac{v_\text{hav}}{v_\text{näk}} = \dfrac{213\,\text{km/s}}{113\,\text{km/s}} = 1{,}885$
 
-**Vastaus:** $1{,}88$, kolme merkitsevää numeroa kuten taulukon nopeuksissa. a) Havaittu nopeus kasvaa $2{,}9\,\%$, mallin nopeus laskee $38{,}9\,\%$. c) Reunalla tähdet kiertävät lähes kaksi kertaa niin nopeasti kuin näkyvä aine yksin sallisi, joten galaksissa on paljon ainetta, joka ei näy. Se on pimeää ainetta: se ei säteile eikä absorboi valoa, mutta vaikuttaa tähtiin painovoimallaan.
+**Vastaus:** $1{,}88$, kolme merkitsevää numeroa kuten taulukon nopeuksissa. a) Havaittu nopeus kasvaa $2{,}9\,\%$, mallin nopeus laskee $38{,}9\,\%$. c) Reunalla tähdet kiertävät lähes kaksi kertaa niin nopeasti kuin pelkän näkyvän aineen painovoiman perusteella kuuluisi, joten galaksissa on paljon ainetta, joka ei näy. Se on pimeää ainetta: se ei säteile eikä absorboi valoa, mutta vaikuttaa tähtiin painovoimallaan.
 
 **Järkevyys:** Ero ei ole satunnainen: suhde kasvaa tasaisesti ulospäin, $\tfrac{214}{160} = 1{,}34$ kohdassa $15\,\text{kpc}$, $\tfrac{211}{138} = 1{,}53$ kohdassa $20\,\text{kpc}$, $\tfrac{217}{124} = 1{,}75$ kohdassa $25\,\text{kpc}$ ja $1{,}88$ kohdassa $30\,\text{kpc}$. Mittausvirhe, joka on muutaman kilometrin sekunnissa, ei tuota lähes kaksinkertaista eroa neljässä peräkkäisessä pisteessä.
 
@@ -446,7 +446,7 @@ $$
 
 **Vastaus:** $10{,}9\,\text{K}$, kolme merkitsevää numeroa kuten punasiirtymässä $z = 3{,}00$. a) $z = 3{,}00$. b) Kaava $v = c\,z$ on pienen punasiirtymän likiarvo ($z < 0{,}1$), ja nyt $z = 3{,}00$ on paljon suurempi, joten tulosta ei voi pitää galaksin nopeutena.
 
-**Järkevyys:** Yleinen lipsahdus on käyttää venymiskertoimena $z = 3$ eikä $1 + z = 4$, jolloin lämpötilaksi tulisi väärin $8{,}2\,\text{K}$. Lämpötila $10{,}9\,\text{K}$ on suurempi kuin nykyinen $2{,}725\,\text{K}$ mutta paljon pienempi kuin $3000\,\text{K}$ taustasäteilyn vapautuessa, kuten pitää, koska kvasaarin valo lähti paljon myöhemmin kuin taustasäteily. Tyypillinen aallonpituus oli silloin $1{,}06\,\text{mm} : 4 = 0{,}265\,\text{mm}$, ja tulo $T \cdot \lambda$ on sama kuin nyt: $$
+**Järkevyys:** Yleinen virhe on käyttää venymiskertoimena lukua $z = 3$ eikä lukua $1 + z = 4$, jolloin lämpötilaksi saadaan virheellisesti $8{,}2\,\text{K}$. Lämpötila $10{,}9\,\text{K}$ on suurempi kuin nykyinen $2{,}725\,\text{K}$ mutta paljon pienempi kuin $3000\,\text{K}$ taustasäteilyn vapautuessa, kuten pitää, koska kvasaarin valo lähti paljon myöhemmin kuin taustasäteily. Tyypillinen aallonpituus oli silloin $1{,}06\,\text{mm} : 4 = 0{,}265\,\text{mm}$, ja tulo $T \cdot \lambda$ on sama kuin nyt: $$
 \begin{aligned}
 10{,}9\,\text{K} \cdot 0{,}265\,\text{mm} &= 2{,}89\,\text{K mm}
 \end{aligned}
@@ -503,7 +503,7 @@ c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}
 \end{aligned}
 $$
 
-**Muunnokset:** Ei tarvita: nopeus ja $H_0$ ovat kilometrejä sekunnissa ja $\tfrac{\text{km/s}}{\text{Mpc}}$, joten etäisyys tulee megaparsekeina.
+**Muunnokset:** Ei tarvita: nopeus on kilometreinä sekunnissa ja $H_0$ yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$, joten etäisyys saadaan megaparsekeina.
 
 **Sijoitus:**
 a) $H_0 = \dfrac{18\,000\,\text{km/s}}{250\,\text{Mpc}} = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$
@@ -511,8 +511,8 @@ b) $v = 0{,}10 \cdot 2{,}998 \cdot 10^{5}\,\text{km/s} = 2{,}998 \cdot 10^{4}\,\
 $d = \dfrac{v}{H_0} = \dfrac{2{,}998 \cdot 10^{4}\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416{,}4\,\text{Mpc}$
 
 **Vastaus:** b) $4{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $416\,\text{Mpc}$; a) $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$. Kaksi merkitsevää numeroa b)-kohdassa, koska nopeus $0{,}10\,c$ on annettu kahdella numerolla; $H_0$ saadaan ruudukon pisteestä kolmella numerolla.
-c) Arvio on epävarma, koska pisteet ulottuvat vain noin $285\,\text{Mpc}$:iin ja arvio on noin $1{,}5$-kertainen siihen verrattuna. Jatkaminen olettaa verrannollisuuden pätevän myös kuvan ulkopuolella, mitä pisteet eivät osoita.
+c) Arvio on epävarma, koska pisteet ulottuvat vain noin $285\,\text{Mpc}$:iin ja arvio on noin $1{,}5$-kertainen siihen verrattuna. Kun suoraa jatketaan, oletetaan, että verrannollisuus pätee myös kuvan ulkopuolella. Kuvan pisteet eivät osoita sitä.
 
-Kaava $v = c\,z$ on vain pienen punasiirtymän ($z < 0{,}1$) likiarvo. Suurella punasiirtymällä tulosta ei voi pitää galaksin nopeutena: esimerkiksi $z = 3{,}00$ antaisi $v = 3{,}00\,c$, merkki siitä, että likiarvo ei enää päde.
+Kaava $v = c\,z$ on vain pienen punasiirtymän ($z < 0{,}1$) likiarvo. Suurella punasiirtymällä tulosta ei voi pitää galaksin nopeutena: esimerkiksi arvolla $z = 3{,}00$ saataisiin $v = 3{,}00\,c$, mikä osoittaa, ettei likiarvo enää päde.
 
 **Järkevyys:** Tarkistus kertomalla: $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 416{,}4\,\text{Mpc} = 2{,}998 \cdot 10^{4}\,\text{km/s}$, sama kuin $0{,}10\,c$. Kuvan yläreunan nopeus $21\,000\,\text{km/s}$ vastaa $z = 0{,}070$, joten kuvan kaikki pisteet ovat rajan $0{,}10$ alapuolella ja $v = c\,z$ kelpaa niille. Tulos $416\,\text{Mpc}$ on suurempi kuin akselin $300\,\text{Mpc}$, kuten pitää, koska $21\,000\,\text{km/s}$ on pienempi kuin $29\,980\,\text{km/s}$.

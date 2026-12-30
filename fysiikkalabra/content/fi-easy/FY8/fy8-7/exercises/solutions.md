@@ -336,9 +336,9 @@ c) Eniten fotoneja sekunnissa lähettää diodi A ja vähiten diodi B, joten suh
 **Järkevyys:** Suhde on yli yksi, koska A lähettää eniten fotoneja sekunnissa. Tehojen suhde on $\tfrac{10}{6{,}0} = 1{,}67$ ja aallonpituuksien suhde $\tfrac{405}{520} = 0{,}779$. Lisäksi $1{,}67 \cdot 0{,}779 = 1{,}3$, kuten pitää. Yksikkö kumoutuu, joten tulos on pelkkä luku.
 
 ## fy8-7-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä
 **Periaate:** Stimuloidussa emissiossa fotonien määrä kasvaa yhdellä. Energian säilymislaki on silti voimassa: uuden fotonin energia on otettava jostain. Se otetaan viritetyn atomin energiasta, jonka atomi on saanut pumppauksesta.
-**Mallivastaus:** Oppilas on oikeassa siinä, että tapahtuman jälkeen fotoneja on kaksi. Virhe on päätellä siitä, että energia syntyy tyhjästä. Uuden fotonin energia $E_2 - E_1$ tulee atomista, joka putoaa ylemmältä tasolta alemmalle. Atomin energia pienenee täsmälleen tämän verran, ja sama energia siirtyy valoon. Saapuva fotoni ei anna energiaansa pois vaan jatkaa matkaansa.
+**Mallivastaus:** Opiskelija on oikeassa siinä, että tapahtuman jälkeen fotoneja on kaksi. Virhe on päätellä siitä, että energia syntyy tyhjästä. Uuden fotonin energia $E_2 - E_1$ tulee atomista, joka putoaa ylemmältä tasolta alemmalle. Atomin energia pienenee täsmälleen tämän verran, ja sama energia siirtyy valoon. Saapuva fotoni ei anna energiaansa pois vaan jatkaa matkaansa.
 
 Valon energia kasvaa siis vain sen verran kuin atomi menettää energiaa. Atomit on viritetty aiemmin pumppauksella. Laserista ulos tuleva energia on siksi enintään pumpatun energian suuruinen. Fotoni ei jakaudu kahtia. Peilit eivät selitä energian lisääntymistä. Valon kvanttiluonne sallii sen, että fotonien määrä kasvaa.
 

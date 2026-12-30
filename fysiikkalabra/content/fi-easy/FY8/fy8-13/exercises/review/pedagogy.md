@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 10bfa978e3bc0cfd
-
-Round: 1
+CONTENT-HASH: e2813d7d884a06a3
 
 ## Blocking
 
 ## Polish
+- solutions.md, model answer a): the task also asks for the average annual dose; write "Raportista kirjataan keskimääräinen vuosiannos 5,9 mSv ja kolme suurinta lähdettä." (dose in LaTeX).
 
 ## Checked
-- Delta, dose-concept option feedback: it now separates gray (energy per mass) from sievert (weighted), and repairs the misconception without giving away the right option.
-- Delta, L2-10: tolerance 0,07 (about ±1 µSv/h) matches the stated reading precision of the graph.
-- Hash identical at start and end.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

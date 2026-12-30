@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5e2e8dc3328a0ade
+CONTENT-HASH: a1819b6426e99d6c
 
 ## Blocking
 
 ## Polish
-- "Älä käytä muita radioaktiivisia lähteitä": "muita" viittaa KCl:ään, joka mainitaan vasta seuraavassa virkkeessä.
+- None.
 
 ## Checked
-batch delta review: the single task question matches step 6 and the model answer without adding disclosure; safety wording, the 30 min workload note and the first-person criteria are clear and consistent.
+batch delta review: optional koe-kcl fits the chapter (penetration logic, safety, observable criteria, answer gated).

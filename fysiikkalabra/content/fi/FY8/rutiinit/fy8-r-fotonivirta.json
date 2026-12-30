@@ -4,9 +4,9 @@
  "variantit": {
   "e4e2": {
    "tilanne": {
-    "ilmaisin": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu atomien siirtymän $E_4\\rightarrow E_2$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "heikko": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\\rightarrow E_2$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "kirkas": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee atomien siirtymän $E_4\\rightarrow E_2$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+    "ilmaisin": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_4\\rightarrow E_2$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_4\\rightarrow E_2$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_4\\rightarrow E_2$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "Kuinka monta fotonia laitteeseen osuu keskimäärin yhdessä nanosekunnissa?",
    "ratkaisu": [
@@ -22,9 +22,9 @@
   },
   "e3e1": {
    "tilanne": {
-    "ilmaisin": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu atomien siirtymän $E_3\\rightarrow E_1$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "heikko": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_3\\rightarrow E_1$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "kirkas": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee atomien siirtymän $E_3\\rightarrow E_1$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+    "ilmaisin": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_3\\rightarrow E_1$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_3\\rightarrow E_1$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_3\\rightarrow E_1$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "Kuinka monta fotonia laitteeseen osuu keskimäärin yhdessä nanosekunnissa?",
    "ratkaisu": [
@@ -40,9 +40,9 @@
   },
   "e4e1": {
    "tilanne": {
-    "ilmaisin": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu atomien siirtymän $E_4\\rightarrow E_1$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "heikko": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\\rightarrow E_1$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "kirkas": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee atomien siirtymän $E_4\\rightarrow E_1$ fotoneja teholla ${{P}}\\,\\text{nW}$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+    "ilmaisin": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_4\\rightarrow E_1$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_4\\rightarrow E_1$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee teholla ${{P}}\\,\\text{nW}$ fotoneja, jotka syntyvät atomien siirtymässä $E_4\\rightarrow E_1$. Käytä arvoa $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "Kuinka monta fotonia laitteeseen osuu keskimäärin yhdessä nanosekunnissa?",
    "ratkaisu": [
@@ -76,15 +76,15 @@
   }
  },
  "virheet": {
-  "e4e2-jouleina": "Käytit fotonin energiaa elektronivoltteina kuin se olisi jouleina. Muunna energia ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "e4e2-jouleina": "Sijoitit fotonin energian elektronivoltteina, vaikka laskussa tarvitaan jouleja. Muunna energia ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
   "e4e2-sekunnissa": "Laskit fotonien määrän sekunnissa. Kysytään määrää nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
   "e4e2-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on siirtymän kahden tason erotus.",
   "e4e2-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on siirtymän kahden tason erotus.",
-  "e3e1-jouleina": "Käytit fotonin energiaa elektronivoltteina kuin se olisi jouleina. Muunna energia ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "e3e1-jouleina": "Sijoitit fotonin energian elektronivoltteina, vaikka laskussa tarvitaan jouleja. Muunna energia ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
   "e3e1-sekunnissa": "Laskit fotonien määrän sekunnissa. Kysytään määrää nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
   "e3e1-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on siirtymän kahden tason erotus.",
   "e3e1-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on siirtymän kahden tason erotus.",
-  "e4e1-jouleina": "Käytit fotonin energiaa elektronivoltteina kuin se olisi jouleina. Muunna energia ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "e4e1-jouleina": "Sijoitit fotonin energian elektronivoltteina, vaikka laskussa tarvitaan jouleja. Muunna energia ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
   "e4e1-sekunnissa": "Laskit fotonien määrän sekunnissa. Kysytään määrää nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
   "e4e1-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on siirtymän kahden tason erotus.",
   "e4e1-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on siirtymän kahden tason erotus.",

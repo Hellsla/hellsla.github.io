@@ -40,7 +40,7 @@ def hero():
     """The chapter's opening illustration: a smoke detector on a ceiling, cut open to show its small americium source
     and the short alpha tracks in the ionisation chamber; a lamp and a window in the room."""
     f = H.hero("fy88-hero", "Kuvitus: olohuoneen katossa on valkoinen pyöreä savuilmaisin, josta osa on piirretty auki. Sisällä "
-               "kahden metallilevyn välisessä kammiossa on pieni americiumnäyte, josta lähtee lyhyitä violetteja hiukkasratoja "
+               "kahden metallilevyn välisessä kammiossa on pieni amerikiumnäyte, josta lähtee lyhyitä violetteja hiukkasratoja "
                "ilmaan. Huoneessa on ikkuna ja kattovalaisin.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy88h-wall", PAPER, SAND_LIGHT))
     f.rect(0, 0, 1200, 92, RULE_LIGHT)                              # ceiling

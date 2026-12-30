@@ -72,7 +72,7 @@
           "feedback": "Oikein: alfahiukkanen luovuttaa energiansa lyhyellä matkalla, joten ohut paperiarkki pysäyttää sen. Beetahiukkanen ionisoi harvemmin, joten sen kantama on pidempi ja osa siitä läpäisee paperin."
         },
         {
-          "text": "Lyijylevy, koska tiheä lyijy pysäyttää hitaat hiukkaset mutta päästää beetahiukkaset läpi, koska ne etenevät lähes valonnopeudella.",
+          "text": "Lyijylevy, koska tiheä lyijy pysäyttää hitaat hiukkaset mutta päästää läpi beetahiukkaset, jotka etenevät lähes valonnopeudella.",
           "feedback": "Lyijylevy pysäyttää sekä alfa- että beetahiukkaset. Suuri nopeus ei estä hiukkasta ionisoimasta ja menettämästä energiaansa, vaan beetahiukkasellakin on kantama."
         },
         {
@@ -115,7 +115,7 @@
         },
         {
           "text": "Ulkopuolella alfahiukkaset ovat sähköisesti neutraaleja, mutta elimistön vesi antaa niille varauksen, jolloin ne alkavat ionisoida.",
-          "feedback": "Alfahiukkanen on varauksellinen aina, ja se ionisoi jo ilmassa. Ero johtuu kantamasta: iho pysäyttää hiukkaset ennen elävää kudosta, mutta sisällä ne ovat jo kudoksessa."
+          "feedback": "Alfahiukkanen on aina varauksellinen, ja se ionisoi jo ilmassa. Ero johtuu kantamasta: iho pysäyttää hiukkaset ennen elävää kudosta, mutta sisällä ne ovat jo kudoksessa."
         },
         {
           "text": "Elimistön sisällä alfasäteily muuttuu gammasäteilyksi, joka läpäisee kudoksen ja ionisoi solut tehokkaammin kuin alfahiukkaset.",
@@ -306,38 +306,38 @@
     {
       "id": "fy8-12-L2-07",
       "level": 2,
-      "text": "Opiskelijalla on tuntematon radioaktiivinen lähde, joka lähettää joko beeta- tai gammasäteilyä. Käytössä on GM-mittari, paperiarkki, $3\\,\\text{mm}$:n alumiinilevy ja $2\\,\\text{cm}$:n lyijylevy. Millä mittauksella lajin voi erottaa luotettavimmin?",
+      "text": "Opiskelijalla on tuntematon radioaktiivinen lähde, joka lähettää joko beeta- tai gammasäteilyä. Käytössä on GM-mittari, paperiarkki, $3\\,\\text{mm}$:n alumiinilevy ja $2\\,\\text{cm}$:n lyijylevy. Millä mittauksella säteilylajin voi tunnistaa luotettavimmin?",
       "kind": [
         "experiment",
         "concept"
       ],
-      "answer": "Verrataan nettopulssimäärää $3\\,\\text{mm}$:n alumiinilevyn kanssa ja ilman sitä: jos se putoaa lähes nollaan, lähde on beeta, koska beetahiukkasella on kantama.",
+      "answer": "Verrataan nettopulssimäärää $3\\,\\text{mm}$:n alumiinilevyn kanssa ja ilman sitä: jos se putoaa lähes nollaan, lähde on beetalähde, koska beetahiukkasella on kantama.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Verrataan nettopulssimäärää $3\\,\\text{mm}$:n alumiinilevyn kanssa ja ilman sitä: jos se putoaa lähes nollaan, lähde on beeta, koska beetahiukkasella on kantama.",
+          "text": "Verrataan nettopulssimäärää $3\\,\\text{mm}$:n alumiinilevyn kanssa ja ilman sitä: jos se putoaa lähes nollaan, lähde on beetalähde, koska beetahiukkasella on kantama.",
           "correct": true,
           "feedback": "Oikein: beetahiukkasilla on kantama, joten muutaman millimetrin alumiini pysäyttää ne. Gammasäteily vaimenisi alumiinissa vain vähän, koska sen puoliintumispaksuus on kymmeniä millimetrejä."
         },
         {
-          "text": "Verrataan nettopulssimäärää paperiarkin kanssa ja ilman sitä: jos se putoaa, lähde on beeta, koska paperi pysäyttää beetahiukkaset mutta päästää gammafotonit läpi.",
-          "feedback": "Paperiarkki pysäyttää alfahiukkaset, mutta beetahiukkaset läpäisevät sen. Pulssimäärä ei siis putoa paperin takana, vaikka lähde olisi beeta, joten mittaus ei erota lajeja."
+          "text": "Verrataan nettopulssimäärää paperiarkin kanssa ja ilman sitä: jos se putoaa, lähde on beetalähde, koska paperi pysäyttää beetahiukkaset mutta päästää gammafotonit läpi.",
+          "feedback": "Paperiarkki pysäyttää alfahiukkaset, mutta beetahiukkaset läpäisevät sen. Pulssimäärä ei siis putoa paperin takana, vaikka lähde olisi beetalähde, joten säteilylajeja ei voi erottaa tällä mittauksella."
         },
         {
-          "text": "Mitataan pulssit $2\\,\\text{cm}$:n lyijylevyn takana: lyijy pysäyttää gammasäteilyn kokonaan mutta päästää beetahiukkaset läpi, joten jäljelle jäävä säteily on beetaa.",
+          "text": "Mitataan pulssit $2\\,\\text{cm}$:n lyijylevyn takana: lyijy pysäyttää gammasäteilyn kokonaan mutta päästää beetahiukkaset läpi, joten jäljelle jäävä säteily on beetasäteilyä.",
           "feedback": "Lyijy pysäyttää beetahiukkaset helposti. Gammasäteily taas ei pysähdy koskaan kokonaan vaan vaimenee vähitellen puoliintumispaksuuden kerroksissa, joten päättely on väärin päin."
         },
         {
           "text": "Verrataan pulssien korkeutta: GM-putken pulssi on beetahiukkasella pienempi ja gammafotonilla suurempi, joten pulssin korkeus kertoo lajin.",
-          "feedback": "GM-putken pulssi on joka tapauksessa saman kokoinen, koska elektronivyöry ei riipu säteilylajista. Putki laskee tapahtumat mutta ei erota säteilylajeja."
+          "feedback": "GM-putken pulssi on joka tapauksessa samankokoinen, koska elektronivyöry ei riipu säteilylajista. Putki laskee tapahtumat mutta ei erota säteilylajeja."
         }
       ]
     },
     {
       "id": "fy8-12-L2-08",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://english.autoriteitnvs.nl/latest/news/2021/12/16/do-you-have-a-quantum-pendant-anti%2D5g-pendant-or-a-negative-ion-jewellery-item-or-sleep-mask-if-so-store-it-away-safely\" target=\"_blank\" rel=\"noopener\">ANVS (Alankomaiden ydinturvallisuus- ja säteilysuojeluviranomainen): uutinen 16. joulukuuta 2021 ”Do you have a ’Quantum Pendant’ anti-5G pendant or a ’negative ion’ jewellery item or sleep mask?”</a> (luettu 16. marraskuuta 2026)\n\nAlankomaiden viranomainen tiedotti kymmenestä koruna tai unimaskina myydystä tuotteesta, esimerkiksi ”Quantum Pendant” -riipuksesta, joka oli nimetty 5G-vastaiseksi, sekä ”negative ion” -rannekoruista, kaulakoruista ja unimaskista. Kansanterveys- ja ympäristöinstituutti RIVM tutki tuotteet ja totesi, että ne sisältävät radioaktiivisia aineita ja lähettävät jatkuvasti ionisoivaa säteilyä. Mitattu säteilytaso oli matala ja terveyshaitan riski pieni, mutta tuotteen pitäminen yhtäjaksoisesti pitkään (vuosi, $24\\,\\text{h}$ vuorokaudessa) voisi altistaa ihon säteilylle yli Alankomaiden tiukan ihoaltistuksen rajan. Tuotteiden myynti on kielletty, ja omistajia kehotetaan lopettamaan tuotteen käyttö, säilyttämään se suljettuna kaapissa eikä heittämään sitä talousjätteisiin.\n\na) Päättele tuotteiden nimistä, mitä ne väittivät tekevän, ja kerro, mitä viranomainen havaitsi tuotteista. Erota nimistä päätelty väite viranomaisen havainnosta.\n\nb) Matkapuhelinverkon 5G-signaali on radioaaltoa. Oletetaan, että sen taajuus on $3{,}5\\,\\text{GHz}$. Laske yhden radioaaltofotonin energia $E = hf$ elektronivoltteina ja vertaa sitä atomista elektronin irrottamiseen tarvittavaan energiaan, joka on suuruusluokkaa $10\\,\\text{eV}$, sekä radioaktiivisen aineen gammafotonin energiaan, joka on suuruusluokkaa $10^5$–$10^6\\,\\text{eV}$. Selitä, miksi toinen säteily ionisoi ja toinen ei, vaikka radioaaltojen intensiteetti olisi kuinka suuri.\n\nc) Kuvaile, miten tuotteen ihoon kohdistuvaa säteilyaltistusta voitaisiin mitata. Mainitse mittarityyppi ja mittausetäisyys, miten tausta otetaan huomioon, mitä mitattavasta pulssi- tai annosnopeudesta tarvitaan ja miten säteilylaji tunnistettaisiin.\n\nd) Mitä näyttöä tarvittaisiin tuotteen väitetyistä terveysvaikutuksista? Selitä lisäksi, miksi riipus ei voi suojata 5G-säteilyltä, ja luokittele väite fysikaalisesti vääräksi väitteeksi tai todelliseksi vaikutukseksi.\n\nVastaa laatikkoon kohdan b) fotonin energia mikroelektronivoltteina ($1\\,\\mu\\text{eV} = 10^{-6}\\,\\text{eV}$).",
+      "text": "Aineisto: <a href=\"https://english.autoriteitnvs.nl/latest/news/2021/12/16/do-you-have-a-quantum-pendant-anti%2D5g-pendant-or-a-negative-ion-jewellery-item-or-sleep-mask-if-so-store-it-away-safely\" target=\"_blank\" rel=\"noopener\">ANVS (Alankomaiden ydinturvallisuus- ja säteilysuojeluviranomainen): uutinen 16. joulukuuta 2021 ”Do you have a ’Quantum Pendant’ anti-5G pendant or a ’negative ion’ jewellery item or sleep mask?”</a> (luettu 16. marraskuuta 2026)\n\nAlankomaiden viranomainen tiedotti kymmenestä koruna tai unimaskina myydystä tuotteesta, esimerkiksi ”Quantum Pendant” -riipuksesta, joka oli nimetty 5G-vastaiseksi, sekä ”negative ion” -rannekoruista, kaulakoruista ja unimaskista. Kansanterveys- ja ympäristöinstituutti RIVM tutki tuotteet ja totesi, että ne sisältävät radioaktiivisia aineita ja lähettävät jatkuvasti ionisoivaa säteilyä. Mitattu säteilytaso oli matala ja terveyshaitan riski pieni, mutta tuotteen pitäminen yhtäjaksoisesti pitkään (vuosi, $24\\,\\text{h}$ vuorokaudessa) voisi altistaa ihon säteilylle yli Alankomaiden tiukan ihoaltistuksen rajan. Tuotteiden myynti on kielletty, ja omistajia kehotetaan lopettamaan tuotteen käyttö, säilyttämään se suljettuna kaapissa eikä heittämään sitä talousjätteisiin.\n\na) Päättele tuotteiden nimistä, mitä niiden väitettiin tekevän, ja kerro, mitä viranomainen havaitsi tuotteista. Erota nimistä päätelty väite viranomaisen havainnosta.\n\nb) Matkapuhelinverkon 5G-signaali on radioaaltoa. Oletetaan, että sen taajuus on $3{,}5\\,\\text{GHz}$. Laske yhden radioaaltofotonin energia $E = hf$ elektronivoltteina ja vertaa sitä atomista elektronin irrottamiseen tarvittavaan energiaan, joka on suuruusluokkaa $10\\,\\text{eV}$, sekä radioaktiivisen aineen gammafotonin energiaan, joka on suuruusluokkaa $10^5$–$10^6\\,\\text{eV}$. Selitä, miksi toinen säteily ionisoi ja toinen ei, vaikka radioaaltojen intensiteetti olisi kuinka suuri.\n\nc) Kuvaile, miten tuotteen ihoon kohdistuvaa säteilyaltistusta voitaisiin mitata. Mainitse mittarityyppi ja mittausetäisyys, miten tausta otetaan huomioon, mitä mitattavasta pulssi- tai annosnopeudesta tarvitaan ja miten säteilylaji tunnistettaisiin.\n\nd) Mitä näyttöä tarvittaisiin tuotteen väitetyistä terveysvaikutuksista? Selitä lisäksi, miksi riipus ei voi suojata 5G-säteilyltä. Onko väite suojavaikutuksesta fysikaalisesti väärä, vai kuvaako se todellista vaikutusta?\n\nVastaa laatikkoon kohdan b) fotonin energia mikroelektronivoltteina ($1\\,\\mu\\text{eV} = 10^{-6}\\,\\text{eV}$).",
       "kind": [
         "data",
         "model",
@@ -365,7 +365,7 @@
     {
       "id": "fy8-12-L3-01",
       "level": 3,
-      "text": "Amerikium-241:n alfahiukkanen, jonka liike-energia on $5{,}49\\,\\text{MeV}$, pysähtyy ilmassa $4{,}1\\,\\text{cm}$:n matkalla. Beetahiukkanen, jonka liike-energia on $1{,}0\\,\\text{MeV}$, kulkee ilmassa mutkittelevaa rataa noin $3{,}6\\,\\text{m}$ ennen kuin se pysähtyy.\n\nMolemmat luovuttavat koko energiansa ionisoimalla, ja ilmassa yksi ionipari vie keskimäärin $34\\,\\text{eV}$.\n\nKuinka monta kertaa enemmän ionipareja senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen? Oletetaan, että ionipareja syntyy tasaisesti koko radalla.",
+      "text": "Amerikium-241:n alfahiukkanen, jonka liike-energia on $5{,}49\\,\\text{MeV}$, pysähtyy ilmassa $4{,}1\\,\\text{cm}$:n matkalla. Beetahiukkanen, jonka liike-energia on $1{,}0\\,\\text{MeV}$, kulkee ilmassa mutkittelevaa rataa noin $3{,}6\\,\\text{m}$ ennen kuin se pysähtyy.\n\nMolemmat luovuttavat koko energiansa ionisoimalla, ja ilmassa yksi ionipari vie keskimäärin $34\\,\\text{eV}$.\n\nKuinka monta kertaa niin paljon ionipareja alfahiukkanen muodostaa senttimetrin matkalla kuin beetahiukkanen? Oletetaan, että ionipareja syntyy tasaisesti koko radalla.",
       "answer": 482,
       "unit": "",
       "tolerance": 0.02
@@ -381,7 +381,7 @@
     {
       "id": "fy8-12-L3-03",
       "level": 3,
-      "text": "WLAN-verkko ja mikroaaltouuni käyttävät sähkömagneettista säteilyä, jonka taajuus on $2{,}45\\,\\text{GHz}$. Vesimolekyylin ionisaatioenergia on $12{,}6\\,\\text{eV}$. Kuinka monta kertaa suurempi on ionisaatioenergia kuin yhden tämän säteilyn fotonin energia? Anna vastaus yksikössä $10^{6}$.",
+      "text": "WLAN-verkko ja mikroaaltouuni käyttävät sähkömagneettista säteilyä, jonka taajuus on $2{,}45\\,\\text{GHz}$. Vesimolekyylin ionisaatioenergia on $12{,}6\\,\\text{eV}$. Kuinka moninkertainen ionisaatioenergia on verrattuna yhden tällaisen fotonin energiaan? Anna vastaus yksikössä $10^{6}$.",
       "answer": 1.24,
       "unit": "· 10⁶",
       "tolerance": 0.02
@@ -435,7 +435,7 @@
     {
       "id": "fy8-12-L3-05",
       "level": 3,
-      "text": "Cesium-137-lähde on lyijysäiliössä, jonka seinä on $8{,}0\\,\\text{mm}$ paksu. GM-putki on säiliön ulkopuolella, ja se vastaanottaa osuuden $1{,}5\\,\\%$ lähteestä lähtevän säteilyn kaikista suunnista (geometrinen hyötysuhde). Opiskelija laski pulssit viiden peräkkäisen $60\\,\\text{s}$:n jakson ajan lähteen kanssa ja viiden jakson ajan ilman lähdettä (taulukko, esimerkkiaineisto).\n\nOletetaan yksinkertaistaen, että jokainen hajoaminen lähettää yhden gammafotonin, että jokainen putkeen osuva fotoni tuottaa pulssin ja että lyijyn puoliintumispaksuus on $5{,}5\\,\\text{mm}$ (kapea säde).\n\na) Laske lähteen aiheuttama nettopulssitaajuus $R$ yksikössä $\\tfrac{1}{\\text{s}}$.\n\nb) Kuinka suuri osuus lähteestä lähtevistä fotoneista läpäisee säiliön seinän?\n\nc) Laske lähteen aktiivisuus $A$ kilobecquereleinä.\n\nd) Onko todellinen aktiivisuus suurempi vai pienempi kuin kohdassa c)? Perustele kahdella tehdyllä oletuksella.\n\nVastaa laatikkoon kohdan c) aktiivisuus kilobecquereleinä.",
+      "text": "Cesium-137-lähde on lyijysäiliössä, jonka seinä on $8{,}0\\,\\text{mm}$ paksu. GM-putki on säiliön ulkopuolella. Lähde säteilee kaikkiin suuntiin, ja säteilystä $1{,}5\\,\\%$ lähtee putken suuntaan (geometrinen hyötysuhde). Opiskelija laski pulssit viiden peräkkäisen $60\\,\\text{s}$:n jakson ajan lähteen kanssa ja viiden jakson ajan ilman lähdettä (taulukko, esimerkkiaineisto).\n\nOletetaan yksinkertaistaen, että jokainen hajoaminen lähettää yhden gammafotonin, että jokainen putkeen osuva fotoni tuottaa pulssin ja että lyijyn puoliintumispaksuus on $5{,}5\\,\\text{mm}$ (kapea säde).\n\na) Laske lähteen aiheuttama nettopulssitaajuus $R$ yksikössä $\\tfrac{1}{\\text{s}}$.\n\nb) Kuinka suuri osuus lähteestä lähtevistä fotoneista läpäisee säiliön seinän?\n\nc) Laske lähteen aktiivisuus $A$ kilobecquereleinä.\n\nd) Onko todellinen aktiivisuus suurempi vai pienempi kuin kohdassa c)? Perustele vastauksesi kahden tehdyn oletuksen avulla.\n\nVastaa laatikkoon kohdan c) aktiivisuus kilobecquereleinä.",
       "kind": [
         "data",
         "model",

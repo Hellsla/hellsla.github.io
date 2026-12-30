@@ -83,7 +83,7 @@ Atomi ionisoituu, koska $15{,}0\,\text{eV}$ on enemmän kuin ionisaatioenergia $
 ```
 
 ### Bohrin malli historiallisena välivaiheena
-Tanskalainen Niels Bohr esitti vuonna 1913 mallin, jossa elektroni kiertää protonia ympyräradalla, mutta vain tietyillä sallituilla radoilla. Sallitulla radalla elektroni ei säteile, vaikka klassisen fysiikan mukaan kiertävän varauksen pitäisi menettää energiaa säteilynä. Valoa syntyy vain, kun elektroni siirtyy radalta toiselle, ja fotonin energia on ratojen energioiden erotus. Radan säde kasvaa kuten $n^2$: perustilan säde on noin $0{,}053\,\text{nm}$, radan $n = 2$ neljä kertaa ja radan $n = 3$ yhdeksän kertaa suurempi.
+Tanskalainen Niels Bohr esitti vuonna 1913 mallin, jossa elektroni kiertää protonia ympyräradalla, mutta vain tietyillä sallituilla radoilla. Sallitulla radalla elektroni ei säteile, vaikka klassisen fysiikan mukaan kiertävän varauksen pitäisi menettää energiaa säteilynä. Valoa syntyy vain, kun elektroni siirtyy radalta toiselle, ja fotonin energia on ratojen energioiden erotus. Radan säde kasvaa kuten $n^2$: perustilan säde on noin $0{,}053\,\text{nm}$, radan $n = 2$ säde on siihen verrattuna nelinkertainen ja radan $n = 3$ yhdeksänkertainen.
 
 <svg data-fig="bohr" viewBox="0 0 600 360" role="img" aria-label="Bohrin malli vetyatomista. Keskellä ydin eli protoni, sen ympärillä elektronin sallitut ympyräradat n = 1, 2 ja 3, joiden säteet ovat mittakaavassa suhteessa 1 : 4 : 9. Elektroni siirtyy radalta n = 3 radalle n = 2, ja atomista lähtee fotoni, jonka energia hf on tasojen energioiden erotus E3 − E2." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-3-bohr.webp" x="1.2" y="0" width="597" height="366.9" preserveAspectRatio="none"/>
@@ -114,7 +114,7 @@ hf &= E_\text{y} - E_\text{a} \\
 \lambda &= \frac{hc}{E_\text{y} - E_\text{a}}
 \end{aligned}
 ```
-missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ valon nopeus ja $\lambda$ aallonpituus. Absorptiossa samat kaavat antavat fotonin, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina, ja erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
+missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ valon nopeus ja $\lambda$ aallonpituus. Absorptiossa samoista kaavoista saadaan energia ja aallonpituus sille fotonille, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina, ja erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 
 Yhdistelmälle $hc$ saadaan elektronivoltteina:
 ```latex
@@ -200,7 +200,7 @@ Kysytään fotonin aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 
-**Kaava ratkaistuna.** Merkitään fotonin energia tasojen erotukseksi ja ratkaistaan aallonpituus:
+**Kaava ratkaistuna.** Merkitään fotonin energia yhtä suureksi kuin tasojen erotus ja ratkaistaan aallonpituus:
 ```latex
 \begin{aligned}
 &\frac{hc}{\lambda} = E_3 - E_2 \\
@@ -247,6 +247,6 @@ Toinen virhe on pitää Bohrin ratoja todellisina kiertoratoina, joilla elektron
 ## Tiivistelmä
 - Vetyatomin energia on kvantittunut: $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$. Perustila on $n = 1$, viritystilat $n \geq 2$, ja ionisaatioenergia perustilasta on $13{,}6\,\text{eV}$.
 - Siirtymässä ylemmältä tasolta alemmalle syntyy fotoni, jonka energia on tasojen erotus: $hf = E_\text{y} - E_\text{a}$ ja $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$.
-- Atomi absorboi vain fotonin, jonka energia on tasojen erotus, tai ionisoituu fotonista, jonka energia on vähintään ionisaatioenergia.
+- Atomi absorboi fotonin vain, jos fotonin energia on kahden tason erotus tai vähintään ionisaatioenergia. Jälkimmäisessä tapauksessa atomi ionisoituu.
 - Tasolle $n = 2$ päättyvät siirtymät (Balmerin sarja) antavat vedyn näkyvät viivat $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ ja $410\,\text{nm}$; tasolle $n = 1$ päättyvät ovat ultraviolettia.
 - Bohrin malli (1913) selitti vedyn spektrin sallituilla radoilla, mutta se toimii vain yhden elektronin atomeille. Aaltomekaaninen malli säilyttää energiatasot ja hylkää radat.

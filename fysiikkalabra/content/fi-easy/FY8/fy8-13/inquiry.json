@@ -367,7 +367,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "Radon on jalokaasu, joka ei sitoudu elimistöön, ja suurin osa hengitetystä radonista hengitetään ulos. Selitä, miksi sisäilman radon on silti suomalaisten suurin säteilyannoksen lähde. Selitä myös, miksi radonpitoisuus on Suomessa usein suurempi talvella kuin kesällä.",
       "model": "Radonin lyhytikäiset hajoamistuotteet ovat poloniumin, lyijyn ja vismutin isotooppeja. Ne ovat kiinteitä aineita, jotka tarttuvat pölyhiukkasiin ja jäävät hengitysteiden pinnalle. Siellä polonium-218 ja polonium-214 lähettävät alfasäteilyä, joka luovuttaa koko energiansa lyhyelle matkalle keuhkojen soluihin. Alfasäteilyn painotuskerroin on $20$, joten pienikin absorboitunut annos antaa suuren ekvivalenttiannoksen. Keuhkot ovat lisäksi herkkä kudos ($w_\\text{T} = 0{,}12$). Suomen graniittisessa kallioperässä on paljon uraania, josta radon syntyy, ja harjujen sora päästää maaperän ilmaa läpi. Talvella lämmin sisäilma nousee ylös ja karkaa ulos talon yläosasta. Silloin alaosaan syntyy alipaine, joka imee radonpitoista maaperän ilmaa sisään perustusten raoista. Siksi radonpitoisuus on talvella usein suurempi, ja se mitataan lämmityskaudella.",
       "criteria": [
