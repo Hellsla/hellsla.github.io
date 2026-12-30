@@ -112,7 +112,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/toroidal",
+     "fig": "kalvo/toroidal-r",
      "f": false
     }
    ],
@@ -207,7 +207,7 @@
      "f": false,
      "options": [
       {
-       "text": "Only while the middle coil's current changes."
+       "text": "Only while the coil's current changes."
       },
       {
        "text": "As long as something drives it.",
@@ -286,7 +286,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/toroidal",
+     "fig": "kalvo/toroidal-r",
      "f": false
     }
    ],
@@ -345,7 +345,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/toroidal",
+     "fig": "kalvo/toroidal-ref",
      "f": false
     }
    ],

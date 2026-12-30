@@ -1,6 +1,6 @@
 """Pictures of the slide deck of fy14-tokamak-stellarator (work queue 120.2): new drawings beside the page's own figures.
 Facts and numbers are the page's own."""
-import base64, importlib.util, math, pathlib
+import base64, importlib.util, math, pathlib, re
 from figlib import Fig, INK, HOT, COLD, MUTED, METAL_EDGE, WHITE
 
 _spec = importlib.util.spec_from_file_location("fy14ts_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -70,19 +70,36 @@ def ringfield():
 
 
 def helix():
-    f = Fig("fy14ts-kv-hx", 470, "A ring of plasma with a helical field line that winds around it like the stripes on a candy cane.", width=900)
-    cx, cy, R, ry, r = 450, 210, 300, 130, 52
-    torus(f, cx, cy, R, ry, 110)
-    pts = []
-    for i in range(1201):
-        u = 2 * math.pi * i / 1200
-        v = 11 * u
-        pts.append(f"{cx + (R + r * math.cos(v)) * math.cos(u):.1f},{cy + (ry + r * .43 * math.cos(v)) * math.sin(u) - r * math.sin(v):.1f}")
-    f.add(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{FIELD}" stroke-width="5"/>')
-    word(f, 450, 440, "helical field line", 40, FIELD, w=600)
+    f = Fig("fy14ts-kv-hx", 640, "A ring of plasma with a smooth helical field line that winds around it like the stripes on a candy cane. The parts behind the ring are dashed.", width=900)
+    cx, cy, R, r, turns = 450, 295, 290, 55, 4
+    sa, ca = math.sin(math.radians(52)), math.cos(math.radians(52))
+    f.add(f'<ellipse cx="{cx}" cy="{cy}" rx="{R}" ry="{R * sa:.1f}" fill="none" stroke="#fcc2d7" stroke-width="{2 * r * .82:.0f}"/>')
+    runs, last = [], None
+    for i in range(2401):
+        u = 2 * math.pi * i / 2400
+        v = turns * u + 1.2
+        x = cx + (R + r * math.cos(v)) * math.cos(u)
+        y = cy + (R + r * math.cos(v)) * math.sin(u) * sa - r * math.sin(v) * ca
+        front = math.cos(v) * math.sin(u) * ca + math.sin(v) * sa > 0
+        if front != last:
+            runs.append((front, runs[-1][1][-1:] if runs else []))
+            last = front
+        runs[-1][1].append(f"{x:.1f},{y:.1f}")
+    for front, pts in sorted(runs, key=lambda t: t[0]):
+        style = 'stroke-width="5"' if front else 'stroke-width="3" stroke-dasharray="7 7" stroke-opacity="0.55"'
+        f.add(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{FIELD}" stroke-linejoin="round" {style}/>')
+    word(f, 450, 605, "helical field line", 40, FIELD, w=600)
     return f.svg()
-
-
+def toroidal_part(keep, label):
+    """The page's top view with only some of its field values, so that the picture does not give the answer away."""
+    def draw():
+        s = own("toroidal")()
+        def pick(m):
+            return m.group(0) if "B = " not in m.group(0) or any(f"B = {k}" in m.group(0) for k in keep) else ""
+        s, count = re.subn(r"<foreignObject\b.*?</foreignObject>", pick, s, flags=re.S)
+        assert count >= 6
+        return re.sub(r'aria-label="[^"]*"', f'aria-label="{label}"', s, count=1)
+    return draw
 def transformer():
     f = Fig("fy14ts-kv-tr", 430, "The central solenoid in the middle of the ring is the primary coil of a transformer; the plasma ring is its one-turn secondary, in which a current is induced.", width=900)
     ring(f, 450, 220, 290, 130, "#fcc2d7", 60)
@@ -129,7 +146,9 @@ def statement():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "toroidal": own("toroidal"), "ring": ringfield, "helix": helix, "transformer": transformer, "drive": drive,
+FIGURES = {"hero": hero, "toroidal": own("toroidal"),
+           "toroidal-r": toroidal_part((), "Top view of a tokamak drawn to scale with ITER's dimensions: eighteen toroidal field coils and the plasma between 4.2 m and 8.2 m from the central axis, with the radii marked."),
+           "toroidal-ref": toroidal_part(("5.3",), "Top view of a tokamak with ITER's dimensions. At the centre line of the plasma, R = 6.2 m, the field is 5.3 T; the radii 4.2 m and 8.2 m are marked."), "ring": ringfield, "helix": helix, "transformer": transformer, "drive": drive,
            "durations": durations, "statement": statement,
            "w7x": photo("wendelstein-7x-2", "Photograph of a large twisted superconducting magnet coil.", 1490, 1600),
            "west": photo("west", "Photograph of the inside of the WEST tokamak, lined with metal tiles.", 1600, 1199)}

@@ -112,7 +112,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/toroidal",
+     "fig": "kalvo/toroidal-r",
      "f": false
     }
    ],
@@ -207,7 +207,7 @@
      "f": false,
      "options": [
       {
-       "text": "Vain niin kauan kuin keskikäämin virta muuttuu."
+       "text": "Vain kun käämin virta muuttuu."
       },
       {
        "text": "Niin kauan kuin jokin ajaa sitä.",
@@ -286,7 +286,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/toroidal",
+     "fig": "kalvo/toroidal-r",
      "f": false
     }
    ],
@@ -345,7 +345,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/toroidal",
+     "fig": "kalvo/toroidal-ref",
      "f": false
     }
    ],
