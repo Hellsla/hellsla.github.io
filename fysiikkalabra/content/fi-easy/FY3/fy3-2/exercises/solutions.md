@@ -185,7 +185,7 @@ $$\begin{aligned} \textstyle\sum t &= 8{,}1\,\text{s} + 7{,}8\,\text{s} + 8{,}4\
 
 $$\begin{aligned} G &= 40\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} = 392{,}4\,\text{N} \\ W &= 392{,}4\,\text{N} \cdot 1{,}5\,\text{m} = 588{,}6\,\text{J} \end{aligned}$$
 **Vastaus:** $590\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $40\,\text{kg}$ ja korkeudessa $1{,}5\,\text{m}$.
-**Järkevyys:** Oppilaan tulos on lähes kymmenesosa oikeasta. Se vastaa tekijää $g \approx 9{,}81\,\text{m/s}^2$, joka jäi pois. Karkea arvio: paino on noin $400\,\text{N}$, joten $400\,\text{N} \cdot 1{,}5\,\text{m} = 600\,\text{J}$. Yksiköt: oppilaan luku $40$ oli massa kilogrammoina eikä newtoneina. Siksi tulo ei voinut olla jouleja.
+**Järkevyys:** Oppilaan tulos on noin kymmenesosa oikeasta. Se vastaa tekijää $g \approx 9{,}81\,\text{m/s}^2$, joka jäi pois. Karkea arvio: paino on noin $400\,\text{N}$, joten $400\,\text{N} \cdot 1{,}5\,\text{m} = 600\,\text{J}$. Yksiköt: oppilaan luku $40$ oli massa kilogrammoina eikä newtoneina. Siksi tulo ei voinut olla jouleja.
 
 ## fy3-2-L3-04
 **Annettu:** taulukosta $(s, F)$: $(2{,}0\,\text{cm};\ 1{,}9\,\text{N})$, $(4{,}0\,\text{cm};\ 4{,}2\,\text{N})$, $(6{,}0\,\text{cm};\ 5{,}8\,\text{N})$, $(8{,}0\,\text{cm};\ 8{,}1\,\text{N})$, $(10{,}0\,\text{cm};\ 10{,}0\,\text{N})$; venymä $s_\text{max} = 10{,}0\,\text{cm}$; nostettava massa $m = 0{,}20\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$

@@ -401,7 +401,7 @@
       "prompt": "Suljettu kaasumäärä puristetaan puoleen alkuperäisestä tilavuudesta. Lämpötila pysyy samana. Miksi paine kaksinkertaistuu mikromallin mukaan?",
       "choices": [
         {
-          "text": "Hiukkaset liikkuvat kaksi kertaa nopeammin.",
+          "text": "Hiukkaset liikkuvat kaksi kertaa niin nopeasti kuin ennen.",
           "feedback": "Hiukkasten nopeus riippuu lämpötilasta, ja lämpötila pysyy samana. Nopeus ei siis muutu. Muuttuu se, kuinka usein hiukkaset osuvat seinämiin."
         },
         {

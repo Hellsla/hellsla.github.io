@@ -95,7 +95,7 @@ $$
 **Muunnokset:** Ennen jakamista megajoulet ja kilojoulet täytyy muuttaa samaan yksikköön: $12\,\text{MJ} = 12\,000\,000\,\text{J}$ ja $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $m = \dfrac{12\,000\,000\,\text{J}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = 35{,}93\,\text{kg}$
 **Vastaus:** $36\,\text{kg}$, kaksi merkitsevää numeroa kuten energiassa $12\,\text{MJ}$.
-**Järkevyys:** Arvio: $\dfrac{12\,000}{330} \approx 36$. Kerroksen paksuus on $\dfrac{35{,}93\,\text{kg}}{920\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1\,\text{m}^2} \approx 3{,}9\,\text{cm}$, joten aurinkoinen päivä ohentaa jäätä muutaman sentin. Se sopii kevään havaintoihin. Jos käyttäisi $\text{MJ}$ ja $\text{kJ}$ sekaisin, tulos olisi tuhat kertaa väärin.
+**Järkevyys:** Arvio: $\dfrac{12\,000}{330} \approx 36$. Kerroksen paksuus on $\dfrac{35{,}93\,\text{kg}}{920\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1\,\text{m}^2} \approx 3{,}9\,\text{cm}$, joten aurinkoinen päivä ohentaa jäätä muutaman sentin. Se sopii kevään havaintoihin. Jos käyttäisi $\text{MJ}$ ja $\text{kJ}$ sekaisin, tulos olisi tuhatkertainen tai tuhannesosa oikeasta.
 
 ## fy3-7-L2-04
 **Annettu:** vesi $m = 2{,}0\,\text{kg}$, $T_1 = 15\,{}^\circ\text{C}$, $T_2 = 100\,{}^\circ\text{C}$, höyrystyvä osa $m_\text{h} = 0{,}10\,\text{kg}$; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -249,7 +249,7 @@ s &= \dfrac{600\,\text{W} \cdot 139\,\text{s}}{0{,}250\,\text{kg}} \\
 
 **Vastaus:** $334\,\tfrac{\text{kJ}}{\text{kg}}$. Aika luetaan vain noin sekunnin tarkkuudella, joten hyväksytään $\pm 5\,\%$. Kolme merkitsevää numeroa annetaan massan ja tehon mukaan. Jos tasanteeksi lukee suoraan rivit $20\,\text{s}$ ja $150\,\text{s}$, aika on $130\,\text{s}$ ja tulos $312\,\tfrac{\text{kJ}}{\text{kg}}$. Se on liian pieni, koska sulaminen alkoi jo ennen riviä $20\,\text{s}$ ja päättyi vasta rivin $150\,\text{s}$ jälkeen.
 
-**Järkevyys:** Tulos vastaa jään tunnettua ominaissulamislämpöä $334\,\tfrac{\text{kJ}}{\text{kg}}$. Jään lämmitys $-20\,{}^\circ\text{C}$:sta vei noin $18\,\text{s}$ eli $600\,\text{W} \cdot 18\,\text{s} = 10\,800\,\text{J}$. Tarkistus: $$\begin{aligned} c m \Delta T &= 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\ &\cdot 0{,}250\,\text{kg} \cdot 20\,\text{K} \\ &= 10\,500\,\text{J} \end{aligned}$$. Mittaus ja laskenta sopivat yhteen. Sulaminen vei noin $83\,\text{kJ}$. Se on noin kahdeksan kertaa enemmän energiaa kuin jään lämmittäminen.
+**Järkevyys:** Tulos vastaa jään tunnettua ominaissulamislämpöä $334\,\tfrac{\text{kJ}}{\text{kg}}$. Jään lämmitys $-20\,{}^\circ\text{C}$:sta vei noin $18\,\text{s}$ eli $600\,\text{W} \cdot 18\,\text{s} = 10\,800\,\text{J}$. Tarkistus: $$\begin{aligned} c m \Delta T &= 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\ &\cdot 0{,}250\,\text{kg} \cdot 20\,\text{K} \\ &= 10\,500\,\text{J} \end{aligned}$$. Mittaus ja laskenta sopivat yhteen. Sulaminen vei noin $83\,\text{kJ}$. Se on noin kahdeksan kertaa niin paljon energiaa kuin jään lämmittäminen vei.
 
 ## fy3-7-L2-06
 **Annettu:** teho $P = 3{,}0\,\text{kW}$, aika $t = 5{,}0\,\text{min}$, kaikki hellan energia siirtyy veteen; taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$

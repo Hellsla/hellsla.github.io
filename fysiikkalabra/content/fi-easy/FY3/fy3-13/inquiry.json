@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pakkasyönä auton rengas on aamulla pehmeämpi kuin edellisenä iltapäivänä. Kun ilma jäähtyy, sen paine pienenee. Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi? Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n. Silti fysiikassa tiedetään, mikä on alin mahdollinen lämpötila.",
+      "text": "Pakkasyön jälkeen auton rengas on aamulla pehmeämpi kuin edellisenä iltapäivänä. Kun ilma jäähtyy, sen paine pienenee. Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi? Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n. Silti fysiikassa tiedetään, mikä on alin mahdollinen lämpötila.",
       "question": "Miten alin mahdollinen lämpötila voidaan määrittää mittauksilla, jotka tehdään aivan tavallisissa lämpötiloissa?"
     },
     {

@@ -153,7 +153,7 @@ T = 0\,{}^\circ\text{C} + \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} 
 ```
 In the borderline case $Q_\text{w} = Q_\text{i}$ the formula gives $T = 0\,{}^\circ\text{C}$: all the ice has only just melted, but the meltwater does not warm up.
 
-If $Q_\text{w} < Q_\text{i}$ but the water is enough to warm the ice to $0\,{}^\circ\text{C}$, not all the ice has time to melt. The container then holds ice and water at the same time, so $T = 0\,{}^\circ\text{C}$. The mass of melted ice $m_\text{melt}$ is found from the heat that is left after warming the ice:
+If $Q_\text{w} < Q_\text{i}$ but the water is enough to warm the ice to $0\,{}^\circ\text{C}$, some of the ice remains unmelted. The container then holds ice and water at the same time, so $T = 0\,{}^\circ\text{C}$. The mass of melted ice $m_\text{melt}$ is found from the heat that is left after warming the ice:
 ```latex
 m_\text{melt} = \frac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
 ```

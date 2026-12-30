@@ -60,7 +60,7 @@
         {
           "text": "Paino kolminkertaistuu.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin. $10\\,\\text{kg}$ painaa Maassa $98{,}1\\,\\text{N}$ ja $30\\,\\text{kg}$ painaa $294\\,\\text{N}$, eli kolme kertaa enemmän. Samassa paikassa paino on suoraan verrannollinen massaan."
+          "feedback": "Mallissa käy juuri näin. $10\\,\\text{kg}$ painaa Maassa $98{,}1\\,\\text{N}$ ja $30\\,\\text{kg}$ painaa $294\\,\\text{N}$, eli kolme kertaa niin paljon. Samassa paikassa paino on suoraan verrannollinen massaan."
         },
         {
           "text": "Paino kasvaa, mutta vähemmän kuin kolminkertaiseksi, koska jousi jäykistyy venyessään.",

@@ -29,7 +29,7 @@
     {
       "id": "fy3-14-L1-04",
       "level": 1,
-      "text": "Jäätä, jonka lämpötila on $0\\,{}^\\circ\\text{C}$, sulatetaan lämmittimellä. Lämmitin siirtää jäähän lämpömäärän $60\\,\\text{kJ}$. Kaikki lämpö kuluu sulattamiseen. Kuinka monta grammaa jäätä ehtii sulaa? Anna vastaus grammoina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
+      "text": "Jäätä, jonka lämpötila on $0\\,{}^\\circ\\text{C}$, sulatetaan lämmittimellä. Lämmitin siirtää jäähän lämpömäärän $60\\,\\text{kJ}$. Kaikki lämpö kuluu sulattamiseen. Kuinka monta grammaa jäätä sulaa? Anna vastaus grammoina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 180,
       "unit": "g",
       "tolerance": 0.02

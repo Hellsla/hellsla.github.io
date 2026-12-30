@@ -98,7 +98,7 @@
         {
           "text": "Paine on sijoitettu kilopascaleina eikä pascaleina, joten murtoluvun yläosa on liian pieni.",
           "correct": true,
-          "feedback": "Oikein: $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$. Kun paine on pascaleina, tulos on $0{,}12\\,\\text{mol}$. Se on tuhat kertaa suurempi."
+          "feedback": "Oikein: $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$. Kun paine on pascaleina, tulos on $0{,}12\\,\\text{mol}$. Se on tuhatkertainen oppilaan tulokseen verrattuna."
         },
         {
           "text": "Lämpötila on sijoitettu celsiusasteina eikä kelvineinä, joten murtoluvun alaosa on liian pieni.",
@@ -240,7 +240,7 @@
     {
       "id": "fy3-10-L2-07",
       "level": 2,
-      "text": "Taulukossa on kahden saman kaasumäärän paine tilavuuden funktiona (esimerkkiaineisto). Sarjat A ja B on mitattu eri lämpötiloissa. Sarjojen tilavuudet ovat erilaiset. Kumpi sarja on mitattu korkeammassa lämpötilassa?",
+      "text": "Taulukossa on saman kaasumäärän paine eri tilavuuksissa (esimerkkiaineisto). Sarjat A ja B on mitattu eri lämpötiloissa. Sarjojen tilavuudet ovat erilaiset. Kumpi sarja on mitattu korkeammassa lämpötilassa?",
       "kind": [
         "data",
         "concept"

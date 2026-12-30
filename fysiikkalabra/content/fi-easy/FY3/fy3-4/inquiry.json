@@ -110,7 +110,7 @@
       "type": "choice",
       "layout": "models",
       "title": "Ennuste 3: kapea putki ja leveä allas",
-      "prompt": "Kapea pystyputki ja leveä allas on täytetty vedellä samaan korkeuteen, $2{,}0\\,\\text{m}$. Altaassa on vettä tuhat kertaa enemmän kuin putkessa. Kolme opiskelijaa selittää, missä pohjan paine on suurempi. Kuka on oikeassa?",
+      "prompt": "Kapea pystyputki ja leveä allas on täytetty vedellä samaan korkeuteen, $2{,}0\\,\\text{m}$. Altaassa on tuhat kertaa niin paljon vettä kuin putkessa. Kolme opiskelijaa selittää, missä pohjan paine on suurempi. Kuka on oikeassa?",
       "justify": true,
       "choices": [
         {
@@ -383,14 +383,14 @@
       "mistakes": [
         {
           "value": 10.3,
-          "feedback": "Käytit veden tiheyttä $1000\\,\\text{kg/m}^3$. Vesipatsas olisikin noin $10\\,\\text{m}$ korkea. Elohopea on 13,6 kertaa tiheämpää, joten patsas on vastaavasti matalampi."
+          "feedback": "Käytit veden tiheyttä $1000\\,\\text{kg/m}^3$. Vesipatsas olisikin noin $10\\,\\text{m}$ korkea. Elohopean tiheys on 13,6-kertainen, joten patsas on vastaavasti matalampi."
         },
         {
           "value": 0.000757,
           "feedback": "Sijoitit ilmanpaineen kilopascaleina. Kun tiheys on yksikössä $\\text{kg/m}^3$ ja $g$ yksikössä $\\text{m/s}^2$, paine on sijoitettava pascaleina: $101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$."
         }
       ],
-      "solution": "**Annettu:** elohopean tiheys $\\rho = 13\\,600\\,\\text{kg/m}^3$ (annettu tehtävässä), ilmanpaine $p_0 = 101\\,\\text{kPa}$, paine patsaan yläpinnalla $0$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** elohopeapatsaan korkeus $h$ metreinä\n\n**Periaate:** Patsas on levossa. Siksi nestepinnan tasolla paine on sama astiassa ja putken sisällä. Astiassa paine on ilmanpaine $p_0$. Putkessa saman paineen tuottaa elohopeapatsaan hydrostaattinen paine. Patsaan yläpuolella on tyhjiö ($p = 0$), joten mikään muu ei paina patsasta alaspäin. Siksi $p_0 = 0 + \\rho g h$.\n\n**Kaava:** $p_0 = \\rho g h$, josta\n\n$$h = \\frac{p_0}{\\rho g}$$\n\n**Muunnokset:** $101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$. Näin yksiköt $\\text{Pa} = \\text{kg}/(\\text{m}\\cdot\\text{s}^2)$ supistuvat metreiksi.\n\n**Sijoitus:** $h = \\dfrac{101\\,000\\,\\text{Pa}}{13\\,600\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}} = \\dfrac{101\\,000\\,\\text{Pa}}{133\\,416\\,\\tfrac{\\text{kg}}{\\text{m}^2\\text{s}^2}} = 0{,}75703\\,\\text{m}$\n\n**Vastaus:** $0{,}757\\,\\text{m}$. Vastauksessa on kolme merkitsevää numeroa, koska tiheys $13\\,600\\,\\text{kg/m}^3$ ja ilmanpaine $101\\,\\text{kPa}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Vesipatsas olisi $$\\begin{aligned} &101\\,\\text{kPa} / 9{,}81\\,\\text{kPa/m} \\\\ &\\approx 10{,}3\\,\\text{m} \\end{aligned}$$ korkea. Elohopea on $13{,}6$ kertaa tiheämpää. Siksi patsas on $10{,}3\\,\\text{m} / 13{,}6 \\approx 0{,}757\\,\\text{m}$. Takaisin laskettuna $$\\begin{aligned} &13\\,600 \\cdot 9{,}81 \\cdot 0{,}757\\,\\text{Pa} \\\\ &\\approx 101\\,000\\,\\text{Pa} \\end{aligned}$$. Noin $76\\,\\text{cm}$ on sopiva korkeus lasiputkelle.",
+      "solution": "**Annettu:** elohopean tiheys $\\rho = 13\\,600\\,\\text{kg/m}^3$ (annettu tehtävässä), ilmanpaine $p_0 = 101\\,\\text{kPa}$, paine patsaan yläpinnalla $0$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** elohopeapatsaan korkeus $h$ metreinä\n\n**Periaate:** Patsas on levossa. Siksi nestepinnan tasolla paine on sama astiassa ja putken sisällä. Astiassa paine on ilmanpaine $p_0$. Putkessa saman paineen tuottaa elohopeapatsaan hydrostaattinen paine. Patsaan yläpuolella on tyhjiö ($p = 0$), joten mikään muu ei paina patsasta alaspäin. Siksi $p_0 = 0 + \\rho g h$.\n\n**Kaava:** $p_0 = \\rho g h$, josta\n\n$$h = \\frac{p_0}{\\rho g}$$\n\n**Muunnokset:** $101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$. Näin yksiköt $\\text{Pa} = \\text{kg}/(\\text{m}\\cdot\\text{s}^2)$ supistuvat metreiksi.\n\n**Sijoitus:** $h = \\dfrac{101\\,000\\,\\text{Pa}}{13\\,600\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}} = \\dfrac{101\\,000\\,\\text{Pa}}{133\\,416\\,\\tfrac{\\text{kg}}{\\text{m}^2\\text{s}^2}} = 0{,}75703\\,\\text{m}$\n\n**Vastaus:** $0{,}757\\,\\text{m}$. Vastauksessa on kolme merkitsevää numeroa, koska tiheys $13\\,600\\,\\text{kg/m}^3$ ja ilmanpaine $101\\,\\text{kPa}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Vesipatsas olisi $$\\begin{aligned} &101\\,\\text{kPa} / 9{,}81\\,\\text{kPa/m} \\\\ &\\approx 10{,}3\\,\\text{m} \\end{aligned}$$ korkea. Elohopean tiheys on $13{,}6$-kertainen veden tiheyteen verrattuna. Siksi patsas on $10{,}3\\,\\text{m} / 13{,}6 \\approx 0{,}757\\,\\text{m}$. Takaisin laskettuna $$\\begin{aligned} &13\\,600 \\cdot 9{,}81 \\cdot 0{,}757\\,\\text{Pa} \\\\ &\\approx 101\\,000\\,\\text{Pa} \\end{aligned}$$. Noin $76\\,\\text{cm}$ on sopiva korkeus lasiputkelle.",
       "optional": true
     },
     {
@@ -426,7 +426,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Astian muoto",
-      "prompt": "Kapea pystyputki ja leveä allas ovat täynnä vettä $1{,}0\\,\\text{m}$:n korkeuteen. Altaassa on tuhat kertaa enemmän vettä kuin putkessa. Kummassa pohjan paine on suurempi?",
+      "prompt": "Kapea pystyputki ja leveä allas ovat täynnä vettä $1{,}0\\,\\text{m}$:n korkeuteen. Altaassa on tuhat kertaa niin paljon vettä kuin putkessa. Kummassa pohjan paine on suurempi?",
       "choices": [
         {
           "text": "Altaassa, koska siinä on enemmän vettä ja siis suurempi paino.",

@@ -330,7 +330,7 @@
       "choices": [
         {
           "text": "$50\\,{}^\\circ\\text{C}$, koska lämpötila asettuu alkulämpötilojen keskiarvoon.",
-          "feedback": "Keskiarvo toimisi vain, jos vettä olisi yhtä paljon. Kylmässä vedessä on kolme kertaa enemmän massaa. Siksi sen lämpötila muuttuu vähemmän. Lämpötila asettuu siihen, missä kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama."
+          "feedback": "Keskiarvo toimisi vain, jos vettä olisi yhtä paljon. Kylmää vettä on kolminkertainen määrä. Siksi sen lämpötila muuttuu vähemmän. Lämpötila asettuu siihen, missä kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama."
         },
         {
           "text": "$35\\,{}^\\circ\\text{C}$, koska luovutettu ja vastaanotettu lämpömäärä ovat yhtä suuret ja kylmää vettä on enemmän.",

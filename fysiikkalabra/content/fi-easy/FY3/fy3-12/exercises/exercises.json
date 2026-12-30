@@ -187,7 +187,7 @@
     {
       "id": "fy3-12-L2-05",
       "level": 2,
-      "text": "Kaksi samanlaista kuppia täytetään $0{,}25\\,\\text{kg}$:lla kuumaa vettä. Veden lämpötila on $80{,}0\\,{}^\\circ\\text{C}$. Kuppi A on avoin, ja kupissa B on kansi. Kupit ovat samassa huoneessa. Lämpötilat mitataan viiden minuutin välein (esimerkkiaineisto). Kupin oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Laske, kuinka suuri keskimääräinen lämpöteho kannen ansiosta jää karkaamatta ensimmäisten $10\\,\\text{min}$ aikana.\n\nb) Mitä kansi estää avoimessa kupissa? Miksi kupin B vesi silti jäähtyy?\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kaksi samanlaista kuppia täytetään $0{,}25\\,\\text{kg}$:lla kuumaa vettä. Veden lämpötila on $80{,}0\\,{}^\\circ\\text{C}$. Kuppi A on avoin, ja kupissa B on kansi. Kupit ovat samassa huoneessa. Lämpötilat mitataan viiden minuutin välein (esimerkkiaineisto). Kupin oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Laske, kuinka suuri keskimääräinen lämpöteho kannen ansiosta jää karkaamatta ensimmäisten $10\\,\\text{min}$ aikana.\n\nb) Minkä ilmiön kansi estää kupissa B? Miksi kupin B vesi silti jäähtyy?\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"

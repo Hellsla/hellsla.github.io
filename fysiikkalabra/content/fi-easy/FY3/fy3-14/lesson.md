@@ -141,7 +141,7 @@ Ennen kuin lasket lämpötilan, ratkaise siis, mitä olomuotoja lopputilassa on.
 ```pysahdy
 $Q_\text{v}$ on pienempi kuin $Q_\text{j}$, mutta vähintään $Q_\text{j,läm}$. Mikä on lopputilan lämpötila ja mitä astiassa on?
 ---
-Lämpötila on $0\,{}^\circ\text{C}$. Kaikki jää ei ehdi sulaa. Astiassa on siis jäätä ja vettä yhtä aikaa.
+Lämpötila on $0\,{}^\circ\text{C}$. Osa jäästä jää sulamatta. Astiassa on siis jäätä ja vettä yhtä aikaa.
 ```
 
 Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa. Silloin veden luovuttama lämpö kuluu jään lämmittämiseen ja sulattamiseen. Loput lämmittää koko vesimäärän $m_\text{v} + m_\text{j}$ lämpötilaan $T$. Energiatase on
@@ -158,7 +158,7 @@ T = 0\,{}^\circ\text{C} + \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} 
 ```
 Rajatapauksessa $Q_\text{v} = Q_\text{j}$ kaava antaa $T = 0\,{}^\circ\text{C}$. Silloin kaikki jää on juuri sulanut. Sulamisvesi ei kuitenkaan lämpene.
 
-Toinen mahdollisuus on, että $Q_\text{v} < Q_\text{j}$, mutta vesi riittää lämmittämään jään $0\,{}^\circ\text{C}$:seen. Silloin kaikki jää ei ehdi sulaa. Astiassa on jäätä ja vettä yhtä aikaa, joten $T = 0\,{}^\circ\text{C}$. Sulaneen jään massa $m_\text{s}$ saadaan lämmöstä, joka jää jäljelle jään lämmittämisen jälkeen:
+Toinen mahdollisuus on, että $Q_\text{v} < Q_\text{j}$, mutta vesi riittää lämmittämään jään $0\,{}^\circ\text{C}$:seen. Silloin osa jäästä jää sulamatta. Astiassa on jäätä ja vettä yhtä aikaa, joten $T = 0\,{}^\circ\text{C}$. Sulaneen jään massa $m_\text{s}$ saadaan lämmöstä, joka jää jäljelle jään lämmittämisen jälkeen:
 ```latex
 m_\text{s} = \frac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
 ```

@@ -136,7 +136,7 @@ Ennen lämpötilan laskemista on siis ratkaistava, mitä olomuotoja lopputilassa
 ```pysahdy
 $Q_\text{v}$ on pienempi kuin $Q_\text{j}$ mutta vähintään $Q_\text{j,läm}$. Mikä on lopputilan lämpötila ja mitä astiassa on?
 ---
-Lämpötila on $0\,{}^\circ\text{C}$. Kaikki jää ei ehdi sulaa, joten astiassa on jäätä ja vettä yhtä aikaa.
+Lämpötila on $0\,{}^\circ\text{C}$. Osa jäästä jää sulamatta, joten astiassa on jäätä ja vettä yhtä aikaa.
 ```
 
 Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa. Silloin veden luovuttama lämpö kuluu jään lämmittämiseen ja sulattamiseen, ja loput lämmittää koko vesimäärän $m_\text{v} + m_\text{j}$ lämpötilaan $T$. Energiatase on

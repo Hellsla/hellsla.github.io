@@ -76,7 +76,7 @@
 **Muunnokset:** $T_1 = (30 + 273{,}15)\,\text{K} = 303{,}15\,\text{K}$. Paineet ja tilavuudet ovat suhteessa. Ne supistuvat, kun yksiköt ovat samat: $4{,}60\,\text{MPa} = 4600\,\text{kPa}$ ja litrat pysyvät litroina.
 **Sijoitus:** $T_2 = 303{,}15\,\text{K} \cdot \dfrac{4600\,\text{kPa} \cdot 0{,}0300\,\textsf{l}}{101\,\text{kPa} \cdot 0{,}500\,\textsf{l}} = 828{,}4\,\text{K}$. $\theta_2 = 828{,}4 - 273{,}15 = 555{,}3\,{}^\circ\text{C}$
 **Vastaus:** $555\,{}^\circ\text{C}$, kolme merkitsevää numeroa. Kaikki tiedot ovat kolmen numeron arvoja: $0{,}500\,\textsf{l}$, $101\,\text{kPa}$, $0{,}0300\,\textsf{l}$, $4{,}60\,\text{MPa}$ ja $303\,\text{K}$ (kokonaisasteista $30\,{}^\circ\text{C}$). Kun kelvinlämpötilasta $828\,\text{K}$ vähennetään $273{,}15\,\text{K}$, yksiköt säilyvät. Polttoaine syttyy, koska $555\,{}^\circ\text{C}$ on selvästi yli $250\,{}^\circ\text{C}$.
-**Järkevyys:** Tilavuus on noin $17$ kertaa pienempi ja paine noin $46$ kertaa suurempi ($0{,}500/0{,}0300 \approx 16{,}7$ ja $4600/101 \approx 45{,}5$). Siksi tulo $pV$ kasvaa noin $45{,}5 / 16{,}7 \approx 2{,}73$-kertaiseksi. Kelvinlämpötila kasvaa samoin: $303\,\text{K} \cdot 2{,}73 \approx 828\,\text{K}$. Tulos täsmää. Lämpötila nousee, kun kaasua puristetaan. Siksi dieselmoottori ei tarvitse sytytystulppaa.
+**Järkevyys:** Alkutilavuus on noin $17$-kertainen lopputilavuuteen verrattuna, ja paine kasvaa noin $46$-kertaiseksi ($0{,}500/0{,}0300 \approx 16{,}7$ ja $4600/101 \approx 45{,}5$). Siksi tulo $pV$ kasvaa noin $45{,}5 / 16{,}7 \approx 2{,}73$-kertaiseksi. Kelvinlämpötila kasvaa samoin: $303\,\text{K} \cdot 2{,}73 \approx 828\,\text{K}$. Tulos täsmää. Lämpötila nousee, kun kaasua puristetaan. Siksi dieselmoottori ei tarvitse sytytystulppaa.
 
 ## fy3-10-L2-04
 **Annettu:** kummankin astian tilavuus $V = 2{,}00\,\textsf{l}$; kuvaajan mittauspisteet ovat ruudukon risteyksissä, $R = 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$
@@ -154,7 +154,7 @@ $$\begin{aligned} d &= \dfrac{1328{,}9\,\text{J}}{121\,200\,\text{N}} \\ &= 0{,}
 ## fy3-10-L1-08
 **Kysytty:** mikä virhe oppilaan laskussa on.
 **Periaate:** Tilanyhtälössä yksiköiden pitää sopia yhteen $R$:n yksikön kanssa. Paine on pascaleina ja tilavuus kuutiometreinä (tai kilopascaleina ja litroina). Lämpötila on aina kelvineinä. Muuten tulokseen jää yksikön kerroin.
-**Mallivastaus:** Oppilas sijoitti paineen $150\,\text{kPa}$ lukuna $150$ pascaleiden sijaan. Oikea paine on $150\,000\,\text{Pa}$. Silloin $$\begin{aligned} n &= \dfrac{150\,000 \cdot 0{,}0020}{8{,}31 \cdot 300} \\ &\approx 0{,}12\,\text{mol} \end{aligned}$$. Oppilaan tulos on siis tuhat kertaa liian pieni. Oppilaan oma arvio vihjasi siitä. Lämpötila ja tilavuus oli sijoitettu oikeissa yksiköissä. Moolimassaa ei tarvita.
+**Mallivastaus:** Oppilas sijoitti paineen $150\,\text{kPa}$ lukuna $150$ pascaleiden sijaan. Oikea paine on $150\,000\,\text{Pa}$. Silloin $$\begin{aligned} n &= \dfrac{150\,000 \cdot 0{,}0020}{8{,}31 \cdot 300} \\ &\approx 0{,}12\,\text{mol} \end{aligned}$$. Oppilaan tulos on siis vain tuhannesosa oikeasta. Oppilaan oma arvio vihjasi siitä. Lämpötila ja tilavuus oli sijoitettu oikeissa yksiköissä. Moolimassaa ei tarvita.
 
 ## fy3-10-L2-05
 **Annettu:** rengas, $\theta_1 = 5{,}0\,{}^\circ\text{C}$, $p_1 = 300\,\text{kPa}$ ennen ajoa; $\theta_2 = 26{,}0\,{}^\circ\text{C}$, $p_2 = 305\,\text{kPa}$ ajon jälkeen; tilavuus $V$ vakio
