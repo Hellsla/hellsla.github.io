@@ -75,8 +75,8 @@ def cylinder(f, x0, level, particles, speed, r=6):
 
 def pressure_factors():
     f = Fig("fy310-piston", 300, "Kaavakuva neljästä männällä suljetusta kaasusylinteristä, hiukkaset suurennettuina. Vasemmalta oikealle: "
-            "lähtötilassa hiukkasmäärä N, lämpötila T ja tilavuus V, ja paine on p. Paine on 2p, kun hiukkasia on kaksi kertaa "
-            "enemmän (2N), kun kelvinlämpötila on kaksinkertainen (2T) eli hiukkaset liikkuvat nopeammin, tai kun mäntä on "
+            "lähtötilassa hiukkasmäärä N, lämpötila T ja tilavuus V, ja paine on p. Paine on 2p, kun hiukkasia on kaksi kertaa niin paljon "
+            "(2N), kun kelvinlämpötila on kaksinkertainen (2T) eli hiukkaset liikkuvat nopeammin, tai kun mäntä on "
             "painettu puoleen tilavuuteen (V/2). Nuolten pituus kuvaa hiukkasten nopeutta.")
     f.defs_add('<linearGradient id="fy310-gas" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d0e6fb"/>'
                '<stop offset="0.35" stop-color="#eef5f9"/><stop offset="1" stop-color="#d0e6fb"/></linearGradient>')

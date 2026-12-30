@@ -75,7 +75,7 @@ def pv_work():
 
 
 def piston_work():
-    f = Fig("fy311-piston", 330, "Kaasun tekemä työ männälle, periaatekuva. Sylinterin poikkipinta-ala on A. Kaasun "
+    f = Fig("fy311-piston", 330, "Kaasun mäntään tekemä työ, periaatekuva. Sylinterin poikkipinta-ala on A. Kaasun "
             "paine p työntää mäntää voimalla F = pA, ja mäntä siirtyy matkan Δs oikealle. Kaasun tilavuus kasvaa "
             "varjostetun osan verran, ΔV = AΔs. Työ on W_k = FΔs = pAΔs = pΔV. Kuva ei ole mittakaavassa.")
     f.defs_add('<pattern id="fy311-dv" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
