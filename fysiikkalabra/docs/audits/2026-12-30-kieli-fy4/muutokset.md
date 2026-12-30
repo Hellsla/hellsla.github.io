@@ -1,6 +1,6 @@
 # FY4: kaikki tehdyt muutokset, vanha → uusi (työjono 121.8, vaihe 2)
 
-Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 726 riviä, 117 tiedostoa. Kaavat ovat LaTeX-muodossa kuten tiedostossa.
+Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 729 riviä, 118 tiedostoa. Kaavat ovat LaTeX-muodossa kuten tiedostossa.
 
 ## fi/FY4/fy4-1/exercises/exercises.json
 
@@ -801,403 +801,404 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 726 
 | --- | --- | --- |
 | 469 | Näin kävisi ilman ilmaa: $40\,\text{s}$:ssa nopeus olisi lähes $400\,\text{m/s}$. | Näin kävisi ilman ilmanvastusta: $40\,\text{s}$:ssa nopeus olisi lähes $400\,\text{m/s}$. |
 | 470 | Mallin arvoissa ilmanvastus kasvaa varjon auetessa hetkeksi noin $3{,}9\,\text{kN}$:iin, viisinkertaiseksi painoon verrattuna. | Mallin arvoissa ilmanvastus kasvaa varjon auetessa hetkeksi noin $3{,}9\,\text{kN}$:iin eli viisi kertaa painon suuruiseksi. |
-| 471 | Alkutila valitsee asennon vatsa alaspäin ja varjon, jota ei avata. | Paina *Alkutila*: hyppääjän asento on vatsa alaspäin, eikä varjoa avata. |
-| 472 | Alkutila valitsee massan $80\,\text{kg}$ ja asennon vatsa alaspäin. | Paina *Alkutila*: massa on $80\,\text{kg}$ ja asento on vatsa alaspäin. |
-| 473 | Kun varjo avataan, hypyn suurin ilmanvastus on taulukossa noin viisi kertaa paino. | Kun varjo avataan, hypyn suurin ilmanvastus on taulukossa noin viisi kertaa painon suuruinen. |
-| 474 | Alkutila valitsee massan $80\,\text{kg}$ ja varjon, jota ei avata. | Paina *Alkutila*: massa on $80\,\text{kg}$, eikä varjoa avata. |
-| 475 | Vastaus kertoo, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino, ja silloin kokonaisvoima on nolla. Vastaus käyttää omia simulaation lukemia: hypyn lopussa $F_\text{v} = G$, ja $100\,\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\,\text{kg}$:n. Vastaus selittää suuremman loppunopeuden suuremmalla painolla, jonka kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden. Vastaus kertoo, että varjon auetessa ilmanvastus on painoa suurempi, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu liikkuen yhä alas. | Kerroin, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino, ja silloin kokonaisvoima on nolla. Käytin itse simulaatiosta lukemiani arvoja: hypyn lopussa $F_\text{v} = G$, ja $100\,\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\,\text{kg}$:n. Selitin suuremman loppunopeuden suuremmalla painolla, jonka kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden. Kerroin, että varjon auetessa ilmanvastus on painoa suurempi, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu liikkuen yhä alas. |
-| 476 | Kokeessa 2 varjon avaaminen kasvatti ilmanvastuksen hetkeksi noin $3{,}9\,\text{kN}$:iin, noin viisinkertaiseksi painoon $785\,\text{N}$ verrattuna. | Kokeessa 2 varjon avaaminen kasvatti ilmanvastuksen hetkeksi noin $3{,}9\,\text{kN}$:iin eli noin viisi kertaa painon ($785\,\text{N}$) suuruiseksi. |
-| 477 | Pystysuoraan putoavalla rajanopeudella $F_\text{v} = G$, mutta rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä. | Kun kappale putoaa pystysuoraan rajanopeudella, $F_\text{v} = G$, mutta rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä. |
-| 478 | ```voimakuvio ¶ pinta -30 ¶ G 735,75 ¶ N 637,2 ¶ F_mu 64,0 ylös ¶ F_v 303,875 150 ¶ a 0 ¶ akselit -30 ¶ komponentit G ¶ ``` ¶  ¶ **Kaava:** $mg\sin\alpha - F_\mu - F_\text{v} = 0$, joten $F_\text{v} = mg\sin\alpha - F_\mu$ ¶  ¶ **Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma on asteina laskimen asteasetuksella, joten muunnoksia ei tarvita. | ```voimakuvio ¶ pinta -30 ¶ G 735,75 ¶ N 637,2 ¶ F_mu 64,0 ylös ¶ F_v 303,875 150 ¶ a 0 ¶ akselit -30 ¶ komponentit G ¶ ``` ¶  ¶ **Kaava:** $mg\sin\alpha - F_\mu - F_\text{v} = 0$, joten $F_\text{v} = mg\sin\alpha - F_\mu$ ¶  ¶ **Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma syötetään laskimeen asteina, joten muunnoksia ei tarvita. |
-| 479 | Kumipallo heitetään korkealta sillalta suoraan alas niin suurella nopeudella, että se on suurempi kuin pallon rajanopeus. | Kumipallo heitetään korkealta sillalta suoraan alas nopeudella, joka on suurempi kuin pallon rajanopeus. |
+| 471 |  | Simulaatiossa varjon voi avata myös pää edellä, jolloin nykäys on paljon tavallista suurempi. Oikeassa hypyssä näin ei tehdä: ennen varjon avaamista hyppääjä kääntyy vatsa alaspäin ja hidastaa vauhtia. |
+| 472 | Alkutila valitsee asennon vatsa alaspäin ja varjon, jota ei avata. | Paina *Alkutila*: hyppääjän asento on vatsa alaspäin, eikä varjoa avata. |
+| 473 | Alkutila valitsee massan $80\,\text{kg}$ ja asennon vatsa alaspäin. | Paina *Alkutila*: massa on $80\,\text{kg}$ ja asento on vatsa alaspäin. |
+| 474 | Kun varjo avataan, hypyn suurin ilmanvastus on taulukossa noin viisi kertaa paino. | Kun varjo avataan, hypyn suurin ilmanvastus on taulukossa noin viisi kertaa painon suuruinen. |
+| 475 | Alkutila valitsee massan $80\,\text{kg}$ ja varjon, jota ei avata. | Paina *Alkutila*: massa on $80\,\text{kg}$, eikä varjoa avata. |
+| 476 | Vastaus kertoo, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino, ja silloin kokonaisvoima on nolla. Vastaus käyttää omia simulaation lukemia: hypyn lopussa $F_\text{v} = G$, ja $100\,\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\,\text{kg}$:n. Vastaus selittää suuremman loppunopeuden suuremmalla painolla, jonka kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden. Vastaus kertoo, että varjon auetessa ilmanvastus on painoa suurempi, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu liikkuen yhä alas. | Kerroin, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino, ja silloin kokonaisvoima on nolla. Käytin itse simulaatiosta lukemiani arvoja: hypyn lopussa $F_\text{v} = G$, ja $100\,\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\,\text{kg}$:n. Selitin suuremman loppunopeuden suuremmalla painolla, jonka kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden. Kerroin, että varjon auetessa ilmanvastus on painoa suurempi, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu liikkuen yhä alas. |
+| 477 | Kokeessa 2 varjon avaaminen kasvatti ilmanvastuksen hetkeksi noin $3{,}9\,\text{kN}$:iin, noin viisinkertaiseksi painoon $785\,\text{N}$ verrattuna. | Kokeessa 2 varjon avaaminen kasvatti ilmanvastuksen hetkeksi noin $3{,}9\,\text{kN}$:iin eli noin viisi kertaa painon ($785\,\text{N}$) suuruiseksi. |
+| 478 | Pystysuoraan putoavalla rajanopeudella $F_\text{v} = G$, mutta rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä. | Kun kappale putoaa pystysuoraan rajanopeudella, $F_\text{v} = G$, mutta rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä. |
+| 479 | ```voimakuvio ¶ pinta -30 ¶ G 735,75 ¶ N 637,2 ¶ F_mu 64,0 ylös ¶ F_v 303,875 150 ¶ a 0 ¶ akselit -30 ¶ komponentit G ¶ ``` ¶  ¶ **Kaava:** $mg\sin\alpha - F_\mu - F_\text{v} = 0$, joten $F_\text{v} = mg\sin\alpha - F_\mu$ ¶  ¶ **Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma on asteina laskimen asteasetuksella, joten muunnoksia ei tarvita. | ```voimakuvio ¶ pinta -30 ¶ G 735,75 ¶ N 637,2 ¶ F_mu 64,0 ylös ¶ F_v 303,875 150 ¶ a 0 ¶ akselit -30 ¶ komponentit G ¶ ``` ¶  ¶ **Kaava:** $mg\sin\alpha - F_\mu - F_\text{v} = 0$, joten $F_\text{v} = mg\sin\alpha - F_\mu$ ¶  ¶ **Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma syötetään laskimeen asteina, joten muunnoksia ei tarvita. |
+| 480 | Kumipallo heitetään korkealta sillalta suoraan alas niin suurella nopeudella, että se on suurempi kuin pallon rajanopeus. | Kumipallo heitetään korkealta sillalta suoraan alas nopeudella, joka on suurempi kuin pallon rajanopeus. |
 
 ## fi/FY4/fy4-14/kalvot.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 480 | Anna oppilaiden piirtää ensin voimakuvio itse. | Anna opiskelijoiden piirtää ensin voimakuvio itse. |
-| 481 | avataan 20 s kohdalla. | avataan 20 s:n kohdalla. |
-| 482 | Lopuksi: piirrä voimakuvio rajanopeudella uudella, pienellä nopeudella varjon varassa. | Lopuksi: piirrä voimakuvio, kun hyppääjä laskeutuu varjon varassa uudella, pienellä rajanopeudella. |
+| 481 | Anna oppilaiden piirtää ensin voimakuvio itse. | Anna opiskelijoiden piirtää ensin voimakuvio itse. |
+| 482 | avataan 20 s kohdalla. | avataan 20 s:n kohdalla. |
+| 483 | Lopuksi: piirrä voimakuvio rajanopeudella uudella, pienellä nopeudella varjon varassa. | Lopuksi: piirrä voimakuvio, kun hyppääjä laskeutuu varjon varassa uudella, pienellä rajanopeudella. |
 
 ## fi/FY4/fy4-14/lesson.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 483 | **Järkevyys.** Ilmanvastus on lähes kolme kertaa paino $834\,\text{N}$, joten ylöspäin jää noin kaksi painon verran kokonaisvoimaa. | **Järkevyys.** Ilmanvastus on lähes kolme kertaa painon ($834\,\text{N}$) suuruinen, joten ylöspäin osoittava kokonaisvoima on noin kaksi kertaa painon suuruinen. |
-| 484 | Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla. | Se on sitä suurempi, mitä suurempi kappaleen poikkipinta-ala on ja mitä huonommin virtaviivainen sen muoto on. |
+| 484 | **Järkevyys.** Ilmanvastus on lähes kolme kertaa paino $834\,\text{N}$, joten ylöspäin jää noin kaksi painon verran kokonaisvoimaa. | **Järkevyys.** Ilmanvastus on lähes kolme kertaa painon ($834\,\text{N}$) suuruinen, joten ylöspäin osoittava kokonaisvoima on noin kaksi kertaa painon suuruinen. |
+| 485 | Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla. | Se on sitä suurempi, mitä suurempi kappaleen poikkipinta-ala on ja mitä huonommin virtaviivainen sen muoto on. |
 
 ## fi/FY4/fy4-15/exercises/exercises.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 485 | Yksi kuutiometri vettä, jonka massa on $1000\,\text{kg}$, putoaa voimalaitoksen turbiinin läpi $24{,}0\,\text{m}$ korkeammalta yläaltaasta alaveteen. | Yksi kuutiometri vettä, jonka massa on $1000\,\text{kg}$, putoaa voimalaitoksen turbiinin läpi yläaltaasta alaveteen, jonka pinta on $24{,}0\,\text{m}$ alempana. |
-| 486 | Kahdella vesivoimalalla on sama virtaama ja sama hyötysuhde, mutta toisen putouskorkeus on kaksinkertainen toiseen verrattuna. Voimalan teho on kaksinkertaisen putouksen voimalassa kaksinkertainen. | Kahdella vesivoimalalla on sama virtaama ja sama hyötysuhde, mutta toisen putouskorkeus on kaksi kertaa niin suuri kuin toisen. Myös tämän voimalan teho on kaksi kertaa niin suuri kuin toisen. |
-| 487 | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. |
-| 488 | Vesi virtaa korkeammalta pudotessaan kaksi kertaa nopeammin, joten turbiinin läpi kulkee kaksi kertaa enemmän vettä. | Korkeammalta pudotessaan vesi virtaa kaksi kertaa niin nopeasti, joten turbiinin läpi kulkee kaksi kertaa niin paljon vettä. |
-| 489 | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. |
-| 490 | Tuulivoimalan roottorin läpi virtaa tietyn hetken kuluessa ilmaa, jonka massa on $2{,}50\cdot 10^{3}\,\text{kg}$ ja nopeus $12{,}0\,\text{m/s}$. | Tuulivoimalan roottorin läpi virtaa tietyssä ajassa ilmaa, jonka massa on $2{,}50\cdot 10^{3}\,\text{kg}$ ja nopeus $12{,}0\,\text{m/s}$. |
-| 491 | b) Kuinka monta kertaa suurempi sähköteho voimalalla on toukokuussa kuin elokuussa? | b) Kuinka moninkertainen voimalan sähköteho on toukokuussa elokuuhun verrattuna? |
-| 492 | Oppilas laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. | Opiskelija laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. |
-| 493 | Pinta-ala on $A = \pi r^2 = 2827\,\text{m}^2$ ja teho $P = \tfrac{1}{2}\eta\rho A v$ $= 0{,}5 \cdot 0{,}40 \cdot 1{,}25 \cdot 2827 \cdot 7{,}0$ $= 4948\,\text{W}$ $\approx 4{,}9\,\text{kW}$.” ¶  ¶ Selitä, mikä oppilaan kaavassa on virhe, ja laske voimalan oikea sähköteho. | Pinta-ala on $A = \pi r^2 = 2827\,\text{m}^2$ ja teho $P = \tfrac{1}{2}\eta\rho A v$ $= 0{,}5 \cdot 0{,}40 \cdot 1{,}25 \cdot 2827 \cdot 7{,}0$ $= 4948\,\text{W}$ $\approx 4{,}9\,\text{kW}$.” ¶  ¶ Selitä, mikä opiskelijan kaavassa on virhe, ja laske voimalan oikea sähköteho. |
-| 494 | Silloin mukana on vain häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman massa $\rho A v$, mutta myös ilmakilogramman liike-energia $\tfrac{1}{2}v^2$ kasvaa nopeuden mukana, joten $P \propto v^3$. Kun nopeus on $10\,\text{m/s}$, lukuarvo $10^3$ on $100$ kertaa $10$. | Silloin mukana on vain sen ilman massa $\rho A v$, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi, mutta myös ilmakilogramman liike-energia $\tfrac{1}{2}v^2$ kasvaa nopeuden mukana, joten $P \propto v^3$. Kun nopeus on $10\,\text{m/s}$, lukuarvo $10^3$ on $100$ kertaa niin suuri kuin $10$. |
-| 495 | Silloin mukana on vain ilmakilogramman liike-energia $\tfrac{1}{2}v^2$, mutta myös häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman massa $\rho A v$ kasvaa nopeuden mukana, joten $P \propto v^3$. | Silloin mukana on vain ilmakilogramman liike-energia $\tfrac{1}{2}v^2$, mutta myös sen ilman massa $\rho A v$, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi, kasvaa nopeuden mukana, joten $P \propto v^3$. |
-| 496 | Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka monta kertaa suuremmaksi teho kasvaa. Vertaa tulosta arvoon, jonka antaisi teho verrannollisena nopeuden kolmanteen potenssiin, ja selitä ero. | Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka moninkertaiseksi teho kasvaa. Vertaa tulosta arvoon, jonka saisit, jos teho olisi verrannollinen nopeuden kolmanteen potenssiin, ja selitä ero. |
-| 497 | Kysyttiin, kuinka monta kertaa suuremmaksi teho kasvaa. | Kysyttiin, kuinka moninkertaiseksi teho kasvaa. |
-| 498 | Arvioi ensin päässä, minkä suuruusluokan teho on tuulessa yhden neliömetrin läpi virtaavalla ilmalla. | Arvioi ensin päässä, mitä suuruusluokkaa yhden neliömetrin läpi virtaavan ilman teho on. |
-| 499 | Mikä päättely tuottaa vastauksesi? | Miten päättelit vastauksesi? |
-| 500 | $\tfrac{1}{2}\rho A v^2 \approx 125\,\text{N}$ on voiman yksikköä, ei tehoa. | Lausekkeen $\tfrac{1}{2}\rho A v^2 \approx 125\,\text{N}$ yksikkö on voiman yksikkö, ei tehon. |
-| 501 | Tuulen keskinopeus voimalan kohdalla kasvaa $6{,}0\,\text{m/s}$:sta $9{,}0\,\text{m/s}$:iin, kun voimala rakennetaan korkeammalle tornille. | Tuulen keskinopeus voimalan kohdalla kasvaa $6{,}0\,\text{m/s}$:sta $9{,}0\,\text{m/s}$:iin, kun voimalan torni rakennetaan korkeammaksi. |
-| 502 | Kuinka monta kertaa suurempi on voimalan sähköteho voimakkaammalla tuulella? | Kuinka moninkertaiseksi voimalan sähköteho kasvaa? |
-| 503 | Kuinka monta kertaa suuremman sähkötehon uusi voimala saa samalla tuulen nopeudella, kun hyötysuhde on sama ja kumpikaan ei saavuta nimellistehoaan? | Kuinka moninkertainen uuden voimalan sähköteho on vanhaan verrattuna samalla tuulen nopeudella, kun hyötysuhde on sama ja kumpikaan ei saavuta nimellistehoaan? |
-| 504 | c) Kuinka monta tuntia varastoitu potentiaalienergia riittäisi $40{,}0\,\text{MW}$:n kulutukselle, kun turbiinin ja generaattorin häviöt jätetään tässä huomiotta? | c) Kuinka monta tuntia varastoitu potentiaalienergia riittäisi $40{,}0\,\text{MW}$:n kulutukseen, kun turbiinin ja generaattorin häviöt jätetään tässä huomiotta? |
+| 486 | Yksi kuutiometri vettä, jonka massa on $1000\,\text{kg}$, putoaa voimalaitoksen turbiinin läpi $24{,}0\,\text{m}$ korkeammalta yläaltaasta alaveteen. | Yksi kuutiometri vettä, jonka massa on $1000\,\text{kg}$, putoaa voimalaitoksen turbiinin läpi yläaltaasta alaveteen, jonka pinta on $24{,}0\,\text{m}$ alempana. |
+| 487 | Kahdella vesivoimalalla on sama virtaama ja sama hyötysuhde, mutta toisen putouskorkeus on kaksinkertainen toiseen verrattuna. Voimalan teho on kaksinkertaisen putouksen voimalassa kaksinkertainen. | Kahdella vesivoimalalla on sama virtaama ja sama hyötysuhde, mutta toisen putouskorkeus on kaksi kertaa niin suuri kuin toisen. Myös tämän voimalan teho on kaksi kertaa niin suuri kuin toisen. |
+| 488 | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. |
+| 489 | Vesi virtaa korkeammalta pudotessaan kaksi kertaa nopeammin, joten turbiinin läpi kulkee kaksi kertaa enemmän vettä. | Korkeammalta pudotessaan vesi virtaa kaksi kertaa niin nopeasti, joten turbiinin läpi kulkee kaksi kertaa niin paljon vettä. |
+| 490 | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. | Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. |
+| 491 | Tuulivoimalan roottorin läpi virtaa tietyn hetken kuluessa ilmaa, jonka massa on $2{,}50\cdot 10^{3}\,\text{kg}$ ja nopeus $12{,}0\,\text{m/s}$. | Tuulivoimalan roottorin läpi virtaa tietyssä ajassa ilmaa, jonka massa on $2{,}50\cdot 10^{3}\,\text{kg}$ ja nopeus $12{,}0\,\text{m/s}$. |
+| 492 | b) Kuinka monta kertaa suurempi sähköteho voimalalla on toukokuussa kuin elokuussa? | b) Kuinka moninkertainen voimalan sähköteho on toukokuussa elokuuhun verrattuna? |
+| 493 | Oppilas laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. | Opiskelija laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. |
+| 494 | Pinta-ala on $A = \pi r^2 = 2827\,\text{m}^2$ ja teho $P = \tfrac{1}{2}\eta\rho A v$ $= 0{,}5 \cdot 0{,}40 \cdot 1{,}25 \cdot 2827 \cdot 7{,}0$ $= 4948\,\text{W}$ $\approx 4{,}9\,\text{kW}$.” ¶  ¶ Selitä, mikä oppilaan kaavassa on virhe, ja laske voimalan oikea sähköteho. | Pinta-ala on $A = \pi r^2 = 2827\,\text{m}^2$ ja teho $P = \tfrac{1}{2}\eta\rho A v$ $= 0{,}5 \cdot 0{,}40 \cdot 1{,}25 \cdot 2827 \cdot 7{,}0$ $= 4948\,\text{W}$ $\approx 4{,}9\,\text{kW}$.” ¶  ¶ Selitä, mikä opiskelijan kaavassa on virhe, ja laske voimalan oikea sähköteho. |
+| 495 | Silloin mukana on vain häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman massa $\rho A v$, mutta myös ilmakilogramman liike-energia $\tfrac{1}{2}v^2$ kasvaa nopeuden mukana, joten $P \propto v^3$. Kun nopeus on $10\,\text{m/s}$, lukuarvo $10^3$ on $100$ kertaa $10$. | Silloin mukana on vain sen ilman massa $\rho A v$, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi, mutta myös ilmakilogramman liike-energia $\tfrac{1}{2}v^2$ kasvaa nopeuden mukana, joten $P \propto v^3$. Kun nopeus on $10\,\text{m/s}$, lukuarvo $10^3$ on $100$ kertaa niin suuri kuin $10$. |
+| 496 | Silloin mukana on vain ilmakilogramman liike-energia $\tfrac{1}{2}v^2$, mutta myös häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman massa $\rho A v$ kasvaa nopeuden mukana, joten $P \propto v^3$. | Silloin mukana on vain ilmakilogramman liike-energia $\tfrac{1}{2}v^2$, mutta myös sen ilman massa $\rho A v$, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi, kasvaa nopeuden mukana, joten $P \propto v^3$. |
+| 497 | Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka monta kertaa suuremmaksi teho kasvaa. Vertaa tulosta arvoon, jonka antaisi teho verrannollisena nopeuden kolmanteen potenssiin, ja selitä ero. | Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka moninkertaiseksi teho kasvaa. Vertaa tulosta arvoon, jonka saisit, jos teho olisi verrannollinen nopeuden kolmanteen potenssiin, ja selitä ero. |
+| 498 | Kysyttiin, kuinka monta kertaa suuremmaksi teho kasvaa. | Kysyttiin, kuinka moninkertaiseksi teho kasvaa. |
+| 499 | Arvioi ensin päässä, minkä suuruusluokan teho on tuulessa yhden neliömetrin läpi virtaavalla ilmalla. | Arvioi ensin päässä, mitä suuruusluokkaa yhden neliömetrin läpi virtaavan ilman teho on. |
+| 500 | Mikä päättely tuottaa vastauksesi? | Miten päättelit vastauksesi? |
+| 501 | $\tfrac{1}{2}\rho A v^2 \approx 125\,\text{N}$ on voiman yksikköä, ei tehoa. | Lausekkeen $\tfrac{1}{2}\rho A v^2 \approx 125\,\text{N}$ yksikkö on voiman yksikkö, ei tehon. |
+| 502 | Tuulen keskinopeus voimalan kohdalla kasvaa $6{,}0\,\text{m/s}$:sta $9{,}0\,\text{m/s}$:iin, kun voimala rakennetaan korkeammalle tornille. | Tuulen keskinopeus voimalan kohdalla kasvaa $6{,}0\,\text{m/s}$:sta $9{,}0\,\text{m/s}$:iin, kun voimalan torni rakennetaan korkeammaksi. |
+| 503 | Kuinka monta kertaa suurempi on voimalan sähköteho voimakkaammalla tuulella? | Kuinka moninkertaiseksi voimalan sähköteho kasvaa? |
+| 504 | Kuinka monta kertaa suuremman sähkötehon uusi voimala saa samalla tuulen nopeudella, kun hyötysuhde on sama ja kumpikaan ei saavuta nimellistehoaan? | Kuinka moninkertainen uuden voimalan sähköteho on vanhaan verrattuna samalla tuulen nopeudella, kun hyötysuhde on sama ja kumpikaan ei saavuta nimellistehoaan? |
+| 505 | c) Kuinka monta tuntia varastoitu potentiaalienergia riittäisi $40{,}0\,\text{MW}$:n kulutukselle, kun turbiinin ja generaattorin häviöt jätetään tässä huomiotta? | c) Kuinka monta tuntia varastoitu potentiaalienergia riittäisi $40{,}0\,\text{MW}$:n kulutukseen, kun turbiinin ja generaattorin häviöt jätetään tässä huomiotta? |
 
 ## fi/FY4/fy4-15/exercises/solutions.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 505 | Kun nollatasoksi valitaan alaveden pinta, yläaltaan veden potentiaalienergia on $mgh$, ja juuri sen verran se pienenee pudotessaan alaveteen. | Kun nollatasoksi valitaan alaveden pinta, yläaltaan veden potentiaalienergia on $mgh$, ja juuri sen verran se pienenee, kun vesi putoaa alaveteen. |
-| 506 | **Kysytty:** kuinka monta kertaa suurempi sähköteho $P_2$ on kuin $P_1$, suhdeluku $x$ **Periaate:** Sähköteho on osuus $\eta$ häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman liike-energiasta. Kun tuuli on nopeampi, ilmaa virtaa sekunnissa enemmän suhteessa $v$ ja jokaisella kilogrammalla on liike-energiaa enemmän suhteessa $v^2$, joten teho on verrannollinen kuutioon $v^3$, kun $\eta$, $\rho$ ja $A$ pysyvät samoina. | **Kysytty:** kuinka moninkertainen sähköteho $P_2$ on tehoon $P_1$ verrattuna, suhdeluku $x$ **Periaate:** Sähköteho on osuus $\eta$ sen ilman liike-energiasta, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi. Kun tuuli on nopeampi, sekunnissa virtaavan ilman massa on verrannollinen nopeuteen $v$ ja kilogramman liike-energia sen neliöön $v^2$, joten teho on verrannollinen kuutioon $v^3$, kun $\eta$, $\rho$ ja $A$ pysyvät samoina. |
-| 507 | **Vastaus:** noin $3{,}4$ kertaa suurempi, kaksi merkitsevää numeroa kuten tuulen nopeuksissa $6{,}0\,\text{m/s}$ ja $9{,}0\,\text{m/s}$. **Järkevyys:** Ilmaa virtaa $1{,}5$ kertaa enemmän ja jokaisella kilogrammalla on $1{,}5^2 = 2{,}25$ kertaa enemmän liike-energiaa: $1{,}5 \cdot 2{,}25 \approx 3{,}4$. | **Vastaus:** noin $3{,}4$-kertainen, kaksi merkitsevää numeroa kuten tuulen nopeuksissa $6{,}0\,\text{m/s}$ ja $9{,}0\,\text{m/s}$. **Järkevyys:** Ilmaa virtaa $1{,}5$ kertaa niin paljon ja jokaisella kilogrammalla on $1{,}5^2 = 2{,}25$ kertaa niin paljon liike-energiaa: $1{,}5 \cdot 2{,}25 \approx 3{,}4$. |
-| 508 | **Kysytty:** kuinka monta kertaa suurempi uuden voimalan sähköteho $P_2$ on kuin vanhan $P_1$, suhdeluku $x$ | **Kysytty:** kuinka moninkertainen uuden voimalan sähköteho $P_2$ on vanhan tehoon $P_1$ verrattuna, suhdeluku $x$ |
-| 509 | **Vastaus:** noin $3{,}9$ kertaa suurempi, kaksi merkitsevää numeroa kuten halkaisijassa $82\,\text{m}$. | **Vastaus:** noin $3{,}9$-kertainen, kaksi merkitsevää numeroa kuten halkaisijassa $82\,\text{m}$. |
-| 510 | **Mallivastaus:** Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. | **Mallivastaus:** Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. |
-| 511 | **Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; oppilaan tulos $4{,}9\,\text{kW}$ **Kysytty:** oppilaan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$ | **Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; opiskelijan tulos $4{,}9\,\text{kW}$ **Kysytty:** opiskelijan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$ |
-| 512 | Oppilas käytti nopeutta ensimmäisessä potenssissa. | Opiskelija käytti nopeutta ensimmäisessä potenssissa. |
-| 513 | Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten oppilaalla. | Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten opiskelijalla. |
-| 514 | **Mallivastaus virheestä:** Oppilaan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. | **Mallivastaus virheestä:** Opiskelijan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. |
-| 515 | Oikea teho on $7{,}0^2 = 49$ kertaa oppilaan tulos. **Järkevyys:** Oppilaan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. | Oikea teho on $7{,}0^2 = 49$ kertaa opiskelijan tulos. **Järkevyys:** Opiskelijan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. |
-| 516 | Tuplaus tukee tulosta: nopeudesta $4\,\text{m/s}$ nopeuteen $8\,\text{m/s}$ teho kasvaa $650 : 80 \approx 8{,}1$-kertaiseksi, ja $2^3 = 8$. | Myös nopeuden kaksinkertaistuminen tukee tulosta: nopeudesta $4\,\text{m/s}$ nopeuteen $8\,\text{m/s}$ teho kasvaa $650 : 80 \approx 8{,}1$-kertaiseksi, ja $2^3 = 8$. |
+| 506 | Kun nollatasoksi valitaan alaveden pinta, yläaltaan veden potentiaalienergia on $mgh$, ja juuri sen verran se pienenee pudotessaan alaveteen. | Kun nollatasoksi valitaan alaveden pinta, yläaltaan veden potentiaalienergia on $mgh$, ja juuri sen verran se pienenee, kun vesi putoaa alaveteen. |
+| 507 | **Kysytty:** kuinka monta kertaa suurempi sähköteho $P_2$ on kuin $P_1$, suhdeluku $x$ **Periaate:** Sähköteho on osuus $\eta$ häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman liike-energiasta. Kun tuuli on nopeampi, ilmaa virtaa sekunnissa enemmän suhteessa $v$ ja jokaisella kilogrammalla on liike-energiaa enemmän suhteessa $v^2$, joten teho on verrannollinen kuutioon $v^3$, kun $\eta$, $\rho$ ja $A$ pysyvät samoina. | **Kysytty:** kuinka moninkertainen sähköteho $P_2$ on tehoon $P_1$ verrattuna, suhdeluku $x$ **Periaate:** Sähköteho on osuus $\eta$ sen ilman liike-energiasta, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi. Kun tuuli on nopeampi, sekunnissa virtaavan ilman massa on verrannollinen nopeuteen $v$ ja kilogramman liike-energia sen neliöön $v^2$, joten teho on verrannollinen kuutioon $v^3$, kun $\eta$, $\rho$ ja $A$ pysyvät samoina. |
+| 508 | **Vastaus:** noin $3{,}4$ kertaa suurempi, kaksi merkitsevää numeroa kuten tuulen nopeuksissa $6{,}0\,\text{m/s}$ ja $9{,}0\,\text{m/s}$. **Järkevyys:** Ilmaa virtaa $1{,}5$ kertaa enemmän ja jokaisella kilogrammalla on $1{,}5^2 = 2{,}25$ kertaa enemmän liike-energiaa: $1{,}5 \cdot 2{,}25 \approx 3{,}4$. | **Vastaus:** noin $3{,}4$-kertainen, kaksi merkitsevää numeroa kuten tuulen nopeuksissa $6{,}0\,\text{m/s}$ ja $9{,}0\,\text{m/s}$. **Järkevyys:** Ilmaa virtaa $1{,}5$ kertaa niin paljon ja jokaisella kilogrammalla on $1{,}5^2 = 2{,}25$ kertaa niin paljon liike-energiaa: $1{,}5 \cdot 2{,}25 \approx 3{,}4$. |
+| 509 | **Kysytty:** kuinka monta kertaa suurempi uuden voimalan sähköteho $P_2$ on kuin vanhan $P_1$, suhdeluku $x$ | **Kysytty:** kuinka moninkertainen uuden voimalan sähköteho $P_2$ on vanhan tehoon $P_1$ verrattuna, suhdeluku $x$ |
+| 510 | **Vastaus:** noin $3{,}9$ kertaa suurempi, kaksi merkitsevää numeroa kuten halkaisijassa $82\,\text{m}$. | **Vastaus:** noin $3{,}9$-kertainen, kaksi merkitsevää numeroa kuten halkaisijassa $82\,\text{m}$. |
+| 511 | **Mallivastaus:** Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. | **Mallivastaus:** Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. |
+| 512 | **Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; oppilaan tulos $4{,}9\,\text{kW}$ **Kysytty:** oppilaan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$ | **Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; opiskelijan tulos $4{,}9\,\text{kW}$ **Kysytty:** opiskelijan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$ |
+| 513 | Oppilas käytti nopeutta ensimmäisessä potenssissa. | Opiskelija käytti nopeutta ensimmäisessä potenssissa. |
+| 514 | Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten oppilaalla. | Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten opiskelijalla. |
+| 515 | **Mallivastaus virheestä:** Oppilaan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. | **Mallivastaus virheestä:** Opiskelijan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. |
+| 516 | Oikea teho on $7{,}0^2 = 49$ kertaa oppilaan tulos. **Järkevyys:** Oppilaan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. | Oikea teho on $7{,}0^2 = 49$ kertaa opiskelijan tulos. **Järkevyys:** Opiskelijan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. |
+| 517 | Tuplaus tukee tulosta: nopeudesta $4\,\text{m/s}$ nopeuteen $8\,\text{m/s}$ teho kasvaa $650 : 80 \approx 8{,}1$-kertaiseksi, ja $2^3 = 8$. | Myös nopeuden kaksinkertaistuminen tukee tulosta: nopeudesta $4\,\text{m/s}$ nopeuteen $8\,\text{m/s}$ teho kasvaa $650 : 80 \approx 8{,}1$-kertaiseksi, ja $2^3 = 8$. |
 
 ## fi/FY4/fy4-15/exit-ticket.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 517 | Erotus, noin $6\,\text{MW}$, ei päädy sähköksi: se muuttuu kitkassa putkissa, turbiinissa ja generaattorissa sisäenergiaksi, ja osa jää alaveteen purkautuvan veden liike-energiaksi. | Erotus, noin $6\,\text{MW}$, ei päädy sähköksi: kitka muuttaa siitä osan putkissa, turbiinissa ja generaattorissa sisäenergiaksi, ja osa jää alaveteen purkautuvan veden liike-energiaksi. |
-| 518 | Toisen putouskorkeus on kaksi kertaa toisen putouskorkeus. | Toisen putouskorkeus on kaksi kertaa niin suuri kuin toisen. |
-| 519 | Korkeamman voimalan virtaama on puolet toisen virtaamasta. Teho on verrannollinen tuloon $Qh$, joten kun $h$ kaksinkertaistuu ja teho pysyy samana, $Q$ puolittuu: jokainen kuutiometri antaa kaksi kertaa enemmän energiaa. | Sen voimalan virtaama, jonka putouskorkeus on suurempi, on puolet toisen virtaamasta. Teho on verrannollinen tuloon $Qh$, joten kun $h$ kaksinkertaistuu ja teho pysyy samana, $Q$ puolittuu: jokainen kuutiometri antaa kaksi kertaa niin paljon energiaa. |
+| 518 | Erotus, noin $6\,\text{MW}$, ei päädy sähköksi: se muuttuu kitkassa putkissa, turbiinissa ja generaattorissa sisäenergiaksi, ja osa jää alaveteen purkautuvan veden liike-energiaksi. | Erotus, noin $6\,\text{MW}$, ei päädy sähköksi: kitka muuttaa siitä osan putkissa, turbiinissa ja generaattorissa sisäenergiaksi, ja osa jää alaveteen purkautuvan veden liike-energiaksi. |
+| 519 | Toisen putouskorkeus on kaksi kertaa toisen putouskorkeus. | Toisen putouskorkeus on kaksi kertaa niin suuri kuin toisen. |
+| 520 | Korkeamman voimalan virtaama on puolet toisen virtaamasta. Teho on verrannollinen tuloon $Qh$, joten kun $h$ kaksinkertaistuu ja teho pysyy samana, $Q$ puolittuu: jokainen kuutiometri antaa kaksi kertaa enemmän energiaa. | Sen voimalan virtaama, jonka putouskorkeus on suurempi, on puolet toisen virtaamasta. Teho on verrannollinen tuloon $Qh$, joten kun $h$ kaksinkertaistuu ja teho pysyy samana, $Q$ puolittuu: jokainen kuutiometri antaa kaksi kertaa niin paljon energiaa. |
 
 ## fi/FY4/fy4-15/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 520 | Kuinka monta kertaa suurempi on yhden ilmakuution liike-energia kovemmalla tuulella? Neljä kertaa suurempi, koska liike-energia riippuu nopeuden neliöstä. | Kuinka moninkertaiseksi yhden ilmakuutiometrin liike-energia kasvaa? Nelinkertaiseksi, koska liike-energia riippuu nopeuden neliöstä. |
-| 521 | Kaksi kertaa suurempi, koska nopeus kaksinkertaistuu. | Kaksinkertaiseksi, koska nopeus kaksinkertaistuu. |
-| 522 | Kaksinkertainen nopeus antaa $2^2 = 4$ kertaa suuremman liike-energian. Kahdeksan kertaa suurempi, koska nopeus on kaavassa kolmannessa potenssissa. | Kaksinkertainen nopeus antaa $2^2 = 4$ kertaa niin suuren liike-energian. Kahdeksankertaiseksi, koska nopeus on kaavassa kolmannessa potenssissa. |
-| 523 | Kuinka monta kertaa suurempi on sähköteho voimakkaammalla tuulella? Noin kaksi kertaa, koska tuulen nopeus kaksinkertaistuu. | Kuinka moninkertainen sähköteho on voimakkaammalla tuulella heikompaan verrattuna? Noin kaksinkertainen, koska tuulen nopeus kaksinkertaistuu. |
-| 524 | Kaksinkertainen tuuli tuo roottorin läpi sekunnissa kaksi kertaa enemmän ilmaa, ja lisäksi jokaisella ilmakilogrammalla on nelinkertainen liike-energia. Noin neljä kertaa, koska liike-energia riippuu nopeuden neliöstä. | Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa kaksi kertaa niin paljon ilmaa, ja lisäksi jokaisella ilmakilogrammalla on nelinkertainen liike-energia. Noin nelinkertainen, koska liike-energia riippuu nopeuden neliöstä. |
-| 525 | Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa myös kaksi kertaa enemmän ilmaa, joten teho kasvaa $2 \cdot 4 = 8$ -kertaiseksi. | Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa myös kaksi kertaa niin paljon ilmaa, joten teho kasvaa $2 \cdot 4 = 8$ -kertaiseksi. |
-| 526 | Noin kahdeksan kertaa, koska sekä ilman määrä että sen liike-energia kasvavat. | Noin kahdeksankertainen, koska sekä ilman määrä että sen liike-energia kasvavat. |
-| 527 | Sekunnissa roottorin läpi virtaa kaksi kertaa enemmän ilmaa, ja jokaisella kilogrammalla on nelinkertainen liike-energia: $2 \cdot 4 = 8$. | Sekunnissa roottorin läpi virtaa kaksi kertaa niin paljon ilmaa, ja jokaisella kilogrammalla on nelinkertainen liike-energia: $2 \cdot 4 = 8$. |
-| 528 | Sama Vuoksen vesi virtaa sekä Tainionkosken että Imatran voimalaitoksen läpi, mutta Imatran teho on noin kolme kertaa suurempi. | Sama Vuoksen vesi virtaa sekä Tainionkosken että Imatran voimalaitoksen läpi, mutta Imatran teho on noin kolme kertaa niin suuri kuin Tainionkosken. |
-| 529 | Imatran putouskorkeus on $24\,\text{m}$ ja Tainionkosken $7{,}8\,\text{m}$, noin kolme kertaa pienempi. | Imatran putouskorkeus on $24\,\text{m}$ ja Tainionkosken $7{,}8\,\text{m}$ eli noin kolmasosa siitä. |
-| 530 | Imatran turbiinien hyötysuhde on noin kolme kertaa parempi kuin Tainionkosken. | Imatran turbiinien hyötysuhde on noin kolme kertaa niin suuri kuin Tainionkosken. |
-| 531 | Imatralla vesi putoaa noin kolme kertaa korkeammalta. | Imatralla veden putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkoskella. |
-| 532 | Ero syntyy siitä, että Imatralla vesi putoaa noin kolme kertaa korkeammalta. | Ero syntyy siitä, että Imatralla veden putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkoskella. |
-| 533 | Kuinka monta kertaa suurempi on sähköteho tuulen nopeudella $10\,\text{m/s}$ kuin nopeudella $5\,\text{m/s}$? | Kuinka monta kertaa niin suuri sähköteho on tuulen nopeudella $10\,\text{m/s}$ kuin nopeudella $5\,\text{m/s}$? |
-| 534 | Kysytään, kuinka monta kertaa suurempi teho on: jaa tehot, $1285\,\text{kW} : 144\,\text{kW}$. **Annettu:** taulukosta $P_{5} = 144\,\text{kW}$, kun $v = 5\,\text{m/s}$, ja $P_{10} = 1285\,\text{kW}$, kun $v = 10\,\text{m/s}$ ¶  ¶ **Kysytty:** kuinka monta kertaa suurempi $P_{10}$ on kuin $P_{5}$, suhdeluku $x$ ilman yksikköä ¶  ¶ **Periaate:** Kertoimen saa, kun suurempi teho jaetaan pienemmällä. | Kysytään, kuinka moninkertainen teho on: jaa tehot, $1285\,\text{kW} : 144\,\text{kW}$. **Annettu:** taulukosta $P_{5} = 144\,\text{kW}$, kun $v = 5\,\text{m/s}$, ja $P_{10} = 1285\,\text{kW}$, kun $v = 10\,\text{m/s}$ ¶  ¶ **Kysytty:** kuinka moninkertainen $P_{10}$ on tehoon $P_{5}$ verrattuna, suhdeluku $x$ ilman yksikköä ¶  ¶ **Periaate:** Kertoimen saa, kun suurempi teho jaetaan pienemmällä. |
-| 535 | Imatran suhde on noin kolme kertaa suurempi, joten Imatra käyttää vettä paremmin hyödyksi. | Imatran suhde on noin kolme kertaa niin suuri kuin Tainionkosken, joten Imatra käyttää vettä paremmin hyödyksi. |
-| 536 | Vastaus kertoo, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelee sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella. Vastaus selittää, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$). Vastaus kertoo, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käyttää taulukon arvoja. Vastaus selittää kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa enemmän ja jokaisella kilogrammalla on nelinkertainen liike-energia. | Kerroin, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelin sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella. Selitin, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$). Kerroin, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käytin taulukon arvoja. Selitin kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa niin paljon ja jokaisella kilogrammalla on nelinkertainen liike-energia. |
-| 537 | Imatran putouskorkeus $24\,\text{m}$ on noin kolme kertaa Tainionkosken $7{,}8\,\text{m}$, ja Imatran teho $192\,\text{MW}$ on noin kolme kertaa Tainionkosken $62\,\text{MW}$. | Imatran putouskorkeus $24\,\text{m}$ on noin kolme kertaa niin suuri kuin Tainionkosken $7{,}8\,\text{m}$, ja Imatran teho $192\,\text{MW}$ on noin kolme kertaa niin suuri kuin Tainionkosken $62\,\text{MW}$. |
-| 538 | Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$ neljä kertaa enemmän, joten teho kasvaa noin $2 \cdot 4 = 8$ -kertaiseksi. | Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa kaksi kertaa niin paljon ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$ neljä kertaa niin paljon, joten teho kasvaa noin $2 \cdot 4 = 8$ -kertaiseksi. |
-| 539 | Putouskorkeus on tässä noin $58$ kertaa Imatran $24\,\text{m}$, joten virtaamaa tarvitaan kymmeniä kertoja vähemmän. | Putouskorkeus on tässä noin $58$ kertaa niin suuri kuin Imatralla ($24\,\text{m}$), joten samaan tehoon riittää vain murto-osa Imatralla tarvittavasta virtaamasta. |
-| 540 | Selitä tuulen liike-energian avulla, miksi toinen voimala tuottaa yli kaksi kertaa suuremman tehon, vaikka tuuli on vain kolmanneksen voimakkaampi. Vastaus kertoo, että suuremmalla tuulen nopeudella roottorin läpi virtaa sekunnissa enemmän ilmaa, suhteessa $8 : 6$. Vastaus kertoo, että jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$ suhteessa $(8 : 6)^2$ enemmän. Vastaus yhdistää nämä tehoksi $P \propto v^3$ ja laskee kertoimen $(8 : 6)^3 \approx 2{,}4$. Vastaus mainitsee ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuuli on pienempi kuin nopeus, jolla voimala saavuttaa nimellistehonsa. | Selitä tuulen liike-energian avulla, miksi toinen voimala tuottaa yli kaksi kertaa niin suuren tehon kuin ensimmäinen, vaikka tuuli on vain kolmanneksen voimakkaampi. Kerroin, että suuremmalla tuulen nopeudella roottorin läpi virtaa sekunnissa enemmän ilmaa, suhteessa $8 : 6$. Kerroin, että jokaisen ilmakilogramman liike-energia $\tfrac{1}{2}mv^2$ kasvaa suhteessa $(8 : 6)^2$. Yhdistin nämä tehoksi $P \propto v^3$ ja laskin kertoimen $(8 : 6)^3 \approx 2{,}4$. Mainitsin ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa. |
-| 541 | Kun tuuli on $8\,\text{m/s}$ eikä $6\,\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \approx 1{,}33$ kertaa enemmän ilmaa. Lisäksi jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$, joka on $(8 : 6)^2 \approx 1{,}78$ kertaa suurempi. | Kun tuuli on $8\,\text{m/s}$ eikä $6\,\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \approx 1{,}33$ kertaa niin paljon ilmaa. Lisäksi jokaisen ilmakilogramman liike-energia $\tfrac{1}{2}mv^2$ on $(8 : 6)^2 \approx 1{,}78$ kertaa niin suuri. |
-| 542 | Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuuli on pienempi kuin nopeus, jolla voimala saavuttaa nimellistehonsa. | Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa. |
+| 521 | Kuinka monta kertaa suurempi on yhden ilmakuution liike-energia kovemmalla tuulella? Neljä kertaa suurempi, koska liike-energia riippuu nopeuden neliöstä. | Kuinka moninkertaiseksi yhden ilmakuutiometrin liike-energia kasvaa? Nelinkertaiseksi, koska liike-energia riippuu nopeuden neliöstä. |
+| 522 | Kaksi kertaa suurempi, koska nopeus kaksinkertaistuu. | Kaksinkertaiseksi, koska nopeus kaksinkertaistuu. |
+| 523 | Kaksinkertainen nopeus antaa $2^2 = 4$ kertaa suuremman liike-energian. Kahdeksan kertaa suurempi, koska nopeus on kaavassa kolmannessa potenssissa. | Kaksinkertainen nopeus antaa $2^2 = 4$ kertaa niin suuren liike-energian. Kahdeksankertaiseksi, koska nopeus on kaavassa kolmannessa potenssissa. |
+| 524 | Kuinka monta kertaa suurempi on sähköteho voimakkaammalla tuulella? Noin kaksi kertaa, koska tuulen nopeus kaksinkertaistuu. | Kuinka moninkertainen sähköteho on voimakkaammalla tuulella heikompaan verrattuna? Noin kaksinkertainen, koska tuulen nopeus kaksinkertaistuu. |
+| 525 | Kaksinkertainen tuuli tuo roottorin läpi sekunnissa kaksi kertaa enemmän ilmaa, ja lisäksi jokaisella ilmakilogrammalla on nelinkertainen liike-energia. Noin neljä kertaa, koska liike-energia riippuu nopeuden neliöstä. | Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa kaksi kertaa niin paljon ilmaa, ja lisäksi jokaisella ilmakilogrammalla on nelinkertainen liike-energia. Noin nelinkertainen, koska liike-energia riippuu nopeuden neliöstä. |
+| 526 | Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa myös kaksi kertaa enemmän ilmaa, joten teho kasvaa $2 \cdot 4 = 8$ -kertaiseksi. | Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa myös kaksi kertaa niin paljon ilmaa, joten teho kasvaa $2 \cdot 4 = 8$ -kertaiseksi. |
+| 527 | Noin kahdeksan kertaa, koska sekä ilman määrä että sen liike-energia kasvavat. | Noin kahdeksankertainen, koska sekä ilman määrä että sen liike-energia kasvavat. |
+| 528 | Sekunnissa roottorin läpi virtaa kaksi kertaa enemmän ilmaa, ja jokaisella kilogrammalla on nelinkertainen liike-energia: $2 \cdot 4 = 8$. | Sekunnissa roottorin läpi virtaa kaksi kertaa niin paljon ilmaa, ja jokaisella kilogrammalla on nelinkertainen liike-energia: $2 \cdot 4 = 8$. |
+| 529 | Sama Vuoksen vesi virtaa sekä Tainionkosken että Imatran voimalaitoksen läpi, mutta Imatran teho on noin kolme kertaa suurempi. | Sama Vuoksen vesi virtaa sekä Tainionkosken että Imatran voimalaitoksen läpi, mutta Imatran teho on noin kolme kertaa niin suuri kuin Tainionkosken. |
+| 530 | Imatran putouskorkeus on $24\,\text{m}$ ja Tainionkosken $7{,}8\,\text{m}$, noin kolme kertaa pienempi. | Imatran putouskorkeus on $24\,\text{m}$ ja Tainionkosken $7{,}8\,\text{m}$ eli noin kolmasosa siitä. |
+| 531 | Imatran turbiinien hyötysuhde on noin kolme kertaa parempi kuin Tainionkosken. | Imatran turbiinien hyötysuhde on noin kolme kertaa niin suuri kuin Tainionkosken. |
+| 532 | Imatralla vesi putoaa noin kolme kertaa korkeammalta. | Imatralla veden putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkoskella. |
+| 533 | Ero syntyy siitä, että Imatralla vesi putoaa noin kolme kertaa korkeammalta. | Ero syntyy siitä, että Imatralla veden putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkoskella. |
+| 534 | Kuinka monta kertaa suurempi on sähköteho tuulen nopeudella $10\,\text{m/s}$ kuin nopeudella $5\,\text{m/s}$? | Kuinka monta kertaa niin suuri sähköteho on tuulen nopeudella $10\,\text{m/s}$ kuin nopeudella $5\,\text{m/s}$? |
+| 535 | Kysytään, kuinka monta kertaa suurempi teho on: jaa tehot, $1285\,\text{kW} : 144\,\text{kW}$. **Annettu:** taulukosta $P_{5} = 144\,\text{kW}$, kun $v = 5\,\text{m/s}$, ja $P_{10} = 1285\,\text{kW}$, kun $v = 10\,\text{m/s}$ ¶  ¶ **Kysytty:** kuinka monta kertaa suurempi $P_{10}$ on kuin $P_{5}$, suhdeluku $x$ ilman yksikköä ¶  ¶ **Periaate:** Kertoimen saa, kun suurempi teho jaetaan pienemmällä. | Kysytään, kuinka moninkertainen teho on: jaa tehot, $1285\,\text{kW} : 144\,\text{kW}$. **Annettu:** taulukosta $P_{5} = 144\,\text{kW}$, kun $v = 5\,\text{m/s}$, ja $P_{10} = 1285\,\text{kW}$, kun $v = 10\,\text{m/s}$ ¶  ¶ **Kysytty:** kuinka moninkertainen $P_{10}$ on tehoon $P_{5}$ verrattuna, suhdeluku $x$ ilman yksikköä ¶  ¶ **Periaate:** Kertoimen saa, kun suurempi teho jaetaan pienemmällä. |
+| 536 | Imatran suhde on noin kolme kertaa suurempi, joten Imatra käyttää vettä paremmin hyödyksi. | Imatran suhde on noin kolme kertaa niin suuri kuin Tainionkosken, joten Imatra käyttää vettä paremmin hyödyksi. |
+| 537 | Vastaus kertoo, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelee sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella. Vastaus selittää, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$). Vastaus kertoo, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käyttää taulukon arvoja. Vastaus selittää kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa enemmän ja jokaisella kilogrammalla on nelinkertainen liike-energia. | Kerroin, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelin sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella. Selitin, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$). Kerroin, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käytin taulukon arvoja. Selitin kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa niin paljon ja jokaisella kilogrammalla on nelinkertainen liike-energia. |
+| 538 | Imatran putouskorkeus $24\,\text{m}$ on noin kolme kertaa Tainionkosken $7{,}8\,\text{m}$, ja Imatran teho $192\,\text{MW}$ on noin kolme kertaa Tainionkosken $62\,\text{MW}$. | Imatran putouskorkeus $24\,\text{m}$ on noin kolme kertaa niin suuri kuin Tainionkosken $7{,}8\,\text{m}$, ja Imatran teho $192\,\text{MW}$ on noin kolme kertaa niin suuri kuin Tainionkosken $62\,\text{MW}$. |
+| 539 | Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$ neljä kertaa enemmän, joten teho kasvaa noin $2 \cdot 4 = 8$ -kertaiseksi. | Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa kaksi kertaa niin paljon ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$ neljä kertaa niin paljon, joten teho kasvaa noin $2 \cdot 4 = 8$ -kertaiseksi. |
+| 540 | Putouskorkeus on tässä noin $58$ kertaa Imatran $24\,\text{m}$, joten virtaamaa tarvitaan kymmeniä kertoja vähemmän. | Putouskorkeus on tässä noin $58$ kertaa niin suuri kuin Imatralla ($24\,\text{m}$), joten samaan tehoon riittää vain murto-osa Imatralla tarvittavasta virtaamasta. |
+| 541 | Selitä tuulen liike-energian avulla, miksi toinen voimala tuottaa yli kaksi kertaa suuremman tehon, vaikka tuuli on vain kolmanneksen voimakkaampi. Vastaus kertoo, että suuremmalla tuulen nopeudella roottorin läpi virtaa sekunnissa enemmän ilmaa, suhteessa $8 : 6$. Vastaus kertoo, että jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$ suhteessa $(8 : 6)^2$ enemmän. Vastaus yhdistää nämä tehoksi $P \propto v^3$ ja laskee kertoimen $(8 : 6)^3 \approx 2{,}4$. Vastaus mainitsee ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuuli on pienempi kuin nopeus, jolla voimala saavuttaa nimellistehonsa. | Selitä tuulen liike-energian avulla, miksi toinen voimala tuottaa yli kaksi kertaa niin suuren tehon kuin ensimmäinen, vaikka tuuli on vain kolmanneksen voimakkaampi. Kerroin, että suuremmalla tuulen nopeudella roottorin läpi virtaa sekunnissa enemmän ilmaa, suhteessa $8 : 6$. Kerroin, että jokaisen ilmakilogramman liike-energia $\tfrac{1}{2}mv^2$ kasvaa suhteessa $(8 : 6)^2$. Yhdistin nämä tehoksi $P \propto v^3$ ja laskin kertoimen $(8 : 6)^3 \approx 2{,}4$. Mainitsin ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa. |
+| 542 | Kun tuuli on $8\,\text{m/s}$ eikä $6\,\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \approx 1{,}33$ kertaa enemmän ilmaa. Lisäksi jokaisella ilmakilogrammalla on liike-energiaa $\tfrac{1}{2}mv^2$, joka on $(8 : 6)^2 \approx 1{,}78$ kertaa suurempi. | Kun tuuli on $8\,\text{m/s}$ eikä $6\,\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \approx 1{,}33$ kertaa niin paljon ilmaa. Lisäksi jokaisen ilmakilogramman liike-energia $\tfrac{1}{2}mv^2$ on $(8 : 6)^2 \approx 1{,}78$ kertaa niin suuri. |
+| 543 | Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuuli on pienempi kuin nopeus, jolla voimala saavuttaa nimellistehonsa. | Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa. |
 
 ## fi/FY4/fy4-15/kalvot.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 543 | **C:** ilmaa virtaa sekunnissa $2$ kertaa enemmän, ja jokaisella kilogrammalla on $4$ kertaa enemmän liike-energiaa: $2 \cdot 4 = 2^3 = 8$. | **C:** ilmaa virtaa sekunnissa $2$ kertaa niin paljon, ja jokaisella kilogrammalla on $4$ kertaa niin paljon liike-energiaa: $2 \cdot 4 = 2^3 = 8$. |
+| 544 | **C:** ilmaa virtaa sekunnissa $2$ kertaa enemmän, ja jokaisella kilogrammalla on $4$ kertaa enemmän liike-energiaa: $2 \cdot 4 = 2^3 = 8$. | **C:** ilmaa virtaa sekunnissa $2$ kertaa niin paljon, ja jokaisella kilogrammalla on $4$ kertaa niin paljon liike-energiaa: $2 \cdot 4 = 2^3 = 8$. |
 
 ## fi/FY4/fy4-15/lesson.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 544 | > **Miksi** sama Vuoksen vesi antaa Imatralla kolme kertaa suuremman tehon kuin Tainionkoskella? | > **Miksi** sama Vuoksen vesi antaa Imatralla kolme kertaa niin suuren tehon kuin Tainionkoskella? |
-| 545 | Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin. | Imatran putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkosken, ja niin on sen tehokin. |
-| 546 | Ajassa $t$ häiriötön tuuli, jonka nopeus on $v$, kuljettaisi roottorin pyyhkäisypinta-alan $A = \pi r^2$ läpi ilman, joka täyttää lieriön, jonka pituus on $vt$. | Ajassa $t$ häiriötön tuuli, jonka nopeus on $v$, kuljettaisi roottorin pyyhkäisypinta-alan $A = \pi r^2$ läpi ilmamäärän, joka täyttää lieriön, jonka pituus on $vt$. |
-| 547 | Häiriöttömän tuulen tehovirta pyyhkäisypinta-alan läpi on siis $P_\text{tuuli} = \tfrac{1}{2}\rho A v^3$. | Häiriöttömän tuulen teho pyyhkäisypinta-alan läpi on siis $P_\text{tuuli} = \tfrac{1}{2}\rho A v^3$. |
-| 548 | Kun tuulen nopeus kaksinkertaistuu, pyyhkäisypinta-alan läpi kulkee sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on neljä kertaa enemmän liike-energiaa. | Kun tuulen nopeus kaksinkertaistuu, pyyhkäisypinta-alan läpi kulkee sekunnissa kaksi kertaa niin paljon ilmaa, ja jokaisella ilmakilogrammalla on neljä kertaa niin paljon liike-energiaa. |
-| 549 | Isomman roottorin pinta-ala on $(120 : 82)^2 \approx 2{,}14$ kertaa suurempi, joten tehon pitäisi olla noin $2{,}14 \cdot 1{,}02\,\text{MW} \approx 2{,}2\,\text{MW}$. | Isomman roottorin pinta-ala on $(120 : 82)^2 \approx 2{,}14$ kertaa niin suuri, joten tehon pitäisi olla noin $2{,}14 \cdot 1{,}02\,\text{MW} \approx 2{,}2\,\text{MW}$. |
-| 550 | Toinen virhe on olettaa, että kaksinkertainen tuuli antaa kaksinkertaisen tehon. | Toinen virhe on olettaa, että kaksinkertainen tuulen nopeus antaa kaksinkertaisen tehon. |
+| 545 | > **Miksi** sama Vuoksen vesi antaa Imatralla kolme kertaa suuremman tehon kuin Tainionkoskella? | > **Miksi** sama Vuoksen vesi antaa Imatralla kolme kertaa niin suuren tehon kuin Tainionkoskella? |
+| 546 | Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin. | Imatran putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkosken, ja niin on sen tehokin. |
+| 547 | Ajassa $t$ häiriötön tuuli, jonka nopeus on $v$, kuljettaisi roottorin pyyhkäisypinta-alan $A = \pi r^2$ läpi ilman, joka täyttää lieriön, jonka pituus on $vt$. | Ajassa $t$ häiriötön tuuli, jonka nopeus on $v$, kuljettaisi roottorin pyyhkäisypinta-alan $A = \pi r^2$ läpi ilmamäärän, joka täyttää lieriön, jonka pituus on $vt$. |
+| 548 | Häiriöttömän tuulen tehovirta pyyhkäisypinta-alan läpi on siis $P_\text{tuuli} = \tfrac{1}{2}\rho A v^3$. | Häiriöttömän tuulen teho pyyhkäisypinta-alan läpi on siis $P_\text{tuuli} = \tfrac{1}{2}\rho A v^3$. |
+| 549 | Kun tuulen nopeus kaksinkertaistuu, pyyhkäisypinta-alan läpi kulkee sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on neljä kertaa enemmän liike-energiaa. | Kun tuulen nopeus kaksinkertaistuu, pyyhkäisypinta-alan läpi kulkee sekunnissa kaksi kertaa niin paljon ilmaa, ja jokaisella ilmakilogrammalla on neljä kertaa niin paljon liike-energiaa. |
+| 550 | Isomman roottorin pinta-ala on $(120 : 82)^2 \approx 2{,}14$ kertaa suurempi, joten tehon pitäisi olla noin $2{,}14 \cdot 1{,}02\,\text{MW} \approx 2{,}2\,\text{MW}$. | Isomman roottorin pinta-ala on $(120 : 82)^2 \approx 2{,}14$ kertaa niin suuri, joten tehon pitäisi olla noin $2{,}14 \cdot 1{,}02\,\text{MW} \approx 2{,}2\,\text{MW}$. |
+| 551 | Toinen virhe on olettaa, että kaksinkertainen tuuli antaa kaksinkertaisen tehon. | Toinen virhe on olettaa, että kaksinkertainen tuulen nopeus antaa kaksinkertaisen tehon. |
 
 ## fi/FY4/fy4-16/exercises/exercises.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 551 | Hissi lähtee pohjakerroksesta ylöspäin ja kiihtyy $0{,}80\,\text{m/s}^2$. | Hissi lähtee pohjakerroksesta ylöspäin ja kiihtyy kiihtyvyydellä $0{,}80\,\text{m/s}^2$. |
-| 552 | Miten vaa'an lukema on verrattuna lukemaan, kun hissi on paikallaan? | Onko vaa'an lukema silloin suurempi, pienempi vai yhtä suuri kuin hissin ollessa paikallaan? |
-| 553 | Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä, vaikka sen suuruus on painon suuruinen. | Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä, vaikka ilmanvastus on painon suuruinen. |
-| 554 | Oppilas laskee pulkan liukukitkavoiman suoralla rinteellä. | Opiskelija laskee pulkan liukukitkavoiman suoralla rinteellä. |
-| 555 | Oppilaan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\begin{aligned} &F_\mu = \mu mg \\ &= 0{,}200 \cdot 20{,}0\,\text{kg} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 39{,}2\,\text{N} \end{aligned}$$.” ¶  ¶ Piirrä pulkan voimakuvio ja etsi oppilaan ratkaisun virhe. | Opiskelijan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\begin{aligned} &F_\mu = \mu mg \\ &= 0{,}200 \cdot 20{,}0\,\text{kg} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 39{,}2\,\text{N} \end{aligned}$$.” ¶  ¶ Piirrä pulkan voimakuvio ja etsi opiskelijan ratkaisun virhe. |
-| 556 | Pulkka liukuu vaakasuoralla lumella ilman, että sitä työnnetään. | Pulkka liukuu vaakasuoralla lumella, ilman että sitä työnnetään. |
-| 557 | Oppilas määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. | Opiskelija määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. |
-| 558 | Oppilaat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. | Opiskelijat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. |
-| 559 | Matkan lukeman epävarmuus on $\Delta x = 1{,}0\,\text{m}$ jokaiselle lukemalle. | Jokaisen matkalukeman epävarmuus on $\Delta x = 1{,}0\,\text{m}$. |
-| 560 | Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistus pidensi matkaa yli $19\,\text{m}$. | Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistaminen pidensi matkaa yli $19\,\text{m}$. |
+| 552 | Hissi lähtee pohjakerroksesta ylöspäin ja kiihtyy $0{,}80\,\text{m/s}^2$. | Hissi lähtee pohjakerroksesta ylöspäin ja kiihtyy kiihtyvyydellä $0{,}80\,\text{m/s}^2$. |
+| 553 | Miten vaa'an lukema on verrattuna lukemaan, kun hissi on paikallaan? | Onko vaa'an lukema silloin suurempi, pienempi vai yhtä suuri kuin hissin ollessa paikallaan? |
+| 554 | Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä, vaikka sen suuruus on painon suuruinen. | Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä, vaikka ilmanvastus on painon suuruinen. |
+| 555 | Oppilas laskee pulkan liukukitkavoiman suoralla rinteellä. | Opiskelija laskee pulkan liukukitkavoiman suoralla rinteellä. |
+| 556 | Oppilaan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\begin{aligned} &F_\mu = \mu mg \\ &= 0{,}200 \cdot 20{,}0\,\text{kg} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 39{,}2\,\text{N} \end{aligned}$$.” ¶  ¶ Piirrä pulkan voimakuvio ja etsi oppilaan ratkaisun virhe. | Opiskelijan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\begin{aligned} &F_\mu = \mu mg \\ &= 0{,}200 \cdot 20{,}0\,\text{kg} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 39{,}2\,\text{N} \end{aligned}$$.” ¶  ¶ Piirrä pulkan voimakuvio ja etsi opiskelijan ratkaisun virhe. |
+| 557 | Pulkka liukuu vaakasuoralla lumella ilman, että sitä työnnetään. | Pulkka liukuu vaakasuoralla lumella, ilman että sitä työnnetään. |
+| 558 | Oppilas määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. | Opiskelija määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. |
+| 559 | Oppilaat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. | Opiskelijat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. |
+| 560 | Matkan lukeman epävarmuus on $\Delta x = 1{,}0\,\text{m}$ jokaiselle lukemalle. | Jokaisen matkalukeman epävarmuus on $\Delta x = 1{,}0\,\text{m}$. |
 | 561 | Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistus pidensi matkaa yli $19\,\text{m}$. | Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistaminen pidensi matkaa yli $19\,\text{m}$. |
-| 562 | Pulkka laskee suoraa rinnettä alas ja jatkaa vaakasuoralle kentälle, jonka päässä on aita $25{,}0\,\text{m}$:n päässä rinteen juuresta. | Pulkka laskee suoraa rinnettä alas ja jatkaa vaakasuoralle kentälle, jolla on aita $25{,}0\,\text{m}$:n päässä rinteen juuresta. |
-| 563 | a) Laske hyppääjän putoama matka välillä $0$–$3{,}0\,\text{s}$ summaamalla jokaisen aikavälin keskinopeus kertaa aikaväli. | a) Laske hyppääjän putoama matka välillä $0$–$3{,}0\,\text{s}$: kerro jokaisen aikavälin keskinopeus aikavälin pituudella ja laske tulot yhteen. |
-| 564 | Käytä energiaperiaatetta ja oleta, että ilmanvastus on matkan yli keskiarvonsa suuruinen. | Käytä energiaperiaatetta ja oleta, että ilmanvastus on koko matkan ajan keskiarvonsa suuruinen. |
+| 562 | Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistus pidensi matkaa yli $19\,\text{m}$. | Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistaminen pidensi matkaa yli $19\,\text{m}$. |
+| 563 | Pulkka laskee suoraa rinnettä alas ja jatkaa vaakasuoralle kentälle, jonka päässä on aita $25{,}0\,\text{m}$:n päässä rinteen juuresta. | Pulkka laskee suoraa rinnettä alas ja jatkaa vaakasuoralle kentälle, jolla on aita $25{,}0\,\text{m}$:n päässä rinteen juuresta. |
+| 564 | a) Laske hyppääjän putoama matka välillä $0$–$3{,}0\,\text{s}$ summaamalla jokaisen aikavälin keskinopeus kertaa aikaväli. | a) Laske hyppääjän putoama matka välillä $0$–$3{,}0\,\text{s}$: kerro jokaisen aikavälin keskinopeus aikavälin pituudella ja laske tulot yhteen. |
+| 565 | Käytä energiaperiaatetta ja oleta, että ilmanvastus on matkan yli keskiarvonsa suuruinen. | Käytä energiaperiaatetta ja oleta, että ilmanvastus on koko matkan ajan keskiarvonsa suuruinen. |
 
 ## fi/FY4/fy4-16/exercises/solutions.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 565 | **Järkevyys:** Ilmanvastus on noin $2{,}4$ kertaa paino $883\,\text{N}$, joten ylöspäin jää noin $1{,}4$ painon verran eli noin $1{,}2\,\text{kN}$. | **Järkevyys:** Ilmanvastus on noin $2{,}4$ kertaa painon ($883\,\text{N}$) suuruinen, joten ylöspäin osoittava kokonaisvoima on noin $1{,}4$ kertaa painon suuruinen eli noin $1{,}2\,\text{kN}$. |
-| 566 | Paino tekee työtä potentiaalienergian kautta, tukivoima ei tee työtä, ja liukukitka tekee negatiivisen työn koko rinteen matkalla. | Painon työ otetaan huomioon potentiaalienergian muutoksena, tukivoima ei tee työtä, ja liukukitka tekee negatiivisen työn koko rinteen matkalla. |
-| 567 | **Järkevyys:** Hidastusvaiheessa lukema on $800\,\text{N}$, joten hidastuvuus on $$\begin{aligned} &(800 - 735{,}75)\,\text{N} \\ &: 75{,}0\,\text{kg} \\ &\approx 0{,}86\,\text{m/s}^2 \end{aligned}$$, ja nopeus $2{,}3\,\text{m/s}$ häviää noin $2{,}7\,\text{s}$:ssa, mikä vastaa kuvaajan hidastusvaihetta noin hetkestä $6{,}0\,\text{s}$ hetkeen $8{,}7\,\text{s}$. | **Järkevyys:** Hidastusvaiheessa lukema on $800\,\text{N}$, joten hidastuvuus on $$\begin{aligned} &(800 - 735{,}75)\,\text{N} \\ &: 75{,}0\,\text{kg} \\ &\approx 0{,}86\,\text{m/s}^2 \end{aligned}$$, ja nopeus $2{,}3\,\text{m/s}$ pienenee nollaan noin $2{,}7\,\text{s}$:ssa, mikä vastaa kuvaajan hidastusvaihetta noin hetkestä $6{,}0\,\text{s}$ hetkeen $8{,}7\,\text{s}$. |
-| 568 | **Järkevyys:** Ilmanvastus on noin kolme kertaa paino $687\,\text{N}$, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, kuten pitää. | **Järkevyys:** Ilmanvastus on noin kolme kertaa painon ($687\,\text{N}$) suuruinen, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, kuten pitää. |
-| 569 | **Kysytty:** miten vaa'an lukema on verrattuna lukemaan, kun ylöspäin liikkuva hissi hidastaa pysähtyäkseen. | **Kysytty:** onko vaa'an lukema suurempi, pienempi vai yhtä suuri kuin levossa, kun ylöspäin liikkuva hissi hidastaa pysähtyäkseen. |
-| 570 | **Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; oppilaan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$ **Kysytty:** oppilaan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$ | **Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; opiskelijan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$ **Kysytty:** opiskelijan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$ |
-| 571 | Oppilas oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla. | Opiskelija oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla. |
-| 572 | Kohtisuoraan rinnettä ei kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$ | Rinnettä vastaan kohtisuorassa suunnassa ei ole kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$ |
-| 573 | Oppilaan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. | Opiskelijan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. |
-| 574 | Oppilaan tulos $39{,}2\,\text{N}$ on liian suuri tekijällä $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. | Opiskelijan tulos $39{,}2\,\text{N}$ on $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$ kertaa oikean tuloksen suuruinen, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. |
-| 575 | Kerroin $0{,}08$ on pieni, kuten liukuvalle pulkalle lumella pitääkin, ja se on pienempi kuin $1$. | Kerroin $0{,}08$ on pieni, kuten lumella liukuvan pulkan kitkakertoimen pitääkin olla, ja se on pienempi kuin $1$. |
-| 576 | Potentiaalienergian väheneminen kuluu kitkan tekemään negatiiviseen työhön, ensin rinteessä ja sitten tasaisella. | Kitka muuttaa potentiaalienergian sisäenergiaksi, ensin rinteessä ja sitten tasaisella. |
-| 577 | Kitka kuluttaa rinteessä korkeuden verran $0{,}060\cdot 15{,}85\,\text{m} = 0{,}95\,\text{m}$ ja tasaisella $0{,}150\cdot 20{,}0\,\text{m} = 3{,}00\,\text{m}$, yhteensä $3{,}95\,\text{m}$ kuten pitää. | Kitkan kuluttama energia vastaa rinteessä korkeuseroa $0{,}060\cdot 15{,}85\,\text{m} = 0{,}95\,\text{m}$ ja tasaisella korkeuseroa $0{,}150\cdot 20{,}0\,\text{m} = 3{,}00\,\text{m}$, yhteensä $3{,}95\,\text{m}$ kuten pitää. |
-| 578 | **Järkevyys:** Keskimääräinen ilmanvastus on noin $2{,}9$ kertaa paino $765\,\text{N}$, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu. | **Järkevyys:** Keskimääräinen ilmanvastus on noin $2{,}9$ kertaa painon ($765\,\text{N}$) suuruinen, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu. |
-| 579 | Hississä paino on levyn lukema vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta. | Hississä levyn lukema on painon suuruinen vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta. |
+| 566 | **Järkevyys:** Ilmanvastus on noin $2{,}4$ kertaa paino $883\,\text{N}$, joten ylöspäin jää noin $1{,}4$ painon verran eli noin $1{,}2\,\text{kN}$. | **Järkevyys:** Ilmanvastus on noin $2{,}4$ kertaa painon ($883\,\text{N}$) suuruinen, joten ylöspäin osoittava kokonaisvoima on noin $1{,}4$ kertaa painon suuruinen eli noin $1{,}2\,\text{kN}$. |
+| 567 | Paino tekee työtä potentiaalienergian kautta, tukivoima ei tee työtä, ja liukukitka tekee negatiivisen työn koko rinteen matkalla. | Painon työ otetaan huomioon potentiaalienergian muutoksena, tukivoima ei tee työtä, ja liukukitka tekee negatiivisen työn koko rinteen matkalla. |
+| 568 | **Järkevyys:** Hidastusvaiheessa lukema on $800\,\text{N}$, joten hidastuvuus on $$\begin{aligned} &(800 - 735{,}75)\,\text{N} \\ &: 75{,}0\,\text{kg} \\ &\approx 0{,}86\,\text{m/s}^2 \end{aligned}$$, ja nopeus $2{,}3\,\text{m/s}$ häviää noin $2{,}7\,\text{s}$:ssa, mikä vastaa kuvaajan hidastusvaihetta noin hetkestä $6{,}0\,\text{s}$ hetkeen $8{,}7\,\text{s}$. | **Järkevyys:** Hidastusvaiheessa lukema on $800\,\text{N}$, joten hidastuvuus on $$\begin{aligned} &(800 - 735{,}75)\,\text{N} \\ &: 75{,}0\,\text{kg} \\ &\approx 0{,}86\,\text{m/s}^2 \end{aligned}$$, ja nopeus $2{,}3\,\text{m/s}$ pienenee nollaan noin $2{,}7\,\text{s}$:ssa, mikä vastaa kuvaajan hidastusvaihetta noin hetkestä $6{,}0\,\text{s}$ hetkeen $8{,}7\,\text{s}$. |
+| 569 | **Järkevyys:** Ilmanvastus on noin kolme kertaa paino $687\,\text{N}$, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, kuten pitää. | **Järkevyys:** Ilmanvastus on noin kolme kertaa painon ($687\,\text{N}$) suuruinen, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, kuten pitää. |
+| 570 | **Kysytty:** miten vaa'an lukema on verrattuna lukemaan, kun ylöspäin liikkuva hissi hidastaa pysähtyäkseen. | **Kysytty:** onko vaa'an lukema suurempi, pienempi vai yhtä suuri kuin levossa, kun ylöspäin liikkuva hissi hidastaa pysähtyäkseen. |
+| 571 | **Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; oppilaan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$ **Kysytty:** oppilaan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$ | **Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; opiskelijan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$ **Kysytty:** opiskelijan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$ |
+| 572 | Oppilas oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla. | Opiskelija oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla. |
+| 573 | Kohtisuoraan rinnettä ei kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$ | Rinnettä vastaan kohtisuorassa suunnassa ei ole kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$ |
+| 574 | Oppilaan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. | Opiskelijan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. |
+| 575 | Oppilaan tulos $39{,}2\,\text{N}$ on liian suuri tekijällä $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. | Opiskelijan tulos $39{,}2\,\text{N}$ on $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$ kertaa oikean tuloksen suuruinen, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. |
+| 576 | Kerroin $0{,}08$ on pieni, kuten liukuvalle pulkalle lumella pitääkin, ja se on pienempi kuin $1$. | Kerroin $0{,}08$ on pieni, kuten lumella liukuvan pulkan kitkakertoimen pitääkin olla, ja se on pienempi kuin $1$. |
+| 577 | Potentiaalienergian väheneminen kuluu kitkan tekemään negatiiviseen työhön, ensin rinteessä ja sitten tasaisella. | Kitka muuttaa potentiaalienergian sisäenergiaksi, ensin rinteessä ja sitten tasaisella. |
+| 578 | Kitka kuluttaa rinteessä korkeuden verran $0{,}060\cdot 15{,}85\,\text{m} = 0{,}95\,\text{m}$ ja tasaisella $0{,}150\cdot 20{,}0\,\text{m} = 3{,}00\,\text{m}$, yhteensä $3{,}95\,\text{m}$ kuten pitää. | Kitkan kuluttama energia vastaa rinteessä korkeuseroa $0{,}060\cdot 15{,}85\,\text{m} = 0{,}95\,\text{m}$ ja tasaisella korkeuseroa $0{,}150\cdot 20{,}0\,\text{m} = 3{,}00\,\text{m}$, yhteensä $3{,}95\,\text{m}$ kuten pitää. |
+| 579 | **Järkevyys:** Keskimääräinen ilmanvastus on noin $2{,}9$ kertaa paino $765\,\text{N}$, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu. | **Järkevyys:** Keskimääräinen ilmanvastus on noin $2{,}9$ kertaa painon ($765\,\text{N}$) suuruinen, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu. |
+| 580 | Hississä paino on levyn lukema vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta. | Hississä levyn lukema on painon suuruinen vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta. |
 
 ## fi/FY4/fy4-16/exit-ticket.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 580 | Miksi levosta lähtevän pulkan pysähtymiskohdan vaakamatka mäen huipusta ei riipu pulkan massasta? | Miksi vaakasuora matka mäen huipusta pysähtymiskohtaan ei riipu levosta lähtevän pulkan massasta? |
+| 581 | Miksi levosta lähtevän pulkan pysähtymiskohdan vaakamatka mäen huipusta ei riipu pulkan massasta? | Miksi vaakasuora matka mäen huipusta pysähtymiskohtaan ei riipu levosta lähtevän pulkan massasta? |
 
 ## fi/FY4/fy4-16/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 581 | Jokainen ratkaisu alkaa voimakuviosta, ja oppilas valitsee kysymyksen mukaan liikeyhtälön tai energiaperiaatteen: hississä vaaka mittaa tukivoimaa $N = m(g + a)$, rajanopeudella ilmanvastuksen työ on $-mgh$, ja suoralla rinteellä liukukitkan työ $-\mu mgx$ riippuu vaakamatkasta, joten pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta. | Jokainen ratkaisu alkaa voimakuviosta, ja opiskelija valitsee kysymyksen mukaan liikeyhtälön tai energiaperiaatteen: hississä vaaka mittaa tukivoimaa $N = m(g + a)$, rajanopeudella ilmanvastuksen työ on $-mgh$, ja suoralla rinteellä liukukitkan työ $-\mu mgx$ riippuu vaakamatkasta, joten pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta. |
-| 582 | Tutki-vaiheen taulukossa $30^\circ$:n rinteeltä tuleva pulkka on juurella nopeudessa $9{,}87\,\text{m/s}$ ja $10^\circ$:n rinteeltä tuleva vain $7{,}14\,\text{m/s}$. | Tutki-vaiheen taulukossa $30^\circ$:n rinteeltä tulevan pulkan nopeus juurella on $9{,}87\,\text{m/s}$ ja $10^\circ$:n rinteeltä tulevan vain $7{,}14\,\text{m/s}$. |
-| 583 | Tämä pätisi ilman kitkaa: silloin kumpikin olisi juurella nopeudessa $\sqrt{2gh}$. Kitka kuitenkin tekee negatiivista työtä koko rinteen matkalla, ja taulukossa juurinopeudet eroavat selvästi. | Tämä pätisi ilman kitkaa: silloin kummankin nopeus juurella olisi $\sqrt{2gh}$. Kitka kuitenkin tekee negatiivista työtä koko rinteen matkalla, ja taulukossa nopeudet rinteen juurella eroavat selvästi. |
-| 584 | Taulukossa juurinopeudet eivät ole samat. | Taulukossa nopeudet rinteen juurella eivät ole samat. |
-| 585 | Vastaus kertoo, että vaaka mittaa tukivoimaa ja että lukema on painoa suurempi, kun kiihtyvyys osoittaa ylös, ja pienempi, kun se osoittaa alas, mutta tasaisella nopeudella sama kuin levossa. Vastaus käyttää kuvaajan lukuja, esimerkiksi $650\,\text{N}$ lähdössä ja noin $589\,\text{N}$ tasaisella nopeudella. Vastaus selittää, että jyrkässä rinteessä kitka tekee vähemmän negatiivista työtä, koska tukivoima ja kitka ovat pienempiä ja matka lyhyempi. Vastaus toteaa taulukosta, että $x_1 + x_2$ on joka rivillä $60\,\text{m}$, ja kertoo, että taulukon luvut ovat mallin arvoja. | Kerroin, että vaaka mittaa tukivoimaa ja että lukema on painoa suurempi, kun kiihtyvyys osoittaa ylös, ja pienempi, kun se osoittaa alas, mutta tasaisella nopeudella sama kuin levossa. Käytin kuvaajan lukuja, esimerkiksi $650\,\text{N}$ lähdössä ja noin $589\,\text{N}$ tasaisella nopeudella. Selitin, että jyrkässä rinteessä kitka tekee vähemmän negatiivista työtä, koska tukivoima ja kitka ovat pienempiä ja matka lyhyempi. Totesin taulukosta, että $x_1 + x_2$ on joka rivillä $60\,\text{m}$, ja kerroin, että taulukon luvut ovat mallin arvoja. |
-| 586 | Keskimääräinen ilmanvastus on $45\,\text{kJ} / 40\,\text{m} \approx 1{,}1\,\text{kN}$, noin $1{,}5$-kertainen paino ($765\,\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä. | Keskimääräinen ilmanvastus on $45\,\text{kJ} / 40\,\text{m} \approx 1{,}1\,\text{kN}$, noin $1{,}5$ kertaa painon ($765\,\text{N}$) suuruinen, joten hyppääjä hidastuu, kuten tehtävässä. |
-| 587 | Enemmän kuin $60\,\text{kg}$ sitä enemmän, mitä nopeammin hissi liikkuu. | Enemmän kuin $60\,\text{kg}$, ja sitä enemmän, mitä nopeammin hissi liikkuu. |
-| 588 | Hissi lähtee alaspäin ja kiihtyy $1{,}20\,\text{m/s}^2$. | Hissi lähtee alaspäin ja kiihtyy kiihtyvyydellä $1{,}20\,\text{m/s}^2$. |
+| 582 | Jokainen ratkaisu alkaa voimakuviosta, ja oppilas valitsee kysymyksen mukaan liikeyhtälön tai energiaperiaatteen: hississä vaaka mittaa tukivoimaa $N = m(g + a)$, rajanopeudella ilmanvastuksen työ on $-mgh$, ja suoralla rinteellä liukukitkan työ $-\mu mgx$ riippuu vaakamatkasta, joten pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta. | Jokainen ratkaisu alkaa voimakuviosta, ja opiskelija valitsee kysymyksen mukaan liikeyhtälön tai energiaperiaatteen: hississä vaaka mittaa tukivoimaa $N = m(g + a)$, rajanopeudella ilmanvastuksen työ on $-mgh$, ja suoralla rinteellä liukukitkan työ $-\mu mgx$ riippuu vaakamatkasta, joten pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta. |
+| 583 | Tutki-vaiheen taulukossa $30^\circ$:n rinteeltä tuleva pulkka on juurella nopeudessa $9{,}87\,\text{m/s}$ ja $10^\circ$:n rinteeltä tuleva vain $7{,}14\,\text{m/s}$. | Tutki-vaiheen taulukossa $30^\circ$:n rinteeltä tulevan pulkan nopeus juurella on $9{,}87\,\text{m/s}$ ja $10^\circ$:n rinteeltä tulevan vain $7{,}14\,\text{m/s}$. |
+| 584 | Tämä pätisi ilman kitkaa: silloin kumpikin olisi juurella nopeudessa $\sqrt{2gh}$. Kitka kuitenkin tekee negatiivista työtä koko rinteen matkalla, ja taulukossa juurinopeudet eroavat selvästi. | Tämä pätisi ilman kitkaa: silloin kummankin nopeus juurella olisi $\sqrt{2gh}$. Kitka kuitenkin tekee negatiivista työtä koko rinteen matkalla, ja taulukossa nopeudet rinteen juurella eroavat selvästi. |
+| 585 | Taulukossa juurinopeudet eivät ole samat. | Taulukossa nopeudet rinteen juurella eivät ole samat. |
+| 586 | Vastaus kertoo, että vaaka mittaa tukivoimaa ja että lukema on painoa suurempi, kun kiihtyvyys osoittaa ylös, ja pienempi, kun se osoittaa alas, mutta tasaisella nopeudella sama kuin levossa. Vastaus käyttää kuvaajan lukuja, esimerkiksi $650\,\text{N}$ lähdössä ja noin $589\,\text{N}$ tasaisella nopeudella. Vastaus selittää, että jyrkässä rinteessä kitka tekee vähemmän negatiivista työtä, koska tukivoima ja kitka ovat pienempiä ja matka lyhyempi. Vastaus toteaa taulukosta, että $x_1 + x_2$ on joka rivillä $60\,\text{m}$, ja kertoo, että taulukon luvut ovat mallin arvoja. | Kerroin, että vaaka mittaa tukivoimaa ja että lukema on painoa suurempi, kun kiihtyvyys osoittaa ylös, ja pienempi, kun se osoittaa alas, mutta tasaisella nopeudella sama kuin levossa. Käytin kuvaajan lukuja, esimerkiksi $650\,\text{N}$ lähdössä ja noin $589\,\text{N}$ tasaisella nopeudella. Selitin, että jyrkässä rinteessä kitka tekee vähemmän negatiivista työtä, koska tukivoima ja kitka ovat pienempiä ja matka lyhyempi. Totesin taulukosta, että $x_1 + x_2$ on joka rivillä $60\,\text{m}$, ja kerroin, että taulukon luvut ovat mallin arvoja. |
+| 587 | Keskimääräinen ilmanvastus on $45\,\text{kJ} / 40\,\text{m} \approx 1{,}1\,\text{kN}$, noin $1{,}5$-kertainen paino ($765\,\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä. | Keskimääräinen ilmanvastus on $45\,\text{kJ} / 40\,\text{m} \approx 1{,}1\,\text{kN}$, noin $1{,}5$ kertaa painon ($765\,\text{N}$) suuruinen, joten hyppääjä hidastuu, kuten tehtävässä. |
+| 588 | Enemmän kuin $60\,\text{kg}$ sitä enemmän, mitä nopeammin hissi liikkuu. | Enemmän kuin $60\,\text{kg}$, ja sitä enemmän, mitä nopeammin hissi liikkuu. |
+| 589 | Hissi lähtee alaspäin ja kiihtyy $1{,}20\,\text{m/s}^2$. | Hissi lähtee alaspäin ja kiihtyy kiihtyvyydellä $1{,}20\,\text{m/s}^2$. |
 
 ## fi/FY4/fy4-16/lesson.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 589 | Kun hissi lähtee ylös ja kiihtyy $1{,}0\,\text{m/s}^2$, $60{,}0\,\text{kg}$:n ihmisen tukivoima on $649\,\text{N}$ eli pyöristettynä $650\,\text{N}$ kuten kuvaajassa, ja vaaka näyttää $66\,\text{kg}$. | Kun hissi lähtee ylös ja kiihtyy kiihtyvyydellä $1{,}0\,\text{m/s}^2$, $60{,}0\,\text{kg}$:n ihmisen tukivoima on $649\,\text{N}$ eli pyöristettynä $650\,\text{N}$ kuten kuvaajassa, ja vaaka näyttää $66\,\text{kg}$. |
-| 590 | **Yksikkömuunnokset.** Ei tarvita: suureet ovat SI-yksiköissä, kitkakerroin on yksikötön ja kulma on asteina laskimen asteasetuksella. | **Yksikkömuunnokset.** Ei tarvita: suureet ovat SI-yksiköissä, kitkakerroin on yksikötön ja kulma syötetään laskimeen asteina. |
-| 591 | Levosta korkeudelta $h$ lähtenyt pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata on suorista osuuksista, kitkakerroin on sama koko matkalla, muut voimat eivät tee työtä eikä osuuksien liitoskohdissa häviä energiaa. | Levosta korkeudelta $h$ lähtenyt pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata koostuu suorista osuuksista, kitkakerroin on sama koko matkalla, muut voimat eivät tee työtä eikä osuuksien liitoskohdissa häviä energiaa. |
+| 590 | Kun hissi lähtee ylös ja kiihtyy $1{,}0\,\text{m/s}^2$, $60{,}0\,\text{kg}$:n ihmisen tukivoima on $649\,\text{N}$ eli pyöristettynä $650\,\text{N}$ kuten kuvaajassa, ja vaaka näyttää $66\,\text{kg}$. | Kun hissi lähtee ylös ja kiihtyy kiihtyvyydellä $1{,}0\,\text{m/s}^2$, $60{,}0\,\text{kg}$:n ihmisen tukivoima on $649\,\text{N}$ eli pyöristettynä $650\,\text{N}$ kuten kuvaajassa, ja vaaka näyttää $66\,\text{kg}$. |
+| 591 | **Yksikkömuunnokset.** Ei tarvita: suureet ovat SI-yksiköissä, kitkakerroin on yksikötön ja kulma on asteina laskimen asteasetuksella. | **Yksikkömuunnokset.** Ei tarvita: suureet ovat SI-yksiköissä, kitkakerroin on yksikötön ja kulma syötetään laskimeen asteina. |
+| 592 | Levosta korkeudelta $h$ lähtenyt pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata on suorista osuuksista, kitkakerroin on sama koko matkalla, muut voimat eivät tee työtä eikä osuuksien liitoskohdissa häviä energiaa. | Levosta korkeudelta $h$ lähtenyt pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata koostuu suorista osuuksista, kitkakerroin on sama koko matkalla, muut voimat eivät tee työtä eikä osuuksien liitoskohdissa häviä energiaa. |
 
 ## fi/FY4/fy4-16/meta.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 592 | Voimakuvio: soveltavan tunnin tilanteissa oppilas piirtää voimakuvion itse ennen liikeyhtälöä. | Voimakuvio: soveltavan tunnin tilanteissa opiskelija piirtää voimakuvion itse ennen liikeyhtälöä. |
+| 593 | Voimakuvio: soveltavan tunnin tilanteissa oppilas piirtää voimakuvion itse ennen liikeyhtälöä. | Voimakuvio: soveltavan tunnin tilanteissa opiskelija piirtää voimakuvion itse ennen liikeyhtälöä. |
 
 ## fi/FY4/fy4-17/exercises/exercises.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 593 | Oppilas laski nosteen näin: "Noste on syrjäytetyn veden paino, joten $F_\text{noste} = \rho V g = 19{,}6\,\text{N}$." ¶  ¶ Etsi oppilaan ajatusvirhe ja laske noste oikein. | Opiskelija laski nosteen näin: "Noste on syrjäytetyn veden paino, joten $F_\text{noste} = \rho V g = 19{,}6\,\text{N}$." ¶  ¶ Etsi opiskelijan ajatusvirhe ja laske noste oikein. |
-| 594 | Kuvaajassa on vaa'an lukema $T$ sen mukaan, kuinka syvällä kappaleen alapinta on veden pinnan alapuolella. | Kuvaajassa on vaa'an lukema $T$ kappaleen alapinnan syvyyden funktiona. Syvyys mitataan veden pinnasta. |
-| 595 | Joessa vesi on makeaa ja meressä suolaista, jolloin meriveden tiheys on $1{,}02 \cdot 10^3\,\text{kg/m}^3$ eli hieman makeaa vettä suurempi. | Joessa vesi on makeaa ja meressä suolaista. Meriveden tiheys on $1{,}02 \cdot 10^3\,\text{kg/m}^3$ eli hieman suurempi kuin makean veden. |
-| 596 | Suolaisen veden tiheys on suurempi, joten sama paino kannatetaan pienemmällä syrjäytetyllä tilavuudella. Noste on edelleen yhtä suuri kuin laivan paino, mutta laiva ei tarvitse yhtä syvää upotusta. | Suolaisen veden tiheys on suurempi, joten laivan paino kumoutuu jo pienemmällä syrjäytetyllä tilavuudella. Noste on edelleen yhtä suuri kuin laivan paino, mutta laivan ei tarvitse olla yhtä syvällä. |
-| 597 | Kuution sivu on $0{,}200\,\text{m}$, ja se on kokonaan veden alla niin, että yläpinta on $0{,}150\,\text{m}$ syvyydessä. | Kuution sivu on $0{,}200\,\text{m}$, ja se on kokonaan veden alla niin, että yläpinta on $0{,}150\,\text{m}$:n syvyydessä. |
+| 594 | Oppilas laski nosteen näin: "Noste on syrjäytetyn veden paino, joten $F_\text{noste} = \rho V g = 19{,}6\,\text{N}$." ¶  ¶ Etsi oppilaan ajatusvirhe ja laske noste oikein. | Opiskelija laski nosteen näin: "Noste on syrjäytetyn veden paino, joten $F_\text{noste} = \rho V g = 19{,}6\,\text{N}$." ¶  ¶ Etsi opiskelijan ajatusvirhe ja laske noste oikein. |
+| 595 | Kuvaajassa on vaa'an lukema $T$ sen mukaan, kuinka syvällä kappaleen alapinta on veden pinnan alapuolella. | Kuvaajassa on vaa'an lukema $T$ kappaleen alapinnan syvyyden funktiona. Syvyys mitataan veden pinnasta. |
+| 596 | Joessa vesi on makeaa ja meressä suolaista, jolloin meriveden tiheys on $1{,}02 \cdot 10^3\,\text{kg/m}^3$ eli hieman makeaa vettä suurempi. | Joessa vesi on makeaa ja meressä suolaista. Meriveden tiheys on $1{,}02 \cdot 10^3\,\text{kg/m}^3$ eli hieman suurempi kuin makean veden. |
+| 597 | Suolaisen veden tiheys on suurempi, joten sama paino kannatetaan pienemmällä syrjäytetyllä tilavuudella. Noste on edelleen yhtä suuri kuin laivan paino, mutta laiva ei tarvitse yhtä syvää upotusta. | Suolaisen veden tiheys on suurempi, joten laivan paino kumoutuu jo pienemmällä syrjäytetyllä tilavuudella. Noste on edelleen yhtä suuri kuin laivan paino, mutta laivan ei tarvitse olla yhtä syvällä. |
+| 598 | Kuution sivu on $0{,}200\,\text{m}$, ja se on kokonaan veden alla niin, että yläpinta on $0{,}150\,\text{m}$ syvyydessä. | Kuution sivu on $0{,}200\,\text{m}$, ja se on kokonaan veden alla niin, että yläpinta on $0{,}150\,\text{m}$:n syvyydessä. |
 
 ## fi/FY4/fy4-17/exercises/solutions.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 598 | **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$ ja oppilaan virhe | **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$ ja opiskelijan virhe |
-| 599 | Oppilas käytti koko tilavuutta $V$, vaikka kelluva kappale syrjäyttää vain veden alla olevan osansa verran. Oppilaan tulos olisi oikea vain kokonaan veden alla olevalle kappaleelle. | Opiskelija käytti koko tilavuutta $V$, vaikka kelluva kappale syrjäyttää vain veden alla olevan osansa verran. Opiskelijan tulos olisi oikea vain kokonaan veden alla olevalle kappaleelle. |
-| 600 | Oppilaan virhe oli käyttää koko tilavuutta syrjäytetyn tilavuuden tilalla; hänen tuloksensa $19{,}6\,\text{N}$ on kaksinkertainen. | Opiskelijan virhe oli käyttää koko tilavuutta syrjäytetyn tilavuuden tilalla; hänen tuloksensa $19{,}6\,\text{N}$ on kaksinkertainen. |
-| 601 | Lautan massaa ei ole annettu, joten nuolten pituus on yhtä suuri mutta ei mitoitettu. | Lautan massaa ei ole annettu, joten nuolet piirretään yhtä pitkiksi, mutta niiden pituus ei perustu laskettuun arvoon. |
-| 602 | Metrin syvyys on sopiva painavalle, mutta matalalle proomulle. | Metrin syvyys on sopiva painavalle mutta matalalle proomulle. |
-| 603 | Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on pienempi, noin kaksi prosenttia. | Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on noin kaksi prosenttia pienempi. |
-| 604 | **Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja helium painaa siitä vain noin $1{,}8\,\text{kg}$. | **Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja sama tilavuus heliumia vain noin $1{,}8\,\text{kg}$. |
-| 605 | Kuorman massa $9{,}1\,\text{kg}$ on tällainen. | Kuorman massa $9{,}1\,\text{kg}$ sopii tähän. |
-| 606 | Jäävuoren massaa ei ole annettu, joten nuolten pituus on yhtä suuri mutta ei mitoitettu. | Jäävuoren massaa ei ole annettu, joten nuolet piirretään yhtä pitkiksi, mutta niiden pituus ei perustu laskettuun arvoon. |
-| 607 | Massaa ei ole annettu, joten nuolten pituus on yhtä suuri mutta ei mitoitettu. | Massaa ei ole annettu, joten nuolet piirretään yhtä pitkiksi, mutta niiden pituus ei perustu laskettuun arvoon. |
-| 608 | **Järkevyys:** Noste on $\dfrac{1000}{600} = 1{,}67$ kertaa paino, joten kokonaisvoima on $0{,}67$ kertaa paino ja kiihtyvyys on $0{,}67g \approx 6{,}5\,\text{m/s}^2$. | **Järkevyys:** Noste on $\dfrac{1000}{600} = 1{,}67$ kertaa painon suuruinen, joten kokonaisvoima on $0{,}67$ kertaa painon suuruinen ja kiihtyvyys on $0{,}67g \approx 6{,}5\,\text{m/s}^2$. |
+| 599 | **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$ ja oppilaan virhe | **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$ ja opiskelijan virhe |
+| 600 | Oppilas käytti koko tilavuutta $V$, vaikka kelluva kappale syrjäyttää vain veden alla olevan osansa verran. Oppilaan tulos olisi oikea vain kokonaan veden alla olevalle kappaleelle. | Opiskelija käytti koko tilavuutta $V$, vaikka kelluva kappale syrjäyttää vain veden alla olevan osansa verran. Opiskelijan tulos olisi oikea vain kokonaan veden alla olevalle kappaleelle. |
+| 601 | Oppilaan virhe oli käyttää koko tilavuutta syrjäytetyn tilavuuden tilalla; hänen tuloksensa $19{,}6\,\text{N}$ on kaksinkertainen. | Opiskelijan virhe oli käyttää koko tilavuutta syrjäytetyn tilavuuden tilalla; hänen tuloksensa $19{,}6\,\text{N}$ on kaksinkertainen. |
+| 602 | Lautan massaa ei ole annettu, joten nuolten pituus on yhtä suuri mutta ei mitoitettu. | Lautan massaa ei ole annettu, joten nuolet piirretään yhtä pitkiksi, mutta niiden pituus ei perustu laskettuun arvoon. |
+| 603 | Metrin syvyys on sopiva painavalle, mutta matalalle proomulle. | Metrin syvyys on sopiva painavalle mutta matalalle proomulle. |
+| 604 | Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on pienempi, noin kaksi prosenttia. | Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on noin kaksi prosenttia pienempi. |
+| 605 | **Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja helium painaa siitä vain noin $1{,}8\,\text{kg}$. | **Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja sama tilavuus heliumia vain noin $1{,}8\,\text{kg}$. |
+| 606 | Kuorman massa $9{,}1\,\text{kg}$ on tällainen. | Kuorman massa $9{,}1\,\text{kg}$ sopii tähän. |
+| 607 | Jäävuoren massaa ei ole annettu, joten nuolten pituus on yhtä suuri mutta ei mitoitettu. | Jäävuoren massaa ei ole annettu, joten nuolet piirretään yhtä pitkiksi, mutta niiden pituus ei perustu laskettuun arvoon. |
+| 608 | Massaa ei ole annettu, joten nuolten pituus on yhtä suuri mutta ei mitoitettu. | Massaa ei ole annettu, joten nuolet piirretään yhtä pitkiksi, mutta niiden pituus ei perustu laskettuun arvoon. |
+| 609 | **Järkevyys:** Noste on $\dfrac{1000}{600} = 1{,}67$ kertaa paino, joten kokonaisvoima on $0{,}67$ kertaa paino ja kiihtyvyys on $0{,}67g \approx 6{,}5\,\text{m/s}^2$. | **Järkevyys:** Noste on $\dfrac{1000}{600} = 1{,}67$ kertaa painon suuruinen, joten kokonaisvoima on $0{,}67$ kertaa painon suuruinen ja kiihtyvyys on $0{,}67g \approx 6{,}5\,\text{m/s}^2$. |
 
 ## fi/FY4/fy4-17/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 609 | Noste otetaan mukaan voimakuvioon ja liikeyhtälöön: simulaatiosta nähdään, että noste on syrjäytetyn nesteen paino ja riippuu syrjäytetystä tilavuudesta eikä kappaleen aineesta, että kelluvalla kappaleella $F_\text{noste} = G$ ja veden alla on tiheyksien suhteen verran tilavuutta ja että kokonaan veden alla noste ei riipu syvyydestä. | Noste otetaan mukaan voimakuvioon ja liikeyhtälöön: simulaatiosta nähdään, että noste on syrjäytetyn nesteen paino ja riippuu syrjäytetystä tilavuudesta eikä kappaleen aineesta, että kelluvalla kappaleella $F_\text{noste} = G$ ja veden alla oleva osuus tilavuudesta on tiheyksien suhde ja että kokonaan veden alla noste ei riipu syvyydestä. |
-| 610 | Kellumisessa noste on yhtä suuri kuin paino, ja siitä seuraa, että veden alla on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$. | Kellumisessa noste on yhtä suuri kuin paino, ja siitä seuraa, että veden alla oleva osuus on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$. |
-| 611 | Veden alla on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$, eli $45\,\%$. | Veden alla oleva osuus on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$, eli $45\,\%$. |
-| 612 | Noste pienenee, koska kuutio on vaikeampi pitää paikallaan. | Noste pienenee, koska kuutiota on vaikeampi pitää paikallaan. |
-| 613 | *Alusta* palauttaa kuution lähtöön. | *Alusta* palauttaa kuution lähtötilanteeseen. |
-| 614 | Alkutila valitsee veden, kuution tilavuuden $1{,}0\,\text{dm}^3$ ja tangon, joka pitää kuution kokonaan veden alla. | Paina *Alkutila*: nesteenä on vesi, kuution tilavuus on $1{,}0\,\text{dm}^3$ ja tanko pitää kuution kokonaan veden alla. |
-| 615 | Paino sen sijaan vaihtelee, ja tangon voima on painon ja nosteen erotus: mäntykuution tanko painaa alas ja teräskuution tanko vetää ylös. | Paino sen sijaan vaihtelee, ja tangon voima on painon ja nosteen erotus: tanko painaa mäntykuutiota alas ja vetää teräskuutiota ylös. |
-| 616 | Alkutila valitsee veden, tilavuuden $1{,}0\,\text{dm}^3$ ja vapautuksen veden pinnalta. | Paina *Alkutila*: nesteenä on vesi, kuution tilavuus on $1{,}0\,\text{dm}^3$ ja kuutio vapautetaan veden pinnalta. |
-| 617 | Kelluvalla kuutiolla noste on painon suuruinen, ja veden alla on tiheyksien suhteen verran tilavuutta. | Kelluvalla kuutiolla noste on painon suuruinen, ja veden alla oleva osuus tilavuudesta on tiheyksien suhde. |
-| 618 | Alkutila valitsee alumiinikuution, veden ja tangon. | Paina *Alkutila*: valittuina ovat alumiinikuutio, vesi ja tanko. |
-| 619 | Alkutila valitsee teräskuution ja vapauttamisen veden pinnalta. | Paina *Alkutila*: valittuna on teräskuutio, joka vapautetaan veden pinnalta. |
-| 620 | Elohopean tiheys on suurempi kuin teräksen, joten noste on painon suuruinen jo osittain upoksissa. | Elohopean tiheys on suurempi kuin teräksen, joten noste on painon suuruinen jo silloin, kun kuutio on osittain upoksissa. |
-| 621 | Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\,\text{N}$, suurempi kuin paino $76{,}5\,\text{N}$. | Elohopeassa nostetta on paljon, koska elohopea on tiheää: jos koko kuutio olisi upoksissa, noste olisi $133\,\text{N}$, suurempi kuin paino $76{,}5\,\text{N}$. |
-| 622 | Vastaus kertoo, että noste on syrjäytetyn veden paino ja riippuu syrjäytetystä tilavuudesta eikä kuution aineesta tai painosta; omana lukemana esimerkiksi sama noste $9{,}81\,\text{N}$ männyllä ja teräksellä. Vastaus kertoo, että kelluvalla kuutiolla noste on yhtä suuri kuin paino ja kokonaisvoima on nolla. Vastaus kertoo, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, omalla simulaation lukemalla perusteltuna (männyllä $45{,}0\,\%$, jäällä $91{,}7\,\%$). Vastaus selittää, miksi alumiinikuutio ei kellu: sen paino on suurempi kuin noste silloinkin, kun kuutio on kokonaan veden alla. | Kerroin, että noste on syrjäytetyn veden paino ja riippuu syrjäytetystä tilavuudesta eikä kuution aineesta tai painosta, ja käytin omaa lukemaani, esimerkiksi samaa nostetta $9{,}81\,\text{N}$ männyllä ja teräksellä. Kerroin, että kelluvalla kuutiolla noste on yhtä suuri kuin paino ja kokonaisvoima on nolla. Kerroin, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, ja perustelin sen simulaation lukemalla (männyllä $45{,}0\,\%$, jäällä $91{,}7\,\%$). Selitin, miksi alumiinikuutio ei kellu: sen paino on suurempi kuin noste silloinkin, kun kuutio on kokonaan veden alla. |
-| 623 | Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste vastaa kokonaisuutta $\rho V$. | Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste kannattelee veneen ja kuorman yhteistä massaa, joka on $\rho V$. |
+| 610 | Noste otetaan mukaan voimakuvioon ja liikeyhtälöön: simulaatiosta nähdään, että noste on syrjäytetyn nesteen paino ja riippuu syrjäytetystä tilavuudesta eikä kappaleen aineesta, että kelluvalla kappaleella $F_\text{noste} = G$ ja veden alla on tiheyksien suhteen verran tilavuutta ja että kokonaan veden alla noste ei riipu syvyydestä. | Noste otetaan mukaan voimakuvioon ja liikeyhtälöön: simulaatiosta nähdään, että noste on syrjäytetyn nesteen paino ja riippuu syrjäytetystä tilavuudesta eikä kappaleen aineesta, että kelluvalla kappaleella $F_\text{noste} = G$ ja veden alla oleva osuus tilavuudesta on tiheyksien suhde ja että kokonaan veden alla noste ei riipu syvyydestä. |
+| 611 | Kellumisessa noste on yhtä suuri kuin paino, ja siitä seuraa, että veden alla on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$. | Kellumisessa noste on yhtä suuri kuin paino, ja siitä seuraa, että veden alla oleva osuus on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$. |
+| 612 | Veden alla on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$, eli $45\,\%$. | Veden alla oleva osuus on tiheyksien suhde $\dfrac{450}{1000} = 0{,}45$, eli $45\,\%$. |
+| 613 | Noste pienenee, koska kuutio on vaikeampi pitää paikallaan. | Noste pienenee, koska kuutiota on vaikeampi pitää paikallaan. |
+| 614 | *Alusta* palauttaa kuution lähtöön. | *Alusta* palauttaa kuution lähtötilanteeseen. |
+| 615 | Alkutila valitsee veden, kuution tilavuuden $1{,}0\,\text{dm}^3$ ja tangon, joka pitää kuution kokonaan veden alla. | Paina *Alkutila*: nesteenä on vesi, kuution tilavuus on $1{,}0\,\text{dm}^3$ ja tanko pitää kuution kokonaan veden alla. |
+| 616 | Paino sen sijaan vaihtelee, ja tangon voima on painon ja nosteen erotus: mäntykuution tanko painaa alas ja teräskuution tanko vetää ylös. | Paino sen sijaan vaihtelee, ja tangon voima on painon ja nosteen erotus: tanko painaa mäntykuutiota alas ja vetää teräskuutiota ylös. |
+| 617 | Alkutila valitsee veden, tilavuuden $1{,}0\,\text{dm}^3$ ja vapautuksen veden pinnalta. | Paina *Alkutila*: nesteenä on vesi, kuution tilavuus on $1{,}0\,\text{dm}^3$ ja kuutio vapautetaan veden pinnalta. |
+| 618 | Kelluvalla kuutiolla noste on painon suuruinen, ja veden alla on tiheyksien suhteen verran tilavuutta. | Kelluvalla kuutiolla noste on painon suuruinen, ja veden alla oleva osuus tilavuudesta on tiheyksien suhde. |
+| 619 | Alkutila valitsee alumiinikuution, veden ja tangon. | Paina *Alkutila*: valittuina ovat alumiinikuutio, vesi ja tanko. |
+| 620 | Alkutila valitsee teräskuution ja vapauttamisen veden pinnalta. | Paina *Alkutila*: valittuna on teräskuutio, joka vapautetaan veden pinnalta. |
+| 621 | Elohopean tiheys on suurempi kuin teräksen, joten noste on painon suuruinen jo osittain upoksissa. | Elohopean tiheys on suurempi kuin teräksen, joten noste on painon suuruinen jo silloin, kun kuutio on osittain upoksissa. |
+| 622 | Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\,\text{N}$, suurempi kuin paino $76{,}5\,\text{N}$. | Elohopeassa nostetta on paljon, koska elohopea on tiheää: jos koko kuutio olisi upoksissa, noste olisi $133\,\text{N}$, suurempi kuin paino $76{,}5\,\text{N}$. |
+| 623 | Vastaus kertoo, että noste on syrjäytetyn veden paino ja riippuu syrjäytetystä tilavuudesta eikä kuution aineesta tai painosta; omana lukemana esimerkiksi sama noste $9{,}81\,\text{N}$ männyllä ja teräksellä. Vastaus kertoo, että kelluvalla kuutiolla noste on yhtä suuri kuin paino ja kokonaisvoima on nolla. Vastaus kertoo, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, omalla simulaation lukemalla perusteltuna (männyllä $45{,}0\,\%$, jäällä $91{,}7\,\%$). Vastaus selittää, miksi alumiinikuutio ei kellu: sen paino on suurempi kuin noste silloinkin, kun kuutio on kokonaan veden alla. | Kerroin, että noste on syrjäytetyn veden paino ja riippuu syrjäytetystä tilavuudesta eikä kuution aineesta tai painosta, ja käytin omaa lukemaani, esimerkiksi samaa nostetta $9{,}81\,\text{N}$ männyllä ja teräksellä. Kerroin, että kelluvalla kuutiolla noste on yhtä suuri kuin paino ja kokonaisvoima on nolla. Kerroin, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, ja perustelin sen simulaation lukemalla (männyllä $45{,}0\,\%$, jäällä $91{,}7\,\%$). Selitin, miksi alumiinikuutio ei kellu: sen paino on suurempi kuin noste silloinkin, kun kuutio on kokonaan veden alla. |
+| 624 | Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste vastaa kokonaisuutta $\rho V$. | Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste kannattelee veneen ja kuorman yhteistä massaa, joka on $\rho V$. |
 
 ## fi/FY4/fy4-17/lesson.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 624 | Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittaessa lanka tai pohja ja liikkuvaan kappaleeseen nesteen vastus. | Nesteessä olevaan kappaleeseen vaikuttavat paino ja noste. Lisäksi siihen voi vaikuttaa lanka tai pohja, ja liikkuvaan kappaleeseen vaikuttaa myös nesteen vastus. |
-| 625 | Jos noste ja paino ovat yhtä suuret, kokonaan veden alla oleva levossa oleva kappale pysyy paikallaan; sen keskitiheys on sama kuin nesteen. Voimat määräävät kiihtyvyyden suunnan, eivät aina sen hetken liikesuuntaa. | Jos noste ja paino ovat yhtä suuret, kokonaan veden alla levossa oleva kappale pysyy paikallaan; sen keskitiheys on sama kuin nesteen. Voimat määräävät kiihtyvyyden suunnan, mutta kappale voi hetkellisesti liikkua toiseen suuntaan. |
-| 626 | Jos kappale vapautetaan, liikeyhtälö on heti vapautushetkellä, kun nesteen vastus on vielä nolla, $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös: tiheämpi kuin neste uppoaa ja harvempi nousee. | Jos kappale vapautetaan, liikeyhtälö on heti vapautushetkellä, kun nesteen vastus on vielä nolla, $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös: nestettä tiheämpi kappale uppoaa ja harvempi nousee. |
-| 627 | Se ei riipu kappaleen aineesta, eikä syvyydestä, kun kappale on kokonaan nesteessä ja nesteen tiheys ja $g$ ovat vakiot. | Se ei riipu kappaleen aineesta eikä syvyydestä, kun kappale on kokonaan nesteessä ja nesteen tiheys ja $g$ ovat vakiot. |
+| 625 | Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittaessa lanka tai pohja ja liikkuvaan kappaleeseen nesteen vastus. | Nesteessä olevaan kappaleeseen vaikuttavat paino ja noste. Lisäksi siihen voi vaikuttaa lanka tai pohja, ja liikkuvaan kappaleeseen vaikuttaa myös nesteen vastus. |
+| 626 | Jos noste ja paino ovat yhtä suuret, kokonaan veden alla oleva levossa oleva kappale pysyy paikallaan; sen keskitiheys on sama kuin nesteen. Voimat määräävät kiihtyvyyden suunnan, eivät aina sen hetken liikesuuntaa. | Jos noste ja paino ovat yhtä suuret, kokonaan veden alla levossa oleva kappale pysyy paikallaan; sen keskitiheys on sama kuin nesteen. Voimat määräävät kiihtyvyyden suunnan, mutta kappale voi hetkellisesti liikkua toiseen suuntaan. |
+| 627 | Jos kappale vapautetaan, liikeyhtälö on heti vapautushetkellä, kun nesteen vastus on vielä nolla, $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös: tiheämpi kuin neste uppoaa ja harvempi nousee. | Jos kappale vapautetaan, liikeyhtälö on heti vapautushetkellä, kun nesteen vastus on vielä nolla, $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös: nestettä tiheämpi kappale uppoaa ja harvempi nousee. |
+| 628 | Se ei riipu kappaleen aineesta, eikä syvyydestä, kun kappale on kokonaan nesteessä ja nesteen tiheys ja $g$ ovat vakiot. | Se ei riipu kappaleen aineesta eikä syvyydestä, kun kappale on kokonaan nesteessä ja nesteen tiheys ja $g$ ovat vakiot. |
 
 ## fi/FY4/koe/solutions.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 628 | Nopeus on verrannollinen korkeuden neliöjuureen: nelinkertainen korkeus antaa $\sqrt{4} = 2$ kertaa suuremman nopeuden eli $2v$. | Nopeus on verrannollinen korkeuden neliöjuureen: nelinkertainen korkeus antaa $\sqrt{4} = 2$ kertaa niin suuren nopeuden eli $2v$. |
-| 629 | Vastaus $53\,\text{N}$ unohtaa nosteen, $20\,\text{N}$ on pelkkä noste, ja $73\,\text{N}$ syntyy, jos noste lasketaan painon kanssa samaan suuntaan. | Vastaus $53\,\text{N}$ syntyy, jos noste unohtuu, $20\,\text{N}$ on pelkkä noste, ja $73\,\text{N}$ syntyy, jos noste lasketaan painon kanssa samaan suuntaan. |
-| 630 | Laatikko hidastuu tien suhteen noin $2{,}9\,\text{m/s}^2$, vähemmän kuin auto. | Laatikon hidastuvuus tien suhteen on noin $2{,}9\,\text{m/s}^2$ eli pienempi kuin auton. |
-| 631 | Nopeus on kuitenkin lausekkeessa $\mu = \tfrac{v^2}{2gs}$ toisessa potenssissa, joten sen osuus kertoimen epävarmuudesta on noin $4\,\%$, kaksi kertaa matkan osuus. | Nopeus on kuitenkin lausekkeessa $\mu = \tfrac{v^2}{2gs}$ toisessa potenssissa, joten sen osuus kertoimen epävarmuudesta on noin $4\,\%$ eli kaksi kertaa niin suuri kuin matkan osuus. |
-| 632 | **Järkevyys:** Liikkuva massa kasvaa $2{,}5$-kertaiseksi, joten nopeus pienenee $2{,}5$-osaan: $1{,}5\,\text{m/s} : 2{,}5 = 0{,}60\,\text{m/s}$. | **Järkevyys:** Liikkuva massa kasvaa $2{,}5$-kertaiseksi, joten uusi nopeus saadaan jakamalla alkuperäinen nopeus luvulla $2{,}5$: $1{,}5\,\text{m/s} : 2{,}5 = 0{,}60\,\text{m/s}$. |
-| 633 | **Järkevyys:** Voima on noin $60$ kertaa päämallin paino $49\,\text{N}$. | **Järkevyys:** Voima on noin $60$ kertaa päämallin painon ($49\,\text{N}$) suuruinen. |
-| 634 | **Periaate:** Nopeus $v$ pysähtyy painuman matkalla $s$. | **Periaate:** Päämalli pysähtyy nopeudesta $v$ painuman matkalla $s$. |
-| 635 | Koska kuvaajan muoto pysyy samana, myös huippuarvo on yhtä monta kertaa keskiarvo kuin mittauksessa. | Koska kuvaajan muoto pysyy samana, myös huippuarvon ja keskiarvon suhde on sama kuin mittauksessa. |
-| 636 | **Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvo. | **Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvon suuruinen. |
-| 637 | **Järkevyys:** Painuma pienenee $2{,}4$-osaan, joten kiihtyvyys kasvaa $2{,}4$-kertaiseksi: $2{,}4 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} = 2280\,\tfrac{\text{m}}{\text{s}^2}$, sama tulos. | **Järkevyys:** Uusi painuma on mitattu painuma jaettuna luvulla $2{,}4$, joten kiihtyvyys kasvaa $2{,}4$-kertaiseksi: $2{,}4 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} = 2280\,\tfrac{\text{m}}{\text{s}^2}$, sama tulos. |
-| 638 | Törmäyksessä pysäytettävä liike-energia kasvaa nopeuden neliössä. | Törmäyksessä pysähtyvän pään liike-energia on verrannollinen nopeuden neliöön. |
+| 629 | Nopeus on verrannollinen korkeuden neliöjuureen: nelinkertainen korkeus antaa $\sqrt{4} = 2$ kertaa suuremman nopeuden eli $2v$. | Nopeus on verrannollinen korkeuden neliöjuureen: nelinkertainen korkeus antaa $\sqrt{4} = 2$ kertaa niin suuren nopeuden eli $2v$. |
+| 630 | Vastaus $53\,\text{N}$ unohtaa nosteen, $20\,\text{N}$ on pelkkä noste, ja $73\,\text{N}$ syntyy, jos noste lasketaan painon kanssa samaan suuntaan. | Vastaus $53\,\text{N}$ syntyy, jos noste unohtuu, $20\,\text{N}$ on pelkkä noste, ja $73\,\text{N}$ syntyy, jos noste lasketaan painon kanssa samaan suuntaan. |
+| 631 | Laatikko hidastuu tien suhteen noin $2{,}9\,\text{m/s}^2$, vähemmän kuin auto. | Laatikon hidastuvuus tien suhteen on noin $2{,}9\,\text{m/s}^2$ eli pienempi kuin auton. |
+| 632 | Nopeus on kuitenkin lausekkeessa $\mu = \tfrac{v^2}{2gs}$ toisessa potenssissa, joten sen osuus kertoimen epävarmuudesta on noin $4\,\%$, kaksi kertaa matkan osuus. | Nopeus on kuitenkin lausekkeessa $\mu = \tfrac{v^2}{2gs}$ toisessa potenssissa, joten sen osuus kertoimen epävarmuudesta on noin $4\,\%$ eli kaksi kertaa niin suuri kuin matkan osuus. |
+| 633 | **Järkevyys:** Liikkuva massa kasvaa $2{,}5$-kertaiseksi, joten nopeus pienenee $2{,}5$-osaan: $1{,}5\,\text{m/s} : 2{,}5 = 0{,}60\,\text{m/s}$. | **Järkevyys:** Liikkuva massa kasvaa $2{,}5$-kertaiseksi, joten uusi nopeus saadaan jakamalla alkuperäinen nopeus luvulla $2{,}5$: $1{,}5\,\text{m/s} : 2{,}5 = 0{,}60\,\text{m/s}$. |
+| 634 | **Järkevyys:** Voima on noin $60$ kertaa päämallin paino $49\,\text{N}$. | **Järkevyys:** Voima on noin $60$ kertaa päämallin painon ($49\,\text{N}$) suuruinen. |
+| 635 | **Periaate:** Nopeus $v$ pysähtyy painuman matkalla $s$. | **Periaate:** Päämalli pysähtyy nopeudesta $v$ painuman matkalla $s$. |
+| 636 | Koska kuvaajan muoto pysyy samana, myös huippuarvo on yhtä monta kertaa keskiarvo kuin mittauksessa. | Koska kuvaajan muoto pysyy samana, myös huippuarvon ja keskiarvon suhde on sama kuin mittauksessa. |
+| 637 | **Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvo. | **Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvon suuruinen. |
+| 638 | **Järkevyys:** Painuma pienenee $2{,}4$-osaan, joten kiihtyvyys kasvaa $2{,}4$-kertaiseksi: $2{,}4 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} = 2280\,\tfrac{\text{m}}{\text{s}^2}$, sama tulos. | **Järkevyys:** Uusi painuma on mitattu painuma jaettuna luvulla $2{,}4$, joten kiihtyvyys kasvaa $2{,}4$-kertaiseksi: $2{,}4 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} = 2280\,\tfrac{\text{m}}{\text{s}^2}$, sama tulos. |
+| 639 | Törmäyksessä pysäytettävä liike-energia kasvaa nopeuden neliössä. | Törmäyksessä pysähtyvän pään liike-energia on verrannollinen nopeuden neliöön. |
 
 ## fi/FY4/koe/tasks.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 639 | Miten vaa'an henkilöön kohdistaman tukivoiman suuruus $N$ suhtautuu henkilön painon suuruuteen $G$ hidastumisen aikana? | Vaaka kohdistaa henkilöön tukivoiman $N$, ja henkilön paino on $G$. Mikä väite voimien suuruuksista pitää paikkansa hidastumisen aikana? |
-| 640 | Miksi turvatyyny suojaa kuljettajan päätä paremmin kuin rattiin osuminen? | Miksi kuljettajan pää vammautuu vähemmän, kun se osuu turvatyynyyn eikä rattiin? |
-| 641 | Määritä vaunun kiihtyvyys sen kiihdyttäessä. | Määritä vaunun kiihtyvyys kiihdytyksen aikana. |
-| 642 | Kuinka suuri kokonaisvoima vaunuun vaikuttaa sen kiihdyttäessä? | Kuinka suuri kokonaisvoima vaunuun vaikuttaa kiihdytyksen aikana? |
-| 643 | Ilmanvastusta laatikkoon ei oteta huomioon. | Laatikkoon vaikuttavaa ilmanvastusta ei oteta huomioon. |
-| 644 | Tässä tehtävässä kypärä läpäisee iskutestin, jos päämallin suurin kiihtyvyys on enintään $2450\,\text{m/s}^2$ eli $250$ kertaa putoamiskiihtyvyys. | Tässä tehtävässä kypärä läpäisee iskutestin, jos päämallin suurin kiihtyvyys on enintään $2450\,\text{m/s}^2$ eli $250$ kertaa putoamiskiihtyvyyden suuruinen. |
-| 645 | $F \approx 3{,}1\,\text{kN}$, noin $60$ kertaa päämallin paino. | $F \approx 3{,}1\,\text{kN}$, noin $60$ kertaa päämallin painon suuruinen. |
+| 640 | Miten vaa'an henkilöön kohdistaman tukivoiman suuruus $N$ suhtautuu henkilön painon suuruuteen $G$ hidastumisen aikana? | Vaaka kohdistaa henkilöön tukivoiman $N$, ja henkilön paino on $G$. Mikä väite voimien suuruuksista pitää paikkansa hidastumisen aikana? |
+| 641 | Miksi turvatyyny suojaa kuljettajan päätä paremmin kuin rattiin osuminen? | Miksi kuljettajan pää vammautuu vähemmän, kun se osuu turvatyynyyn eikä rattiin? |
+| 642 | Määritä vaunun kiihtyvyys sen kiihdyttäessä. | Määritä vaunun kiihtyvyys kiihdytyksen aikana. |
+| 643 | Kuinka suuri kokonaisvoima vaunuun vaikuttaa sen kiihdyttäessä? | Kuinka suuri kokonaisvoima vaunuun vaikuttaa kiihdytyksen aikana? |
+| 644 | Ilmanvastusta laatikkoon ei oteta huomioon. | Laatikkoon vaikuttavaa ilmanvastusta ei oteta huomioon. |
+| 645 | Tässä tehtävässä kypärä läpäisee iskutestin, jos päämallin suurin kiihtyvyys on enintään $2450\,\text{m/s}^2$ eli $250$ kertaa putoamiskiihtyvyys. | Tässä tehtävässä kypärä läpäisee iskutestin, jos päämallin suurin kiihtyvyys on enintään $2450\,\text{m/s}^2$ eli $250$ kertaa putoamiskiihtyvyyden suuruinen. |
+| 646 | $F \approx 3{,}1\,\text{kN}$, noin $60$ kertaa päämallin paino. | $F \approx 3{,}1\,\text{kN}$, noin $60$ kertaa päämallin painon suuruinen. |
 
 ## fi/FY4/rutiinit/fy4-r-energiahavio.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 646 | He lähtevät levosta ja laskevat rinnettä, jonka korkeusero on ${{h}}\,\text{m}$. | Kelkkailija lähtee levosta ja laskee rinnettä, jonka korkeusero on ${{h}}\,\text{m}$. |
-| 647 | **Periaate.** Valitaan nollataso alas. | **Periaate.** Valitaan nollataso laskun alapäähän. |
-| 648 | **Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. | **Järkevyys.** Häviön ja liike-energian summa on yhtä suuri kuin alun potentiaalienergia: ${{a}}\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. |
-| 649 | He lähtevät levosta ja laskevat lumista mäkeä, jonka korkeusero on ${{h}}\,\text{m}$. | Laskija lähtee levosta ja laskee lumista mäkeä, jonka korkeusero on ${{h}}\,\text{m}$. |
-| 650 | **Periaate.** Valitaan nollataso alas. | **Periaate.** Valitaan nollataso laskun alapäähän. |
-| 651 | **Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\cdot1000\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. | **Järkevyys.** Häviön ja liike-energian summa on yhtä suuri kuin alun potentiaalienergia: ${{a}}\cdot1000\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. |
+| 647 | He lähtevät levosta ja laskevat rinnettä, jonka korkeusero on ${{h}}\,\text{m}$. | Kelkkailija lähtee levosta ja laskee rinnettä, jonka korkeusero on ${{h}}\,\text{m}$. |
+| 648 | **Periaate.** Valitaan nollataso alas. | **Periaate.** Valitaan nollataso laskun alapäähän. |
+| 649 | **Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. | **Järkevyys.** Häviön ja liike-energian summa on yhtä suuri kuin alun potentiaalienergia: ${{a}}\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. |
+| 650 | He lähtevät levosta ja laskevat lumista mäkeä, jonka korkeusero on ${{h}}\,\text{m}$. | Laskija lähtee levosta ja laskee lumista mäkeä, jonka korkeusero on ${{h}}\,\text{m}$. |
+| 651 | **Periaate.** Valitaan nollataso alas. | **Periaate.** Valitaan nollataso laskun alapäähän. |
+| 652 | **Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\cdot1000\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. | **Järkevyys.** Häviön ja liike-energian summa on yhtä suuri kuin alun potentiaalienergia: ${{a}}\cdot1000\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$. |
 
 ## fi/FY4/rutiinit/fy4-r-energianopeus.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 652 | alun liike-energia ja potentiaalienergia ovat yhteensä yhtä suuret kuin lopun liike-energia. | alun liike-energian ja potentiaalienergian summa on yhtä suuri kuin lopun liike-energia. |
-| 653 | **Järkevyys.** Nopeus kasvaa korkeuden mukana, mutta ei suoraan: nelinkertainen korkeus antaa kaksinkertaisen nopeuden. | **Järkevyys.** Nopeus kasvaa korkeuden mukana, mutta ei ole siihen suoraan verrannollinen: nelinkertainen korkeus antaa kaksinkertaisen nopeuden. |
+| 653 | alun liike-energia ja potentiaalienergia ovat yhteensä yhtä suuret kuin lopun liike-energia. | alun liike-energian ja potentiaalienergian summa on yhtä suuri kuin lopun liike-energia. |
+| 654 | **Järkevyys.** Nopeus kasvaa korkeuden mukana, mutta ei suoraan: nelinkertainen korkeus antaa kaksinkertaisen nopeuden. | **Järkevyys.** Nopeus kasvaa korkeuden mukana, mutta ei ole siihen suoraan verrannollinen: nelinkertainen korkeus antaa kaksinkertaisen nopeuden. |
 
 ## fi/FY4/rutiinit/fy4-r-kalteva-taso.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 654 | Siksi tukivoima on yhtä suuri kuin painon tätä suuntaa vastaava komponentti $G_y$. | Siksi tukivoima on yhtä suuri kuin painon rinnettä vastaan kohtisuora komponentti $G_y$. |
-| 655 | Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\alpha$ vastakkainen sivu: käytä siniä. | Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\alpha$ vastainen kateetti: käytä siniä. |
-| 656 | Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\alpha$ viereinen sivu: käytä kosinia. | Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\alpha$ viereinen kateetti: käytä kosinia. |
+| 655 | Siksi tukivoima on yhtä suuri kuin painon tätä suuntaa vastaava komponentti $G_y$. | Siksi tukivoima on yhtä suuri kuin painon rinnettä vastaan kohtisuora komponentti $G_y$. |
+| 656 | Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\alpha$ vastakkainen sivu: käytä siniä. | Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\alpha$ vastainen kateetti: käytä siniä. |
+| 657 | Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\alpha$ viereinen sivu: käytä kosinia. | Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\alpha$ viereinen kateetti: käytä kosinia. |
 
 ## fi/FY4/rutiinit/fy4-r-kiihtyva-matka.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 657 | Auton nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Pyöräilijän nopeus on ${{v0}}\,\text{m/s}$, ja hän kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Raitiovaunun nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Kuinka pitkän matkan se kulkee tänä aikana? | Auton nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Pyöräilijän nopeus on ${{v0}}\,\text{m/s}$, ja hän kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Raitiovaunun nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kuinka pitkä on tänä aikana kuljettu matka? |
-| 658 | alkunopeuden suorakulmio ja nopeuden kasvun kolmio. | alkunopeutta vastaavan suorakulmion ja nopeuden kasvua vastaavan kolmion alojen summa. |
-| 659 | Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Kuinka pitkän matkan se kulkee tänä aikana? | Auto lähtee levosta ja kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Pyöräilijä lähtee levosta ja kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kelkka lähtee levosta mäestä ja kiihtyy ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kuinka pitkä on tänä aikana kuljettu matka? |
-| 660 | Matka on $(t, v)$-kuvaajan alle jäävä kolmion ala. | Matka on $(t, v)$-kuvaajan alle jäävän kolmion ala. |
-| 661 | Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ matkan ${{s}}\,\text{m}$. Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ matkan ${{s}}\,\text{m}$. Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ matkan ${{s}}\,\text{m}$. | Auto lähtee levosta ja kiihdyttää ${{s}}\,\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Pyöräilijä lähtee levosta ja kiihdyttää ${{s}}\,\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kelkka lähtee levosta mäestä ja kiihtyy ${{s}}\,\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. |
-| 662 | Kiihtyvän osan ala on kolmio, joten siitä otetaan puolet: $\dfrac{1}{2}at^2$. | Kiihtyvän osan matka on kolmion ala, ja kolmion ala on puolet kannan ja korkeuden tulosta: $\dfrac{1}{2}at^2$. |
-| 663 | Kiihtyvän osan termi on $\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kertautuu vielä ajalla. | Kiihtyvän osan termi on $\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kerrotaan vielä ajalla. |
-| 664 | Levosta lähtevän matka on kolmion ala, joten siitä otetaan puolet: $\dfrac{1}{2}at^2$. | Levosta lähtevän kappaleen matka on kolmion ala, ja kolmion ala on puolet kannan ja korkeuden tulosta: $\dfrac{1}{2}at^2$. |
+| 658 | Auton nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Pyöräilijän nopeus on ${{v0}}\,\text{m/s}$, ja hän kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Raitiovaunun nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Kuinka pitkän matkan se kulkee tänä aikana? | Auton nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Pyöräilijän nopeus on ${{v0}}\,\text{m/s}$, ja hän kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Raitiovaunun nopeus on ${{v0}}\,\text{m/s}$, ja se kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kuinka pitkä on tänä aikana kuljettu matka? |
+| 659 | alkunopeuden suorakulmio ja nopeuden kasvun kolmio. | alkunopeutta vastaavan suorakulmion ja nopeuden kasvua vastaavan kolmion alojen summa. |
+| 660 | Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ ajan ${{t}}\,\text{s}$. Kuinka pitkän matkan se kulkee tänä aikana? | Auto lähtee levosta ja kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Pyöräilijä lähtee levosta ja kiihdyttää ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kelkka lähtee levosta mäestä ja kiihtyy ${{t}}\,\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kuinka pitkä on tänä aikana kuljettu matka? |
+| 661 | Matka on $(t, v)$-kuvaajan alle jäävä kolmion ala. | Matka on $(t, v)$-kuvaajan alle jäävän kolmion ala. |
+| 662 | Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ matkan ${{s}}\,\text{m}$. Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ matkan ${{s}}\,\text{m}$. Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$ matkan ${{s}}\,\text{m}$. | Auto lähtee levosta ja kiihdyttää ${{s}}\,\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Pyöräilijä lähtee levosta ja kiihdyttää ${{s}}\,\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. Kelkka lähtee levosta mäestä ja kiihtyy ${{s}}\,\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\,\text{m/s}^2$. |
+| 663 | Kiihtyvän osan ala on kolmio, joten siitä otetaan puolet: $\dfrac{1}{2}at^2$. | Kiihtyvän osan matka on kolmion ala, ja kolmion ala on puolet kannan ja korkeuden tulosta: $\dfrac{1}{2}at^2$. |
+| 664 | Kiihtyvän osan termi on $\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kertautuu vielä ajalla. | Kiihtyvän osan termi on $\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kerrotaan vielä ajalla. |
+| 665 | Levosta lähtevän matka on kolmion ala, joten siitä otetaan puolet: $\dfrac{1}{2}at^2$. | Levosta lähtevän kappaleen matka on kolmion ala, ja kolmion ala on puolet kannan ja korkeuden tulosta: $\dfrac{1}{2}at^2$. |
 
 ## fi/FY4/rutiinit/fy4-r-kohtaaminen.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 665 | **Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin yksin liikkuvalla kappaleella. | **Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin se aika, jonka yksi kappale tarvitsisi koko välimatkaan. |
-| 666 | **Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matka $d$ nopeamman omalla nopeudella. | **Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matkan $d$ kulkeminen nopeamman kappaleen nopeudella. |
+| 666 | **Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin yksin liikkuvalla kappaleella. | **Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin se aika, jonka yksi kappale tarvitsisi koko välimatkaan. |
+| 667 | **Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matka $d$ nopeamman omalla nopeudella. | **Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matkan $d$ kulkeminen nopeamman kappaleen nopeudella. |
 
 ## fi/FY4/rutiinit/fy4-r-kuvaajanopeus.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 667 | Kärry A jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
-| 668 | Kärry B jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
-| 669 | Kärry A jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
-| 670 | Kärry B jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
-| 671 | Kärry A jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
-| 672 | Kärry B jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
+| 668 | Kärry A jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
+| 669 | Kärry B jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
+| 670 | Kärry A jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
+| 671 | Kärry B jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
+| 672 | Kärry A jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
+| 673 | Kärry B jatkaa samalla nopeudella myös kuvan jälkeen. | Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen. |
 
 ## fi/FY4/rutiinit/fy4-r-kytketyt.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 673 | Laskemalla yhtälöt yhteen $T$ supistuu pois: $m_2g=(m_1+m_2)a$, joten $a=\dfrac{m_2g}{m_1+m_2}$. | Kun yhtälöt lasketaan yhteen, $T$ kumoutuu: $m_2g=(m_1+m_2)a$, joten $a=\dfrac{m_2g}{m_1+m_2}$. |
-| 674 | Yhteenlaskettuina $a=\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\dfrac{m_1m_2g}{m_1+m_2}$. | Kun yhtälöt lasketaan yhteen, saadaan $a=\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\dfrac{m_1m_2g}{m_1+m_2}$. |
+| 674 | Laskemalla yhtälöt yhteen $T$ supistuu pois: $m_2g=(m_1+m_2)a$, joten $a=\dfrac{m_2g}{m_1+m_2}$. | Kun yhtälöt lasketaan yhteen, $T$ kumoutuu: $m_2g=(m_1+m_2)a$, joten $a=\dfrac{m_2g}{m_1+m_2}$. |
+| 675 | Yhteenlaskettuina $a=\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\dfrac{m_1m_2g}{m_1+m_2}$. | Kun yhtälöt lasketaan yhteen, saadaan $a=\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\dfrac{m_1m_2g}{m_1+m_2}$. |
 
 ## fi/FY4/rutiinit/fy4-r-pysahtymismatka.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 675 | Tielle vierii pallo, ja kuljettaja reagoi ${{tr}}\,\text{s}$ kuluttua. | Tielle vierii pallo, ja kuljettaja reagoi ${{tr}}\,\text{s}$:n kuluttua. |
-| 676 | **Periaate.** Reaktioajan ajan nopeus on vakio, ja jarrutuksessa se pienenee tasaisesti nollaan. | **Periaate.** Reaktioaikana nopeus on vakio, ja jarrutuksessa se pienenee tasaisesti nollaan. |
-| 677 | Jarrutusmatkasta puuttuu kerroin 2 nimittäjästä. | Jarrutusmatkan lausekkeen nimittäjästä puuttuu kerroin 2. |
+| 676 | Tielle vierii pallo, ja kuljettaja reagoi ${{tr}}\,\text{s}$ kuluttua. | Tielle vierii pallo, ja kuljettaja reagoi ${{tr}}\,\text{s}$:n kuluttua. |
+| 677 | **Periaate.** Reaktioajan ajan nopeus on vakio, ja jarrutuksessa se pienenee tasaisesti nollaan. | **Periaate.** Reaktioaikana nopeus on vakio, ja jarrutuksessa se pienenee tasaisesti nollaan. |
+| 678 | Jarrutusmatkasta puuttuu kerroin 2 nimittäjästä. | Jarrutusmatkan lausekkeen nimittäjästä puuttuu kerroin 2. |
 
 ## fi/FY4/sovella/solutions.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 678 | Pisteiden pieni heilunta suoran molemmin puolin on mittauksen satunnaista vaihtelua. | Pisteiden pieni hajonta suoran molemmin puolin on mittauksen satunnaista vaihtelua. |
-| 679 | Tukivoima on $y$-akselin suuntaan ja kitka $x$-akselia vastaan. | Tukivoima osoittaa $y$-akselin suuntaan ja kitka $x$-akselin negatiiviseen suuntaan. |
-| 680 | Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on monta kertaa suurempi. | Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on moninkertainen näihin verrattuna. |
-| 681 | Kun se jätetään pois, kaikki hidastava vaikutus lasketaan kitkan ansioksi, ja kumpikin kitkakerroin saadaan todellista suuremmaksi. | Kun se jätetään pois, kaiken hidastavan vaikutuksen oletetaan johtuvan kitkasta, ja kumpikin kitkakerroin saadaan todellista suuremmaksi. |
-| 682 | c-kohdan arvo $0{,}030$ on siis noin $0{,}006$ liian suuri, eli virhe on noin viidesosa c-kohdan arvosta, koska siinä ilmanvastuksen hidastava vaikutus laskettiin kitkan ansioksi. | c-kohdan arvo $0{,}030$ on siis noin $0{,}006$ liian suuri, eli virhe on noin viidesosa c-kohdan arvosta, koska siinä ilmanvastuksen hidastavan vaikutuksen oletettiin johtuvan kitkasta. |
-| 683 | Vastusvoiman työ on oletuksen mukaan sama kuin kevyellä laskijalla, mutta potentiaalienergia on massan mukana suurempi. | Vastusvoiman työ on oletuksen mukaan sama kuin kevyellä laskijalla, mutta potentiaalienergia on suurempi, koska massa on suurempi. |
-| 684 | **Järkevyys:** Nopeus on kevyen laskijan $11{,}2\,\text{m/s}$:n ja kitkattoman mallin $17{,}2\,\text{m/s}$:n välissä, kuten pitääkin: sama vastustyö vie raskaalta laskijalta pienemmän osan energiasta. | **Järkevyys:** Nopeus on kevyen laskijan $11{,}2\,\text{m/s}$:n ja kitkattoman mallin $17{,}2\,\text{m/s}$:n välissä, kuten pitääkin: vastusvoiman työ on sama, joten raskaan laskijan energiasta kuluu siihen pienempi osa. |
-| 685 | - b-kohdassa koko potentiaalienergian ja liike-energian erotus jaetaan korkeudella $15{,}0\,\text{m}$ eikä vastusvoiman kulkemalla matkalla $180\,\text{m}$. | - b-kohdassa potentiaalienergian ja liike-energian erotus jaetaan korkeudella $15{,}0\,\text{m}$ eikä vastusvoiman kulkemalla matkalla $180\,\text{m}$. |
-| 686 | Liike-energia pienenee törmäyksessä noin $158\,\text{kJ}$:sta noin $91\,\text{kJ}$:en: noin $40\,\%$ siitä kuluu peltien rutistumiseen, mikä sopii kimmottomaan törmäykseen. | Liike-energia pienenee törmäyksessä noin $158\,\text{kJ}$:sta noin $91\,\text{kJ}$:een: noin $40\,\%$ siitä kuluu peltien rutistumiseen, mikä sopii kimmottomaan törmäykseen. |
+| 679 | Pisteiden pieni heilunta suoran molemmin puolin on mittauksen satunnaista vaihtelua. | Pisteiden pieni hajonta suoran molemmin puolin on mittauksen satunnaista vaihtelua. |
+| 680 | Tukivoima on $y$-akselin suuntaan ja kitka $x$-akselia vastaan. | Tukivoima osoittaa $y$-akselin suuntaan ja kitka $x$-akselin negatiiviseen suuntaan. |
+| 681 | Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on monta kertaa suurempi. | Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on moninkertainen näihin verrattuna. |
+| 682 | Kun se jätetään pois, kaikki hidastava vaikutus lasketaan kitkan ansioksi, ja kumpikin kitkakerroin saadaan todellista suuremmaksi. | Kun se jätetään pois, kaiken hidastavan vaikutuksen oletetaan johtuvan kitkasta, ja kumpikin kitkakerroin saadaan todellista suuremmaksi. |
+| 683 | c-kohdan arvo $0{,}030$ on siis noin $0{,}006$ liian suuri, eli virhe on noin viidesosa c-kohdan arvosta, koska siinä ilmanvastuksen hidastava vaikutus laskettiin kitkan ansioksi. | c-kohdan arvo $0{,}030$ on siis noin $0{,}006$ liian suuri, eli virhe on noin viidesosa c-kohdan arvosta, koska siinä ilmanvastuksen hidastavan vaikutuksen oletettiin johtuvan kitkasta. |
+| 684 | Vastusvoiman työ on oletuksen mukaan sama kuin kevyellä laskijalla, mutta potentiaalienergia on massan mukana suurempi. | Vastusvoiman työ on oletuksen mukaan sama kuin kevyellä laskijalla, mutta potentiaalienergia on suurempi, koska massa on suurempi. |
+| 685 | **Järkevyys:** Nopeus on kevyen laskijan $11{,}2\,\text{m/s}$:n ja kitkattoman mallin $17{,}2\,\text{m/s}$:n välissä, kuten pitääkin: sama vastustyö vie raskaalta laskijalta pienemmän osan energiasta. | **Järkevyys:** Nopeus on kevyen laskijan $11{,}2\,\text{m/s}$:n ja kitkattoman mallin $17{,}2\,\text{m/s}$:n välissä, kuten pitääkin: vastusvoiman työ on sama, joten raskaan laskijan energiasta kuluu siihen pienempi osa. |
+| 686 | - b-kohdassa koko potentiaalienergian ja liike-energian erotus jaetaan korkeudella $15{,}0\,\text{m}$ eikä vastusvoiman kulkemalla matkalla $180\,\text{m}$. | - b-kohdassa potentiaalienergian ja liike-energian erotus jaetaan korkeudella $15{,}0\,\text{m}$ eikä vastusvoiman kulkemalla matkalla $180\,\text{m}$. |
+| 687 | Liike-energia pienenee törmäyksessä noin $158\,\text{kJ}$:sta noin $91\,\text{kJ}$:en: noin $40\,\%$ siitä kuluu peltien rutistumiseen, mikä sopii kimmottomaan törmäykseen. | Liike-energia pienenee törmäyksessä noin $158\,\text{kJ}$:sta noin $91\,\text{kJ}$:een: noin $40\,\%$ siitä kuluu peltien rutistumiseen, mikä sopii kimmottomaan törmäykseen. |
 
 ## fi/FY4/sovella/tasks.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 687 | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta merkitystä suoran pisteestä, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen. | Luin kulmakertoimen tai muun suureen kuvaajalta kahden suoralle merkityn, kaukana toisistaan olevan pisteen avulla, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen. |
+| 688 | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta merkitystä suoran pisteestä, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen. | Luin kulmakertoimen tai muun suureen kuvaajalta kahden suoralle merkityn, kaukana toisistaan olevan pisteen avulla, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen. |
 
 ## en/FY4/fy4-1/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 688 | The initial state selects case 1, where carts A and B start from the same point. | Press *Set up*: case 1 appears, where carts A and B start from the same point. |
-| 689 | The initial state selects case 2, where cart C starts ahead of A in the positive direction. | Press *Set up*: case 2 appears, where cart C starts ahead of A in the positive direction. |
-| 690 | The initial state selects case 3, where cart D moves towards the origin. | Press *Set up*: case 3 appears, where cart D moves towards the origin. |
+| 689 | The initial state selects case 1, where carts A and B start from the same point. | Press *Set up*: case 1 appears, where carts A and B start from the same point. |
+| 690 | The initial state selects case 2, where cart C starts ahead of A in the positive direction. | Press *Set up*: case 2 appears, where cart C starts ahead of A in the positive direction. |
+| 691 | The initial state selects case 3, where cart D moves towards the origin. | Press *Set up*: case 3 appears, where cart D moves towards the origin. |
 
 ## en/FY4/fy4-3/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 691 | The initial state sets the initial speed to $v_0 = 3.0\,\text{m/s}$ and the surface to carpet. | Press *Set up*: the initial speed is $v_0 = 3.0\,\text{m/s}$ and the surface is carpet. |
+| 692 | The initial state sets the initial speed to $v_0 = 3.0\,\text{m/s}$ and the surface to carpet. | Press *Set up*: the initial speed is $v_0 = 3.0\,\text{m/s}$ and the surface is carpet. |
 
 ## en/FY4/fy4-7/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 692 | The initial state sets the mass to $m = 1.0\,\text{kg}$ and the ramp to gentle without friction, and locks them. | Press *Set up*: the mass is $m = 1.0\,\text{kg}$ and the ramp is gentle and frictionless. You cannot change these in this experiment. |
-| 693 | The initial state sets $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and a frictionless ramp, and locks them. | Press *Set up*: $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and the ramp is frictionless. You cannot change these in this experiment. |
-| 694 | The initial state sets $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and the gentle ramp, and locks them. | Press *Set up*: $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and the ramp is gentle. You cannot change these in this experiment. |
-| 695 | The initial state sets $v_0 = 3.0\,\text{m/s}$ and the gentle ramp without friction, and locks them. | Press *Set up*: $v_0 = 3.0\,\text{m/s}$ and the ramp is gentle and frictionless. You cannot change these in this experiment. |
+| 693 | The initial state sets the mass to $m = 1.0\,\text{kg}$ and the ramp to gentle without friction, and locks them. | Press *Set up*: the mass is $m = 1.0\,\text{kg}$ and the ramp is gentle and frictionless. You cannot change these in this experiment. |
+| 694 | The initial state sets $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and a frictionless ramp, and locks them. | Press *Set up*: $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and the ramp is frictionless. You cannot change these in this experiment. |
+| 695 | The initial state sets $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and the gentle ramp, and locks them. | Press *Set up*: $v_0 = 3.0\,\text{m/s}$, $m = 1.0\,\text{kg}$ and the ramp is gentle. You cannot change these in this experiment. |
+| 696 | The initial state sets $v_0 = 3.0\,\text{m/s}$ and the gentle ramp without friction, and locks them. | Press *Set up*: $v_0 = 3.0\,\text{m/s}$ and the ramp is gentle and frictionless. You cannot change these in this experiment. |
 
 ## en/FY4/fy4-12/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 696 | The initial state chooses case 1, in which the bodies move toward each other. | Press *Set up*: case 1 appears, in which the bodies move toward each other. |
-| 697 | The initial state chooses case 3: the car starts from rest and the cyclist is $16\,\text{m}$ ahead. | Press *Set up*: case 3 appears. The car starts from rest and the cyclist is $16\,\text{m}$ ahead. |
+| 697 | The initial state chooses case 1, in which the bodies move toward each other. | Press *Set up*: case 1 appears, in which the bodies move toward each other. |
+| 698 | The initial state chooses case 3: the car starts from rest and the cyclist is $16\,\text{m}$ ahead. | Press *Set up*: case 3 appears. The car starts from rest and the cyclist is $16\,\text{m}$ ahead. |
 
 ## en/FY4/fy4-13/figures.json
 
@@ -1208,25 +1209,26 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 726 
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 698 | The initial state selects a cart and a hanging mass of $0.50\,\text{kg}$ and weight $4.9\,\text{N}$. | Press *Set up*: a cart and a hanging body appear. The hanging body has a mass of $0.50\,\text{kg}$ and weight $4.9\,\text{N}$. |
-| 699 | The initial state selects two hanging bodies, the mass $m_2$ of one of them is $0.50\,\text{kg}$. | Press *Set up*: two hanging bodies appear. The mass $m_2$ of one of them is $0.50\,\text{kg}$. |
+| 699 | The initial state selects a cart and a hanging mass of $0.50\,\text{kg}$ and weight $4.9\,\text{N}$. | Press *Set up*: a cart and a hanging body appear. The hanging body has a mass of $0.50\,\text{kg}$ and weight $4.9\,\text{N}$. |
+| 700 | The initial state selects two hanging bodies, the mass $m_2$ of one of them is $0.50\,\text{kg}$. | Press *Set up*: two hanging bodies appear. The mass $m_2$ of one of them is $0.50\,\text{kg}$. |
 
 ## en/FY4/fy4-14/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 700 | The initial state chooses the belly-down position and a parachute that is not opened. | Press *Set up*: the jumper is in the belly-down position and the parachute is not opened. |
-| 701 | The initial state chooses the mass $80\,\text{kg}$ and the belly-down position. | Press *Set up*: the mass is $80\,\text{kg}$ and the position is belly-down. |
-| 702 | The initial state chooses the mass $80\,\text{kg}$ and a parachute that is not opened. | Press *Set up*: the mass is $80\,\text{kg}$ and the parachute is not opened. |
+| 701 |  | In the simulation, the parachute can also be opened while the skydiver is falling head first, and then the jolt is much stronger than usual. This is not done in a real jump: before opening the parachute, the skydiver turns belly down and slows down. |
+| 702 | The initial state chooses the belly-down position and a parachute that is not opened. | Press *Set up*: the jumper is in the belly-down position and the parachute is not opened. |
+| 703 | The initial state chooses the mass $80\,\text{kg}$ and the belly-down position. | Press *Set up*: the mass is $80\,\text{kg}$ and the position is belly-down. |
+| 704 | The initial state chooses the mass $80\,\text{kg}$ and a parachute that is not opened. | Press *Set up*: the mass is $80\,\text{kg}$ and the parachute is not opened. |
 
 ## en/FY4/fy4-17/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 703 | The initial state chooses water, a cube volume of $1.0\,\text{dm}^3$ and a rod that holds the cube completely under water. | Press *Set up*: the liquid is water, the volume of the cube is $1.0\,\text{dm}^3$ and a rod holds the cube completely under water. |
-| 704 | The initial state chooses water, a volume of $1.0\,\text{dm}^3$ and release from the surface of the water. | Press *Set up*: the liquid is water, the volume of the cube is $1.0\,\text{dm}^3$ and the cube is released from the surface of the water. |
-| 705 | The initial state chooses an aluminium cube, water and a rod. | Press *Set up*: an aluminium cube, water and the rod are selected. |
-| 706 | The initial state chooses a steel cube and release from the surface of the water. | Press *Set up*: a steel cube is selected, and it is released from the surface of the water. |
+| 705 | The initial state chooses water, a cube volume of $1.0\,\text{dm}^3$ and a rod that holds the cube completely under water. | Press *Set up*: the liquid is water, the volume of the cube is $1.0\,\text{dm}^3$ and a rod holds the cube completely under water. |
+| 706 | The initial state chooses water, a volume of $1.0\,\text{dm}^3$ and release from the surface of the water. | Press *Set up*: the liquid is water, the volume of the cube is $1.0\,\text{dm}^3$ and the cube is released from the surface of the water. |
+| 707 | The initial state chooses an aluminium cube, water and a rod. | Press *Set up*: an aluminium cube, water and the rod are selected. |
+| 708 | The initial state chooses a steel cube and release from the surface of the water. | Press *Set up*: a steel cube is selected, and it is released from the surface of the water. |
 
 ## en/FY4/koe/figures.json
 
@@ -1237,52 +1239,52 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 726 
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 707 | Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\,\text{kg}$. | Paina *Alkutila*: pintapari on puu puulla ja massa on $2{,}0\,\text{kg}$. |
-| 708 | Alkutila valitsee puu puulla -pinnat ja kulman $35^\circ$, jolla laatikko liukuu. | Paina *Alkutila*: pintapari on puu puulla ja kulma on $35^\circ$. Tällä kulmalla laatikko liukuu. |
+| 709 | Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\,\text{kg}$. | Paina *Alkutila*: pintapari on puu puulla ja massa on $2{,}0\,\text{kg}$. |
+| 710 | Alkutila valitsee puu puulla -pinnat ja kulman $35^\circ$, jolla laatikko liukuu. | Paina *Alkutila*: pintapari on puu puulla ja kulma on $35^\circ$. Tällä kulmalla laatikko liukuu. |
 
 ## fi-easy/FY4/fy4-7/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 709 | Alkutila asettaa massaksi $m = 1{,}0\,\text{kg}$ ja valitsee loivan rampin ilman kitkaa. | Paina *Alkutila*: massa on $m = 1{,}0\,\text{kg}$. Ramppi on loiva, eikä siinä ole kitkaa. |
-| 710 | Alkutila asettaa $v_0 = 3{,}0\,\text{m/s}$, $m = 1{,}0\,\text{kg}$ ja kitkattoman rampin. | Paina *Alkutila*: $v_0 = 3{,}0\,\text{m/s}$ ja $m = 1{,}0\,\text{kg}$. Rampissa ei ole kitkaa. |
-| 711 | Alkutila asettaa $v_0 = 3{,}0\,\text{m/s}$, $m = 1{,}0\,\text{kg}$ ja loivan rampin. | Paina *Alkutila*: $v_0 = 3{,}0\,\text{m/s}$ ja $m = 1{,}0\,\text{kg}$. Ramppi on loiva. |
-| 712 | Alkutila asettaa $v_0 = 3{,}0\,\text{m/s}$ ja loivan rampin ilman kitkaa. | Paina *Alkutila*: $v_0 = 3{,}0\,\text{m/s}$. Ramppi on loiva, eikä siinä ole kitkaa. |
+| 711 | Alkutila asettaa massaksi $m = 1{,}0\,\text{kg}$ ja valitsee loivan rampin ilman kitkaa. | Paina *Alkutila*: massa on $m = 1{,}0\,\text{kg}$. Ramppi on loiva, eikä siinä ole kitkaa. |
+| 712 | Alkutila asettaa $v_0 = 3{,}0\,\text{m/s}$, $m = 1{,}0\,\text{kg}$ ja kitkattoman rampin. | Paina *Alkutila*: $v_0 = 3{,}0\,\text{m/s}$ ja $m = 1{,}0\,\text{kg}$. Rampissa ei ole kitkaa. |
+| 713 | Alkutila asettaa $v_0 = 3{,}0\,\text{m/s}$, $m = 1{,}0\,\text{kg}$ ja loivan rampin. | Paina *Alkutila*: $v_0 = 3{,}0\,\text{m/s}$ ja $m = 1{,}0\,\text{kg}$. Ramppi on loiva. |
+| 714 | Alkutila asettaa $v_0 = 3{,}0\,\text{m/s}$ ja loivan rampin ilman kitkaa. | Paina *Alkutila*: $v_0 = 3{,}0\,\text{m/s}$. Ramppi on loiva, eikä siinä ole kitkaa. |
 
 ## fi-easy/FY4/fy4-8/exercises/exercises.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 713 | Mihin auton liike-energia siirtyy tai miksi se muuttuu? | Mihin auton liike-energia siirtyy tai millaiseksi energiaksi se muuttuu? |
+| 715 | Mihin auton liike-energia siirtyy tai miksi se muuttuu? | Mihin auton liike-energia siirtyy tai millaiseksi energiaksi se muuttuu? |
 
 ## fi-easy/FY4/fy4-8/exercises/solutions.md
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 714 | **Kysytty:** a) auton liike-energia $E_\text{k}$ kolmella nopeudella; b) perustelu aineiston väitteelle ja liike-energioiden suhde; c) mihin auton liike-energia siirtyy tai miksi se muuttuu; d) ihmisen pysähtymismatka $s$ yksikössä $\text{m}$; e) miksi liike-energia ei yksin kerro henkilövahinkoja eli ihmisten vammoja | **Kysytty:** a) auton liike-energia $E_\text{k}$ kolmella nopeudella; b) perustelu aineiston väitteelle ja liike-energioiden suhde; c) mihin auton liike-energia siirtyy tai millaiseksi energiaksi se muuttuu; d) ihmisen pysähtymismatka $s$ yksikössä $\text{m}$; e) miksi liike-energia ei yksin kerro henkilövahinkoja eli ihmisten vammoja |
+| 716 | **Kysytty:** a) auton liike-energia $E_\text{k}$ kolmella nopeudella; b) perustelu aineiston väitteelle ja liike-energioiden suhde; c) mihin auton liike-energia siirtyy tai miksi se muuttuu; d) ihmisen pysähtymismatka $s$ yksikössä $\text{m}$; e) miksi liike-energia ei yksin kerro henkilövahinkoja eli ihmisten vammoja | **Kysytty:** a) auton liike-energia $E_\text{k}$ kolmella nopeudella; b) perustelu aineiston väitteelle ja liike-energioiden suhde; c) mihin auton liike-energia siirtyy tai millaiseksi energiaksi se muuttuu; d) ihmisen pysähtymismatka $s$ yksikössä $\text{m}$; e) miksi liike-energia ei yksin kerro henkilövahinkoja eli ihmisten vammoja |
 
 ## fi-easy/FY4/fy4-8/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 715 | Alkutila valitsee lähtökorkeuden $10\,\text{m}$ ja kaarevan radan ilman vastusvoimaa. | Paina *Alkutila*: lähtökorkeus on $10\,\text{m}$ ja rata on kaareva. Vastusvoimaa ei ole. |
-| 716 | Alkutila valitsee lähtökorkeuden $10\,\text{m}$, massan $400\,\text{kg}$ ja kaarevan radan. | Paina *Alkutila*: lähtökorkeus on $10\,\text{m}$, massa on $400\,\text{kg}$ ja rata on kaareva. |
-| 717 | Alkutila valitsee lähtökorkeuden $10\,\text{m}$, massan $400\,\text{kg}$ ja vastusvoiman $0\,\text{N}$. | Paina *Alkutila*: lähtökorkeus on $10\,\text{m}$, massa on $400\,\text{kg}$ ja vastusvoima on $0\,\text{N}$. |
+| 717 | Alkutila valitsee lähtökorkeuden $10\,\text{m}$ ja kaarevan radan ilman vastusvoimaa. | Paina *Alkutila*: lähtökorkeus on $10\,\text{m}$ ja rata on kaareva. Vastusvoimaa ei ole. |
+| 718 | Alkutila valitsee lähtökorkeuden $10\,\text{m}$, massan $400\,\text{kg}$ ja kaarevan radan. | Paina *Alkutila*: lähtökorkeus on $10\,\text{m}$, massa on $400\,\text{kg}$ ja rata on kaareva. |
+| 719 | Alkutila valitsee lähtökorkeuden $10\,\text{m}$, massan $400\,\text{kg}$ ja vastusvoiman $0\,\text{N}$. | Paina *Alkutila*: lähtökorkeus on $10\,\text{m}$, massa on $400\,\text{kg}$ ja vastusvoima on $0\,\text{N}$. |
 
 ## fi-easy/FY4/fy4-10/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 718 | Alkutila valitsee tarranauhat. | Paina *Alkutila*: tarranauhat on valittu. |
-| 719 | Alkutila valitsee jousipuskurin. | Paina *Alkutila*: jousipuskuri on valittu. |
-| 720 | Alkutila valitsee räjähdyksen. | Paina *Alkutila*: räjähdys on valittu. |
+| 720 | Alkutila valitsee tarranauhat. | Paina *Alkutila*: tarranauhat on valittu. |
+| 721 | Alkutila valitsee jousipuskurin. | Paina *Alkutila*: jousipuskuri on valittu. |
+| 722 | Alkutila valitsee räjähdyksen. | Paina *Alkutila*: räjähdys on valittu. |
 
 ## fi-easy/FY4/fy4-12/inquiry.json
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 721 | Alkutila valitsee tapauksen 1, jossa kappaleet liikkuvat toisiaan kohti. | Paina *Alkutila*: näet tapauksen 1. Siinä kappaleet liikkuvat toisiaan kohti. |
-| 722 | Alkutila valitsee tapauksen 3. | Paina *Alkutila*: näet tapauksen 3. |
+| 723 | Alkutila valitsee tapauksen 1, jossa kappaleet liikkuvat toisiaan kohti. | Paina *Alkutila*: näet tapauksen 1. Siinä kappaleet liikkuvat toisiaan kohti. |
+| 724 | Alkutila valitsee tapauksen 3. | Paina *Alkutila*: näet tapauksen 3. |
 
 ## fi-easy/FY4/fy4-13/figures.json
 
@@ -1293,8 +1295,14 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 726 
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 723 | Alkutila valitsee kärryn ja riippuvan punnuksen. | Paina *Alkutila*: näet kärryn ja riippuvan punnuksen. |
-| 724 | Alkutila valitsee kaksi riippuvaa kappaletta. | Paina *Alkutila*: näet kaksi riippuvaa kappaletta. |
+| 725 | Alkutila valitsee kärryn ja riippuvan punnuksen. | Paina *Alkutila*: näet kärryn ja riippuvan punnuksen. |
+| 726 | Alkutila valitsee kaksi riippuvaa kappaletta. | Paina *Alkutila*: näet kaksi riippuvaa kappaletta. |
+
+## fi-easy/FY4/fy4-14/inquiry.json
+
+| # | Vanha | Uusi |
+| --- | --- | --- |
+| 727 |  | Simulaatiossa varjon voi avata myös pää edellä. Silloin nykäys on paljon tavallista suurempi. Oikeassa hypyssä näin ei tehdä. Ennen varjon avaamista hyppääjä kääntyy vatsa alaspäin ja hidastaa vauhtia. |
 
 ## fi-easy/FY4/koe/figures.json
 
@@ -1305,10 +1313,10 @@ Tehty tiedostoista ohjelmalla (`git diff`), joten luettelo on täydellinen: 726 
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 725 | "ja oppilas seisoo pöydän vieressä.") | "ja opiskelija seisoo pöydän vieressä.") |
+| 728 | "ja oppilas seisoo pöydän vieressä.") | "ja opiskelija seisoo pöydän vieressä.") |
 
 ## lessons/FY4/koe/figures.py
 
 | # | Vanha | Uusi |
 | --- | --- | --- |
-| 726 | Ruudukko on millisekunnin ja " "sadan metrin sekunnin neliössä välein.") | Ruudukon viivat ovat yhden " "millisekunnin ja sadan metrin sekunnin neliössä välein.") |
+| 729 | Ruudukko on millisekunnin ja " "sadan metrin sekunnin neliössä välein.") | Ruudukon viivat ovat yhden " "millisekunnin ja sadan metrin sekunnin neliössä välein.") |
