@@ -1,0 +1,355 @@
+{
+ "title": "Transatlanttinen avaruushuippukokous",
+ "page": "../transatlantic-lesson-16.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 16",
+   "fig": "kalvo/title",
+   "keys": [
+    "Pidä noin $4\\,\\text{min}$:n **loppuesittely**",
+    "Näytä **näyttö** yksiköineen; kerro, mikä on arvaus",
+    "Anna hyödyllistä **palautetta**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten ideamme voivat muokata tulevaisuutta?",
+   "left": [
+    {
+     "fig": "kalvo/stage",
+     "f": false
+    },
+    {
+     "p": "Tänään kurssi päättyy huippukokoukseen: prototyyppi, tulokset, artikkeli ja kertomus kootaan yhteen.",
+     "f": false
+    },
+    {
+     "p": "Mikä yksi asia **yleisön** pitää muistaa?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "parts",
+   "title": "Esittelyssä on kahdeksan osaa",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Ongelma, tiede, prototyyppi, mittaukset, parannus, kenelle, kustannukset ja rajoitukset, seuraava askel.",
+     "f": false
+    },
+    {
+     "p": "Sano yksi päälauseesi osassa 1 ja uudelleen osassa 8.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "time",
+   "title": "Mahtuuko aikaan?",
+   "left": [
+    {
+     "fig": "kalvo/time",
+     "f": false
+    },
+    {
+     "p": "Kahdeksan osaa, kukin $30\\,\\text{s}$. Kuinka pitkä esittely on? Mahtuuko se huoneen $4\\,\\text{min}$:n rajaan?",
+     "f": false
+    },
+    {
+     "p": "$8\\cdot30\\,\\text{s}=240\\,\\text{s}$. Mahtuu juuri, ei yhtään ylimääräistä: harjoittele ajastimen kanssa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "demo",
+   "title": "Demo ja näyttö",
+   "left": [
+    {
+     "fig": "kalvo/demo",
+     "f": false
+    },
+    {
+     "p": "Aja **demo** kerran ennen vuoroasi. Ota varmuuskopio: kuva tai tallenne yhdestä onnistuneesta kerrasta.",
+     "f": false
+    },
+    {
+     "p": "Epäonnistunut demo, jonka selität, on myös **näyttöä**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "faster",
+   "title": "Onko se 20 % nopeampi?",
+   "left": [
+    {
+     "list": [
+      "Versio 1: $9{,}6$, $9{,}9$, $9{,}4$, $9{,}8$, $9{,}7\\,\\text{s}$",
+      "Versio 2: $8{,}8$, $8{,}6$, $9{,}0$, $8{,}7$, $8{,}9\\,\\text{s}$",
+      "Kalvolla lukee ”Version 2 is $20\\,\\%$ faster”. Tarkista keskiarvot."
+     ],
+     "f": false
+    },
+    {
+     "p": "Keskiarvot $9{,}68$ ja $8{,}80\\,\\text{s}$: aika on noin $9\\,\\%$ lyhyempi. Kalvo on väärässä.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dots",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "change",
+   "title": "Keskiarvon muutos",
+   "left": [
+    {
+     "list": [
+      "$p=(t_2-t_1)/t_1$, prosentteina",
+      "$p=(8{,}80-9{,}68)/9{,}68=-9{,}1\\,\\%$",
+      "Muutos $0{,}88\\,\\text{s}$ on suurempi kuin kumpikin vaihteluväli, joten se on todennäköisesti aito."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "speed",
+   "title": "Aika vai vauhti?",
+   "left": [
+    {
+     "fig": "kalvo/ramp",
+     "f": false
+    },
+    {
+     "p": "$2{,}00\\,\\text{m}$:n rampilla aika lyhenee $9{,}1\\,\\%$, mutta vauhti kasvaa $10{,}0\\,\\%$. Onko jompikumpi väärin?",
+     "f": false
+    },
+    {
+     "p": "Ei. Kumpikin prosentti lasketaan eri suureesta: ajasta ja vauhdista. Kerro, kumpaa tarkoitat.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "answer",
+   "title": "Kysymys, johon et osaa vastata",
+   "left": [
+    {
+     "fig": "kalvo/ask",
+     "f": false
+    },
+    {
+     "p": "Kuulija kysyy asiaa, jota et ole testannut. Mitä vastaat?",
+     "f": false
+    },
+    {
+     "p": "Toista kysymys. Sano ”we do not know yet” ja kerro, miten selvittäisitte. Älä koskaan keksi vastausta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "card",
+   "title": "Kuulijan kortti",
+   "left": [
+    {
+     "list": [
+      "Yksi asia, joka oli selkeä.",
+      "Yksi väite, josta haluaisin näyttöä.",
+      "Yksi kysymys, joka päättyy kysymysmerkkiin.",
+      "Vähintään kaksi tiimiä. Sitten: ”We noticed … . Could you tell us …?”"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "kinds",
+   "title": "Mikä palaute ensin?",
+   "left": [
+    {
+     "list": [
+      "A: ”Why did you test only three times?”",
+      "B: ”The recording froze when the rover started.”",
+      "C: ”Boring.”   D: ”Use a bigger battery.”"
+     ],
+     "f": false
+    },
+    {
+     "p": "Kysymys, havainto, mielipide, ehdotus. Aloita A:sta ja B:stä.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/speech",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "safe",
+   "title": "Turvallisuus ja kunnioitus",
+   "left": [
+    {
+     "list": [
+      "Vain oma prototyyppi, osat ja pienjännitelähde. Ei koskaan verkkovirtaa.",
+      "Vain lämmintä vettä. Pyyhi roiskeet. Kuuma tai savuava osa: irrota pistoke ja kerro opettajalle.",
+      "Kuvaa vain esineitä ja näyttöjä, ei kasvoja.",
+      "Puhu työstä, älä ihmisistä."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/warn",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "window",
+   "title": "Onko yhteistä aikaa?",
+   "left": [
+    {
+     "fig": "kalvo/clocks",
+     "f": false
+    },
+    {
+     "p": "Koulu A on $7\\,\\text{h}$ B:tä edellä. A:n tunti on 14.30–15.45, B:n koulupäivä 8.00–15.00. Onko suoraan puheluun $40\\,\\text{min}$?",
+     "f": false
+    },
+    {
+     "p": "On, $45\\,\\text{min}$: B:ssä 8.00–8.45. Muuten käytetään **tallennereittiä**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "careers",
+   "title": "Ura: seuraava askel",
+   "left": [
+    {
+     "list": [
+      "Mitä taitoa käytit eniten?",
+      "Missä opinnossa tai työssä sitä voisi käyttää?",
+      "Mitä haluat tietää ja mistä voit selvittää?",
+      "Yksi pieni seuraava askel tässä kuussa, päivämäärä mukaan."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signpost",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "thirty",
+   "title": "30 sekunnin vastaus",
+   "left": [
+    {
+     "fig": "kalvo/watch",
+     "f": false
+    },
+    {
+     "p": "”What happens if your solution fails when someone is using it?” Vastaa noin $60$ sanalla.",
+     "f": false
+    },
+    {
+     "p": "Kolme osaa: väite, näyttö ja se, mitä et vielä tiedä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Esittely kestää $4\\,\\text{min}\\,30\\,\\text{s}$ ja raja on $4\\,\\text{min}$. Mitä teet?",
+      "Et osaa vastata kysymykseen. Mitä sanot?",
+      "Keskiaika $10{,}0\\to9{,}0\\,\\text{s}$. Onko väite ”faster by $30\\,\\%$” oikein?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Poista $30\\,\\text{s}$. ”We do not know yet.” Ei: aika on $10\\,\\%$ lyhyempi.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/qm",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}
