@@ -1,0 +1,17 @@
+{
+  "id": "ke1-2",
+  "course": "KE1",
+  "title": "Kemia työelämässä ja jatko-opinnoissa",
+  "goals": [
+    "LOPS KE1: kemian merkitys työelämässä ja jatko-opinnoissa",
+    "LOPS KE1: tutustuu kemian alan ammatteihin ja jatko-opintomahdollisuuksiin",
+    "LOPS KE1: osaa arvioida tietolähteiden luotettavuutta"
+  ],
+  "prerequisites": [
+    "ke1-1"
+  ],
+  "glossary": [],
+  "sim": false,
+  "solutions": "all",
+  "image": false
+}
