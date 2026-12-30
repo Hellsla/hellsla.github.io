@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: faff1363d4f68e7d
+CONTENT-HASH: f1b974aef0c70daa
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-batch delta review of the 121.8 language corrections: rewritten stems (acceptance angle, order of magnitude, measurement spread), feedback and solutions; questions ask what the solutions answer.
+batch delta review of the 121.8 language corrections: incidence-angle sentence in solutions; names the normal, clear.

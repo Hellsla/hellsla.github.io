@@ -1,15 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: f0a9f618a0990cd7
+VERDICT: PASS
+CONTENT-HASH: 7eee710ed353f0e6
 
 ## Blocking
-- [Major] exercises/exercises.json ("Massaspektrometrillä tutkitaan ioneja…") — "ioneja, joiden massat muistuttavat magnesiumin isotooppien massoja": numbers do not "resemble" each other in Finnish; a new, clumsy sentence — "Massaspektrometrillä tutkitaan ioneja, joiden massat ovat lähellä magnesiumin isotooppien massoja."
+None.
 
 ## Polish
-- [Minor] exercises/solutions.md:131 — "arvo on protonin arvon mukainen" repeats — "tulos vastaa protonin arvoa".
-- [Minor] exercises/solutions.md:134 — "on kaksinkertainen" names no comparison — "on kaksinkertainen protonin arvoon verrattuna".
+None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: captures open-exercises-L2-1280-5 and -6; changed rows in the diff and on disk.
+batch delta review of the 121.8 language corrections, final round: the changed sentence in review-batch/kierros3.diff only, judged as text (captures from the previous round, not remade).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

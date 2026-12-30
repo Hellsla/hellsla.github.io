@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4181a13d03498ca3
+CONTENT-HASH: dc4ffdb21b9368bc
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review of the 121.8 language corrections: paused-magnet wording in the common-misconception text; meaning kept.
+batch delta review of the 121.8 language corrections: inquiry unit-slip feedback; direction of the factor now explicit and correct.
