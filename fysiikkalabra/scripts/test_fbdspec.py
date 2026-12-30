@@ -44,6 +44,14 @@ ok("30 asteen kaltevalla" in svg and "kitka" in svg and "kiihtyvyys" in svg, "th
 i18n.set_lang("en"); svg = fbdspec.draw(GOOD["a block sliding down a 30° slope"], "t"); i18n.set_lang("fi")
 ok("30-degree slope" in svg and "friction" in svg, "the text alternative is in the page language (en)")
 ok("pitemmiksi" in fbdspec.draw("pinta 30\nG 98\nN 84,9\nF_mu 5 ylös\na alas\n", "t"), "a tiny force drawn longer than to scale is said so")
+# 117.3 (fy4-4 check-2): the acceleration arrow leaves the place just past a force's arrowhead free, so that force's label
+# stands by its own head and never past the acceleration arrow, where it reads as the acceleration's
+svg = fbdspec.draw("pinta 0\nG 176,58\nN 176,58\nF 30 oikea työntö\nF_mu 12 vasen\na oikea", "t")
+heads = [(float(a), float(b)) for a, b in re.findall(r'<path d="M([\d.]+),([\d.]+) L[^"]*Z" fill="#c92a2a"', svg)]
+n_x, n_y = min(heads, key=lambda h: h[1])                                         # N points up: the highest head
+box = next(map(float, m.groups()) for m in re.finditer(r'<foreignObject x="([\d.]+)" y="([\d.]+)" width="(\d+)" height="(\d+)"[^>]*>(?:(?!</foreignObject>).)*?\{N\}', svg, re.S))
+x, y, w, h = box
+ok(n_y - (y + h) < 16 and abs(x + w / 2 - n_x) < 30, f"N's label stands just past its own head, not beyond the acceleration arrow (head {n_x, n_y}, label {x, y, w, h})")
 L = fbdspec.LENGTHS; svg = fbdspec.draw(GOOD["a curling stone slowing down"], "t")
 ok("eri mittakaavassa" in svg and "pitemmiksi" not in svg and abs(L["F_mu"] - fbdspec.SPLIT * L["G"]) < 1e-6,
    "a level surface with a weak horizontal axis gets its own scale by itself")

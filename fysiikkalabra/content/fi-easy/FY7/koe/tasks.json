@@ -52,12 +52,12 @@
      "id": "b",
      "kind": "choice",
      "points": 2,
-     "text": "Protoni liikkuu tasaisessa magneettikentässä kohtisuoraan kenttää vastaan ja kiertää ympyrärataa. Protonin nopeus kaksinkertaistetaan. Kenttä pysyy samana. Miten radan säde ja yhden kierroksen kesto muuttuvat?",
+     "text": "Pitkässä käämissä on $500$ kierrosta. Käämin pituus on $25{,}0\\,\\text{cm}$. Käämissä kulkee $1{,}20\\,\\text{A}$:n virta. Kuinka suuri on magneettivuon tiheys käämin sisällä? Tyhjiön permeabiliteetti on $\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{Tm/A}$.",
      "options": [
-      "Säde nelinkertaistuu, ja kierroksen kesto pysyy samana.",
-      "Säde kaksinkertaistuu, ja kierroksen kesto kaksinkertaistuu.",
-      "Säde kaksinkertaistuu, ja kierroksen kesto pysyy samana.",
-      "Säde pysyy samana, ja kierroksen kesto puolittuu."
+      "$0{,}754\\,\\text{mT}$",
+      "$30{,}2\\,\\mu\\text{T}$",
+      "$3{,}02\\,\\text{mT}$",
+      "$6{,}03\\,\\mu\\text{T}$"
      ],
      "correct": 2,
      "tag": "concept"
@@ -137,14 +137,14 @@
      "id": "h",
      "kind": "choice",
      "points": 2,
-     "text": "Neljä sähkömagneettista säteilyä ovat mikroaaltouunin säteily taajuudella $2{,}45\\,\\text{GHz}$, FM-radiolähetyksen säteily taajuudella $100\\,\\text{MHz}$, punainen valo aallonpituudella $700\\,\\text{nm}$ ja röntgensäteily aallonpituudella $0{,}1\\,\\text{nm}$. Missä järjestyksessä ne ovat lyhimmästä aallonpituudesta pisimpään?",
+     "text": "Valonsäde tulee ilmasta tyyneen veteen. Tulokulma on $45{,}0^\\circ$. Ilman taitekerroin on $1{,}000$ ja veden taitekerroin $1{,}333$. Kuinka suuri on taitekulma?",
      "options": [
-      "röntgensäteily, punainen valo, mikroaallot, FM-radio",
-      "röntgensäteily, punainen valo, FM-radio, mikroaallot",
-      "FM-radio, mikroaallot, punainen valo, röntgensäteily",
-      "punainen valo, röntgensäteily, mikroaallot, FM-radio"
+      "$33{,}8^\\circ$",
+      "$32{,}0^\\circ$",
+      "$45{,}0^\\circ$",
+      "$70{,}5^\\circ$"
      ],
-     "correct": 0,
+     "correct": 1,
      "tag": "math"
     },
     {
@@ -178,12 +178,12 @@
    ],
    "skills": [
     "fy7-1",
-    "fy7-2",
+    "fy7-3",
     "fy7-4",
     "fy7-5",
     "fy7-6",
     "fy7-8",
-    "fy7-9",
+    "fy7-10",
     "fy7-12",
     "fy7-14",
     "fy7-15"
@@ -769,8 +769,7 @@
     }
    ],
    "skills": [
-    "fy7-13",
-    "fy7-11"
+    "fy7-13"
    ],
    "links": {
     "communication": "fy7-13",

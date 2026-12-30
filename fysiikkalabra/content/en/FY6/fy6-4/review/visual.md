@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a136957f0d715a14
+CONTENT-HASH: a057a21fa8b0152b
 
 ## Blocking
-- None.
 
 ## Polish
-- [Minor] lesson.md Sekakytkentä text and summary — “in series or in parallel with a single resistor” can be read as “parallel with a resistor” — “replace one series or parallel part at a time with a single resistor”.
 
 ## Checked
-- batch delta review: the diff, plus fy6-4-sim-390, fig-1–7-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+- Delta: the added safety sentence, read in the packet source/diff; "Always disconnect the battery before you change the connections or move the ammeter." is clear and natural.
+- Opened only docs/audits/2026-12-30-117-5-kokeet-fy5-fy6/fy6-4-puhelin390.png (Finnish page, same component) for the layout; no en capture was opened.
+- check_layout.py fy6-4 --width 360: the en page OK.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

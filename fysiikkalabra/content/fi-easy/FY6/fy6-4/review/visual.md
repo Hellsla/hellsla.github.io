@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 20909a0cc3734ea0
+CONTENT-HASH: 472d90fba3cb27f8
 
 ## Blocking
-- None.
 
 ## Polish
-- None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-4-sim-390, fig-1–7-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+- Delta: the added safety sentence, read in the packet source/diff; "Irrota paristo aina ennen kuin muutat kytkentää tai siirrät virtamittaria." is clear and natural.
+- Opened only docs/audits/2026-12-30-117-5-kokeet-fy5-fy6/fy6-4-puhelin390.png (Finnish page, same component) for the layout; no fi-easy capture was opened.
+- check_layout.py fy6-4 --width 360: the fi-easy page OK.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

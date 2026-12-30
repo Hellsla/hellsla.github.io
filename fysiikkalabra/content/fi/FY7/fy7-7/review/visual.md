@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 81176b0f7b201021
+CONTENT-HASH: da2c6d18c6b26678
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, Laskennan selitys opened at 390 (line breaks now render); text from the diff.
+- delta re-check of 117.4: the re-broken exit answer chain; captures 5-fy7-7-pohdinta at 390 and 1280 px (fi, en, fi-easy), answer open: all of the chain visible, nothing clipped. Earlier figures not re-opened.

@@ -1696,7 +1696,8 @@
     "term": "elektroni",
     "definition": "Negatiivisesti varattu alkeishiukkanen, joka liikkuu atomissa ytimen ympärillä. Elektronille ei ole mitattu kokoa.",
     "lessons": [
-      "fy1-1"
+      "fy1-1",
+      "ke1-3"
     ],
     "see_also": [
       "atomi",
@@ -1708,7 +1709,8 @@
     "term": "protoni",
     "definition": "Positiivisesti varattu atomiytimen osa, halkaisijaltaan noin 1,7 · 10⁻¹⁵ m. Protoni koostuu kolmesta kvarkista; vetyatomin ydin on yksi protoni.",
     "lessons": [
-      "fy1-1"
+      "fy1-1",
+      "ke1-3"
     ],
     "see_also": [
       "neutroni",
@@ -1721,7 +1723,8 @@
     "term": "neutroni",
     "definition": "Sähköisesti neutraali atomiytimen osa, kooltaan ja massaltaan lähes protonin kaltainen. Neutroni koostuu kolmesta kvarkista.",
     "lessons": [
-      "fy1-1"
+      "fy1-1",
+      "ke1-3"
     ],
     "see_also": [
       "protoni",
@@ -4775,7 +4778,8 @@
     "term": "viivaspektri",
     "definition": "Spektri, joka koostuu erillisistä viivoista eikä yhtenäisestä värikaistasta. Kaasun atomien viivaspektri johtuu siitä, että atomin energiatilat ovat kvantittuneet; jokaisella alkuaineella on omat viivansa.",
     "lessons": [
-      "fy8-2"
+      "fy8-2",
+      "ke1-3"
     ],
     "see_also": [
       "emissiospektri",
@@ -5220,7 +5224,8 @@
     "term": "isotooppi",
     "definition": "Saman alkuaineen ydinlaji, jonka ytimessä on yhtä monta protonia mutta eri määrä neutroneja kuin muissa saman alkuaineen isotoopeissa, esimerkiksi hiili-12 ja hiili-14.",
     "lessons": [
-      "fy8-8"
+      "fy8-8",
+      "ke1-3"
     ],
     "see_also": [
       "nukleoni",
@@ -5836,7 +5841,8 @@
     "term": "atomimassa",
     "definition": "Yhden atomin massa atomimassayksiköissä (u). Jaksollisen järjestelmän arvo on alkuaineen isotooppien painotettu keskiarvo; moolimassalla (g/mol) on sama lukuarvo, mutta se on eri suure.",
     "lessons": [
-      "ke1-7"
+      "ke1-7",
+      "ke1-3"
     ],
     "see_also": [
       "moolimassa",
@@ -5852,6 +5858,77 @@
     ],
     "see_also": [
       "ainemäärä"
+    ],
+    "locked": false
+  },
+  {
+    "term": "järjestysluku",
+    "definition": "Atomin ytimessä olevien protonien lukumäärä Z. Se määrää, mitä alkuainetta atomi on.",
+    "lessons": [
+      "ke1-3"
+    ],
+    "see_also": [
+      "massaluku",
+      "protoni"
+    ],
+    "locked": false
+  },
+  {
+    "term": "massaluku",
+    "definition": "Atomin ytimen protonien ja neutronien yhteismäärä A.",
+    "lessons": [
+      "ke1-3"
+    ],
+    "see_also": [
+      "järjestysluku",
+      "neutroni"
+    ],
+    "locked": false
+  },
+  {
+    "term": "elektronikuori",
+    "definition": "Elektronien energiataso atomissa: K, L, M, N. Kuorelle n mahtuu enintään 2n² elektronia. Kuori ei ole kova pallo eikä elektronin rata.",
+    "lessons": [
+      "ke1-3"
+    ],
+    "see_also": [
+      "ulkoelektroni",
+      "elektroni"
+    ],
+    "locked": false
+  },
+  {
+    "term": "ulkoelektroni",
+    "definition": "Atomin uloimman kuoren elektroni. Ulkoelektronien määrä vaikuttaa suuresti alkuaineen kemialliseen käyttäytymiseen.",
+    "lessons": [
+      "ke1-3"
+    ],
+    "see_also": [
+      "elektronikuori"
+    ],
+    "locked": false
+  },
+  {
+    "term": "ioni",
+    "definition": "Atomi tai atomiryhmä, jolla on sähkövaraus, koska protoneja ja elektroneja on eri määrä.",
+    "lessons": [
+      "ke1-3"
+    ],
+    "see_also": [
+      "elektroni",
+      "kaavayksikkö"
+    ],
+    "locked": false
+  },
+  {
+    "term": "virittynyt tila",
+    "definition": "Atomin tila, jossa elektroni on tavallista ylemmällä energiatasolla. Kun elektroni palaa alemmalle tasolle, atomi voi lähettää valoa.",
+    "lessons": [
+      "ke1-3"
+    ],
+    "see_also": [
+      "viivaspektri",
+      "elektronikuori"
     ],
     "locked": false
   }

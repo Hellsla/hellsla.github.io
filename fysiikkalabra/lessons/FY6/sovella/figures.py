@@ -3,6 +3,7 @@ solutions.md. Three are task figures (the measuring circuit of s1, the lamp circ
 no answer; fy6-s1-graph is the model graph of s1 a. Circuit diagrams with IEC symbols: resistor a rectangle, cell a long
 thin (+) and a short thick (-) plate, lamp a circle with a cross, meters circles with their letter, fuse a rectangle with
 a line through it; conventional current + -> - in violet (#7048e8) as in the other FY6 chapters; field lines green."""
+from fbd import FBD, BODY
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, HOT, HOT_LIGHT, COLD, GLASS, GOOD, n
 
 CUR = "#7048e8"     # conventional current
@@ -162,8 +163,24 @@ def field3():
     return f.svg()
 
 
-FIGURES = {"fy6-s1-circuit": circuit1, "fy6-s1-graph": graph1, "fy6-s2-circuit": circuit2, "fy6-s3-field": field3}
+# --- fy6-s3 a, model free-body diagram: the droplet in flight; lengths show only which is longest and shortest -----
+def forces3():
+    f = Fig("fy6-s3-forces", 296, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
+    cx, cy, r, dx = 150, 60, 55, 44
+    f.circle(cx, cy, r, BODY, INK, 2.5)                      # a round droplet; FBD's rectangle is only its bounding box
+    d = FBD(f, 1, body=(cx, cy, 2 * r, 2 * r), a_dir=(0, -1), draw_body=False)        # drawn lengths, not newtons
+    d.force("F", (0, -200), (cx - 28, cy), "electric", lab=(-26, -10))
+    d.force("G", (0, -85), (cx, cy), "gravity", lab=(26, -8))
+    d.force("F_v", (0, 95), (cx + dx, cy + (r * r - dx * dx) ** 0.5), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}",
+            lab=(24, -10), push=True)
+    d.draw()
+    f.tex(150, 283, r"\text{Nuolet eivät ole mittakaavassa.}", "middle", INK, size=18, w=300)
+    return f.svg()
+
+
+FIGURES = {"fy6-s3-forces": forces3, "fy6-s1-circuit": circuit1, "fy6-s1-graph": graph1, "fy6-s2-circuit": circuit2, "fy6-s3-field": field3}
 REUSE = {
+    "fy6-s3-forces": "reveals: the model free-body diagram of task fy6-s3 a (its solution)",
     "fy6-s1-circuit": "safe: the measuring circuit of the battery experiment (task fy6-s1)",
     "fy6-s1-graph": "reveals: the model graph, line and values of task fy6-s1 a and b (its solution)",
     "fy6-s2-circuit": "safe: the cable, fuse and two lamps with their ratings, no results (task fy6-s2)",

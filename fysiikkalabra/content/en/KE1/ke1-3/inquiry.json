@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "contribution": "The first atomic model in chemistry: protons, neutrons and electrons as numbers, the shell model, ions and an explanation of flame colour using energy levels.",
+  "learn": [
+    "work out the numbers of protons, neutrons and electrons in an atom and an ion.",
+    "draw the electron shell model of an atom.",
+    "explain flame colour using the energy levels of electrons."
+  ],
+  "prior": [
+    "An atom has a nucleus and electrons (lower secondary school)",
+    "Elements have their own symbols, for example $\\ce{Na}$ (lower secondary school)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "The red, green and yellow colours of a firework come from different substances. The same colour can be seen when the substance is heated in a flame.",
+      "question": "Why do the atoms of a substance give off light of exactly a certain colour?"
+    },
+    {
+      "id": "pr-ydin",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Recap from lower secondary school: the nucleus",
+      "prompt": "The substances in a firework are made of atoms. What is in the nucleus of an atom?",
+      "choices": [
+        {
+          "text": "Protons and neutrons.",
+          "feedback": "That is right. The electrons are not in the nucleus but around it.",
+          "correct": true
+        },
+        {
+          "text": "Protons and electrons.",
+          "feedback": "The electrons are around the nucleus. Besides protons, the nucleus contains neutrons."
+        },
+        {
+          "text": "Electrons and neutrons.",
+          "feedback": "The nucleus contains positive protons and uncharged neutrons. The electrons are outside the nucleus."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: a different number of neutrons",
+      "prompt": "Two atoms each have six protons. One also has six neutrons and the other eight. Are the atoms different elements?",
+      "justify": true,
+      "reveal": {
+        "after": "exp-neutronit",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "No, they are not: both are carbon.",
+          "feedback": "Look at your table: the atomic number stays at six even though the number of neutrons changes. The number of protons determines the element.",
+          "correct": true
+        },
+        {
+          "text": "Yes, they are: the number of neutrons changes the element.",
+          "feedback": "Look at your table: when neutrons are added, the mass number increases but the atomic number and the symbol of the element stay the same."
+        },
+        {
+          "text": "Yes, they are: a heavier atom is always a different element.",
+          "feedback": "Mass does not decide the element. In the table the mass number changes, but the element remains carbon."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Build an atom from protons, neutrons and electrons and see how the notation of the atom changes.",
+      "howto": "Adjust the numbers of protons, neutrons and electrons with the sliders. The readout shows the symbol of the element, the atomic number, the mass number, the charge and the electrons in the shells.",
+      "model": "The picture is not to scale. The shells are energy levels, not orbits of electrons. Some of the combinations you can build are not stable nuclei in nature. With the controls you can also put together ions that do not exist, for example hydrogen with $20$ electrons. The model covers atomic numbers $1$–$20$ and shows the electrons that fit in the shells $2 + 8 + 8 + 2$.",
+      "calc": "The mass number is $A = Z + N$ and the charge in elementary charges is $q = Z - N_\\mathrm{e}$. The electrons fill the shells in the order K, L, M, N."
+    },
+    {
+      "id": "exp-neutronit",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 1: neutrons and the element",
+      "intro": "Does the number of neutrons change the element? Press *Set up*: the nucleus has six protons and six neutrons, with six electrons around it. Record the readings. Then add a neutron and record them again. Do this with at least two numbers of neutrons. Which readings change and which stay the same?",
+      "initial": {
+        "p": 6,
+        "n": 6,
+        "e": 6
+      },
+      "locked": [
+        "p",
+        "e"
+      ],
+      "vary": "n",
+      "vary_decimals": 0,
+      "names": {
+        "p": "protons",
+        "n": "neutrons",
+        "e": "electrons"
+      },
+      "measure": [
+        {
+          "key": "Z",
+          "label": "$Z$",
+          "decimals": 0
+        },
+        {
+          "key": "A",
+          "label": "$A$",
+          "decimals": 0
+        },
+        {
+          "key": "q",
+          "label": "charge",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-elektronit",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 2: electrons and charge",
+      "intro": "What happens when a sodium atom loses an electron? Press *Set up*: the atom has $11$ protons, $12$ neutrons and $11$ electrons. Record the readings. Then take away one electron and record them again. See how the electrons in the shells and the charge change.",
+      "initial": {
+        "p": 11,
+        "n": 12,
+        "e": 11
+      },
+      "locked": [
+        "p",
+        "n"
+      ],
+      "vary": "e",
+      "vary_decimals": 0,
+      "names": {
+        "p": "protons",
+        "n": "neutrons",
+        "e": "electrons"
+      },
+      "measure": [
+        {
+          "key": "Z",
+          "label": "$Z$",
+          "decimals": 0
+        },
+        {
+          "key": "A",
+          "label": "$A$",
+          "decimals": 0
+        },
+        {
+          "key": "q",
+          "label": "charge",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-protonit",
+      "stage": "tutki",
+      "type": "experiment",
+      "optional": true,
+      "title": "More to investigate: protons",
+      "intro": "How does the number of protons affect the element? Press *Set up*. Then add one proton at a time and record at least two readings. What always changes when the number of protons changes?",
+      "initial": {
+        "p": 6,
+        "n": 6,
+        "e": 6
+      },
+      "locked": [
+        "n",
+        "e"
+      ],
+      "vary": "p",
+      "vary_decimals": 0,
+      "names": {
+        "p": "protons",
+        "n": "neutrons",
+        "e": "electrons"
+      },
+      "measure": [
+        {
+          "key": "Z",
+          "label": "$Z$",
+          "decimals": 0
+        },
+        {
+          "key": "A",
+          "label": "$A$",
+          "decimals": 0
+        },
+        {
+          "key": "q",
+          "label": "charge",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-neutronit",
+        "exp-elektronit"
+      ],
+      "title": "Conclusion",
+      "prompt": "What determines the element, what determines the mass number and what determines the charge? Answer in two or three sentences based on your tables.",
+      "model": "The atomic number, that is, the number of protons, determines the element. The mass number is the sum of the protons and neutrons, so neutrons change the mass number but not the element. The charge depends on the difference between the protons and electrons: when an electron is removed, the atom becomes a positive ion. The readings are values from the model in the simulation.",
+      "criteria": [
+        "I said that the number of protons determines the element.",
+        "I said that neutrons change only the mass number.",
+        "I linked the charge to the number of electrons."
+      ]
+    },
+    {
+      "id": "liekkikoe",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Experiment 3: flame test",
+      "prompt": "What colour do different metal salts give a flame, and can a substance be identified from the colour? The flame test is done only as a teacher demonstration, or it is watched on video. Watch the demonstration. Do not handle the substances yourself.\n\n1. Write down the name and flame colour of each salt.\n2. Write down the colour of the unknown sample and which salt it could be.\n3. Finally, write down what you based your identification of the unknown sample on.\n\nBy eye you see only the colour of the flame, and judging a colour is not an accurate measurement. If you did not see the demonstration, do only step 1: look up the colours in the flame test picture in the theory.\n\n*Safety (teacher demonstration):* the teacher and the people watching wear safety goggles, hair is tied back and the demonstration is done in a fume cupboard or a well-ventilated room. The people watching are far enough away and fire-extinguishing equipment is close by. No alcohol or other flammable liquid is poured or sprayed on the flame, and methanol is not used. The hazard information and concentrations of the substances are checked in the safety data sheets. The instructions for what to do in case of an accident are checked in the safety data sheets and in the school's instructions. Copper and lithium salts are disposed of according to the school's waste instructions. The flame test is not done at home.",
+      "model": "In a flame test a lithium salt usually colours the flame crimson, a sodium salt yellow, a potassium salt lilac, a calcium salt orange-red and a copper salt green or blue-green. An unknown sample is identified by comparing its colour with the colours of known salts. Sodium can get in the way: even a small sodium impurity hides other colours with yellow. The colour of potassium is easier to see through cobalt glass, because it filters out the yellow light.",
+      "criteria": [
+        "I wrote down each salt and its flame colour.",
+        "I compared the unknown sample with the known colours.",
+        "I mentioned that sodium can hide other colours."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your prediction",
+      "prompt": "Compare your prediction with the simulation readings and the theory. How would you now answer the opening question about flame colour?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Find the mistake",
+      "prompt": "A student reasons like this: \"The ion $\\ce{Mg^2+}$ is positive because the magnesium atom has gained two more protons.\" What is wrong with the reasoning?",
+      "choices": [
+        {
+          "text": "The ion forms when the atom gives up two electrons. The protons do not change.",
+          "feedback": "Correct. The protons are in the nucleus, and their number does not change when an ion forms. If protons were added, the element would change.",
+          "correct": true
+        },
+        {
+          "text": "Magnesium gains two electrons, and that is why the ion is positive.",
+          "feedback": "Extra electrons would make the ion negative. A positive ion forms when there are fewer electrons than protons."
+        },
+        {
+          "text": "The ion has two neutrons fewer, and that is why it is positive.",
+          "feedback": "Neutrons have no charge, so their number does not change the charge."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Electrons in an ion",
+      "prompt": "The notation of an ion is $\\ce{^{35}_{17}Cl^-}$. How many electrons does the ion have?",
+      "answer": 18,
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What does the subscript $17$ tell you?",
+        "A charge of $-1$ means that there is one more electron than protons.",
+        "Solve $N_\\mathrm{e} = Z - q$. The charge is $q = -1$."
+      ],
+      "mistakes": [
+        {
+          "value": 17,
+          "feedback": "This is the number of electrons in a neutral chlorine atom. The ion has a charge of $-1$."
+        },
+        {
+          "value": 16,
+          "feedback": "A negative ion has more electrons than protons, not fewer."
+        },
+        {
+          "value": 35,
+          "feedback": "$35$ is the mass number, which tells you the protons and neutrons together."
+        }
+      ],
+      "solution": "**Given:** $\\ce{^{35}_{17}Cl^-}$: atomic number $Z = 17$ and charge $q = -1$\n\n**Asked:** number of electrons $N_\\mathrm{e}$\n\n**Principle:** The charge is the difference between the numbers of protons and electrons. A negative ion has more electrons than protons.\n\n**Formula:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Conversions:** None needed: particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 17 - (-1) \\\\ &= 18 \\end{aligned}$$\n\n**Answer:** $18$ electrons. The number is exact because it is worked out from the notation.\n\n**Sense check:** There is one more electron than protons, so the charge of the ion is $-1$. The shells $2$, $8$, $8$ fit this."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Concept",
+      "prompt": "What determines which element an atom is?",
+      "choices": [
+        {
+          "text": "The number of protons in the nucleus.",
+          "feedback": "Correct. The number of protons is the atomic number.",
+          "correct": true
+        },
+        {
+          "text": "The number of neutrons in the nucleus.",
+          "feedback": "The number of neutrons is what distinguishes the isotopes of the same element."
+        },
+        {
+          "text": "The number of electrons in the atom.",
+          "feedback": "The number of electrons changes when an atom becomes an ion, but the element does not change."
+        },
+        {
+          "text": "The sum of the protons and neutrons.",
+          "feedback": "The sum is the mass number. Atoms of different elements can have the same mass number."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Neutrons",
+      "prompt": "How many neutrons are in the nucleus of the chlorine isotope $\\ce{^{37}_{17}Cl}$?",
+      "answer": 20,
+      "unit": "",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 37,
+          "feedback": "The mass number $37$ tells you the protons and neutrons together."
+        },
+        {
+          "value": 17,
+          "feedback": "$17$ is the number of protons. Subtract it from the mass number."
+        }
+      ],
+      "solution": "**Given:** $\\ce{^{37}_{17}Cl}$: mass number $A = 37$ and atomic number $Z = 17$\n\n**Asked:** number of neutrons $N$\n\n**Principle:** The mass number is the total number of protons and neutrons.\n\n**Formula:** $$\\begin{aligned} A &= Z + N \\\\ N &= A - Z \\end{aligned}$$\n\n**Conversions:** None needed: particles are counted.\n\n**Substitution:** $$\\begin{aligned} N &= A - Z \\\\ &= 37 - 17 \\\\ &= 20 \\end{aligned}$$\n\n**Answer:** $20$ neutrons. The number is exact.\n\n**Sense check:** $17 + 20 = 37$, so the sum is the mass number."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Sodium ion",
+      "prompt": "Why is the charge of the sodium ion $\\ce{Na+}$ positive even though no protons have been added to it?",
+      "model": "A sodium atom gives up one electron. There are still $11$ protons but now only $10$ electrons, so there is one elementary charge more positive charge than negative. The element is still sodium, because the number of protons does not change.",
+      "criteria": [
+        "I said that an electron is removed, not that a proton is added.",
+        "I compared the numbers of protons and electrons.",
+        "I mentioned that the element stays the same."
+      ]
+    }
+  ]
+}

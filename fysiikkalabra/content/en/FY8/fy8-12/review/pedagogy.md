@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6262a867dc8beec6
+CONTENT-HASH: 9670a91353240a19
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-12/inquiry.json (quarter option feedback) — "This is exactly what happens in the model:" is followed by 0.29 rather than a quarter — "The model supports this:".
+- "Do not use other radioactive sources": "other" refers to KCl, which is only named in the next sentence.
 
 ## Checked
-- batch delta review: the narrowed claims (single visible-light photon and water; narrow gamma beam in the attenuation law and summary) are clear and consistent; the reworded option feedback still names each error; captures of the simulation, figures 3 and 7 and the 1280 px figure row read well.
+batch delta review: the single task question matches step 6 and the model answer without adding disclosure; safety wording, the 30 min workload note and the first-person criteria are clear and consistent.

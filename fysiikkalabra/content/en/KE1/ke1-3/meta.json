@@ -1,0 +1,28 @@
+{
+  "id": "ke1-3",
+  "course": "KE1",
+  "title": "Atomic structure and the electron shell model",
+  "goals": [
+    "LOPS KE1: the periodic table and atomic structure using the electron shell model",
+    "LOPS KE1: learns to use the periodic table as an aid to chemical reasoning",
+    "LOPS KE1 practical work: flame tests (teacher demonstration or video)"
+  ],
+  "prerequisites": [],
+  "glossary": [
+    "proton",
+    "neutron",
+    "electron",
+    "atomic number",
+    "mass number",
+    "isotope",
+    "atomic mass",
+    "electron shell",
+    "outer electron",
+    "ion",
+    "excited state",
+    "line spectrum"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}
