@@ -1,0 +1,337 @@
+{
+ "title": "Bonjour ! Introducing yourself",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Greet** and introduce yourself",
+    "**Tu** or **vous**?",
+    "French sounds for Finnish speakers"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "One small word",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can one small word, bonjour, decide how a whole conversation in France begins?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "iter",
+   "title": "A visit to ITER",
+   "left": [
+    {
+     "p": "Imagine that your class visits **ITER**, the international fusion experiment under construction (as of November 2026) next to the Cadarache research centre in Provence.",
+     "f": false
+    },
+    {
+     "p": "A few French phrases, said politely, open doors.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "A scenario for practice: no visit has been booked.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "evening",
+   "title": "At the hotel",
+   "left": [
+    {
+     "p": "It is evening. **How do you greet an adult you do not know at the reception?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Salut !"
+      },
+      {
+       "text": "Bonsoir, madame.",
+       "right": true
+      },
+      {
+       "text": "Bonjour, madame."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Bonsoir is for the evening, both when you meet and when you leave. Salut is only for friends and people your age.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "tuvous",
+   "title": "Tu or vous?",
+   "left": [
+    {
+     "p": "**Tu** is for one person you know well: a friend, a family member, a classmate, a child.",
+     "f": false
+    },
+    {
+     "p": "**Vous** is for one adult you do not know, and for formal or work situations: a receptionist, an engineer, a professor.",
+     "f": true
+    },
+    {
+     "p": "**Vous** is also the only word for two or more people.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/who",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "sovella",
+   "id": "engineer",
+   "title": "You meet an engineer",
+   "left": [
+    {
+     "p": "**Tu or vous? And when may you change?**",
+     "f": false
+    },
+    {
+     "p": "Start with **vous** with every adult.",
+     "f": "g1"
+    },
+    {
+     "p": "Change to **tu** only when the other person offers it. Moving back from tu to vous is rare.",
+     "f": "g2"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/change",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "greetings",
+   "title": "Three greetings",
+   "left": [
+    {
+     "p": "**Bonjour**: anyone, during the day. Add madame or monsieur to be polite.",
+     "f": false
+    },
+    {
+     "p": "**Bonsoir**: in the evening, when you meet and when you leave.",
+     "f": true
+    },
+    {
+     "p": "**Salut**: hi and bye, only for friends and people your age.",
+     "f": true
+    },
+    {
+     "p": "In France you say bonjour before anything else. Starting without it can sound rude.",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/greetings",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ask",
+   "title": "Ask: tu or vous",
+   "left": [
+    {
+     "fig": "kalvo/ask",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "answer",
+   "title": "Answer",
+   "left": [
+    {
+     "p": "**Je m'appelle …** My name is …",
+     "f": false
+    },
+    {
+     "p": "**Ça va bien, merci.** I'm fine, thanks. With vous: **Je vais bien, merci.**",
+     "f": false
+    },
+    {
+     "p": "**Je viens de Finlande. Je suis finlandais(e).** I come from Finland. I am Finnish.",
+     "f": false
+    },
+    {
+     "p": "**J'habite à Espoo.** I live in Espoo.",
+     "f": false
+    },
+    {
+     "p": "**Je parle un peu français.** I speak a little French.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "silent",
+   "title": "Silent final letters",
+   "left": [
+    {
+     "p": "Most consonants at the end of a word are silent, and so is a final -e.",
+     "f": false
+    },
+    {
+     "p": "Capitals show the stressed syllable. ã is a nasal vowel.",
+     "f": true
+    },
+    {
+     "p": "A final c, r, f or l is often heard, like the r of bonsoir.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/silent",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "finn",
+   "title": "One letter, two sounds",
+   "left": [
+    {
+     "p": "**Why do finlandais (boy) and finlandaise (girl) sound different?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/finland",
+     "f": true
+    },
+    {
+     "p": "In finlandaise the s is no longer at the end of the word, so it is heard, as a z.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "nasal",
+   "title": "The r and nasal vowels",
+   "left": [
+    {
+     "p": "The French **r** is made at the back of the throat, like a soft gargle: Bonjour, merci, au revoir.",
+     "f": false
+    },
+    {
+     "p": "In **an, en, on, in, un** at the end of a word or before a consonant, the air goes through the nose and you do not say the n: bonjour, bien, Finlande, un peu.",
+     "f": "g1"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/nasal",
+     "f": "g1"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "liaison",
+   "title": "Liaison",
+   "left": [
+    {
+     "p": "A silent final consonant is **linked** to the next word when that word starts with a vowel or a silent h.",
+     "f": false
+    },
+    {
+     "p": "After vous before a verb the liaison is compulsory, and the s sounds like a z.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/liaison",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "friendly",
+   "title": "Letters that help a Finn",
+   "left": [
+    {
+     "p": "u, ou, eu and é are close to Finnish sounds.",
+     "f": false
+    },
+    {
+     "p": "The j of je and bonjour is like the s in English pleasure.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/finnish",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "safe",
+   "title": "When you are not sure",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Choose **Bonjour** and **vous**: being a little too polite is rarely a mistake.",
+     "f": false
+    }
+   ],
+   "pen": false,
+   "layout": "hero"
+  }
+ ]
+}

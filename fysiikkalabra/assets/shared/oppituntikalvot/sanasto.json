@@ -1152,5 +1152,14 @@
  "sausage-instability": {"en": "sausage instability", "fi": "makkaraepävakaus"},
  "primary-source": {"en": "primary source", "fi": "alkuperäislähde"},
  "paid-promotion": {"en": "paid promotion", "fi": "kaupallinen yhteistyö"},
- "lab-report": {"en": "lab report", "fi": "työselostus"}
+ "lab-report": {"en": "lab report", "fi": "työselostus"},
+  "fr-bonjour": {"en": "bonjour", "fi": "hyvää päivää"},
+  "fr-bonsoir": {"en": "bonsoir", "fi": "hyvää iltaa"},
+  "fr-salut": {"en": "salut", "fi": "hei, heippa"},
+  "fr-tu": {"en": "tu", "fi": "sinä"},
+  "fr-vous": {"en": "vous", "fi": "te (teitittely)"},
+  "research-centre": {"en": "research centre", "fi": "tutkimuskeskus"},
+  "silent-letter": {"en": "silent letter", "fi": "mykkä kirjain", "match": "silent"},
+  "nasal-vowel": {"en": "nasal vowel", "fi": "nasaalivokaali"},
+  "fr-liaison": {"en": "liaison", "fi": "sidonta (liaison)"}
 }
