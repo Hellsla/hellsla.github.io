@@ -575,7 +575,7 @@ Ilotulitteiden punainen, vihreä ja keltainen väri syntyvät samalla periaattee
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-3-fireworks.webp" alt="Valkoisia ja kullanvärisiä ilotulituspurkauksia yötaivaalla."><figcaption>Ilotulitus Washingtonissa heinäkuussa 2026. Valkoinen ja kullanvärinen valo on pääosin kuumien hiukkasten hehkua.</figcaption></figure>
 
-<figure class="unit-photo wide"><img src="pics/ke1/ke1-3-flames.webp" alt="Neljä Bunsen-polttimen liekkiä vierekkäin: karmiininpunainen, keltainen, vaaleanvioletti ja oranssi."><figcaption>Liekkikoe vasemmalta oikealle: litiumkloridi (karmiininpunainen), natriumkloridi (keltainen), kaliumkloridi (vaaleanvioletti) ja kalsiumkloridi (oranssi).</figcaption></figure>
+<figure class="unit-photo wide"><img src="pics/ke1/ke1-3-flames.webp" alt="Neljä Bunsen-polttimen liekkiä vierekkäin: karmiininpunainen, keltainen, vaaleanvioletti ja oranssinpunainen."><figcaption>Liekkikoe vasemmalta oikealle: litiumkloridi (karmiininpunainen), natriumkloridi (keltainen), kaliumkloridi (vaaleanvioletti) ja kalsiumkloridi (oranssinpunainen).</figcaption></figure>
 
 Kun atomien lähettämää valoa katsotaan spektroskoopilla, näkyy erillisiä värillisiä viivoja. Tätä sanotaan **viivaspektriksi**.
 

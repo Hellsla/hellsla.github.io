@@ -73,7 +73,7 @@
       "type": "sim",
       "text": "Rakenna atomi protoneista, neutroneista ja elektroneista ja katso, mitä merkissä tapahtuu.",
       "howto": "Säädä protonien, neutronien ja elektronien lukumäärää liukusäätimillä. Lukemista näet alkuaineen merkin, järjestysluvun, massaluvun, varauksen ja kuorten elektronit.",
-      "model": "Kuva ei ole mittakaavassa. Kuoret ovat energiatasoja eivätkä elektronien ratoja. Osa rakennettavista yhdistelmistä ei ole luonnossa pysyviä ytimiä. Kaikkia ioneja ei myöskään ole olemassa: säätimillä saa esimerkiksi vedyn, jolla on $20$ elektronia. Malli kattaa järjestysluvut $1$–$20$ ja näyttää elektronit, jotka mahtuvat kuorille $2 + 8 + 8 + 2$.",
+      "model": "Kuva ei ole mittakaavassa. Kuoret ovat energiatasoja eivätkä elektronien ratoja. Osa rakennettavista yhdistelmistä ei ole luonnossa pysyviä ytimiä. Säätimillä voi koota myös ioneja, joita ei ole olemassa, esimerkiksi vedyn, jolla on $20$ elektronia. Malli kattaa järjestysluvut $1$–$20$ ja näyttää elektronit, jotka mahtuvat kuorille $2 + 8 + 8 + 2$.",
       "calc": "Massaluku on $A = Z + N$ ja varaus alkeisvarauksina $q = Z - N_\\mathrm{e}$. Elektronit täyttävät kuoret järjestyksessä K, L, M, N."
     },
     {

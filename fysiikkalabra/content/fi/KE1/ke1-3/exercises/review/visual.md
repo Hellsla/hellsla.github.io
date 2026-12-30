@@ -1,22 +1,16 @@
 VERDICT: FAIL
-CONTENT-HASH: e524f71097927468
+CONTENT-HASH: 91347743050fd5ab
 
 ## Blocking
-- [Major] ke1-3/liekkitulos (3-13) — the NaCl flame is pale orange, yet the text calls sodium yellow ("ei ole keltainen") — misleading — draw NaCl clearly yellow.
-- [Major] ke1-3/liekkitulos — flame colour is the only carrier of the data — colour-blind students cannot solve it — add the colour word under each flame, X included.
-- [Major] ke1-3/spektri (3-19, open-exercises-L2-1280-2) — the axis title "aallonpituus (nm)" is clipped at the bottom — raise its y (348 → 338) or make the viewBox taller.
-- [Major] exercises.json, clumsy Finnish:
-  - L1-04 → "Miten sen elektronit jakautuvat kuorille K, L ja M?"
-  - L2-03 "Vastaa ... avulla" → "Vertaa protonien, neutronien ja elektronien lukumääriä."
-  - L2-04 → "Mikä virhe piirroksessa on?"
-  - L2-05 feedback "väri vertautuu litiumkloridiin" → "liekin väri on sama kuin litiumkloridilla."
-  - L3-04 "Kuvassa on piirroksena ..." → "Kuvaan on piirretty vedyn, heliumin ja natriumin viivaspektrit sekä näytteen X spektri."
+- [Major] exercises.json ke1-3-L1-03 (text added by the fix) — "Kuvassa on yhden näistä alkuaineista atomin kuorimalli." splits the phrase with stacked cases and is hard to read aloud — write "Kuvan kuorimalli esittää yhtä näistä alkuaineista."
 
 ## Polish
-- [Minor] L1-05 solution — "N_u = uloimman kuoren elektronit" is a sentence set as a formula — state it in words.
+- [Minor] ke1-3-L3-03 solution (open-exercises-L2-1280-2, task 3-18) — "boori-10- että boori-11-atomeja" shows long dashes instead of hyphens — check the rendered characters; rewording to "sekä atomeja boori-10 että boori-11" avoids it.
 
 ## Checked
-- contact-1, 2, 5; fig-9–13; stage-exercises-390-5/6; open-exercises-1280-1/2; open-exercises-L2-1280-1…4 (spectrum label also enlarged).
+- Round-1 findings, all fixed: fig-13-390 (NaCl clearly yellow, colour word under each flame), spectrum axis title unclipped (open-exercises-L2-1280-2), L1-04, L2-03, L2-04, L2-05 feedback and L3-04 wording (diff), L1-05 solution (open-exercises-1280-1).
+- Also opened: open-exercises-1280-2, open-exercises-L2-1280-1/3 (kalium 770 nm table, L3-02 solution).
+- Delta: unchanged content not re-reviewed.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 3 · accessibility 3
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

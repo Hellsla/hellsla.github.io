@@ -1,22 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: fd9a756082c4fb5a
+VERDICT: PASS
+CONTENT-HASH: 64909a8d8d424400
 
 ## Blocking
-- lesson.md:181-182 (figures.py `hero`, rivit 53 ja 57) — **A.** Suurennus osoittaa **vihreää** purkausta, mutta suurennettu atomi on natrium (11 protonia, 12 neutronia, elektronit 2, 8, 1). Luvun oman tekstin mukaan natrium antaa keltaisen valon. — Siirrä rengas ja suurennusviivat keltaiseen purkaukseen (300, 80); alt-tekstiin "keltaisen ilotulitteen suurennuksessa natriumatomi".
-- lesson.md:572 ja sitä seuraava valokuva — **B.** "Myös ilotulitteiden värit syntyvät näin, kun metallisuolojen atomit virittyvät ja lähettävät valoa." Heti alla oleva kuva näyttää vain valkoisia ja kullanvärisiä purkauksia. Niiden valo on pääosin kuumien hiukkasten hehkua, ei elektronisiirtymien viivoja, joten kuva saa väärän selityksen. — Rajaa lause: "Ilotulitteiden punainen, vihreä ja keltainen väri syntyvät samalla periaatteella, kun metallisuoloista syntyvät atomit ja molekyylit virittyvät ja lähettävät valoa." Vaihda kuva värilliseen ilotulitukseen tai kerro kuvatekstissä, että valkoinen ja kullanvärinen valo on kuumien hiukkasten hehkua.
 
 ## Polish
-- lesson.md, "Kun tällaista valoa katsotaan spektroskoopilla" — viivat pätevät atomien valoon (Li, Na, K); kalsiumin ja kuparin liekissä myös molekyylit antavat leveämpiä vöitä. Ehdotus: "Kun atomien lähettämää valoa katsotaan …".
-- exit-ticket.json:4 — "käyttäytyvät samalla tavalla" → "samankaltaisesti": reaktiivisuus muuttuu ryhmässä (luvun 4 suunnitelma).
-- inquiry.json:76 — mallin oletus mainitsee vain pysymättömät ytimet. Lisää, ettei kaikkia ioneja ole olemassa (säätimillä saa esimerkiksi vedyn, jolla on 20 elektronia).
+- inquiry.json:228 (Koe 3) — "Jos et nähnyt näytöstä, käytä teorian liikkikoekuvaa": kuvassa on neljä nimettyä suolaa mutta ei tuntematonta näytettä, joten kohtia 2 ja 3 ei voi tehdä. — Rajaa: "tee kuvasta kohta 1", tai ohjaa kohdissa 2 ja 3 tehtävään, jossa on näyte X.
+- lesson.md:578 ja inquiry.json:229 — kalsiumin liekki on kuvatekstissä "oranssi", mallivastauksessa "oranssinpunainen". — Käytä kuvatekstissä "tässä kuvassa oranssi" tai samaa sanaa.
 
 ## Checked
-- Hiukkasmäärät, varaukset ja kuoret laskettu itse: Na-23 11/12/11, Ca2+ 18, Cl- 18, Cl-37 20 neutronia; 2n² = 2, 8, 18, 32.
-- Elektronin massa 1/1836 (teksti noin 1/1840); kloori-35:n osuus 0,76 arvosta 35,45.
-- Kuvien atomin-osat, isotoopit, kuorimallit ja ionit hiukkasmäärät koodista.
-- Kaliumin 19. elektronin perustelu ja kuorimallin rajat.
-- sim.js: Z, A, q ja täyttö 2, 8, 8, 2 mallin mukaiset; kokeet muuttavat yhtä suuretta.
-- inquiry.json: jokaisessa valinnassa täsmälleen yksi oikea; palautteet oikein.
-- Liekkivalokuvan järjestys (Li, Na, K, Ca), liekkivärit, kobolttilasi ja heliumin spektri.
-- Laajuus: Bohrin malli kuuluu KE1:een, kvanttimekaaninen KE3:een (tukimateriaali r. 247–264); ylitystä ei ole.
-- Turvallisuus- ja jäteohje vastaa suunnitelmaa (B 1168). **En hyväksy sitä julkaistavaksi: opettaja hyväksyy valmiin tekstin.**
+- Kierros 2, vain muutokset (fix.diff). Kierroksen 1 Blocking 1 korjattu: rengas ja suurennusviivat osuvat keltaiseen purkaukseen (470, 270), atomi on natrium (2, 8, 1; 11 p, 12 n), alt-teksti sanoo saman (tarkistettu koodista).
+- Blocking 2 korjattu: lause koskee punaista, vihreää ja keltaista väriä sekä atomeja ja molekyylejä; kuvateksti selittää valkoisen ja kullanvärisen valon hehkuksi.
+- Kierroksen 1 kolme Polish-kohtaa korjattu: atomien valo ja viivaspektri, ryhmäväite, olemattomat ionit.
+- Uusi fotonikappale: energiaero, aallonpituus ja väri oikein (suuri ero sininen, pieni punainen).
+- Ionikuva: Na+:n uloin kuori (8 e-) oranssi, elektronit 10 ja 18, teksti vastaa kuvaa.
+- Esimerkki: varauksen periaate pätee nyt molempiin suuntiin; 2 + 8 + 1 = 11; Ca2+ 18 e- (2, 8, 8).
+- Exit ticketin uusi vastaus pysyy kuorimallin rajoissa.
+- Turvallisuus: vahinkolauseen uusi muoto ei muuta sisältöä; turvatekstit.md vastaa sitä. **En hyväksy turvatekstiä julkaistavaksi: opettaja hyväksyy valmiin tekstin.**

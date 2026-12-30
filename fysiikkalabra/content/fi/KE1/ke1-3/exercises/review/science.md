@@ -1,18 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: e524f71097927468
+VERDICT: PASS
+CONTENT-HASH: 91347743050fd5ab
 
 ## Blocking
-- exercises.json:484 ja 492, solutions.md:119 (ke1-3-L3-05) — **A.** Kaliumin viiva "769" nm on väärin pyöristetty: viivat ovat 766,49 ja 769,90 nm, eli 766 ja **770** nm. Taulukon otsikko lupaa pyöristetyt arvot. — Vaihda 769 → 770 kalium-riville, näyte 2:n riville ja ratkaisuun. Vastaus ei muutu.
 
 ## Polish
-- solutions.md:111 (L3-04) — heliumin 588 nm ja natriumin 589 nm ovat kuvassa lähes samassa kohdassa. Lisää perustelu: keltainen viiva ei tule heliumista, koska viivat 447, 502 ja 668 nm puuttuvat.
-- solutions.md, L2-05 — punaisen liekin antaa myös strontium. Lisää, että päätelmä pätee tutkittujen suolojen joukossa.
-- figures.py `t_liekki` (L2-05) — KCl:n liekki on piirretty voimakkaan violetiksi, mutta palaute ja alt-teksti sanovat "vaaleanvioletti". Vaalenna väri.
 
 ## Checked
-- Numerovastaukset laskettu itse: L1-01 14, L1-02 16, L1-05 5, L2-02 39; answers.py samat.
-- Monivalinnat: täsmälleen yksi oikea, häiriövaihtoehdot vääriä, palautteiden syyt oikein.
-- Tehtäväkuvat koodista: (2, 8, 3), (2, 8, 5), (2, 8, 8, 1) ja 20 n, (2, 9, 1), ytimet 5+5, 5+6, 6+5.
-- L2-06: A ja B kloorin isotoopit, C kloridi-ioni, D argon.
-- Spektriviivat: H 410, 434, 486, 656; He 447, 502, 588, 668; Na 589; Li 610, 671; K 404 ja 766 nm oikein.
-- Sanalliset ratkaisut L2-03, L2-07 ja L3-01–L3-03 oikein ja teorian mukaiset.
+- Kierros 2, vain muutokset (fix.diff). Kierroksen 1 Blocking korjattu: kaliumin viiva on 770 nm (769,90) taulukossa, näytteessä 2 ja ratkaisussa; arvoa 769 ei ole enää missään.
+- L3-03 (boori) laskettu itse: (10,81 - 10) / (11 - 10) = 0,81, noin neljä viidesosaa; luonnon arvo noin 80 %. Massalukujen käyttö likiarvona on sanottu ratkaisussa.
+- L1-03: järjestysluvut Mg 12, Al 13, Si 14, P 15 oikein; kuvassa 13 protonia ja 2, 8, 3, joten vastaus on yksikäsitteinen.
+- L1-05: N_u = N_M = 5, fosfori 15.
+- L2-05: yksi oikea vaihtoehto; strontiumin punainen liekki mainittu; kuvan värit ja värinimet vastaavat alt-tekstiä, KCl vaaleanvioletti.
+- L3-04: heliumin sulkeminen pois viivojen 447, 502 ja 668 nm avulla oikein; viivojen paikat koodissa ennallaan.
+- L2-03, L2-04, L3-02: sanamuodon muutokset eivät muuta sisältöä.
+- answers.py ajettu: 14, 16, 5, 39 kuten ennen.
