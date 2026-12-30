@@ -44,6 +44,7 @@ class H(http.server.BaseHTTPRequestHandler):
         except OSError: pass
 
 
+expect("the page gets the code without the file's header comment (no other script's name in the page)", "/*" not in TAG and "inquiry.js" not in TAG, TAG[:200])
 moved = simload.rebase(simload.tag(SIM_FILES), "../")
 expect("a page of another language (site/<lang>/) asks for the files one folder up", 'data-sim="../vendor/p5.min.js ../sim-embed.js ../sketch.js"' in moved, moved[:120])
 expect("a Finnish page is left as it is", simload.rebase(simload.tag(SIM_FILES), "") == simload.tag(SIM_FILES))

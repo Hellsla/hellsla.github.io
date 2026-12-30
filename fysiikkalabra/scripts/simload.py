@@ -12,4 +12,5 @@ def rebase(html, up):
 
 
 def tag(files):
-    return f'<script data-sim="{" ".join(files)}">{(ROOT / "templates/sim-load.js").read_text()}</script>'
+    code = re.sub(r"\A/\*.*?\*/\s*", "", (ROOT / "templates/sim-load.js").read_text(), flags=re.S)   # the header stays in the file
+    return f'<script data-sim="{" ".join(files)}">{code}</script>'
