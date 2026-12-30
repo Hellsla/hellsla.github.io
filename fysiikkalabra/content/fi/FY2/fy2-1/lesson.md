@@ -2,7 +2,7 @@
 
 > **Miksi** pomppiva pallo pysähtyy lopulta lattialle?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: liikuntasalin puulattialla pomppiva pallo vasemmalta oikealle. Katkoviivoin piirretyt kaaret madaltuvat pomppu pomppulta, ja lopussa pallo on levossa lattialla. Jokaisessa osumakohdassa pieni lämpöväre." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: liikuntasalin puulattialla pomppiva pallo vasemmalta oikealle. Katkoviivoin piirretyt kaaret madaltuvat pomppu pompulta, ja lopussa pallo on levossa lattialla. Jokaisessa osumakohdassa pieni lämpöväre." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-1-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

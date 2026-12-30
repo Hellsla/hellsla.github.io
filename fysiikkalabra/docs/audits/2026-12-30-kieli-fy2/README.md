@@ -11,8 +11,8 @@ Työjonon kohta 121.8 (B 1190). Vaihe 1 teki luettelon ja vaihe 2 korjaukset; ri
 - **B-rivit: 23**, odottavat opettajan lupaa. Näihin virkkeisiin ei koskettu.
 - **Yhteiset sanamuodot:** ”Arvo löytyy MAFY-taulukosta *X*.”, ”noin $\pm 4\,\%$:n tarkkuudella” ja ”Miten päättelit vastauksesi?”.
 - Vastaukset, lukuarvot, tunnukset, tarkistimen arvot ja vaihtoehtojen järjestys ovat ennallaan. Kaavat ovat joka virkkeessä samat kuin ennen, koska käännöstarkistin vertaa niitä muihin kieliin.
-- **Englanti:** kaksi muutosta, koska samassa kohdassa oli sama virhe tai epäselvyys: fy2-1-L3-04 c (”the replaced energy” → ”the replacement energy”) ja fy2-6-L2-07 b (kysymys siitä, mitä taulukosta puuttuu). Muissa painon 3 kohdissa englanti on selvä.
-- **Selkosuomi:** 93 muutosta kohtiin, joissa oli täsmälleen sama epäselvä tai virheellinen virke. Ne luetellaan lopussa.
+- **Englanti:** kolme muutosta, koska samassa kohdassa oli sama virhe tai epäselvyys: fy2-6:n kuvan ”unit-power” vaihtoteksti, fy2-1-L3-04 c (”the replaced energy” → ”the replacement energy”) ja fy2-6-L2-07 b (kysymys siitä, mitä taulukosta puuttuu). Muissa painon 3 kohdissa englanti on selvä.
+- **Selkosuomi:** 94 muutosta kohtiin, joissa oli täsmälleen sama epäselvä tai virheellinen virke. Ne luetellaan lopussa.
 
 ## Yhteenveto
 
@@ -84,7 +84,7 @@ Luetteloon ei otettu makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eik
 
 | Nro | Paikka | Nyt | Ehdotus | Syy | Luokka | Paino | Tila |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| fy2-1/1 | lesson.md:5<br>Energialajit ja energian säilyminen | `Katkoviivoin piirretyt kaaret madaltuvat pomppu pomppulta, ja lopussa pallo on levossa lattialla.` | `Katkoviivoin piirretyt kaaret madaltuvat pomppu pompulta, ja lopussa pallo on levossa lattialla.` | taivutusvirhe: pompulta | A | 3 | tehty |
+| fy2-1/1 | lesson.md:5<br>Energialajit ja energian säilyminen | `Katkoviivoin piirretyt kaaret madaltuvat pomppu pomppulta, ja lopussa pallo on levossa lattialla.` | `Katkoviivoin piirretyt kaaret madaltuvat pomppu pompulta, ja lopussa pallo on levossa lattialla.` | taivutusvirhe: pompulta | A | 3 | tehty, sanamuoto muuttui: `pomppu pompulta` |
 | fy2-1/2 | lesson.md:152<br>Esimerkki | `Pohjalla se on jakautunut liike-energiaan ja lämpöenergiaan, johon kitka on muuttanut osan siitä.` | `Pohjalla osa siitä on liike-energiaa, ja kitka on muuttanut loput lämpöenergiaksi.` | väärä sija: johon p.o. joksi | A | 2 | tehty |
 | fy2-1/3 | lesson.md:167<br>Esimerkki | `Etuliite kilo tarkoittaa tuhatta, joten se sijoitetaan yksikön paikalle: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.` | `Etuliite kilo tarkoittaa tuhatta, joten kilon paikalle sijoitetaan luku $1000$: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.` | tuhat ei korvaa yksikköä | A | 2 | tehty, sanamuoto muuttui: `Etuliite kilo tarkoittaa tuhatta, joten kilon paikalle sijoitetaan luku tuhat: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.` |
 | fy2-1/4 | inquiry.json:6<br>learn[1] | `laskemaan tuntemattoman energian säilymislain $E_\text{alussa} = E_\text{lopussa}$ avulla.` | `laskemaan tuntemattoman energian, kun eristetyn systeemin energia säilyy: $E_\text{alussa} = E_\text{lopussa}$.` | kahdella tavalla luettava | A | 2 | tehty |
@@ -363,7 +363,7 @@ Luetteloon ei otettu makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eik
 
 | Nro | Paikka | Nyt | Ehdotus | Syy | Luokka | Paino | Tila |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| fy2-6/1 | lesson.md:12<br>## Ydinajatus / kuvan aria | `Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää turbiinia ja generaattoria.` | `Uraanin ydinenergialla tuotetaan höyryä reaktorissa ja polttoaineen kemiallisella energialla kattilassa, ja höyry pyörittää turbiinia ja generaattoria.` | höyry kahdesti, rakenne sekava | A | 1 | tehty |
+| fy2-6/1 | lesson.md:12<br>## Ydinajatus / kuvan aria | `Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää turbiinia ja generaattoria.` | `Uraanin ydinenergialla tuotetaan höyryä reaktorissa ja polttoaineen kemiallisella energialla kattilassa, ja höyry pyörittää turbiinia ja generaattoria.` | höyry kahdesti, rakenne sekava | A | 1 | tehty, sanamuoto muuttui: `Uraanin ydinenergialla tuotetaan höyryä reaktorissa ja polttoaineen kemiallisella energialla kattilassa, ja höyry` |
 | fy2-6/2 | lesson.md:77<br>### Kolme ominaisuutta: miten voimala toimii verkossa | `Ryhmät ovat hyödyllisiä ominaisuuksia, eivät toisensa poissulkevia luokkia: vesivoima on hyvin säädettävää mutta riippuu myös sateista.` | `Ryhmät kuvaavat voimaloiden ominaisuuksia eivätkä sulje toisiaan pois: vesivoima on hyvin säädettävää, mutta se riippuu myös sateista.` | käännöslaina, ryhmä ei ole ominaisuus | A | 2 | tehty |
 | fy2-6/3 | lesson.md:99<br>### Vertailun kriteerit | `- **Varastoitavuus:** polttoaineen ja vesialtaan voi varastoida, tuulta ja auringonsäteilyä ei.` | `- **Varastoitavuus:** polttoainetta voi varastoida ja vettä kerätä altaaseen, mutta tuulta ja auringonsäteilyä ei voi varastoida.` | allasta ei varastoida | A | 3 | tehty |
 | fy2-6/4 | lesson.md:152<br>## Kaava: Voimalan energia / pysahdy | `Voimala tuottaa vakioteholla $2{,}0\,\text{MW}$ ajan $3\,\text{h}$.` | `Voimala toimii $3\,\text{h}$ vakioteholla $2{,}0\,\text{MW}$.` | luonnoton sanajärjestys | A | 2 | tehty |
@@ -712,3 +712,4 @@ Luetteloon ei otettu makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eik
 | fy2-1/exercises/exercises.json | `Arvo on MAFY-taulukon taulukossa *Polttoaineiden LHV-lämpöarvoja*` | `Arvo löytyy MAFY-taulukosta *Polttoaineiden LHV-lämpöarvoja*` |
 | fy2-4/exercises/exercises.json | `Arvo löytyy MAFY-taulukon taulukosta *Polttoaineiden LHV-lämpöarvoja*` | `Arvo löytyy MAFY-taulukosta *Polttoaineiden LHV-lämpöarvoja*` |
 | fy2-1/exercises/exercises.json | `mistä korvattava energia on saatava` | `mistä korvaava energia on saatava` |
+| fy2-6/lesson.md | `Olkiluoto 3 on noin 320 kertaa tuulivoimalaa suurempi` | `Olkiluoto 3:n teho on noin 320-kertainen tuulivoimalaan verrattuna` |
