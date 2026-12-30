@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ade7b4132249a6c7
+CONTENT-HASH: eb1610edee9e2f48
 
 ## Blocking
+None.
 
 ## Polish
-
+- [Minor] inquiry.json (koe-2 intro) — the in-sentence $\dfrac{\Delta\Phi}{\Delta t}$ opens up the line spacing at 390 px; \tfrac is the inline form (notation only, wording unchanged).
 
 ## Checked
-- batch delta review of the 121.8 language corrections: diff read; both predictions opened, 1280; slides montage.
+Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: the text diff; exp-koe-2-390-1 (koe-2 intro with the formula).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

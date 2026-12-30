@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7015c19418fac755
+CONTENT-HASH: 59036389730ba271
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] inquiry.json (koe-2 intro) — the in-sentence $\dfrac{\Delta\Phi}{\Delta t}$ opens up the line spacing at 390 px; \tfrac is the inline form (notation only, wording unchanged).
 
 ## Checked
-- delta re-check of 117.4: the re-broken exit answer chain; captures 5-fy7-7-pohdinta at 390 and 1280 px (fi, en, fi-easy), answer open: all of the chain visible, nothing clipped. Earlier figures not re-opened.
+Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: judged from the text diff, without captures of this language.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5
