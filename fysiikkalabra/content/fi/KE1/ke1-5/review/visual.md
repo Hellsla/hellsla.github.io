@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75efc6deae0ab999
+CONTENT-HASH: b7e548a0168fdbda
 
 ## Blocking
 
@@ -13,6 +13,7 @@ CONTENT-HASH: 75efc6deae0ab999
 - lab-1280-3 (Koe 1 at 1280 px): text, safety paragraphs and figure sit cleanly, no clipping.
 - fig-7-390 (esim-kayrat): "näyte 2" now sits below the 9 °C guide line, clear of its dots; the previous Polish item is fixed.
 - Delta covered the inquiry.json Koe 1 prompt and the lesson.md label move.
+- Delta check of the sim.js diff only (e1db321d6e..HEAD, decimal sign follows page language; source only, no new captures): Finnish keeps the decimal comma; no new finding.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

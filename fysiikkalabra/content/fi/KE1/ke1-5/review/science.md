@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75efc6deae0ab999
+CONTENT-HASH: b7e548a0168fdbda
 
 ## Blocking
 Ei löydöksiä.
@@ -17,3 +17,4 @@ Ei löydöksiä.
 - Esimerkin kuva: vain nimiö "näyte 2" siirtyi. Se on oman käyränsä alla, ja käyrien arvot (17; 12 → 9 °C) ovat ennallaan.
 - Muuttumaton aineisto: kierroksen 2 arvio pätee.
 - **En hyväksy turvatekstejä julkaistaviksi.** Pyynnön mukaan opettaja on hyväksynyt Koe 1:n sanamuodon; en löytänyt sitä tiedostosta `docs/hyvaksynnat.md`, joten koordinaattori varmistaa merkinnän.
+- Deltatarkistus, vain sim.js:n diff (e1db321d6e..HEAD, rivit 59–60): desimaalimerkki tulee sivun kielestä. Suomessa se on yhä pilkku, myös varapolussa; malli, luvut ja simState ennallaan. Koodi luettu, ei ajettu selaimessa.

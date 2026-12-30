@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75efc6deae0ab999
+CONTENT-HASH: b7e548a0168fdbda
 
 ## Blocking
 - None.
@@ -14,3 +14,4 @@ CONTENT-HASH: 75efc6deae0ab999
 - The prompt is split into short paragraphs and readable at 390 px (capture Tutki 3/4).
 - Procedure does not state the result before the student observes it.
 - Example figure: the "näyte 2" label now sits below its curve, clear of the line and legible at 390 px.
+- Delta check of the sim.js diff e1db321d6e..HEAD only: the decimal sign follows the page's format.decimal; fi is ",", so the Finnish view keeps the decimal comma.
