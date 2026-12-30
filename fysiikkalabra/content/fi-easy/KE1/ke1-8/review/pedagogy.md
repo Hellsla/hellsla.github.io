@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 9a0566be71583cc4
+CONTENT-HASH: 35d58a82a2227913
 
 ## Blocking
 
 ## Polish
-- lesson.md:72 — "samanlainen joka kohdasta: jokaisesta kohdasta otettu näyte on samanlainen" says the same twice. — "Liuos on tasakoosteinen: jokaisesta kohdasta otettu näyte on samanlainen."
 - lesson.md:443, inquiry.json:58 — "nimittäjä" is not explained where it first appears. — "Massaprosentin nimittäjässä eli jakoviivan alla on koko liuoksen massa, ei pelkän liuottimen."
 
 ## Checked
@@ -15,3 +14,4 @@ CONTENT-HASH: 9a0566be71583cc4
 - Each prediction can be refuted by its experiment; feedback repairs the misconception.
 - Worked example staged; figures legible at 390 px with Finnish labels.
 - Safety and waste texts left as teacher-approved.
+- delta: changes since your round 1

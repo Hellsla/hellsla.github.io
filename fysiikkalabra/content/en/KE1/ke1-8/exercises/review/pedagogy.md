@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 54c7ccd474a471db
+CONTENT-HASH: 32464b59669354b6
 
 ## Blocking
 
@@ -15,3 +15,4 @@ CONTENT-HASH: 54c7ccd474a471db
 - Task figures (containers, label, flask, colour series, graph) are needed and legible in the captures.
 - Solutions show given, principle, symbols, conversions, substitution and sense check.
 - English is clear for a student with the prerequisites.
+- delta: changes since your round 1

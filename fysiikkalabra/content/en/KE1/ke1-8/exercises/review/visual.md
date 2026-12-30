@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 54c7ccd474a471db
+CONTENT-HASH: 32464b59669354b6
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L3-04 model answer a) — it switches from the imperative ("Weigh…") to "I carefully evaporate… I let…" — use "I" throughout: "I weigh the empty container…".
+- [Minor] solutions.md L3-04 model answer a) — switches from the imperative ("Weigh…") to "I carefully evaporate… I let…" — use "I" throughout.
 - [Minor] exercises.json L3-01 feedback — "compare the strength of the same colouring" — "compare how intense the colour of the same colouring is".
 
 ## Checked
-- contact-1/2 (exercise figures), contact-3 (core tasks at 390), contact-5/6 (level 1 and level 3 tasks with hints, solutions and feedback open at 1280).
-- Translated exercises.json and solutions.md read from the packet. No clipped or colliding labels.
+- delta: changes since your round 1; the diff changes no exercise text or exercise figure, so the round 1 captures and judgement stand.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 5

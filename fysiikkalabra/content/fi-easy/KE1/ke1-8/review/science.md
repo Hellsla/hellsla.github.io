@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9a0566be71583cc4
+CONTENT-HASH: 35d58a82a2227913
 
 ## Blocking
 
 ## Polish
-- inquiry.json:353 — the added explanation "Laimennossarja on sarja liuoksia, joissa on eri määrä väriä" speaks of an amount, while the lesson teaches "Pitoisuus on suhde, ei määrä" (true here only because the volumes are equal). — "… sarja saman aineen liuoksia, joilla on eri pitoisuus."
 
 ## Checked
-- Every number in lesson.md, inquiry.json and exit-ticket.json matches the Finnish text (number-by-number comparison); values recomputed.
-- Added explanations (tasakoosteinen, pitoisuus, kiteytyvät, mehutiiviste, malli) are correct.
-- `key_concepts` definitions agree with the theory and the glossary.
-- Split instructions (volumetric flask, mass to concentration, predictions 1 and 2) keep the order and the conditions.
-- check-3 model answer: "kuinka suuri osa koko liuoksen massasta on suolaa" is correct.
-- Choices: exactly one correct option each, unchanged from the Finnish.
-- Safety, accident and waste sentences of both experiments are word for word the Finnish ones. Their approval is the teacher's; this report judges only their correctness.
-- Figure texts are identical to the Finnish.
+- delta: changes since your round 1; only the changed lines were judged.
+- inquiry.json:353: laimennossarja is now "sarja saman aineen liuoksia, joilla on eri pitoisuus"; correct, the round 1 polish finding is fixed. The safety, accident and waste sentences did not change.
+- inquiry.json:76: "saman määrän suolaa" in 100 ml and then 500 ml of solution is the same situation as in the Finnish; the correct option (to one fifth) still holds.
+- lesson.md:72: "tasakoosteinen: mistä tahansa kohdasta otettu näyte on samanlainen" is correct.
