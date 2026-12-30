@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 62cc9c73d7b98560
+CONTENT-HASH: 0faf3b5365d7bfdd
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta, kierros 4: pr-paino: 10 kg · 9,81 m/s² ≈ 98 N, yksi oikea vaihtoehto, "paino" vastaa kaavaa ja palautteita; mallitekstissä simulaation arvot ovat kaavoista laskettuja ennusteita, eivät mittaustuloksia.
+Kierros 6: Joulen kokeen kuvan vaihtoteksti. Siipipyörä hämmentää vettä, ja työ kasvattaa sisäenergiaa: ei enää ristiriitaa sen kanssa, ettei vettä lämmitetty (pysähdy-kysymys, inquiry.json:220). Kuvan merkintä työ → sisäenergia on sama.

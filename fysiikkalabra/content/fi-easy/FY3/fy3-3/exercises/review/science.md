@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8a3ffcadf2ff84df
+CONTENT-HASH: d3fd49f1c97c15b7
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta, kierros 2: L2-04: 400/100 = 4,00; L2-06: 10,1/5,8 ≈ 1,7; L2-08: 85–97 °C on noin ±7 % arvosta 90,9 °C.
+Kierros 6: L2-06: 10,1/5,8 = 1,741 ≈ 1,7. Vain laskussa 5,8 K on kaksi merkitsevää numeroa, joten perustelu on nyt oikein ja sama kuin suomeksi.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6362bbc827f01480
+CONTENT-HASH: ecec168dd3f02c15
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muunnosrivin lämpötilan muutosta koskevat virkkeet.
+Jään sulatustehtävän järkevyysarvio (solutions.md): 800 W:n kuumennin vastaa tehtävänannon tehoa.

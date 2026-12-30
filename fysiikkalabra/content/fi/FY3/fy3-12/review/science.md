@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 479bcb2e263d79bf
+CONTENT-HASH: 6ffcc4b2353f77ae
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Kierroksen 2 muutokset: vapaat elektronit kuljettavat suurimman osan energiasta metallissa; 1,4544 kW · 24 h = 34,9 kWh; taseet 390 ja 236,4 + 3,6 = 240,0 W/m².
+Kierros 6: energiatasapainon kaksi virkettä. Säteilytasapaino (1361 W/m², heijastus 30 %) antaa 254,6 K eli −18,6 °C, joten "noin −18 °C" pätee mallin arvona. Mallin arvo ja mitattu +15 °C erotetaan toisistaan, ja 30 %:n heijastus sanotaan juuri ennen. Sama luku ja sama ehto ovat inquiry.json-tiedostossa.

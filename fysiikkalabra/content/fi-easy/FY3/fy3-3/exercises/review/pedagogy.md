@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8a3ffcadf2ff84df
+CONTENT-HASH: d3fd49f1c97c15b7
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Vastausrivit ja sana lukemavirhe.
+L2-06:n vastausrivi (solutions.md): merkitsevien numeroiden perustelu viittaa vain laskuun 5,8 K (kaksi numeroa); sopii vastaukseen 1,7 ja sijoitukseen.

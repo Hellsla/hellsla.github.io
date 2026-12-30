@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7e03c755f52d94f3
+CONTENT-HASH: e6ff50f3a2f76433
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Kaksi pohjan alaa koskevaa palautetta ja tiheysvertailu; selviä.
+Yhteenvedon painevoimakohta (lesson.md): levossa olevan nesteen paine joka suuntaan yhtä suurena; sama kuin teoriatekstissä, selvä ja termit oikein.

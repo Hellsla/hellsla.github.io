@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 69c59d1249a95e29
+CONTENT-HASH: 28d7417a768f6f3f
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ratkaisun c-kohdan järkevyyslause; selvä.
+Aurinkokeräintehtävän aineistoteksti (tasks.json): intensiteetti ja keräimen suunta sanotaan erikseen; c-kohdan kriteeri ja mallivastaus (800 W/m² · 0,50 m²) vastaavat sitä.

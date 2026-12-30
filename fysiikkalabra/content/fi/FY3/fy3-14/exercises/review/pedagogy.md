@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8da0c2962b4412fe
+CONTENT-HASH: f2430ee1450bdc4d
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-L1-08:n vastaus, tehtävänannot ja ratkaisujen tarkkuusperustelut.
+Jään sulatustehtävän järkevyysarvio (solutions.md): 800 W:n kuumennin vastaa tehtävänannon tehoa.

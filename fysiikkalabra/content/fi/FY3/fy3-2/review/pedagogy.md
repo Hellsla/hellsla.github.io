@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 62cc9c73d7b98560
+CONTENT-HASH: 0faf3b5365d7bfdd
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Simulaation arvojen selitys ja painon kertaustehtävän otsikko ja kysymys kappaleissaan; selviä ja termi on oikea.
+Joulen kokeen kuvan kuvaus (lesson.md, figures.json): siipipyörä hämmentää vettä, mikä ei anna ymmärtää lämmittämistä; sopii leipätekstiin ja pysähdyskysymykseen.

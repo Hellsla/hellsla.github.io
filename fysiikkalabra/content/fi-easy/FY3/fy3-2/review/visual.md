@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7d8b014d7ce387bb
+CONTENT-HASH: fb09228454236b2f
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-Diff; kuvat: selkosuomen teoria 1280.
+- Delta (kierros6): joule-kuvan alt-teksti (hämmentää / stirs); piirros ennallaan; verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 10-joule-fi-easy-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

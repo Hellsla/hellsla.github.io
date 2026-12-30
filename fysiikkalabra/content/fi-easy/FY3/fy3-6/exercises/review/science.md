@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ecf658d5090af55b
+CONTENT-HASH: baf71b71d4c74294
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Kierros 2, yksi korjattu virke: veden 5,2-kertainen $c$ suurentaa kivien tarvittavaa massaa; 5,2/8,7 ≈ 0,60 ja 12 kg.
+Kierros 6: L2-05 a: pisteiden piirtäminen ja suoran sovitus. Sovitettu suora (0,04724 K/s; 20,01 °C) kulkee likimain annettujen pisteiden kautta; c = 4225 ≈ 4200 J/(kg·K). Ratkaisu vastaa uutta ohjetta.

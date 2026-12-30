@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bb909b7545cd3edb
+CONTENT-HASH: f1452c459ae0d7c5
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ydinajatus, vaihtoteksti, virhekäsitys, check-kohdat, kriteerit ja exit ticket; selkokieli on selvää.
+Ennusteen 2 testauksen johdanto (inquiry.json): massat annetaan kokeiltaviksi esimerkkeinä omassa virkkeessään; muuttujien hallinta ja kysymys ennallaan.

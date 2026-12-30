@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 20cf4e5b1df38901
+CONTENT-HASH: 813c49c81abf8aa7
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Otsikko, menneen ajan kriteerit ja kuvan tekstivärin rivi.
+Johdannon esimerkki (jään sulaminen kylmälaukussa), kylmälaukun mallihuomautus (lämpöä tulee myös kannen raoista) sekä kiuastehtävän kriteeri (0,20 kg, 20 °C, noin 13 % nykyisestä energiasta): kriteeri on havaittava ja vastaa mallivastausta (67 kJ ja 452 kJ).

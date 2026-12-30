@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e658aedd110f067c
+CONTENT-HASH: c3115e01f4f3984c
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta, kierros 2: check-3:n malli ja yhteenvetokalvon otsikko: 1,62/9,81 ≈ 0,165 ≈ 1/6, vertailukohta on nyt saman kappaleen paino Maassa.
+Kierros 6: check-tehtävän vaihtoehdon 9,0 N palaute. 5,6 · 1,6 = 8,96 ≈ 9,0 on kertomisen tulos, ja 5,6/1,6 = 3,5 N on oikea vastaus; 1,6 cm on venymä newtonia kohti, joten sillä jaetaan. Muut palautteet ja oikea vaihtoehto sopivat tähän, ja englannin palaute sanoo saman.

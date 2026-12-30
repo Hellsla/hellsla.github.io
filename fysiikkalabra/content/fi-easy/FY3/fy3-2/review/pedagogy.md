@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7d8b014d7ce387bb
+CONTENT-HASH: fb09228454236b2f
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-check-3:n otsikko ja kriteerit; menneen aikamuodon taivutus on oikein.
+Joulen kokeen kuvan kuvaus (lesson.md, figures.json): siipipyörä hämmentää vettä, mikä ei anna ymmärtää lämmittämistä; sopii leipätekstiin ja pysähdyskysymykseen.

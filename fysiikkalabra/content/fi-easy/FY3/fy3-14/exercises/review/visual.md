@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6362bbc827f01480
+CONTENT-HASH: ecec168dd3f02c15
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-Diff (selkosuomen teksti); ulkoasu suomen ratkaisukuvasta 1280.
+- Delta (kierros6): Järkevyys-rivin loppu (800 W:n kuumennin); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 7-reason-fi-easy-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

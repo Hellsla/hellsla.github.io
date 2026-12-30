@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7cf5e67e00f72277
+CONTENT-HASH: 87b072376cd2e6ae
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Otsikko, menneen ajan kriteerit ja kuvan nimen paikkamuutoksen rivi.
+Kasvihuoneilmiön teoriakappale (lesson.md): yksinkertaisen mallin lämpötila ja mitattu keskilämpötila ovat selvästi vastakkain; sama luku ja termi kuin kysymyksessä ja yhteenvedossa.

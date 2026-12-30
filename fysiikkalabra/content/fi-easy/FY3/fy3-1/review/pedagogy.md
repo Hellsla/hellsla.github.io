@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c2f159aa6e359150
+CONTENT-HASH: 34e7aeb8ae27f413
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ennusteen palautteen uusi lause; selvä.
+Ennusteen 9,0 N -valinnan palaute: kaksi lyhyttä virkettä, selkokielinen; nimeää virheen ja vastaa muiden valintojen palautteita.
