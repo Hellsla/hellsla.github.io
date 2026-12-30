@@ -859,7 +859,7 @@ Kallion hiukkasten liike lisääntyy, eli kallion sisäenergia ja lämpötila ka
 
 Suoraa ei pakoteta kulkemaan origon kautta, koska myös jousi itse värähtelee.
 
-<svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuusi mittauspistettä massoilla 0,100–0,600 kg nousee suoraan. Sovitettu suora leikkaa pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja (0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: jaksonajan neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuusi mittauspistettä massoilla 0,100–0,600 kg nousee suoraan. Sovitettu suora leikkaa pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja (0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
   <line x1="154.5" y1="380" x2="154.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="208.5" y1="380" x2="208.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="263" y1="380" x2="263" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
