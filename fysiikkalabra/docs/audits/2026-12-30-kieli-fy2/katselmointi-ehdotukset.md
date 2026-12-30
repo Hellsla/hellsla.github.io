@@ -4,7 +4,6 @@ Katselmoinnit 2026-12-30. Pakolliset korjaukset (2) ja selvät kielivirheet teht
 
 | Paikka | Ehdotus | Huomio |
 | --- | --- | --- |
-| fi, fi-easy fy2-2/inquiry.json:351 | vastauskentän yksikkö ”kpl” → ”päivää” | kysymys on nyt ”Kuinka monen päivän ruokaa…”; en: ”days”. Tarkistimen kenttä, joten vaatii luvan |
 | fi fy2-6/exercises/exercises.json:203 | ”terawattitunteina” → ”teravattitunteina” | ei tehdä: ”terawattitunti” on oikea muoto |
 | fi, fi-easy, en fy2-6/exercises/solutions.md:410 (L3-05) | ”ei voi säätää nopeasti” → ”ei yleensä säädetä nopeasti” | asiasisältö: sävy vahvempi kuin luvussa |
 | fi, fi-easy, en fy2-6/exercises/solutions.md:446 (L2-08) | 1400 voimalaa: ”tuhansien suuruusluokkaa” → ”noin tuhannen” | asiasisältö, vanha |
