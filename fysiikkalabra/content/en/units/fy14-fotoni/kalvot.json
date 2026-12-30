@@ -1,0 +1,409 @@
+{
+ "title": "Fotoni lab visit: modern physics experiments",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Stations of **modern physics**",
+    "Plan, measure, **fit**",
+    "Uncertainty and **report**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A lamp and a voltmeter",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can a small glass tube, a lamp and a voltmeter tell us about the whole world of quantum physics?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "stations",
+   "title": "The stations",
+   "left": [
+    {
+     "fig": "kalvo/stations",
+     "f": false
+    },
+    {
+     "p": "Your teacher agrees your stations with Fotoni; a group does two in about an hour.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fotoni is the open physics teaching laboratory of the University of Helsinki. The equipment on the day can differ: check with the instructor."
+  },
+  {
+   "type": "ennusta",
+   "id": "p-current",
+   "title": "A brighter LED",
+   "left": [
+    {
+     "p": "At the stopping voltage of a red LED the current is zero. **You turn up the intensity. What happens to the current?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Grows: more photons"
+      },
+      {
+       "text": "Grows slowly"
+      },
+      {
+       "text": "Stays at zero",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Each photon still has the same energy $hf$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/led",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-radius",
+   "title": "A stronger field",
+   "left": [
+    {
+     "p": "The electron beam moves on a circle. **Same voltage, more coil current: what happens to the circle?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Becomes smaller",
+       "right": true
+      },
+      {
+       "text": "Becomes larger"
+      },
+      {
+       "text": "Stays the same"
+      }
+     ]
+    },
+    {
+     "p": "**A.** $r = \\frac{mv}{eB}$: a stronger field bends the beam more.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/em",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-photons",
+   "title": "One photon at a time",
+   "left": [
+    {
+     "p": "The light is so dim that there is practically never more than one photon in the apparatus. **What will the counts show behind two slits?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Counts only behind the slits"
+      },
+      {
+       "text": "The same bright and dark bands",
+       "right": true
+      },
+      {
+       "text": "The same count everywhere"
+      }
+     ]
+    },
+    {
+     "p": "**B.** A photon arrives at one point, but the probability follows a wave pattern.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/slits",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-peak",
+   "title": "A hotter filament",
+   "left": [
+    {
+     "p": "The lamp voltage rises from $7$ to $10\\,\\text{V}$. The filament is tungsten (melts at $3695\\,\\text{K}$); $\\lambda_\\text{max} T = b$. **What happens to the peak?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Into the visible range"
+      },
+      {
+       "text": "Longer wavelengths"
+      },
+      {
+       "text": "Shorter wavelengths, still infrared",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** The light looks whiter, but most energy is still not visible.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bulb",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "variables",
+   "title": "Planning a measurement",
+   "left": [
+    {
+     "p": "**Research question**: what do you want to find out?",
+     "f": false
+    },
+    {
+     "list": [
+      "**Independent** variable: what you change (the LED)",
+      "**Dependent**: what you measure (stopping voltage)",
+      "**Controlled**: kept the same (intensity)"
+     ],
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/led",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "reading",
+   "title": "Uncertainty of a reading",
+   "left": [
+    {
+     "p": "**A digital voltmeter shows $0.93\\,\\text{V}$. What is the reading uncertainty?**",
+     "f": false
+    },
+    {
+     "p": "About half the smallest step, $0.005\\,\\text{V}$: $(0.930 \\pm 0.005)\\,\\text{V}$, unless the reading jumps more.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/meter",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "For repeated readings use the mean; half of the range estimates the spread of one reading, not the uncertainty of the mean."
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Safety at the stations",
+   "left": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    },
+    {
+     "p": "Do not run the filament lamp at $10\\,\\text{V}$ for long.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "High voltages: the electron tube up to 300 V, the oil-drop plates about 500 V, and the gas tubes. The alpha source stays inside the apparatus."
+  },
+  {
+   "type": "teoria",
+   "id": "planck",
+   "title": "Planck's constant from a line",
+   "left": [
+    {
+     "math": "eU_\\text{s} = hf - W",
+     "f": false
+    },
+    {
+     "math": "U_\\text{s} = \\frac{h}{e}\\,f - \\frac{W}{e}",
+     "f": "g1"
+    },
+    {
+     "p": "The slope of the fitted line is $k = \\frac{h}{e}$, so $h = ek$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fit",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "notes": "The electron beam: 2U = (e/m)·B²r² is a line through the origin, its slope is e/m."
+  },
+  {
+   "type": "esimerkki",
+   "id": "q",
+   "title": "Find h",
+   "left": [
+    {
+     "p": "Five LEDs, $\\Delta U_\\text{s} = 0.02\\,\\text{V}$ (invented example). **Find Planck's constant and its uncertainty.** Accepted: $6.626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/data",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "sol",
+   "title": "The slope gives h",
+   "left": [
+    {
+     "math": "h = ek",
+     "f": false
+    },
+    {
+     "p": "Fit of the five points: $k = 3.964 \\cdot 10^{-15}\\,\\text{V}\\cdot\\text{s}$.",
+     "f": "g1"
+    },
+    {
+     "math": "h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 3.964 \\cdot 10^{-15}\\,\\text{V}\\cdot\\text{s}",
+     "f": "g2"
+    },
+    {
+     "math": "= 6.351 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/data",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "ratkaisu",
+   "id": "sol2",
+   "title": "The uncertainty",
+   "left": [
+    {
+     "math": "k_\\text{max} = \\frac{(U_5 + \\Delta U_\\text{s}) - (U_1 - \\Delta U_\\text{s})}{f_5 - f_1}",
+     "f": false
+    },
+    {
+     "math": "k_\\text{min} = \\frac{(U_5 - \\Delta U_\\text{s}) - (U_1 + \\Delta U_\\text{s})}{f_5 - f_1}",
+     "f": false
+    },
+    {
+     "math": "\\Delta h = e\\,\\frac{k_\\text{max} - k_\\text{min}}{2} \\approx 0.25 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}",
+     "f": "g1"
+    },
+    {
+     "answer": "$h = (6.4 \\pm 0.3) \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fit",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "k_max = 4.192·10⁻¹⁵ V·s, k_min = 3.885·10⁻¹⁵ V·s. About 4 % below the accepted value; it agrees only just, at the edge of the uncertainty. The uncertainty is rounded up to one significant figure."
+  },
+  {
+   "type": "pohdi",
+   "id": "mistake",
+   "title": "Uncertainty or mistake?",
+   "left": [
+    {
+     "p": "\"Our $e/m$ was $1.74 \\cdot 10^{11}\\,\\text{C/kg}$, $1\\,\\%$ below the accepted value, so the experiment failed.\" **Do you agree?**",
+     "f": false
+    },
+    {
+     "p": "No. Every measurement has an uncertainty; a mistake is something you can find and correct.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/em",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "A radius error of only 1 mm in 4 cm changes e/m by about 5 %. An experiment fails only if the accepted value lies far outside x ± Δx, or there was a mistake."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "report",
+   "title": "The lab report",
+   "left": [
+    {
+     "fig": "kalvo/report",
+     "f": false
+    },
+    {
+     "p": "Do not claim more than the data shows.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

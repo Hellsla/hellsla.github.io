@@ -1,0 +1,333 @@
+{
+ "title": "Debate: more public money for fusion?",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Claim**, evidence and reasoning",
+    "Results, **plans** and claims",
+    "Answer the other side"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Should we invest more?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why do well-informed people disagree about spending public money on fusion?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "first",
+   "title": "Your first opinion",
+   "left": [
+    {
+     "p": "The **motion**: \"Governments should invest more public money in fusion research.\"",
+     "f": false
+    },
+    {
+     "p": "**For, against or undecided? What evidence could change your mind?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/motion",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Write two or three sentences. The same vote is taken at the start and at the end of the debate."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Whose money?",
+   "left": [
+    {
+     "p": "By July 2026 private fusion companies had raised USD $14.24$ billion. **About how much came from public sources?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "About 7 billion"
+      },
+      {
+       "text": "About 13 billion"
+      },
+      {
+       "text": "About 1 billion",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** About $0.98$ billion, under a tenth. The companies say that they still need government support.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/money",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Card E: Fusion Industry Association survey of 56 companies (July 2026); USD 4.48 billion in the latest year."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Where do companies come from?",
+   "left": [
+    {
+     "p": "Commonwealth Fusion Systems builds the SPARC tokamak. **Where did the company come from?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "A university laboratory",
+       "right": true
+      },
+      {
+       "text": "An oil company"
+      },
+      {
+       "text": "A weapons laboratory"
+      }
+     ]
+    },
+    {
+     "p": "**A.** It was spun off in 2018 from a research centre of MIT.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/origin",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Card I: MIT's Alcator C-Mod tokamak (1991–2016); in May 2023 the US Department of Energy gave the company, with seven others, milestone-based funding."
+  },
+  {
+   "type": "teoria",
+   "id": "cards1",
+   "title": "Evidence: science and fuel",
+   "left": [
+    {
+     "p": "**Records** (results): JET, $69.26\\,\\text{MJ}$ in one pulse (2023). NIF, $3.15\\,\\text{MJ}$ from $2.05\\,\\text{MJ}$ of laser light (2022).",
+     "f": false
+    },
+    {
+     "p": "**Fuel**: deuterium from sea water; land lithium would last over $1000$ years (ITER Organization).",
+     "f": "g1"
+    },
+    {
+     "p": "**Waste**: no high-activity, long-lived waste; only grams of fuel in the plasma (ITER Organization).",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "notes": "Cards A–C, all checked on 1 November 2026."
+  },
+  {
+   "type": "teoria",
+   "id": "cards2",
+   "title": "Evidence: money and time",
+   "left": [
+    {
+     "fig": "kalvo/cost",
+     "f": false
+    },
+    {
+     "p": "ITER: $5.9$ billion euros estimated in 2006; later $18\\text{–}22$ billion. D–T is planned for 2039.",
+     "f": false
+    },
+    {
+     "p": "Wind and solar gave $17.3\\,\\%$ of electricity in 2025; their output depends on the weather.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Cards D and F. Higher estimates of up to 65 billion US dollars are disputed by ITER. A grid with much variable power also needs storage, flexible demand or firm low-carbon power."
+  },
+  {
+   "type": "tulkitse",
+   "id": "climate",
+   "title": "The climate clock",
+   "left": [
+    {
+     "fig": "kalvo/climate",
+     "f": false
+    },
+    {
+     "p": "**Which side could use this? Can it serve both?**",
+     "f": false
+    },
+    {
+     "p": "Both: urgency speaks for more research **and** for tools that work now. Your **reasoning** decides.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "IPCC 2018: to limit warming to 1.5 °C, net CO₂ emissions must fall about 45 % from 2010 levels by 2030 and reach net zero around 2050. STEP's target is a UK government plan (June 2025)."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "parts",
+   "title": "A good argument",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Check the **kind** of evidence: an established result is stronger than a plan, and a plan usually stronger than a company's claim.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "A plan's own record matters too: ITER's schedule has slipped several times."
+  },
+  {
+   "type": "sovella",
+   "id": "gain",
+   "title": "Can this be said?",
+   "left": [
+    {
+     "p": "\"NIF got $3.15\\,\\text{MJ}$ from $2.05\\,\\text{MJ}$. Fusion already produces electricity.\" **Is that right?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/gain",
+     "f": true
+    },
+    {
+     "p": "No: $Q \\approx 1.5$ counts only the laser light. **Gain is not electricity.**",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "ITER aims at 500 MW of fusion heat from 50 MW of heating, but the whole plant draws 110–620 MW of electricity and produces none. As of November 2026 no fusion device has delivered electricity to a grid."
+  },
+  {
+   "type": "teoria",
+   "id": "roles",
+   "title": "Who does what?",
+   "left": [
+    {
+     "fig": "kalvo/roles",
+     "f": false
+    },
+    {
+     "p": "Your role is not necessarily your own opinion.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "order",
+   "title": "The order of the debate",
+   "left": [
+    {
+     "fig": "kalvo/order",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "score",
+   "title": "Judging",
+   "left": [
+    {
+     "fig": "kalvo/score",
+     "f": false
+    },
+    {
+     "p": "The team that **changes more votes** wins, not the team that started with more support.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "lang",
+   "title": "Debate language",
+   "left": [
+    {
+     "list": [
+      "**State**: \"We argue that …\"",
+      "**Concede**: \"I see your point, but …\"",
+      "**Question**: \"What is your source for …?\"",
+      "**Sum up**: \"To conclude, …\""
+     ],
+     "f": false
+    },
+    {
+     "p": "**Rebut** the strongest argument. Attack arguments, never people.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/motion",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "pohdi",
+   "id": "open",
+   "title": "Write your opening",
+   "left": [
+    {
+     "p": "State your position, give two arguments with a card (source and date), and end with one sentence.",
+     "f": false
+    },
+    {
+     "p": "**Which argument of the other side is strongest, and how do you answer it?**",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "About 100–150 words, about 2 minutes when spoken."
+  }
+ ]
+}

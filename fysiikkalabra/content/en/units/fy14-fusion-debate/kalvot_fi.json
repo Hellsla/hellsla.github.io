@@ -1,0 +1,333 @@
+{
+ "title": "Väittely: lisää julkista rahaa fuusioon?",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Väite**, näyttö ja perustelu",
+    "Tulokset, **suunnitelmat** ja väitteet",
+    "Vastaa toiselle puolelle"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Pitäisikö panostaa enemmän?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi asiaan perehtyneet ovat eri mieltä julkisen rahan käyttämisestä fuusioon?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "first",
+   "title": "Ensimmäinen mielipiteesi",
+   "left": [
+    {
+     "p": "**Väittelyn aihe**: ”Hallitusten tulisi panostaa fuusiotutkimukseen enemmän julkista rahaa.”",
+     "f": false
+    },
+    {
+     "p": "**Puolesta, vastaan vai etkö osaa sanoa? Mikä näyttö voisi muuttaa mieltäsi?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/motion",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Kirjoita kaksi tai kolme virkettä. Sama äänestys pidetään väittelyn alussa ja lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Kenen rahaa?",
+   "left": [
+    {
+     "p": "Heinäkuuhun 2026 mennessä yksityiset fuusioyritykset olivat keränneet $14{,}24$ miljardia dollaria. **Kuinka suuri osa tuli julkisista lähteistä?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Noin 7 miljardia"
+      },
+      {
+       "text": "Noin 13 miljardia"
+      },
+      {
+       "text": "Noin 1 miljardi",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Noin $0{,}98$ miljardia, alle kymmenesosa. Yritysten mukaan ne tarvitsevat yhä valtioiden tukea.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/money",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Kortti E: Fusion Industry Associationin kysely 56 yritykselle (heinäkuu 2026); 4,48 miljardia dollaria viimeisen vuoden aikana."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Mistä yritykset tulevat?",
+   "left": [
+    {
+     "p": "Commonwealth Fusion Systems rakentaa SPARC-tokamakia. **Mistä yritys sai alkunsa?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Yliopiston laboratoriosta",
+       "right": true
+      },
+      {
+       "text": "Öljy-yhtiöstä"
+      },
+      {
+       "text": "Aselaboratoriosta"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Se irtautui vuonna 2018 MIT:n tutkimuskeskuksesta.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/origin",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Kortti I: MIT:n Alcator C-Mod -tokamak (1991–2016); toukokuussa 2023 Yhdysvaltain energiaministeriö myönsi yritykselle ja seitsemälle muulle välitavoitteisiin sidottua rahoitusta."
+  },
+  {
+   "type": "teoria",
+   "id": "cards1",
+   "title": "Näyttö: tiede ja polttoaine",
+   "left": [
+    {
+     "p": "**Ennätykset** (tuloksia): JET, $69{,}26\\,\\text{MJ}$ yhdessä pulssissa (2023). NIF, $3{,}15\\,\\text{MJ}$, kun laservaloa $2{,}05\\,\\text{MJ}$ (2022).",
+     "f": false
+    },
+    {
+     "p": "**Polttoaine**: deuteriumia merivedestä; maaperän litium riittäisi yli $1000$ vuodeksi (ITER-järjestö).",
+     "f": "g1"
+    },
+    {
+     "p": "**Jäte**: ei korkea-aktiivista pitkäikäistä jätettä; plasmassa vain grammoja polttoainetta (ITER-järjestö).",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "notes": "Kortit A–C, kaikki tarkistettu 1.11.2026."
+  },
+  {
+   "type": "teoria",
+   "id": "cards2",
+   "title": "Näyttö: raha ja aika",
+   "left": [
+    {
+     "fig": "kalvo/cost",
+     "f": false
+    },
+    {
+     "p": "ITER: vuonna 2006 arvio $5{,}9$ miljardia euroa; myöhemmin $18\\text{–}22$ miljardia. D–T-käyttö on suunniteltu vuodelle 2039.",
+     "f": false
+    },
+    {
+     "p": "Tuuli ja aurinko tuottivat $17{,}3\\,\\%$ sähköstä vuonna 2025; niiden tuotanto riippuu säästä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kortit D ja F. ITER kiistää jopa 65 miljardin dollarin arviot. Paljon vaihtelevaa tuotantoa sisältävä verkko tarvitsee myös varastointia, joustavaa kysyntää tai vakaata vähähiilistä tehoa."
+  },
+  {
+   "type": "tulkitse",
+   "id": "climate",
+   "title": "Ilmaston aikataulu",
+   "left": [
+    {
+     "fig": "kalvo/climate",
+     "f": false
+    },
+    {
+     "p": "**Kumpi puoli voisi käyttää tätä? Käykö se molemmille?**",
+     "f": false
+    },
+    {
+     "p": "Molemmille: kiire puoltaa lisää tutkimusta **ja** jo toimivia keinoja. **Perustelu** ratkaisee.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "IPCC 2018: jotta lämpeneminen rajoittuisi 1,5 °C:seen, CO₂-nettopäästöjen on vähennyttävä noin 45 % vuoden 2010 tasosta vuoteen 2030 mennessä ja päästävä nettonollaan noin 2050. STEPin tavoite on Britannian hallituksen suunnitelma (kesäkuu 2025)."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "parts",
+   "title": "Hyvä argumentti",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Tarkista näytön **laji**: vahvistettu tulos on vahvempi kuin suunnitelma, ja suunnitelma yleensä vahvempi kuin yrityksen väite.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Myös suunnitelman oma historia merkitsee: ITERin aikataulu on lykkääntynyt useita kertoja."
+  },
+  {
+   "type": "sovella",
+   "id": "gain",
+   "title": "Voiko näin sanoa?",
+   "left": [
+    {
+     "p": "”NIF sai $3{,}15\\,\\text{MJ}$, kun sisään meni $2{,}05\\,\\text{MJ}$. Fuusio tuottaa siis jo sähköä.” **Pitääkö tämä paikkansa?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/gain",
+     "f": true
+    },
+    {
+     "p": "Ei: $Q \\approx 1{,}5$ koskee vain laservaloa. **Vahvistus ei ole sähköä.**",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "ITER tavoittelee 500 MW:n fuusiolämpöä 50 MW:n kuumennuksella, mutta koko laitos ottaa verkosta 110–620 MW sähköä eikä tuota sitä lainkaan. Marraskuussa 2026 yksikään fuusiolaite ei ollut syöttänyt sähköä verkkoon."
+  },
+  {
+   "type": "teoria",
+   "id": "roles",
+   "title": "Kuka tekee mitäkin?",
+   "left": [
+    {
+     "fig": "kalvo/roles",
+     "f": false
+    },
+    {
+     "p": "Roolisi ei välttämättä ole oma mielipiteesi.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "order",
+   "title": "Väittelyn kulku",
+   "left": [
+    {
+     "fig": "kalvo/order",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "score",
+   "title": "Pisteytys",
+   "left": [
+    {
+     "fig": "kalvo/score",
+     "f": false
+    },
+    {
+     "p": "Voittaja on joukkue, joka **muuttaa enemmän ääniä**, ei se, jolla oli alussa enemmän kannatusta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "lang",
+   "title": "Väittelyn fraasit",
+   "left": [
+    {
+     "list": [
+      "**Esitä**: ”We argue that …”",
+      "**Myönnä**: ”I see your point, but …”",
+      "**Kysy**: ”What is your source for …?”",
+      "**Tiivistä**: ”To conclude, …”"
+     ],
+     "f": false
+    },
+    {
+     "p": "**Kumoa** vahvin argumentti. Kritisoi perusteluja, älä koskaan ihmisiä.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/motion",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "pohdi",
+   "id": "open",
+   "title": "Kirjoita avauspuheenvuoro",
+   "left": [
+    {
+     "p": "Kerro kantasi, esitä kaksi argumenttia kortin avulla (lähde ja päivämäärä) ja päätä yhteen virkkeeseen.",
+     "f": false
+    },
+    {
+     "p": "**Mikä toisen puolen argumentti on vahvin, ja miten vastaat siihen?**",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "Noin 100–150 sanaa, puhuttuna noin 2 minuuttia."
+  }
+ ]
+}

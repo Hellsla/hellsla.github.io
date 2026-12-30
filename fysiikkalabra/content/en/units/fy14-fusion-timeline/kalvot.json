@@ -1,0 +1,259 @@
+{
+ "title": "Fusion history: an interactive timeline",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Four **eras**, 1895–today",
+    "Claims and **checks**",
+    "Why it takes so long"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A long road",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why has the road from the first idea of fusion energy to a power plant taken more than a hundred years?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "howto",
+   "title": "Using the timeline",
+   "left": [
+    {
+     "p": "About a hundred events. Open a **card** to read the text, people and sources.",
+     "f": false
+    },
+    {
+     "p": "Choose an **era** or a theme, or **search** a word, such as *Geneva*.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "The events were checked on 1 November 2026. The timeline is a selection, not a complete list."
+  },
+  {
+   "type": "teoria",
+   "id": "themes",
+   "title": "Colour and shape",
+   "left": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    },
+    {
+     "p": "Each event has one **theme**, shown by a colour **and** a shape.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "eras",
+   "title": "Four eras",
+   "left": [
+    {
+     "fig": "kalvo/eras",
+     "f": false
+    },
+    {
+     "p": "Modern physics, **secrecy**, the tokamak race, cooperation from Geneva to ITER.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "What dominates the secret years?",
+   "left": [
+    {
+     "p": "**Which theme is most common between 1938 and 1958?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Scientific discoveries"
+      },
+      {
+       "text": "Machines and experiments"
+      },
+      {
+       "text": "Politics and society",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Politics: bombs, secret programmes and false claims. In the years of cooperation, machines dominate.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "secret",
+   "title": "From open science and back",
+   "left": [
+    {
+     "p": "**Until 1938** fusion was open science about the stars.",
+     "f": false
+    },
+    {
+     "p": "**1958**: the files were opened at Geneva.",
+     "f": "g1"
+    },
+    {
+     "p": "**From 1985**: cooperation, which led to ITER.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eras",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "In 1958 the fusion research of the United States, Britain and the Soviet Union was declassified."
+  },
+  {
+   "type": "tulkitse",
+   "id": "world",
+   "title": "A wider world",
+   "left": [
+    {
+     "fig": "kalvo/world",
+     "f": false
+    },
+    {
+     "p": "**How did the research spread?**",
+     "f": false
+    },
+    {
+     "p": "From a few rival powers to a worldwide network: China, France, Germany, Japan, South Korea, the UK and the USA.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "The 1950s list also has Argentina's false claim and the conference in Switzerland. The map unit shows many more facilities."
+  },
+  {
+   "type": "pohdi",
+   "id": "checks",
+   "title": "Claims and checks",
+   "left": [
+    {
+     "p": "**Why was the T-3 result accepted in 1969 but cold fusion rejected in 1989?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/claims",
+     "f": true
+    },
+    {
+     "p": "Others could check them. A British team measured T-3 and confirmed it; others could not repeat cold fusion.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Huemul (1951), ZETA (1958) and cold fusion (1989) were announced before others could check them. Only ZETA's team withdrew its claim; Huemul was exposed by an inspection."
+  },
+  {
+   "type": "tulkitse",
+   "id": "slow",
+   "title": "Slow steps",
+   "left": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    },
+    {
+     "p": "**Why did progress come in decades, not years?**",
+     "f": false
+    },
+    {
+     "p": "Each step needed a bigger, more expensive machine. From 1920 to the plan of 2039 is about $120$ years.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "In 1997 JET produced 16 MW of fusion power, still less than the heating power put in. ITER's 2039 is a plan as of November 2026."
+  },
+  {
+   "type": "teoria",
+   "id": "myth",
+   "title": "Is history a straight line?",
+   "left": [
+    {
+     "p": "\"History is a straight line of progress.\" **What breaks this idea?**",
+     "f": false
+    },
+    {
+     "p": "**Dead ends** (Huemul, ZETA, cold fusion), designs that came back (the stellarator) and long pauses.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "notes": "The stellarator was set aside after 1969 and revived in Wendelstein 7-X."
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "A date in the future",
+   "left": [
+    {
+     "p": "\"ITER will start deuterium–tritium operation in 2039.\" **Result or plan?**",
+     "f": false
+    },
+    {
+     "p": "A **plan** of the ITER Organization. After 2026, ITER's dates are plans, not results.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  }
+ ]
+}

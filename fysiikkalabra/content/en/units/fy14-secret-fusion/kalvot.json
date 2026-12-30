@@ -1,0 +1,366 @@
+{
+ "title": "Secret beginnings: fusion research to the 1950s",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Why was it **secret**?",
+    "**Pinch**, stellarator, tokamak",
+    "A claim and its **test**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A hidden energy source",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why did governments hide research on a peaceful source of energy?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "stars",
+   "title": "From the stars to the lab",
+   "left": [
+    {
+     "p": "**1920** Eddington: the Sun builds helium from hydrogen; the missing mass becomes energy.",
+     "f": false
+    },
+    {
+     "math": "E = mc^2",
+     "f": false
+    },
+    {
+     "p": "**1934** first man-made fusion with an accelerator, but only a tiny fraction of nuclei fused.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/beam",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Gamow (1928): tunnelling. Atkinson and Houtermans (1929): fusion rates in stars. Bethe (1938–1939): the Sun's reaction chains. Oliphant, Harteck and Rutherford fired deuterium at deuterium."
+  },
+  {
+   "type": "teoria",
+   "id": "war",
+   "title": "War and secrecy",
+   "left": [
+    {
+     "p": "**1938** fission is found. **1945** the atomic bomb: nuclear physics becomes a matter of security.",
+     "f": false
+    },
+    {
+     "p": "**1952** the first hydrogen bomb: a fission bomb heats hydrogen until it fuses.",
+     "f": "g1"
+    },
+    {
+     "p": "Controlled fusion is slower and steady, but uses the **same nuclear physics**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/years",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Klaus Fuchs admitted soon after 1950 to passing atomic secrets to the Soviet Union; British fusion work was then classified. In the Soviet Union, Stalin signed a decision on 5 May 1951 to start a fusion laboratory under Artsimovich."
+  },
+  {
+   "type": "ennusta",
+   "id": "p-secret",
+   "title": "Why secret?",
+   "left": [
+    {
+     "p": "Around 1950 Britain, the USA and the Soviet Union all made **controlled** fusion research secret. **What was the most important reason?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "A reactor could explode"
+      },
+      {
+       "text": "Governments hid its high cost"
+      },
+      {
+       "text": "Too close to H-bomb physics and fuel",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** The physics and the neutrons link it to weapons.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Commit and give a reason; the next slide shows the reasons."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "reasons",
+   "title": "Reasons for secrecy",
+   "left": [
+    {
+     "fig": "kalvo/reasons",
+     "f": false
+    },
+    {
+     "p": "**Not** because a reactor could explode: it holds only a tiny amount of fuel.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "A fusion device also makes neutrons, which can turn uranium into plutonium, the fuel of bombs."
+  },
+  {
+   "type": "pohdi",
+   "id": "huemul",
+   "title": "An island in Patagonia",
+   "left": [
+    {
+     "p": "**1951**: Argentina's President Perón says that Richter has produced controlled fusion. **How could anyone know whether this is true?**",
+     "f": false
+    },
+    {
+     "p": "Richter gave no checkable measurements. In 1952 Balseiro's team inspected the lab: no nuclear reaction.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/richter",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Richter had probably seen hot gas in an electric arc, far too cold for fusion. The false claim still helped to start fusion programmes elsewhere. Photo: unknown author, public domain."
+  },
+  {
+   "type": "teoria",
+   "id": "pinch",
+   "title": "Squeezing a plasma",
+   "left": [
+    {
+     "p": "A fuel of millions of degrees is a **plasma**: no wall may touch it, but a **magnetic field** can push it.",
+     "f": false
+    },
+    {
+     "p": "**Z-pinch**: current along the column. **Theta pinch**: current in a coil around it.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pinch",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "squeeze",
+   "title": "Why does it squeeze?",
+   "left": [
+    {
+     "p": "In a Z-pinch the current flows along the column. **Why does this squeeze the plasma towards the axis?**",
+     "f": false
+    },
+    {
+     "p": "The current makes a field that circles the column; the force on the moving charges points to the axis.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pinch",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "havainnoi",
+   "id": "unstable",
+   "title": "It would not stay still",
+   "left": [
+    {
+     "fig": "kalvo/bend",
+     "f": false
+    },
+    {
+     "p": "The squeezed column bent sideways (**kink instability**) or narrowed like a chain of sausages (**sausage instability**) and hit the wall at once.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "This happened in a tiny fraction of a second."
+  },
+  {
+   "type": "teoria",
+   "id": "others",
+   "title": "Stellarator and tokamak",
+   "left": [
+    {
+     "p": "**1951** Spitzer's **stellarator**: a tube bent into a figure eight, so that the sideways drifts cancel.",
+     "f": false
+    },
+    {
+     "p": "In Moscow, Tamm and Sakharov's ring became the **tokamak**; T-1 started at the end of 1958.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eight",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Richter's claim made Spitzer doubt and design. The Atomic Energy Commission gave him 50,000 dollars; Project Matterhorn became the Princeton Plasma Physics Laboratory."
+  },
+  {
+   "type": "tilanne",
+   "id": "zeta",
+   "title": "ZETA: a headline",
+   "left": [
+    {
+     "p": "**ZETA** (Harwell, 1957): about a million neutrons in each pulse. In January 1958 its director was \"90 percent certain\" they came from fusion.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zeta",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "The press conference of 24 January 1958 was held by John Cockcroft. Photo: UKAEA, public domain."
+  },
+  {
+   "type": "ennusta",
+   "id": "p-zeta",
+   "title": "Testing the claim",
+   "left": [
+    {
+     "p": "Fusing deuterium makes neutrons, but so can a few very fast ions. **What would show best that the plasma was hot?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Same neutron energy in all directions",
+       "right": true
+      },
+      {
+       "text": "A very large number of neutrons"
+      },
+      {
+       "text": "Neutrons only while current flows"
+      }
+     ]
+    },
+    {
+     "p": "**A.** In a hot plasma ions move at random in all directions.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zeta",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "rose",
+   "title": "The neutrons speak",
+   "left": [
+    {
+     "fig": "kalvo/neutrons",
+     "f": false
+    },
+    {
+     "p": "In 1958 Rose measured: faster one way than the other, reversed with the current. Cockcroft published a correction.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "In a hot plasma the ions move at random, so the neutrons have the same average energy in every direction. The correction came on 16 May 1958."
+  },
+  {
+   "type": "teoria",
+   "id": "geneva",
+   "title": "Geneva 1958: the doors open",
+   "left": [
+    {
+     "p": "By 1958 every secret programme had the same problem: unstable plasmas. **September 1958**: the USA, the Soviet Union and Britain **declassified** their fusion research.",
+     "f": false
+    },
+    {
+     "p": "Secrecy had a cost: the same experiments were repeated and results were hard to check.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/years",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "The second United Nations conference on the peaceful uses of atomic energy, 1–13 September 1958."
+  },
+  {
+   "type": "sovella",
+   "id": "myth",
+   "title": "What proves fusion?",
+   "left": [
+    {
+     "p": "\"We measured neutrons, so the plasma is fusing.\" **What is missing?**",
+     "f": false
+    },
+    {
+     "p": "A test that tells the causes apart: neutron energies in opposite directions, or a direct temperature measurement.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/neutrons",
+     "f": true
+    }
+   ],
+   "cols": "c55"
+  }
+ ]
+}
