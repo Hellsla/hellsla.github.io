@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2eab0516b8d8d5b1
+CONTENT-HASH: 26a41cbcd6a10dd2
 
 ## Blocking
 
 ## Polish
-- inquiry.json:228 (Koe 3) — avoin kierrokselta 2: "Jos et nähnyt näytöstä, käytä teorian liekkikoekuvaa", mutta kuvassa ei ole tuntematonta näytettä, joten kohtia 2 ja 3 ei voi tehdä. — Rajaa: "tee kuvasta kohta 1", tai ohjaa kohdissa 2 ja 3 tehtävään, jossa on näyte X.
-- lesson.md:578 — kalsiumin liekki näyttää tässä valokuvassa pikemmin oranssilta kuin oranssinpunaiselta. Sana on kemiallisesti oikea ja sama kuin mallivastauksessa, joten sen voi pitää. — Halutessa: "oranssinpunainen, tässä kuvassa lähes oranssi".
+- inquiry.json (Koe 3, `criteria`) — opiskelija, joka ei nähnyt näytöstä, tekee nyt vain kohdan 1, mutta itsearvioinnin kohta "Vertasin tuntematonta näytettä tunnettuihin väreihin" koskee kohtia 2 ja 3. — Halutessa: "Jos näin näytöksen, vertasin tuntematonta näytettä tunnettuihin väreihin".
 
 ## Checked
-- Kierros 3, vain muutokset (git diff HEAD~1, pohja f06e0f6).
-- lesson.md:578: kalsiumkloridin liekki "oranssinpunainen" kuvatekstissä ja alt-tekstissä, sama kuin Koe 3:n mallivastauksessa. Valokuva katsottu: järjestys Li, Na, K, Ca ja muut värinimet vastaavat kuvaa.
-- inquiry.json:76: uusi lause olemattomista ioneista on oikein (vety, jolla on 20 elektronia) ja vastaa säätimien aluetta 1–20.
-- Turvatekstiin ei ole koskettu. **En hyväksy sitä julkaistavaksi: opettaja hyväksyy valmiin tekstin.**
+- Kierros 4, vain paketin diff: kolme lausetta.
+- inquiry.json (simulaatio, `text`): "miten atomin merkintä muuttuu" on oikein. Lukemassa on merkintä, jossa ovat Z, A ja alkuaineen merkki (kuvakaappaus 390 px, hiili-12).
+- inquiry.json (Koe 3): kohta 1 voidaan tehdä teorian liekkikoekuvasta, jonka kuvateksti nimeää neljä suolaa ja niiden värit. Värit ovat samat kuin mallivastauksessa. Kierroksen 3 huomautus on korjattu.
+- lesson.md:447: "Seuraavassa kuvassa uloimman kuoren elektronit ovat oransseja" pitää paikkansa ionikuvassa: Na 1, Na⁺ 8, Cl 7 ja Cl⁻ 8 oranssia elektronia.
+- Koe 3:n turvateksti on sanasta sanaan ennallaan. **En hyväksy sitä julkaistavaksi: opettaja hyväksyy valmiin tekstin.**

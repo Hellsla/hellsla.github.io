@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2eab0516b8d8d5b1
+CONTENT-HASH: 26a41cbcd6a10dd2
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, ionit paragraph — "Kuvissa uloimman kuoren elektronit ovat oransseja" is not true of every figure (atomin-osat and the task figures use blue) — "Kuorimallikuvissa tässä osiossa uloimman kuoren elektronit ovat oransseja."
-- [Minor] Esimerkki problem — b) starts a new line but a) is still inline — start a) on its own line too.
 
 ## Checked
-- Round-3 delta only: theory-1280-3 (flame photo caption "oranssinpunainen" reads and wraps well); alt text and the rewritten simulaatio.model sentence checked from the diff (the model box is closed in captures).
-- The model sentence is now natural and clear; round-2 finding fixed.
-- Earlier rounds' captures not reopened; unchanged content not re-reviewed.
+- Delta (three sentences). Opened contact-2, stage-tutki-390-1 (sim lead) and -3 (Koe 3 prompt), stage-selita-390-3 and theory-1280-2 (ion paragraph and figure), theory-1280-3 (the flame photo Koe 3 refers to).
+- All three changed sentences are natural and clear. "Seuraavassa kuvassa" matches the orange outer electrons in the ion figure; layout holds at 390 and 1280 px.
+- Unchanged content and other captures not re-reviewed.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

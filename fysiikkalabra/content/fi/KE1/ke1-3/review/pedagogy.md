@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2eab0516b8d8d5b1
+CONTENT-HASH: 26a41cbcd6a10dd2
 
 ## Blocking
 - None.
 
 ## Polish
-- inquiry.json exp "Koe 3" — "Jos et nähnyt näytöstä, käytä teorian liekkikoekuvaa": the photo has no unknown sample, so steps 2 and 3 cannot be done from it. — Add "ja vastaa kohtiin 2 ja 3 tehtävän L2-05 kuvan näytteestä X".
-- lesson.md hero and "Kuvissa uloimman kuoren elektronit ovat oransseja" — the zoomed atom in the opening illustration has its outer electron in blue. — Colour it orange, or write "Ionikuvassa".
+- content/fi/KE1/ke1-3/inquiry.json:232 (liekkikoe, criteria) — a student without the demonstration is told to do only step 1, but the criterion "Vertasin tuntematonta näytettä tunnettuihin väreihin." cannot then be met. — "Jos näin näytöksen, vertasin tuntematonta näytettä tunnettuihin väreihin."
 
 ## Checked
-- Delta: the model-assumption sentence on non-existent ions and the calcium flame colour "oranssinpunainen" (alt and caption, now matching Koe 3) read correctly and break nothing.
-- Round-1 Blocking 1 fixed: the Miksi chain now runs energy difference, photon, wavelength/colour, element-specific colours.
-- Round-1 Blocking 2 resolved: periodic table deferred to chapter ke1-4 by the coordinator's decision; group claims gone from the worked example and exit ticket, and the exit-ticket answer uses taught content only.
-- Round-1 Polish fixed: Koe 3 is a numbered list, Na+ outer electrons orange and the meaning stated, both wordings.
-- Changed figures (hero, ions, flame) legible at 390 px; flame figure names each colour.
-- Worked example's split question and new check sentence read correctly.
+- Delta: "miten atomin merkintä muuttuu" is clearer than the old sim instruction and discloses no answer.
+- Koe 3 no-demonstration path is now doable: the flame photo and caption name each salt and its colour, so step 1 works; previous Polish fixed.
+- "Seuraavassa kuvassa uloimman kuoren elektronit ovat oransseja" stands directly before the ion figure and no longer covers the hero's blue electron; previous Polish fixed.
+- Finnish in all three changed sentences is correct.
