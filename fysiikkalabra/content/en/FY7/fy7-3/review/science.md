@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 55b2a04a6e62401b
+CONTENT-HASH: f20c353bfe0fc105
 
 ## Blocking
 
 ## Polish
-- inquiry.json `mittaus` — "A group determined it by measurement. A group measured …" says the same thing twice — keep the second sentence only (language).
+- inquiry.json:326 (`koe-maa`) — the model answer covers only the choice "vary I", although step 7 now names the distance too — add one sentence: if r is varied, tan θ is plotted against 1/r.
+- inquiry.json:326 (`koe-maa`) — "At a small distance … $5\,\%$" for a 1 mm error is the value at r = 2.0 cm; with the new range it is 2 % at 5 cm — name the distance.
 
 ## Checked
-- Coil field summed turn by turn (200 loops, R = 2.0 cm): 4.667, 2.465, 1.661, 1.250 mT at l = 10, 20, 30, 40 cm; at x = 5, 10, 12 cm 2.412, 1.250, 0.363 mT. The simulation run in the browser gives the same B and n.
-- `avoin-1`: 92.8, 98.1, 99.5 % of the long-coil value; 2 % at five diameters is right.
-- Fit redone from the table: k = 2.465, Δk = 0.012 mT/A, B₀ = 0.035 mT; µ₀ = 1.233e-6; 1.74 %; short-coil factor 0.983 gives 1.25e-6.
-- Worked example 12.57 mT, ratio 251; pause task 2.51 mT; error task 5.03 mT; transfer 0.265 A; check 1.5 mT; all mistake values.
-- Both experiments lock everything except the varied parameter; one correct option in every choice task, feedback right.
-- Directions in the wire, coil and option figures and the simulation (front strands down, N on the right) agree with the right-hand rule; axis option curves end at 1, 0.5, 1.4 and near 0.
-- Conditions of both formulas are stated where they are used; model limits are said in the box.
-- Hash identical at the start and the end.
+- batch delta review: step 7 and the three criteria judged. Range 2–5 cm recomputed with B_h = 14 µT and I = 2 A: θ = 55°, 44°, 36°, 30° at 2, 3, 4, 5 cm, inside the recommended 30°–60°; the long-wire formula is at most 3 % high for a 40 cm wire; a return wire at 50 cm changes the field by at most 4–10 %, as the model answer says (larger at larger r). Example data unchanged and right (13.7, 14.8, 14.5, 14.5 µT; k = 0.688 1/A). The criteria keep their content and match the task. Hash identical at the start and the end.

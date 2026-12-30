@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 614e37e888abdc46
+CONTENT-HASH: 199ab7dc05d1b896
 
 ## Blocking
 (none)
@@ -10,4 +10,4 @@ CONTENT-HASH: 614e37e888abdc46
 - koe/tasks.json fy7-k3 — the rails, resistor, rod, field and direction of motion are given only in words. — Add a to-scale sketch without the current direction.
 
 ## Checked
-Structure, points (70 max) and rubric sums; about 120 minutes is realistic. Osa 1 distractors are real misconceptions with reasoned solutions. Osa 2 and 3 have graphs from data, uncertainty, explanations and a model-choice task (k6), rising demand and complete solutions with common mistakes. Figures k1 d and k4 read at 360 px and give away no result; page fits 360 px. The only change since the last PASS (katkaisuhetki in k4 d's model answer) is correct and clear.
+Delta review of work item 117.4 only: tasks 1 b (long coil) and 1 h (Snell): distractors recomputed, each a real error explained in the solution; level fits Part 1; captures 1 and 2. Changed skill tags and common-mistake list read in the Finnish diff. Unchanged content carries the earlier reading.

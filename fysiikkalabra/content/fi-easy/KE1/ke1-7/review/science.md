@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4feec966a3f5a47a
+CONTENT-HASH: 167cddf7fbb30b2b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta (lesson.md:120): 1 mol O2-molekyylejä sisältää 2 mol happiatomeja: oikein. Uusi lause sanoo ainemäärän, jota väite koskee; aiempi jätti sen lukijan pääteltäväksi.
-- Lause sopii edeltävään lauseeseen (O ja O2 erikseen) ja sanaston mooli-määritelmään.
-- Muutoksessa ei ole uusia lukuja, kaavoja eikä yksiköitä; muu luku on edellisen hyväksynnän mukainen, eikä sitä tarkistettu uudelleen.
-- Avoinna opettajalle edelleen: kotitutkimuksen turvallisuuslause (ei hyväksytty tässä) ja atomimassojen vertailu MAOLin taulukkoon.
+- Vain muutokset (delta3.diff) arvioitu, vain oppituntiosa; muuta lukua ja tehtäväsarjaa ei luettu uudelleen.
+- lesson.md:854–858 — laskettu uudelleen: 250 g / 18,016 g/mol = 13,87655 mol ≈ 13,8766 mol; 13,8766 mol · 6,022 · 10^23 1/mol = 8,3565 · 10^24, joten näkyvä rivi 8,356 · 10^24 täsmää. Edellisen raportin huomautus on korjattu.

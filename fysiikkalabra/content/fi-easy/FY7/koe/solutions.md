@@ -6,9 +6,9 @@
 Väite, että kappaleet ovat pelkkiä napoja, tulee ajatuksesta, että navat ovat magneetin kaksi päätä, jotka voi erottaa. Magneettisuus ei myöskään katoa. Se ei ole napojen välisessä rajassa vaan pienten alueiden järjestyksessä.
 
 ### b)
-**Perustelu:** Magneettinen voima toimii keskeisvoimana: $|q|vB = \tfrac{m v^2}{r}$. Siitä saadaan $r = \tfrac{mv}{|q|B}$. Kun nopeus kaksinkertaistuu, säde kaksinkertaistuu. Kierroksen kesto on $T = \tfrac{2\pi r}{v} = \tfrac{2\pi m}{|q|B}$. Se ei riipu nopeudesta. Suuremmalla nopeudella rata on pidempi, mutta liike on myös nopeampaa. Kierros kestää siis yhtä kauan.
+**Perustelu:** Pitkän käämin sisällä $$\begin{aligned} B &= \mu_0 \dfrac{N}{l} I \\ &= 4\pi \cdot 10^{-7}\,\text{Tm/A} \\ &\cdot \dfrac{500}{0{,}250\,\text{m}} \cdot 1{,}20\,\text{A} \\ &\approx 3{,}02\,\text{mT} \end{aligned}$$.
 
-Väite, että kierroksen kesto kaksinkertaistuu, unohtaa, että nopeus kasvaa yhtä paljon kuin rata. Väite, että säde nelinkertaistuu, tulee siitä, että liike-energian kaavassa nopeus on toiseen potenssiin. Säde riippuu kuitenkin nopeudesta suoraan.
+Vastauksessa $0{,}754\,\text{mT}$ pituus on jätetty pois. Vastauksessa $30{,}2\,\mu\text{T}$ pituus on senttimetreinä. Vastauksessa $6{,}03\,\mu\text{T}$ kierrosluku on jätetty pois.
 
 ### c)
 **Perustelu:** Johdin, jossa kulkee virta $I_1$, aiheuttaa etäisyydellä $r$ olevan toisen johtimen (virta $I_2$) kohdalle kentän $B = \tfrac{\mu_0 I_1}{2\pi r}$. Voima johtimen pituusyksikköä kohti on $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. Voima on suoraan verrannollinen virtaan $I_1$ ja kääntäen verrannollinen etäisyyteen $r$. Etäisyyden neliöstä se ei riipu. Kaksinkertainen virta ja kaksinkertainen etäisyys kumoavat siis toisensa. Voima pysyy arvossa $F$.
@@ -34,9 +34,9 @@ Väite, että valo pääsee täysin läpi, unohtaa, että jokainen suodin pysäy
 Kymmenesosa tulee, jos unohtaa, että virta on neliössä. Häviöteho ei voi kasvaa, koska jännitteen nosto pienentää virtaa. Kasvu syntyisi, jos käyttäisi väärin kaavaa $P_\text{h} = U^2/R$ koko jännitteelle.
 
 ### h)
-**Perustelu:** Aallonpituus saadaan yhtälöstä $\lambda = c/f$. Mikroaalloille se on $\tfrac{3{,}0 \cdot 10^{8}\,\text{m/s}}{2{,}45 \cdot 10^{9}\,\text{Hz}} \approx 0{,}12\,\text{m}$. FM-radiolle se on $\tfrac{3{,}0 \cdot 10^{8}\,\text{m/s}}{1{,}00 \cdot 10^{8}\,\text{Hz}} \approx 3{,}0\,\text{m}$. Järjestys lyhimmästä pisimpään on röntgensäteily ($0{,}1\,\text{nm}$), punainen valo ($700\,\text{nm}$), mikroaallot ($12\,\text{cm}$) ja FM-radio ($3\,\text{m}$).
+**Perustelu:** Snellin lain mukaan $n_1 \sin\alpha_1 = n_2 \sin\alpha_2$. Siis $$\begin{aligned} \sin\alpha_2 &= \dfrac{n_1}{n_2}\sin\alpha_1 \\ &= \dfrac{1{,}000}{1{,}333} \cdot \sin 45{,}0^\circ \approx 0{,}5305 \end{aligned}$$ ja $\alpha_2 \approx 32{,}0^\circ$. Vedessä valo kulkee hitaammin, joten säde taittuu normaaliin päin.
 
-Järjestys, jossa mikroaallot ja FM-radio ovat vaihtaneet paikkaa, vertaa taajuuksia väärin päin. Pienempi taajuus tarkoittaa pidempää aallonpituutta. Vaihtoehdossa, jossa FM-radio on ensimmäisenä, säteilyt on järjestetty taajuuden kasvun mukaan eikä aallonpituuden. Kun taajuus kasvaa, aallonpituus pienenee.
+Vastauksessa $33{,}8^\circ$ on jaettu kulma eikä sen sini. Vastaus $45{,}0^\circ$ olettaa, ettei säde taitu. Vastauksessa $70{,}5^\circ$ taitekertoimet ovat väärin päin.
 
 ### i)
 **Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$. Sille pätee $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$. Siis $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulmassa $76^\circ$ kulma on suurempi kuin rajakulma, ja valo heijastuu kokonaan. Kulmassa $70^\circ$ kulma on pienempi, ja osa valosta taittuu kuoreen.
@@ -50,10 +50,11 @@ Kalvo ei imeä valoa. Valo kulkee sen läpi, ja kumoutuminen tapahtuu vain heija
 
 ### Yleisiä virheitä
 - Luullaan, että magneetin navat voi erottaa sahaamalla (a).
-- Sekoitetaan kierroksen kesto ja nopeus tai etäisyys ja sen neliö (b, c).
+- Sekoitetaan etäisyys ja sen neliö (c).
 - Unohdetaan kierrosluku tai vuon muutoksen aikaväli indusoituvan jännitteen laskussa (d).
 - Luullaan, että suodin vain vaimentaa valoa eikä muuta polarisaation suuntaa (f). Unohdetaan, että häviöteho riippuu virran neliöstä (g).
-- Verrataan taajuuksia ja aallonpituuksia väärin päin (h) tai sekoitetaan rajakulman suunta (i).
+- Kohdassa h jaetaan kulma taitekertoimella eikä kulman siniä.
+- Sekoitetaan rajakulman suunta (i).
 
 ## fy7-k2
 

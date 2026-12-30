@@ -6,12 +6,12 @@
   "kondensaattori": [["capacitor"], ["breakdown", "left5"], ["dielectric-strength", "left5"]],
   "simulaatio": [["voltage"]],
   "komponentit": [["fuse", "left3"], ["rcd", "left3"], ["electric-current", "left4"]],
-  "tunnista": [],
+  "tunnista": [["charge"], ["capacitor"], ["series-resistor"]],
   "virhe-suunta": [["electric-field"], ["charge"]],
   "virhe-nelio": [["charge"]],
   "virhe-energia": [["capacitor"], ["internal-energy", "left4"]],
   "esim": [["capacitor"], ["capacitance"], ["charge"]],
   "ratk": [["capacitor", "left1"], ["power", "left4"]],
   "kipina": [["dielectric-strength"], ["voltage", "left2"], ["charge", "left3"], ["capacitor", "left3"]],
-  "kooste": []
+  "kooste": [["charge", "left1.1"], ["capacitor", "left1.3"], ["uniform-field", "left1.5"]]
 }}

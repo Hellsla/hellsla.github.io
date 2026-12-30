@@ -7,7 +7,7 @@ M_w = 2 * AR["H"] + AR["O"];            out.update({"M_water": M_w})            
 M_su = 12 * AR["C"] + 22 * AR["H"] + 11 * AR["O"]; out.update({"M_sugar": M_su})            # 342,30 g/mol
 M_salt = AR["Na"] + AR["Cl"];           out.update({"M_salt": M_salt})                     # 58,44 g/mol
 M_caoh = AR["Ca"] + 2 * (AR["O"] + AR["H"]); out.update({"M_CaOH2": M_caoh})              # 74,10 g/mol
-n_w = 250 / M_w;                        out.update({"example_n": n_w, "example_N": n_w * NA})     # 13,877 mol, 8,357e24
+n_w = 250 / M_w;                        out.update({"example_n": n_w, "example_N": n_w * NA})     # 13,8766 mol, 8,356e24
 out.update({"transfer_salt_g": 0.150 * M_salt})                                            # 8,766 g
 for el in ("Al", "Fe"):
     n = 10 / AR[el]; out.update({"sim_%s_n" % el: n, "sim_%s_N" % el: n * NA})              # 10 g: Al 0,3706 mol; Fe 0,1791 mol

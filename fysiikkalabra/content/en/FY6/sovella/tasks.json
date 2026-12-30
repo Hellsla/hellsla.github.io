@@ -308,35 +308,35 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "How large is the electric force acting on the droplet? Evaluate which other forces act on the droplet and whether they matter, and evaluate whether the air withstands the field.",
+          "text": "The droplet is on its way down from the nozzle plate towards the workpiece. Draw the free-body diagram of the droplet and name the forces. Calculate the magnitude of the electric force and evaluate which of the forces are significant. Does the air withstand the field between the plates?",
           "answer": {
             "value": 1.8e-07,
             "unit": "N",
             "tolerance": 0.03
           },
           "criteria": [
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "In a uniform field $E = \\tfrac{U}{d}$ and the force $F = qE$ acts on the droplet."
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0.20\\,\\text{m}} = 3.0 \\cdot 10^{5}\\,\\text{V/m}$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$F \\approx 1.8 \\cdot 10^{-7}\\,\\text{N}$"
-            },
-            {
-              "text": "I compared the weight of the droplet with the electric force, mentioned air resistance and compared the field strength with the dielectric strength of air.",
-              "tag": "math",
-              "points": 1,
-              "detail": "The weight $mg \\approx 3.9 \\cdot 10^{-9}\\,\\text{N}$ is only about $2\\,\\%$ of the electric force, so it can be ignored. Air resistance is zero at the start, but it grows with the speed and can become significant (part c). The field is about a tenth of the dielectric strength of air, so no sparking occurs."
-            }
-          ]
+    {
+     "key": "fbd_directions",
+     "points": 1,
+     "detail": "In the free-body diagram the electric force and the weight point downwards and air resistance upwards, and the forces are named."
+    },
+    {
+     "key": "equation",
+     "points": 1,
+     "detail": "$E = U : d$ and $F = qE$ are solved correctly."
+    },
+    {
+     "key": "units_precision",
+     "points": 1,
+     "detail": "$F \\approx 1.8 \\cdot 10^{-7}\\,\\text{N}$ with the correct unit."
+    },
+    {
+     "text": "I compared the weight of the droplet with the electric force, mentioned air resistance and compared the field strength with the dielectric strength of air.",
+     "tag": "math",
+     "points": 1,
+     "detail": "The weight has been compared with the electric force, the significance of air resistance has been evaluated (it grows with the speed) and the field has been compared with the dielectric strength."
+    }
+   ]
         },
         {
           "id": "b",

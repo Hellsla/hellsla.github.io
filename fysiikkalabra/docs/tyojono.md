@@ -153,29 +153,28 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
 Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
-- 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: Ca²⁺ on piirretty happea suuremmaksi (kuvat caoh2 ja moolimassa-osat; ioni on oikeasti pienempi kuin OH⁻), kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa. Lukusuunnitelmat ja turvallisuuskohdat on hyväksytty (B 1168, `docs/kemia/ke1-kooste.md`). Kirjoitusjärjestys: ke1-3, 4, 5, 6, 8, 1, 2, yksi luku kerrallaan. Kuvat, tekstit ja kotikokeiden ohjeet näytetään opettajalle ennen julkaisua.
+- 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa. Lukusuunnitelmat ja turvallisuuskohdat on hyväksytty (B 1168, `docs/kemia/ke1-kooste.md`). Luku 3 valmis (#2221, parannukset #2241); luvut 4 (#2240), 5 (#2243), 6 (#2242) ja 8 (#2244) työn alla rinnakkain (B 1193), sitten 1 ja 2. Kuvat, tekstit ja kotikokeiden ohjeet näytetään opettajalle ennen julkaisua.
 - 121.5 Linkki fysiikan etusivulta kemiaan: ei toistaiseksi (opettaja 2026-12-29, B 1153). Ei tehdä ilman opettajan uutta pyyntöä.
-- 121.9 Käännöstarkistuksen puute (2026-12-29, löytyi ke1-7:n käännöksessä): `translate_kit.py` pitää yhden pienellä alkavan sanan tekstejä (kokeen `names` ja `values`, esim. vertailu, massa, alumiini) tunnisteina eikä anna niitä kääntäjälle, ja `check_i18n.py` hyväksyy ne suomeksi jääneinä. ke1-7:ssä korjattu käsin; työkalu korjattava erikseen (jaettu tiedosto, ajetaan yksin).
 - 121.8 Fysiikan lukujen kielen läpiluku (B 1190, B 1192, B 1195): kaikki yhdeksän kurssia luettu, 6 710 huomiota; korjaukset kurssikohtaisissa PR:issä (FY1 #2245, FY2 #2248, FY3 #2247, FY4 #2251, FY5 #2246, FY6 #2250, FY7 #2253, FY8 #2252, FY9 #2255). Yhdistetään #2230:n jälkeen kurssi kerrallaan. Sisältörivit (`asia.md`) opettajalle yhtenä listana, `jaetut.json`-rivit yhtenä jaettuna pakettina.
 - 121.9 Selkosuomen "oppilas" → "opiskelija" kaikille kursseille yhtenä pakettina (B 1192; FY4:ssä 33 tiedostoa, FY6:ssa 45 kohtaa). Rivin 121.8 jälkeen.
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
 - 122.1 Vielä ilman palkkia: fy4-13 kalvo 14 (`veto`) ja fy5-2 kalvo 15 (`kantaja-paahan`), sisältö ei mahdu palkin kanssa (raportti `docs/audits/2026-12-28-palkki-symbolikalvot/`).
-- 122.2 FY9:n `kooste`- ja `tunnista`-kalvot ilman palkkia: rivi kerrallaan paljastuva luettelo vaatii muutoksen yhteiseen koodiin.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
-- 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
-- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n, FY7:n ja FY14:n iso alaindeksi F_B.
-- 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; 15 ehdotusta (`docs/audits/2026-12-30-117-4-ehdotukset/README.md`), opettaja hyväksyi 1–13 ja 15 (B 1169). FY4 ja FY5 tehty (ehdotukset 1, 5, 7, 11; #2224).
+- 117.3 Jäljellä: `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
+  - `scripts/check_layout.py`: pohdintatehtävän avatun vastauksen leikkautunut laskurivi jäi huomaamatta puhelimella (fy7-7 `exit-ticket.json`, elementti `#exit details.answer .eq-row`; korjattu sisällössä #2223).
+  - `scripts/mathlayout.py` `display_chains`: sana ”ja” katoaa, kun sitä edeltävä laskurivi jaetaan riveille mutta seuraava kaava jää tekstiin (sama kohta, `.answer-body`).
+- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n ja FY7:n iso alaindeksi F_B (FY14 korjattu #2233:ssa).
+- 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; opettaja hyväksyi ehdotukset 1–13 ja 15 (B 1169, `docs/audits/2026-12-30-117-4-ehdotukset/README.md`). Tehty: FY1 (#2226), FY4 ja FY5 (#2224), FY6 ja FY7 (#2223). FY3 (#1761). Kesken: FY8 (#2222).
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
 - 117.9 FY1–FY2: FY1-koe (1), FY2-koe (tehtävän 2 b kaava kahdelle riville), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"). Uudet piirrokset on hyväksytty (B 1115) ja tulevat #2159:n mukana. Sama jäähdytystornin tunnus vielä: fy3-11 `hero`, FY14 fusion-society (`docs/audits/2026-12-26-piirrokset-fy1-2/README.md`).
 - 117.11 FY6:n ja rutiinitehtävien kuvakorjaukset sekä fy4-5 `hissi-c`: valmiina PR:ssä #2210, katselmoinnit ja kirjaukset puuttuvat.
 - 117.12 FY1:n simulaatiot (#2211): valmiina, täydet katselmoinnit kaikilla kolmella kielellä puuttuvat.
 - 117.13 Kuvat hyväksytty (B 1151); `approve-figure`-merkinnät PR:ssä #2210. Pieni parannus: fy8-8 `chart` "liian vähän: β⁺" → "liian vähän neutroneja: β⁺".
-- 117.14 Jäljellä (raportti `docs/audits/2026-12-29-kalvot-pienet-virheet/`): fy9-kaasut-kalvon simulaation valikko katkeaa englanniksi (simulaation tyyli tai `lang/en.json`).
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)

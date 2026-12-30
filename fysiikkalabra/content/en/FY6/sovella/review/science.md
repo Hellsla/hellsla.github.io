@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: af129394113e02e8
+CONTENT-HASH: 1811800a4a3a6b7d
 
 ## Blocking
 None.
@@ -8,11 +8,16 @@ None.
 None.
 
 ## Checked
-- Change since the last PASS: only the intro sentence asking for a reasonableness check is gone. The two remaining `reasonableness` criteria (s2 b, s4 c) are still earned by what the parts ask: compare with the rated power, compare with what a small battery can give.
-- All answers recomputed from the task data with my own formulas: s1 fit −1.194 V/A and 4.598 V, 4.6 V, 1.2 Ω, 2.0 W, 13 %, ±0.08 Ω, drift 0.06 Ω; s2 2.5 A, 16.7 W, 1.76 A, 18.7 W, 4.29 A, 8.6 V; s3 1.8e-7 N, 13.4 m/s, 14 %, 3.2e-9 N; s4 14.85 J, 6.86 J, 46.2 %, 26.4 A, 0.30 A. All agree.
-- s1: discharge while the current rises makes the slope too steep, so R_s is too large: right direction and size. Charge-carrier drift 0.07 mm/s recomputed.
-- s3: the measured 5 m/s fits air drag balancing the electric force for a drop of this mass.
-- s2 d: 1.36 times the fuse rating does not blow the fuse at once; stated correctly. s4 d: the body current is marked as an idealised estimate; the safety text is right.
-- Criteria add up to the parts' points; alternative methods are accepted; data marked as invented. Figures: code unchanged since the last PASS, captures not opened.
-- Every number in tasks.json and solutions.md, every key, tolerance, correct option and criterion weight compared with the Finnish version by script: no difference. Task texts and solution prose read as well (not the formula and substitution lines, which were compared by number).
-- Hash the same at the start and at the end.
+- 2026-12-30 delta: figure coordinates of task 3a only.
+- Delta review of the fy6-s3 a free-body diagram only, since the PASS of version 69b06ea5a382cbfa; judged from the diff (figures.py, alt text, removed caption line).
+- Object is the droplet, now a circle. F and G point down, F_d up against the motion; no velocity drawn as a force. The F_d arrow tip lies on the circle: (28, 19.3) from the centre, radius 34.
+- Drawn lengths 170 down, 55 down, 95 up: net force down, which fits a droplet speeding up. The not-to-scale note is now inside the figure and in the alt text.
+- The electric force is F in the diagram, the alt text and F = qE: the earlier symbol polish is resolved.
+- Not done: this figure was not viewed as rendered; label positions were not judged.
+
+Carried over from the previous report (not redone):
+- Delta review of 117.4: only the changed lines were judged, in context. The rest stands on the PASS of version af129394113e02e8.
+- s3 a recomputed: E = 3.0e5 V/m, F = 1.8e-7 N, weight 3.92e-9 N (2.2 %), field 0.10 of the dielectric strength. All agree.
+- Air resistance zero at the start and significant later agrees with part c (5.0 m/s against 13.4 m/s).
+- Criteria add up to 4 points, and each asks what the task asks. The accepted alternatives still fit.
+- Numbers of the changed files compared across fi, en and fi-easy by script: no difference.
