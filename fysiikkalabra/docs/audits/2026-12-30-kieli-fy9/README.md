@@ -13,6 +13,14 @@ Päivä 2026-12-30. Luettelo tehtiin ensin, ja korjaukset samaan pull requestiin
 - Kuvista muuttui vain yksi alt-teksti (nro 910). Piirroksiin ja näkyviin merkintöihin ei koskettu, joten ennen ja jälkeen -kuvia ei ole.
 - Yhteisiin tiedostoihin kuuluvia rivejä ei ollut: `jaetut.json` on tyhjä.
 
+### Katselmoinnit ja tarkistukset
+
+Kolme deltakatselmointia: 97 kohdetta (45 osiota kieliversioineen, 14 tehtäväpankkia, 38 rutiinimallia). Fysiikka, pedagogiikka ja visuaalinen katselmointi antoivat lopuksi kaikille PASS.
+
+- Fysiikan katselmoija sai koko vanha → uusi -luettelon ja tarkisti kaikki 38 sisältöriviä laskemalla tai tehtävän tiedoista. Yhtään riviä ei peruttu.
+- Kielen katselmoija antoi ensin kolme FAILia (liike s6 d, voimat s7 d selkosuomi, moderni röntgen). Ne korjattiin, samoin kaikkien katselmoijien pienet huomiot muutamaa makuasiaa lukuun ottamatta.
+- Sivut on katsottu selaimessa leveyksillä 390 ja 1280 px. Vanha vika, johon tämä työ ei koske: `fy9-energia/unit.md` rivi 429 vuotaa 390 px:n leveydellä 29 px yli, kun lohko avataan (sama kaikilla kielillä).
+
 ### Ei tehdä: makuasia
 
 | Nro | Miksi |
