@@ -17,10 +17,8 @@ out["k1-g"] = math.sqrt(4)                                          # v ∝ sqrt
 I_h = 0.5 * 1500 * 8.0e-3                                           # N·s, the triangle's area
 out["k1-h"] = {"I": I_h, "v": round(I_h / 0.43, 1), "no_half": round(2 * I_h / 0.43, 1),
                "ms": round(0.5 * 1500 * 8.0 / 0.43, 0), "times_m": round(I_h * 0.43, 2)}
-vA, mA, mB = 3.0, 2.0, 1.0
-v_i = mA * vA / (mA + mB)
-out["k1-i"] = {"v": v_i, "share": round(100 * 0.5 * (mA + mB) * v_i ** 2 / (0.5 * mA * vA ** 2), 1),
-               "v_ratio_sq": round(100 * (v_i / vA) ** 2, 1), "lost": round(100 - 100 * (mA + mB) * v_i ** 2 / (mA * vA ** 2), 1)}
+G_i, F_b = 5.4 * g, 1000 * 2.0e-3 * g                              # N: aluminium weight and the buoyant force on 2,0 dm³
+out["k1-i"] = {"T": round(G_i - F_b, 1), "G": round(G_i, 1), "buoyancy": round(F_b, 1), "wrong_sign": round(G_i + F_b, 1)}
 
 # fy4-k2: the tram (0-8 s accelerating, then steady)
 T2 = [0, 2, 4, 6, 8, 10, 12, 14]; V2 = [0.0, 1.8, 3.9, 5.7, 7.6, 7.7, 7.6, 7.6]

@@ -487,6 +487,31 @@
           ]
         ]
       }
+    },
+  {
+   "id": "fy5-7-L3-06",
+   "level": 3,
+   "text": "Jousen varassa riippuva punnus vedetään $4{,}0\\,\\text{cm}$ tasapainoasemansa alapuolelle ja päästetään irti hetkellä $t = 0$. Värähtelyn jaksonaika on $1{,}2\\,\\text{s}$. Valitse positiivinen suunta alaspäin. Kuinka suuri on punnuksen poikkeama hetkellä $t = 0{,}50\\,\\text{s}$? Anna vastaus senttimetreinä etumerkin kanssa.",
+   "kind": [
+    "model"
+   ],
+   "answer": -3.46,
+   "unit": "cm",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "Sinimalli alkaa tasapainoasemasta. Tässä punnus on hetkellä $t = 0$ ääriasemassa."
+    },
+    {
+     "value": 3.46,
+     "feedback": "Suuruus on oikein. Mieti, kummalla puolella tasapainoasemaa punnus on."
+    },
+    {
+     "value": 4.0,
+     "feedback": "Laskin on astetilassa. Vaihda se radiaanitilaan."
     }
-  ]
+   ]
+  }
+ ]
 }
