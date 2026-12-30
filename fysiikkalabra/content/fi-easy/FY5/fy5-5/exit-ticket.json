@@ -6,5 +6,9 @@
   {
     "q": "Miksi raskas ja kevyt kivi putoavat tyhjiössä samalla kiihtyvyydellä, vaikka raskaampaan vaikuttaa suurempi gravitaatiovoima?",
     "a": "Gravitaatiovoima $F = \\gamma \\tfrac{Mm}{R^2}$ on suoraan verrannollinen kiven massaan $m$. Myös kiven hitaus kasvaa massan mukana. Kiihtyvyys $a = \\tfrac{F}{m} = \\gamma \\tfrac{M}{R^2} = g$ ei siksi riipu kiven massasta."
+  },
+  {
+    "q": "Hyppääjän massa on $70\\,\\text{kg}$. Hyppääjä on ilmassa trampoliinin yläpuolella. Kuinka suurella voimalla hyppääjä vetää Maata? Kuinka suuren kiihtyvyyden tämä voima antaa Maalle? Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$. Ilmanvastusta ei oteta huomioon.",
+    "a": "Newtonin kolmannen lain mukaan hyppääjä vetää Maata yhtä suurella voimalla kuin Maa vetää hyppääjää: $F = mg \\approx 0{,}69\\,\\text{kN}$. Maan kiihtyvyys on $a = F : M \\approx 1{,}2 \\cdot 10^{-22}\\,\\text{m/s}^2$. Hyppääjän kiihtyvyys $9{,}81\\,\\text{m/s}^2$ on paljon suurempi, koska hyppääjän massa on paljon pienempi."
   }
 ]

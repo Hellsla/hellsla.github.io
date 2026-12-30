@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 19d92a10eacbfc1b
+CONTENT-HASH: ce9e915ff2029046
+SCOPE: delta added-exercise from 19d92a10eacbfc1b base 57fb159093e1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md 7-8 (fy5-7-L1-08), model answer — after the new sentence, "Nor does it grow" has no clear subject — write "Nor does the period grow because there are more oscillations …".
-- [Minor] solutions.md 7-20 — the percentage is now p = (4.96 s : 2.77 s − 1)·100 %, but the Formula block ends in the frequency form — add the symbolic step p = (T_rest/T_exercise − 1)·100 %.
+- [Minor] solutions.md fy5-7-L3-06, Reasonableness — "so it is above" has an unclear referent; "so the weight is above the equilibrium position".
 
 ## Checked
-- Delta: open-exercises-1280-1…9, -L2-1280-1…6, -L3-1280-1…8 (sheets 1–5; all parts). Captures viewed five to a sheet at 60 % scale.
-- 7-20 new percentage chain: renders cleanly, answer set apart.
-- 7-8 is a core task and its solution is closed in every capture: the one changed sentence (plain prose) was judged from the source diff.
+- Delta: added fy5-7-L3-06 (7-22) only: open-exercises-L3-1280-8 and -9, plus an own 360 px element screenshot with the solution open.
+- Text, maths and layout are clean, nothing overflows, and the set still reads as one. The wrong-answer feedback (hidden until answered) was judged from the packet text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

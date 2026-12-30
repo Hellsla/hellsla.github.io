@@ -487,6 +487,31 @@
           ]
         ]
       }
+    },
+  {
+   "id": "fy5-7-L3-06",
+   "level": 3,
+   "text": "A weight hanging on a spring is pulled $4.0\\,\\text{cm}$ below its equilibrium position and released at the time $t = 0$. The period of the oscillation is $1.2\\,\\text{s}$. Take downwards as the positive direction. What is the displacement of the weight at the time $t = 0.50\\,\\text{s}$? Give the answer in centimetres with its sign.",
+   "kind": [
+    "model"
+   ],
+   "answer": -3.46,
+   "unit": "cm",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "The sine model starts from the equilibrium position. Here the weight is at an extreme position at the time $t = 0$."
+    },
+    {
+     "value": 3.46,
+     "feedback": "The magnitude is right. Think about which side of the equilibrium position the weight is on."
+    },
+    {
+     "value": 4.0,
+     "feedback": "Your calculator is in degree mode. Switch it to radian mode."
     }
-  ]
+   ]
+  }
+ ]
 }

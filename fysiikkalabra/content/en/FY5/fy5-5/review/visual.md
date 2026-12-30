@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 10093922b13e7aeb
+CONTENT-HASH: 279ca63a64ca67ae
 
 ## Blocking
 - none
@@ -8,9 +8,7 @@ CONTENT-HASH: 10093922b13e7aeb
 - none
 
 ## Checked
-- Delta: contact-1 (top, sim-390, fig-1 to fig-10), sim-390 at full size, open-ennusta-1280.
-- Figures and English labels legible at 390 px, nothing clipped.
-- Changed feedback and summary-prompt sentences read in the diff, natural.
+- Delta review: new exit-ticket item 3 only, with its answer opened, in fy5-5-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
