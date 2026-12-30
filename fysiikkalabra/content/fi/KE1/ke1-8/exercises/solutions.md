@@ -165,7 +165,7 @@ Väliä voisi kaventaa valmistamalla samasta väriaineesta lisää vertailuliuok
 **Annettu:** $m(\text{merivesi}) = 200{,}0\,\text{g}$, $m(\text{suola}) = 6{,}8\,\text{g}$ (esimerkkiaineisto)
 **Kysytty:** valtameren veden suolojen massaprosentti
 **Periaate:** Vesi haihtuu ja suolat jäävät astiaan, joten jäännöksen massa on näytteen suolojen massa.
-**Mallivastaus a):** Punnitaan tyhjä astia, sitten astia ja merivesinäyte, ja haihdutuksen jälkeen astia ja kuiva jäännös. Jäännöstä kuivataan, kunnes massa ei enää muutu. Näytteen ja jäännöksen massat saadaan vähentämällä astian massa. Massaprosentti on jäännöksen massa jaettuna näytteen massalla, prosentteina.
+**Mallivastaus a):** Punnitaan tyhjä astia, sitten astia ja merivesinäyte, ja haihdutuksen jälkeen astia ja kuiva jäännös. Haihdutan veden varovasti lämpölevyllä ja käytän suojalaseja, sillä kuivuva suola voi roiskua. Annan kuuman astian jäähtyä ennen punnitusta. Jäännöstä kuivataan, kunnes massa ei enää muutu. Näytteen ja jäännöksen massat saadaan vähentämällä astian massa. Massaprosentti on jäännöksen massa jaettuna näytteen massalla, prosentteina.
 **Kaava:** $\text{massaprosentti} = \dfrac{m(\text{suola})}{m(\text{merivesi})} \cdot 100\,\%$
 **Muunnokset:** Ei tarvita: massat ovat grammoina.
 **Sijoitus:** $$\begin{aligned} &\text{massaprosentti}(\text{suola}) \\ &= \dfrac{m(\text{suola})}{m(\text{merivesi})} \cdot 100\,\% \\ &= \dfrac{6{,}8\,\text{g}}{200{,}0\,\text{g}} \cdot 100\,\% \\ &= 3{,}4\,\% \end{aligned}$$

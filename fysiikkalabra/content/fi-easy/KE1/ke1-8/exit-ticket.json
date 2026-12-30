@@ -1,0 +1,6 @@
+[
+  {
+    "q": "Kaveri tekee suolaliuosta. Sen konsentraation pitäisi olla $1{,}0\\,\\text{mol/}\\textsf{l}$. Hän lisää $58{,}44\\,\\text{g}$ ruokasuolaa $\\ce{NaCl}$ litraan vettä. Mikä meni pieleen?",
+    "a": "Suolaa on $1{,}00\\,\\text{mol}$, mutta konsentraatio lasketaan liuoksen tilavuutta kohti. Kun suola liukenee litraan vettä, liuoksen tilavuus ei ole täsmälleen litra, vaan hieman enemmän, joten konsentraatio jää vähän alle $1{,}0\\,\\text{mol/}\\textsf{l}$. Suola olisi pitänyt liuottaa pienempään vesimäärään mittapullossa ja lisätä vettä, kunnes liuosta on $1\\,\\textsf{l}$."
+  }
+]
