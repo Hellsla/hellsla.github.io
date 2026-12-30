@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 50c6519a0f5e0ce1
+CONTENT-HASH: 75efc6deae0ab999
 
 ## Blocking
 Ei löydöksiä.
 
 ## Polish
-- inquiry.json (Koe 1, turvallisuus) — ohjeesta puuttuvat yhä jätteen käsittely ja toiminta vahingossa (ohje §7). — Opettaja päättää sanamuodon; kehittäjä on jättänyt kohdan perustellusti opettajalle.
+Ei löydöksiä.
 
 ## Checked
-- Kierros 1, `kayrat`: korjattu. Suolaveden käyrä on nyt simulaation mallista, eikä siinä ole taitetta jäätymisen alun jälkeen; kuvassa lukee "mallikäyrät".
-- Kierros 1, pred-2: korjattu. "Se nousee koko jäätymisen ajan" on väärä myös alijäähtyneelle liuokselle.
-- Laskettu itse (3,0 g): alku −1,9 °C; 17,5 min: −4,8 °C ja 60 %; 30 min: −13,2 °C ja 86 %. Kuva vastaa näitä.
-- Koe A, 8 min: jäätä on kaikilla suolamäärillä (0 g 30 %, 3 g 24 %, 6 g 18 %), joten ohjeen "näytteessä on jo jäätä" pitää. Vain suolan määrä muuttuu.
-- Simulaation muutos koskee vain selitettä; malli on ennallaan.
-- Lisäys mehusta (vettä, sokereita, happoja) ja liuottimen määritelmä ovat oikein ja sanaston mukaisia.
-- Esimerkki, exit ticket ja check-3: "todennäköisesti seos" ja "molekyyliyhdiste" korjattu; haihdutuksen rajoitus sanotaan.
-- Muuttumaton aineisto: kierroksen 1 arvio pätee, muutokset eivät vaikuta siihen.
-- **En hyväksy turvatekstejä julkaistaviksi: opettaja hyväksyy valmiit tekstit.**
+- Kierros 2, Koe 1: jätteen käsittely ja toiminta vahingossa on lisätty; ohjeen §7 kohdat ovat nyt mukana.
+- Haude, laskettu itse: jäätä ja suolaa 3 : 1 on 25 massaprosenttia suolaa. NaCl:n ja veden eutektinen seos on noin 23 % ja −21 °C, joten "noin −20 °C" pitää.
+- Suolavesi 3 g / 100 g vettä: ideaalinen jäätymislämpötila noin −1,9 °C. Sama kuin simulaation 3,0 g:n alku, ja haude riittää jäädyttämiseen.
+- "Älä jäädytä kokonaan, koeputki voi rikkoutua": oikein, vesi laajenee jäätyessään.
+- Paleltuman ensiapu (haalea vesi, ei hieromista) ja lasinsirujen ohje ovat asiallisesti oikein. Jää, ruokasuola ja vesi sopivat viemäriin.
+- Mallivastaus ja kriteerit sopivat uuteen ohjeeseen: lämpötila luetaan jäähileisestä näytteestä. Kuva `haude` vastaa ohjetta.
+- Esimerkin kuva: vain nimiö "näyte 2" siirtyi. Se on oman käyränsä alla, ja käyrien arvot (17; 12 → 9 °C) ovat ennallaan.
+- Muuttumaton aineisto: kierroksen 2 arvio pätee.
+- **En hyväksy turvatekstejä julkaistaviksi.** Pyynnön mukaan opettaja on hyväksynyt Koe 1:n sanamuodon; en löytänyt sitä tiedostosta `docs/hyvaksynnat.md`, joten koordinaattori varmistaa merkinnän.

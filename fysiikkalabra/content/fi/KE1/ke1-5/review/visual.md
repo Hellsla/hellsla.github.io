@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 50c6519a0f5e0ce1
+CONTENT-HASH: 75efc6deae0ab999
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-7-390 (esim-kayrat) — the new 9 °C guide line grazes the dots of "näyte 2" — move the label a few px down or left of the guide.
+- [Minor] Koe 1 (inquiry.json, teacher-approved wording) — after "Mittaa toiseen koeputkeen …", the next paragraph says again which tube holds which liquid — a later edit could shorten it to "Jäähdytä koeputkia jää-suolahauteessa ja sekoita näytteitä."
+- [Minor] Koe 1 — the safety instructions come after the procedure steps — a later edit could put them before "Tee haude …".
+- [Minor] Koe 1 at 390 px — the set-up figure (fig-2) now follows the whole long text, including disposal — placing it after the preparation paragraphs would keep it beside what it shows.
 
 ## Checked
-- Round-1 findings all verified fixed: ice in the sim legend; both haude tubes the same blue; magnet photo paired with the mixture photo (theory-1280); all five sentences; mallikäyrät; guide lines; sekoitussauva; "Se vain tukee"; "Kuvan alla".
-- contact-1…6 (all captures triaged, including sim, experiments, theory, example, Testaa ja arvioi).
-- fig-2, fig-6, fig-7 (with enlarged crop), fig-10 at 390 px.
-- Diff e4b5622f1c..2fbd3db01d (text, sim legend, readout).
+- stage-tutki-390-1, -3, -4 (Koe 1 whole text and figure), exp-exp-suola-390-1.
+- lab-1280-3 (Koe 1 at 1280 px): text, safety paragraphs and figure sit cleanly, no clipping.
+- fig-7-390 (esim-kayrat): "näyte 2" now sits below the 9 °C guide line, clear of its dots; the previous Polish item is fixed.
+- Delta covered the inquiry.json Koe 1 prompt and the lesson.md label move.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

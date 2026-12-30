@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e14580952609e120
+CONTENT-HASH: ecca8df227702506
 
 ## Blocking
 - None.
 
 ## Polish
-- exercises.json (ke1-5-L2-04): still a one-step perus-type question, labelled soveltava. A second step (e.g. why the drink looking uniform does not settle it) would raise it.
+- None.
 
 ## Checked
-- Round 1 blocking fixed: L2-05 solution now matches the figure.
-- L2-07 is now a real data task: compare residue per litre, then judge purity; distractors target comparing raw masses and "small residue means pure"; table shows decimal commas.
-- L1-04 feedback is clear and repairs the element/substance confusion.
-- L3-01 accepts evaporation with its limit.
-- L2-01 graph has 1 degree gridlines, so 31 degrees is readable.
-- L3-02 solution reads the graph values as approximate.
+- L1 graph-reading solution: "lämpötila-akselilla" names the axis the student reads, clearer than "lukuakselilla".
+- The answer's precision note now explains in a full sentence that the value is read from the figure and limited by its scale.
+- L2 table solution: "Ajankohdan 2,0 min jälkeen" is natural Finnish; the argument for Q being a mixture is unchanged.
+- No numbers, task texts, levels or distractors changed; the rest of the set stands as approved.

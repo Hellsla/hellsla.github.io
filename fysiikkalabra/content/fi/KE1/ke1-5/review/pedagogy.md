@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 50c6519a0f5e0ce1
+CONTENT-HASH: 75efc6deae0ab999
 
 ## Blocking
 - None.
 
 ## Polish
-- None.
+- inquiry.json:246 (Koe 1, teacher-approved wording) — after the tubes are filled, "Jäähdytä jää-suolahauteessa kahta koeputkea, joista toisessa on tislattua vettä ja toisessa suolavettä." repeats the previous paragraph — "Jäähdytä molemmat koeputket hauteessa ja sekoita näytteitä." (needs the teacher's approval to change).
 
 ## Checked
-- Round 1 blocking fixed: the juice question is now answered in Ydinajatus.
-- Koe A starts at 8 min with ice present and records T, ice share and freezing start, so the result shows in the sample; initial state capture agrees.
-- Exit ticket model accepts evaporation and states its limit; test-tube sentence and liuotin definition are natural Finnish.
-- Theory cooling figure redrawn from the model: legible at 390 and 1280 px, labelled as model curves, consistent with Koe B and C.
-- Haude figure: both tubes same colour, stirrer labelled, needed and legible.
-- Fe/S photos sit side by side by their text.
-- Simulation legend includes ice; molecular-compound wording is consistent.
+- Koe 1 now gives a followable procedure in order: bath, samples, cooling, recording, stopping point, safety, disposal.
+- Amounts and ice-to-salt ratio are stated, so the student can carry it out without guessing.
+- Stopping at slush still shows the temperature behaviour the question and self-assessment criteria ask about.
+- The prompt is split into short paragraphs and readable at 390 px (capture Tutki 3/4).
+- Procedure does not state the result before the student observes it.
+- Example figure: the "näyte 2" label now sits below its curve, clear of the line and legible at 390 px.
