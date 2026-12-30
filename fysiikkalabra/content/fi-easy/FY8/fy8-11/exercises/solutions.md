@@ -488,11 +488,11 @@ $$. Siitä $90\,\%$ on noin $34{,}6\,\text{TWh}$. Pyöreillä luvuilla $$
 $$.
 
 ## fy8-11-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virhe, kun hän päättelee, ettei fissiossa vapaudu energiaa.
+**Kysytty:** mikä opiskelijan päättelyssä on virhe, kun hän päättelee, ettei fissiossa vapaudu energiaa.
 
-**Periaate:** Nukleonien lukumäärä säilyy ($236 = 236$), joten oppilaan lähtökohta on oikea. Massa ei kuitenkaan ole pelkästään nukleonien lukumäärä kertaa vakio. Siihen vaikuttaa myös sidosenergia. Tuotteissa sidosenergia nukleonia kohti on suurempi kuin uraanissa, joten tuotteiden kokonaismassa on pienempi. Massan ja energian ekvivalenssin mukaan massaero vapautuu energiana, $Q = \Delta m\,c^2$.
+**Periaate:** Nukleonien lukumäärä säilyy ($236 = 236$), joten opiskelijan lähtökohta on oikea. Massa ei kuitenkaan ole pelkästään nukleonien lukumäärä kertaa vakio. Siihen vaikuttaa myös sidosenergia. Tuotteissa sidosenergia nukleonia kohti on suurempi kuin uraanissa, joten tuotteiden kokonaismassa on pienempi. Massan ja energian ekvivalenssin mukaan massaero vapautuu energiana, $Q = \Delta m\,c^2$.
 
-**Mallivastaus:** Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiukemmin sidottuja kuin uraani-235:n nukleonit. Siksi tuotteiden kokonaismassa on pienempi kuin lähtöaineiden. Massaero vapautuu energiana, joten fissiossa vapautuu energiaa. Nukleonit eivät muutu energiaksi eivätkä katoa. Massa ja energia ovat ekvivalentteja, eivät toisistaan erillisiä. Jos tuotteiden nukleonit olisivat löyhemmin sidottuja, massa kasvaisi eikä energiaa vapautuisi.
+**Mallivastaus:** Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiiviimmin sidottuja kuin uraani-235:n nukleonit. Siksi tuotteiden kokonaismassa on pienempi kuin lähtöaineiden. Massaero vapautuu energiana, joten fissiossa vapautuu energiaa. Nukleonit eivät muutu energiaksi eivätkä katoa. Massa ja energia ovat ekvivalentteja, eivät toisistaan erillisiä. Jos tuotteiden nukleonit olisivat löyhemmin sidottuja, massa kasvaisi eikä energiaa vapautuisi.
 
 ## fy8-11-L2-08
 **Kysytty:** vapautuuko energiaa, kun hiili-12-ydin jakautuu kolmeksi helium-4-ytimeksi, ja mikä perustelu sen selittää.
@@ -520,7 +520,7 @@ Tuotteissa nukleonit ovat löyhemmin sidottuja, joten sidosenergia pienenee noin
 Perustelu, että sidosenergia vapautuu ytimen jakautuessa, on virheellinen: sidosenergiaa tarvitaan ytimen hajottamiseen erillisiksi nukleoneiksi. Perustelu, että jakautuminen vaatii aina energiaa, on virheellinen, koska uraani-235:n fissio vapauttaa energiaa. Nukleonien määrä on molemmin puolin $12$, mutta se ei selitä energiaa, koska energia tulee sidosenergian muutoksesta.
 
 ## fy8-11-L3-04
-**Annettu:** aktiivisuus tonnia kohti ajan funktiona (taulukko, esimerkkiaineisto; $t$ lasketaan noin $10$ vuotta poiston jälkeen), tavoitearvo $A_\text{raja} = 100\,\tfrac{\text{TBq}}{\text{t}}$, plutonium-239:n puoliintumisaika $24\,100\,\text{a}$
+**Annettu:** aktiivisuus tonnia kohti ajan funktiona (taulukko, esimerkkiaineisto; $t$ lasketaan hetkestä, jolloin poistosta on kulunut noin $10$ vuotta), tavoitearvo $A_\text{raja} = 100\,\tfrac{\text{TBq}}{\text{t}}$, plutonium-239:n puoliintumisaika $24\,100\,\text{a}$
 
 **Kysytty:** a) puoliintumisaika $T_{1/2}$, b) aika $t$, jolloin aktiivisuus on $100\,\tfrac{\text{TBq}}{\text{t}}$, c) perustelu
 

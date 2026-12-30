@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2ee518fb5aeb0323
-
-Round: 1
+CONTENT-HASH: fbd2c9542831fcc4
 
 ## Blocking
 
 ## Polish
+- solutions.md, model answer a): the task also asks for the average annual dose; write "The average annual effective dose, 5.9 mSv, and the three largest sources are written down from the report." (dose in LaTeX).
 
 ## Checked
-- Delta, dose-concept option feedback: it now separates gray (energy per mass) from sievert (weighted), and repairs the misconception without giving away the right option.
-- Delta, L2-10: tolerance 0,07 (about ±1 µSv/h) matches the stated reading precision of the graph.
-- Hash identical at start and end.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

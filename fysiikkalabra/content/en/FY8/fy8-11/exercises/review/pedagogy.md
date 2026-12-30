@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6eebeebc5a953557
-
-Round: 1
+CONTENT-HASH: 864b3a639899e41d
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta, L3 binding-energy Järkevyys: "as in the fission of heavy nuclei" gives a precise comparison in place of the vague "nuclear reactions"; consistent with the lesson.
-- Hash identical at start and end.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

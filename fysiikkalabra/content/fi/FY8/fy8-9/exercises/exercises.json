@@ -63,25 +63,25 @@
       "kind": [
         "concept"
       ],
-      "answer": "Jäljellä on neljäsosa ytimistä, koska kumpikin puoliintumisaika poistaa puolet silloin jäljellä olevista.",
+      "answer": "Jäljellä on neljäsosa ytimistä, koska kummankin puoliintumisajan aikana hajoaa puolet silloin jäljellä olevista.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Kaikki ytimet ovat hajonneet, koska toinen puoliintumisaika poistaa sen puolikkaan, joka jäi ensimmäisen jälkeen.",
-          "feedback": "Tämä on yleinen virhekäsitys. Toinen puoliintumisaika ei poista koko jäljelle jäänyttä osaa vaan vain puolet siitä: jokaisessa puoliintumisajassa hajoaa sama osuus jäljellä olevista ytimistä, joten ytimiä on jäljellä vielä neljäsosa."
+          "text": "Kaikki ytimet ovat hajonneet, koska toisen puoliintumisajan aikana hajoaa se puolikas, joka jäi ensimmäisen jälkeen.",
+          "feedback": "Tämä on yleinen virhekäsitys. Toisen puoliintumisajan aikana ei hajoa koko jäljelle jäänyt osa vaan vain puolet siitä: jokaisessa puoliintumisajassa hajoaa sama osuus jäljellä olevista ytimistä, joten ytimiä on jäljellä vielä neljäsosa."
         },
         {
           "text": "Puolet ytimistä on jäljellä, koska hajoaminen pysähtyy, kun ensimmäinen puoliintumisaika on kulunut umpeen.",
           "feedback": "Hajoaminen ei pysähdy puoliintumisajan jälkeen. Jokaisella jäljellä olevalla ytimellä on edelleen sama hajoamistodennäköisyys aikayksikköä kohti, joten toisessa puoliintumisajassa puolet jäljellä olevista hajoaa lisää."
         },
         {
-          "text": "Jäljellä on neljäsosa ytimistä, koska kumpikin puoliintumisaika poistaa puolet silloin jäljellä olevista.",
+          "text": "Jäljellä on neljäsosa ytimistä, koska kummankin puoliintumisajan aikana hajoaa puolet silloin jäljellä olevista.",
           "correct": true,
           "feedback": "Oikein: $8{,}0\\,\\text{h}$ on kaksi puoliintumisaikaa. Ensimmäisessä puoliintumisajassa hajoaa puolet ytimistä ja toisessa puolet jäljelle jääneistä, joten alkuperäisistä ytimistä on jäljellä $\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}$."
         },
         {
-          "text": "Jäljellä on kahdeksasosa ytimistä, koska vanhat ytimet hajoavat sitä nopeammin, mitä kauemmin ne ovat olleet.",
+          "text": "Jäljellä on kahdeksasosa ytimistä, koska vanhat ytimet hajoavat sitä nopeammin, mitä kauemmin ne ovat säilyneet hajoamatta.",
           "feedback": "Ytimellä ei ole muistia: sen hajoamistodennäköisyys ei riipu iästä. Siksi jokaisessa puoliintumisajassa hajoaa sama osuus, puolet, ja kahden puoliintumisajan jälkeen jäljellä on neljäsosa eikä kahdeksasosa."
         }
       ]
@@ -120,12 +120,12 @@
         {
           "text": "Kuvaaja A",
           "figure": "fy8-9/pick-suora",
-          "feedback": "Tässä aktiivisuus pienenee tasaisesti ja on nolla kahden puoliintumisajan jälkeen, kuin loput ytimet hajoaisivat toisessa puoliintumisajassa. Toisessa puoliintumisajassa hajoaa kuitenkin vain puolet jäljellä olevista, joten hetkellä $4{,}0\\,\\text{h}$ aktiivisuus on $200\\,\\text{kBq}$."
+          "feedback": "Tässä aktiivisuus pienenee tasaisesti ja on nolla kahden puoliintumisajan jälkeen, ikään kuin loput ytimet hajoaisivat toisessa puoliintumisajassa. Toisessa puoliintumisajassa hajoaa kuitenkin vain puolet jäljellä olevista, joten hetkellä $4{,}0\\,\\text{h}$ aktiivisuus on $200\\,\\text{kBq}$."
         },
         {
           "text": "Kuvaaja B",
           "figure": "fy8-9/pick-kiihtyy",
-          "feedback": "Tässä hajoaminen kiihtyy ajan kuluessa, kuin pitkään säilyneet ytimet olisivat vuorossa hajoamaan. Ytimellä ei ole muistia: jäljellä olevista hajoaa jokaisessa puoliintumisajassa sama osuus, joten käyrä loivenee eikä jyrkkene."
+          "feedback": "Tässä hajoaminen kiihtyy ajan kuluessa, ikään kuin pitkään säilyneiden ytimien olisi jo vuoro hajota. Ytimellä ei ole muistia: jäljellä olevista hajoaa jokaisessa puoliintumisajassa sama osuus, joten käyrä loivenee eikä jyrkkene."
         },
         {
           "text": "Kuvaaja C",
@@ -163,7 +163,7 @@
       "unit": "· 10¹⁴",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 2.311e-7, "feedback": "Becquerel on hajoamisia sekunnissa. Missä yksikössä puoliintumisajan pitää olla?"},
+        {"value": 2.311e-7, "feedback": "Becquerel tarkoittaa yhtä hajoamista sekunnissa. Missä yksikössä puoliintumisajan pitää olla?"},
         {"value": 5.056, "feedback": "Hajoamisvakio ei ole 1 jaettuna puoliintumisajalla. Mikä kerroin puuttuu?"}
       ]
     },
@@ -194,7 +194,7 @@
       "kind": [
         "data"
       ],
-      "text": "Oppilaat mittasivat barium-$137\\text{m}$-näytteen pulssimääriä Geiger-mittarilla $10\\,\\text{s}$:n jaksoissa $400\\,\\text{s}$:n ajan (esimerkkiaineisto). Taustasäteily mitattiin erikseen ilman näytettä, ja sitä tuli keskimäärin $8$ pulssia $10\\,\\text{s}$:n jaksossa.\n\na) Vähennä taustan osuus kustakin mittaustuloksesta ja laske nettopulssimäärät.\n\nb) Määritä näytteen puoliintumisaika nettopulssimäärien avulla. Voit käyttää hyväksi sitä, että $320\\,\\text{s}$:n kohdalla nettopulssimäärä on pudonnut hieman alle neljäsosaan alkuarvostaan: se on noin $23\\,\\%$ alkuarvosta.\n\nVastauslaatikkoon tulee kohdan b) tulos sekunteina.",
+      "text": "Opiskelijat mittasivat barium-$137\\text{m}$-näytteen pulssimääriä Geiger-mittarilla $10\\,\\text{s}$:n jaksoissa $400\\,\\text{s}$:n ajan (esimerkkiaineisto). Taustasäteily mitattiin erikseen ilman näytettä, ja sitä tuli keskimäärin $8$ pulssia $10\\,\\text{s}$:n jaksossa.\n\na) Vähennä taustan osuus kustakin mittaustuloksesta ja laske nettopulssimäärät.\n\nb) Määritä näytteen puoliintumisaika nettopulssimäärien avulla. Voit käyttää hyväksi sitä, että $320\\,\\text{s}$:n kohdalla nettopulssimäärä on pudonnut hieman alle neljäsosaan alkuarvostaan: se on noin $23\\,\\%$ alkuarvosta.\n\nVastauslaatikkoon tulee kohdan b) tulos sekunteina.",
       "answer": 149,
       "unit": "s",
       "tolerance": 0.06,
@@ -259,7 +259,7 @@
         "data",
         "error"
       ],
-      "text": "Radioaktiivisen näytteen pulssimääriä mitattiin $30\\,\\text{s}$:n välein $10\\,\\text{s}$:n jaksoissa (esimerkkiaineisto). Taustasäteilyä tuli erikseen mitattuna $20$ pulssia $10\\,\\text{s}$:n jaksossa.\n\nOppilas ratkaisi puoliintumisajan näin: ”Alussa pulssimäärä on $200$, joten puolet siitä on $100$. Taulukon mukaan pulssimäärä on $100$ noin $70\\,\\text{s}$:n kohdalla, joten puoliintumisaika on $70\\,\\text{s}$.”\n\na) Määritä näytteen puoliintumisaika oikein vähentämällä tausta.\n\nb) Selitä, miksi oppilaan tulos on liian suuri.\n\nVastauslaatikkoon tulee kohdan a) tulos sekunteina.",
+      "text": "Radioaktiivisen näytteen pulssimääriä mitattiin $30\\,\\text{s}$:n välein $10\\,\\text{s}$:n jaksoissa (esimerkkiaineisto). Taustasäteilyä tuli erikseen mitattuna $20$ pulssia $10\\,\\text{s}$:n jaksossa.\n\nOpiskelija ratkaisi puoliintumisajan näin: ”Alussa pulssimäärä on $200$, joten puolet siitä on $100$. Taulukon mukaan pulssimäärä on $100$ noin $70\\,\\text{s}$:n kohdalla, joten puoliintumisaika on $70\\,\\text{s}$.”\n\na) Määritä näytteen puoliintumisaika oikein vähentämällä tausta.\n\nb) Selitä, miksi opiskelijan tulos on liian suuri.\n\nVastauslaatikkoon tulee kohdan a) tulos sekunteina.",
       "answer": 60,
       "unit": "s",
       "tolerance": 0.05,
@@ -311,7 +311,7 @@
         "data",
         "experiment"
       ],
-      "text": "Taustasäteily mitattiin Geiger-mittarilla ilman näytettä kymmenessä peräkkäisessä $10\\,\\text{s}$:n jaksossa (esimerkkiaineisto). Pulssimäärien summa on $80$. Sen jälkeen mittariin tuotiin radioaktiivinen näyte, ja yhdessä $10\\,\\text{s}$:n jaksossa saatiin $340$ pulssia.\n\na) Laske taustan keskimääräinen pulssimäärä $10\\,\\text{s}$:n jaksossa.\n\nb) Laske näytteen aiheuttama nettopulssitaajuus pulsseina sekunnissa.\n\nc) Pulssimäärän keskihajonta on noin $\\sqrt{N}$, joten tulos ilmoitetaan muodossa $N \\pm \\sqrt{N}$. Laske pulssimäärän $340$ suhteellinen hajonta prosentteina ja arvioi, miksi taustan vaihtelu $5$–$11$ pulssia ei muuta nettotulosta merkittävästi.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Taustasäteily mitattiin Geiger-mittarilla ilman näytettä kymmenessä peräkkäisessä $10\\,\\text{s}$:n jaksossa (esimerkkiaineisto). Pulssimäärien summa on $80$. Sen jälkeen mittariin tuotiin radioaktiivinen näyte, ja yhdessä $10\\,\\text{s}$:n jaksossa saatiin $340$ pulssia.\n\na) Laske taustan keskimääräinen pulssimäärä $10\\,\\text{s}$:n jaksossa.\n\nb) Laske näytteen aiheuttama nettopulssitaajuus pulsseina sekunnissa.\n\nc) Pulssimäärän keskihajonta on noin $\\sqrt{N}$, joten tulos ilmoitetaan muodossa $N \\pm \\sqrt{N}$. Laske pulssimäärän $340$ suhteellinen hajonta prosentteina ja perustele, miksi taustan vaihtelu $5$–$11$ pulssia ei muuta nettotulosta merkittävästi.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "answer": 33.2,
       "unit": "1/s",
       "tolerance": 0.02,
@@ -372,7 +372,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Aineisto: <a href=\"https://www.julkari.fi/items/86968f39-ac37-47d6-90b7-068406ac016d\" target=\"_blank\" rel=\"noopener\">STUK – Ympäristön säteilyvalvonta Suomessa: Vuosiraportti 2024 (STUK-B 341, 2025)</a> (luettu 16. marraskuuta 2026)\n\nSuomalaisissa metsäsienissä on yhä radioaktiivista cesiumia. Tutustu STUKin vuosiraportin lukuun 9 ”Elintarvikkeiden radioaktiiviset aineet”, joka kertoo, mistä ympäristön keinotekoiset radioaktiiviset aineet ovat peräisin ja kuinka paljon cesium-$137$:ää kauppojen sienistä mitattiin vuonna 2024. Taulukko kokoaa raportin luvun 9 sieninäytteiden tulokset.\n\na) Kerro aineiston perusteella, mistä Suomen ympäristön cesium-$137$ on pääosin peräisin ja missä kahdessa tapahtumassa tai toiminnassa se syntyi.\n\nb) Cesium-$137$:n puoliintumisaika on noin $30\\,\\text{a}$. Laske, kuinka monta prosenttia vuonna 1986 laskeutuneesta cesium-$137$:stä on jäljellä vuonna 2026, kun fysikaalista hajoamista lukuun ottamatta aine ei häviä. Oletetaan, että puoliintumisaika on tarkalleen $30\\,\\text{a}$.\n\nc) Selitä oman fysiikan ja ekologian tietosi avulla, miksi cesiumin pitoisuus voi vaihdella paljon eri sienilajien ja eri paikkojen välillä, vaikka laskeuma on peräisin samasta onnettomuudesta. Aineisto kertoo vain sen, että Tampereen seutu kuuluu Suomen suurimman Tšernobylin laskeuman alueeseen.\n\nd) Taulukossa Tampereen sieninäytteiden pitoisuudet ovat välillä $3{,}5$–$670\\,\\text{Bq/kg}$. Selitä, miksi yhden näytteen tulosta ei voi yleistää koskemaan kaikkia sieniä tai koko aluetta.\n\nVastaa laatikkoon kohdan b) jäljellä oleva osuus prosentteina.",
+      "text": "Aineisto: <a href=\"https://www.julkari.fi/items/86968f39-ac37-47d6-90b7-068406ac016d\" target=\"_blank\" rel=\"noopener\">STUK – Ympäristön säteilyvalvonta Suomessa: Vuosiraportti 2024 (STUK-B 341, 2025)</a> (luettu 16. marraskuuta 2026)\n\nSuomalaisissa metsäsienissä on yhä radioaktiivista cesiumia. Tutustu STUKin vuosiraportin lukuun 9 ”Elintarvikkeiden radioaktiiviset aineet”, joka kertoo, mistä ympäristön keinotekoiset radioaktiiviset aineet ovat peräisin ja kuinka paljon cesium-$137$:ää kauppojen sienistä mitattiin vuonna 2024. Taulukko kokoaa raportin luvun 9 sieninäytteiden tulokset.\n\na) Kerro aineiston perusteella, mistä Suomen ympäristön cesium-$137$ on pääosin peräisin ja missä kahdessa tapahtumassa tai toiminnassa se syntyi.\n\nb) Cesium-$137$:n puoliintumisaika on noin $30\\,\\text{a}$. Laske, kuinka monta prosenttia vuonna 1986 laskeutuneesta cesium-$137$:stä on jäljellä vuonna 2026, kun ainetta häviää vain radioaktiivisen hajoamisen vuoksi. Oletetaan, että puoliintumisaika on tarkalleen $30\\,\\text{a}$.\n\nc) Selitä oman fysiikan ja ekologian tietosi avulla, miksi cesiumin pitoisuus voi vaihdella paljon eri sienilajien ja eri paikkojen välillä, vaikka laskeuma on peräisin samasta onnettomuudesta. Aineisto kertoo vain sen, että Tampereen seutu kuuluu Suomen suurimman Tšernobylin laskeuman alueeseen.\n\nd) Taulukossa Tampereen sieninäytteiden pitoisuudet ovat välillä $3{,}5$–$670\\,\\text{Bq/kg}$. Selitä, miksi yhden näytteen tulosta ei voi yleistää koskemaan kaikkia sieniä tai koko aluetta.\n\nVastaa laatikkoon kohdan b) jäljellä oleva osuus prosentteina.",
       "answer": 40,
       "unit": "%",
       "tolerance": 0.03,
@@ -430,7 +430,7 @@
     {
       "id": "fy8-9-L2-11",
       "level": 2,
-      "text": "Aikuisen kehossa on kaliumia noin $140\\,\\text{g}$. Luonnonkaliumista $0{,}0117\\,\\%$ on radioaktiivista isotooppia K-40, jonka puoliintumisaika on $1{,}25\\cdot10^{9}\\,\\text{a}$. Kaliumin moolimassa on $39{,}1\\,\\text{g/mol}$. Atomien lukumäärä saadaan massasta kuten kemiassa: $N = \\tfrac{m}{M} N_\\text{A}$, missä $M$ on moolimassa ja $N_\\text{A} = 6{,}022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ Avogadron vakio. Arvioi ensin päässä, minkä suuruusluokan aktiivisuus K-40:llä on kehossa becquereleinä.",
+      "text": "Aikuisen kehossa on kaliumia noin $140\\,\\text{g}$. Luonnonkaliumista $0{,}0117\\,\\%$ on radioaktiivista isotooppia K-40, jonka puoliintumisaika on $1{,}25\\cdot10^{9}\\,\\text{a}$. Kaliumin moolimassa on $39{,}1\\,\\text{g/mol}$. Atomien lukumäärä saadaan massasta kuten kemiassa: $N = \\tfrac{m}{M} N_\\text{A}$, missä $M$ on moolimassa ja $N_\\text{A} = 6{,}022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ Avogadron vakio. Arvioi ensin päässä, mitä suuruusluokkaa kehon K-40:n aktiivisuus on becquereleinä.",
       "kind": [
         "model",
         "reasoning"
@@ -446,7 +446,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{Bq}$",
-          "feedback": "Tämä syntyy, kun prosentti $0{,}0117\\,\\%$ sijoitetaan kertoimeksi $0{,}0117$. Oikea kerroin on $0{,}0117/100 = 1{,}17\\cdot10^{-4}$, joten ytimiä on sata kertaa vähemmän ja aktiivisuus $4{,}4\\cdot10^{3}\\,\\text{Bq}$."
+          "feedback": "Tämä syntyy, kun prosentti $0{,}0117\\,\\%$ sijoitetaan kertoimeksi $0{,}0117$. Oikea kerroin on $0{,}0117/100 = 1{,}17\\cdot10^{-4}$, joten ytimiä on vain sadasosa tästä ja aktiivisuus on $4{,}4\\cdot10^{3}\\,\\text{Bq}$."
         },
         {
           "text": "$10^{8}\\,\\text{Bq}$",
@@ -454,10 +454,10 @@
         },
         {
           "text": "$10^{11}\\,\\text{Bq}$",
-          "feedback": "Tämä syntyy, kun puoliintumisaika $1{,}25\\cdot10^{9}\\,\\text{a}$ sijoitetaan vuosina: $A = 1{,}4\\cdot10^{11}$ hajoamista vuodessa luetaan becquereleiksi. Becquerel on hajoamista sekunnissa, ja yhdessä vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
+          "feedback": "Tämä syntyy, kun puoliintumisaika $1{,}25\\cdot10^{9}\\,\\text{a}$ sijoitetaan vuosina: $A = 1{,}4\\cdot10^{11}$ hajoamista vuodessa luetaan becquereleiksi. Becquerel tarkoittaa yhtä hajoamista sekunnissa, ja yhdessä vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Ytimien määrä $N$ saadaan massasta ja moolimassasta. Aktiivisuus on $A = \\lambda N$ ja $\\lambda = \\ln 2/T_{1/2}$, kun puoliintumisaika on sekunteina.",
@@ -466,15 +466,15 @@
         },
         {
           "text": "Kaikki kaliumin atomit ovat radioaktiivisia, joten $N$ on kaikkien kaliumatomien lukumäärä.",
-          "feedback": "Radioaktiivista K-40:tä on vain $0{,}0117\\,\\%$ kaliumista. Kaikilla atomeilla laskettuna aktiivisuus olisi $3{,}8\\cdot10^{7}\\,\\text{Bq}$, noin $8500$ kertaa liikaa."
+          "feedback": "Radioaktiivista K-40:tä on vain $0{,}0117\\,\\%$ kaliumista. Kaikilla atomeilla laskettuna aktiivisuus olisi $3{,}8\\cdot10^{7}\\,\\text{Bq}$, eli noin $8500$-kertainen todelliseen verrattuna."
         },
         {
-          "text": "Puoliintumisaika $1{,}25\\cdot10^{9}$ voidaan sijoittaa vuosina, koska becquerel on hajoamista aikayksikössä.",
-          "feedback": "Becquerel on hajoamista sekunnissa: $1\\,\\text{Bq} = 1\\,\\text{s}^{-1}$. Vuosina laskettu $1{,}4\\cdot10^{11}$ hajoamista vuodessa on $4{,}4\\cdot10^{3}$ hajoamista sekunnissa, koska vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
+          "text": "Puoliintumisaika $1{,}25\\cdot10^{9}$ voidaan sijoittaa vuosina, koska becquerel tarkoittaa hajoamisten määrää aikayksikössä.",
+          "feedback": "Becquerel tarkoittaa yhtä hajoamista sekunnissa: $1\\,\\text{Bq} = 1\\,\\text{s}^{-1}$. Vuosina laskettu $1{,}4\\cdot10^{11}$ hajoamista vuodessa on $4{,}4\\cdot10^{3}$ hajoamista sekunnissa, koska vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
         },
         {
           "text": "Prosenttiluku $0{,}0117\\,\\%$ sijoitetaan kertoimeksi $0{,}0117$.",
-          "feedback": "Prosentti tarkoittaa sadasosaa: $0{,}0117\\,\\% = 1{,}17\\cdot10^{-4}$. Kertoimella $0{,}0117$ ytimiä olisi sata kertaa liikaa ja aktiivisuus $4{,}4\\cdot10^{5}\\,\\text{Bq}$."
+          "feedback": "Prosentti tarkoittaa sadasosaa: $0{,}0117\\,\\% = 1{,}17\\cdot10^{-4}$. Kertoimella $0{,}0117$ ytimiä olisi satakertainen määrä ja aktiivisuus olisi $4{,}4\\cdot10^{5}\\,\\text{Bq}$."
         }
       ]
     }

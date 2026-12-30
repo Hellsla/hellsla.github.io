@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 449bc78a39318029
+CONTENT-HASH: ed328a86092ef502
 
 ## Blocking
 
-None.
-
 ## Polish
-
-None.
+- none
 
 ## Checked
-
-Delta review of the changed texts only (fi, en, fi-easy). The taa-jako message is now short and readable, repairs the misconception (repeated halving makes d/d1/2 an exponent, not a divisor) and gives no value; this settles the earlier wording point. "Three significant figures" is written out in both variants.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Raskaat ytimet jakautuvat, kevyet yhtyvät
-Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massavajeesta. Kun sidosenergia jaetaan nukleonien määrällä, saadaan **sidosenergia nukleonia kohti** $\tfrac{E_\text{B}}{A}$. Se kertoo, kuinka tiukasti ytimen protonit ja neutronit keskimäärin ovat sitoutuneet. Kuvaajan huippu on raudan ja nikkelin kohdalla, noin $8{,}8\,\text{MeV}$. Energiaa vapautuu, kun protonit ja neutronit eivät muutu toisikseen ja ydinreaktion tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden. Siksi raskas ydin voi vapauttaa energiaa jakautumalla kahdeksi keskiraskaaksi ytimeksi, ja kevyet ytimet voivat vapauttaa energiaa yhtymällä raskaammaksi ytimeksi. Molemmissa reaktioissa siirrytään kuvaajalla ylöspäin, ja se näkyy massan pienenemisenä.
+Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massavajeesta. Kun sidosenergia jaetaan nukleonien määrällä, saadaan **sidosenergia nukleonia kohti** $\tfrac{E_\text{B}}{A}$. Se kertoo, kuinka tiukasti ytimen protonit ja neutronit keskimäärin ovat sitoutuneet. Kuvaajan huippu on raudan ja nikkelin kohdalla, noin $8{,}8\,\text{MeV}$. Energiaa vapautuu, kun protonit ja neutronit eivät muutu toisikseen ja ydinreaktion tuotteiden nukleonit ovat tiiviimmin sidottuja kuin lähtöaineiden. Siksi raskas ydin voi vapauttaa energiaa jakautumalla kahdeksi keskiraskaaksi ytimeksi, ja kevyet ytimet voivat vapauttaa energiaa yhtymällä raskaammaksi ytimeksi. Molemmissa reaktioissa siirrytään kuvaajalla ylöspäin, ja se näkyy massan pienenemisenä.
 
 <svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun funktiona, massaluku nollasta 240:een. Pisteet on laskettu atomimassoista: deuterium 1,1, helium-4 7,1, hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä nousee jyrkästi kevyillä ytimillä, on korkeimmillaan raudan ja nikkelin kohdalla ja laskee loivasti raskaita ytimiä kohti. Vasemmalla nuoli kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli uraanista viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio." style="max-width:100%;font-size:24px">
   <line x1="163.5" y1="318" x2="163.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -156,7 +156,7 @@ Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan, joten ne pääsevät
   <foreignObject x="233.5" y="281.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$Q = 17{,}6\,\text{MeV}$</div></foreignObject>
 </svg>
 
-Fuusiovoimalaa ei vielä ole. Ranskaan rakennettavan kansainvälisen ITER-koereaktorin tavoitteena on tuottaa fuusiotehoa $500\,\text{MW}$, kymmenkertaisesti plasman lämmitykseen käytettyyn tehoon $50\,\text{MW}$ nähden. Luku $500\,\text{MW}$ on fuusioreaktioissa vapautuva teho, ei sähköteho: ITER on koelaite, joka ei tuota sähköä verkkoon, ja koko laitoksen sähkönkulutus on suurempi kuin plasman lämmitysteho. ITERin vuonna 2024 päivitetyn aikataulun mukaan deuterium–tritium-kokeet alkavat vuonna 2039. Fuusiotutkimuksesta kerrotaan enemmän englanninkielisessä opintojaksossa [FY14 Road to Fusion](FY14.html).
+Fuusiovoimalaa ei vielä ole. Ranskaan rakennettavan kansainvälisen ITER-koereaktorin tavoitteena on tuottaa fuusiotehoa $500\,\text{MW}$, joka on kymmenkertainen plasman lämmitykseen käytettyyn tehoon $50\,\text{MW}$ verrattuna. Luku $500\,\text{MW}$ on fuusioreaktioissa vapautuva teho, ei sähköteho: ITER on koelaite, joka ei tuota sähköä verkkoon, ja koko laitoksen sähkönkulutus on suurempi kuin plasman lämmitysteho. ITERin vuonna 2024 päivitetyn aikataulun mukaan deuterium–tritium-kokeet alkavat vuonna 2039. Fuusiotutkimuksesta kerrotaan enemmän englanninkielisessä opintojaksossa [FY14 Road to Fusion](FY14.html).
 
 ## Kaava: Reaktioenergia
 
@@ -168,7 +168,7 @@ $$
 missä $m_\text{alku}$ on lähtöaineiden ja $m_\text{loppu}$ tuotteiden yhteenlaskettu massa ja $c$ valon nopeus. Kun $Q > 0$, energiaa vapautuu. Massat lasketaan annetuista atomimassoista atomimassayksikköinä (taulukko luvussa *Massavaje ja ytimen sidosenergia*). Atomimassoissa ovat mukana myös elektronit, mutta kun järjestyslukujen summa säilyy, elektronien massat kumoutuvat erotuksessa.
 
 ### Atomimassayksiköstä megaelektronivoltteihin
-Luvussa *Massavaje ja ytimen sidosenergia* todettiin, että atomimassayksikköä vastaava energia on $931{,}5\,\text{MeV}$, eli $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$. Kun massaero sijoitetaan tähän yksikköön, tekijä $c^2$ supistuu: esimerkiksi massaerolla $0{,}1\,\text{u}$ saadaan $$
+Luvussa *Massavaje ja ytimen sidosenergia* todettiin, että atomimassayksikköä vastaava energia on $931{,}5\,\text{MeV}$, eli $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$. Kun massaero ilmoitetaan atomimassayksikköinä, tekijä $c^2$ supistuu: esimerkiksi massaerolla $0{,}1\,\text{u}$ saadaan $$
 \begin{aligned}
 &Q \\
 &= 0{,}1 \cdot 931{,}5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 \\
@@ -194,7 +194,7 @@ $Q = 0{,}050 \cdot 931{,}5\,\text{MeV} \approx 47\,\text{MeV}$, koska massaero k
 ```
 
 ### Fissio ja fuusio rinnakkain
-Deuteriumin ja tritiumin fuusiossa massa pienenee $0{,}01888\,\text{u}$, joten $Q = 17{,}6\,\text{MeV}$. Yksi fuusio vapauttaa siis vähemmän energiaa kuin yksi fissio, mutta nukleonia kohti enemmän: fuusiossa noin $3{,}5\,\text{MeV}$, fissiossa noin $0{,}85\,\text{MeV}$. Saman polttoainemassan fuusio vapauttaa siten noin nelinkertaisesti energiaa fissioon verrattuna.
+Deuteriumin ja tritiumin fuusiossa massa pienenee $0{,}01888\,\text{u}$, joten $Q = 17{,}6\,\text{MeV}$. Yksi fuusio vapauttaa siis vähemmän energiaa kuin yksi fissio, mutta nukleonia kohti enemmän: fuusiossa noin $3{,}5\,\text{MeV}$, fissiossa noin $0{,}85\,\text{MeV}$. Saman polttoainemassan fuusio vapauttaa siten noin nelinkertaisen määrän energiaa fissioon verrattuna.
 
 Alun kysymykseen voi nyt vastata. Grammassa uraani-235:tä on $2{,}56 \cdot 10^{21}$ ydintä. Jos kaikki fissioituvat ja kustakin vapautuu $200\,\text{MeV}$, energiaa vapautuu $8{,}2 \cdot 10^{10}\,\text{J}$ eli noin $82\,\text{GJ}$. Kivihiilen lämpöarvo on noin $29\,\tfrac{\text{MJ}}{\text{kg}}$ (MAFY-taulukoissa $25$–$32\,\tfrac{\text{MJ}}{\text{kg}}$), joten sama energia saadaan polttamalla noin $2{,}8$ tonnia hiiltä. Palaminen on kemiallinen reaktio, jossa muuttuvat elektronien sidokset, joiden energiat ovat elektronivoltin luokkaa; ydinreaktiossa energiat ovat miljoonia elektronivoltteja.
 
@@ -301,10 +301,10 @@ $$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Sama saadaan sidosenergioista: tuotteiden $1174\,\text{MeV} + 783\,\text{MeV}$ miinus uraanin $1784\,\text{MeV}$ on noin $173\,\text{MeV}$. Vapailla neutroneilla ei ole sidosenergiaa.
+**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Sama saadaan sidosenergioista: kun tuotteiden sidosenergiasta $1174\,\text{MeV} + 783\,\text{MeV}$ vähennetään uraanin sidosenergia $1784\,\text{MeV}$, erotus on noin $173\,\text{MeV}$. Vapailla neutroneilla ei ole sidosenergiaa.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että fissiossa tai fuusiossa jokin osa ytimestä "muuttuu energiaksi", esimerkiksi että osa nukleoneista häviää. Nukleonien määrä kuitenkin säilyy: fissiossa ennen reaktiota on $236$ nukleonia ja sen jälkeen samoin $236$. Massa pienenee siksi, että tuotteiden nukleonit ovat tiukemmin sidottuja, ja suurempi sidosenergia tarkoittaa pienempää kokonaismassaa. Vapautunut energia on tuotteiden liike-energiaa ja säteilyä.
+Moni ajattelee, että fissiossa tai fuusiossa jokin osa ytimestä "muuttuu energiaksi", esimerkiksi että osa nukleoneista häviää. Nukleonien määrä kuitenkin säilyy: fissiossa ennen reaktiota on $236$ nukleonia ja sen jälkeen samoin $236$. Massa pienenee siksi, että tuotteiden nukleonit ovat tiiviimmin sidottuja, ja suurempi sidosenergia tarkoittaa pienempää kokonaismassaa. Vapautunut energia on tuotteiden liike-energiaa ja säteilyä.
 
 Toinen virhe on luulla, että ydinvoimala voisi räjähtää kuin ydinpommi. Reaktorin polttoaineessa uraani-235:tä on liian vähän ydinräjähdykseen. Vakavassa onnettomuudessa vaarana on polttoaineen ylikuumeneminen ja radioaktiivisten aineiden vapautuminen, ei ydinräjähdys.
 

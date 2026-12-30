@@ -102,7 +102,7 @@
         },
         {
           "text": "Atomit lähettävät fotoneja kaikkiin suuntiin yhtä paljon, joten valo ei suuntaudu mihinkään ja sen intensiteetti pysyy vakiona.",
-          "feedback": "Tämä kuvaa spontaania emissiota, jossa suunnat ovat satunnaisia. Populaatioinversio koskee atomien jakaumaa tasoille, ei fotonien suuntia, ja se mahdollistaa valon vahvistumisen."
+          "feedback": "Tämä kuvaa spontaania emissiota, jossa suunnat ovat satunnaisia. Populaatioinversio koskee atomien jakautumista tasoille, ei fotonien suuntia, ja se mahdollistaa valon vahvistumisen."
         },
         {
           "text": "Alempi lasertaso on energialtaan korkeampi kuin ylempi, joten atomit putoavat itsestään ylöspäin ja lähettävät fotoneja.",
@@ -161,7 +161,7 @@
       "unit": "1/s",
       "tolerance": 0.02,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Luonnonvakiot*."
+        "Arvo löytyy MAFY-taulukosta *Luonnonvakiot*."
       ]
     }
   ],
@@ -182,7 +182,7 @@
       "id": "fy8-7-L2-02",
       "level": 2,
       "core": true,
-      "text": "Punaisen laserosoittimen aallonpituus on $650\\,\\text{nm}$ ja violetin $405\\,\\text{nm}$. Molempien teho on $5{,}0\\,\\text{mW}$. Kuinka monta kertaa enemmän fotoneja punainen laserosoitin lähettää sekunnissa kuin violetti?",
+      "text": "Punaisen laserosoittimen aallonpituus on $650\\,\\text{nm}$ ja violetin $405\\,\\text{nm}$. Molempien teho on $5{,}0\\,\\text{mW}$. Kuinka monta kertaa niin paljon fotoneja punainen laserosoitin lähettää sekunnissa kuin violetti?",
       "answer": 1.6,
       "unit": "",
       "tolerance": 0.02,
@@ -259,7 +259,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Tutkimuslaboratorion laserdiodien tiedot ovat taulukossa. Jokainen diodi lähettää yhtä aallonpituutta.\n\na) Laske kunkin diodin lähettämien fotonien määrä sekunnissa ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\nb) Järjestä diodit sekunnissa lähtevien fotonien määrän mukaan suurimmasta pienimpään ja selitä, miksi järjestys on eri kuin tehojen järjestys.\n\nc) Kuinka moninkertaisesti eniten fotoneja sekunnissa lähettävä diodi lähettää niitä vähiten lähettävään verrattuna?\n\nAnna c)-kohdan tulos vastauslaatikkoon.",
+      "text": "Tutkimuslaboratorion laserdiodien tiedot ovat taulukossa. Jokainen diodi lähettää valoa yhdellä aallonpituudella.\n\na) Laske kunkin diodin lähettämien fotonien määrä sekunnissa ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\nb) Järjestä diodit sekunnissa lähtevien fotonien määrän mukaan suurimmasta pienimpään ja selitä, miksi järjestys on eri kuin tehojen järjestys.\n\nc) Vertaa diodeja, jotka lähettävät sekunnissa eniten ja vähiten fotoneja: kuinka moninkertainen suurempi fotonimäärä on pienempään verrattuna?\n\nAnna c)-kohdan tulos vastauslaatikkoon.",
       "answer": 1.3,
       "unit": "",
       "tolerance": 0.03,
@@ -298,7 +298,7 @@
       "id": "fy8-7-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas väittää: ”Laserissa stimuloidun emission jälkeen on kaksi fotonia, vaikka fotoneja oli ennen vain yksi. Laser siis lisää valon energiaa tyhjästä.” Mikä oppilaan päättelyssä on virheellistä?",
+      "text": "Opiskelija väittää: ”Laserissa stimuloidun emission jälkeen on kaksi fotonia, vaikka fotoneja oli ennen vain yksi. Laser siis lisää valon energiaa tyhjästä.” Mikä opiskelijan päättelyssä on virheellistä?",
       "kind": [
         "error",
         "concept"
@@ -367,7 +367,7 @@
     {
       "id": "fy8-7-L3-03",
       "level": 3,
-      "text": "Suprajohtavan kubitin kahden tilan energiaero vastaa fotonia, jonka taajuus on $5{,}0\\,\\text{GHz}$. Kuinka monta kertaa suurempi on punaisen valon ($650\\,\\text{nm}$) fotonin energia kuin kubitin tilojen energiaero ($c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$)?",
+      "text": "Suprajohtavan kubitin kahden tilan energiaero vastaa fotonia, jonka taajuus on $5{,}0\\,\\text{GHz}$. Kuinka moninkertainen on punaisen valon ($650\\,\\text{nm}$) fotonin energia kubitin tilojen energiaeroon verrattuna ($c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 92200.0,
       "unit": "",
       "tolerance": 0.02
@@ -379,7 +379,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kuitulaseria pumpataan laserdiodeilla, joiden valon aallonpituus on $976\\,\\text{nm}$ ja yhteenlaskettu teho $20{,}0\\,\\text{W}$. Laser lähettää valoa aallonpituudella $1070\\,\\text{nm}$ ja sen lähtöteho on $15{,}0\\,\\text{W}$.\n\nOleta, että kaikki pumppausvalo absorboituu aineeseen ja että se osa pumppausenergiasta, joka ei lähde laservalona, muuttuu sisäenergiaksi.\n\nMääritellään kvanttihyötysuhde $\\eta_\\text{q}$ laserfotonien lukumäärän ja pumppausfotonien lukumäärän suhteeksi samana aikana ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Laske pumppausfotonien ja laserfotonien määrät sekunnissa.\n\nb) Laske kvanttihyötysuhde prosentteina.\n\nc) Laske aineessa syntyvä lämpöteho ja sen osa, joka syntyy siitä, että laserfotonin energia on pienempi kuin pumppausfotonin energia.\n\nd) Perustele laskettujen lukujen avulla, miksi laserin energiahyötysuhde on pienempi kuin kvanttihyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kuitulaseria pumpataan laserdiodeilla, joiden valon aallonpituus on $976\\,\\text{nm}$ ja yhteenlaskettu teho $20{,}0\\,\\text{W}$. Laser lähettää valoa aallonpituudella $1070\\,\\text{nm}$ ja sen lähtöteho on $15{,}0\\,\\text{W}$.\n\nOleta, että kaikki pumppausvalo absorboituu aineeseen ja että se osa pumppausenergiasta, joka ei lähde laservalona, muuttuu sisäenergiaksi.\n\nKvanttihyötysuhde $\\eta_\\text{q}$ on samassa ajassa syntyvien laserfotonien ja aineeseen tulevien pumppausfotonien lukumäärien suhde ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Laske pumppausfotonien ja laserfotonien määrät sekunnissa.\n\nb) Laske kvanttihyötysuhde prosentteina.\n\nc) Laske aineessa syntyvä lämpöteho ja sen osa, joka syntyy siitä, että laserfotonin energia on pienempi kuin pumppausfotonin energia.\n\nd) Perustele laskettujen lukujen avulla, miksi laserin energiahyötysuhde on pienempi kuin kvanttihyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "answer": 82.2,
       "unit": "%",
       "tolerance": 0.02,
@@ -441,7 +441,7 @@
     {
       "id": "fy8-7-L3-06",
       "level": 3,
-      "text": "Kuvassa on kahden laserin, X:n ja Y:n, lähettämien fotonien määrä sekunnissa aallonpituuden funktiona. Lue kuvasta kummankin pisteen aallonpituus ja fotonien määrä sekunnissa. Laske, kuinka monta kertaa suurempi laserin X teho on kuin laserin Y teho ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
+      "text": "Kuvassa on kahden laserin, X:n ja Y:n, lähettämien fotonien määrä sekunnissa aallonpituuden funktiona. Lue kuvasta kummankin pisteen aallonpituus ja fotonien määrä sekunnissa. Laske, kuinka moninkertainen laserin X teho on laserin Y tehoon verrattuna ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
       "figure": "fy8-7/rate-task2",
       "kind": [
         "graph",

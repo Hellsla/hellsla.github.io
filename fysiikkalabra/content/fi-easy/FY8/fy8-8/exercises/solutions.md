@@ -183,12 +183,12 @@ $$. Lopussa ydin on taas torium, mutta neutroneja on neljä vähemmän kuin alus
 $$). Beetahajoamisissa massaluku säilyy, kuten pitää.
 
 ## fy8-8-L2-06
-**Annettu:** oppilaan yhtälö ${}^{241}_{95}\text{Am} \to {}^{237}_{94}\text{Np} + {}^{4}_{2}\text{He}$ ja perustelu ”järjestysluku pienenee yhdellä”
+**Annettu:** opiskelijan yhtälö ${}^{241}_{95}\text{Am} \to {}^{237}_{94}\text{Np} + {}^{4}_{2}\text{He}$ ja perustelu ”järjestysluku pienenee yhdellä”
 **Kysytty:** virhe, oikea hajoamisyhtälö ja tytärytimen neutroniluku $N'$
 **Periaate:** Hajoamisyhtälössä sekä massaluku että varausluku säilyvät. Kummankin summa on siis sama nuolen molemmilla puolilla. Alfahiukkanen ${}^{4}_{2}\text{He}$ vie ytimestä kaksi protonia, vaikka se on yksi hiukkanen.
 **Kaava:** $A = A' + 4$ ja $Z = Z' + 2$, joten $Z' = Z - 2$ ja $N' = A' - Z'$
 **Muunnokset:** Ei tarvita, koska luvut ovat kappalemääriä.
-**Sijoitus:** Oppilaan yhtälössä massaluvut täsmäävät, $241 = 237 + 4$. Varausluvut eivät täsmää: $95 \neq 94 + 2 = 96$. Oikein $Z' = 95 - 2 = 93$ ja $N' = 237 - 93 = 144$.
+**Sijoitus:** Opiskelijan yhtälössä massaluvut täsmäävät, $241 = 237 + 4$. Varausluvut eivät täsmää: $95 \neq 94 + 2 = 96$. Oikein $Z' = 95 - 2 = 93$ ja $N' = 237 - 93 = 144$.
 **Vastaus:** $144$. Tulos on neutronien tarkka lukumäärä. Virhe on järjestysluvussa. Se pienenee kahdella, koska alfahiukkasessa on kaksi protonia. Oikea yhtälö on ${}^{241}_{95}\text{Am} \to {}^{237}_{93}\text{Np} + {}^{4}_{2}\text{He}$, ja tytärydin on neptunium.
 **Järkevyys:** Oikea yhtälö täsmää: $241 = 237 + 4$ ja $95 = 93 + 2$. Emoytimessä oli $241 - 95 = 146$ neutronia, ja alfahiukkanen vei kaksi: $146 - 2 = 144$. Alfahiukkanen on yksi hiukkanen, mutta siinä on neljä nukleonia. Siksi sekä $A$ että $Z$ pienenevät enemmän kuin yhdellä.
 

@@ -35,13 +35,13 @@ Kun kaksoisrakokoe tehdään niin heikolla valolla, että laitteessa on keskimä
 </svg>
 
 ```pysahdy
-Aaltomallin mukaan yksittäinen osuma tulee tietyn kirkkaan raidan kohdalle todennäköisyydellä $0{,}040$. Montako osumaa tähän kohtaan odotetaan, kun osumia kertyy yhteensä $5000$? Entä kun osumia on $50\,000$, ja kumpi tulos on suhteellisesti tasaisempi?
+Aaltomallin mukaan yksittäinen osuma tulee tietyn kirkkaan raidan kohdalle todennäköisyydellä $0{,}040$. Montako osumaa tähän kohtaan odotetaan, kun osumia kertyy yhteensä $5000$? Entä kun osumia on $50\,000$? Kummassa tapauksessa satunnaisvaihtelu on odotettuun määrään verrattuna pienempi?
 ---
 Odotettu osumien määrä on todennäköisyys kertaa osumien määrä: $0{,}040 \cdot 5000 = 200$ ja $0{,}040 \cdot 50\,000 = 2000$. Todellinen lukumäärä vaihtelee satunnaisesti, ja vaihtelu on suunnilleen odotetun määrän neliöjuuri: $\sqrt{200} \approx 14$ ($7\,\%$ luvusta $200$) ja $\sqrt{2000} \approx 45$ ($2\,\%$ luvusta $2000$). Suuremmassa kokeessa osumien osuus on siis lähempänä $4\,\%$.
 ```
 
 ### Aalto kertoo todennäköisyyden
-Aaltomalli ei kerro, mihin yksittäinen fotoni tai elektroni osuu. Se kertoo, millä todennäköisyydellä kvantti havaitaan kussakin kohdassa: missä aallon intensiteetti on suuri, osumia tulee paljon, ja tummissa raidoissa niitä ei juuri tule. Valolla kyse on sähkömagneettisen aallon intensiteetistä. Elektronilla todennäköisyyden antaa aaltofunktion $\psi$ itseisarvon neliö $|\psi|^2$, ei aaltofunktio itse. Kun vain toinen rako on auki, kahden raon raidat katoavat. Kun molemmat raot ovat auki, tummiin raitoihin tulee osumia vähemmän kuin yhden raon kanssa, joten toisen raon avaaminen vähentää osumia näissä kohdissa. Tätä ei voi selittää sillä, että jokainen kvantti kulkisi pienen kuulan tavoin vain toisen raon kautta. Jos koejärjestelyssä mitataan, kumman raon kautta kukin kvantti kulkee, raitakuvio häviää ja jakauma on kahden yhden raon kuvion summa.
+Aaltomalli ei kerro, mihin yksittäinen fotoni tai elektroni osuu. Se kertoo, millä todennäköisyydellä kvantti havaitaan kussakin kohdassa: missä aallon intensiteetti on suuri, osumia tulee paljon, ja tummissa raidoissa niitä ei juuri tule. Valolla kyse on sähkömagneettisen aallon intensiteetistä. Elektronilla todennäköisyyden antaa aaltofunktion $\psi$ itseisarvon neliö $|\psi|^2$, ei aaltofunktio itse. Kun vain toinen rako on auki, kahden raon raidat katoavat. Kun molemmat raot ovat auki, tummiin raitoihin tulee vähemmän osumia kuin silloin, kun vain toinen rako on auki, joten toisen raon avaaminen vähentää osumia näissä kohdissa. Tätä ei voi selittää sillä, että jokainen kvantti kulkisi pienen kuulan tavoin vain toisen raon kautta. Jos koejärjestelyssä mitataan, kumman raon kautta kukin kvantti kulkee, raitakuvio häviää ja jakauma on kahden yhden raon kuvion summa.
 
 <svg data-fig="patterns" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva kolmesta osumajakaumasta samalla varjostimella. Vasemmalla vain yksi rako on auki: yksi leveä huippu ilman raitoja. Keskellä molemmat raot ovat auki: raitakuvio, jonka tummissa kohdissa osumia ei juuri ole, vaikka yhden raon kuviossa niissä on paljon osumia. Oikealla molemmat raot ovat auki, mutta kulkureitti mitataan: raidat katoavat, ja jakauma on kahden yhden raon kuvion summa. Pystyakselit ovat osumien määrä samalla osumien kokonaismäärällä, ei lukuarvoja." style="max-width:100%;font-size:24px">
   <foreignObject x="16" y="21.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{yksi rako}$</div></foreignObject>
@@ -102,9 +102,9 @@ F = \frac{P}{c}
 missä $F$ on valon pintaan kohdistama voima ($\text{N}$), $P$ pintaan osuvan valon teho ($\text{W}$) ja $c$ valon nopeus. Kun valo osuu kohtisuoraan peiliin, joka heijastaa sen kokonaan, fotoni palaa takaisin: sen liikemäärä muuttuu arvosta $p$ arvoon $-p$, joten muutos on $2p$ ja voima kaksinkertainen, $F = \tfrac{2P}{c}$. Voima on pieni: $1{,}0\,\text{W}$:n lasersäde työntää mustaa pintaa voimalla $\tfrac{1{,}0\,\text{W}}{2{,}998 \cdot 10^8\,\text{m/s}} \approx 3{,}3 \cdot 10^{-9}\,\text{N}$.
 
 ```pysahdy
-Fotonin A aallonpituus on puolet fotonin B aallonpituudesta. Kumman liikemäärä on suurempi, ja kuinka monta kertaa suurempi?
+Fotonin A aallonpituus on puolet fotonin B aallonpituudesta. Kumman liikemäärä on suurempi, ja kuinka moninkertainen se on toisen liikemäärään verrattuna?
 ---
-Fotonin A, kaksi kertaa suurempi. Koska $p = \tfrac{h}{\lambda}$, liikemäärä on kääntäen verrannollinen aallonpituuteen.
+Fotonin A: sen liikemäärä on kaksinkertainen fotonin B liikemäärään verrattuna. Koska $p = \tfrac{h}{\lambda}$, liikemäärä on kääntäen verrannollinen aallonpituuteen.
 ```
 
 ### Comptonin ilmiö
@@ -197,9 +197,9 @@ Kysytään fotonien lukumäärää sekunnissa $\tfrac{N}{t}$ ja peräkkäisten f
 **Järkevyys.** Keskimäärin laitteessa on $1{,}2\,\text{m} : 940{,}8\,\text{m} \approx 0{,}0013$ fotonia, joten useimmiten siellä ei ole yhtään fotonia ja kaksi yhtä aikaa on harvinaista. Tavallinen $1\,\text{mW}$:n laserosoitin lähettää noin $3 \cdot 10^{15}$ fotonia sekunnissa, joten valoa on himmennetty noin $10^{10}$-kertaisesti, mikä onnistuu tummilla suodattimilla. Raitakuvio ei siis voi syntyä fotonien keskinäisestä vuorovaikutuksesta.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että kaksoisrakokokeen raitakuvio syntyy, kun fotonit tai elektronit törmäilevät toisiinsa, tai että jokainen kvantti kulkee pienen kuulan tavoin vain jommankumman raon kautta. Esimerkin heikossa valossa fotonit tulevat yksi kerrallaan, ja kuvio syntyy silti. Kun osumia lasketaan yhtä monta yhteensä, kuulamallissa osumien osuus $n : N$ tietyssä kohdassa pysyisi samana kuin yhden raon kanssa, koska toinen rako vain lisäisi osumia (jos lähde lähettää yhtä monta kvanttia sekunnissa yhtä kauan). Todellisuudessa tummiin raitoihin osuu osuudeltaan selvästi vähemmän kuin yhden raon kanssa.
+Moni ajattelee, että kaksoisrakokokeen raitakuvio syntyy, kun fotonit tai elektronit törmäilevät toisiinsa, tai että jokainen kvantti kulkee pienen kuulan tavoin vain jommankumman raon kautta. Esimerkin heikossa valossa fotonit tulevat yksi kerrallaan, ja kuvio syntyy silti. Kun osumia lasketaan yhtä monta yhteensä, kuulamallissa osumien osuus $n : N$ tietyssä kohdassa pysyisi samana kuin silloin, kun vain yksi rako on auki, koska toinen rako vain lisäisi osumia (jos lähde lähettää yhtä monta kvanttia sekunnissa yhtä kauan). Todellisuudessa tummiin raitoihin tulee selvästi pienempi osuus osumista kuin silloin, kun vain yksi rako on auki.
 
-Toinen virhe on ajatella, ettei fotonilla ole liikemäärää, koska sillä ei ole massaa. Comptonin ilmiössä fotoni luovuttaa elektronille sekä energiaa että liikemäärää, ja valo, joka heijastuu peilistä tai imeytyy pintaan, työntää sitä. Fotonin liikemäärä on $p = \tfrac{h}{\lambda}$.
+Toinen virhe on ajatella, ettei fotonilla ole liikemäärää, koska sillä ei ole massaa. Comptonin ilmiössä fotoni luovuttaa elektronille sekä energiaa että liikemäärää, ja valo, joka heijastuu peilistä tai absorboituu pintaan, työntää pintaa. Fotonin liikemäärä on $p = \tfrac{h}{\lambda}$.
 
 Kolmas virhe on ajatella, että aalto-hiukkasdualismi tarkoittaa kohteen olevan välillä aalto ja välillä hiukkanen. Kvanttiolio on koko ajan sama: aaltomalli kertoo havaitsemisen todennäköisyyden, ja havaittaessa kvantti rekisteröidään yhdessä kohdassa.
 

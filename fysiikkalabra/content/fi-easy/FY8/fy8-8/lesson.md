@@ -1,8 +1,8 @@
 # Atomiydin ja radioaktiivinen hajoaminen
 
-> **Miksi** savuilmaisimen pienestä americiumnäytteestä lähtee koko ajan hiukkasia, ja mitä americiumytimelle tapahtuu, kun hiukkanen lähtee?
+> **Miksi** savuilmaisimen pienestä amerikiumnäytteestä lähtee koko ajan hiukkasia, ja mitä amerikiumytimelle tapahtuu, kun hiukkanen lähtee?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: olohuoneen katossa on valkoinen pyöreä savuilmaisin. Osa siitä on piirretty auki. Sisällä kahden metallilevyn välisessä kammiossa on pieni americiumnäyte. Näytteestä lähtee ilmaan lyhyitä violetteja hiukkasratoja. Huoneessa on ikkuna ja kattovalaisin." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: olohuoneen katossa on valkoinen pyöreä savuilmaisin. Osa siitä on piirretty auki. Sisällä kahden metallilevyn välisessä kammiossa on pieni amerikiumnäyte. Näytteestä lähtee ilmaan lyhyitä violetteja hiukkasratoja. Huoneessa on ikkuna ja kattovalaisin." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-8-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -94,7 +94,7 @@ Vain tietyt protonien ja neutronien yhdistelmät ovat pysyviä. Piirrä ytimet n
 <figure class="unit-photo"><img src="pics/fy8/cloud-chamber-alpha.webp" alt="Mustalla pohjalla on paljon lyhyitä, paksuja ja suoria valkoisia viivoja eri suuntiin. Lisäksi on joitakin ohuita, mutkittelevia viivoja."><figcaption>Alfahiukkasten jälkiä sumukammiossa. Alfahiukkanen ionisoi ilmaa voimakkaasti. Se menettää energiansa muutamassa senttimetrissä. Siksi jälki on lyhyt, paksu ja suora.</figcaption></figure>
 
 ### Alfa-, beeta- ja gammahajoaminen
-**Alfahajoamisessa** ytimestä lähtee alfahiukkanen eli heliumydin ${}^{4}_{2}\text{He}$. Siinä on kaksi protonia ja kaksi neutronia. Alfahajoaminen on tyypillistä raskaille ytimille, kuten uraanille, radiumille ja savuilmaisimen americiumille.
+**Alfahajoamisessa** ytimestä lähtee alfahiukkanen eli heliumydin ${}^{4}_{2}\text{He}$. Siinä on kaksi protonia ja kaksi neutronia. Alfahajoaminen on tyypillistä raskaille ytimille, kuten uraanille, radiumille ja savuilmaisimen amerikiumille.
 
 **Beetahajoamisessa** ytimessä on liikaa tai liian vähän neutroneja protoneihin verrattuna. Beeta miinus -hajoamisessa ytimen neutroni muuttuu protoniksi. Ytimestä lähtee elektroni ja antineutriino. Elektroni ei ole ollut ytimessä valmiina, vaan se syntyy hajoamisessa. Beeta plus -hajoamisessa protoni muuttuu neutroniksi. Silloin ytimestä lähtee positroni eli elektronin antihiukkanen ja neutriino. Beetahajoamisen aiheuttaa heikko vuorovaikutus.
 

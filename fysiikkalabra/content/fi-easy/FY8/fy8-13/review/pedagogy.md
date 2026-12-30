@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 978b54c68e966f34
+CONTENT-HASH: 6c2a0e9b1cee7e4b
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta, opening 1 Gy sentence: short and clear; the contrast with the tiny warming still supports the conclusion that the harm is not heating.
-- Selkeä suomi and the case form $1\,\text{Gy}$:n are correct.
-- No prediction or check answer is disclosed by the change; the rest stands as approved.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

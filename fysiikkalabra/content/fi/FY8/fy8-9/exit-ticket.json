@@ -5,6 +5,6 @@
   },
   {
     "q": "Miksi pulssiaineistoon sovitettavassa funktiossa $y = A\\,e^{-Ct} + B$ on vakiotermi $B$?",
-    "a": "Säteilymittari laskee aina myös taustasäteilyä, joka ei pienene näytteen hajotessa. Vakiotermi $B$ kuvaa tätä taustaa. Ilman sitä sovitus yrittäisi selittää taustan pulssit hitaana hajoamisena, ja puoliintumisajasta tulisi liian pitkä."
+    "a": "Säteilymittari laskee aina myös taustasäteilyä, joka ei pienene näytteen hajotessa. Vakiotermi $B$ kuvaa tätä taustaa. Ilman sitä taustan pulssit tulkittaisiin hitaaksi hajoamiseksi, ja puoliintumisajasta tulisi liian pitkä."
   }
 ]
