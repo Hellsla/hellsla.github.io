@@ -169,6 +169,17 @@ JS = """() => {
     const hidden = Math.max(Math.round(ink(k) - lim), getComputedStyle(k).overflowX === 'visible' ? 0 : k.scrollWidth - k.clientWidth);
     if (hidden > 3) { const ann = k.querySelector('annotation'); out.push({at: W(k), what: 'formula', over: hidden, text: 'clipped or scrolling, not fully shown: ' + (ann ? ann.textContent.slice(0, 70) : '')}); }
   }
+  for (const s of document.querySelectorAll('article svg:not(.fig-hero)')) {   // a label's patch (figlib bg) is the colour of the card behind the figure (K18, 117.3)
+    if (!V(s)) continue;
+    const vb = s.viewBox.baseVal;
+    if ([...s.querySelectorAll(':scope > rect')].some((r) => r.width.baseVal.value >= vb.width - 1 && r.height.baseVal.value >= vb.height - 1)) continue;   // a figure with drawn paper of its own
+    let behind = null;
+    for (let a = s; a && !behind; a = a.parentElement) { const c = getComputedStyle(a).backgroundColor; if (c !== 'rgba(0, 0, 0, 0)') behind = c; }
+    for (const l of s.querySelectorAll('.fig-tex span[style*="background"]')) {
+      const c = getComputedStyle(l).backgroundColor;
+      if (behind && c !== behind) { out.push({at: W(s), what: 'patch', over: 0, text: 'label patch ' + c + ' on ' + behind + ': ' + ((l.querySelector('annotation') || {}).textContent || l.textContent).slice(0, 40)}); break; }
+    }
+  }
   for (const c of document.querySelectorAll('main .eq-chain')) {   // a calculation set as rows (mathlayout.py): its left side must neither spill into the right one
     if (!V(c)) continue;                                          // nor wrap while the chain has room (teacher 2026-10-31, the visual reviewer's fy1-4 and fy3-7 findings)
     const room = c.parentElement.getBoundingClientRect().width - c.getBoundingClientRect().width;
