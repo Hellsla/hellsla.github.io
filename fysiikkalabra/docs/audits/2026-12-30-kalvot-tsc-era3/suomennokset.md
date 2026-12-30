@@ -38,7 +38,7 @@
 | 9 | How many of the eight must stay on? Write it down before you calculate. | Montako kahdeksasta on pakko pitää päällä? Kirjoita arviosi ennen laskemista. |
 | 10 | Make an energy budget | Tee energiabudjetti |
 | 10 | Greatest average power: $P_\text{max}=E/t$. | Suurin keskimääräinen teho: $P_\text{max}=E/t$. |
-| 10 | Keep a **reserve** of $10\,\%$: $P_\text{budget}=0.90\,P_\text{max}$. | Jätä $10\,\%$ **reserviksi**: $P_\text{budjetti}=0{,}90\,P_\text{max}$. |
+| 10 | Keep a **reserve** of $10\,\%$: $P_\text{budget}=0.90\,P_\text{max}$. | Jätä $10\,\%$ **energiavaraksi**: $P_\text{budjetti}=0{,}90\,P_\text{max}$. |
 | 10 | Add the minimum powers. Over the budget? Then the plan cannot work. | Laske vähimmäistehot yhteen. Ylittyykö budjetti? Silloin suunnitelma ei toimi. |
 | 10 | Share the spare power and give a reason for each choice. | Jaa ylijäävä teho ja perustele jokainen valinta. |
 | 11 | Your energy budget | Oma energiabudjettisi |
@@ -62,7 +62,7 @@
 | 15 | Check yourself | Testaa itsesi |
 | 15 | Why must carbon dioxide be removed from a closed cabin? | Miksi hiilidioksidi pitää poistaa suljetusta ohjaamosta? |
 | 15 | A fan uses $150\,\text{W}$ for $10\,\text{h}$. How much energy? | Tuuletin käyttää $150\,\text{W}$:n tehoa $10\,\text{h}$. Paljonko energiaa kuluu? |
-| 15 | Why does an energy budget keep a reserve? | Miksi energiabudjetissa pidetään reservi? |
+| 15 | Why does an energy budget keep a reserve? | Miksi energiabudjetissa pidetään energiavara? |
 | 15 | It builds up and becomes dangerous. $E=1.5\,\text{kWh}$. A fault or a longer trip can come. | Se kertyy ja muuttuu vaaralliseksi. $E=1{,}5\,\text{kWh}$. Voi tulla vika tai matka pidentyä. |
 | 16 | Mission Log entry | Tehtäväpäiväkirjan merkintä |
 | 16 | What did you learn about failure, limited energy and decisions? | Mitä opit epäonnistumisesta, rajallisesta energiasta ja päätöksistä? |
@@ -76,14 +76,14 @@
 | 1 | TSC · Lesson 11 | TSC · oppitunti 11 |
 | 1 | Find your **user** | Löydä **käyttäjäsi** |
 | 1 | Fill in an **Innovation Canvas** | Täytä **innovaatiokangas** |
-| 1 | Give a 60-second **pitch** | Pidä 60 sekunnin **esittelypuhe** |
+| 1 | Give a 60-second **pitch** | Pidä 60 sekunnin **hissipuhe** |
 | 2 | Who needs our solution, and why? | Kuka tarvitsee ratkaisuamme ja miksi? |
 | 2 | An idea is useful only if someone needs it. | Idea on hyödyllinen vain, jos joku tarvitsee sitä. |
 | 2 | Engineers and entrepreneurs ask that early, while changing the design is still cheap. | Insinöörit ja yrittäjät kysyvät sen ajoissa, kun suunnitelman muuttaminen on vielä halpaa. |
 | 3 | Space technology on Earth | Avaruustekniikkaa Maassa |
-| 3 | A **spin-off** is technology made for one job, often in space, and later used for another job on Earth. | **Sivusovellus** on tekniikkaa, joka tehtiin yhteen työhön, usein avaruuteen, ja jota käytetään myöhemmin muuhun Maassa. |
-| 3 | NASA reports that it has profiled more than $2\,400$ spin-offs since 1976. | NASA kertoo esitelleensä yli $2\,400$ sivusovellusta vuodesta 1976 alkaen. |
-| 4 | Two spin-offs: who uses them? | Kaksi sivusovellusta: kuka niitä käyttää? |
+| 3 | A **spin-off** is technology made for one job, often in space, and later used for another job on Earth. | **Spin-off-sovellus** on tekniikkaa, joka tehtiin yhteen työhön, usein avaruuteen, ja jota käytetään myöhemmin muuhun Maassa. |
+| 3 | NASA reports that it has profiled more than $2\,400$ spin-offs since 1976. | NASA kertoo esitelleensä yli $2\,400$ spin-off-sovellusta vuodesta 1976 alkaen. |
+| 4 | Two spin-offs: who uses them? | Kaksi spin-off-sovellusta: kuka niitä käyttää? |
 | 4 | A system that makes water and fuel on Mars, and a method that makes satellite pictures clearer. Who could use them on Earth? | Laite, joka tekee Marsissa vettä ja polttoainetta, ja menetelmä, joka selkeyttää satelliittikuvia. Kuka voisi käyttää niitä Maassa? |
 | 4 | Breweries reuse carbon dioxide. Archaeologists see faded paintings. | Panimot käyttävät hiilidioksidin uudelleen. Arkeologit näkevät haalistuneet maalaukset. |
 | 5 | User, customer and value | Käyttäjä, asiakas ja arvo |
@@ -115,7 +115,7 @@
 | 12 | The cost of the parts: quantity times price, added up. | Osien **kustannus**: määrä kertaa hinta, kaikki yhteen laskettuna. |
 | 12 | Example prices, one of each. What is $C$? | Esimerkkihinnat, jokaista osaa yksi. Mikä on $C$? |
 | 12 | $C=21.00\,\text{EUR}$. Time and help are **resources** too. | $C=21{,}00\,\text{EUR}$. Aika ja apu ovat myös **resursseja**. |
-| 13 | Your 60-second pitch | 60 sekunnin esittelypuhe |
+| 13 | Your 60-second pitch | 60 sekunnin hissipuhe |
 | 13 | In $60\,\text{s}$ you can say about $120$ words. Take one sentence from each canvas box. | $60\,\text{s}$:ssa ehtii sanoa noin $120$ sanaa. Ota yksi virke kustakin kankaan ruudusta. |
 | 13 | Pitch in pairs. The listener gives one thing that was clear and one to improve. | Esittele parille. Kuulija kertoo yhden selkeän kohdan ja yhden parannettavan. |
 | 14 | A critical listener | Kriittinen kuulija |
@@ -195,7 +195,7 @@
 | 16 | Mean and range of both versions, and the change, with units. | Kummankin version keskiarvo ja vaihteluväli sekä muutos yksikköineen. |
 | 16 | Did it help the user, what did it cost, and what next? | Auttoiko se käyttäjää, mitä se maksoi ja mitä seuraavaksi? |
 
-## tsc-lesson-13: Writing Science / Tieteen kirjoittaminen
+## tsc-lesson-13: Writing Science / Tieteellinen kirjoittaminen
 
 | # | English | suomi |
 |---|---|---|

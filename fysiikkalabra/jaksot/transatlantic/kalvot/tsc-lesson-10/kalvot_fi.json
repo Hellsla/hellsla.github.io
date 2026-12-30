@@ -195,14 +195,14 @@
    "pen": true
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "budget",
    "title": "Tee energiabudjetti",
    "left": [
     {
      "list": [
       "Suurin keskimääräinen teho: $P_\\text{max}=E/t$.",
-      "Jätä $10\\,\\%$ **reserviksi**: $P_\\text{budjetti}=0{,}90\\,P_\\text{max}$.",
+      "Jätä $10\\,\\%$ **energiavaraksi**: $P_\\text{budjetti}=0{,}90\\,P_\\text{max}$.",
       "Laske vähimmäistehot yhteen. Ylittyykö budjetti? Silloin suunnitelma ei toimi.",
       "Jaa ylijäävä teho ja perustele jokainen valinta."
      ],
@@ -216,8 +216,7 @@
     }
    ],
    "layout": "side",
-   "cols": "c55",
-   "pen": false
+   "cols": "c55"
   },
   {
    "type": "sovella",
@@ -319,7 +318,7 @@
      "list": [
       "Miksi hiilidioksidi pitää poistaa suljetusta ohjaamosta?",
       "Tuuletin käyttää $150\\,\\text{W}$:n tehoa $10\\,\\text{h}$. Paljonko energiaa kuluu?",
-      "Miksi energiabudjetissa pidetään reservi?"
+      "Miksi energiabudjetissa pidetään energiavara?"
      ],
      "f": false
     },

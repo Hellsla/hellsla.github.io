@@ -239,7 +239,7 @@
    "layout": "hero"
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "decide",
    "title": "Näin päätät",
    "left": [
@@ -260,8 +260,7 @@
     }
    ],
    "layout": "side",
-   "cols": "c55",
-   "pen": false
+   "cols": "c55"
   },
   {
    "type": "sovella",

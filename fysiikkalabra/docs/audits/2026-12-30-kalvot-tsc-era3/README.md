@@ -24,8 +24,8 @@ Piirrokset on tehty esityksille. Kaikkia sivun tehtäviä ei ole kalvoilla; ne j
 kalvojen kuvat englanniksi ja suomeksi.
 
 ## Avoimet asiat
-1. **Epävarmat suomennokset:** sivusovellus (spin-off), elossapitojärjestelmä (life support), reservi (reserve),
-   esittelypuhe (pitch), rajoitus (limit, sama sana kuin constraint); ks. `termit.md`.
+1. **Epävarmat suomennokset:** elossapitojärjestelmä (life support), rajoitus (limit, sama sana kuin constraint);
+   ks. `termit.md`.
 2. **T-näkymä:** kuvien tekstit ja puhekehykset jäävät englanniksi kuten erissä 1 ja 2.
 3. Oppituntien 10–13 väliltä en löytänyt ristiriitoja. Oppitunnin 13 jäähtymisarvot (45,0 °C, 31,5 °C, 37,2 °C)
    ovat samat kuin oppitunnin 2 harjoitusarvot.

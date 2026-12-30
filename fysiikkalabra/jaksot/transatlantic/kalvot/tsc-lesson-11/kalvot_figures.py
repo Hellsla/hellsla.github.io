@@ -77,9 +77,12 @@ def two():
 
 
 def pay():
-    out = [box(150, 30, 300, 150, PALE, NAVY, 24, 7), t(300, 105, "user", 70, 280, True, NAVY), box(100, 390, 400, 150, LEMON, NAVY, 24, 7),
-           t(300, 465, "customer", 64, 290, True, NAVY), arrow(240, 385, 240, 190, NAVY, 10), t(390, 285, "pays", 54, 180)]
-    return svg(600, 560, "Two boxes: the user and the customer who pays.", *out)
+    out = [box(150, 20, 300, 130, PALE, NAVY, 24, 7), t(300, 85, "user", 64, 280, True, NAVY),
+           box(100, 280, 400, 130, MINT, NAVY, 24, 7), t(300, 345, "solution", 64, 340, True, NAVY),
+           box(100, 540, 400, 130, LEMON, NAVY, 24, 7), t(300, 605, "customer", 64, 340, True, NAVY),
+           arrow(220, 160, 220, 270, NAVY, 10), t(360, 215, "uses", 54, 200),
+           arrow(220, 530, 220, 420, NAVY, 10), t(385, 475, "pays for", 54, 250)]
+    return svg(600, 690, "Three boxes: the user uses the solution and the customer pays for it.", *out)
 
 
 def greenhouse():
@@ -129,11 +132,11 @@ def impact():
 
 def parts():
     rows = (("board", "12.00"), ("temperature sensor", "3.50"), ("wires", "2.00"), ("USB cable", "2.50"), ("box", "1.00"))
-    out = [box(20, 20, 560, 500, "none", NAVY, 14, 6), line(20, 100, 580, 100, NAVY, 5), t(215, 62, "part", 44, 300, True, NAVY), t(500, 62, "EUR", 44, 140, True, NAVY)]
+    out = [box(10, 20, 640, 500, "none", NAVY, 14, 6), line(10, 100, 650, 100, NAVY, 5), t(235, 62, "part", 44, 300, True, NAVY), t(565, 62, "EUR", 44, 140, True, NAVY)]
     for i, (a, b) in enumerate(rows):
         y = 150 + i * 80
-        out += [t(215, y, a, 40, 370), t(500, y, b, 40, 140)]
-    return svg(600, 540, "A table of five parts and their made-up prices in euros: board 12.00, temperature sensor 3.50, wires 2.00, USB cable 2.50 and box 1.00.", *out)
+        out += [t(235, y, a, 40, 420), t(565, y, b, 40, 140)]
+    return svg(660, 540, "A table of five parts and their made-up prices in euros: board 12.00, temperature sensor 3.50, wires 2.00, USB cable 2.50 and box 1.00.", *out)
 
 
 def five():

@@ -11,16 +11,16 @@ Kalvot merkitty muodossa oppitunti:kalvo.
 | carbon-dioxide | carbon dioxide | hiilidioksidi | 10:7, 10:15, 11:4 |  |
 | life-support | life support | elossapitojärjestelmä | 10:7 | epävarma suomennos |
 | energy-budget | energy budget | energiabudjetti | 10:10, 10:11 |  |
-| reserve | reserve | reservi | 10:10, 10:15 | epävarma suomennos |
+| reserve | reserve | energiavara | 10:10, 10:15 |  |
 | adapter | adapter | sovitin | 10:1, 10:12 |  |
 | failure-analysis | failure analysis | vika-analyysi | 10:14 |  |
-| spin-off | spin-off | sivusovellus | 11:3, 11:4 | epävarma suomennos |
+| spin-off | spin-off | spin-off-sovellus | 11:3, 11:4 |  |
 | customer | customer | asiakas | 11:5, 11:6 |  |
 | value-proposition | value proposition | arvolupaus | 11:5 |  |
 | impact | impact | vaikutus | 11:11 |  |
 | cost | cost | kustannus | 11:12, 11:15 |  |
 | resource | resource | resurssi | 11:12 |  |
-| pitch-talk | 60-second pitch | esittelypuhe | 11:1, 11:13 | epävarma suomennos; id pitch-talk, koska pitch on jo äänenkorkeus |
+| pitch-talk | 60-second pitch | hissipuhe | 11:1, 11:13 | id pitch-talk, koska pitch on jo äänenkorkeus |
 | limitation | limitation | rajoite | 11:11 | sama suomi kuin constraint ja limit |
 | iteration | iteration | iteraatio | 12:1, 12:3 |  |
 | design-version | version | versio | 12:1, 12:2, 12:9, 12:13, 12:14 |  |

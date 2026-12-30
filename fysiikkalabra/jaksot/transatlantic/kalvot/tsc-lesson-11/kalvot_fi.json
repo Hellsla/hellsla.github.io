@@ -10,7 +10,7 @@
    "keys": [
     "Löydä **käyttäjäsi**",
     "Täytä **innovaatiokangas**",
-    "Pidä 60 sekunnin **esittelypuhe**"
+    "Pidä 60 sekunnin **hissipuhe**"
    ]
   },
   {
@@ -43,11 +43,11 @@
      "f": false
     },
     {
-     "p": "**Sivusovellus** on tekniikkaa, joka tehtiin yhteen työhön, usein avaruuteen, ja jota käytetään myöhemmin muuhun Maassa.",
+     "p": "**Spin-off-sovellus** on tekniikkaa, joka tehtiin yhteen työhön, usein avaruuteen, ja jota käytetään myöhemmin muuhun Maassa.",
      "f": false
     },
     {
-     "p": "NASA kertoo esitelleensä yli $2\\,400$ sivusovellusta vuodesta 1976 alkaen.",
+     "p": "NASA kertoo esitelleensä yli $2\\,400$ spin-off-sovellusta vuodesta 1976 alkaen.",
      "f": "g1"
     }
    ],
@@ -56,7 +56,7 @@
   {
    "type": "vertaa",
    "id": "two",
-   "title": "Kaksi sivusovellusta: kuka niitä käyttää?",
+   "title": "Kaksi spin-off-sovellusta: kuka niitä käyttää?",
    "left": [
     {
      "fig": "kalvo/two",
@@ -262,7 +262,7 @@
   {
    "type": "sovella",
    "id": "pitch",
-   "title": "60 sekunnin esittelypuhe",
+   "title": "60 sekunnin hissipuhe",
    "left": [
     {
      "fig": "kalvo/five",

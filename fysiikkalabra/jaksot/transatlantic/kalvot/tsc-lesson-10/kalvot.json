@@ -195,7 +195,7 @@
    "pen": true
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "budget",
    "title": "Make an energy budget",
    "left": [
@@ -216,8 +216,7 @@
     }
    ],
    "layout": "side",
-   "cols": "c55",
-   "pen": false
+   "cols": "c55"
   },
   {
    "type": "sovella",
