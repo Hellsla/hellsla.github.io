@@ -353,7 +353,9 @@ Jaksollisen järjestelmän atomimassa on alkuaineen luonnossa esiintyvien isotoo
 
 ### Elektronit ovat kuorilla
 
-Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso** eli tietty energian määrä, joka elektronilla voi olla. Kuori ei ole kova pallo eikä ympyränmuotoinen rata. K-kuori on lähinnä ydintä, ja sen elektroneilla on pienin energia. Uloimman kuoren elektroneja sanotaan **ulkoelektroneiksi**. Ulkoelektronit ratkaisevat suurelta osin, miten alkuaine reagoi. Uloimman kuoren elektronit ovat kuvissa oransseja.
+Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso** eli tietty energian määrä, joka elektronilla voi olla. Kuori ei ole kova pallo eikä ympyränmuotoinen rata. K-kuori on lähinnä ydintä, ja sen elektroneilla on pienin energia. Uloimman kuoren elektroneja sanotaan **ulkoelektroneiksi**. Ulkoelektronit ratkaisevat suurelta osin, miten alkuaine reagoi.
+
+Uloimman kuoren elektronit ovat kuvissa oransseja.
 
 <svg data-fig="kuorimallit" viewBox="0 0 600 560" role="img" aria-label="Viiden atomin kuorimallit, ei mittakaavassa: vety 1, hiili 2 ja 4, natrium 2, 8 ja 1, kloori 2, 8 ja 7 sekä kalsium 2, 8, 8 ja 2. Uloimman kuoren elektronit ovat oransseja." style="max-width:100%;font-size:24px">
   <circle cx="90" cy="130" r="44" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
