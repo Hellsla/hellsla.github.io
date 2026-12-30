@@ -1,0 +1,364 @@
+{
+ "title": "Apollo 13: Failure, Innovation and Problem-Solving",
+ "page": "../transatlantic-lesson-10.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "A **failure** is often a chain of causes",
+    "Share a limited energy: $E=Pt$",
+    "Build an **adapter** model"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "What happens when technology fails?",
+   "left": [
+    {
+     "fig": "kalvo/apollo",
+     "f": false
+    },
+    {
+     "p": "Apollo 13 left Earth on 11 April 1970. It was to be the third landing on the Moon.",
+     "f": false
+    },
+    {
+     "p": "Engineers do not ask who was to blame. They ask what failed, why, and what the people did with the little they had.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "facts",
+   "title": "What happened on Apollo 13",
+   "left": [
+    {
+     "list": [
+      "13 April 1970, about $320\\,000\\,\\text{km}$ from Earth: an **oxygen** tank exploded and the second tank failed.",
+      "Two of three **fuel cells**, the main source of electricity, were lost.",
+      "The crew moved into the **lunar module**. The landing was cancelled.",
+      "17 April: splashdown in the Pacific."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/timeline",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "vertaa",
+   "id": "story",
+   "title": "Fact or story?",
+   "left": [
+    {
+     "fig": "kalvo/story",
+     "f": false
+    },
+    {
+     "p": "A film says the crew’s first words were “Houston, we have a problem.” Check this claim: what does NASA’s record say?",
+     "f": false
+    },
+    {
+     "p": "“Houston, we’ve had a problem here.” Close, but not exact. Anything you cannot find in a source is “not checked”, not “true”.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "mistake",
+   "title": "One mistake or a chain?",
+   "left": [
+    {
+     "fig": "kalvo/tank",
+     "f": false
+    },
+    {
+     "p": "Claim: “One mistake caused the explosion.” Do you think it is true? Where would you check?",
+     "f": false
+    },
+    {
+     "p": "Not true. The review board found several **causes** in a **chain**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "chain",
+   "title": "Where could a check have stopped it?",
+   "left": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    },
+    {
+     "p": "1965: the tank heaters’ voltage was raised from $28\\,\\text{V}$ to $65\\,\\text{V}$, but the switches were not changed.",
+     "f": false
+    },
+    {
+     "p": "Pick one step. Which check would you have made there?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "air",
+   "title": "Air in a closed cabin",
+   "left": [
+    {
+     "fig": "kalvo/cabin",
+     "f": false
+    },
+    {
+     "p": "People use oxygen and breathe out **carbon dioxide**. **Life-support** systems must supply one and remove the other all the time.",
+     "f": false
+    },
+    {
+     "p": "Apollo 13: the square canisters did not fit the round openings. The ground team joined them with plastic bags, cardboard and tape.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "power",
+   "title": "Power and energy",
+   "left": [
+    {
+     "p": "**Power** $P$ is how fast **energy** is used.",
+     "f": false
+    },
+    {
+     "p": "$$P=UI$$",
+     "f": false
+    },
+    {
+     "p": "$$E=Pt$$",
+     "f": false
+    },
+    {
+     "p": "A fan of $150\\,\\text{W}$ runs for $10\\,\\text{h}$:",
+     "f": "g1"
+    },
+    {
+     "p": "$$E=150\\,\\text{W}\\cdot10\\,\\text{h}=1.5\\,\\text{kWh}$$",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fan",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/eight",
+     "f": false
+    },
+    {
+     "p": "Which system would you cut first, and which one would you never cut?",
+     "f": false
+    },
+    {
+     "p": "How many of the eight must stay on? Write it down before you calculate.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "budget",
+   "title": "Make an energy budget",
+   "left": [
+    {
+     "list": [
+      "Greatest average power: $P_\\text{max}=E/t$.",
+      "Keep a **reserve** of $10\\,\\%$: $P_\\text{budget}=0.90\\,P_\\text{max}$.",
+      "Add the minimum powers. Over the budget? Then the plan cannot work.",
+      "Share the spare power and give a reason for each choice."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/budget",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": false
+  },
+  {
+   "type": "sovella",
+   "id": "table",
+   "title": "Your energy budget",
+   "left": [
+    {
+     "fig": "kalvo/systems",
+     "f": false
+    },
+    {
+     "p": "Practice spacecraft on battery: $E=36\\,\\text{kWh}$ for a $60\\,\\text{h}$ trip. Choose a power for every system.",
+     "f": false
+    },
+    {
+     "p": "The numbers are made up for practice. They are not Apollo data.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "adapter",
+   "title": "Join a square to a circle",
+   "left": [
+    {
+     "fig": "kalvo/adapter",
+     "f": false
+    },
+    {
+     "p": "Build an **adapter** from paper, thin card, a plastic bag and tape. Sketch it first.",
+     "f": false
+    },
+    {
+     "p": "Test the fit, the joints and the strength. Change one thing and test again.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Safety first",
+   "left": [
+    {
+     "list": [
+      "Nobody breathes through the model or puts it near the face.",
+      "No chemicals, real filters or heat.",
+      "Cut away from your hand. Close the scissors.",
+      "Hang the mass low, clear of feet and faces.",
+      "School rules apply. Unsure? Ask first."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "analysis",
+   "title": "Five questions of a failure analysis",
+   "left": [
+    {
+     "list": [
+      "What failed?",
+      "Why did it fail? Name the chain of causes, not a person.",
+      "What did it change?",
+      "What was done with what was there?",
+      "What do we do next time?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/frame",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "Why must carbon dioxide be removed from a closed cabin?",
+      "A fan uses $150\\,\\text{W}$ for $10\\,\\text{h}$. How much energy?",
+      "Why does an energy budget keep a reserve?"
+     ],
+     "f": false
+    },
+    {
+     "p": "It builds up and becomes dangerous. $E=1.5\\,\\text{kWh}$. A fault or a longer trip can come.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "list": [
+      "What did you learn about failure, limited energy and decisions?",
+      "Keep your budget table, adapter sketch and analysis with your project.",
+      "If you can: link it to a failure in your own project."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

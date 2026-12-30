@@ -1044,5 +1044,15 @@
  "pass-criterion": {"en": "pass criterion", "fi": "hyväksymisraja"},
  "margin": {"en": "margin", "fi": "turvamarginaali"},
  "claim": {"en": "claim", "fi": "väite", "match": "claims?"},
- "outlier": {"en": "outlier", "fi": "poikkeava tulos"}
+ "outlier": {"en": "outlier", "fi": "poikkeava tulos"},
+  "fuel-cell": {"en": "fuel cell", "fi": "polttokenno"},
+  "lunar-module": {"en": "lunar module", "fi": "kuumoduuli"},
+  "cause": {"en": "cause", "fi": "syy", "match": "causes?"},
+  "cause-chain": {"en": "chain of causes", "fi": "syyketju", "match": "chain of causes|chain"},
+  "carbon-dioxide": {"en": "carbon dioxide", "fi": "hiilidioksidi"},
+  "life-support": {"en": "life support", "fi": "elossapitojärjestelmä", "match": "life[- ]support(?: systems?)?"},
+  "energy-budget": {"en": "energy budget", "fi": "energiabudjetti"},
+  "reserve": {"en": "reserve", "fi": "reservi"},
+  "adapter": {"en": "adapter", "fi": "sovitin"},
+  "failure-analysis": {"en": "failure analysis", "fi": "vika-analyysi"}
 }
