@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ef80babb9f7a0df1
+CONTENT-HASH: cab2dad68950b703
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the resistor sentence in four variants; new wording is correct and readable. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the reasonableness sentence; clear, same question. The rest stands on the previous PASS.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0f9fdcc03b510873
+CONTENT-HASH: 217def08d52f0716
 
 ## Blocking
 None.
@@ -8,8 +8,7 @@ None.
 - [Minor] Choice variants, all languages — the feedback text starts flush against the Check button and wraps under it — give .check output a gap or its own line (shared layout).
 
 ## Checked
-- Rendered at 360 px from the current templates and texts with the repo page code (own harness, one card per variant and language, a wrong or first choice checked, solution open); no overflow or KaTeX errors. Widths above 360 px not captured.
-- Variants virta, ylikuorma-ei, ylikuorma-kylla in fi, en, fi-easy; circuit picture and labels legible; the new I = P : U sentence renders well.
+Batch delta review of the FY6 language pass: the one changed Finnish sentence of this template, read in context; nothing rendered. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -142,7 +142,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 350, "feedback": "Sarjassa on kaksi LEDiä. Kuinka suuri jännite vastukselle jää?"},
-        {"value": 450, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on LEDin tai diodin yli?"}
+        {"value": 450, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on LEDien yli yhteensä?"}
       ]
     },
     {

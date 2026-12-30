@@ -300,7 +300,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe",
-      "prompt": "Kahdesta pienestä pallosta kummankin varaus on $5{,}0\\,\\text{nC}$, ja pallojen keskipisteiden etäisyys on $2{,}0\\,\\text{cm}$. Opiskelija laskee pallojen välisen voiman näin:\n\n$$\\begin{aligned} &F = k\\,\\frac{q^2}{r^2} \\\\ &= 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2} \\\\ &\\quad \\cdot \\frac{(5{,}0 \\cdot 10^{-9}\\,\\text{C})^2}{2{,}0^2} \\\\ &= 5{,}6 \\cdot 10^{-8}\\,\\text{N} \\end{aligned}$$\n\nMissä on virhe?",
+      "prompt": "Kahden pienen pallon varaus on kummallakin $5{,}0\\,\\text{nC}$, ja pallojen keskipisteiden etäisyys on $2{,}0\\,\\text{cm}$. Opiskelija laskee pallojen välisen voiman näin:\n\n$$\\begin{aligned} &F = k\\,\\frac{q^2}{r^2} \\\\ &= 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2} \\\\ &\\quad \\cdot \\frac{(5{,}0 \\cdot 10^{-9}\\,\\text{C})^2}{2{,}0^2} \\\\ &= 5{,}6 \\cdot 10^{-8}\\,\\text{N} \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
           "text": "Etäisyys on sijoitettu senttimetreinä; oikein $F = 5{,}6 \\cdot 10^{-4}\\,\\text{N}$.",
@@ -326,7 +326,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Kahdesta samanlaisesta pienestä metallipallosta kumpaankin siirretään $1{,}0 \\cdot 10^{11}$ elektronia. Pallojen keskipisteiden etäisyys on $5{,}0\\,\\text{cm}$. Kuinka suuri on pallojen välinen sähköinen voima? Vastaa millinewtoneina.",
+      "prompt": "Kumpaankin kahdesta samanlaisesta pienestä metallipallosta siirretään $1{,}0 \\cdot 10^{11}$ elektronia. Pallojen keskipisteiden etäisyys on $5{,}0\\,\\text{cm}$. Kuinka suuri on pallojen välinen sähköinen voima? Vastaa millinewtoneina.",
       "answer": 0.923,
       "unit": "mN",
       "tolerance": 0.02,

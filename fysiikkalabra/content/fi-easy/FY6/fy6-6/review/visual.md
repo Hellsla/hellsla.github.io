@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 31c56710e87db855
+CONTENT-HASH: 9d2957c53d04dbba
 
 ## Blocking
 None.
@@ -8,4 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the inquiry prompt. No captures; judged from diff and text. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the changed power sentences in lesson and inquiry. The rest stands on the previous PASS.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

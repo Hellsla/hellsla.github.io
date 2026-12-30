@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8cd5ef7a9fca46d0
+CONTENT-HASH: 8126f0151e00dff6
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 7 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- 2,0 kV over 4,0 cm = 5,0·10⁴ V/m; the choice question compares magnitudes and has one correct option; weight and electric force cancel at rest.
-- The rest stands on the previous PASS and was not read again.
+- Batch delta review of the FY6 language pass, second round: read all 19 changed rows of this item in their context. Centimetres left in d make E a hundredth, millimetres a thousandth, so the corrected factors 100 and 1000 go the right way; double distance halves E at constant voltage; field uniform far from the plate ends; the electron's weight is negligible. Criteria against the model answers.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

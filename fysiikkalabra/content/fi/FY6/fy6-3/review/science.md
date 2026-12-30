@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f6a0747adbdb0a2f
+CONTENT-HASH: 48a8f4451898fb4d
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: read all 9 changed rows of this item in their context, and the common term changes. Science: doubled length gives doubled resistance everywhere; resistance is now given for a one-metre conductor (0,011 Ω and 2,5 Ω), not for a metre itself; theory, slides, feedback and criterion agree.
-- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, second round: read all 12 changed rows of this item in their context. Bulb ratio 8,2 Ω at 1,5 V and 12,0 Ω at 3,0 V; wire 2,50 Ω to 5,00 Ω is a doubling; half the length and double the area each halve R; Q = It = 40 C. The criteria fit the prompts and model answers.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

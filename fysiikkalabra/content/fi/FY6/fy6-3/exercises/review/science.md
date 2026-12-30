@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0e96fa9bd33ddd95
+CONTENT-HASH: c324aa57ae0323fe
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: read all 27 changed rows of this item in their context, and the common term changes. Science: recomputed the lamp ratio 20,2 : 10,2 = 1,98 and the drawn wire 4 · 0,80 Ω = 3,2 Ω; points 148–152 Ω deviate at most 1,3 % from 150 Ω, inside the stated 1,5 %; graph and mean instructions ask what the solutions answer; diode at the operating point U : I.
-- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, second round: read all 7 changed rows of this item in their context. The wrong conversion in the distractor (1 mm² as 10⁻³ m²) gives about 10⁻³ Ω, as its feedback says; the resistor's R is constant only at constant temperature, which the sentence states; error sources: their effect is reduced.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

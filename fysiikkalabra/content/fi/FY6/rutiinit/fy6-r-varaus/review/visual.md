@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 50bd99e7210a3f1c
+CONTENT-HASH: ff9c78b7f11f09d1
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: six fi rows (case endings, 'syöttää', time-conversion and unit sentences); the earlier wording finding is fixed. No captures; judged from diff and text. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the one changed Finnish sentence of this template, read in context; nothing rendered. The rest stands on the previous PASS.

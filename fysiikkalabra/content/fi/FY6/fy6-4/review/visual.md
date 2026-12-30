@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: fe797f24e1a62c7e
+VERDICT: FAIL
+CONTENT-HASH: cd30cc097e3c990b
 
 ## Blocking
-None.
+- [Major] lesson.md, resistanssi rinnan (fy6-4/30) — "sen käänteisluku … muistettava ottaa käänteisluku" says the same thing twice and reads clumsily — write "Kokonaisresistanssi on sen käänteisluku, joten saatu luku on lopuksi vielä muistettava kääntää."
 
 ## Polish
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Rendered: slide kokonais at 1920x1080 from preview/. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the changed rows of inquiry, exit ticket and lesson read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

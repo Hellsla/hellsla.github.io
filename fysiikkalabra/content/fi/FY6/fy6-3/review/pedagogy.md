@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f6a0747adbdb0a2f
+CONTENT-HASH: 48a8f4451898fb4d
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the changed feedback, model answer, choice, title and criteria in context; questions ask the same and feedback still targets the same mistake. The rest stands on the previous PASS.

@@ -293,7 +293,7 @@
       "mistakes": [
         {
           "value": 1.33,
-          "feedback": "Käytit jännitteenä $1{,}2\\,\\text{V}$. Jännite on $1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$, joten oikea nopeus on $\\sqrt{1000} \\approx 32$-kertainen."
+          "feedback": "Käytit jännitteenä $1{,}2\\,\\text{V}$. Jännite on $1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$, joten oikea nopeus on $\\sqrt{1000} \\approx 32$-kertainen laskemaasi verrattuna."
         },
         {
           "value": 29.7,

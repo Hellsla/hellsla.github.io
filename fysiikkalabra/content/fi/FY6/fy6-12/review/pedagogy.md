@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e752680927457b10
+CONTENT-HASH: 35f017405e81cea4
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- fy6-12/47: the slide now asks "Onko ... suurempi?" but answers "**Ei kasva:**". Suggest "**Ei ole:** kummassakin $500\,\text{eV}$."
 
 ## Checked
-Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.
-Delta: the changed sentences in Koe 1 intro (levyjen välisellä etäisyydellä) and solution a) (Elektroneista 71 %:lla ...) read in context; both clear at first reading.
+Batch delta review of the FY6 language pass: the changed choices, feedback, criteria and slides in context; comparisons point the right way. The rest stands on the previous PASS.

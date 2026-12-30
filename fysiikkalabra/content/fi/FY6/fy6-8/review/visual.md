@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34498975da922070
+CONTENT-HASH: f3bd0ffcef68afc0
 
 ## Blocking
 None.
@@ -8,4 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Rendered: slide oikosulku at 1920x1080 from preview/. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the changed inquiry rows read in context. The rest stands on the previous PASS.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

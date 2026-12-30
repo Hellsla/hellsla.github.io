@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b4c8d5d4a59223d6
+CONTENT-HASH: 2949abef98f4efa2
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- fy6-14-L2-02, feedback for 450 (row fy6-14/25): the circuit has two LEDs, but the hint says "LEDin tai diodin yli"; answering with one LED gives 350 Ω. Suggestion here: "Kuinka suuri osa jännitteestä on LEDien yli yhteensä?"
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 20 listed rows of this exercise set read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- LED strip: 3,0 : 12 = 25 % and 9,0 : 12 = 75 %; best load 17,0 V : 2,90 A = 5,86 Ω; operating point 2,02 V, 13,8 mA; diode direction and parallel branches; red LED has the largest resistor.
-- The rest stands on the previous PASS and was not read again.
-- Re-check after the correction (only that diff read): "Kysytty" now asks for the share of the energy and says it equals the share of the power, which is right (same time); 25 % stands.
+- Batch delta review of the FY6 language pass, second round: read all 10 changed rows of this item in their context. 0,35 W · 6,0 h = 2,1 Wh, the size of a small battery cell; each parallel branch has the full battery voltage; the option feedback on diode direction is right; the LED or diode voltage hint checked in its four tasks (error values 250, 9, 450, 20).
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

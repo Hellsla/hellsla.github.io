@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3903f9aff83dda5d
+CONTENT-HASH: 82c8f181b0c66d55
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- fy6-6 translations: "the power at which" is unusual English. Suggest "the rate $P$ at which electrical energy is transformed ...".
 
 ## Checked
-Batch delta review of the FY6 language pass: the changed power question in inquiry.json. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the reworded power sentences in lesson.md and inquiry.json; same meaning. The rest stands on the previous PASS.

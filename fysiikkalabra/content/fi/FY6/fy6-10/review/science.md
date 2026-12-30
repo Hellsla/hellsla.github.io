@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 911d00862497f25c
+CONTENT-HASH: 8f9f0a7564cdd77b
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json, `siirto` (row fy6-10/40): "Kahdesta … metallipallosta kumpaankin siirretään" can first be read as electrons taken from the balls. Suggestion: "Kumpaankin kahdesta samanlaisesta pienestä metallipallosta siirretään $1{,}0 \cdot 10^{11}$ elektronia."
 
 ## Checked
-- Batch delta review of the FY6 language pass: all 14 listed rows of this lesson read in their paragraph, and the text compared with the version before the pass: no unlisted change except the listed term changes, no number in a row changed.
-- Force ratio 3,99 : 0,250 = 16 (r fourfold shorter); doubling both charges gives fourfold force; induced attraction of the neutral wall; field-line directions; 10 nC on a ball of 5 mm radius gives 3,6 MV/m, near breakdown.
-- The rest stands on the previous PASS and was not read again.
+- Batch delta review of the FY6 language pass, second round: read all 19 changed rows of this item in their context. Double distance gives a quarter of the force; 1,0·10¹¹ electrons on each ball at 5,0 cm give 0,923 mN; 5,0 nC is the charge of each ball, as the calculation uses it; only whole electrons move. Criteria against the model answers.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

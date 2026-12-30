@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ef80babb9f7a0df1
+CONTENT-HASH: cab2dad68950b703
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 - [Minor] rutiini-paristo.png — source symbol has no + sign (earlier finding) — add it.
 
 ## Checked
-Batch delta review of the FY6 language pass: 'kytketään … Ω:n vastus' (4 rows). No captures; judged from diff and text. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the one changed Finnish sentence of this template, read in context; nothing rendered. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8ddd7cec6e682a17
+CONTENT-HASH: 896bf75568509f04
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] solutions.md (fy6-6/47) — "teho on jo valmiiksi lähellä sallittua: sen teho on" repeats teho — "… lähellä sallittua: se on $679\,\text{W} : 750\,\text{W} = 91\,\%$ sallitusta".
 
 ## Checked
-Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: every changed task, choice, feedback and solution row of this set read in context for Finnish, terms and typography; nothing rendered. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

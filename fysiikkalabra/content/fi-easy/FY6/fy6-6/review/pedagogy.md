@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 31c56710e87db855
+CONTENT-HASH: 9d2957c53d04dbba
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the changed power question in inquiry.json. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the reworded power sentences in lesson.md and inquiry.json; understandable and consistent. The rest stands on the previous PASS.

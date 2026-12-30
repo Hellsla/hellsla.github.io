@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 41c087cbe03834fc
+CONTENT-HASH: e3aed2b91e37aad3
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] exercises.json (fy6-10/50) — "etäisyyden eksponentti" can be read as the power in $r^2$ — "jos etäisyyden kymmenpotenssin eksponentti on yhden liian suuri".
 
 ## Checked
-Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: every changed task, choice, feedback and solution row of this set read in context for Finnish, terms and typography; nothing rendered. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

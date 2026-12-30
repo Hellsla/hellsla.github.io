@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ed62a63495a9d5b6
+CONTENT-HASH: a9e5e3432ce33a65
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added short sentence "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia" matches the model answer and the existing criterion and is easy to follow; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: the one changed heading in inquiry.json. The rest stands on the previous PASS.

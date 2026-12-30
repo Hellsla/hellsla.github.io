@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 50bd99e7210a3f1c
+CONTENT-HASH: ff9c78b7f11f09d1
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: all six rows: Q = It and t = Q : I, seconds divided by 60 for minutes, C : A = s is a unit of time, and the feedback gives the right division. Placeholders, values and error keys did not change; the English and plain Finnish texts are unchanged and say the same.
-- The rest stands on the previous PASS and was not read again.
+- Batch delta review of the FY6 language pass, second round: read all 1 changed rows of this item in their context. The feedback for a time left in seconds says that the time is asked in minutes; right.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

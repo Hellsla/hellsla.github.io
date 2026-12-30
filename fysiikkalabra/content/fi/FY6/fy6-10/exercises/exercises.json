@@ -290,7 +290,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske se uudelleen."}
+        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske voima uudelleen."}
       ]
     },
     {

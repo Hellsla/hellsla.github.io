@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2bddee31553137b4
+CONTENT-HASH: 907927e8a1a30903
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: "oikein päin" (correct direction, consistent with the text) and the worked example power question. The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the reworded power sentence of the worked example; clearer than before. The rest stands on the previous PASS.

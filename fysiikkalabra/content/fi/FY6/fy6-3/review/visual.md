@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f6a0747adbdb0a2f
+CONTENT-HASH: 48a8f4451898fb4d
 
 ## Blocking
 None.
@@ -8,4 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
+Batch delta review of the FY6 language pass: the changed rows of inquiry, exit ticket and lesson read in context for Finnish, terms and typography. The rest stands on the previous PASS.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

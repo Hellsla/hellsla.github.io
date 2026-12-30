@@ -153,7 +153,7 @@ Rinnankytkennässä virrat summautuvat, $I = I_1 + I_2$, ja jokaisen vastuksen y
 ```kaavat
 rinnan kytkettyjen vastusten kokonaisresistanssi :: \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \dots
 ```
-missä $R$ on kokonaisresistanssi ja $R_1$, $R_2$, $R_3$, … ovat haarojen resistanssit. Yhtälöstä saadaan ensin luku $\tfrac{1}{R}$, jonka yksikkö on $\tfrac{1}{\Omega}$. Kokonaisresistanssi on sen käänteisluku, joten laskun lopuksi on muistettava ottaa käänteisluku. Kahdelle rinnakkaiselle vastukselle yhtälön voi ratkaista valmiiksi:
+missä $R$ on kokonaisresistanssi ja $R_1$, $R_2$, $R_3$, … ovat haarojen resistanssit. Yhtälöstä saadaan ensin luku $\tfrac{1}{R}$, jonka yksikkö on $\tfrac{1}{\Omega}$. Kokonaisresistanssi on sen käänteisluku, joten saadusta luvusta on lopuksi vielä otettava käänteisluku. Kahdelle rinnakkaiselle vastukselle yhtälön voi ratkaista valmiiksi:
 ```latex
 R = \frac{R_1 R_2}{R_1 + R_2}
 ```

@@ -1,6 +1,6 @@
 # FY6: puhtaat kielirivit aiemmin hyväksytyissä virkkeissä
 
-Mitään näistä ei ole vielä tehty: ne odottavat, että hyväksyntä B 1192 on `docs/hyvaksynnat.md`:ssä `main`issa. Merkitys ei muutu eikä yksikään rivi ole turvallisuusohje. Rivit fy6-15/29 ja fy6-15/51 ovat laskutehtävän vihjeitä.
+Kaikki on tehty 2026-12-30, kun B 1192 oli `main`issa; lopulliset sanamuodot ovat tiedostossa `muutokset-lisaera.md`. Merkitys ei muutu eikä yksikään rivi ole turvallisuusohje. Rivit fy6-15/29 ja fy6-15/51 ovat laskutehtävän vihjeitä.
 
 Pois jätetty: fy6-2/4 ja fy6-2/5, koska luvun 1 termit ovat nyt samat kuin luvun 2.
 

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 69f7f53e89b953a8
+CONTENT-HASH: 5882fc69cd6ab45a
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: read all 11 changed rows of this item in their context, and the common term changes. Science: recomputed 463,8 Ω, deviation 1,32 % against 4,3 % for the best series pair (3,2 times, so "yli kolme kertaa niin paljon" is right), current ratio 4; the fault wording fits the mean value and the solution.
-- No answer, number, id, key or option order changed (old and new files compared by script). The rest stands on the previous PASS.
-- Re-check after the correction (only that diff read): "jo pieni muutos annetuissa arvoissa näkyisi tuloksessa selvästi" is right (60 Ω -> 61 Ω moves 150 Ω to 144 Ω).
+- Batch delta review of the FY6 language pass, second round: read all 4 changed rows of this item in their context. Circuit D: 330 Ω pair 165 Ω, total 265 Ω; mixed circuit 150 Ω against three in parallel 33 Ω; the hint about the lamp's voltage fits its task (35 Ω, error value 60 Ω); mean of the ratios U : I is the total resistance.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.
