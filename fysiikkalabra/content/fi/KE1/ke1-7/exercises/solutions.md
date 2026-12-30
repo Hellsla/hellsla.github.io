@@ -27,7 +27,7 @@
 **Annettu:** $n(\ce{CaCO3}) = 0{,}250\,\text{mol}$; taulukosta $M(\ce{Ca}) = 40{,}08\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$ ja $M(\ce{O}) = 16{,}00\,\text{g/mol}$
 **Kysytty:** massa $m(\ce{CaCO3})$ grammoina
 **Periaate:** Ainemäärä ja moolimassa määräävät massan. Yhdisteen moolimassa on atomien moolimassojen summa.
-**Kaava:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \end{aligned}$$
+**Kaava:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &n(\ce{CaCO3}) \\ &= \dfrac{m(\ce{CaCO3})}{M(\ce{CaCO3})} \\ &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \end{aligned}$$
 **Muunnokset:** Ei tarvita: moolimassa on yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &= 40{,}08\,\text{g/mol} \\ &\quad + 12{,}01\,\text{g/mol} \\ &\quad + 3 \cdot 16{,}00\,\text{g/mol} \\ &= 100{,}09\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \\ &= 0{,}250\,\text{mol} \cdot 100{,}09\,\text{g/mol} \\ &= 25{,}02\,\text{g} \end{aligned}$$
 **Vastaus:** $25{,}0\,\text{g}$, kolme merkitsevää numeroa kuten ainemäärässä.
@@ -75,17 +75,17 @@
 
 
 ## ke1-7-L2-02
-**Annettu:** $m(\ce{C6H8O6}) = 250\,\text{mg}$ askorbiinihappoa $\ce{C6H8O6}$; $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
+**Annettu:** askorbiinihapon massa $m(\ce{C6H8O6}) = 250\,\text{mg}$; $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** molekyylien lukumäärä $N(\ce{C6H8O6})$
 **Periaate:** Massa muunnetaan ensin ainemääräksi moolimassalla, sitten lukumääräksi Avogadron vakiolla.
 **Kaava:** $$\begin{aligned} &n(\ce{C6H8O6}) \\ &= \dfrac{m(\ce{C6H8O6})}{M(\ce{C6H8O6})} \\ &N(\ce{C6H8O6}) \\ &= n(\ce{C6H8O6}) \cdot N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** $250\,\text{mg} = 0{,}250\,\text{g}$
 **Sijoitus:** $$\begin{aligned} &M(\ce{C6H8O6}) \\ &= 6 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) \\ &\quad + 6 \cdot M(\ce{O}) \\ &= 6 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 8 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 6 \cdot 16{,}00\,\text{g/mol} \\ &= 176{,}124\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &N(\ce{C6H8O6}) \\ &= \dfrac{m(\ce{C6H8O6}) \cdot N_\mathrm{A}}{M(\ce{C6H8O6})} \\ &= \dfrac{0{,}250\,\text{g}}{176{,}124\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 8{,}548 \cdot 10^{20} \end{aligned}$$
 **Vastaus:** $8{,}55 \cdot 10^{20}$ molekyyliä, kolme merkitsevää numeroa. Massan $250\,\text{mg}$ loppunolla on tässä luettu merkitseväksi, koska tabletin sisältö ilmoitetaan milligramman tarkkuudella.
-**Järkevyys:** $0{,}25\,\text{g}$ vastaa noin $1{,}4$ tuhannesosamoolia, ja siinä on noin $10^{21}$ molekyyliä.
+**Järkevyys:** $0{,}25\,\text{g}$ vastaa noin $0{,}0014\,\text{mol}$, ja siinä on noin $10^{21}$ molekyyliä.
 
 ## ke1-7-L2-03
-**Annettu:** vaakojen näytöistä $m(\ce{H2O}) = m(\ce{CO2}) = 18{,}0\,\text{g}$ kumpaakin ainetta, vettä $\ce{H2O}$ ja hiilidioksidia $\ce{CO2}$; $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$
+**Annettu:** $m(\ce{H2O}) = 18{,}0\,\text{g}$ ja $m(\ce{CO2}) = 18{,}0\,\text{g}$ (vaakojen näytöistä); $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$
 **Kysytty:** molekyylien lukumäärien suhde vesi : hiilidioksidi
 **Periaate:** Molekyylien lukumäärä on verrannollinen ainemäärään, ja kun massa on sama, ainemäärä on kääntäen verrannollinen moolimassaan.
 **Kaava:** $$\begin{aligned} N &= \dfrac{m}{M} N_\mathrm{A} \\ \dfrac{N(\ce{H2O})}{N(\ce{CO2})} &= \dfrac{M(\ce{CO2})}{M(\ce{H2O})} \end{aligned}$$
@@ -97,7 +97,7 @@
 ## ke1-7-L2-04
 **Annettu:** kuvasta kaavayksikkö $\ce{Ca(OH)2}$ (yksi $\ce{Ca^2+}$ ja kaksi $\ce{OH-}$); $m(\ce{Ca(OH)2}) = 14{,}8\,\text{g}$; $M(\ce{Ca}) = 40{,}08\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** happiatomien lukumäärä $N(\ce{O})$
-**Periaate:** Ensin kaavayksiköiden ainemäärä. Jokaisessa $\ce{Ca(OH)2}$-kaavayksikössä on kaksi happiatomia sulkujen alaindeksin vuoksi.
+**Periaate:** Ensin kaavayksiköiden ainemäärä. Jokaisessa $\ce{Ca(OH)2}$-kaavayksikössä on kaksi happiatomia, koska sulkujen alaindeksi $2$ koskee myös happea.
 **Kaava:** $$\begin{aligned} &n(\ce{Ca(OH)2}) \\ &= \dfrac{m(\ce{Ca(OH)2})}{M(\ce{Ca(OH)2})} \\ N(\ce{O}) &= 2 \cdot n(\ce{Ca(OH)2}) \cdot N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{Ca(OH)2}) \\ &= M(\ce{Ca}) \\ &\quad + 2 \cdot M(\ce{O}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &= 40{,}08\,\text{g/mol} \\ &\quad + 2 \cdot 16{,}00\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &= 74{,}096\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} N(\ce{O}) &= \dfrac{2 \cdot m(\ce{Ca(OH)2}) \cdot N_\mathrm{A}}{M(\ce{Ca(OH)2})} \\ &= \dfrac{2 \cdot 14{,}8\,\text{g}}{74{,}096\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 2{,}406 \cdot 10^{23} \end{aligned}$$
@@ -112,7 +112,7 @@
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{CuSO4}) \\ &= M(\ce{Cu}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 63{,}55\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 159{,}61\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 16{,}00\,\text{g/mol} \\ &= 18{,}016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= M(\ce{CuSO4}) \\ &\quad + 5 \cdot M(\ce{H2O}) \\ &= 159{,}61\,\text{g/mol} \\ &\quad + 5 \cdot 18{,}016\,\text{g/mol} \\ &= 249{,}69\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} n(\ce{H2O}) &= \dfrac{5 \cdot m(\ce{CuSO4.5H2O})}{M(\ce{CuSO4.5H2O})} \\ &= \dfrac{5 \cdot 12{,}5\,\text{g}}{249{,}69\,\text{g/mol}} \\ &= 0{,}2503\,\text{mol} \end{aligned}$$
 **Vastaus:** $0{,}250\,\text{mol}$, kolme merkitsevää numeroa kuten massassa.
-**Järkevyys:** $12{,}5\,\text{g}$ on noin $0{,}05\,\text{mol}$ kuparisulfaattia ($M \approx 250\,\text{g/mol}$), ja viisinkertaisena se on noin $0{,}25\,\text{mol}$ vettä.
+**Järkevyys:** Kidevedellisen kupari(II)sulfaatin moolimassa on $249{,}69\,\text{g/mol}$, joten näytteessä sitä on noin $0{,}05\,\text{mol}$. Vettä on viisinkertainen määrä eli noin $0{,}25\,\text{mol}$.
 
 ## ke1-7-L2-06
 **Annettu:** pakkausmerkinnästä suolaa $1{,}2\,\text{g}$ / $100\,\text{g}$, annos $150\,\text{g}$; $M(\ce{Na}) = 22{,}99\,\text{g/mol}$, $M(\ce{Cl}) = 35{,}45\,\text{g/mol}$
@@ -151,18 +151,20 @@
 **Kaava:** $N = n N_\mathrm{A}$ ja $m = N m_1 = n N_\mathrm{A} m_1$
 **Muunnokset:** $25\,\text{mg} = 25 \cdot 10^{-6}\,\text{kg}$
 **Sijoitus:** $$\begin{aligned} N &= n N_\mathrm{A} \\ &= 1\,\text{mol} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 6{,}022 \cdot 10^{23} \\ m &= N m_1 \\ &= 6{,}022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg} \\ &= 1{,}5055 \cdot 10^{19}\,\text{kg} \end{aligned}$$
-**Vastaus:** $1{,}5 \cdot 10^{19}\,\text{kg}$, kaksi merkitsevää numeroa kuten jyvän massassa. Massa on valtava: näin suuria lukumääriä tarvitaan vain hiukkasten laskemisessa.
+**Vastaus:** $1{,}5 \cdot 10^{19}\,\text{kg}$, kaksi merkitsevää numeroa kuten jyvän massassa. Massa on valtava: näin suuria lukumääriä tarvitaan yleensä vain hiukkasia laskettaessa.
 **Järkevyys:** $6 \cdot 10^{23}$ jyvää, kukin noin $2{,}5 \cdot 10^{-5}\,\text{kg}$, on noin $1{,}5 \cdot 10^{19}\,\text{kg}$.
 
 ## ke1-7-L3-03
 **Annettu:** $100$ pisaran massa $4{,}5\,\text{g}$ (esimerkkiaineisto); $M(\ce{H2O}) = 18{,}016\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** yhden pisaran molekyylien lukumäärä $N(\ce{H2O})$
-**Periaate:** a) Yhden pisaran massa on pienempi kuin vaa'an lukematarkkuus $0{,}1\,\text{g}$, joten punnitaan monta pisaraa kerralla, esimerkiksi $100$ pisaraa tyhjässä kupissa: vähennetään kupin massa ja jaetaan pisaroiden lukumäärällä. b) Yhden pisaran massasta saadaan ainemäärä ja lukumäärä.
+**Periaate:** a) Yhden pisaran massa on pienempi kuin vaa'an lukematarkkuus $0{,}1\,\text{g}$, joten punnitaan monta pisaraa kerralla, esimerkiksi $100$ pisaraa tyhjässä kupissa: vähennetään kupin massa ja jaetaan pisaroiden lukumäärällä.
+
+b) Yhden pisaran massasta saadaan ainemäärä ja lukumäärä.
 **Kaava:** $$\begin{aligned} m_1(\ce{H2O}) &= \dfrac{m(\ce{H2O})}{100} \\ N(\ce{H2O}) &= \dfrac{m_1(\ce{H2O})}{M(\ce{H2O})} N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 16{,}00\,\text{g/mol} \\ &= 18{,}016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} m_1(\ce{H2O}) &= \dfrac{m(\ce{H2O})}{100} \\ &= \dfrac{4{,}5\,\text{g}}{100} \\ &= 0{,}045\,\text{g} \end{aligned}$$ $$\begin{aligned} N(\ce{H2O}) &= \dfrac{m_1(\ce{H2O}) \cdot N_\mathrm{A}}{M(\ce{H2O})} \\ &= \dfrac{0{,}045\,\text{g}}{18{,}016\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 1{,}504 \cdot 10^{21} \end{aligned}$$
 **Vastaus:** $1{,}5 \cdot 10^{21}$ molekyyliä, kaksi merkitsevää numeroa kuten massassa $4{,}5\,\text{g}$. Mitä enemmän pisaroita punnitaan kerralla, sitä vähemmän vaa'an näytön tarkkuus vaikuttaa tulokseen.
-**Järkevyys:** $0{,}045\,\text{g}$ vastaa $2{,}5$ tuhannesosamoolia, ja $0{,}0025 \cdot 6 \cdot 10^{23} = 1{,}5 \cdot 10^{21}$.
+**Järkevyys:** $0{,}045\,\text{g}$ vastaa $0{,}0025\,\text{mol}$, ja $0{,}0025 \cdot 6 \cdot 10^{23} = 1{,}5 \cdot 10^{21}$.
 
 ## ke1-7-L3-04
 **Annettu:** kuvaaja $m(n)$ erään metallin näytteistä, metalli on $\ce{Al}$, $\ce{Fe}$ tai $\ce{Cu}$
@@ -182,17 +184,21 @@
 **Taulukon lukeminen:** Taulukosta luetaan kummankin valmisteen yhdiste ja sen massa.
 **Kaava:** $m(\ce{Fe}) = n \cdot M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
 **Muunnokset:** Ei tarvita. Tulos saadaan suoraan milligrammoina, koska moolimassojen suhteella ei ole yksikköä.
-**Sijoitus:** A: $$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 151{,}91\,\text{g/mol} \end{aligned}$$
+**Sijoitus:** **Valmiste A** ($\ce{FeSO4}$):
 
-A: $$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeSO4}) \cdot M(\ce{Fe})}{M(\ce{FeSO4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{151{,}91\,\text{g/mol}} \\ &= 36{,}8\,\text{mg} \end{aligned}$$
+$$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 151{,}91\,\text{g/mol} \end{aligned}$$
 
-B: hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
+$$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeSO4}) \cdot M(\ce{Fe})}{M(\ce{FeSO4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{151{,}91\,\text{g/mol}} \\ &= 36{,}8\,\text{mg} \end{aligned}$$
 
-B: $$\begin{aligned} &M(\ce{C4H2O4}) \\ &= 4 \cdot M(\ce{C}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 4 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 114{,}056\,\text{g/mol} \end{aligned}$$
+**Valmiste B** ($\ce{FeC4H2O4}$):
 
-B: $$\begin{aligned} &M(\ce{FeC4H2O4}) \\ &= M(\ce{Fe}) \\ &\quad + M(\ce{C4H2O4}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 114{,}056\,\text{g/mol} \\ &= 169{,}906\,\text{g/mol} \end{aligned}$$
+Hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
 
-B: $$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeC4H2O4}) \cdot M(\ce{Fe})}{M(\ce{FeC4H2O4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{169{,}906\,\text{g/mol}} \\ &= 32{,}9\,\text{mg} \end{aligned}$$
+$$\begin{aligned} &M(\ce{C4H2O4}) \\ &= 4 \cdot M(\ce{C}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 4 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 114{,}056\,\text{g/mol} \end{aligned}$$
+
+$$\begin{aligned} &M(\ce{FeC4H2O4}) \\ &= M(\ce{Fe}) \\ &\quad + M(\ce{C4H2O4}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 114{,}056\,\text{g/mol} \\ &= 169{,}906\,\text{g/mol} \end{aligned}$$
+
+$$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeC4H2O4}) \cdot M(\ce{Fe})}{M(\ce{FeC4H2O4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{169{,}906\,\text{g/mol}} \\ &= 32{,}9\,\text{mg} \end{aligned}$$
 
 **Vastaus:** Valmisteessa A on enemmän rautaa, $36{,}8\,\text{mg}$, kolme merkitsevää numeroa, koska tabletin sisältämän yhdisteen massa on annettu kolmen numeron tarkkuudella. Vertailu on laskuharjoitus, ei annosteluohje.
 **Järkevyys:** Sulfaatin moolimassa on pienempi, joten sen massasta suurempi osa on rautaa.

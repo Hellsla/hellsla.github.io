@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9b15c1b3db3d4f1b
+CONTENT-HASH: a01fb2cb8d2ee497
 
 ## Blocking
 
 ## Polish
-- exercises.json:200 (L2-05) — "kuparisulfaatti" ilman hapetuslukua — "kupari(II)sulfaatti".
-- solutions.md:154 (L3-02) — "Näin suuria lukumääriä tarvitaan vain hiukkasten laskemisessa" on ehdoton väite — "Näin suuria lukumääriä tarvitaan yleensä hiukkasten laskemisessa".
 
 ## Checked
-- Delta luettu kokonaan: tehtävätekstit, palautteet, ratkaisut ja kuvien kuvaukset.
-- Muuttuneiden ratkaisujen luvut laskettu itse yhdellä skriptillä: kaikki täsmäävät.
-- Moolimassoja ei pyöristetä: 176,124, 74,096, 249,69, 342,14, 114,056 ja 169,906 g/mol.
-- L2-07: opiskelijan väärä summa 150,02 g/mol on laskettu oikein virheellisestä lausekkeesta; oikea on 342,14 g/mol.
-- L2-03: "moninkertainen määrä" vastaa suhdetta 2,44.
-- L2-04 ja L2-05: kertoimet 2 (O) ja 5 (H2O) oikein, uudet merkinnät N(O) ja n(H2O) yksiselitteisiä.
-- L3-05: A 36,8 mg ja B 32,9 mg; perustelu kolmelle merkitsevälle numerolle oikein, ei annosteluohje.
-- L1-02: palautteet oikein, yksi oikea vaihtoehto.
-- Merkinnät (aineen kaava sulkeissa, kaava ennen sijoitusta) ohjeen mukaiset muuttuneissa ratkaisuissa.
-- Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon.
+- Vain muutokset (sanadiff mainiin) arvioitu; muut tehtävät ovat edellisten katselmointien varassa.
+- L1-04: n = m/M ja siitä m = n · M: oikein.
+- C-vitamiini: 0,250 g / 176,124 g/mol = 0,00142 mol ja 8,55 · 10^20 molekyyliä; järkevyysrivin 0,0014 mol ja noin 10^21 sopivat.
+- Vesi ja hiilidioksidi: molempien massa 18,0 g on annettu erikseen, sisältö ennallaan.
+- L2-05: CuSO4·5H2O on kidevedellinen kupari(II)sulfaatti; 249,69 g/mol, 0,0501 mol ja vettä 0,250 mol (laskettu itse).
+- L3-02: 1,5055 · 10^19 kg; "yleensä" korjaa aiemman ehdottoman väitteen.
+- Pisaratehtävä: 0,045 g on 0,00250 mol ja 1,504 · 10^21 molekyyliä; punnitusohje oikein.
+- Rautavalmisteet: M 151,91 ja 169,906 g/mol (ei pyöristetty), rautaa 36,8 mg ja 32,9 mg; kaavat ja otsikot A ja B oikein.
