@@ -42,7 +42,7 @@ simulaatio. FY10:n kalorimetrikoe tutkii uppokuumenninta eikä jäätä.
 **Turvallisuus** (vaatii opettajan hyväksynnän): Käytä enintään $50\,{}^\circ\text{C}$:n vettä. Tarkista lämpötila ennen kuin
 kaadat vettä. Pyyhi roiskeet heti, ettei kukaan liukastu. Älä koske jäätä pitkään paljain käsin.
 
-**Välineet:** styroksimuki ja kansi, vaaka (näyttö grammoina, $0{,}1\,\text{g}$ tarkkuus), lämpömittari ($0{,}1\,{}^\circ\text{C}$),
+**Välineet:** styroksimuki ja kansi, jossa on reikä lämpömittarille, vaaka (näyttö grammoina, $0{,}1\,\text{g}$ tarkkuus), lämpömittari ($0{,}1\,{}^\circ\text{C}$),
 noin $45$-asteista vettä, jääpaloja astiassa, jossa on myös vettä, sekä talouspaperia.
 
 **Tehtävä:** Kuinka paljon energiaa yhden jääkilogramman sulattaminen vaatii?
@@ -50,9 +50,9 @@ noin $45$-asteista vettä, jääpaloja astiassa, jossa on myös vettä, sekä ta
 1. Anna jääpalojen olla jäävedessä vähintään viisi minuuttia. Silloin jään lämpötila on $0\,{}^\circ\text{C}$.
 2. Aseta tyhjä muki vaa'alle ja nollaa vaaka. Kaada mukiin noin $200\,\text{g}$ lämmintä vettä ja kirjaa veden massa $m_\text{v}$.
 3. Sekoita ja kirjaa veden alkulämpötila $T_1$.
-4. Ota noin $40\,\text{g}$ jääpaloja, kuivaa ne paperilla ja laita heti mukiin. Sulje kansi.
-5. Sekoita varovasti. Kun kaikki jää on sulanut, kirjaa loppulämpötila $T_2$.
-6. Punnitse muki ja vesi uudestaan. Massan lisäys on jään massa $m_\text{j}$.
+4. Ota noin $40\,\text{g}$ jääpaloja, kuivaa ne paperilla ja laita heti mukiin. Sulje kansi ja työnnä lämpömittari reiästä veteen.
+5. Sekoita heiluttamalla mukia varovasti. Kun kaikki jää on sulanut, kirjaa loppulämpötila $T_2$.
+6. Ota kansi ja lämpömittari pois ja punnitse muki uudestaan. Massan lisäys on jään massa $m_\text{j}$.
 7. Laske ominaissulamislämpö $s$. Vertaa sitä taulukkoarvoon $333\,\text{kJ/kg}$ ja selitä, mistä ero voi johtua.
 
 **Kirjaa:** $m_\text{v}$, $T_1$, $m_\text{j}$, $T_2$.
@@ -89,8 +89,8 @@ vaunua, jarrua ja liikeanturia. Pintojen ja kosketuspinnan koon vertaamista ei o
 
 **Otsikko:** Tutki liukukitkaa jousivaa'alla
 
-**Turvallisuus** (vaatii opettajan hyväksynnän): Vedä palikkaa rauhallisesti. Älä anna punnusten pudota pöydältä, ja pidä jalat
-poissa pöydän reunan alta.
+**Turvallisuus** (vaatii opettajan hyväksynnän): Vedä palikkaa rauhallisesti. Älä anna punnusten pudota pöydältä, ja älä pidä
+jalkoja punnusten alla.
 
 **Välineet:** puupalikka, jossa on koukku ja erikokoiset sivut, jousivaaka eli newtonmittari (asteikko $0$–$5\,\text{N}$),
 punnuksia, vaaka, eri pintoja (pöytä, paperi, kangas).
@@ -233,7 +233,7 @@ FY10:n induktiokoe tutkii käämiin syntyvää jännitettä.
 **Otsikko:** Mittaa Maan kenttä kompassilla ja johtimella
 
 **Turvallisuus** (vaatii opettajan hyväksynnän): Käytä vain pienjännitelähdettä, jossa virtaa voi rajoittaa, enintään $6\,\text{V}$ ja
-$2\,\text{A}$. Älä koskaan käytä pistorasiaa. Opettaja asettaa virtarajan. Kytke virta vain mittauksen ajaksi, koska johdin
+$2\,\text{A}$. Älä koskaan käytä pistorasiaa. Opettaja asettaa virtarajan ennen kuin johdin kytketään. Kytke virta vain mittauksen ajaksi, koska johdin
 lämpenee.
 
 **Välineet:** pienjännitelähde, virtamittari (tai lähteen näyttö), eristetty kuparijohdin, kompassi (astejako), viivain,
@@ -246,10 +246,12 @@ ja kompassin etäisyyttä $r$, ja pidä toinen vakiona.
 2. Teippaa johtimesta vähintään $40\,\text{cm}$:n suora pätkä neulan suuntaiseksi (pohjois–etelä). Vie paluujohto vähintään
    $50\,\text{cm}$:n päähän.
 3. Aseta kompassi suoran johtimen alle. Mittaa johtimen keskikohdan etäisyys neulaan, $r$.
-4. Kun virta on pois päältä, käännä kompassi niin, että neula näyttää nollaa.
-5. Kytke virta ja kirjaa neulan kääntymiskulma $\theta$. Sammuta virta.
-6. Toista vähintään neljällä arvolla.
-7. Laske jokaisesta mittauksesta $B_\text{h}$.
+4. Kytke johtimen päät virtalähteeseen (virtamittari sarjaan, jos lähteessä ei ole näyttöä). Johdin on lähes
+   oikosulku, joten lähde toimii virranrajoittimena: se pitää virran opettajan asettaman rajan alla.
+5. Kun virta on pois päältä, käännä kompassi niin, että neula näyttää nollaa.
+6. Kytke virta ja kirjaa neulan kääntymiskulma $\theta$. Sammuta virta.
+7. Toista vähintään neljällä arvolla.
+8. Laske jokaisesta mittauksesta $B_\text{h}$.
 
 **Kirjaa:** $I$ (A), $r$ (m), $\theta$ (°).
 
