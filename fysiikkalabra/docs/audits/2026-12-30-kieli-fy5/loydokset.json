@@ -8363,7 +8363,8 @@
   "paino": 2,
   "k": 1,
   "myos": "",
-  "tila": "tehty"
+  "tila": "tehty",
+  "tehty_muodossa": "Kun putoamiskiihtyvyys määritetään kulmakertoimesta, tämä systemaattinen virhe siis poistuu,"
  },
  {
   "id": "koe/23",

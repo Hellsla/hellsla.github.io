@@ -389,7 +389,7 @@ Saman tuloksen saa, kun suoraa jatketaan $l$-akselille: se leikkaa akselin noin 
 
 Vakiosuuruinen virhe pituudessa siirtää suoraa mutta ei muuta sen kulmakerrointa, joten c-kohdan tulos $g$:lle ei muutu.
 
-Kun $g$ määritetään kulmakertoimesta, tämä systemaattinen virhe siis poistuu, kun taas yhdestä mittauksesta pituudella $l$ laskettu $g$ olisi liian pieni.
+Kun putoamiskiihtyvyys määritetään kulmakertoimesta, tämä systemaattinen virhe siis poistuu, kun taas yhdestä mittauksesta pituudella $l$ laskettu $g$ olisi liian pieni.
 
 ### Yleisiä virheitä
 - Jaksonajaksi otetaan $t_{10}$ jakamatta sitä kymmenellä, tai epävarmuutta ei jaeta kymmenellä.
