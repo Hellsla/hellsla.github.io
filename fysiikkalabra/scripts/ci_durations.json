@@ -102,7 +102,8 @@
 "transatlantic-lesson-1": 7.8,
 "transatlantic-lesson-2": 84.2,
 "ke1-7": 71.9,
-"ke1-3": 71.9
+"ke1-3": 71.9,
+"ke1-6": 71.9
 },
 "inquiry": {
 "fy1-1": 426.0,
@@ -220,7 +221,8 @@
 "fy8-8": 408.7,
 "fy8-9": 424.3,
 "ke1-7": 422.8,
-"ke1-3": 422.8
+"ke1-3": 422.8,
+"ke1-6": 422.8
 },
 "layout": {
 "FY1-koe": 2.5,
@@ -570,7 +572,8 @@
 "tvt-videoanalyysi": 1.5,
 "yo-sekoitin": 3.4,
 "ke1-7": 3.8,
-"ke1-3": 3.8
+"ke1-3": 3.8,
+"ke1-6": 3.8
 },
 "_source": "seed 2026-12-15 from the job logs of the full run 49512622926 on main (unit seconds relative to an average runner; sims/layout reconstructed from the log's completion times with two workers); replace with python scripts/ci_durations.py <reports> --write; rutiini: local run of test_rutiini.py 2026-12-15 (seconds per template file, _rest = the other parts); tarkka and inquiry-suite: estimates from the 990 s and 915 s of the checks-12 and checks-11 jobs of that run (two builds, three builds) until a report exists; ke1-7: the median of its kind until a report exists (2026-12-29)",
 "rutiini": {

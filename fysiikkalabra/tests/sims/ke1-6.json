@@ -1,0 +1,89 @@
+[
+ {
+  "expr": "(() => { const s=window.simState; return s.m1==='none' && s.n_astia===4 && s.n_suodatin===0 && s.n_magneetti===0 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on load: all four parts in the vessel"
+ },
+ {
+  "expr": "(() => { const q=[...document.querySelectorAll('#sim-root select')]; return q.length===3 && q.every(x=>[...x.options].map(o=>o.value).join()==='none,magnet,filter,evap,distil') ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "three selects with the five options"
+ },
+ {
+  "expr": "(() => Object.keys(window.simAdapter.params).sort().join()==='m1,m2,m3' ? 1 : 0)()",
+  "expected": 1,
+  "tol": 0,
+  "note": "adapter params"
+ },
+ {
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas'); return c.width===600 && c.height===400 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "canvas 600x400 on a wide screen"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'filter'); I(Q[1],'none'); I(Q[2],'none'); ",
+  "expr": "(() => { const s=window.simState; return s.suodatin==='hiekka, rautajauhe' && s.astia==='ruokasuola, vesi' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "filtering the whole mixture keeps sand and iron on the paper"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'magnet'); I(Q[1],'none'); I(Q[2],'none'); ",
+  "expr": "(() => { const s=window.simState; return s.magneetti==='rautajauhe' && s.astia==='hiekka, ruokasuola, vesi' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "magnet takes the iron"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'magnet'); I(Q[1],'filter'); I(Q[2],'evap'); ",
+  "expr": "(() => { const s=window.simState; return s.ilma==='vesi' && s.astia==='ruokasuola' && s.suodatin==='hiekka' && s.magneetti==='rautajauhe' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "evaporation loses the water"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'magnet'); I(Q[1],'filter'); I(Q[2],'distil'); ",
+  "expr": "(() => { const s=window.simState; return s.vastaanotin==='vesi' && s.astia==='ruokasuola' && s.ilma==='ei mitään' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "distillation keeps the water"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'evap'); I(Q[1],'filter'); I(Q[2],'none'); ",
+  "expr": "(() => { const s=window.simState; return s.ilma==='vesi' && s.n_suodatin===0 && s.n_astia===3 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "filtration after evaporation does nothing"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'distil'); I(Q[1],'distil'); I(Q[2],'none'); ",
+  "expr": "window.simState.n_vastaanotin",
+  "expected": 1,
+  "tol": 0,
+  "note": "a second distillation finds no liquid"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'filter'); I(Q[1],'magnet'); I(Q[2],'none'); ",
+  "expr": "(() => { const s=window.simState; return s.magneetti==='ei mitään' && s.suodatin==='hiekka, rautajauhe' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "iron already on the paper is not taken by the magnet"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'filter'); I(Q[1],'distil'); I(Q[2],'none'); ",
+  "expr": "(() => { document.querySelector('#sim-root button').click(); const s=[...document.querySelectorAll('#sim-root select')].map(x=>x.value).join(); return s==='none,none,none' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Alusta resets the three methods"
+ },
+ {
+  "setup": "const Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[0],'filter'); I(Q[1],'none'); I(Q[2],'none'); ",
+  "expr": "/Suodattimella:/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "readout names the places"
+ }
+]

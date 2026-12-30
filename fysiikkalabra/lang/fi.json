@@ -2910,6 +2910,25 @@
       "el_18": "argon",
       "el_19": "kalium",
       "el_20": "kalsium"
+    },
+    "ke1-6": {
+      "hiekka": "hiekka",
+      "suola": "ruokasuola",
+      "rauta": "rautajauhe",
+      "vesi": "vesi",
+      "tyhja": "ei mitään",
+      "ei": "ei mitään",
+      "magneetti": "magneettierotus",
+      "suodatus": "suodatus",
+      "haihdutus": "haihdutus",
+      "tislaus": "tislaus",
+      "menetelma": "Menetelmä {{n}}",
+      "alusta": "Alusta",
+      "astiassa": "Astiassa",
+      "paikka_magneetti": "Magneetissa",
+      "paikka_suodatin": "Suodattimella",
+      "paikka_vastaanotin": "Vastaanottimessa",
+      "paikka_ilma": "Ilmassa"
     }
   },
   "practice": {

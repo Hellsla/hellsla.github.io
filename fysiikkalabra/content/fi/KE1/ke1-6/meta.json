@@ -2,10 +2,28 @@
   "id": "ke1-6",
   "course": "KE1",
   "title": "Erotusmenetelmät",
-  "goals": [],
-  "prerequisites": [],
-  "glossary": [],
-  "sim": false,
+  "goals": [
+    "LOPS KE1: puhtaat aineet, seokset ja erotusmenetelmät",
+    "LOPS KE1: osaa tutkia kokeellisesti seoksen koostumusta ja pitoisuutta sekä ottaa huomioon työturvallisuusnäkökohdat",
+    "Täsmennys: menetelmän valinta ominaisuuseron perusteella, massaprosentti punnituksista, kromatogrammin tulkinta"
+  ],
+  "prerequisites": [
+    "ke1-5"
+  ],
+  "glossary": [
+    "erotusmenetelmä",
+    "suodatus",
+    "suodos",
+    "sakka",
+    "dekantointi",
+    "tislaus",
+    "haihdutus",
+    "uutto",
+    "kromatografia",
+    "massaprosentti",
+    "käänteisosmoosi"
+  ],
+  "sim": true,
   "solutions": "all",
   "image": false
 }
