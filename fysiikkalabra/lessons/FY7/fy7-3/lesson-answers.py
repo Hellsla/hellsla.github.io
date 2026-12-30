@@ -63,4 +63,11 @@ a["check-2-cm"] = mu0 * 150 / (2 * math.pi * 2.0) * 1e3   # mistake: r in cm, 0,
 a["check-2-nopi"] = mu0 * 150 / 0.020 * 1e3               # mistake: 2 pi left out, 9,42 mT
 # --- exit ticket: double I, half N, same l ---
 a["exit-1"] = coil(100, 2.0, 0.2) / coil(200, 1.0, 0.2)   # 1: unchanged
+# --- optional experiment koe-maa (inquiry, example data): r = 2,0 cm, tan(theta) = k I through the origin ---
+I_e = [0.50, 1.00, 1.50, 2.00]; th = [20, 34, 46, 54]
+kt = sum(i * math.tan(math.radians(t)) for i, t in zip(I_e, th)) / sum(i * i for i in I_e)
+a["koe-maa-k"] = kt                                       # 0,688 1/A
+a["koe-maa-Bh"] = mu0 / (2 * math.pi * 0.020 * kt) * 1e6  # 14,5 µT -> about 15 µT
+a["koe-maa-mm"] = 1 / 20 * 100                            # 1 mm of 2,0 cm: 5 %
+a["koe-maa-return"] = 2.0 / 50 * 100                      # return wire at 50 cm against the wire at 2,0 cm: 4 %
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
