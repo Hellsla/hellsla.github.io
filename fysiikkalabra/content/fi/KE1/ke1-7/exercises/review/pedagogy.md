@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a29eabdcbcae014b
+CONTENT-HASH: f317eec26a90f662
 
 ## Blocking
 
 ## Polish
-- content/fi/KE1/ke1-7/exercises/exercises.json:185 (L2-04) — the theory already shows this Ca(OH)2 unit with "2 O" and M = 74,10 g/mol, so little is left to work out — use another hydroxide, e.g. Mg(OH)2.
-- content/fi/KE1/ke1-7/exercises/solutions.md:159 (L3-03) — the a) answer sits under "Periaate" beside b) — give a) its own paragraph marked as the model answer.
+- solutions.md (L2-03, Annettu) — "m(H2O) = m(CO2) = 18,0 g kumpaakin ainetta, vettä H2O ja hiilidioksidia CO2" says the same thing twice — "vaakojen näytöistä: vettä m(H2O) = 18,0 g ja hiilidioksidia m(CO2) = 18,0 g".
+- solutions.md (L1-04, Kaava) — starts from m = n · M — start from the lesson's n = m/M and solve for m.
 
 ## Checked
-- 8 + 7 + 5 tasks; levels fit; none repeats the worked example.
-- Kinds vary: concept, data, error analysis, graph, experiment design, modelling.
-- Task figures are needed and legible; the L3-04 graph reads unambiguously and does not name the metal.
-- L2-03 text and hint are now clear.
-- Solutions give principle, symbolic formula, substitution and reasonableness check and can be followed.
-- Distractors are real misconceptions with repairing feedback.
+- All earlier Blocking language findings are fixed (L1-01, L1-02, L1-04, L2-05, L2-06, L3-01, L3-02, L3-04, L3-05, "tuhannesosamoolia").
+- L2-03 question wording is kept by the coordinator's decision.
+- New quantity notation (n(H2O), M(CaCO3)) is consistent; substitutions show each molar mass.
+- L2-05 reasonableness check now follows step by step.
+- L3-01 open solution (1280 px capture) is aligned and readable.
+- Changed task texts put the situation first and the question last or follow it with an answer instruction.

@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bcfba896284f2e88
+CONTENT-HASH: dd836ce60bbba147
 
 ## Blocking
 
 ## Polish
-- inquiry.json:396 — kaava ja ioniryhmä sekoittuvat edelleen: "Kaava NaCl kertoo ionien suhteen, ja sitä sanotaan kaavayksiköksi" — "Kaavan mukaista ioniryhmää sanotaan kaavayksiköksi."
+- lesson.md:858 — (avoin edellisestä raportista) $N$ on laskettu pyöristetystä $13{,}877\,\text{mol}$:sta: $8{,}357 \cdot 10^{24}$; pyöristämättä $8{,}356 \cdot 10^{24}$ — korjaa "8{,}356", myös lesson-answers.py:n kommenttiin. Lopputulos $8{,}36 \cdot 10^{24}$ on oikein.
 
 ## Checked
-- Delta edellisestä PASSista (eb1c212b01cd9270); muuta lukua ei luettu uudelleen.
-- check-2, ratkaisun järkevyyslause: vain yksiköt mol siirtyivät kaavan sisään; luvut ja merkitys ennallaan, yksiköt pystyssä.
-- Laskin itse: M(NH₃) = 17,034 g/mol, n = 0,1996 mol, vetyatomeja 0,599 mol eli 3,61 · 10²³; järkevyyslauseen 0,2 mol, 0,6 mol ja 3,6 · 10²³ täsmäävät.
-- Kotitutkimus ei muuttunut. **Turvallisuusohje vaatii opettajan hyväksynnän ennen julkaisua; en hyväksy sitä.**
+- Delta edellisestä PASSista (9205cb178eedcb98): vain paketin diff arvioitu; muu luku on edellisen katselmoinnin varassa.
+- Jyvätehtävä: 1000 g / 2,5 g = 400 ja 400 · 100 = 40 000, oikein.
+- Pisteet hiukkasten mallina ja *Vertailu*-valinta: sisältö ennallaan.
+- "Hiukkaset lasketaan punnitsemalla": yhden hiukkasen massan ehto säilyy; vertaus pariin ja tusinaan oikein.
+- $n$:n ja $N$:n yhteys: sanamuoto oikein, kaava ennallaan.
+- Koe 1: alumiini vasemmalla ja rauta oikealla sopii kokeen kysymykseen ja vertailuun.
+- EI TARKISTETTU: vastaavatko uudet lauseet oikean vaa'an aineesta (koe 1 rauta, koe 2 ruokasuola) kokeiden alkutilan asetuksia; asetukset eivät ole paketissa, eikä tiedostoja avattu.
+- Ei uusia turvallisuusohjeita. **Kotitutkimuksen turvallisuusohje vaatii yhä opettajan hyväksynnän; en hyväksy sitä.**
 - Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon (ei repossa).

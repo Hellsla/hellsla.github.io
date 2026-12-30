@@ -295,7 +295,15 @@ where $n$ is the amount of substance (mol), $m$ the mass (g) and $M$ the molar m
 
 The molar mass of the atoms of an element has practically the same numerical value as the atomic mass in the periodic table, but the unit is $\text{g/mol}$. Atomic mass (unit u) is the mass of one atom, molar mass the mass of one mole. The periodic table value is the weighted average of the masses of the element's isotopes.
 
-The particle of oxygen gas is the $\ce{O2}$ molecule, which has two atoms. So $M(\ce{O2})$ is $2 \cdot 16.00\,\text{g/mol}$, that is, $32.00\,\text{g/mol}$.
+Oxygen gas consists of $\ce{O2}$ molecules, and each molecule has two oxygen atoms:
+
+```latex
+\begin{aligned}
+M(\ce{O2}) &= 2 \cdot M(\ce{O}) \\
+&= 2 \cdot 16.00\,\text{g/mol} \\
+&= 32.00\,\text{g/mol}
+\end{aligned}
+```
 
 | Element | $M$ (g/mol) |
 | --- | --- |
@@ -318,17 +326,46 @@ The molar mass of a compound is the sum of the molar masses of its atoms. A subs
 ```latex
 \begin{aligned}
 &M(\ce{C12H22O11}) \\
-&= 12 M(\ce{C}) + 22 M(\ce{H}) \\
-&\quad + 11 M(\ce{O}) \\
-&= 342.30\,\text{g/mol}
+&= 12 \cdot M(\ce{C}) + 22 \cdot M(\ce{H}) \\
+&\quad + 11 \cdot M(\ce{O}) \\
+&= 12 \cdot 12.01\,\text{g/mol} \\
+&\quad + 22 \cdot 1.008\,\text{g/mol} \\
+&\quad + 11 \cdot 16.00\,\text{g/mol} \\
+&= 342.296\,\text{g/mol}
 \end{aligned}
 ```
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-7-sugar-crystals.webp" alt="White, feathery sugar crystals in a film of water inside a round metal ring."><figcaption>Sugar crystals in a film of water on the International Space Station.</figcaption></figure>
 
-A subscript after brackets applies to all the atoms inside them. Calcium hydroxide $\ce{Ca(OH)2}$ has one $\ce{Ca}$, two $\ce{O}$ and two $\ce{H}$, so its molar mass is $74.10\,\text{g/mol}$. In a substance that contains water of crystallisation, such as $\ce{CuSO4.5H2O}$, that water is counted too. The notation $\ce{CuSO4.5H2O}$ means that there are five water molecules for each $\ce{CuSO4}$ formula unit.
+A subscript after brackets applies to all the atoms inside them. Calcium hydroxide $\ce{Ca(OH)2}$ has one $\ce{Ca}$, two $\ce{O}$ and two $\ce{H}$, so its molar mass is calculated like this:
 
-<svg data-fig="moolimassa-osat" viewBox="0 0 600 414" role="img" aria-label="One formula unit of calcium hydroxide, Ca(OH)2: one calcium ion and two hydroxide ions, each with an oxygen atom and a hydrogen atom. The bar below, drawn to scale, shows how the molar mass 74.10 g/mol is made up: calcium 40.08, two oxygen atoms 32.00 and two hydrogen atoms 2.016 g/mol." style="max-width:100%;font-size:24px">
+```latex
+\begin{aligned}
+&M(\ce{Ca(OH)2}) \\
+&= M(\ce{Ca}) \\
+&\quad + 2 \cdot M(\ce{O}) \\
+&\quad + 2 \cdot M(\ce{H}) \\
+&= 40.08\,\text{g/mol} \\
+&\quad + 2 \cdot 16.00\,\text{g/mol} \\
+&\quad + 2 \cdot 1.008\,\text{g/mol} \\
+&= 74.096\,\text{g/mol}
+\end{aligned}
+```
+
+In a substance that contains water of crystallisation, such as $\ce{CuSO4.5H2O}$, that water is counted too. The notation $\ce{CuSO4.5H2O}$ means that there are five water molecules for each $\ce{CuSO4}$ formula unit.
+
+```latex
+\begin{aligned}
+&M(\ce{CuSO4.5H2O}) \\
+&= M(\ce{CuSO4}) \\
+&\quad + 5 \cdot M(\ce{H2O}) \\
+&= 159.61\,\text{g/mol} \\
+&\quad + 5 \cdot 18.016\,\text{g/mol} \\
+&= 249.69\,\text{g/mol}
+\end{aligned}
+```
+
+<svg data-fig="moolimassa-osat" viewBox="0 0 600 414" role="img" aria-label="One formula unit of calcium hydroxide, Ca(OH)2: one calcium ion and two hydroxide ions, each with an oxygen atom and a hydrogen atom. The bar below, drawn to scale, shows how the molar mass 74.096 g/mol is made up: calcium 40.08, two oxygen atoms 32.00 and two hydrogen atoms 2.016 g/mol." style="max-width:100%;font-size:24px">
   <circle cx="300" cy="80" r="25" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
   <circle cx="216" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
   <circle cx="174.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -354,10 +391,10 @@ A subscript after brackets applies to all the atoms inside them. Calcium hydroxi
   <line x1="40" y1="362" x2="560" y2="362" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="40" y1="354" x2="40" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="560" y1="354" x2="560" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <foreignObject x="120" y="377.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M \approx 74.10\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="70" y="377.5" width="460" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M(\ce{Ca(OH)2}) = 74.096\,\text{g/mol}$</div></foreignObject>
 </svg>
 
-<svg data-fig="moolit" viewBox="0 0 600 510" role="img" aria-label="One mole of four substances side by side. There is 18.02 g of water, 12.01 g of carbon, 58.44 g of table salt and 342.3 g of sugar. Each contains the same number of particles (water molecules, carbon atoms, formula units, sugar molecules), but the masses differ. The glass and the heaps are illustrations, not to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="moolit" viewBox="0 0 600 510" role="img" aria-label="One mole of four substances side by side. There is 18.016 g of water, 12.01 g of carbon, 58.44 g of table salt and 342.296 g of sugar. Each contains the same number of particles (water molecules, carbon atoms, formula units, sugar molecules), but the masses differ. The glass and the heaps are illustrations, not to scale." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="ke17m-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="ke17m-white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ccd4"/></linearGradient></defs>
   <line x1="300" y1="20" x2="300" y2="414" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="20" y1="221" x2="580" y2="221" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
@@ -635,13 +672,13 @@ A subscript after brackets applies to all the atoms inside them. Calcium hydroxi
   <path d="M334,364 L339.8,358.3 L345.6,351.0 L351.4,343.1 L357.2,335.0 L363.0,327.0 L368.8,319.2 L374.6,311.6 L380.4,304.5 L386.2,297.7 L392.0,291.4 L397.8,285.6 L403.6,280.4 L409.4,275.7 L415.2,271.6 L421.0,268.1 L426.8,265.2 L432.6,262.9 L438.4,261.3 L444.2,260.3 L450.0,260.0 L455.8,260.3 L461.6,261.3 L467.4,262.9 L473.2,265.2 L479.0,268.1 L484.8,271.6 L490.6,275.7 L496.4,280.4 L502.2,285.6 L508.0,291.4 L513.8,297.7 L519.6,304.5 L525.4,311.6 L531.2,319.2 L537.0,327.0 L542.8,335.0 L548.6,343.1 L554.4,351.0 L560.2,358.3 L566.0,364.0" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <line x1="326" y1="364" x2="574" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="65" y="157.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{water}$</div></foreignObject>
-  <foreignObject x="65" y="187.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$18.02\,\text{g}$</div></foreignObject>
+  <foreignObject x="65" y="187.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$18.016\,\text{g}$</div></foreignObject>
   <foreignObject x="365" y="157.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{carbon}$</div></foreignObject>
   <foreignObject x="365" y="187.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$12.01\,\text{g}$</div></foreignObject>
   <foreignObject x="65" y="373.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{table salt}$</div></foreignObject>
   <foreignObject x="65" y="403.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$58.44\,\text{g}$</div></foreignObject>
   <foreignObject x="365" y="373.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sugar}$</div></foreignObject>
-  <foreignObject x="365" y="403.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$342.3\,\text{g}$</div></foreignObject>
+  <foreignObject x="365" y="403.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$342.296\,\text{g}$</div></foreignObject>
   <foreignObject x="100" y="439.5" width="400" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{each has } 1\,\text{mol of particles}$</div></foreignObject>
   <foreignObject x="170" y="475.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{not to scale}$</div></foreignObject>
 </svg>
@@ -778,9 +815,9 @@ There is $250\,\text{g}$ of water in a glass on a set of scales. What is the amo
 
 <!-- vaihe -->
 
-**Given and find.** The mass $m = 250\,\text{g}$ is the reading on the scales. The molar masses are $M(\ce{H}) = 1.008\,\text{g/mol}$ and $M(\ce{O}) = 16.00\,\text{g/mol}$.
+**Given and find.** The mass $m(\ce{H2O}) = 250\,\text{g}$ is the reading on the scales. The molar masses are $M(\ce{H}) = 1.008\,\text{g/mol}$ and $M(\ce{O}) = 16.00\,\text{g/mol}$.
 
-We need the amount of substance $n$ and the number of molecules $N$.
+We need the amount of substance $n(\ce{H2O})$ and the number of molecules $N(\ce{H2O})$.
 
 <!-- vaihe -->
 
@@ -792,9 +829,9 @@ We need the amount of substance $n$ and the number of molecules $N$.
 
 ```latex
 \begin{aligned}
-M &= 2 M(\ce{H}) + M(\ce{O}) \\
-n &= \frac{m}{M} \\
-N &= n N_\mathrm{A} = \frac{m}{M} N_\mathrm{A}
+M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
+n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
+N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A}
 \end{aligned}
 ```
 
@@ -804,14 +841,20 @@ N &= n N_\mathrm{A} = \frac{m}{M} N_\mathrm{A}
 
 <!-- vaihe -->
 
-**Substitution.** The molar mass of water is $M = 2 \cdot 1.008\,\text{g/mol} + 16.00\,\text{g/mol} = 18.016\,\text{g/mol}$.
+**Substitution.**
 
 ```latex
 \begin{aligned}
-n &= \frac{m}{M} \\
-&= \frac{250\,\text{g}}{18.016\,\text{g/mol}} = 13.877\,\text{mol} \\
-N &= n N_\mathrm{A} \\
-&= 13.877\,\text{mol} \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\
+M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
+&= 2 \cdot 1.008\,\text{g/mol} \\
+&\quad + 16.00\,\text{g/mol} \\
+&= 18.016\,\text{g/mol} \\
+n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
+&= \frac{250\,\text{g}}{18.016\,\text{g/mol}} \\
+&= 13.877\,\text{mol} \\
+N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A} \\
+&= 13.877\,\text{mol} \\
+&\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\
 &= 8.357 \cdot 10^{24}
 \end{aligned}
 ```
@@ -830,7 +873,7 @@ A mole is neither a molecule nor a unit of mass. It is the unit of amount of sub
 
 Equal masses of different substances do not contain equal numbers of particles, because the masses of the particles differ.
 
-There are no $\ce{NaCl}$ molecules, because table salt is an ionic compound. $1\,\text{mol}$ of $\ce{O2}$ contains $2\,\text{mol}$ of oxygen atoms, not one.
+There are no $\ce{NaCl}$ molecules, because table salt is an ionic compound. One mole of $\ce{O2}$ molecules contains two moles of oxygen atoms, not one mole.
 
 ## Summary
 
