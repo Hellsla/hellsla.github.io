@@ -28,7 +28,7 @@ a alas
 **Muunnokset:** Massa on kilogrammoina ja voima newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Sigma F = 2{,}00\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 - 5{,}00\,\text{N} = 19{,}62\,\text{N} - 5{,}00\,\text{N} = 14{,}62\,\text{N}$
 **Vastaus:** $14{,}6\,\text{N}$ alaspäin, kolme merkitsevää numeroa kuten massassa $2{,}00\,\text{kg}$ ja ilmanvastuksessa $5{,}00\,\text{N}$.
-**Järkevyys:** Kokonaisvoima on pienempi kuin paino $19{,}6\,\text{N}$ mutta positiivinen, joten kivi kiihtyy vielä alaspäin, nyt hitaammin kuin ilman ilmaa. Kokonaisvoima pienenee nopeuden kasvaessa, koska ilmanvastus kasvaa.
+**Järkevyys:** Kokonaisvoima on pienempi kuin paino $19{,}6\,\text{N}$ mutta positiivinen, joten kivi kiihtyy vielä alaspäin, nyt hitaammin kuin ilman ilmanvastusta. Kokonaisvoima pienenee nopeuden kasvaessa, koska ilmanvastus kasvaa.
 
 ## fy4-14-L1-03
 **Annettu:** $m = 0{,}600\,\text{kg}$, ilmanvastus $F_\text{v} = 8{,}00\,\text{N}$, pallo on heitetty alas ja liikkuu alas; $g = 9{,}81\,\text{m/s}^2$
@@ -44,7 +44,7 @@ a ylös
 **Muunnokset:** Suureet ovat SI-yksiköissä, ja $\tfrac{\text{N}}{\text{kg}} = \tfrac{\text{m}}{\text{s}^2}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{0{,}600\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 - 8{,}00\,\text{N}}{0{,}600\,\text{kg}} = \dfrac{5{,}886\,\text{N} - 8{,}00\,\text{N}}{0{,}600\,\text{kg}} = -3{,}523\,\text{m/s}^2$
 **Vastaus:** $3{,}52\,\text{m/s}^2$ ylöspäin, kolme merkitsevää numeroa kuten massassa $0{,}600\,\text{kg}$ ja ilmanvastuksessa $8{,}00\,\text{N}$. Miinusmerkki kertoo, että kiihtyvyys osoittaa ylös.
-**Järkevyys:** Ilmanvastus on noin $1{,}4$ kertaa paino $5{,}9\,\text{N}$, joten ylöspäin jää noin $2\,\text{N}$ ja kiihtyvyys on noin $2\,\text{N} : 0{,}6\,\text{kg} \approx 3{,}3\,\text{m/s}^2$. Pallo hidastuu, kunnes ilmanvastus on pienentynyt painon suuruiseksi.
+**Järkevyys:** Ilmanvastus on noin $1{,}4$ kertaa painon ($5{,}9\,\text{N}$) suuruinen, joten ylöspäin jää noin $2\,\text{N}$ ja kiihtyvyys on noin $2\,\text{N} : 0{,}6\,\text{kg} \approx 3{,}3\,\text{m/s}^2$. Pallo hidastuu, kunnes ilmanvastus on pienentynyt painon suuruiseksi.
 
 ## fy4-14-L1-04
 **Annettu:** $m = 0{,}450\,\text{kg}$, ilmanvastus $F_\text{v} = 1{,}20\,\text{N}$, pallo nousee; $g = 9{,}81\,\text{m/s}^2$
@@ -61,7 +61,7 @@ v ylös
 **Muunnokset:** Massa on kilogrammoina ja voima newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &|\Sigma F| \\ &= 0{,}450\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\ &+ 1{,}20\,\text{N} \\ &= 4{,}4145\,\text{N} + 1{,}20\,\text{N} \\ &= 5{,}6145\,\text{N} \end{aligned}$$
 **Vastaus:** $5{,}61\,\text{N}$ alaspäin, kolme merkitsevää numeroa kuten massassa $0{,}450\,\text{kg}$ ja ilmanvastuksessa $1{,}20\,\text{N}$.
-**Järkevyys:** Kokonaisvoima on suurempi kuin paino $4{,}41\,\text{N}$, koska ilmanvastus vetää samaan suuntaan. Siksi nouseva pallo hidastuu nopeammin kuin ilman ilmaa. Kokonaisvoima osoittaa alas, vaikka pallo liikkuu ylös.
+**Järkevyys:** Kokonaisvoima on suurempi kuin paino $4{,}41\,\text{N}$, koska ilmanvastus vetää samaan suuntaan. Siksi nouseva pallo hidastuu nopeammin kuin ilman ilmanvastusta. Kokonaisvoima osoittaa alas, vaikka pallo liikkuu ylös.
 
 ## fy4-14-L1-05
 **Annettu:** nopeus on vakio, ilmanvastus $F_\text{v} = 18\,\text{N}$, vierimisvastus (renkaiden ja tien aiheuttama vastus) $F_\text{r} = 6{,}0\,\text{N}$
@@ -77,7 +77,7 @@ F_v 18 vasen työntö @oikea
 F_r 6,0 vasen kitka
 a 0
 ```
-**Kaava:** $\Sigma F = ma$ ja $a = 0$, joten $\Sigma F = 0$. Eteenpäin positiiviseksi valittuna $\Sigma F = F - F_\text{v} - F_\text{r} = 0$ ja $F = F_\text{v} + F_\text{r}$
+**Kaava:** $\Sigma F = ma$ ja $a = 0$, joten $\Sigma F = 0$. Kun positiivinen suunta on eteenpäin, $\Sigma F = F - F_\text{v} - F_\text{r} = 0$ ja $F = F_\text{v} + F_\text{r}$
 **Muunnokset:** Kaikki voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 18\,\text{N} + 6{,}0\,\text{N} = 24\,\text{N}$
 **Vastaus:** $24\,\text{N}$ eteenpäin, kaksi merkitsevää numeroa kuten ilmanvastuksessa $18\,\text{N}$.
@@ -258,7 +258,7 @@ a alas
 
 ## fy4-14-L2-06
 **Annettu:** taulukosta kartio 4: $m_4 = 4{,}8\,\text{g}$ ja $v_4 = 1{,}49\,\text{m/s}$; kartio 1: $m_1 = 1{,}2\,\text{g}$ ja $v_1 = 0{,}72\,\text{m/s}$; kartiot ovat rajanopeudella; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** a) ilmanvastus $F_\text{v}$ kartioon 4 rajanopeudella yksikössä $\text{N}$; b) kuinka monta kertaa suurempi se on kuin kartioon 1 vaikuttava
+**Kysytty:** a) ilmanvastus $F_\text{v}$ kartioon 4 rajanopeudella yksikössä $\text{N}$; b) kuinka moninkertainen se on kartioon 1 vaikuttavaan verrattuna
 **Periaate:** Kun kartio ei enää kiihdy, sen kokonaisvoima on nolla. Rajanopeudella ilmanvastus on siis yhtä suuri kuin paino. Nopeutta ei tarvita ilmanvastuksen laskemiseen, vaan massa riittää.
 **Voimakuvio:** Kartio suorakulmiona, positiivinen suunta alas. Paino $\overline{G}$ keskipisteestä alas ja ilmanvastus $\overline{F}_\text{v}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
@@ -269,7 +269,7 @@ a 0
 **Kaava:** $\Sigma F = ma$ ja $a = 0$, joten $\Sigma F = G - F_\text{v} = mg - F_\text{v} = 0$ ja $F_\text{v} = mg$
 **Muunnokset:** $m_4 = 4{,}8\,\text{g} = 4{,}8 \cdot 10^{-3}\,\text{kg}$
 **Sijoitus:** a) $F_\text{v} = 4{,}8 \cdot 10^{-3}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 0{,}047088\,\text{N}$. b) Ilmanvastuksien suhde on sama kuin massojen suhde: $4{,}8\,\text{g} : 1{,}2\,\text{g} = 4{,}0$. Nopeuksien suhde on $1{,}49\,\text{m/s} : 0{,}72\,\text{m/s} = 2{,}1$.
-**Vastaus:** a) $0{,}047\,\text{N}$ ylöspäin, kaksi merkitsevää numeroa kuten massassa $4{,}8\,\text{g}$. b) Ilmanvastus on $4{,}0$ kertaa suurempi, mutta nopeus vain noin $2{,}1$ kertaa suurempi. Ilmanvastus kasvaa siis nopeammin kuin nopeus: nopeuden kaksinkertaistuessa ilmanvastus kasvaa noin nelinkertaiseksi.
+**Vastaus:** a) $0{,}047\,\text{N}$ ylöspäin, kaksi merkitsevää numeroa kuten massassa $4{,}8\,\text{g}$. b) Ilmanvastus on $4{,}0$-kertainen mutta nopeus vain noin $2{,}1$-kertainen. Ilmanvastus kasvaa siis nopeammin kuin nopeus: nopeuden kaksinkertaistuessa ilmanvastus kasvaa noin nelinkertaiseksi.
 **Järkevyys:** Kartion massa on noin $5\,\text{g}$, ja $1\,\text{g}$:n massan paino on noin $0{,}01\,\text{N}$, joten paino on noin $0{,}05\,\text{N}$, ja ilmanvastus rajanopeudella on yhtä suuri. Raskaammalla kartiolla rajanopeus on suurempi, kuten aineisto näyttää: nopeudet kasvavat $0{,}72\,\text{m/s}$:sta $1{,}49\,\text{m/s}$:iin.
 
 ## fy4-14-L2-07
@@ -297,7 +297,7 @@ v alas
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$, ajat sekunteina ja massa kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** a) $a = \dfrac{15{,}5\,\text{m/s} - 33{,}0\,\text{m/s}}{1{,}5\,\text{s} - 0{,}5\,\text{s}} = -17{,}5\,\text{m/s}^2$ ja $$\begin{aligned} &F_\text{v} \\ &= 82{,}0\,\text{kg}\cdot(9{,}81\,\text{m/s}^2 \\ &+ 17{,}5\,\text{m/s}^2) \\ &= 82{,}0\,\text{kg}\cdot 27{,}31\,\text{m/s}^2 \\ &= 2239{,}42\,\text{N} \end{aligned}$$. b) $mg = 82{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 804{,}42\,\text{N}$, joten $F_\text{v} : mg = 2239{,}42\,\text{N} : 804{,}42\,\text{N} = 2{,}78$. c) $F_\text{v} = mg = 804{,}42\,\text{N}$.
 **Vastaus:** a) $2{,}2 \cdot 10^3\,\text{N}$ ylöspäin, kaksi merkitsevää numeroa, koska kiihtyvyys saadaan $1{,}0\,\text{s}$:n aikavälistä. b) Ilmanvastus on noin $2{,}8$ kertaa painon $804\,\text{N}$ suuruinen. Kokonaisvoima $\Sigma F = mg - F_\text{v} = -1435\,\text{N}$ osoittaa ylös, koska kiihtyvyys on ylös. Hyppääjä ei nouse, koska kokonaisvoima pienentää vain alaspäin suuntautuvaa nopeutta: nopeus on kaikissa taulukon kohdissa positiivinen alas. c) Ilmanvastus on noin $804\,\text{N}$, painon suuruinen. Nopeus pysyy vakiona, koska paino ja ilmanvastus kumoavat toisensa ja kokonaisvoima on nolla.
-**Järkevyys:** Ilmanvastus on kolmisen kertaa paino, joten kokonaisvoima on noin kaksi painoa ylöspäin ja kiihtyvyys noin $2g \approx 20\,\text{m/s}^2$. Laskettu $17{,}5\,\text{m/s}^2$ on tätä lähellä. Kun nopeus pienenee, ilmanvastus pienenee, kiihtyvyys lähestyy nollaa ja nopeus tasaantuu, kuten taulukon loppu näyttää.
+**Järkevyys:** Ilmanvastus on noin kolme kertaa painon suuruinen, joten ylöspäin osoittava kokonaisvoima on noin kaksi kertaa painon suuruinen ja kiihtyvyys noin $2g \approx 20\,\text{m/s}^2$. Laskettu $17{,}5\,\text{m/s}^2$ on tätä lähellä. Kun nopeus pienenee, ilmanvastus pienenee, kiihtyvyys lähestyy nollaa ja nopeus tasaantuu, kuten taulukon loppu näyttää.
 
 ## fy4-14-L3-05
 **Annettu:** $m = 0{,}0140\,\text{g}$, pudotuskorkeus $h = 1{,}50\,\text{km}$, nopeus Maan lähellä vakio $v = 8{,}0\,\text{m/s}$; pisara lähtee levosta ja liikkuu pystysuoraan; $g = 9{,}81\,\text{m/s}^2$
@@ -313,7 +313,7 @@ a 0
 **Muunnokset:** $m = 0{,}0140\,\text{g} = 1{,}40 \cdot 10^{-5}\,\text{kg}$ ja $h = 1{,}50\,\text{km} = 1500\,\text{m}$
 **Sijoitus:** a) $F_\text{v} = 1{,}40 \cdot 10^{-5}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 1{,}373 \cdot 10^{-4}\,\text{N}$. b) $v = \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1500\,\text{m}} = \sqrt{29430\,\text{m}^2/\text{s}^2} = 171{,}55\,\text{m/s}$
 **Vastaus:** a) $1{,}37 \cdot 10^{-4}\,\text{N}$ ylöspäin. b) $172\,\text{m/s}$, kolme merkitsevää numeroa kuten korkeudessa $1{,}50\,\text{km}$. c) Ilman ilmanvastusta nopeus olisi noin $620\,\text{km/h}$, yli $20$-kertainen todelliseen $8{,}0\,\text{m/s}$ nähden, ja pisara olisi vaarallinen. Pisaran pudotessa ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on painon suuruinen. Silloin kokonaisvoima on nolla ja nopeus pysyy vakiona. Pisaran paino on vain noin $1{,}4 \cdot 10^{-4}\,\text{N}$, joten pieni ilmanvastus riittää kumoamaan sen jo pienellä nopeudella.
-**Järkevyys:** Kiihtyvyydellä $g$ pisara saavuttaisi nopeuden $8{,}0\,\text{m/s}$ ajassa $$\begin{aligned} &8{,}0\,\text{m/s} : 9{,}81\,\text{m/s}^2 \\ &= 0{,}82\,\text{s} \end{aligned}$$ eli muutamassa metrissä, vaikka matkaa on $1500\,\text{m}$. Todellisuudessa ilmanvastus rajoittaa nopeuden jo heti alussa, joten pisara kulkee lähes koko matkan vakionopeudella ja putoaminen kestää noin $190\,\text{s}$. Tulos $171{,}55\,\text{m/s}$ on suuruusluokaltaan oikea, sillä $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
+**Järkevyys:** Kiihtyvyydellä $g$ pisara saavuttaisi nopeuden $8{,}0\,\text{m/s}$ ajassa $$\begin{aligned} &8{,}0\,\text{m/s} : 9{,}81\,\text{m/s}^2 \\ &= 0{,}82\,\text{s} \end{aligned}$$, jossa se putoaa vain muutaman metrin, vaikka matkaa on $1500\,\text{m}$. Todellisuudessa ilmanvastus rajoittaa nopeuden jo heti alussa, joten pisara kulkee lähes koko matkan vakionopeudella ja putoaminen kestää noin $190\,\text{s}$. Tulos $171{,}55\,\text{m/s}$ on suuruusluokaltaan oikea, sillä $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
 
 ## fy4-14-L1-09
 **Kysytty:** mitkä viidestä väitteestä ylös heitetystä ja korkealta pudotetusta lentopallosta ovat tosia.
@@ -339,7 +339,7 @@ F_v 623,3 ylös työntö @ala
 a alas
 v alas
 ```
-**Kuvaajan lukeminen:** Luetaan pisteet $(6{,}0\,\text{s};\, 40{,}4\,\text{m/s})$ ja $(10{,}0\,\text{s};\, 46{,}4\,\text{m/s})$, jotka ovat hetken $8{,}0\,\text{s}$ molemmin puolin. Nopeus kasvaa edelleen, joten kulmakerroin eli kiihtyvyys on positiivinen alas. Käyrän nousu loivenee: ensimmäisellä välillä $0 \ldots 2{,}0\,\text{s}$ kulmakerroin on noin $9{,}3\,\text{m/s}^2$ eli lähes $g$, mutta välillä $10 \ldots 12\,\text{s}$ vain noin $0{,}5\,\text{m/s}^2$.
+**Kuvaajan lukeminen:** Luetaan pisteet $(6{,}0\,\text{s};\, 40{,}4\,\text{m/s})$ ja $(10{,}0\,\text{s};\, 46{,}4\,\text{m/s})$, jotka ovat hetken $8{,}0\,\text{s}$ molemmin puolin. Nopeus kasvaa edelleen, joten kulmakerroin eli kiihtyvyys on positiivinen eli osoittaa alas. Käyrän nousu loivenee: ensimmäisellä välillä $0 \ldots 2{,}0\,\text{s}$ kulmakerroin on noin $9{,}3\,\text{m/s}^2$ eli lähes $g$, mutta välillä $10 \ldots 12\,\text{s}$ vain noin $0{,}5\,\text{m/s}^2$.
 **Kaava:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newtonin toinen laki: $\Sigma F = ma$, ja $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, joten $mg - F_\text{v} = ma$ ja $F_\text{v} = mg - ma = m(g - a)$
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$, ajat sekunteina ja massa kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** a) $a = \dfrac{46{,}4\,\text{m/s} - 40{,}4\,\text{m/s}}{10{,}0\,\text{s} - 6{,}0\,\text{s}} = 1{,}50\,\text{m/s}^2$ ja $$\begin{aligned} &F_\text{v} \\ &= 75{,}0\,\text{kg} \cdot (9{,}81\,\text{m/s}^2 \\ &- 1{,}50\,\text{m/s}^2) \\ &= 75{,}0\,\text{kg} \cdot 8{,}31\,\text{m/s}^2 \\ &= 623{,}25\,\text{N} \end{aligned}$$. b) Paino $G = mg = 75{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 735{,}75\,\text{N}$, joten $\dfrac{F_\text{v}}{G} = \dfrac{623{,}25\,\text{N}}{735{,}75\,\text{N}} = 0{,}847$

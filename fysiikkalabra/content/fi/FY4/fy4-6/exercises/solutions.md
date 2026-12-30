@@ -211,7 +211,7 @@ komponentit G
 ## fy4-6-L3-03
 **Annettu:** Maassa $\alpha = 30^\circ$ ja $a_\text{Maa} = 2{,}0\,\text{m/s}^2$ alas rinnettä, Kuussa sama rinne ja pinta, $g = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$; ilmanvastusta ei ole
 **Kysytty:** kiihtyvyys Kuussa $a_\text{Kuu}$ yksikössä $\text{m/s}^2$
-**Periaate:** Laatikko liukuu, joten siihen vaikuttaa liukukitka $\mu N$ rinnettä ylös. Kitkakerrointa ei anneta, mutta se on pinnan ominaisuus ja sama Maassa ja Kuussa. Maan kiihtyvyydestä saadaan $\mu$, ja Kuussa sama laki antaa uuden kiihtyvyyden. Kohtisuorassa suunnassa laatikko ei kiihdy.
+**Periaate:** Laatikko liukuu, joten siihen vaikuttaa liukukitka $\mu N$ rinnettä ylös. Kitkakerrointa ei anneta, mutta se on pinnan ominaisuus ja sama Maassa ja Kuussa. Laatikon kiihtyvyydestä Maassa saadaan $\mu$, ja Kuussa sama laki antaa uuden kiihtyvyyden. Kohtisuorassa suunnassa laatikko ei kiihdy.
 **Voimakuvio:** Laatikko suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja liukukitka $\overline{F}_\mu$ rinnettä ylös.
 ```voimakuvio
 pinta -30
@@ -225,8 +225,8 @@ komponentit G
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$, joten $a = g(\sin\alpha - \mu\cos\alpha)$. Maassa tästä saadaan $\mu = \tan\alpha - \dfrac{a_\text{Maa}}{g\cos\alpha}$. Kuussa sama laki antaa $a_\text{Kuu} = g_\text{Kuu}(\sin\alpha - \mu\cos\alpha)$. Koska sulkulauseke on sama molemmissa paikoissa, $a_\text{Kuu} = a_\text{Maa}\cdot\dfrac{g_\text{Kuu}}{g}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita, ja massa supistuu.
 **Sijoitus:** $\mu = \tan 30^\circ - \dfrac{2{,}0\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 30^\circ} = 0{,}577 - 0{,}235 = 0{,}342$, ja $$\begin{aligned} &a_\text{Kuu} \\ &= 1{,}62\,\text{m/s}^2\cdot(\sin 30^\circ \\ &- 0{,}342\cdot\cos 30^\circ) \\ &= 0{,}330\,\text{m/s}^2 \end{aligned}$$. Suoraan suhteesta: $2{,}0\,\text{m/s}^2\cdot\dfrac{1{,}62}{9{,}81} = 0{,}330\,\text{m/s}^2$
-**Vastaus:** $0{,}33\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten Maan kiihtyvyydessä $2{,}0\,\text{m/s}^2$.
-**Järkevyys:** Sekä paino että kitka ovat Kuussa noin kuudesosan Maan arvosta, joten myös kiihtyvyys on noin kuudesosa. Laatikko liukuu Kuussakin, koska ehto $\tan\alpha > \mu$ ei riipu putoamiskiihtyvyydestä.
+**Vastaus:** $0{,}33\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten laatikon kiihtyvyydessä Maassa, $2{,}0\,\text{m/s}^2$.
+**Järkevyys:** Sekä paino että kitka ovat Kuussa noin kuudesosa Maan arvosta, joten myös kiihtyvyys on noin kuudesosa. Laatikko liukuu Kuussakin, koska ehto $\tan\alpha > \mu$ ei riipu putoamiskiihtyvyydestä.
 
 ## fy4-6-L1-06
 **Kysytty:** lattian laatikkoon kohdistaman kitkavoiman suuruus, kun laatikko pysyy paikallaan
@@ -402,7 +402,7 @@ akselit 0
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$, ja tasaisella nopeudella $\overline{a} = \overline{0}$. $y$: $N - mg = 0$, joten $N = mg$. $x$: $F - F_\mu = 0$, ja $F_\mu = \mu N$, joten $F = \mu m g$
 **Muunnokset:** Massa on kilogrammoina ja kitkakerroin on yksikötön, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 0{,}014 \cdot 45\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 0{,}014 \cdot 441{,}5\,\text{N} = 6{,}18\,\text{N}$
-**Vastaus:** $6{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}014$. Kerroin $0{,}014$ on MAFY-taulukosta (*Kitkakertoimia*, teräs–jää, liukukitkakerroin); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $6{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}014$. Arvo $0{,}014$ löytyy MAFY-taulukosta *Kitkakertoimia* (teräs–jää, liukukitkakerroin); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Kelkan paino on noin $441\,\text{N}$, ja vetovoima on siitä vain noin $1{,}4\,\%$. Se sopii hyvin liukkaaseen teräs–jää-pariin. Jos kitkakerroin olisi puun ja lattian tapaan noin $0{,}3$, vetovoima olisi noin $130\,\text{N}$.
 
 ## fy4-6-L1-10

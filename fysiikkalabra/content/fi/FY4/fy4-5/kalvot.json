@@ -191,7 +191,7 @@
      "fig": "kalvo/push-fbd", "crop": "135 30 300 350"
     }
    ],
-   "notes": "Vertaa vetoon: sama voiman suuruus, eri suunta. Kysy ennen voimakuviota, mitkä voimat tulevat."
+   "notes": "Vertaa vetoon: sama voiman suuruus, eri suunta. Kysy ennen voimakuviota, mitkä voimat siihen piirretään."
   },
   {
    "type": "ennusta",

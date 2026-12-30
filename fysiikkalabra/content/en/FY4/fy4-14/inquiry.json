@@ -146,7 +146,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: mass and final speed",
-      "intro": "Test predictions 1 and 2. The initial state chooses the belly-down position and a parachute that is not opened. Change only the mass. Press *Start* and follow the graph and the free-body diagram throughout the jump. Record a measurement when the jump has ended. Try at least the masses $60\\,\\text{kg}$ and $100\\,\\text{kg}$.",
+      "intro": "Test predictions 1 and 2. Press *Set up*: the jumper is in the belly-down position and the parachute is not opened. Change only the mass. Press *Start* and follow the graph and the free-body diagram throughout the jump. Record a measurement when the jump has ended. Try at least the masses $60\\,\\text{kg}$ and $100\\,\\text{kg}$.",
       "initial": {
         "asento": "vatsa",
         "varjo": "ei",
@@ -216,7 +216,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the parachute opens",
-      "intro": "Test prediction 3. The initial state chooses the mass $80\\,\\text{kg}$ and the belly-down position. Change only the parachute setting. Make the jump first so that the parachute is not opened, and then so that it is opened at $20\\,\\text{s}$. When the parachute opens, choose *slow* and follow the free-body diagram and the velocity and acceleration arrows. Record a measurement from both jumps.",
+      "intro": "Test prediction 3. Press *Set up*: the mass is $80\\,\\text{kg}$ and the position is belly-down. Change only the parachute setting. Make the jump first so that the parachute is not opened, and then so that it is opened at $20\\,\\text{s}$. When the parachute opens, choose *slow* and follow the free-body diagram and the velocity and acceleration arrows. Record a measurement from both jumps.",
       "initial": {
         "m": "80",
         "asento": "vatsa",
@@ -288,7 +288,7 @@
       "type": "experiment",
       "title": "Experiment 3: position",
       "optional": true,
-      "intro": "Investigate how the position affects the fall. The initial state chooses the mass $80\\,\\text{kg}$ and a parachute that is not opened. Change only the position and record a measurement from both jumps after the jump has ended. Which position gives the greater final speed, and why?",
+      "intro": "Investigate how the position affects the fall. Press *Set up*: the mass is $80\\,\\text{kg}$ and the parachute is not opened. Change only the position and record a measurement from both jumps after the jump has ended. Which position gives the greater final speed, and why?",
       "initial": {
         "m": "80",
         "varjo": "ei",

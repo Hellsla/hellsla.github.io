@@ -66,7 +66,7 @@
 **Muunnokset:** $m = 46\,\text{g} = 0{,}046\,\text{kg}$ ja $\Delta t = 0{,}50\,\text{ms} = 0{,}00050\,\text{s}$
 **Sijoitus:** $F_\text{ka} = \dfrac{0{,}046\,\text{kg} \cdot 70\,\text{m/s}}{0{,}00050\,\text{s}} = \dfrac{3{,}22\,\text{kg}\cdot\text{m/s}}{0{,}00050\,\text{s}} = 6440\,\text{N}$
 **Vastaus:** $6{,}4\,\text{kN}$, kaksi merkitsevää numeroa kuten massassa $46\,\text{g}$, nopeudessa $70\,\text{m/s}$ ja ajassa $0{,}50\,\text{ms}$.
-**Järkevyys:** Pallon paino on vain $$\begin{aligned} &0{,}046\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 0{,}45\,\text{N} \end{aligned}$$, joten mailan voima on yli $10\,000$ kertaa suurempi ja painon jättäminen huomiotta oli perusteltua. Suuri voima on mahdollinen, koska se vaikuttaa vain puoli millisekuntia.
+**Järkevyys:** Pallon paino on vain $$\begin{aligned} &0{,}046\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 0{,}45\,\text{N} \end{aligned}$$, joten mailan voima on yli $10\,000$-kertainen painoon verrattuna ja painon jättäminen huomiotta oli perusteltua. Suuri voima on mahdollinen, koska se vaikuttaa vain puoli millisekuntia.
 
 ## fy4-9-L2-03
 **Annettu:** pallon massa $m = 60\,\text{g}$, tulonopeus $14\,\text{m/s}$ kohti seinää, lähtönopeus $11\,\text{m/s}$ poispäin seinästä
@@ -164,7 +164,7 @@ Väite, jonka mukaan liikemäärä osoittaa aina valittuun positiiviseen suuntaa
 **Muunnokset:** $6{,}0\,\text{ms} = 0{,}0060\,\text{s}$ ja $80\,\text{ms} = 0{,}080\,\text{s}$; liikemäärän muutoksen suuruus on $mv_0 = 0{,}50\,\text{kg} \cdot 0{,}80\,\text{m/s} = 0{,}40\,\text{kg}\cdot\text{m/s}$
 **Sijoitus:** a) $F_\text{ka} = \dfrac{0{,}40\,\text{kg}\cdot\text{m/s}}{0{,}0060\,\text{s}} = 67\,\text{N}$ ja b) $F_\text{ka} = \dfrac{0{,}40\,\text{kg}\cdot\text{m/s}}{0{,}080\,\text{s}} = 5{,}0\,\text{N}$
 **Vastaus:** b) $5{,}0\,\text{N}$; a-kohdassa metallipuskurin voima on $67\,\text{N}$. Tulokset ovat kahden merkitsevän numeron tarkkuudella kuten massa ja nopeus.
-**Järkevyys:** Aika on $80 : 6{,}0 \approx 13$ kertaa pidempi, joten voima on noin $13$ kertaa pienempi: $67\,\text{N} : 5{,}0\,\text{N} \approx 13$. Selitys c): impulssiperiaatteen mukaan kokonaisvoiman impulssi $F_\text{ka}\,\Delta t$ on yhtä suuri kuin liikemäärän muutos, ja se on kaikissa mittauksissa sama. Kun pehmeä puskuri pidentää pysähtymisaikaa $\Delta t$, tulon pitää pysyä samana, ja keskimääräinen voima pienenee.
+**Järkevyys:** Aika on $80 : 6{,}0 \approx 13$-kertainen, joten alkuperäinen voima on noin $13$ kertaa niin suuri: $67\,\text{N} : 5{,}0\,\text{N} \approx 13$. Selitys c): impulssiperiaatteen mukaan kokonaisvoiman impulssi $F_\text{ka}\,\Delta t$ on yhtä suuri kuin liikemäärän muutos, ja se on kaikissa mittauksissa sama. Kun pehmeä puskuri pidentää pysähtymisaikaa $\Delta t$, tulon pitää pysyä samana, ja keskimääräinen voima pienenee.
 
 Turvatyyny toimii samalla tavalla: se ei vähennä liikemäärän muutosta vaan pidentää pysähtymistä.
 
@@ -186,7 +186,7 @@ Turvatyyny toimii samalla tavalla: se ei vähennä liikemäärän muutosta vaan 
 **Kuvaajan lukeminen:** Pisteet yhdistetään murtoviivalla, jolloin alle jää kymmenen $10\,\text{ms}$ leveää puolisuunnikasta. Päätepisteissä $F = 0$, joten pinta-ala on $\Delta t$ kertaa sisäpisteiden summa $98{,}1\,\text{kN}$. Suurin voima on $17{,}4\,\text{kN}$.
 **Kaava:** Impulssi on kuvaajan pinta-ala, $I = \Delta t \cdot \Sigma F$. Impulssiperiaatteesta $-I = \Delta p = 0 - mv_0$, joten $v_0 = \dfrac{I}{m}$, missä $I$ on voiman impulssin suuruus. Jäykällä esteellä pysähtymisaika on $\Delta t_\text{e} = 25\,\text{ms}$ ja $I = F_\text{ka}\,\Delta t_\text{e}$, joten $F_\text{ka} = \dfrac{I}{\Delta t_\text{e}}$
 **Muunnokset:** $\Delta t = 10\,\text{ms} = 0{,}010\,\text{s}$, $98{,}1\,\text{kN} = 98\,100\,\text{N}$ ja $1\,\text{m/s} = 3{,}6\,\text{km/h}$
-**Sijoitus:** a) $I = 0{,}010\,\text{s} \cdot 98\,100\,\text{N} = 981\,\text{N}\cdot\text{s}$. b) $v_0 = \dfrac{981\,\text{N}\cdot\text{s}}{70\,\text{kg}} = 14{,}01\,\text{m/s} = 14{,}01 \cdot 3{,}6\,\text{km/h} = 50{,}45\,\text{km/h}$. c) Sama liikemäärän muutos pysäytettiin ajassa $\Delta t_\text{e} = 0{,}025\,\text{s}$: $F_\text{ka} = \dfrac{981\,\text{N}\cdot\text{s}}{0{,}025\,\text{s}} = 39\,240\,\text{N}$.
+**Sijoitus:** a) $I = 0{,}010\,\text{s} \cdot 98\,100\,\text{N} = 981\,\text{N}\cdot\text{s}$. b) $v_0 = \dfrac{981\,\text{N}\cdot\text{s}}{70\,\text{kg}} = 14{,}01\,\text{m/s} = 14{,}01 \cdot 3{,}6\,\text{km/h} = 50{,}45\,\text{km/h}$. c) Sama liikemäärän muutos tapahtuu ajassa $\Delta t_\text{e} = 0{,}025\,\text{s}$: $F_\text{ka} = \dfrac{981\,\text{N}\cdot\text{s}}{0{,}025\,\text{s}} = 39\,240\,\text{N}$.
 **Vastaus:** b) $50\,\text{km/h}$, kaksi merkitsevää numeroa kuten massassa $70\,\text{kg}$. Kohdissa a) ja c) impulssi on $9{,}8 \cdot 10^2\,\text{N}\cdot\text{s}$ ja jäykän esteen keskimääräinen voima $39\,\text{kN}$.
 **Järkevyys:** Nopeus $50\,\text{km/h}$ on tyypillinen törmäyskokeen nopeus. Turvatyynyn keskimääräinen voima $\dfrac{981\,\text{N}\cdot\text{s}}{0{,}100\,\text{s}} = 9{,}81\,\text{kN}$ on pienempi kuin suurin voima $17{,}4\,\text{kN}$, kuten pitääkin. Perustelu c): jäykällä esteellä keskimääräinen voima $39\,\text{kN}$ on yli kaksi kertaa turvatyynyn suurin voima, vaikka impulssi on sama. Turvatyyny pidentää pysähtymisen $25\,\text{ms}$:sta $100\,\text{ms}$:iin, joten voima on pienempi ja kuormittaa kehoa vähemmän.
 
@@ -213,7 +213,7 @@ $m v = 0{,}020\,\text{kg} \cdot 20\,\text{m/s}$, eli $m v = 0{,}40\,\text{kg}\cd
 
 $F_\text{ka} = \dfrac{0{,}40\,\text{kg}\cdot\text{m/s}}{0{,}0010\,\text{s}}$, eli $F_\text{ka} = 400\,\text{N}$
 
-Lähin vaihtoehto on $400\,\text{N}$. Järkevyys: raekiven paino on $0{,}020\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 0{,}20\,\text{N}$, noin $2000$ kertaa pienempi kuin katon voima, joten painon jättäminen huomiotta oli perusteltua. Muut vaihtoehdot syntyvät virheistä: $0{,}4\,\text{N}$, kun millisekunteja ei muunneta sekunneiksi, $4000\,\text{N}$, kun liikemäärän sijaan käytetään liike-energiaa $\tfrac{1}{2} m v^2 = 4{,}0\,\text{J}$, ja $400\,000\,\text{N}$, kun massa sijoitetaan grammoina.
+Lähin vaihtoehto on $400\,\text{N}$. Järkevyys: raekiven paino on $0{,}020\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 0{,}20\,\text{N}$, ja katon voima on noin $2000$ kertaa niin suuri, joten painon jättäminen huomiotta oli perusteltua. Muut vaihtoehdot syntyvät virheistä: $0{,}4\,\text{N}$, kun millisekunteja ei muunneta sekunneiksi, $4000\,\text{N}$, kun liikemäärän sijaan käytetään liike-energiaa $\tfrac{1}{2} m v^2 = 4{,}0\,\text{J}$, ja $400\,000\,\text{N}$, kun massa sijoitetaan grammoina.
 
 ## fy4-9-L2-08
 **Annettu:** kuvaajasta voima ajan funktiona; suurin voima $F_\text{max} = 900\,\text{N}$ ja kosketus päättyy hetkellä $\Delta t = 12\,\text{ms}$
@@ -271,7 +271,7 @@ d) Esimerkkimenetelmän virhelähteitä ovat nämä: jousen voima ei pysy vakion
 
 Toistot ja keskiarvo pienentävät satunnaisvirheen vaikutusta. Systemaattista virhettä pienennetään kalibroimalla laite tunnetuilla massoilla. Lisäksi kappale pidetään jäykkänä ja kiinni varressa, työnnöstä tehdään pidempi ja aika mitataan anturilla eikä sekuntikellolla.
 
-Massa on yhtälössä $m = \dfrac{F\,\Delta t}{\Delta v}$ tulo ja osamäärä. Siksi suhteellinen virhe suureessa $F$, $\Delta t$ tai $\Delta v$ aiheuttaa likimain yhtä suuren suhteellisen virheen massaan. Jos nopeuden muutokseksi luetaan $0{,}130\,\text{m/s}$, joka on $4\,\%$ liian suuri, massaksi tulee $77\,\text{kg}$ eli noin $4\,\%$ liian pieni.
+Massan yhtälössä $m = \dfrac{F\,\Delta t}{\Delta v}$ on vain tulo ja osamäärä. Siksi suhteellinen virhe suureessa $F$, $\Delta t$ tai $\Delta v$ aiheuttaa likimain yhtä suuren suhteellisen virheen massaan. Jos nopeuden muutokseksi luetaan $0{,}130\,\text{m/s}$, joka on $4\,\%$ liian suuri, massaksi tulee $77\,\text{kg}$ eli noin $4\,\%$ liian pieni.
 
 Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa, ja molemmat menetelmät antavat esimerkkiarvoilla saman tuloksen.
 
@@ -290,4 +290,4 @@ Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa, ja molemm
 
 **Vastaus:** $10^{4}\,\text{N}$. Perustelu: $v = \sqrt{2gh}$, $p = mv$ ja $F = \Delta p : \Delta t$.
 
-**Järkevyys:** Rajoilla $h = 0{,}8\ldots1{,}2\,\text{m}$ ja $\Delta t = 0{,}04\ldots0{,}06\,\text{s}$ voima on $4{,}6\cdot10^{3}\ldots8{,}5\cdot10^{3}\,\text{N}$, aina saman suuruusluokan sisällä. Voima on yhdeksänkertainen paino ($mg \approx 690\,\text{N}$). Jos polvet koukistuvat ja pysähtyminen kestää $0{,}5\,\text{s}$, kokonaisvoima on vain $620\,\text{N}$ (lattian voima noin $1{,}3\,\text{kN}$).
+**Järkevyys:** Rajoilla $h = 0{,}8\ldots1{,}2\,\text{m}$ ja $\Delta t = 0{,}04\ldots0{,}06\,\text{s}$ voima on $4{,}6\cdot10^{3}\ldots8{,}5\cdot10^{3}\,\text{N}$, aina saman suuruusluokan sisällä. Voima on noin yhdeksänkertainen painoon verrattuna ($mg \approx 690\,\text{N}$). Jos polvet koukistuvat ja pysähtyminen kestää $0{,}5\,\text{s}$, kokonaisvoima on vain $620\,\text{N}$ (lattian voima noin $1{,}3\,\text{kN}$).

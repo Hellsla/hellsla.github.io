@@ -82,10 +82,10 @@ Luvussa *Liike-energia, potentiaalienergia ja mekaaninen energia* opit, että ka
   <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
-Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee, ja juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa radan pintaa ja siis myös liikettä vastaan, joten se ei tee työtä. Siksi mekaaninen energia säilyy, kun vain paino tekee työtä, olipa rata kuinka mutkainen tahansa. Levosta lähteneen vaunun nopeus missä tahansa kohdassa riippuu silloin vain siitä, kuinka paljon alemmas se on lähtökohdasta laskeutunut, eikä radan muodosta tai vaunun massasta.
+Vain osa vaunuun vaikuttavista voimista muuttaa sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee, ja juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi tai liike-energiaa potentiaalienergiaksi. Radan tukivoima on kohtisuorassa radan pintaa ja siis myös liikettä vastaan, joten se ei tee työtä. Siksi mekaaninen energia säilyy, kun vain paino tekee työtä, olipa rata kuinka mutkainen tahansa. Levosta lähteneen vaunun nopeus missä tahansa kohdassa riippuu silloin vain siitä, kuinka paljon alemmas se on lähtökohdasta laskeutunut, eikä radan muodosta tai vaunun massasta.
 
 ```pysahdy
-Kaksi vaunua, joista toinen on kaksi kertaa raskaampi, lähtee levosta saman mäen huipulta kitkattomalle radalle. Kumpi on laakson pohjalla nopeampi?
+Kaksi vaunua, joista toinen on kaksi kertaa niin raskas kuin toinen, lähtee levosta saman mäen huipulta kitkattomalle radalle. Kumpi on laakson pohjalla nopeampi?
 ---
 Ne ovat yhtä nopeita. Nopeus riippuu vain siitä, kuinka paljon alemmas vaunu on laskeutunut, eikä massasta tai radan muodosta.
 ```
@@ -118,7 +118,7 @@ Tukivoima on kohtisuorassa liikettä vastaan, joten se ei tee työtä. Kitka vas
 ### Kitka muuttaa mekaanista energiaa sisäenergiaksi
 Todellisessa vuoristoradassa pyörien vierimisvastus ja ilmanvastus vastustavat liikettä koko matkan ajan. Ne tekevät negatiivista työtä, ja vaunun mekaaninen energia pienenee juuri tämän työn verran. Energia ei katoa, vaan se muuttuu pyörien, kiskojen ja ilman sisäenergiaksi, jolloin ne lämpenevät hieman. Kokonaisenergia säilyy aina. Mekaaninen energia säilyy vain, kun kitkaa ja ilmanvastusta ei ole tai ne ovat niin pieniä, että ne voi jättää huomiotta.
 
-Painon eli painovoiman ja kitkan eron muistat luvusta *Liike-energia, potentiaalienergia ja mekaaninen energia*: paino on **konservatiivinen voima**. Uutta on se, mitä tästä seuraa energian laskemiselle: painon tekemä työ riippuu vain korkeuserosta, joten palatessaan samalle korkeudelle kappale saa takaisin saman energian, kulki se mitä reittiä tahansa. Siksi painoon liittyy potentiaalienergia. Kitkan ja ilmanvastuksen tekemä negatiivinen työ kasvaa jokaisella kuljetulla metrillä, joten se riippuu reitistä. Tällaiselle **ei-konservatiiviselle voimalle** ei voi määritellä potentiaalienergiaa.
+Luvusta *Liike-energia, potentiaalienergia ja mekaaninen energia* muistat, miten paino eli painovoima ja kitka eroavat toisistaan: paino on **konservatiivinen voima**. Uutta on se, mitä tästä seuraa energian laskemiselle: painon tekemä työ riippuu vain korkeuserosta, joten palatessaan samalle korkeudelle kappale saa takaisin saman energian, kulki se mitä reittiä tahansa. Siksi painoon liittyy potentiaalienergia. Kitkan ja ilmanvastuksen tekemä negatiivinen työ kasvaa jokaisella kuljetulla metrillä, joten se riippuu reitistä. Tällaiselle **ei-konservatiiviselle voimalle** ei voi määritellä potentiaalienergiaa.
 
 ```pysahdy
 Auto jarruttaa pysähdyksiin. Mihin sen liike-energia muuttuu?

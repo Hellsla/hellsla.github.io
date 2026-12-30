@@ -12,7 +12,7 @@
     {
       "id": "fy4-15-L1-02",
       "level": 1,
-      "text": "Yksi kuutiometri vettä, jonka massa on $1000\\,\\text{kg}$, putoaa voimalaitoksen turbiinin läpi $24{,}0\\,\\text{m}$ korkeammalta yläaltaasta alaveteen. Kuinka paljon veden potentiaalienergia pienenee?",
+      "text": "Yksi kuutiometri vettä, jonka massa on $1000\\,\\text{kg}$, putoaa voimalaitoksen turbiinin läpi yläaltaasta alaveteen, jonka pinta on $24{,}0\\,\\text{m}$ alempana. Kuinka paljon veden potentiaalienergia pienenee?",
       "answer": 235.44,
       "unit": "kJ",
       "tolerance": 0.02
@@ -45,16 +45,16 @@
       "id": "fy4-15-L1-06",
       "level": 1,
       "core": true,
-      "text": "Kahdella vesivoimalalla on sama virtaama ja sama hyötysuhde, mutta toisen putouskorkeus on kaksinkertainen toiseen verrattuna. Voimalan teho on kaksinkertaisen putouksen voimalassa kaksinkertainen. Mikä seuraavista selittää tämän?",
+      "text": "Kahdella vesivoimalalla on sama virtaama ja sama hyötysuhde, mutta toisen putouskorkeus on kaksi kertaa niin suuri kuin toisen. Myös tämän voimalan teho on kaksi kertaa niin suuri kuin toisen. Mikä seuraavista selittää tämän?",
       "kind": [
         "concept"
       ],
-      "answer": "Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa.",
+      "answer": "Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Vesi virtaa korkeammalta pudotessaan kaksi kertaa nopeammin, joten turbiinin läpi kulkee kaksi kertaa enemmän vettä.",
+          "text": "Korkeammalta pudotessaan vesi virtaa kaksi kertaa niin nopeasti, joten turbiinin läpi kulkee kaksi kertaa niin paljon vettä.",
           "feedback": "Virtaama on tehtävässä kummallakin voimalalla sama, joten turbiinin läpi kulkee sekunnissa yhtä paljon vettä. Teho kasvaa, koska jokaisesta vesikilogrammasta saatava energia kasvaa."
         },
         {
@@ -62,7 +62,7 @@
           "feedback": "Veden massa ei muutu pudotessa. Sekunnissa turbiinin läpi kulkeva massa $\\rho Q$ on kummallakin voimalalla sama, ja ero syntyy siitä, että jokainen kilogramma menettää enemmän potentiaalienergiaa."
         },
         {
-          "text": "Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa.",
+          "text": "Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa.",
           "correct": true,
           "feedback": "Oikein: potentiaalienergian muutos on $mgh$, joten se on suoraan verrannollinen putouskorkeuteen $h$. Kun massa sekunnissa on sama ja korkeus kaksinkertainen, veden tuoma teho $\\rho Q g h$ ja samalla hyötysuhteella myös sähköteho kaksinkertaistuvat."
         },
@@ -83,7 +83,7 @@
     {
       "id": "fy4-15-L1-08",
       "level": 1,
-      "text": "Tuulivoimalan roottorin läpi virtaa tietyn hetken kuluessa ilmaa, jonka massa on $2{,}50\\cdot 10^{3}\\,\\text{kg}$ ja nopeus $12{,}0\\,\\text{m/s}$. Kuinka suuri on tämän ilman liike-energia?",
+      "text": "Tuulivoimalan roottorin läpi virtaa tietyssä ajassa ilmaa, jonka massa on $2{,}50\\cdot 10^{3}\\,\\text{kg}$ ja nopeus $12{,}0\\,\\text{m/s}$. Kuinka suuri on tämän ilman liike-energia?",
       "answer": 180.0,
       "unit": "kJ",
       "tolerance": 0.02
@@ -184,7 +184,7 @@
     {
       "id": "fy4-15-L2-06",
       "level": 2,
-      "text": "Taulukko on esimerkkiaineisto joen keskivirtaamasta $Q$ pienvesivoimalan kohdalla huhtikuusta syyskuuhun. Voimalan putouskorkeus on $9{,}0\\,\\text{m}$ ja hyötysuhde $0{,}85$.\n\nOletetaan, että koko virtaama kulkee turbiinin läpi, putouskorkeus ja hyötysuhde pysyvät vakioina ja jokaisessa kuukaudessa on $30$ vuorokautta.\n\na) Laske voimalan tuottama sähköenergia huhtikuusta syyskuuhun yhteensä gigawattitunteina.\n\nb) Kuinka monta kertaa suurempi sähköteho voimalalla on toukokuussa kuin elokuussa? Selitä taulukon avulla, miksi voimalan tuotanto vaihtelee vuoden aikana.\n\nVastauskenttään tulee kohdan a) tulos.",
+      "text": "Taulukko on esimerkkiaineisto joen keskivirtaamasta $Q$ pienvesivoimalan kohdalla huhtikuusta syyskuuhun. Voimalan putouskorkeus on $9{,}0\\,\\text{m}$ ja hyötysuhde $0{,}85$.\n\nOletetaan, että koko virtaama kulkee turbiinin läpi, putouskorkeus ja hyötysuhde pysyvät vakioina ja jokaisessa kuukaudessa on $30$ vuorokautta.\n\na) Laske voimalan tuottama sähköenergia huhtikuusta syyskuuhun yhteensä gigawattitunteina.\n\nb) Kuinka moninkertainen voimalan sähköteho on toukokuussa elokuuhun verrattuna? Selitä taulukon avulla, miksi voimalan tuotanto vaihtelee vuoden aikana.\n\nVastauskenttään tulee kohdan a) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -252,11 +252,11 @@
       "choices": [
         {
           "text": "$20\\,\\text{kW}$",
-          "feedback": "Tulos syntyy, kun teho lasketaan verrannolliseksi nopeuteen $v$. Silloin mukana on vain häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman massa $\\rho A v$, mutta myös ilmakilogramman liike-energia $\\tfrac{1}{2}v^2$ kasvaa nopeuden mukana, joten $P \\propto v^3$. Kun nopeus on $10\\,\\text{m/s}$, lukuarvo $10^3$ on $100$ kertaa $10$."
+          "feedback": "Tulos syntyy, kun teho lasketaan verrannolliseksi nopeuteen $v$. Silloin mukana on vain sen ilman massa $\\rho A v$, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi, mutta myös ilmakilogramman liike-energia $\\tfrac{1}{2}v^2$ kasvaa nopeuden mukana, joten $P \\propto v^3$. Kun nopeus on $10\\,\\text{m/s}$, lukuarvo $10^3$ on $100$ kertaa niin suuri kuin $10$."
         },
         {
           "text": "$0{,}2\\,\\text{MW}$",
-          "feedback": "Tulos syntyy, kun teho lasketaan verrannolliseksi neliöön $v^2$. Silloin mukana on vain ilmakilogramman liike-energia $\\tfrac{1}{2}v^2$, mutta myös häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman massa $\\rho A v$ kasvaa nopeuden mukana, joten $P \\propto v^3$."
+          "feedback": "Tulos syntyy, kun teho lasketaan verrannolliseksi neliöön $v^2$. Silloin mukana on vain ilmakilogramman liike-energia $\\tfrac{1}{2}v^2$, mutta myös sen ilman massa $\\rho A v$, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi, kasvaa nopeuden mukana, joten $P \\propto v^3$."
         },
         {
           "text": "$2\\,\\text{MW}$",
@@ -286,7 +286,7 @@
     {
       "id": "fy4-15-L2-10",
       "level": 2,
-      "text": "Kuvaajassa on tuulivoimalan valmistajan ilmoittama tehokäyrä pisteinä. Tuulen nopeus kasvaa arvosta $9\\,\\text{m/s}$ arvoon $12\\,\\text{m/s}$. Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka monta kertaa suuremmaksi teho kasvaa. Vertaa tulosta arvoon, jonka antaisi teho verrannollisena nopeuden kolmanteen potenssiin, ja selitä ero.",
+      "text": "Kuvaajassa on tuulivoimalan valmistajan ilmoittama tehokäyrä pisteinä. Tuulen nopeus kasvaa arvosta $9\\,\\text{m/s}$ arvoon $12\\,\\text{m/s}$. Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka moninkertaiseksi teho kasvaa. Vertaa tulosta arvoon, jonka saisit, jos teho olisi verrannollinen nopeuden kolmanteen potenssiin, ja selitä ero.",
       "figure": "fy4-15/tehokayra-pisteet",
       "answer": 1.6,
       "unit": "",
@@ -301,7 +301,7 @@
     {
       "id": "fy4-15-L2-11",
       "level": 2,
-      "text": "Tuuli puhaltaa nopeudella $50\\,\\text{km/h}$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Arvioi ensin päässä, minkä suuruusluokan teho on tuulessa yhden neliömetrin läpi virtaavalla ilmalla.",
+      "text": "Tuuli puhaltaa nopeudella $50\\,\\text{km/h}$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Arvioi ensin päässä, mitä suuruusluokkaa yhden neliömetrin läpi virtaavan ilman teho on.",
       "kind": [
         "model",
         "reasoning"
@@ -328,7 +328,7 @@
           "feedback": "Tämä syntyy, jos nopeus $50$ sijoitetaan kaavaan kilometreinä tunnissa: $0{,}5 \\cdot 1{,}29 \\cdot 50^3 \\approx 8{,}1\\cdot10^{4}\\,\\text{W}$. Nopeus on muunnettava, $50\\,\\text{km/h} = 13{,}9\\,\\text{m/s}$, ja kolmas potenssi kasvattaa virheen $3{,}6^3 \\approx 47$-kertaiseksi."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Nopeus muunnetaan metreiksi sekunnissa ja teho lasketaan kaavalla $P = \\tfrac{1}{2}\\rho A v^3$.",
@@ -345,7 +345,7 @@
         },
         {
           "text": "Teho on liike-energia $\\tfrac{1}{2}mv^2$, ja massaksi otetaan ilmamäärä $\\rho A$ neliömetrin kohdalla.",
-          "feedback": "$\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ on voiman yksikköä, ei tehoa. Massa ei ole $\\rho A$ vaan sekunnissa neliömetrin läpi kulkeva massa $\\rho A v$, ja siksi teho on $\\tfrac{1}{2}\\rho A v^3 \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$."
+          "feedback": "Lausekkeen $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ yksikkö on voiman yksikkö, ei tehon. Massa ei ole $\\rho A$ vaan sekunnissa neliömetrin läpi kulkeva massa $\\rho A v$, ja siksi teho on $\\tfrac{1}{2}\\rho A v^3 \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$."
         }
       ]
     }
@@ -354,7 +354,7 @@
     {
       "id": "fy4-15-L3-01",
       "level": 3,
-      "text": "Tuulen keskinopeus voimalan kohdalla kasvaa $6{,}0\\,\\text{m/s}$:sta $9{,}0\\,\\text{m/s}$:iin, kun voimala rakennetaan korkeammalle tornille. Hyötysuhde pysyy samana, ja voimala ei saavuta nimellistehoaan. Kuinka monta kertaa suurempi on voimalan sähköteho voimakkaammalla tuulella?",
+      "text": "Tuulen keskinopeus voimalan kohdalla kasvaa $6{,}0\\,\\text{m/s}$:sta $9{,}0\\,\\text{m/s}$:iin, kun voimalan torni rakennetaan korkeammaksi. Hyötysuhde pysyy samana, ja voimala ei saavuta nimellistehoaan. Kuinka moninkertaiseksi voimalan sähköteho kasvaa?",
       "answer": 3.375,
       "unit": "",
       "tolerance": 0.02
@@ -362,7 +362,7 @@
     {
       "id": "fy4-15-L3-02",
       "level": 3,
-      "text": "Vanhan tuulivoimalan roottorin halkaisija on $82\\,\\text{m}$, uuden $162\\,\\text{m}$. Kuinka monta kertaa suuremman sähkötehon uusi voimala saa samalla tuulen nopeudella, kun hyötysuhde on sama ja kumpikaan ei saavuta nimellistehoaan?",
+      "text": "Vanhan tuulivoimalan roottorin halkaisija on $82\\,\\text{m}$, uuden $162\\,\\text{m}$. Kuinka moninkertainen uuden voimalan sähköteho on vanhaan verrattuna samalla tuulen nopeudella, kun hyötysuhde on sama ja kumpikaan ei saavuta nimellistehoaan?",
       "answer": 3.903034,
       "unit": "",
       "tolerance": 0.02
@@ -424,7 +424,7 @@
     {
       "id": "fy4-15-L3-05",
       "level": 3,
-      "text": "Tuulivoimapuiston sähköntuotanto ylittää yöllä kulutuksen. Taulukko on esimerkkiaineisto puiston ylijäämätehosta kuuden peräkkäisen tunnin ajalta; teho on kunkin tunnin keskiarvo.\n\nYlijäämäsähkö käytetään pumppaamaan vettä ala-altaasta yläaltaaseen, joka on $85{,}0\\,\\text{m}$ korkeammalla. Pumppujen hyötysuhde on $0{,}800$ eli $80{,}0\\,\\%$ sähköenergiasta muuttuu veden potentiaalienergiaksi. Oletetaan, että koko vesimäärä nostetaan korkeuseron $85{,}0\\,\\text{m}$ verran. Yläaltaan tilavuus on $1{,}20\\cdot 10^{6}\\,\\text{m}^3$.\n\na) Kuinka suuri tilavuus vettä saadaan pumpattua yläaltaaseen kuuden tunnin aikana?\n\nb) Mahtuuko vesi yläaltaaseen?\n\nc) Kuinka monta tuntia varastoitu potentiaalienergia riittäisi $40{,}0\\,\\text{MW}$:n kulutukselle, kun turbiinin ja generaattorin häviöt jätetään tässä huomiotta? Perustele, miksi pumppuvoimala sopii hyvin tuulivoiman rinnalle.\n\nVastauskenttään tulee kohdan a) tulos.",
+      "text": "Tuulivoimapuiston sähköntuotanto ylittää yöllä kulutuksen. Taulukko on esimerkkiaineisto puiston ylijäämätehosta kuuden peräkkäisen tunnin ajalta; teho on kunkin tunnin keskiarvo.\n\nYlijäämäsähkö käytetään pumppaamaan vettä ala-altaasta yläaltaaseen, joka on $85{,}0\\,\\text{m}$ korkeammalla. Pumppujen hyötysuhde on $0{,}800$ eli $80{,}0\\,\\%$ sähköenergiasta muuttuu veden potentiaalienergiaksi. Oletetaan, että koko vesimäärä nostetaan korkeuseron $85{,}0\\,\\text{m}$ verran. Yläaltaan tilavuus on $1{,}20\\cdot 10^{6}\\,\\text{m}^3$.\n\na) Kuinka suuri tilavuus vettä saadaan pumpattua yläaltaaseen kuuden tunnin aikana?\n\nb) Mahtuuko vesi yläaltaaseen?\n\nc) Kuinka monta tuntia varastoitu potentiaalienergia riittäisi $40{,}0\\,\\text{MW}$:n kulutukseen, kun turbiinin ja generaattorin häviöt jätetään tässä huomiotta? Perustele, miksi pumppuvoimala sopii hyvin tuulivoiman rinnalle.\n\nVastauskenttään tulee kohdan a) tulos.",
       "kind": [
         "data",
         "model",

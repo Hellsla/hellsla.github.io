@@ -370,7 +370,7 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: pallon paino on noin $0{,}57\\,\\text{N}$, noin $1500$ kertaa pienempi. Etumerkkivirhe $35 - 25$ antaisi vain $145\\,\\text{N}$."
+   "notes": "Järkevyys: pallon paino on noin $0{,}57\\,\\text{N}$, ja mailan voima on noin $1500$ kertaa niin suuri. Etumerkkivirhe $35 - 25$ antaisi vain $145\\,\\text{N}$."
   },
   {
    "type": "pohdi",

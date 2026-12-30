@@ -153,7 +153,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kohtaaminen vastakkain",
-      "intro": "Testaa ennuste 1. Alkutila valitsee tapauksen 1, jossa kappaleet liikkuvat toisiaan kohti. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 5{,}0\\,\\text{s}$ ja $t = 10\\,\\text{s}$. Etsi hetki, jolloin kappaleet ovat samassa paikassa.",
+      "intro": "Testaa ennuste 1. Paina *Alkutila*: näet tapauksen 1. Siinä kappaleet liikkuvat toisiaan kohti. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 5{,}0\\,\\text{s}$ ja $t = 10\\,\\text{s}$. Etsi hetki, jolloin kappaleet ovat samassa paikassa.",
       "initial": {
         "tapaus": "1",
         "t": 0
@@ -213,7 +213,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: auto lähtee levosta",
-      "intro": "Testaa ennusteet 2 ja 3. Alkutila valitsee tapauksen 3. Siinä auto lähtee levosta ja pyöräilijä on $16\\,\\text{m}$ edellä. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 3{,}0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 12\\,\\text{s}$. Etsi hetki, jolloin kappaleet ovat samassa paikassa. Katso myös, mitä etumatkalle tapahtuu.",
+      "intro": "Testaa ennusteet 2 ja 3. Paina *Alkutila*: näet tapauksen 3. Siinä auto lähtee levosta ja pyöräilijä on $16\\,\\text{m}$ edellä. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 3{,}0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 12\\,\\text{s}$. Etsi hetki, jolloin kappaleet ovat samassa paikassa. Katso myös, mitä etumatkalle tapahtuu.",
       "initial": {
         "tapaus": "3",
         "t": 0

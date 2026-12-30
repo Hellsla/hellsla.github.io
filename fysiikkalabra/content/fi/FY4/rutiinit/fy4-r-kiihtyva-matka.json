@@ -4,14 +4,14 @@
  "variantit": {
   "alkunopeus": {
    "tilanne": {
-    "auto": "Auton nopeus on ${{v0}}\\,\\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
-    "pyora": "Pyöräilijän nopeus on ${{v0}}\\,\\text{m/s}$, ja hän kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
-    "raitiovaunu": "Raitiovaunun nopeus on ${{v0}}\\,\\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$."
+    "auto": "Auton nopeus on ${{v0}}\\,\\text{m/s}$, ja se kiihdyttää ${{t}}\\,\\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$.",
+    "pyora": "Pyöräilijän nopeus on ${{v0}}\\,\\text{m/s}$, ja hän kiihdyttää ${{t}}\\,\\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$.",
+    "raitiovaunu": "Raitiovaunun nopeus on ${{v0}}\\,\\text{m/s}$, ja se kiihdyttää ${{t}}\\,\\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$."
    },
-   "kysymys": "Kuinka pitkän matkan se kulkee tänä aikana?",
+   "kysymys": "Kuinka pitkä on tänä aikana kuljettu matka?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: alkunopeus $v_0={{v0}}\\,\\text{m/s}$, kiihtyvyys $a={{acc}}\\,\\text{m/s}^2$ ja aika $t={{t}}\\,\\text{s}$. Kysytty: matka $s$.",
-    "**Periaate.** Tasaisesti kiihtyvässä liikkeessä matka on $(t, v)$-kuvaajan alle jäävä ala: alkunopeuden suorakulmio ja nopeuden kasvun kolmio.",
+    "**Periaate.** Tasaisesti kiihtyvässä liikkeessä matka on $(t, v)$-kuvaajan alle jäävä ala: alkunopeutta vastaavan suorakulmion ja nopeuden kasvua vastaavan kolmion alojen summa.",
     "**Kaava.** $s=v_0t+\\dfrac{1}{2}at^2$",
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m/s}$, $\\text{m/s}^2$ ja $\\text{s}$.",
     "**Sijoitus.** $s={{v0}}\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}+\\dfrac{1}{2}\\cdot {{acc}}\\,\\text{m/s}^2\\cdot({{t}}\\,\\text{s})^2$",
@@ -22,14 +22,14 @@
   },
   "levosta": {
    "tilanne": {
-    "auto": "Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
-    "pyora": "Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
-    "kelkka": "Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$."
+    "auto": "Auto lähtee levosta ja kiihdyttää ${{t}}\\,\\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$.",
+    "pyora": "Pyöräilijä lähtee levosta ja kiihdyttää ${{t}}\\,\\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$.",
+    "kelkka": "Kelkka lähtee levosta mäestä ja kiihtyy ${{t}}\\,\\text{s}$:n ajan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$."
    },
-   "kysymys": "Kuinka pitkän matkan se kulkee tänä aikana?",
+   "kysymys": "Kuinka pitkä on tänä aikana kuljettu matka?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: alkunopeus $v_0=0$, kiihtyvyys $a={{acc}}\\,\\text{m/s}^2$ ja aika $t={{t}}\\,\\text{s}$. Kysytty: matka $s$.",
-    "**Periaate.** Kappale lähtee levosta, joten alkunopeus on nolla. Matka on $(t, v)$-kuvaajan alle jäävä kolmion ala.",
+    "**Periaate.** Kappale lähtee levosta, joten alkunopeus on nolla. Matka on $(t, v)$-kuvaajan alle jäävän kolmion ala.",
     "**Kaava.** $s=v_0t+\\dfrac{1}{2}at^2=\\dfrac{1}{2}at^2$",
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m/s}^2$ ja $\\text{s}$.",
     "**Sijoitus.** $s=\\dfrac{1}{2}\\cdot {{acc}}\\,\\text{m/s}^2\\cdot({{t}}\\,\\text{s})^2$",
@@ -39,9 +39,9 @@
   },
   "aika": {
    "tilanne": {
-    "auto": "Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ matkan ${{s}}\\,\\text{m}$.",
-    "pyora": "Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ matkan ${{s}}\\,\\text{m}$.",
-    "kelkka": "Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ matkan ${{s}}\\,\\text{m}$."
+    "auto": "Auto lähtee levosta ja kiihdyttää ${{s}}\\,\\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$.",
+    "pyora": "Pyöräilijä lähtee levosta ja kiihdyttää ${{s}}\\,\\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$.",
+    "kelkka": "Kelkka lähtee levosta mäestä ja kiihtyy ${{s}}\\,\\text{m}$:n matkan tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$."
    },
    "kysymys": "Kuinka kauan tähän matkaan kuluu?",
    "ratkaisu": [
@@ -57,9 +57,9 @@
  },
  "virheet": {
   "km-puoli": "Puolikas jäi pois. Kiihtyvän osan ala on kolmio, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
-  "km-nelio": "Aika jäi neliöimättä. Kiihtyvän osan termi on $\\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kertautuu vielä ajalla.",
+  "km-nelio": "Aika jäi neliöimättä. Kiihtyvän osan termi on $\\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kerrotaan vielä ajalla.",
   "km-v0": "Alkunopeus puuttuu. Kappaleella on jo alussa nopeus, joten matkaan kuuluu myös suorakulmio $v_0t$.",
-  "kl-puoli": "Puolikas jäi pois. Levosta lähtevän matka on kolmion ala, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
+  "kl-puoli": "Puolikas jäi pois. Levosta lähtevän kappaleen matka on kolmion ala, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
   "kl-nelio": "Aika jäi neliöimättä. Matka on $\\dfrac{1}{2}at^2$, jossa aika on toisessa potenssissa.",
   "ka-juuri": "Neliöjuuri puuttuu. Yhtälöstä saadaan $t^2$, ja aika on sen neliöjuuri.",
   "ka-kaksi": "Kerroin 2 puuttuu. Yhtälöstä $s=\\dfrac12at^2$ saadaan $t^2=\\dfrac{2s}{a}$."

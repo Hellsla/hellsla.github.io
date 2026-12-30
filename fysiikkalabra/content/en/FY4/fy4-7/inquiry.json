@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: initial speed and rise height",
-      "intro": "Test prediction 1. The initial state sets the mass to $m = 1.0\\,\\text{kg}$ and the ramp to gentle without friction, and locks them. Set the initial speed to $v_0 = 1.0\\,\\text{m/s}$, press *Start* and wait until the cart has returned to the foot of the ramp. Record the measurement. Repeat with speeds $2.0\\,\\text{m/s}$ and $3.0\\,\\text{m/s}$.",
+      "intro": "Test prediction 1. Press *Set up*: the mass is $m = 1.0\\,\\text{kg}$ and the ramp is gentle and frictionless. You cannot change these in this experiment. Set the initial speed to $v_0 = 1.0\\,\\text{m/s}$, press *Start* and wait until the cart has returned to the foot of the ramp. Record the measurement. Repeat with speeds $2.0\\,\\text{m/s}$ and $3.0\\,\\text{m/s}$.",
       "initial": {
         "v0": 1,
         "m": "1",
@@ -194,7 +194,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: gentle and steep ramp",
-      "intro": "Test prediction 2. The initial state sets $v_0 = 3.0\\,\\text{m/s}$, $m = 1.0\\,\\text{kg}$ and a frictionless ramp, and locks them. Run the cart on the gentle ramp and record the measurement when the cart has returned to the foot of the ramp. Then switch to the steep ramp, run and record again.",
+      "intro": "Test prediction 2. Press *Set up*: $v_0 = 3.0\\,\\text{m/s}$, $m = 1.0\\,\\text{kg}$ and the ramp is frictionless. You cannot change these in this experiment. Run the cart on the gentle ramp and record the measurement when the cart has returned to the foot of the ramp. Then switch to the steep ramp, run and record again.",
       "initial": {
         "v0": 3,
         "m": "1",
@@ -267,7 +267,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: friction",
-      "intro": "The initial state sets $v_0 = 3.0\\,\\text{m/s}$, $m = 1.0\\,\\text{kg}$ and the gentle ramp, and locks them. First run without friction and record the measurement when the cart has returned. Then choose small friction, run again and record. Also watch the grey bar during the run.",
+      "intro": "Press *Set up*: $v_0 = 3.0\\,\\text{m/s}$, $m = 1.0\\,\\text{kg}$ and the ramp is gentle. You cannot change these in this experiment. First run without friction and record the measurement when the cart has returned. Then choose small friction, run again and record. Also watch the grey bar during the run.",
       "initial": {
         "v0": 3,
         "m": "1",
@@ -344,7 +344,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 4: mass",
-      "intro": "The initial state sets $v_0 = 3.0\\,\\text{m/s}$ and the gentle ramp without friction, and locks them. Run the cart with three masses $0.50\\,\\text{kg}$, $1.0\\,\\text{kg}$ and $2.0\\,\\text{kg}$ and record after each run. How does the mass affect the rise height and the kinetic energy?",
+      "intro": "Press *Set up*: $v_0 = 3.0\\,\\text{m/s}$ and the ramp is gentle and frictionless. You cannot change these in this experiment. Run the cart with three masses $0.50\\,\\text{kg}$, $1.0\\,\\text{kg}$ and $2.0\\,\\text{kg}$ and record after each run. How does the mass affect the rise height and the kinetic energy?",
       "initial": {
         "v0": 3,
         "m": "0.5",

@@ -29,7 +29,7 @@ Kuviossa B on keksitty voima $\overline{F}$ liikkeen suuntaan, vaikka mikään e
 **Perustelu:** Laatikko pysyy paikallaan, joten siihen vaikuttavien vaakasuorien voimien summa on nolla: lepokitka on yhtä suuri kuin työntövoima eli $120\,\text{N}$ ja vastakkaissuuntainen. Lauseke $$\begin{aligned} \mu_0 N &= 0{,}50 \cdot 40\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \\ &\approx 196\,\text{N} \end{aligned}$$ on täysin kehittynyt lepokitka eli lähtökitka, ei lepokitkan arvo tässä tilanteessa. $392\,\text{N}$ on laatikon paino, ja $0\,\text{N}$ olisi oikein vain, jos laatikkoa ei työnnettäisi.
 
 ### g)
-**Perustelu:** Mekaanisen energian säilymisestä $mgh = \tfrac{1}{2}mv^2$, joten $v = \sqrt{2gh}$. Nopeus on verrannollinen korkeuden neliöjuureen: nelinkertainen korkeus antaa $\sqrt{4} = 2$ kertaa suuremman nopeuden eli $2v$. Vastaus $4v$ syntyy, jos nopeuden luullaan olevan verrannollinen korkeuteen; nelinkertainen on liike-energia, ei nopeus. Nopeus $\sqrt{2}\,v$ vastaisi kaksinkertaista korkeutta.
+**Perustelu:** Mekaanisen energian säilymisestä $mgh = \tfrac{1}{2}mv^2$, joten $v = \sqrt{2gh}$. Nopeus on verrannollinen korkeuden neliöjuureen: nelinkertainen korkeus antaa $\sqrt{4} = 2$ kertaa niin suuren nopeuden eli $2v$. Vastaus $4v$ syntyy, jos nopeuden luullaan olevan verrannollinen korkeuteen; nelinkertainen on liike-energia, ei nopeus. Nopeus $\sqrt{2}\,v$ vastaisi kaksinkertaista korkeutta.
 
 ### h)
 **Perustelu:** Voiman impulssi on $(t, F)$-kuvaajan alle jäävä pinta-ala eli kolmion ala $$\begin{aligned} &\tfrac{1}{2} \cdot 1500\,\text{N} \cdot 0{,}0080\,\text{s} \\ &= 6{,}0\,\text{N}\cdot\text{s} \end{aligned}$$. Impulssi on pallon liikemäärän muutos, joten $v = \dfrac{6{,}0\,\text{N}\cdot\text{s}}{0{,}43\,\text{kg}} \approx 14\,\text{m/s}$. Vastaus $28\,\text{m/s}$ syntyy, jos impulssiksi otetaan huippuvoiman ja keston tulo ilman kerrointa $\tfrac{1}{2}$, ja $14\,000\,\text{m/s}$, jos millisekunteja ei muunneta sekunneiksi. Vastaus $2{,}6\,\text{m/s}$ syntyy, jos impulssi kerrotaan massalla eikä jaeta sillä.
@@ -205,7 +205,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 **Kaava:** $\Sigma F = ma$ ja $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma$ $\quad\Rightarrow\quad a = \mu g$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $a = 0{,}30 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \approx 2{,}9\,\tfrac{\text{m}}{\text{s}^2}$
-**Vastaus:** Laatikkoon vaikuttavat paino alas, tukivoima ylös ja liukukitka taaksepäin; eteenpäin osoittavaa voimaa ei ole. Laatikko hidastuu tien suhteen noin $2{,}9\,\text{m/s}^2$, vähemmän kuin auto. Newtonin I lain mukaan laatikko jatkaisi liikettään ennallaan ilman voimia, ja kitka hidastaa sitä vain osittain. Auto hidastuu laatikon alta nopeammin, joten lavan suhteen laatikko liikkuu eteenpäin, vaikka mikään ei työnnä sitä.
+**Vastaus:** Laatikkoon vaikuttavat paino alas, tukivoima ylös ja liukukitka taaksepäin; eteenpäin osoittavaa voimaa ei ole. Laatikon hidastuvuus tien suhteen on noin $2{,}9\,\text{m/s}^2$ eli pienempi kuin auton. Newtonin I lain mukaan laatikko jatkaisi liikettään ennallaan ilman voimia, ja kitka hidastaa sitä vain osittain. Auto hidastuu laatikon alta nopeammin, joten lavan suhteen laatikko liikkuu eteenpäin, vaikka mikään ei työnnä sitä.
 **Järkevyys:** Liukukitka on pienempi kuin lähtökitka, joten liukuvan laatikon hidastuvuus on pienempi kuin b-kohdan $3{,}9\,\text{m/s}^2$, kuten pitääkin.
 
 ### Yleisiä virheitä
@@ -243,7 +243,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 ### c)
 **Kysytty:** kumpi mittaus vaikuttaa epävarmuuteen enemmän, ja miten mittausta voi parantaa
 **Periaate:** Verrataan suhteellisia epävarmuuksia. Kun suure on lausekkeessa toisessa potenssissa, sen suhteellinen epävarmuus vaikuttaa tulokseen kaksinkertaisena.
-**Mallivastaus:** Nopeuden suhteellinen epävarmuus on $\tfrac{0{,}03}{1{,}50} = 2\,\%$ ja matkan $\tfrac{0{,}01}{0{,}46} \approx 2\,\%$, eli ne ovat yhtä suuret. Nopeus on kuitenkin lausekkeessa $\mu = \tfrac{v^2}{2gs}$ toisessa potenssissa, joten sen osuus kertoimen epävarmuudesta on noin $4\,\%$, kaksi kertaa matkan osuus.
+**Mallivastaus:** Nopeuden suhteellinen epävarmuus on $\tfrac{0{,}03}{1{,}50} = 2\,\%$ ja matkan $\tfrac{0{,}01}{0{,}46} \approx 2\,\%$, eli ne ovat yhtä suuret. Nopeus on kuitenkin lausekkeessa $\mu = \tfrac{v^2}{2gs}$ toisessa potenssissa, joten sen osuus kertoimen epävarmuudesta on noin $4\,\%$ eli kaksi kertaa niin suuri kuin matkan osuus.
 
 Siksi kannattaa parantaa nopeuden mittausta: mitataan valoportin katkaisijan pituus tarkemmin, toistetaan mittaus useita kertoja ja käytetään keskiarvoa, tai määritetään nopeus videoanalyysillä. Toistoista näkee myös satunnaisen hajonnan.
 
@@ -273,7 +273,7 @@ Siksi kannattaa parantaa nopeuden mittausta: mitataan valoportin katkaisijan pit
 **Muunnokset:** Massat voi sijoittaa tonneina, koska yksikkö supistuu: $24\,\text{t} = 24\,000\,\text{kg}$ ja $36\,\text{t} = 36\,000\,\text{kg}$.
 **Sijoitus:** $u = \dfrac{24\,000\,\text{kg} \cdot 1{,}5\,\tfrac{\text{m}}{\text{s}}}{60\,000\,\text{kg}} = 0{,}60\,\tfrac{\text{m}}{\text{s}}$
 **Vastaus:** Vaunut jatkavat yhdessä nopeudella $0{,}60\,\text{m/s}$ vaunun A alkuperäiseen kulkusuuntaan.
-**Järkevyys:** Liikkuva massa kasvaa $2{,}5$-kertaiseksi, joten nopeus pienenee $2{,}5$-osaan: $1{,}5\,\text{m/s} : 2{,}5 = 0{,}60\,\text{m/s}$.
+**Järkevyys:** Liikkuva massa kasvaa $2{,}5$-kertaiseksi, joten uusi nopeus saadaan jakamalla alkuperäinen nopeus luvulla $2{,}5$: $1{,}5\,\text{m/s} : 2{,}5 = 0{,}60\,\text{m/s}$.
 
 ### b)
 **Annettu:** $m_\text{A} = 24\,\text{t}$, $v_\text{A} = 1{,}5\,\text{m/s}$, $m_\text{A} + m_\text{B} = 60\,\text{t}$, $u = 0{,}60\,\text{m/s}$
@@ -458,23 +458,23 @@ Videon tarkkuutta rajoittaa kuvanopeus: suurempi kuvanopeus pienentäisi epävar
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $F = 5{,}0\,\text{kg} \cdot \left(603\,\tfrac{\text{m}}{\text{s}^2} + 9{,}81\,\tfrac{\text{m}}{\text{s}^2}\right) \approx 3060\,\text{N}$
 **Vastaus:** Kypärä kohdistaa päämalliin keskimäärin noin $3{,}1\,\text{kN}$:n voiman ylöspäin.
-**Järkevyys:** Voima on noin $60$ kertaa päämallin paino $49\,\text{N}$. Paino on voimaan verrattuna pieni, joten kiihtyvyys määrää voiman lähes kokonaan.
+**Järkevyys:** Voima on noin $60$ kertaa päämallin painon ($49\,\text{N}$) suuruinen. Paino on voimaan verrattuna pieni, joten kiihtyvyys määrää voiman lähes kokonaan.
 
 ### d)
 **Annettu:** painuma $s_1 = 2{,}4\,\text{cm}$ ja huippuarvo $950\,\text{m/s}^2$ (mittaus), uusi painuma $s_2 = 1{,}0\,\text{cm}$, $v = 5{,}42\,\text{m/s}$, raja $2450\,\text{m/s}^2$
 **Kysytty:** ohuemman kypärän suurin kiihtyvyys ja läpäiseekö kypärä iskutestin
-**Periaate:** Nopeus $v$ pysähtyy painuman matkalla $s$. Kun kiihtyvyys korvataan keskiarvollaan, liike on tasaisesti hidastuvaa, ja $v^2 = 2as$, joten keskimääräinen kiihtyvyys on kääntäen verrannollinen painumaan. Koska kuvaajan muoto pysyy samana, myös huippuarvo on yhtä monta kertaa keskiarvo kuin mittauksessa.
+**Periaate:** Päämalli pysähtyy nopeudesta $v$ painuman matkalla $s$. Kun kiihtyvyys korvataan keskiarvollaan, liike on tasaisesti hidastuvaa, ja $v^2 = 2as$, joten keskimääräinen kiihtyvyys on kääntäen verrannollinen painumaan. Koska kuvaajan muoto pysyy samana, myös huippuarvon ja keskiarvon suhde on sama kuin mittauksessa.
 **Kaava:** Työperiaate $E_{\text{k}0} + W = E_\text{k}$, missä $W = -Fs$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$, $E_\text{k} = 0$ ja $F = ma$, joten $\tfrac{1}{2}mv^2 = mas$ $\quad\Rightarrow\quad a = \dfrac{v^2}{2s}$, ja $a_\text{huippu,2} = a_2 \cdot \dfrac{a_\text{huippu,1}}{a_1}$
 **Muunnokset:** $2{,}4\,\text{cm} = 0{,}024\,\text{m}$ ja $1{,}0\,\text{cm} = 0{,}010\,\text{m}$
-**Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvo. Tämä matkan suhteen laskettu keskiarvo eroaa hieman b-kohdan ajan suhteen lasketusta $603\,\text{m/s}^2$:stä, koska painuma on pyöristetty $2{,}4\,\text{cm}$:iin; ero ei muuta johtopäätöstä. Ohuempi kypärä: $a_2 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}010\,\text{m}} \approx 1470\,\tfrac{\text{m}}{\text{s}^2}$ ja $a_\text{huippu,2} \approx 1{,}55 \cdot 1470\,\tfrac{\text{m}}{\text{s}^2} \approx 2280\,\tfrac{\text{m}}{\text{s}^2}$.
+**Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvon suuruinen. Tämä matkan suhteen laskettu keskiarvo eroaa hieman b-kohdan ajan suhteen lasketusta $603\,\text{m/s}^2$:stä, koska painuma on pyöristetty $2{,}4\,\text{cm}$:iin; ero ei muuta johtopäätöstä. Ohuempi kypärä: $a_2 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}010\,\text{m}} \approx 1470\,\tfrac{\text{m}}{\text{s}^2}$ ja $a_\text{huippu,2} \approx 1{,}55 \cdot 1470\,\tfrac{\text{m}}{\text{s}^2} \approx 2280\,\tfrac{\text{m}}{\text{s}^2}$.
 **Vastaus:** Ohuemman kypärän suurin kiihtyvyys olisi noin $2300\,\text{m/s}^2$ eli noin $230$ kertaa $g$. Se jää rajan $2450\,\text{m/s}^2$ alle, joten kypärä läpäisisi tämän iskutestin, mutta vain noin $7\,\%$:n marginaalilla.
 
 Koko kypärän hyväksyntään tarvittaisiin lisäksi muut standardin testit. Arvio perustuu oletukseen, että kuvaajan muoto säilyy, ja jo pieni muutos vaahtomuovissa tai pudotusnopeudessa voisi viedä tuloksen rajan yli. Ohuempi kypärä on siksi riskialtis valinta.
-**Järkevyys:** Painuma pienenee $2{,}4$-osaan, joten kiihtyvyys kasvaa $2{,}4$-kertaiseksi: $2{,}4 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} = 2280\,\tfrac{\text{m}}{\text{s}^2}$, sama tulos.
+**Järkevyys:** Uusi painuma on mitattu painuma jaettuna luvulla $2{,}4$, joten kiihtyvyys kasvaa $2{,}4$-kertaiseksi: $2{,}4 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} = 2280\,\tfrac{\text{m}}{\text{s}^2}$, sama tulos.
 
 ### e)
 **Kysytty:** perustelu kypärän vaihtamiselle ja arvio testin kuvaavuudesta onnettomuudessa nopeudella $25\,\text{km/h}$
-**Periaate:** Kypärän suojaus perustuu painumamatkaan: mitä pidemmällä matkalla pää pysähtyy, sitä pienempi kiihtyvyys ja voima (d-kohta). Törmäyksessä pysäytettävä liike-energia kasvaa nopeuden neliössä.
+**Periaate:** Kypärän suojaus perustuu painumamatkaan: mitä pidemmällä matkalla pää pysähtyy, sitä pienempi kiihtyvyys ja voima (d-kohta). Törmäyksessä pysähtyvän pään liike-energia on verrannollinen nopeuden neliöön.
 **Mallivastaus:** Iskussa vaahtomuovin solut murskautuvat, eikä muovi palaudu ennalleen, vaikka pinnasta ei näkyisi mitään. Seuraavassa iskussa painumamatkaa on vähemmän, joten pää pysähtyy lyhyemmällä matkalla ja kiihtyvyys ja voima kasvavat, kuten d-kohdassa ohuemmalla kypärällä. Siksi kypärä vaihdetaan.
 Testi vastaa noin $5{,}4\,\text{m/s}$:n iskua. Nopeus $25\,\text{km/h}$ on noin $6{,}9\,\text{m/s}$. Jos pää osuisi seinään kohtisuoraan tällä koko etenemisnopeudella, pysäytettävä liike-energia olisi noin $(6{,}9 : 5{,}4)^2 \approx 1{,}6$-kertainen.
 

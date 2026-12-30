@@ -254,7 +254,7 @@
     {
       "id": "fy4-14-L2-06",
       "level": 2,
-      "text": "Oppilaat pudottivat korkealta paperikartioita, jotka olivat samanmuotoisia mutta joiden massa kasvoi, kun niitä oli sisäkkäin useampi. Kokeessa mitattiin kunkin kartion nopeus, kun se oli lakannut kiihtymästä. Taulukko on esimerkkiaineisto.\n\na) Kuinka suuri ilmanvastus kartioon 4 vaikuttaa rajanopeudella?\n\nb) Kuinka monta kertaa suurempi tämä ilmanvastus on kuin kartioon 1 vaikuttava, ja mitä vertailu kertoo ilmanvastuksen riippuvuudesta nopeudesta?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
+      "text": "Oppilaat pudottivat korkealta samanmuotoisia paperikartioita. Raskaammat kartiot tehtiin panemalla useita kartioita sisäkkäin. Kokeessa mitattiin kunkin kartion nopeus, kun se oli lakannut kiihtymästä. Taulukko on esimerkkiaineisto.\n\na) Kuinka suuri ilmanvastus kartioon 4 vaikuttaa rajanopeudella?\n\nb) Kuinka moninkertainen tämä ilmanvastus on kartioon 1 vaikuttavaan verrattuna, ja mitä vertailu kertoo ilmanvastuksen riippuvuudesta nopeudesta?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
       "kind": [
         "data",
         "experiment"
@@ -370,7 +370,7 @@
         "data",
         "model"
       ],
-      "text": "Laskuvarjohyppääjän massa varusteineen on $75{,}0\\,\\text{kg}$. Hän putoaa vatsa alaspäin ennen kuin varjo avataan. Kuvaajassa ovat hänen nopeutensa alaspäin mittauspisteet ajan funktiona.\n\na) Kuinka suuri ilmanvastus on hetkellä $t = 8{,}0\\,\\text{s}$? Arvioi kiihtyvyys pisteistä $t = 6{,}0\\,\\text{s}$ ja $t = 10{,}0\\,\\text{s}$ ja valitse positiiviseksi suunnaksi alas.\n\nb) Kuinka monta prosenttia painosta ilmanvastus tällöin on? Päättele kuvaajasta, mihin nopeus lähestyy ja kuinka suuri ilmanvastus on silloin.\n\nVastauslaatikkoon tulee kohdan a) tulos.",
+      "text": "Laskuvarjohyppääjän massa varusteineen on $75{,}0\\,\\text{kg}$. Hän putoaa vatsa alaspäin ennen kuin varjo avataan. Kuvaajan mittauspisteet esittävät hänen nopeuttaan alaspäin ajan funktiona.\n\na) Kuinka suuri ilmanvastus on hetkellä $t = 8{,}0\\,\\text{s}$? Arvioi kiihtyvyys pisteistä $t = 6{,}0\\,\\text{s}$ ja $t = 10{,}0\\,\\text{s}$ ja valitse positiiviseksi suunnaksi alas.\n\nb) Kuinka monta prosenttia painosta ilmanvastus tällöin on? Päättele kuvaajasta, mitä arvoa nopeus lähestyy ja kuinka suuri ilmanvastus on silloin.\n\nVastauslaatikkoon tulee kohdan a) tulos.",
       "answer": 623.25,
       "unit": "N",
       "tolerance": 0.05,

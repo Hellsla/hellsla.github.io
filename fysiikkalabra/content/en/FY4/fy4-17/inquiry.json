@@ -142,7 +142,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: buoyant force and substance",
-      "intro": "Test prediction 1. The initial state chooses water, a cube volume of $1.0\\,\\text{dm}^3$ and a rod that holds the cube completely under water. Change only the substance. Record a measurement at least for pine ($450\\,\\text{kg/m}^3$) and steel ($7800\\,\\text{kg/m}^3$). In the table compare the weight, the buoyant force and the force of the rod $F_\\text{rod}$, whose positive value points up.",
+      "intro": "Test prediction 1. Press *Set up*: the liquid is water, the volume of the cube is $1.0\\,\\text{dm}^3$ and a rod holds the cube completely under water. Change only the substance. Record a measurement at least for pine ($450\\,\\text{kg/m}^3$) and steel ($7800\\,\\text{kg/m}^3$). In the table compare the weight, the buoyant force and the force of the rod $F_\\text{rod}$, whose positive value points up.",
       "initial": {
         "aine": "450",
         "neste": "1000",
@@ -224,7 +224,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: floating",
-      "intro": "Test prediction 2. The initial state chooses water, a volume of $1.0\\,\\text{dm}^3$ and release from the surface of the water. Change only the substance. Press *Start* and record a measurement when the cube has settled. Try at least pine, ice and aluminium.",
+      "intro": "Test prediction 2. Press *Set up*: the liquid is water, the volume of the cube is $1.0\\,\\text{dm}^3$ and the cube is released from the surface of the water. Change only the substance. Press *Start* and record a measurement when the cube has settled. Try at least pine, ice and aluminium.",
       "initial": {
         "aine": "450",
         "neste": "1000",
@@ -311,7 +311,7 @@
       "type": "experiment",
       "title": "Experiment 3: depth",
       "optional": true,
-      "intro": "Test prediction 3. The initial state chooses an aluminium cube, water and a rod. Change only the depth of the bottom surface of the cube: try at least $0\\,\\text{cm}$, $5\\,\\text{cm}$, $10\\,\\text{cm}$ and $20\\,\\text{cm}$. The side of the cube is $10\\,\\text{cm}$.",
+      "intro": "Test prediction 3. Press *Set up*: an aluminium cube, water and the rod are selected. Change only the depth of the bottom surface of the cube: try at least $0\\,\\text{cm}$, $5\\,\\text{cm}$, $10\\,\\text{cm}$ and $20\\,\\text{cm}$. The side of the cube is $10\\,\\text{cm}$.",
       "initial": {
         "aine": "2700",
         "neste": "1000",
@@ -390,7 +390,7 @@
       "type": "experiment",
       "title": "Experiment 4: liquid",
       "optional": true,
-      "intro": "Investigate how the density of the liquid has an effect. The initial state chooses a steel cube and release from the surface of the water. Change only the liquid and record a measurement for each of the three liquids once the cube has settled.",
+      "intro": "Investigate how the density of the liquid has an effect. Press *Set up*: a steel cube is selected, and it is released from the surface of the water. Change only the liquid and record a measurement for each of the three liquids once the cube has settled.",
       "initial": {
         "aine": "7800",
         "neste": "1000",

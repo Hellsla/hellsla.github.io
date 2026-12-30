@@ -170,7 +170,7 @@ a alas
 **Muunnokset:** Massa on kilogrammoina ja kiihtyvyydet yksikössä $\text{m/s}^2$, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 70\,\text{kg}\cdot(9{,}81\,\text{m/s}^2 - 1{,}5\,\text{m/s}^2) = 70\,\text{kg}\cdot 8{,}31\,\text{m/s}^2 = 581{,}7\,\text{N}$
 **Vastaus:** $580\,\text{N}$ eli $5{,}8\cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $70\,\text{kg}$ ja kiihtyvyydessä $1{,}5\,\text{m/s}^2$.
-**Järkevyys:** Paino on noin $690\,\text{N}$, ja tukivoima on sitä pienempi, koska kokonaisvoima osoittaa alas. Hissin pysähtyessä ylhäällä tunnet itsesi hetken kevyemmäksi. Jos tukivoimaksi saisi painoa suuremman, kiihtyvyyden suunta olisi valittu nopeuden mukaan, mikä on yleinen virhe.
+**Järkevyys:** Paino on noin $690\,\text{N}$, ja tukivoima on sitä pienempi, koska kokonaisvoima osoittaa alas. Hissin pysähtyessä ylhäällä tunnet itsesi hetken kevyemmäksi. Jos tukivoimaksi saa painoa suuremman arvon, kiihtyvyyden suunta on valittu nopeuden mukaan. Se on yleinen virhe.
 
 ## fy4-5-L3-02
 **Annettu:** $m = 19\,\text{kg}$, alkunopeus $v_0 = 2{,}0\,\text{m/s}$, loppunopeus $v = 0$, aika $\Delta t = 20\,\text{s}$; hidastuminen tasaista
@@ -213,7 +213,7 @@ a 0
 ## fy4-5-L1-06
 **Kysytty:** mitkä voimat piirretään voimakuvioon, kun laatikko liukuu vaakasuoralla lattialla ja hidastuu kitkan vaikutuksesta.
 **Periaate:** Voimakuvioon piirretään vain valittuun kappaleeseen vaikuttavat voimat, ja jokaisella voimalla on aiheuttaja: Maa, pinta, naru tai työntäjä. Nopeus ja kiihtyvyys eivät ole voimia. Newtonin toisen lain mukaan kappale voi liikkua ilman liikkeen suuntaista voimaa.
-**Mallivastaus:** Laatikkoon vaikuttavat kolme voimaa. Maa vetää laatikkoa alas (paino), lattia tukee sitä ylös (tukivoima) ja lattia vastustaa liukumista vasemmalle (kitka). Paino ja tukivoima ovat yhtä pitkät, koska laatikko ei liiku pystysuunnassa, ja kitka on ainoa vaakasuora voima, joten se hidastaa laatikkoa.
+**Mallivastaus:** Laatikkoon vaikuttaa kolme voimaa. Maa vetää laatikkoa alas (paino), lattia tukee sitä ylös (tukivoima) ja lattia vastustaa liukumista vasemmalle (kitka). Paino ja tukivoima ovat yhtä pitkät, koska laatikko ei liiku pystysuunnassa, ja kitka on ainoa vaakasuora voima, joten se hidastaa laatikkoa.
 
 Oikealle osoittavaa liikevoimaa ei ole, koska ei ole mitään kappaletta, joka sitä aiheuttaisi. Nopeutta ei piirretä voimaksi, vaan tarvittaessa erikseen voimakuvion viereen. Tukivoimaa ei saa jättää pois, vaikka se kumoaa painon.
 
@@ -401,7 +401,7 @@ h_3 &= \tfrac12\cdot 2{,}397\,\tfrac{\text{m}}{\text{s}}\cdot 2{,}0\,\text{s} \\
 ```
 Korkeus on $h = 2{,}40\,\text{m} + 9{,}59\,\text{m} + 2{,}40\,\text{m} = 14{,}38\,\text{m}$.
 **Vastaus:** a) Voimakuvio ja yhtälö yllä. b) $a_1 \approx 1{,}2\,\text{m/s}^2$ ylös, $a_2 \approx 0$ ja $a_3 \approx -1{,}2\,\text{m/s}^2$ eli kiihtyvyys alas. c) Kolmannessa vaiheessa kokonaisvoima osoittaa alas, joten köyden voima on painoa pienempi, vaikka nopeus osoittaa ylös: kuorma hidastuu. Kiihtyvyyden suunta on kokonaisvoiman suunta, ei liikkeen suunta. d) $h \approx 14{,}4\,\text{m}$ eli kahden merkitsevän numeron tarkkuudella $14\,\text{m}$ kuten massassa $80\,\text{kg}$; vastauslaatikkoon käy tarkempi arvo $14{,}4\,\text{m}$.
-**Järkevyys:** Tasaisessa vaiheessa köyden voima $785\,\text{N}$ on sama kuin paino $785\,\text{N}$, kuten pitää. Nopeuden muutokset kumoavat toisensa: vaiheessa 3 nopeus pienenee $$\begin{aligned} &1{,}19\,\text{m/s}^2\cdot 2{,}0\,\text{s} \\ &= 2{,}38\,\text{m/s} \end{aligned}$$, eli lähes arvosta $2{,}40\,\text{m/s}$ nollaan, joten nosto päättyy levossa kuten tehtävässä. Korkeus on myös suurimman nopeuden ja ajan tulo: kiihdytys- ja hidastusvaihe kattavat yhdessä saman matkan kuin tasainen nopeus ajassa $2{,}0\,\text{s}$, joten $h = v_\text{max}\cdot 6{,}0\,\text{s} = 2{,}397\,\text{m/s}\cdot 6{,}0\,\text{s} = 14{,}4\,\text{m}$.
+**Järkevyys:** Tasaisessa vaiheessa köyden voima $785\,\text{N}$ on sama kuin paino $785\,\text{N}$, kuten pitää. Nopeuden muutokset kumoavat toisensa: vaiheessa 3 nopeus pienenee $$\begin{aligned} &1{,}19\,\text{m/s}^2\cdot 2{,}0\,\text{s} \\ &= 2{,}38\,\text{m/s} \end{aligned}$$, eli lähes arvosta $2{,}40\,\text{m/s}$ nollaan, joten nosto päättyy levossa kuten tehtävässä. Korkeus on myös suurimman nopeuden ja ajan tulo: kiihdytys- ja hidastusvaiheessa kuorma nousee yhteensä saman matkan kuin tasaisella nopeudella ajassa $2{,}0\,\text{s}$, joten $h = v_\text{max}\cdot 6{,}0\,\text{s} = 2{,}397\,\text{m/s}\cdot 6{,}0\,\text{s} = 14{,}4\,\text{m}$.
 
 ## fy4-5-L1-09
 **Kysytty:** mikä neljästä voimakuviosta esittää oikein ne voimat, jotka vaikuttavat vaakasuoralla lattialla tasaisella nopeudella työnnettävään laatikkoon.

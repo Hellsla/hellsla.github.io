@@ -257,13 +257,13 @@ Kuviosta kirjoitetaan kokonaisvoima $mg - F_\text{v}$ ja ratkaistaan kiihtyvyys:
 
 <!-- vaihe -->
 
-**Järkevyys.** Ilmanvastus on lähes kolme kertaa paino $834\,\text{N}$, joten ylöspäin jää noin kaksi painon verran kokonaisvoimaa. Kiihtyvyyden pitää siis olla noin kaksi kertaa $g$ eli noin $20\,\text{m/s}^2$, ja tulos $18{,}4\,\text{m/s}^2$ sopii tähän. Varjon avautuminen tuntuu hyppääjästä voimakkaana nykäyksenä, mutta se kestää vain muutaman sekunnin.
+**Järkevyys.** Ilmanvastus on lähes kolme kertaa painon ($834\,\text{N}$) suuruinen, joten ylöspäin osoittava kokonaisvoima on noin kaksi kertaa painon suuruinen. Kiihtyvyyden pitää siis olla noin kaksi kertaa $g$ eli noin $20\,\text{m/s}^2$, ja tulos $18{,}4\,\text{m/s}^2$ sopii tähän. Varjon avautuminen tuntuu hyppääjästä voimakkaana nykäyksenä, mutta se kestää vain muutaman sekunnin.
 
 ## Yleinen virhekäsitys
 Videoilla hyppääjä näyttää nousevan ylöspäin, kun hänen varjonsa aukeaa. Videokuvaaja putoaa itse vielä ilman varjoa, ja hyppääjä vain hidastuu videokuvaajaan nähden. Maahan nähden hyppääjä liikkuu koko ajan alaspäin: kokonaisvoima osoittaa hetken ylös, mutta se pienentää nopeutta eikä käännä liikettä. Toinen virhe on ajatella, että rajanopeudella ilmanvastus on painoa suurempi tai ettei voimia enää ole. Rajanopeudella voimat ovat yhtä suuret ja vastakkaiset. Kolmas virhe on väittää, että raskas kappale putoaa aina nopeammin. Ilman ilmanvastusta kaikki putoavat samalla kiihtyvyydellä. Ilmassa samankokoisista ja samanmuotoisista kappaleista raskaampi saavuttaa suuremman rajanopeuden.
 
 ## Tiivistelmä
-- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa kappaleen ilman suhteen olevaa nopeutta vastaan ja kasvaa, kun tämä nopeus kasvaa. Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla.
+- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa kappaleen ilman suhteen olevaa nopeutta vastaan ja kasvaa, kun tämä nopeus kasvaa. Se on sitä suurempi, mitä suurempi kappaleen poikkipinta-ala on ja mitä huonommin virtaviivainen sen muoto on.
 - Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Kun ilman noste on mitätön ja muita voimia ei ole, rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona (ks. luku *Noste*).
 - Samankokoisista ja samanmuotoisista kappaleista raskaammalla on suurempi rajanopeus. Laskuvarjo pienentää rajanopeuden turvalliseksi.
 - Liikeyhtälö on $\overline{G} + \overline{F}_\text{v} = m\overline{a}$. Nousevalla kappaleella ilmanvastus osoittaa alas painon kanssa, joten hidastuvuus on suurempi kuin $g$.

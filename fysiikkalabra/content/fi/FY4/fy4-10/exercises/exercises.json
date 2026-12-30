@@ -86,7 +86,7 @@
   {
    "id": "fy4-10-L1-08",
    "level": 1,
-   "text": "Biljardissa $0{,}17\\,\\text{kg}$:n lyöntipallo liikkuu nopeudella $1{,}8\\,\\text{m/s}$ ja osuu suoraan samanlaiseen, levossa olevaan palloon. Törmäys on kimmoisa ja kitka jätetään huomiotta. Kuinka suuri on osuman kohteena olleen pallon nopeus törmäyksen jälkeen?",
+   "text": "Biljardissa $0{,}17\\,\\text{kg}$:n lyöntipallo liikkuu nopeudella $1{,}8\\,\\text{m/s}$ ja osuu suoraan samanlaiseen, levossa olevaan palloon. Törmäys on kimmoisa ja kitka jätetään huomiotta. Kuinka suuri on aluksi levossa olleen pallon nopeus törmäyksen jälkeen?",
    "kind": [
     "concept"
    ],
@@ -133,7 +133,7 @@
    "id": "fy4-10-L2-05",
    "level": 2,
    "core": true,
-   "text": "Ilmatyynyradalla vaunu A ($m_\\text{A} = 0{,}50\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($m_\\text{B} = 0{,}30\\,\\text{kg}$). Törmäys toteutettiin kolmella eri tavalla, ja nopeudet mitattiin videoanalyysillä. Oikealle on positiivinen suunta, kitka jätetään huomiotta ja aineisto on esimerkkiaineisto.\n\na) Laske kokonaisliikemäärä ennen ja jälkeen jokaisessa kokeessa. Säilyykö liikemäärä mittaustarkkuuden rajoissa?\n\nb) Laske kokeiden 1 ja 2 liike-energia ennen ja jälkeen ja luokittele törmäykset kimmoisiksi, kimmottomiksi tai täysin kimmottomiksi.\n\nc) Laske kokeessa 3 jäljellä oleva osuus alkuperäisestä liike-energiasta ja luokittele törmäys.\n\nVastauslaatikkoon tulee osan c) osuus prosentteina.",
+   "text": "Ilmatyynyradalla vaunu A ($m_\\text{A} = 0{,}50\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($m_\\text{B} = 0{,}30\\,\\text{kg}$). Törmäys toteutettiin kolmella eri tavalla, ja nopeudet mitattiin videoanalyysillä. Oikealle on positiivinen suunta, kitka jätetään huomiotta ja aineisto on esimerkkiaineisto.\n\na) Laske kokonaisliikemäärä ennen ja jälkeen jokaisessa kokeessa. Säilyykö liikemäärä mittaustarkkuuden rajoissa?\n\nb) Laske kokeiden 1 ja 2 liike-energia ennen ja jälkeen ja luokittele törmäykset kimmoisiksi, kimmottomiksi tai täysin kimmottomiksi.\n\nc) Laske kokeessa 3 jäljellä oleva osuus alkuperäisestä liike-energiasta ja luokittele törmäys.\n\nVastauslaatikkoon tulee kohdan c) osuus prosentteina.",
    "kind": [
     "data",
     "reasoning"
@@ -142,7 +142,7 @@
    "unit": "%",
    "tolerance": 0.03,
    "data": {
-    "caption": "Vaunujen nopeudet törmäyksen molemmin puolin",
+    "caption": "Vaunujen nopeudet ennen törmäystä ja sen jälkeen",
     "columns": [
      "Koe",
      "$v_\\text{A}\\,(\\text{m/s})$",
@@ -178,7 +178,7 @@
   {
    "id": "fy4-10-L2-06",
    "level": 2,
-   "text": "Ilmatyynyradalla vaunu A ($0{,}40\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($0{,}60\\,\\text{kg}$). Videoanalyysillä mitattiin vaunujen paikat $x$ (esimerkkiaineisto). Törmäys tapahtuu hetkellä noin $2{,}0\\,\\text{s}$, ja vaunut liikkuvat tasaisella nopeudella ennen sitä ja sen jälkeen. Kitka jätetään huomiotta.\n\na) Määritä taulukosta vaunujen nopeudet ennen törmäystä ja sen jälkeen.\n\nb) Säilyykö kokonaisliikemäärä mittaustarkkuuden rajoissa?\n\nc) Kuinka monta prosenttia alkuperäisestä liike-energiasta on jäljellä törmäyksen jälkeen?\n\nVastauslaatikkoon tulee osan c) tulos.",
+   "text": "Ilmatyynyradalla vaunu A ($0{,}40\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($0{,}60\\,\\text{kg}$). Videoanalyysillä mitattiin vaunujen paikat $x$ (esimerkkiaineisto). Törmäys tapahtuu hetkellä noin $2{,}0\\,\\text{s}$, ja vaunut liikkuvat tasaisella nopeudella ennen sitä ja sen jälkeen. Kitka jätetään huomiotta.\n\na) Määritä taulukosta vaunujen nopeudet ennen törmäystä ja sen jälkeen.\n\nb) Säilyykö kokonaisliikemäärä mittaustarkkuuden rajoissa?\n\nc) Kuinka monta prosenttia alkuperäisestä liike-energiasta on jäljellä törmäyksen jälkeen?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
    "kind": [
     "data",
     "graph"
@@ -242,11 +242,11 @@
    "choices": [
     {
      "text": "Rivi 1: liikemäärä ennen törmäystä",
-     "feedback": "Rivi 1 on oikein: A liikkuu positiiviseen suuntaan, ja levossa olevan B:n liikemäärä on nolla, joten kokonaisliikemäärä on $0{,}24\\,\\text{kg}\\cdot\\text{m/s}$. Jos rivin luulee virheelliseksi, ajattelee, että myös levossa olevalla vaunulla olisi liikemäärää."
+     "feedback": "Rivi 1 on oikein: A liikkuu positiiviseen suuntaan, ja levossa olevan B:n liikemäärä on nolla, joten kokonaisliikemäärä on $0{,}24\\,\\text{kg}\\cdot\\text{m/s}$. Rivi voi näyttää virheelliseltä, jos ajattelee, että myös levossa olevalla vaunulla olisi liikemäärää."
     },
     {
      "text": "Rivi 2: säilymislain yhtälö",
-     "feedback": "Rivi 2 on oikein: ulkoisten voimien impulssi on merkityksetön, joten kokonaisliikemäärä säilyy, ja B:n termi ennen on nolla. Jos rivin luulee virheelliseksi, ajattelee, että kimpoamisessa pitäisi käyttää liike-energiaa eikä liikemäärää."
+     "feedback": "Rivi 2 on oikein: ulkoisten voimien impulssi on merkityksetön, joten kokonaisliikemäärä säilyy, ja B:n termi ennen on nolla. Rivi voi näyttää virheelliseltä, jos ajattelee, että kimpoamisessa pitäisi käyttää liike-energiaa eikä liikemäärää."
     },
     {
      "text": "Rivi 3: vaunun A nopeus törmäyksen jälkeen",
@@ -255,7 +255,7 @@
     },
     {
      "text": "Rivi 4: vaunun B nopeuden ratkaiseminen",
-     "feedback": "Rivi 4 ratkaisee rivin 2 yhtälön oikein: $m_\\text{A} v_\\text{A}'$ siirretään toiselle puolelle miinusmerkkisenä ja jaetaan massalla $m_\\text{B}$. Jos rivin luulee virheelliseksi, ajattelee, että miinusmerkin pitäisi olla plusmerkki, vaikka kimpoamisen etumerkki kuuluu nopeuteen $v_\\text{A}'$ rivillä 3."
+     "feedback": "Rivi 4 ratkaisee rivin 2 yhtälön oikein: $m_\\text{A} v_\\text{A}'$ siirretään toiselle puolelle miinusmerkkisenä ja jaetaan massalla $m_\\text{B}$. Rivi voi näyttää virheelliseltä, jos ajattelee, että miinusmerkin pitäisi olla plusmerkki, vaikka kimpoamisen etumerkki kuuluu nopeuteen $v_\\text{A}'$ rivillä 3."
     },
     {
      "text": "Laskussa ei ole virhettä",
@@ -317,7 +317,7 @@
   {
    "id": "fy4-10-L3-04",
    "level": 3,
-   "text": "Tutkijat selvittävät onnettomuutta, jossa henkilöauto A törmäsi suoralla vaakasuoralla tiellä takaapäin levossa olevaan pysäköityyn autoon B. Esimerkkitilanne: A:n massa on $1100\\,\\text{kg}$ ja B:n massa $1400\\,\\text{kg}$. Autot jäivät kiinni toisiinsa ja liukuivat yhdessä jarrutusjäljen mukaisesti $8{,}0\\,\\text{m}$ pysähtymiseen. Kaikki pyörät olivat lukossa, ja kuivan asfaltin liukukitkakerroin on $\\mu = 0{,}60$.\n\nOleta, että kitka ja ilmanvastus voidaan jättää huomiotta itse törmäyksen aikana ja että liukumisen aikana autoihin vaikuttaa vain vakiosuuruinen liukukitka.\n\na) Laske autojen yhteinen nopeus heti törmäyksen jälkeen energiaperiaatteella.\n\nb) Laske auton A nopeus ennen törmäystä.\n\nc) Auton A kuljettaja väittää ajaneensa nopeusrajoituksella $50\\,\\text{km/h}$. Sopiiko väite tulokseen? Miten kitkakertoimen epävarmuus $\\mu = 0{,}50 \\dots 0{,}70$ vaikuttaa päätelmään?\n\nVastauslaatikkoon tulee osan b) tulos yksikössä $\\text{km/h}$.",
+   "text": "Tutkijat selvittävät onnettomuutta, jossa henkilöauto A törmäsi suoralla vaakasuoralla tiellä takaapäin levossa olevaan pysäköityyn autoon B. Esimerkkitilanne: A:n massa on $1100\\,\\text{kg}$ ja B:n massa $1400\\,\\text{kg}$. Autot jäivät kiinni toisiinsa ja liukuivat jarrutusjäljen mukaan yhdessä $8{,}0\\,\\text{m}$ ennen pysähtymistään. Kaikki pyörät olivat lukossa, ja kuivan asfaltin liukukitkakerroin on $\\mu = 0{,}60$.\n\nOleta, että kitka ja ilmanvastus voidaan jättää huomiotta itse törmäyksen aikana ja että liukumisen aikana autoihin vaikuttaa vain vakiosuuruinen liukukitka.\n\na) Laske autojen yhteinen nopeus heti törmäyksen jälkeen energiaperiaatteella.\n\nb) Laske auton A nopeus ennen törmäystä.\n\nc) Auton A kuljettaja väittää ajaneensa nopeusrajoituksella $50\\,\\text{km/h}$. Sopiiko väite tulokseen? Miten kitkakertoimen epävarmuus $\\mu = 0{,}50 \\dots 0{,}70$ vaikuttaa päätelmään?\n\nVastauslaatikkoon tulee kohdan b) tulos yksikössä $\\text{km/h}$.",
    "kind": [
     "model",
     "reasoning"
@@ -329,7 +329,7 @@
   {
    "id": "fy4-10-L3-05",
    "level": 3,
-   "text": "Oppilaat tutkivat kitkan vaikutusta törmäykseen. Vaunu A ($0{,}40\\,\\text{kg}$) liukuu tasaisella pöydällä ja osuu levossa olevaan vaunuun B ($0{,}20\\,\\text{kg}$), johon se tarttuu tarranauhalla. Valokenno mittasi vaunun A nopeudeksi juuri ennen törmäystä $1{,}50\\,\\text{m/s}$. Videoanalyysillä mitattiin yhdessä liukuvan vaunuparin nopeus $v$ (taulukko, esimerkkiaineisto), ja aika $t$ lasketaan törmäyshetkestä.\n\nOppilas laski ensimmäisen mittauspisteen avulla kokonaisliikemäärän törmäyksen jälkeen ja päätteli, ettei liikemäärä säily. Oleta, että kitka on pöydän aiheuttama vakiosuuruinen voima ja että sen impulssi on itse törmäyksen aikana merkityksettömän pieni.\n\na) Määritä taulukosta vaunuparin hidastuvuuden suuruus.\n\nb) Laske vaunuparia hidastava kitkavoima.\n\nc) Päättele taulukosta vaunuparin nopeus heti törmäyksen jälkeen ja tarkista liikemäärän säilyminen. Mikä oppilaan päättelyssä oli vialla?\n\nVastauslaatikkoon tulee osan b) kitkavoima.",
+   "text": "Oppilaat tutkivat kitkan vaikutusta törmäykseen. Vaunu A ($0{,}40\\,\\text{kg}$) liukuu tasaisella pöydällä ja osuu levossa olevaan vaunuun B ($0{,}20\\,\\text{kg}$), johon se tarttuu tarranauhalla. Valokenno mittasi vaunun A nopeudeksi juuri ennen törmäystä $1{,}50\\,\\text{m/s}$. Videoanalyysillä mitattiin yhdessä liukuvan vaunuparin nopeus $v$ (taulukko, esimerkkiaineisto), ja aika $t$ lasketaan törmäyshetkestä.\n\nOppilas laski ensimmäisen mittauspisteen avulla kokonaisliikemäärän törmäyksen jälkeen ja päätteli, ettei liikemäärä säily. Oleta, että kitka on pöydän aiheuttama vakiosuuruinen voima ja että sen impulssi on itse törmäyksen aikana merkityksettömän pieni.\n\na) Määritä taulukosta vaunuparin hidastuvuuden suuruus.\n\nb) Laske vaunuparia hidastava kitkavoima.\n\nc) Päättele taulukosta vaunuparin nopeus heti törmäyksen jälkeen ja tarkista liikemäärän säilyminen. Mikä oppilaan päättelyssä oli vialla?\n\nVastauslaatikkoon tulee kohdan b) kitkavoima.",
    "kind": [
     "data",
     "model"

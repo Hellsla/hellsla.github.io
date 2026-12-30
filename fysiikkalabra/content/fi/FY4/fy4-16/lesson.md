@@ -32,7 +32,7 @@ Tämän luvun tehtävät ratkeavat kahdella työkalulla, ja kumpikin alkaa samas
 </svg>
 
 ### Hissi: vaaka mittaa tukivoimaa
-Kylpyhuonevaaka ei mittaa painoa vaan tukivoimaa $N$, jolla se työntää seisojaa ylöspäin. Lukema näkyy kilogrammoina, koska vaaka jakaa voiman luvulla $9{,}81\,\text{m/s}^2$. Hississä paikallaan seisovaan ihmiseen vaikuttavat vain paino ja tukivoima. Kun positiivinen suunta on ylös, liikeyhtälö on $N - mg = ma$, joten $N = m(g + a)$. Kun hissi lähtee ylös ja kiihtyy $1{,}0\,\text{m/s}^2$, $60{,}0\,\text{kg}$:n ihmisen tukivoima on $649\,\text{N}$ eli pyöristettynä $650\,\text{N}$ kuten kuvaajassa, ja vaaka näyttää $66\,\text{kg}$. Tasaisella nopeudella $a = 0$, ja vaaka näyttää saman kuin kotona, liikkuipa hissi ylös tai alas. Lukema riippuu siis kiihtyvyydestä, ei nopeudesta.
+Kylpyhuonevaaka ei mittaa painoa vaan tukivoimaa $N$, jolla se työntää seisojaa ylöspäin. Lukema näkyy kilogrammoina, koska vaaka jakaa voiman luvulla $9{,}81\,\text{m/s}^2$. Hississä paikallaan seisovaan ihmiseen vaikuttavat vain paino ja tukivoima. Kun positiivinen suunta on ylös, liikeyhtälö on $N - mg = ma$, joten $N = m(g + a)$. Kun hissi lähtee ylös ja kiihtyy kiihtyvyydellä $1{,}0\,\text{m/s}^2$, $60{,}0\,\text{kg}$:n ihmisen tukivoima on $649\,\text{N}$ eli pyöristettynä $650\,\text{N}$ kuten kuvaajassa, ja vaaka näyttää $66\,\text{kg}$. Tasaisella nopeudella $a = 0$, ja vaaka näyttää saman kuin kotona, liikkuipa hissi ylös tai alas. Lukema riippuu siis kiihtyvyydestä, ei nopeudesta.
 
 ```pysahdy
 Hissi liikkuu ylöspäin tasaisella nopeudella $2{,}0\,\text{m/s}$. Näyttääkö vaaka silloin enemmän, vähemmän vai saman kuin paikallaan seisoessa? Perustele.
@@ -178,7 +178,7 @@ Kysytään nopeutta $v_2$ rinteen juurella.
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Ei tarvita: suureet ovat SI-yksiköissä, kitkakerroin on yksikötön ja kulma on asteina laskimen asteasetuksella.
+**Yksikkömuunnokset.** Ei tarvita: suureet ovat SI-yksiköissä, kitkakerroin on yksikötön ja kulma syötetään laskimeen asteina.
 
 <!-- vaihe -->
 
@@ -209,5 +209,5 @@ Toinen virhe on ajatella, että rajanopeudella mekaaninen energia säilyy, koska
 - Mekaniikan tehtävä alkaa aina kappaleen valinnasta ja voimakuviosta. Hetken voima tai kiihtyvyys saadaan liikeyhtälöstä $\Sigma\overline{F} = m\overline{a}$, nopeus tietyssä kohdassa energiaperiaatteesta.
 - Hississä vaaka mittaa tukivoimaa $N = m(g + a)$, kun positiivinen suunta on ylös. Lukema riippuu kiihtyvyydestä, ei nopeudesta.
 - Rajanopeudella $F_\text{v} = mg$, ja ilmanvastuksen työ on $-mgh$: mekaaninen energia pienenee, vaikka nopeus ei muutu.
-- Suoralla rinteellä $N = mg\cos\alpha$, ja liukukitkan työ on $W_\mu = -\mu mgx$, missä $x$ on vaakasuora matka. Levosta korkeudelta $h$ lähtenyt pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata on suorista osuuksista, kitkakerroin on sama koko matkalla, muut voimat eivät tee työtä eikä osuuksien liitoskohdissa häviä energiaa.
+- Suoralla rinteellä $N = mg\cos\alpha$, ja liukukitkan työ on $W_\mu = -\mu mgx$, missä $x$ on vaakasuora matka. Levosta korkeudelta $h$ lähtenyt pulkka pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata koostuu suorista osuuksista, kitkakerroin on sama koko matkalla, muut voimat eivät tee työtä eikä osuuksien liitoskohdissa häviä energiaa.
 - Kun kappale liukuu paikallaan olevaa pintaa pitkin, tukivoima ei tee työtä, koska se on kohtisuorassa liikettä vastaan. Liikkuvassa hississä lattian tukivoima on liikkeen suuntainen, joten se tekee työtä: positiivista hissin noustessa ja negatiivista sen laskeutuessa.

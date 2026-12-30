@@ -15,7 +15,7 @@ akselit 0
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{3{,}0\,\text{N}}{1{,}5\,\text{kg}} = 2{,}0\,\text{m/s}^2$
 **Vastaus:** $2{,}0\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten tiedoissa $3{,}0\,\text{N}$ ja $1{,}5\,\text{kg}$.
-**Järkevyys:** Yksi newton antaa kilogramman kappaleelle kiihtyvyyden $1\,\text{m/s}^2$. Voima $3{,}0\,\text{N}$ ja massa $1{,}5\,\text{kg}$ antavat kaksi kertaa sen, ja tulo $1{,}5\,\text{kg} \cdot 2{,}0\,\text{m/s}^2 = 3{,}0\,\text{N}$ palauttaa voiman.
+**Järkevyys:** Yksi newton antaa kilogramman kappaleelle kiihtyvyyden $1\,\text{m/s}^2$. Voima $3{,}0\,\text{N}$ ja massa $1{,}5\,\text{kg}$ antavat kaksi kertaa niin suuren kiihtyvyyden, ja tulo $1{,}5\,\text{kg} \cdot 2{,}0\,\text{m/s}^2 = 3{,}0\,\text{N}$ palauttaa voiman.
 
 ## fy4-13-L1-02
 **Annettu:** $m = 0{,}60\,\text{kg}$, kiihtyvyys alas $a = 2{,}0\,\text{m/s}^2$, $g = 9{,}81\,\text{m/s}^2$; ilmanvastus jätetään huomiotta
@@ -69,12 +69,12 @@ a 0
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $T = 3{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 29{,}43\,\text{N}$
 **Vastaus:** $29\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $3{,}0\,\text{kg}$.
-**Järkevyys:** Jännitysvoima on yhden kappaleen paino, ei kahden kappaleen painojen summa $59\,\text{N}$: lanka kannattelee kumpaakin päästään yhdellä voimalla. Jos toinen kappale korvattaisiin seinään kiinnitetyllä koukulla, lanka kestäisi saman voiman.
+**Järkevyys:** Jännitysvoima on yhden kappaleen paino, ei kahden kappaleen painojen summa $59\,\text{N}$: lanka kannattelee kumpaakin kappaletta samalla voimalla. Jos toinen kappale korvattaisiin seinään kiinnitetyllä koukulla, lanka kestäisi saman voiman.
 
 ## fy4-13-L1-05
 **Annettu:** kärryt $m_1 = 1{,}0\,\text{kg}$ ja $m_2 = 2{,}0\,\text{kg}$, vetovoima $F = 12\,\text{N}$ kevyempään kärryyn; kitka jätetään huomiotta
 **Kysytty:** kärryjen yhteinen kiihtyvyys $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Kärryt liikkuvat yhdessä saman kiihtyvyyden suuruudella. Kummallekin kärrylle kirjoitetaan oma liikeyhtälö, ja yhteenlaskussa langan sisäinen voima $T$ poistuu.
+**Periaate:** Kärryt liikkuvat yhdessä, joten niiden kiihtyvyys on sama. Kummallekin kärrylle kirjoitetaan oma liikeyhtälö, ja yhteenlaskussa langan sisäinen voima $T$ poistuu.
 **Voimakuvio:** Kevyempi kärry suorakulmiona, positiivinen suunta vetoon päin: vaakasuunnassa vetovoima $\overline{F}$ eteenpäin ja jännitysvoima $\overline{T}_1$ taaksepäin. Raskaampi kärry suorakulmiona: vaakasuunnassa vain $\overline{T}_2$ eteenpäin. Paino ja tukivoima kumoavat toisensa kummassakin.
 ```voimakuvio
 pinta 0
@@ -120,7 +120,7 @@ a ylös
 ## fy4-13-L2-02
 **Annettu:** $m_1 = 0{,}50\,\text{kg}$ ja $m_2 = 1{,}0\,\text{kg}$ langan päissä, $g = 9{,}81\,\text{m/s}^2$; lanka on kevyt, väkipyörä kevyt ja kitkaton, ilmanvastus jätetään huomiotta
 **Kysytty:** langan jännitysvoima $T$ yksikössä $\text{N}$
-**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö. Raskaampi $m_2$ laskee ja kevyempi $m_1$ nousee samalla kiihtyvyyden suuruudella $a$, koska lanka on venymätön, ja lanka vetää kumpaakin voimalla $T$.
+**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö. Raskaampi $m_2$ laskee ja kevyempi $m_1$ nousee. Kiihtyvyyden suuruus $a$ on kummallakin sama, koska lanka on venymätön, ja lanka vetää kumpaakin voimalla $T$.
 **Voimakuvio:** Kevyempi kappale suorakulmiona, positiivinen suunta ylös: $\overline{T}_1$ ylös ja $\overline{G}_1$ alas. Raskaampi kappale suorakulmiona, positiivinen suunta alas: $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 ```voimakuvio
 G_1 4,905
@@ -140,7 +140,7 @@ a alas
 ## fy4-13-L2-03
 **Annettu:** kelkat $m_1 = 3{,}0\,\text{kg}$ (vedettävä) ja $m_2 = 2{,}0\,\text{kg}$, vetovoima $F = 20\,\text{N}$; kitka ja ilmanvastus jätetään huomiotta, narut ovat kevyet ja venymättömät
 **Kysytty:** kelkkojen välisen narun jännitysvoima $T$ yksikössä $\text{N}$
-**Periaate:** Kelkat liikkuvat yhdessä saman kiihtyvyyden suuruudella $a$. Kummallekin kelkalle kirjoitetaan oma liikeyhtälö; takimmaista kelkkaa vetää vain kelkkojen välinen naru.
+**Periaate:** Kelkat liikkuvat yhdessä, joten niillä on sama kiihtyvyys $a$. Kummallekin kelkalle kirjoitetaan oma liikeyhtälö; takimmaista kelkkaa vetää vain kelkkojen välinen naru.
 **Voimakuvio:** Raskaampi kelkka suorakulmiona, positiivinen suunta vetoon päin: vetovoima $\overline{F}$ eteenpäin ja jännitysvoima $\overline{T}_1$ taaksepäin. Kevyempi kelkka suorakulmiona: vaakasuunnassa vain $\overline{T}_2$ eteenpäin. Paino ja tukivoima kumoavat toisensa kummassakin.
 ```voimakuvio
 pinta 0
@@ -294,7 +294,7 @@ a alas
 ## fy4-13-L2-06
 **Annettu:** kärryn massa $m_1 = 1{,}20\,\text{kg}$; mittauksesta, jossa punnuksen massa on $m_2 = 0{,}50\,\text{kg}$, kiihtyvyys $a = 2{,}84\,\text{m/s}^2$ (esimerkkiaineisto); $g = 9{,}81\,\text{m/s}^2$; kitka jätetään huomiotta, lanka ja väkipyörä ovat kevyet
 **Kysytty:** langan jännitysvoima $T$ yksikössä $\text{N}$
-**Periaate:** Kärryyn vaikuttaa pöydän suunnassa vain lanka, joten sen liikeyhtälöstä saadaan $T$ suoraan mitatusta kiihtyvyydestä. Tarkistuksena samasta mittauksesta lasketaan $T$ punnuksen liikeyhtälöstä, jossa $T$ on vastakkaissuuntainen painoon.
+**Periaate:** Kärryyn vaikuttaa pöydän suunnassa vain lanka, joten sen liikeyhtälöstä saadaan $T$ suoraan mitatusta kiihtyvyydestä. Tarkistuksena samasta mittauksesta lasketaan $T$ punnuksen liikeyhtälöstä, jossa $T$ on painoon nähden vastakkaissuuntainen.
 **Kuvaajan lukeminen:** Taulukon rivi $m_2 = 0{,}50\,\text{kg}$ antaa $a = 2{,}84\,\text{m/s}^2$. Kiihtyvyys kasvaa punnuksen massan kasvaessa, mutta ei suoraan verrannollisesti: massa viisinkertaistuu ($0{,}10\,\text{kg} \to 0{,}50\,\text{kg}$), mutta kiihtyvyys vain nelinkertaistuu ($0{,}74 \to 2{,}84\,\text{m/s}^2$).
 **Voimakuvio:** Kärry suorakulmiona, positiivinen suunta langan suuntaan: $\overline{G}_1$ ja $\overline{N}$ kumoavat toisensa, vaakasuunnassa vaikuttaa vain $\overline{T}_1$. Punnus suorakulmiona, positiivinen suunta alas: $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 ```voimakuvio
@@ -311,7 +311,7 @@ a alas
 **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. Kärry: $T = m_1 a$. Punnus: $m_2 g - T = m_2 a$, joten tarkistus $T = m_2\,(g - a)$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $T = 1{,}20\,\text{kg} \cdot 2{,}84\,\text{m/s}^2 = 3{,}408\,\text{N}$. Tarkistus: $$\begin{aligned} &T \\ &= 0{,}50\,\text{kg} \cdot (9{,}81\,\text{m/s}^2 \\ &- 2{,}84\,\text{m/s}^2) \\ &= 0{,}50\,\text{kg} \cdot 6{,}97\,\text{m/s}^2 \\ &= 3{,}485\,\text{N} \end{aligned}$$
-**Vastaus:** $3{,}4\,\text{N}$, kaksi merkitsevää numeroa, koska kaksi yhtälöä antaa $3{,}41\,\text{N}$ ja $3{,}49\,\text{N}$, jotka eroavat noin $2\,\%$, joten vain kaksi ensimmäistä numeroa on luotettavia.
+**Vastaus:** $3{,}4\,\text{N}$. Kaksi yhtälöä antaa arvot $3{,}41\,\text{N}$ ja $3{,}49\,\text{N}$, jotka eroavat toisistaan noin $2\,\%$, joten tulos annetaan kahden merkitsevän numeron tarkkuudella.
 **Järkevyys:** Kaksi tapaa antaa $3{,}4\,\text{N}$ ja $3{,}5\,\text{N}$, eli ne eroavat noin $2\,\%$, mikä sopii mittauksen tarkkuuteen. Teorian mukaan $a = \dfrac{0{,}50 \cdot 9{,}81}{1{,}70}\,\text{m/s}^2 = 2{,}89\,\text{m/s}^2$, joten mitattu $2{,}84\,\text{m/s}^2$ on hieman pienempi. Jännitysvoima on pienempi kuin punnuksen paino $4{,}9\,\text{N}$, kuten pitääkin.
 
 ## fy4-13-L2-07
@@ -330,7 +330,7 @@ G_2 4,905
 T_2 3,924 ylös
 a alas
 ```
-**Kaava:** Virhe: sijoituksen jälkeen yhtälö on $m_2 g - m_1 a = m_2 a$, ja punnuksen massa kuuluu myös nimittäjään: $m_2 g = m_1 a + m_2 a = (m_1 + m_2)\,a$. Oppilas unohti punnuksen massan, eli koko liikkuvan systeemin massan $m_1 + m_2$. Oikein $a = \dfrac{m_2 g}{m_1 + m_2}$
+**Kaava:** Virhe: sijoituksen jälkeen yhtälö on $m_2 g - m_1 a = m_2 a$, ja punnuksen massa kuuluu myös nimittäjään: $m_2 g = m_1 a + m_2 a = (m_1 + m_2)\,a$. Oppilas unohti punnuksen massan: koko liikkuvan systeemin massa on $m_1 + m_2$. Oikein $a = \dfrac{m_2 g}{m_1 + m_2}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{2{,}0\,\text{kg} + 0{,}50\,\text{kg}} = \dfrac{4{,}905\,\text{N}}{2{,}5\,\text{kg}} = 1{,}962\,\text{m/s}^2$
 **Vastaus:** $2{,}0\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten tiedoissa $2{,}0\,\text{kg}$ ja $0{,}50\,\text{kg}$. Oppilaan tulos oli liian suuri, koska hän jakoi vain kärryn massalla.
@@ -339,8 +339,8 @@ a alas
 ## fy4-13-L3-04
 **Annettu:** vaunujen massat $m_1 = 24\,\text{t}$, $m_2 = 18\,\text{t}$ ja $m_3 = 12\,\text{t}$; taulukosta nopeus $v = 0$ hetkellä $t = 0$ ja $v = 10{,}02\,\text{m/s}$ hetkellä $t = 20{,}0\,\text{s}$ (esimerkkiaineisto); kytkimen suurin sallittu voima $20\,\text{kN}$; vastusvoimat jätetään huomiotta
 **Kysytty:** a) junan kiihtyvyys $a$; b) vaunujen 1 ja 2 välisen kytkimen voima $K_{12}$ yksikössä $\text{kN}$; c) kytkimen voima, kun vaunut ovat järjestyksessä $12\,\text{t}$, $18\,\text{t}$, $24\,\text{t}$, ja kestääkö kytkin
-**Periaate:** Vaunut ovat kytketyt, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kullekin vaunulle kirjoitetaan oma liikeyhtälö. Kytkin vaunujen 1 ja 2 välillä vetää vaunua 2 eteenpäin ja sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten kytkimen voima kiihdyttää kaikkia sen takana olevia vaunuja. Kytkin on kevyt, joten se vetää vaunua 1 taaksepäin yhtä suurella voimalla.
-**Kuvaajan lukeminen:** Nopeus kasvaa tasaisesti noin $2{,}5\,\text{m/s}$ jokaisella viiden sekunnin välillä ($2{,}46$; $2{,}57$; $2{,}45$; $2{,}54\,\text{m/s}$), joten $(t, v)$-kuvaaja on lähes suora ja kiihtyvyys on vakio. Kulmakerroin päätepisteistä on $a = \dfrac{10{,}02\,\text{m/s} - 0}{20{,}0\,\text{s} - 0} = 0{,}50\,\text{m/s}^2$.
+**Periaate:** Vaunut ovat kytketyt, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kullekin vaunulle kirjoitetaan oma liikeyhtälö. Vaunujen 1 ja 2 välinen kytkin vetää eteenpäin vaunua 2 ja samalla sen perässä kulkevaa vaunua 3, joten kytkimen voima kiihdyttää kaikkia kytkimen takana olevia vaunuja. Kytkin on kevyt, joten se vetää vaunua 1 taaksepäin yhtä suurella voimalla.
+**Kuvaajan lukeminen:** Nopeus kasvaa tasaisesti noin $2{,}5\,\text{m/s}$ jokaisen viiden sekunnin aikana ($2{,}46$; $2{,}57$; $2{,}45$; $2{,}54\,\text{m/s}$), joten $(t, v)$-kuvaaja on lähes suora ja kiihtyvyys on vakio. Kulmakerroin päätepisteistä on $a = \dfrac{10{,}02\,\text{m/s} - 0}{20{,}0\,\text{s} - 0} = 0{,}50\,\text{m/s}^2$.
 **Voimakuvio:** Veturin voima on merkitty $\overline{F}$.
 
 Vaunu 3 suorakulmiona, positiivinen suunta junan liikkeen suuntaan: vaakasuunnassa vain kytkimen voima $\overline{K}_{23}$ eteenpäin. Vaunu 2: $\overline{K}_{12}$ eteenpäin ja $\overline{K}_{23}$ taaksepäin. Vaunu 1: veturin voima eteenpäin ja $\overline{K}_{12}$ taaksepäin. Jokaisessa vaunussa paino ja tukivoima kumoavat toisensa (kuvassa pystynuolet on piirretty lyhennettyinä).
@@ -358,7 +358,7 @@ c) Uusi järjestys on $12\,\text{t}$, $18\,\text{t}$, $24\,\text{t}$, ja vaunuje
 **Annettu:** matka $s = 0{,}80\,\text{m}$ levosta; taulukosta $m_2 = 0{,}100$; $0{,}200$; $0{,}300$ ja $0{,}400\,\text{kg}$ ja ajat $t = 1{,}29$; $0{,}96$; $0{,}80$ ja $0{,}73\,\text{s}$ (esimerkkiaineisto); $g = 9{,}81\,\text{m/s}^2$; kitka jätetään huomiotta, lanka ja väkipyörä ovat kevyet
 **Kysytty:** a) kiihtyvyydet ja kaava $m_1$:lle; b) kärryn massan $m_1$ keskiarvo yksikössä $\text{kg}$; c) kärryn liike punnuksen osuttua lattiaan ja sen nopeus
 **Periaate:** Kappaleet lähtevät levosta ja kiihtyvyys on vakio, joten $s = \tfrac{1}{2}at^2$ antaa $a$:n ajasta. Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja niistä $m_1$ ratkeaa, kun $a$ ja $m_2$ tunnetaan. Kun lanka löystyy, kärryyn ei vaikuta vaakasuunnassa enää mikään voima, joten ensimmäinen laki ratkaisee c)-kohdan.
-**Kuvaajan lukeminen:** Taulukosta luetaan neljä mittausta $(m_2, t)$. Aika lyhenee, kun punnus kasvaa, mikä on järkevää, koska kiihtyvyys kasvaa.
+**Kuvaajan lukeminen:** Taulukosta luetaan neljä mittausta $(m_2, t)$. Aika lyhenee, kun punnuksen massa kasvaa, mikä on järkevää, koska kiihtyvyys kasvaa.
 **Voimakuvio:** Mittaus $m_2 = 0{,}200\,\text{kg}$, $a = 1{,}74\,\text{m/s}^2$. Kärry suorakulmiona, positiivinen suunta oikealle (langan suuntaan): $\overline{G}_1$ ja $\overline{N}$ kumoavat toisensa, vaakasuunnassa vaikuttaa vain $\overline{T}_1$ oikealle. Punnus suorakulmiona, positiivinen suunta alas: $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 ```voimakuvio
 pinta 0
@@ -382,7 +382,7 @@ $m_1 = 0{,}400\,\text{kg} \cdot (3{,}27 - 1) = 0{,}907\,\text{kg}$.
 Massojen summa on $3{,}634\,\text{kg}$, joten $m_{1,\text{ka}} = \dfrac{3{,}634\,\text{kg}}{4} = 0{,}909\,\text{kg}$.
 c) Kun $m_2 = 0{,}200\,\text{kg}$, $v = \dfrac{2 \cdot 0{,}80\,\text{m}}{0{,}96\,\text{s}} = 1{,}67\,\text{m/s}$.
 **Vastaus:** b) $0{,}91\,\text{kg}$, kaksi merkitsevää numeroa, koska neljä arvoa vaihtelee välillä $0{,}88$–$0{,}93\,\text{kg}$ eikä kolmas numero ole luotettava. c) Kun punnus osuu lattiaan, lanka löystyy eikä kärryyn vaikuta enää vaakasuuntaista voimaa. Ensimmäisen lain mukaan kärry jatkaa liikettä tasaisella nopeudella, noin $1{,}7\,\text{m/s}$, kunnes jokin muu voima vaikuttaa siihen.
-**Järkevyys:** Neljä massaa ovat $0{,}88$–$0{,}93\,\text{kg}$, eli ne poikkeavat keskiarvosta enintään $4\,\%$, ja ero on satunnaisvaihtelua, ei suuntautunutta. Tarkistus: $a = \dfrac{m_2 g}{m_1 + m_2} = \dfrac{0{,}200 \cdot 9{,}81}{1{,}109}\,\text{m/s}^2 = 1{,}77\,\text{m/s}^2$ on lähellä mitattua $1{,}74\,\text{m/s}^2$. Loppunopeus $1{,}67\,\text{m/s}$ on kaksinkertainen keskinopeuteen $s : t = 0{,}83\,\text{m/s}$ nähden, kuten tasaisesti kiihtyvässä liikkeessä pitääkin.
+**Järkevyys:** Neljä massaa ovat $0{,}88$–$0{,}93\,\text{kg}$, eli ne poikkeavat keskiarvosta enintään $4\,\%$, ja poikkeamat ovat satunnaisvaihtelua, eikä niillä ole selvää suuntaa. Tarkistus: $a = \dfrac{m_2 g}{m_1 + m_2} = \dfrac{0{,}200 \cdot 9{,}81}{1{,}109}\,\text{m/s}^2 = 1{,}77\,\text{m/s}^2$ on lähellä mitattua $1{,}74\,\text{m/s}^2$. Loppunopeus $1{,}67\,\text{m/s}$ on kaksinkertainen keskinopeuteen $s : t = 0{,}83\,\text{m/s}$ nähden, kuten tasaisesti kiihtyvässä liikkeessä pitääkin.
 
 ## fy4-13-L2-08
 **Kysytty:** miten langan jännitysvoima $T$ muuttuu, kun kärryn ja punnuksen massat vaihdetaan keskenään, ja mikä perustelu selittää sen.

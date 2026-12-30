@@ -4,7 +4,7 @@
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 12", "fig": "kalvo/title",
      "keys": ["Paikat **samassa koordinaatistossa**", "**Kohtaaminen:** $x_\\text{A} = x_\\text{B}$", "**Leikkauspiste** $(t,x)$-kuvaajassa"],
-     "notes": "Kysy: paikaltaan lähtevä auto ja edellä polkeva pyöräilijä. Milloin auto saavuttaa hänet, ja miksi se kestää? Paljasta suorat ja sitten leikkauspiste."},
+     "notes": "Kysy: paikaltaan lähtevä auto ja edellä polkeva pyöräilijä. Milloin auto saavuttaa hänet, ja miksi siihen kuluu niin kauan? Paljasta suorat ja sitten leikkauspiste."},
 
     {"type": "ennusta", "id": "ennuste-kohtaaminen", "title": "Missä kappaleet kohtaavat?",
      "left": [

@@ -56,7 +56,7 @@
         "after": "exp-1",
         "min": 2
       },
-      "prompt": "Pöydällä oleva kärry ($m_1 = 1{,}0\\,\\text{kg}$) on sidottu langalla väkipyörän yli punnukseen ($m_2 = 0{,}50\\,\\text{kg}$, paino $4{,}9\\,\\text{N}$). Kärry päästetään liikkeelle ja se kiihtyy. Kitka ja ilmanvastus jätetään huomiotta. Miten langan jännitysvoima $T$ vertautuu punnuksen painoon $G_2$?",
+      "prompt": "Pöydällä oleva kärry ($m_1 = 1{,}0\\,\\text{kg}$) on sidottu langalla väkipyörän yli punnukseen ($m_2 = 0{,}50\\,\\text{kg}$, paino $4{,}9\\,\\text{N}$). Kärry päästetään liikkeelle ja se kiihtyy. Kitka ja ilmanvastus jätetään huomiotta. Onko langan jännitysvoima $T$ pienempi, yhtä suuri vai suurempi kuin punnuksen paino $G_2$?",
       "choices": [
         {
           "text": "$T$ on yhtä suuri kuin $G_2$, koska lanka välittää punnuksen painon kärryyn.",
@@ -84,7 +84,7 @@
         "after": "exp-2",
         "min": 2
       },
-      "prompt": "Väkipyörän yli kulkevan langan päissä roikkuu kappaleet, joiden massat ovat $0{,}30\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$ ja painot $2{,}9\\,\\text{N}$ ja $4{,}9\\,\\text{N}$. Kappaleet päästetään liikkeelle. Kuinka suuri on langan jännitysvoima $T$?",
+      "prompt": "Väkipyörän yli kulkevan langan päissä roikkuu kaksi kappaletta, joiden massat ovat $0{,}30\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$ ja painot $2{,}9\\,\\text{N}$ ja $4{,}9\\,\\text{N}$. Kappaleet päästetään liikkeelle. Kuinka suuri on langan jännitysvoima $T$?",
       "choices": [
         {
           "text": "$T$ on yhtä suuri kuin kevyemmän kappaleen paino, $2{,}9\\,\\text{N}$.",
@@ -109,8 +109,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Simulaatiossa pöydällä oleva kärry ja riippuva punnus on sidottu langalla, tai kaksi kappaletta roikkuu väkipyörän yli. Kummallekin kappaleelle on oma voimakuvio.",
-      "howto": "Valitse *Tilanne* ja massat $m_1$ ja $m_2$. *Käynnistä* päästää kappaleet liikkeelle, ja ne kulkevat $0{,}60\\,\\text{m}$. *Alusta* palauttaa alkuun, ja *Nopeus* hidastaa tai nopeuttaa liikettä muuttamatta lukemia. Voimakuviot ja lukemat näkyvät heti, myös ennen käynnistystä. Kahden riippuvan kappaleen tilanteessa yhtä suuret massat eivät lähde liikkeelle.",
+      "text": "Simulaatiossa pöydällä oleva kärry ja riippuva punnus on sidottu langalla, tai kaksi kappaletta roikkuu väkipyörän yli. Kummallakin kappaleella on oma voimakuvio.",
+      "howto": "Valitse *Tilanne* ja massat $m_1$ ja $m_2$. *Käynnistä* päästää kappaleet liikkeelle, ja ne kulkevat $0{,}60\\,\\text{m}$. *Alusta* palauttaa alkuun, ja *Nopeus* hidastaa tai nopeuttaa liikettä muuttamatta lukemia. Voimakuviot ja lukemat näkyvät heti, myös ennen käynnistystä. Jos kahden riippuvan kappaleen massat ovat yhtä suuret, kappaleet eivät lähde liikkeelle.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Lanka on kevyt ja venymätön, väkipyörä kevyt ja kitkaton, ja pöydän kitka ja ilmanvastus jätetään huomiotta. Siksi kappaleiden kiihtyvyyksillä on sama suuruus ja lanka vetää kumpaakin kappaletta samansuuruisella voimalla $T$. Nopeuden sininen nuoli ja kiihtyvyyden oranssi nuoli ovat tilannekuvassa, koska ne eivät ole voimia. Voimakuvioiden nuolet ovat keskenään samassa mittakaavassa, mutta mittakaava vaihtuu, kun massat vaihtuvat.",
       "calc": "Kärry ja punnus: kärryn yhtälö $T = m_1 a$ ja punnuksen yhtälö $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2}{m_1 + m_2}\\,g$ ja $T = m_1 a$. Kaksi riippuvaa kappaletta, $m_2 > m_1$: $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2 - m_1}{m_1 + m_2}\\,g$ ja $T = \\dfrac{2 m_1 m_2}{m_1 + m_2}\\,g$. Laskuissa $g = 9{,}81\\,\\text{m/s}^2$."
     },
@@ -120,7 +120,7 @@
       "type": "experiment",
       "title": "Koe 1: kärryn massa muuttuu",
       "fbd": "equations",
-      "intro": "Testaa ennuste. Alkutila valitsee kärryn ja riippuvan punnuksen, jonka massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$ ja vertaa joka kerta punnuksen voimakuviossa nuolta $\\overline{T}_2$ nuoleen $\\overline{G}_2$: kuinka suuri osa painosta jännitysvoima on? Kuvion mittakaava vaihtuu, kun massa vaihtuu, joten vertaa vain saman kuvion nuolia ja lue voimien suuruudet taulukosta.",
+      "intro": "Testaa ennuste. Paina *Alkutila*: näkyviin tulevat kärry ja riippuva punnus, jonka massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$ ja vertaa joka kerta punnuksen voimakuviossa nuolta $\\overline{T}_2$ nuoleen $\\overline{G}_2$: kuinka suuri osa painosta jännitysvoima on? Kuvion mittakaava vaihtuu, kun massa vaihtuu, joten vertaa vain saman kuvion nuolia ja lue voimien suuruudet taulukosta.",
       "initial": {
         "tapa": "karry",
         "m2": "0.5",
@@ -164,7 +164,7 @@
       "min": 3,
       "question": {
         "type": "numeric",
-        "prompt": "Kun kärryn massa on $1{,}0\\,\\text{kg}$, taulukon mukaan jännitysvoima on $T$. Kuinka suuri on silloin punnukseen vaikuttava kokonaisvoima, kun punnuksen paino on $4{,}9\\,\\text{N}$? Vastaa newtoneina.",
+        "prompt": "Lue taulukosta jännitysvoima $T$, kun kärryn massa on $1{,}0\\,\\text{kg}$. Kuinka suuri on silloin punnukseen vaikuttava kokonaisvoima, kun punnuksen paino on $4{,}9\\,\\text{N}$? Vastaa newtoneina.",
         "answer": 1.635,
         "unit": "N",
         "tolerance": 0.03,
@@ -193,7 +193,7 @@
       "title": "Koe 2: kaksi riippuvaa kappaletta",
       "optional": true,
       "fbd": "equations",
-      "intro": "Testaa toinen ennuste. Alkutila valitsee kaksi riippuvaa kappaletta, joista toisen massa $m_2$ on $0{,}50\\,\\text{kg}$. Muuta vain massaa $m_1$. Kirjaa mittaus massoilla $0{,}30\\,\\text{kg}$, $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{kg}$ ja vertaa jännitysvoimaa kappaleiden painoihin.",
+      "intro": "Testaa toinen ennuste. Paina *Alkutila*: näkyviin tulee kaksi riippuvaa kappaletta, joista toisen massa $m_2$ on $0{,}50\\,\\text{kg}$. Muuta vain massaa $m_1$. Kirjaa mittaus massoilla $0{,}30\\,\\text{kg}$, $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{kg}$ ja vertaa jännitysvoimaa kappaleiden painoihin.",
       "initial": {
         "tapa": "kaksi",
         "m2": "0.5",
@@ -273,10 +273,10 @@
       ],
       "prompt": "Selitä simulaation lukemien ja voimakuvioiden avulla, miksi langan jännitysvoima on pienempi kuin punnuksen paino ja miksi se lähestyy painoa, kun kärry on raskaampi.",
       "criteria": [
-        "Vastaus kertoo, että punnus kiihtyy alas, joten sen kokonaisvoima $G_2 - T$ osoittaa alas ja $T < G_2$.",
-        "Vastaus kertoo, että kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$ ja raskaampi kärry kiihtyy vähemmän.",
-        "Vastaus kertoo, että kiihtyvyyden pienentyessä punnuksen kokonaisvoima $G_2 - T = m_2 a$ pienenee, jolloin $T$ lähestyy painoa $G_2$.",
-        "Vastaus käyttää simulaation lukemaa, esimerkiksi jännitysvoimaa kahdella eri kärryn massalla."
+        "Kerroin, että punnus kiihtyy alas, joten sen kokonaisvoima $G_2 - T$ osoittaa alas ja $T < G_2$.",
+        "Kerroin, että kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$ ja raskaampi kärry kiihtyy vähemmän.",
+        "Kerroin, että kiihtyvyyden pienentyessä punnuksen kokonaisvoima $G_2 - T = m_2 a$ pienenee, jolloin $T$ lähestyy painoa $G_2$.",
+        "Käytin simulaation lukemaa, esimerkiksi jännitysvoimaa kahdella eri kärryn massalla."
       ],
       "model": "Punnus kiihtyy alas, joten siihen vaikuttava kokonaisvoima $G_2 - T = m_2 a$ osoittaa alas ja $T$ on pienempi kuin paino $G_2 = 4{,}9\\,\\text{N}$. Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Kun kärry on raskaampi, kiihtyvyys pienenee ja punnuksen kokonaisvoima $m_2 a$ pienenee. Silloin $T$ lähestyy painoa: mallin arvoissa $T = 2{,}45\\,\\text{N}$ kärryn massalla $0{,}50\\,\\text{kg}$, $3{,}27\\,\\text{N}$ massalla $1{,}0\\,\\text{kg}$ ja $3{,}68\\,\\text{N}$ massalla $1{,}5\\,\\text{kg}$. Jännitysvoima olisi yhtä suuri kuin paino vasta, jos kappaleet eivät kiihtyisi, esimerkiksi kun kärryä pidetään paikallaan."
     },
@@ -303,14 +303,14 @@
         "mistakes": [
           {
             "value": 4.9,
-            "feedback": "Tämä on punnuksen paino. Kärryä vetää lanka, ja kiihtyvän punnuksen jännitysvoima on painoa pienempi."
+            "feedback": "Tämä on punnuksen paino. Kärryä vetää lanka, ja kun punnus kiihtyy alas, langan jännitysvoima on punnuksen painoa pienempi."
           },
           {
             "value": 1.63,
             "feedback": "Käytit kaavaa $a = s/t^2$. Levosta lähtevälle tasaisesti kiihtyvälle liikkeelle $s = \\tfrac{1}{2}at^2$, joten $a = 2s/t^2$."
           }
         ],
-        "solution": "**Annettu:** $m_1 = 1{,}0\\,\\text{kg}$, matka $s = 0{,}80\\,\\text{m}$, kulkuaika $t = 0{,}70\\,\\text{s}$ (viiden mittauksen keskiarvo), lähtö levosta\n\n**Kysytty:** langan jännitysvoima $T$ yksikössä $\\text{N}$\n\n**Periaate:** Kärry kiihtyy tasaisesti levosta, joten matka ja aika antavat kiihtyvyyden. Kitka jätetään huomiotta, joten kärryyn vaikuttaa vaakasuunnassa vain lanka, ja Newtonin toisen lain mukaan sen voima on $m_1 a$.\n\n**Voimakuvio:** Kärry suorakulmiona, positiivinen suunta liikkeen suuntaan. Paino $\\overline{G}_1$ alas ja tukivoima $\\overline{N}$ ylös, yhtä pitkät, ja jännitysvoima $\\overline{T}_1$ liikkeen suuntaan. Vaakasuunnassa vaikuttaa vain $\\overline{T}_1$.\n```voimakuvio\npinta 0\nG_1 9,81\nN 9,81\nT_1 3,265 oikea\na oikea\n```\n\n**Kaava:** $s = \\tfrac{1}{2}at^2$, joten $a = \\dfrac{2s}{t^2}$; liikeyhtälö $T = m_1 a$, joten $T = \\dfrac{2 m_1 s}{t^2}$\n\n**Muunnokset:** Aika ja matka ovat sekunteina ja metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $a = \\dfrac{2 \\cdot 0{,}80\\,\\text{m}}{(0{,}70\\,\\text{s})^2} = 3{,}265\\,\\text{m/s}^2$ ja $T = 1{,}0\\,\\text{kg} \\cdot 3{,}265\\,\\text{m/s}^2 = 3{,}265\\,\\text{N}$\n\n**Vastaus:** $3{,}3\\,\\text{N}$, kaksi merkitsevää numeroa kuten ajassa $0{,}70\\,\\text{s}$ ja matkassa $0{,}80\\,\\text{m}$.\n\n**Järkevyys:** Jännitysvoima on pienempi kuin punnuksen paino $$\\begin{aligned} &0{,}50\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\approx 4{,}9\\,\\text{N} \\end{aligned}$$, kuten kiihtyvän punnuksen pitääkin. Tulos on sama kuin simulaation mallin arvo $3{,}27\\,\\text{N}$."
+        "solution": "**Annettu:** $m_1 = 1{,}0\\,\\text{kg}$, matka $s = 0{,}80\\,\\text{m}$, kulkuaika $t = 0{,}70\\,\\text{s}$ (viiden mittauksen keskiarvo), lähtö levosta\n\n**Kysytty:** langan jännitysvoima $T$ yksikössä $\\text{N}$\n\n**Periaate:** Kärry kiihtyy tasaisesti levosta, joten matka ja aika antavat kiihtyvyyden. Kitka jätetään huomiotta, joten kärryyn vaikuttaa vaakasuunnassa vain lanka, ja Newtonin toisen lain mukaan sen voima on $m_1 a$.\n\n**Voimakuvio:** Kärry suorakulmiona, positiivinen suunta liikkeen suuntaan. Paino $\\overline{G}_1$ alas ja tukivoima $\\overline{N}$ ylös, yhtä pitkät, ja jännitysvoima $\\overline{T}_1$ liikkeen suuntaan. Vaakasuunnassa vaikuttaa vain $\\overline{T}_1$.\n```voimakuvio\npinta 0\nG_1 9,81\nN 9,81\nT_1 3,265 oikea\na oikea\n```\n\n**Kaava:** $s = \\tfrac{1}{2}at^2$, joten $a = \\dfrac{2s}{t^2}$; liikeyhtälö $T = m_1 a$, joten $T = \\dfrac{2 m_1 s}{t^2}$\n\n**Muunnokset:** Aika ja matka ovat sekunteina ja metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $a = \\dfrac{2 \\cdot 0{,}80\\,\\text{m}}{(0{,}70\\,\\text{s})^2} = 3{,}265\\,\\text{m/s}^2$ ja $T = 1{,}0\\,\\text{kg} \\cdot 3{,}265\\,\\text{m/s}^2 = 3{,}265\\,\\text{N}$\n\n**Vastaus:** $3{,}3\\,\\text{N}$, kaksi merkitsevää numeroa kuten ajassa $0{,}70\\,\\text{s}$ ja matkassa $0{,}80\\,\\text{m}$.\n\n**Järkevyys:** Jännitysvoima on pienempi kuin punnuksen paino $$\\begin{aligned} &0{,}50\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\approx 4{,}9\\,\\text{N} \\end{aligned}$$, kuten pitääkin, kun punnus kiihtyy alas. Tulos on sama kuin simulaation mallin arvo $3{,}27\\,\\text{N}$."
       }
     },
     {
@@ -388,7 +388,7 @@
       "mistakes": [
         {
           "value": 0.2446,
-          "feedback": "Oletit, että jännitysvoima on punnuksen paino, $T = m_2 g$. Kiihtyvän punnuksen jännitysvoima on painoa pienempi, ja punnuksen yhtälö on $m_2 g - T = m_2 a$."
+          "feedback": "Oletit, että jännitysvoima on punnuksen paino, $T = m_2 g$. Kun punnus kiihtyy alas, langan jännitysvoima on punnuksen painoa pienempi, ja punnuksen yhtälö on $m_2 g - T = m_2 a$."
         },
         {
           "value": 0.2032,
@@ -408,7 +408,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Kiihtyvyydet",
-      "prompt": "Väkipyörän yli kulkevan langan päissä roikkuu kappaleet, joiden massat ovat $2{,}0\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Lanka on kevyt ja venymätön ja väkipyörä kevyt ja kitkaton. Kappaleet päästetään liikkeelle. Mikä väite kappaleiden kiihtyvyyksistä on oikein?",
+      "prompt": "Väkipyörän yli kulkevan langan päissä roikkuu kaksi kappaletta, joiden massat ovat $2{,}0\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Lanka on kevyt ja venymätön ja väkipyörä kevyt ja kitkaton. Kappaleet päästetään liikkeelle. Mikä väite kappaleiden kiihtyvyyksistä on oikein?",
       "choices": [
         {
           "text": "Kiihtyvyyksillä on sama suuruus, koska lanka on venymätön: kevyempi kiihtyy ylös ja raskaampi alas.",
@@ -468,7 +468,7 @@
       "fbd": "draw",
       "draw": true,
       "model_figure": "fy4-13/malli-atwood",
-      "prompt": "Väkipyörän yli kulkevan langan päissä roikkuu kappaleet, joiden massat ovat $0{,}40\\,\\text{kg}$ ja $0{,}80\\,\\text{kg}$. Lanka on kevyt ja venymätön, väkipyörä kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Kappaleet päästetään liikkeelle. Piirrä kummankin kappaleen voimakuvio paperille: kappale suorakulmiona ja jokainen voima vaikutuskohdastaan. Kirjoita sitten kummankin kappaleen liikeyhtälö ja laske kiihtyvyys ja jännitysvoima.",
+      "prompt": "Väkipyörän yli kulkevan langan päissä roikkuu kaksi kappaletta, joiden massat ovat $0{,}40\\,\\text{kg}$ ja $0{,}80\\,\\text{kg}$. Lanka on kevyt ja venymätön, väkipyörä kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Kappaleet päästetään liikkeelle. Piirrä kummankin kappaleen voimakuvio paperille: kappale suorakulmiona ja jokainen voima vaikutuskohdastaan. Kirjoita sitten kummankin kappaleen liikeyhtälö ja laske kiihtyvyys ja jännitysvoima.",
       "criteria": [
         {
           "key": "fbd_object",
@@ -495,7 +495,7 @@
           "detail": "$T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$, joten $a \\approx 3{,}3\\,\\text{m/s}^2$ ja $T \\approx 5{,}2\\,\\text{N}$."
         }
       ],
-      "model": "Kummallakin kappaleella on oma voimakuvio. Kevyempään ($m_1 = 0{,}40\\,\\text{kg}$) vaikuttavat paino $\\overline{G}_1$ alas ja langan jännitysvoima $\\overline{T}_1$ ylös, ja raskaampaan ($m_2 = 0{,}80\\,\\text{kg}$) paino $\\overline{G}_2$ alas ja jännitysvoima $\\overline{T}_2$ ylös. Lanka on kevyt ja väkipyörä kitkaton, joten $T_1 = T_2 = T$. Kevyempi nousee ja raskaampi laskee samalla kiihtyvyyden suuruudella $a$. Valitaan positiivinen suunta liikkeen suuntaan: kevyemmällä ylös ja raskaammalla alas. Silloin $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$. Yhteenlaskusta saadaan $$\\begin{aligned} &a = \\dfrac{(m_2 - m_1)\\,g}{m_1 + m_2} \\\\ &= \\dfrac{0{,}40\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2}{1{,}20\\,\\text{kg}} \\\\ &\\approx 3{,}3\\,\\text{m/s}^2 \\end{aligned}$$ ja $T = m_1 (g + a) \\approx 5{,}2\\,\\text{N}$. Jännitysvoima on painojen $3{,}9\\,\\text{N}$ ja $7{,}8\\,\\text{N}$ välissä."
+      "model": "Kummallakin kappaleella on oma voimakuvio. Kevyempään ($m_1 = 0{,}40\\,\\text{kg}$) vaikuttavat paino $\\overline{G}_1$ alas ja langan jännitysvoima $\\overline{T}_1$ ylös, ja raskaampaan ($m_2 = 0{,}80\\,\\text{kg}$) paino $\\overline{G}_2$ alas ja jännitysvoima $\\overline{T}_2$ ylös. Lanka on kevyt ja väkipyörä kitkaton, joten $T_1 = T_2 = T$. Kevyempi nousee ja raskaampi laskee niin, että kiihtyvyyksien suuruus $a$ on sama. Valitaan positiivinen suunta liikkeen suuntaan: kevyemmällä ylös ja raskaammalla alas. Silloin $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$. Yhteenlaskusta saadaan $$\\begin{aligned} &a = \\dfrac{(m_2 - m_1)\\,g}{m_1 + m_2} \\\\ &= \\dfrac{0{,}40\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2}{1{,}20\\,\\text{kg}} \\\\ &\\approx 3{,}3\\,\\text{m/s}^2 \\end{aligned}$$ ja $T = m_1 (g + a) \\approx 5{,}2\\,\\text{N}$. Jännitysvoima on painojen $3{,}9\\,\\text{N}$ ja $7{,}8\\,\\text{N}$ välissä."
     },
     {
       "id": "lahtolippu",

@@ -12,7 +12,7 @@
     {
       "id": "fy4-2-L1-02",
       "level": 1,
-      "text": "Pyöräilijä ajaa nopeudella $6{,}0\\,\\text{m/s}$ ja alkaa jarruttaa. Jarrutuksen aikana kiihtyvyys on $-1{,}5\\,\\text{m/s}^2$. Mikä on pyöräilijän nopeus $3{,}0\\,\\text{s}$ jarrutuksen alkamisen jälkeen?",
+      "text": "Pyöräilijä ajaa nopeudella $6{,}0\\,\\text{m/s}$ ja alkaa jarruttaa. Jarrutuksen aikana kiihtyvyys on $-1{,}5\\,\\text{m/s}^2$. Mikä on pyöräilijän nopeus $3{,}0\\,\\text{s}$:n kuluttua jarrutuksen alkamisesta?",
       "answer": 1.5,
       "unit": "m/s",
       "tolerance": 0.02
@@ -251,7 +251,7 @@
     {
       "id": "fy4-2-L2-06",
       "level": 2,
-      "text": "Kärry lähtee levosta kaltevalla radalla, ja sen paikka $x$ lähtöpisteestä mitattiin ajan funktiona. Aineisto on esimerkkiaineisto.\n\nPaikka ei kasva suoraan ajan mukana, joten $(t,x)$-kuvaajaan ei voi sovittaa suoraa. Laske jokaiselle hetkelle $t^2$, piirrä $(t^2,x)$-kuvaaja ja sovita pisteisiin suora. Määritä kärryn kiihtyvyys suoran kulmakertoimesta. Anna vastaus yksikössä $\\text{m/s}^2$.",
+      "text": "Kärry lähtee levosta kaltevalla radalla, ja sen paikka $x$ lähtöpisteestä mitattiin ajan funktiona. Aineisto on esimerkkiaineisto.\n\nPaikka ei muutu tasaisesti ajan mukana, joten $(t,x)$-kuvaajaan ei voi sovittaa suoraa. Laske jokaiselle hetkelle $t^2$, piirrä $(t^2,x)$-kuvaaja ja sovita pisteisiin suora. Määritä kärryn kiihtyvyys suoran kulmakertoimesta. Anna vastaus yksikössä $\\text{m/s}^2$.",
       "kind": [
         "data",
         "graph"
@@ -296,7 +296,7 @@
     {
       "id": "fy4-2-L2-07",
       "level": 2,
-      "text": "Kärry vierii kaltevalla radalla. Oppilas haluaa tutkia, onko kärryn kiihtyvyys koko matkan ajan vakio. Hänellä on kaksi mittaustapaa. Valoportit mittaavat ajan kahden portin välillä millisekunnin tarkkuudella. Videoanalyysi antaa kärryn paikan jokaisesta kuvasta, esimerkiksi kolmenkymmenen kerran sekunnissa.\n\nMillä mittaustavalla kysymykseen saadaan parempi vastaus?",
+      "text": "Kärry vierii kaltevalla radalla. Oppilas haluaa tutkia, onko kärryn kiihtyvyys koko matkan ajan vakio. Hänellä on kaksi mittaustapaa. Valoportit mittaavat ajan kahden portin välillä millisekunnin tarkkuudella. Videoanalyysi antaa kärryn paikan jokaisesta kuvasta, esimerkiksi kolmekymmentä kertaa sekunnissa.\n\nMillä mittaustavalla kysymykseen saadaan parempi vastaus?",
       "kind": [
         "experiment",
         "reasoning"
@@ -315,7 +315,7 @@
           "feedback": "Tarkka aika ei riitä: kahden portin välinen mittaus antaa vain yhden keskimääräisen arvon. Siitä ei voi nähdä, muuttuuko kiihtyvyys matkan aikana."
         },
         {
-          "text": "Valoporteilla, koska portit mittaavat nopeuden suoraan ja nopeudesta kiihtyvyys on aina vakio.",
+          "text": "Valoporteilla, koska portit mittaavat nopeuden suoraan ja nopeudesta laskettu kiihtyvyys on aina vakio.",
           "feedback": "Kiihtyvyys ei ole aina vakio, ja juuri se on tutkittava asia. Vakioisuutta ei voi olettaa, vaan se pitää päätellä mittauksista."
         },
         {
@@ -351,7 +351,7 @@
         },
         {
           "text": "Pysyy samana",
-          "feedback": "Tässä on ajateltu, että jarrutusmatka riippuu vain alkunopeudesta. Alkunopeus on sama, mutta märällä tiellä nopeus pienenee $2{,}0\\,\\text{m/s}$ sekunnissa eikä $4{,}0\\,\\text{m/s}$, joten pysähtyminen kestää kaksi kertaa kauemmin."
+          "feedback": "Tässä on ajateltu, että jarrutusmatka riippuu vain alkunopeudesta. Alkunopeus on sama, mutta märällä tiellä nopeus pienenee $2{,}0\\,\\text{m/s}$ sekunnissa eikä $4{,}0\\,\\text{m/s}$, joten pysähtyminen kestää kaksi kertaa niin kauan."
         }
       ]
     }
@@ -426,7 +426,7 @@
     {
       "id": "fy4-2-L3-05",
       "level": 3,
-      "text": "Kärry työnnetään ylös kaltevaa ratatasoa, ja liikeanturi mittaa sen nopeuden $v$ ajan funktiona. Ylös radalla on positiivinen suunta, ja kitka on pieni. Aineisto on esimerkkiaineisto.\n\na) Piirrä $(t,v)$-kuvaaja ja sovita pisteisiin suora. Määritä kärryn kiihtyvyys ja alkunopeus ja perustele, että kiihtyvyys on vakio.\n\nb) Kuinka kauas lähtöpisteestä kärry ehtii ylöspäin ennen kääntymistä? Anna etäisyys vastauslaatikkoon metreinä.\n\nc) Kuvaile sanoin, millaisia ovat $(t,a)$- ja $(t,x)$-kuvaajat hetkestä $0$ hetkeen $4{,}0\\,\\text{s}$.",
+      "text": "Kärry työnnetään ylös kaltevaa ratatasoa, ja liikeanturi mittaa sen nopeuden $v$ ajan funktiona. Positiivinen suunta on rataa pitkin ylöspäin, ja kitka on pieni. Aineisto on esimerkkiaineisto.\n\na) Piirrä $(t,v)$-kuvaaja ja sovita pisteisiin suora. Määritä kärryn kiihtyvyys ja alkunopeus ja perustele, että kiihtyvyys on vakio.\n\nb) Kuinka kauas lähtöpisteestä kärry ehtii ylöspäin ennen kääntymistä? Anna etäisyys vastauslaatikkoon metreinä.\n\nc) Kuvaile sanoin, millaisia ovat $(t,a)$- ja $(t,x)$-kuvaajat hetkestä $0$ hetkeen $4{,}0\\,\\text{s}$.",
       "kind": [
         "data",
         "graph",

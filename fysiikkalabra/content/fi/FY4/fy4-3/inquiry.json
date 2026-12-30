@@ -78,7 +78,7 @@
       "reveal": {
         "after": "theory"
       },
-      "prompt": "Kevyt kärry A ($0{,}50\\,\\text{kg}$) vierii raskasta kärryä B ($1{,}5\\,\\text{kg}$) kohti ja törmää siihen. Kumpaankin kärryyn on kiinnitetty voima-anturi, joka mittaa toisen kärryn siihen kohdistaman voiman. Miten voimat vertautuvat törmäyksen aikana?",
+      "prompt": "Kevyt kärry A ($0{,}50\\,\\text{kg}$) vierii raskasta kärryä B ($1{,}5\\,\\text{kg}$) kohti ja törmää siihen. Kumpaankin kärryyn on kiinnitetty voima-anturi, joka mittaa toisen kärryn siihen kohdistaman voiman. Kumpi voimista on törmäyksen aikana suurempi, vai ovatko ne yhtä suuret?",
       "choices": [
         {
           "text": "Raskas kärry B vaikuttaa kevyeen kärryyn A suuremmalla voimalla, koska sen massa on suurempi.",
@@ -97,9 +97,9 @@
           "feedback": "Oikein. Voimat kuuluvat samaan vuorovaikutukseen, joten Newtonin kolmannen lain mukaan ne ovat joka hetki yhtä suuret ja vastakkaissuuntaiset. Esimerkkiaineistossa molemmat anturit näyttävät enimmillään noin $4\\,\\text{N}$ vastakkaisiin suuntiin."
         },
         {
-          "text": "Raskas kärry B ei vaikuta kevyeen kärryyn A voimalla, vaan vain pysähtyy ja pysäyttää sen; voima on vain kärryn A voima kärryyn B.",
+          "text": "Raskas kärry B vain pysäyttää kevyen kärryn A eikä vaikuta siihen voimalla: ainoa voima on kärryn A voima kärryyn B.",
           "figure": "fy4-3/opt-cart-a-only",
-          "feedback": "Voimaa ei synny yhdensuuntaisesti: kun kärry A työntää kärryä B, myös B työntää kärryä A. Kosketuksessa on aina kaksi voimaa, yksi kummankin kärryn kohdalla. Kärry A hidastuu juuri siksi, että B työntää sitä vastaan. Esimerkkiaineistossa anturi A näyttää enimmillään noin $4\\,\\text{N}$."
+          "feedback": "Voima ei koskaan synny vain yhteen suuntaan: kun kärry A työntää kärryä B, myös B työntää kärryä A. Kosketuksessa on aina kaksi voimaa, yksi kummankin kärryn kohdalla. Kärry A hidastuu juuri siksi, että B työntää sitä vastaan. Esimerkkiaineistossa anturi A näyttää enimmillään noin $4\\,\\text{N}$."
         }
       ]
     },
@@ -117,7 +117,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: liukuminen eri pinnoilla",
-      "intro": "Testaa ennuste 1. Alkutila asettaa lähtönopeudeksi $v_0 = 3{,}0\\,\\text{m/s}$ ja pinnaksi maton. Paina *Käynnistä* ja odota, että ajo päättyy, ja kirjaa sitten mittaus. Toista puulattialla, jäällä ja kitkattomalla pinnalla: kirjaa kaikki neljä pintaa, koska ennuste koskee kitkatonta pintaa. Valitse *Nopeus: hidas* ja katso voimakuviota, kun laatikko vielä liukuu irrotuksen jälkeen: mitkä voimat jäävät? Kun laatikko on pysähtynyt, kitkaa ei enää ole.",
+      "intro": "Testaa ennuste 1. Paina *Alkutila*: lähtönopeus on $v_0 = 3{,}0\\,\\text{m/s}$ ja pinta on matto. Paina *Käynnistä* ja odota, että ajo päättyy, ja kirjaa sitten mittaus. Toista puulattialla, jäällä ja kitkattomalla pinnalla: kirjaa kaikki neljä pintaa, koska ennuste koskee kitkatonta pintaa. Valitse *Nopeus: hidas* ja katso voimakuviota, kun laatikko vielä liukuu irrotuksen jälkeen: mitkä voimat jäävät? Kun laatikko on pysähtynyt, kitkaa ei enää ole.",
       "initial": {
         "pinta": "matto",
         "v0": 3
@@ -164,7 +164,7 @@
         "unit": "m",
         "tolerance": 0.03,
         "hints": [
-          "Kirjaa liukumatka ainakin kahdella pinnalla, joiden kitkavoimat eroavat kaksinkertaisesti, esimerkiksi puulattialla ja jäällä.",
+          "Kirjaa liukumatka ainakin kahdella pinnalla, joista toisen kitkavoima on kaksi kertaa niin suuri kuin toisen, esimerkiksi puulattialla ja jäällä.",
           "Mallin arvoissa liukumatka on matolla $1{,}125\\,\\text{m}$, puulattialla $2{,}25\\,\\text{m}$ ja jäällä $4{,}5\\,\\text{m}$. Laske kullekin pinnalle tulo $F_\\mu\\cdot s$.",
           "Tulo on joka pinnalla $45\\,\\text{N}\\cdot\\text{m}$. Ratkaise $s$ yhtälöstä $5{,}0\\,\\text{N}\\cdot s = 45\\,\\text{N}\\cdot\\text{m}$."
         ],
@@ -179,7 +179,7 @@
           },
           {
             "value": 5.625,
-            "feedback": "Jatkoit liukumatkaa tasaisin askelin. Taulukossa liukumatka ei kasva tasaisesti vaan kaksinkertaistuu aina, kun kitkavoima puolittuu: tulo $F_\\mu\\cdot s$ pysyy samana."
+            "feedback": "Kasvatit liukumatkaa tasaisin askelin. Taulukossa liukumatka ei kasva tasaisesti vaan kaksinkertaistuu aina, kun kitkavoima puolittuu: tulo $F_\\mu\\cdot s$ pysyy samana."
           }
         ],
         "solution": "**Annettu:** mallin arvot lähtönopeudella $v_0 = 3{,}0\\,\\text{m/s}$: matolla $F_\\mu = 40\\,\\text{N}$ ja $s = 1{,}125\\,\\text{m}$, puulattialla $20\\,\\text{N}$ ja $2{,}25\\,\\text{m}$, jäällä $10\\,\\text{N}$ ja $4{,}5\\,\\text{m}$; uusi kitkavoima $F_\\mu = 5{,}0\\,\\text{N}$\n\n**Kysytty:** liukumatka $s$ yksikössä $\\text{m}$\n\n**Periaate:** Taulukosta näkyy säännönmukaisuus: kun kitkavoima puolittuu, liukumatka kaksinkertaistuu. Kitkavoiman ja liukumatkan tulo on siis sama kaikilla pinnoilla. Oletetaan, että sama sääntö pätee myös pienemmällä kitkalla.\n\n**Kaava:** $F_\\mu s = F_{\\mu,1} s_1$, joten $s = \\dfrac{F_{\\mu,1} s_1}{F_\\mu}$, missä $F_{\\mu,1}$ ja $s_1$ ovat yhden taulukon rivin arvot\n\n**Muunnokset:** Voimat ovat newtoneina ja matkat metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Jään rivillä $F_{\\mu,1} s_1 = 10\\,\\text{N}\\cdot 4{,}5\\,\\text{m} = 45\\,\\text{N}\\cdot\\text{m}$, joten $s = 45\\,\\text{N}\\cdot\\text{m} : 5{,}0\\,\\text{N} = 9{,}0\\,\\text{m}$\n\n**Vastaus:** $9{,}0\\,\\text{m}$, kaksi merkitsevää numeroa kuten kitkavoimassa $5{,}0\\,\\text{N}$.\n\n**Järkevyys:** Kitka on puolet jään kitkasta, joten matkan pitää olla kaksi kertaa jään $4{,}5\\,\\text{m}$, kuten se on. Kun kitka pienenee kohti nollaa, liukumatka kasvaa rajatta: kitkattomalla pinnalla laatikko ei pysähdy lainkaan, ja juuri sen sanoo Newtonin ensimmäinen laki."
@@ -195,10 +195,10 @@
       ],
       "prompt": "Selitä simulaation lukemien ja voimakuvion avulla, miksi laatikko liukuu irrotuksen jälkeen, vaikka käsi ei enää työnnä sitä, ja mitä tapahtuisi, jos kitkaa ei olisi lainkaan.",
       "criteria": [
-        "Vastaus kertoo, että irrotuksen jälkeen laatikkoon ei vaikuta eteenpäin vievää voimaa: jäljellä ovat paino, tukivoima ja kitka.",
-        "Vastaus kertoo, että laatikko hidastuu kitkan takia ja että pienempi kitka antaa pidemmän liukumatkan.",
-        "Vastaus käyttää simulaation lukemaa, esimerkiksi liukumatkaa kahdella pinnalla tai kitkattoman pinnan loppunopeutta.",
-        "Vastaus päättelee, että ilman kitkaa nopeus pysyisi samana, koska kokonaisvoima olisi nolla."
+        "Kerroin, että irrotuksen jälkeen laatikkoon ei vaikuta eteenpäin vievää voimaa: jäljellä ovat paino, tukivoima ja kitka.",
+        "Kerroin, että laatikko hidastuu kitkan takia ja että pienempi kitka antaa pidemmän liukumatkan.",
+        "Käytin simulaation lukemaa, esimerkiksi liukumatkaa kahdella pinnalla tai kitkattoman pinnan loppunopeutta.",
+        "Päättelin, että ilman kitkaa nopeus pysyisi samana, koska kokonaisvoima olisi nolla."
       ],
       "model": "Työnnön aikana käsi vaikuttaa laatikkoon, mutta voima loppuu, kun käsi irtoaa. Sen jälkeen voimakuviossa ovat vain paino, tukivoima ja kitka taaksepäin. Laatikko jatkaa liikettään, koska sillä on nopeus, ja vain kitka muuttaa sitä. Mallin arvoissa laatikko liukui matolla ($40\\,\\text{N}$) $1{,}125\\,\\text{m}$, puulattialla ($20\\,\\text{N}$) $2{,}25\\,\\text{m}$ ja jäällä ($10\\,\\text{N}$) $4{,}5\\,\\text{m}$: kun kitka puolittuu, liukumatka kaksinkertaistuu. Kitkattomalla pinnalla kokonaisvoima on nolla, ja nopeus pysyi radan pään asti $3{,}0\\,\\text{m/s}$:ssa. Ilman kitkaa laatikko liukuisi siis samalla nopeudella loputtomiin, kuten Newtonin ensimmäinen laki sanoo."
     },
@@ -404,8 +404,8 @@
           "key": "fbd_magnitudes",
           "detail": "Nuolet ovat yhtä pitkät, koska lamppu on levossa."
         },
-        "Valinnainen jatko: vastaus nimeää painon vastavoimaksi lampun vetovoiman Maahan ylöspäin ja jännitysvoiman vastavoimaksi lampun voiman johtoon alaspäin.",
-        "Valinnainen jatko: vastaus perustelee, että vastavoimat vaikuttavat Maahan ja johtoon, eivät lamppuun, joten ne eivät kuulu lampun voimakuvioon."
+        "Valinnainen jatko: nimesin painon vastavoimaksi lampun vetovoiman Maahan ylöspäin ja jännitysvoiman vastavoimaksi lampun voiman johtoon alaspäin.",
+        "Valinnainen jatko: perustelin, että vastavoimat vaikuttavat Maahan ja johtoon, eivät lamppuun, joten ne eivät kuulu lampun voimakuvioon."
       ],
       "model": "Lamppuun vaikuttavat Maa ja johto. Maan vetovoima eli paino $\\overline{G}$ osoittaa keskipisteestä alas, ja johdon jännitysvoima $\\overline{T}$ osoittaa kiinnityskohdasta ylös johtoa pitkin. Lamppu on levossa, joten ensimmäisen lain mukaan voimat kumoavat toisensa ja nuolet ovat yhtä pitkät. Painon vastavoima on lampun yhtä suuri vetovoima Maahan ylöspäin, ja jännitysvoiman vastavoima on lampun voima johtoon alaspäin. Kumpikaan vastavoima ei vaikuta lamppuun, joten ne eivät kuulu sen voimakuvioon. Paino ja jännitysvoima eivät ole voima ja vastavoima, vaikka ne ovat yhtä suuret ja vastakkaissuuntaiset: ne vaikuttavat samaan kappaleeseen ja kuuluvat eri vuorovaikutuksiin."
     },

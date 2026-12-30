@@ -56,7 +56,7 @@
 **Muunnokset:** $90\,\text{km/h} = \dfrac{90 \cdot 1000\,\text{m}}{3600\,\text{s}} = 25\,\text{m/s}$ ja lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E_\text{k} = \tfrac{1}{2} \cdot 1350\,\text{kg} \cdot (25\,\text{m/s})^2 = 675\,\text{kg} \cdot 625\,\text{m}^2/\text{s}^2 = 421\,875\,\text{J} \approx 422\,\text{kJ}$
 **Vastaus:** $4{,}2 \cdot 10^{2}\,\text{kJ}$ eli kahdella merkitsevällä numerolla, kuten nopeudessa $90\,\text{km/h}$.
-**Järkevyys:** Pyöristetyillä luvuilla $\tfrac{1}{2} \cdot 1400\,\text{kg} \cdot 600\,\text{m}^2/\text{s}^2 = 420\,\text{kJ}$. Jos nopeus sijoitettaisiin kilometreinä tunnissa, tulos olisi lähes $13$ kertaa liian suuri, koska $3{,}6^2 \approx 13$.
+**Järkevyys:** Pyöristetyillä luvuilla $\tfrac{1}{2} \cdot 1400\,\text{kg} \cdot 600\,\text{m}^2/\text{s}^2 = 420\,\text{kJ}$. Jos nopeus sijoitettaisiin kilometreinä tunnissa, tulos olisi lähes $13$-kertainen oikeaan verrattuna, koska $3{,}6^2 \approx 13$.
 
 ## fy4-7-L2-02
 **Annettu:** massa $m = 57\,\text{g}$, liike-energia $E_\text{k} = 82\,\text{J}$
@@ -96,7 +96,7 @@
 **Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sen neliöjuurella, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
 **Sijoitus:** $v_1 = 40{,}0\,\text{km/h} \cdot \sqrt{\dfrac{12{,}0\,\text{t}}{1{,}20\,\text{t}}} = 40{,}0\,\text{km/h} \cdot \sqrt{10{,}0} \approx 126{,}5\,\text{km/h}$
 **Vastaus:** $126\,\text{km/h}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtinen kuorma-auto kantaa siis yhtä paljon liike-energiaa kuin moottoritienopeutta hieman ylittävä henkilöauto.
+**Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtia ajavalla kuorma-autolla on siis yhtä paljon liike-energiaa kuin henkilöautolla, joka ajaa hieman yli moottoritienopeuden.
 
 ## fy4-7-L3-02
 **Annettu:** massa $m = 0{,}500\,\text{kg}$, langan pituus $L = 1{,}20\,\text{m}$, langan kulma pystysuoraan nähden $\alpha = 40^\circ$, $g = 9{,}81\,\text{m/s}^2$; nollataso on punnuksen alin kohta
