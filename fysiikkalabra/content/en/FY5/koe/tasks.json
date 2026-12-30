@@ -932,7 +932,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "The uncertainty of the distance is $0.1\\,\\text{m}$ and that of the time $t$ is $0.002\\,\\text{s}$. Estimate the relative uncertainty of the speed at the shortest and at the longest distance. The echo becomes weaker as the distance grows: by how many decibels is the intensity level of the echo lower at the longest distance than at the shortest? Assume that the wall reflects the sound completely and that the echo weakens like the sound of a point source that has travelled the distance $2d$. What do the results tell about a suitable distance?",
+     "text": "The uncertainty of the distance is $0.1\\,\\text{m}$ and that of the time $t$ is $0.002\\,\\text{s}$. Estimate the relative uncertainty of the speed at the shortest and at the longest distance. The echo becomes weaker as the distance grows: by how many decibels is the intensity level of the echo lower at the longest distance than at the shortest? Assume that the wall reflects the sound completely and that the echo weakens like the sound of a point source that has travelled the distance $2d$. On the basis of the results, what kind of distance should be chosen for the measurement? Justify your answer.",
      "answer": [
       {
        "name": "lyhin",
@@ -972,7 +972,7 @@
        "points": 1
       },
       {
-       "text": "I wrote that a long distance reduces the relative uncertainty, but a weak echo stands out less from the noise, which limits the distance.",
+       "text": "I wrote that a long distance should be chosen because it reduces the relative uncertainty, but the weak echo must still stand out from the background noise.",
        "tag": "experiment",
        "points": 1
       }

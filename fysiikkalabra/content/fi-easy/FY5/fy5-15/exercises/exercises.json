@@ -422,7 +422,7 @@
       "unit": "m",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 500, "feedback": "Intensiteetti pienenee etäisyyden neliössä. Tarkista, miten etäisyys lasketaan tasoerosta."}
+        {"value": 500, "feedback": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Tarkista, miten etäisyys lasketaan tasoerosta."}
       ]
     },
     {

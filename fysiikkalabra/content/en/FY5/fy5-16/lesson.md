@@ -323,7 +323,7 @@ A drummer practises with a band for $2.0\,\text{h}$ a day, and the noise level a
 ## Summary
 
 - Noise is unwanted or harmful sound. The dose that harms hearing depends on both level and time.
-- The action values for noise at work, $80\,\text{dB(A)}$ and $85\,\text{dB(A)}$, start duties of the employer; they are not safety limits. The limit value $87\,\text{dB(A)}$, with hearing protectors taken into account, must not be exceeded.
+- The action values for noise at work, $80\,\text{dB(A)}$ and $85\,\text{dB(A)}$, start duties of the employer; they are not safety limits. The limit value $87\,\text{dB(A)}$ must not be exceeded when the attenuation of the hearing protectors is taken into account.
 - The upper action value corresponds to $8\,\text{h}$ at $85\,\text{dB(A)}$, and every rise of $3\,\text{dB}$ halves the reference time in which the same energy dose builds up: $t_\text{ref} = t_0 / 2^{\,n}$.
 - Noise is controlled at the source, along the path (distance, barrier, absorbing surfaces) and at the ear (hearing protectors for the whole exposure).
 - Hard surfaces reflect and soft ones absorb sound. The reverberation time is the time in which the level falls by $60\,\text{dB}$.

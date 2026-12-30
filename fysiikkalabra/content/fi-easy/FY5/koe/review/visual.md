@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f3151e6672cf93af
+CONTENT-HASH: 00e14b7de43cccd9
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f3151e6672cf93af
 - none
 
 ## Checked
-- Batch delta review: reference-time sentence; koe-fi-easy 390 px captures 10-15 viewed as a montage.
+- Batch delta review: task k6 d question and criterion (L935, L975), read against the solution: the new question is answered and the criterion matches, past tense (easy Finnish). Text only; no new captures, as the packet says.

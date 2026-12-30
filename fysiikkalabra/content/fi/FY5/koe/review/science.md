@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d2b27b9fdd8651f0
+CONTENT-HASH: 834f7a5e15fb8fcd
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d2b27b9fdd8651f0
 - none
 
 ## Checked
-- Batch delta review: solutions.md L630 now writes the 3 dB multiple in words; the halving rule and its use for non-integer steps are unchanged and agree with part c (n = -0.67 gives 12.7 h). L584, tasks.json L985 and L1076 as judged in round 3 (no echo heard from the pillar, wavelengths 0.11 to 1.1 m; 7.5 min and 2.0 h).
+- Batch delta review: k6 d question and fourth criterion. The solution answers the new question (long distance for a small relative uncertainty, limited by the echo standing out from the noise) and the criterion asks the same. Recomputed: 2.9 %, 0.67 %, 12.7 dB.

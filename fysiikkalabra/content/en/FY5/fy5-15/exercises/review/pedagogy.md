@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3cbc1aed9ead4811
+CONTENT-HASH: ae30fd63046738e8
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only, judged from the diff and the files it touches.
-- Order-of-magnitude rule now states the limit $\sqrt{10} \approx 3.2$ with its chapter; $7.96$ is correctly above it.
-- Punctuation changes in the other answers: no change of meaning.
+- Batch delta review: English wrong-answer feedback: "inversely proportional to the square of the distance" is the correct term, names the relation to check and does not give the distance.

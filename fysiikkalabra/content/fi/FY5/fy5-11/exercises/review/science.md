@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75bd23257a4e680a
+CONTENT-HASH: 00f95b0404abe5d5
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 75bd23257a4e680a
 - none
 
 ## Checked
-- Batch delta review: solutions.md L130: conversion 1 m = 100 cm; recomputed 0.018 m = 1.8 cm and ratio 8.0.
+- Batch delta review: part c now asks why visible light (550 nm) does not bend behind the mountain. This matches the solution of L3-05 (b/λ ≈ 1·10^9, light travels practically straight); the answer to part b is untouched.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f585ab8331f65df8
+CONTENT-HASH: 3e8f61fc820fb88c
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f585ab8331f65df8
 - none
 
 ## Checked
-- Batch delta review: solutions.md:128, ideal case stays the upper bound (0.50 m · √1000 = 15.8 m).
+- Batch delta review: feedback for the mistake 500 in L3-02: intensity is inversely proportional to the square of the distance (right for the stated point source). Recomputed: 0.50 m · 10^(30/20) = 15.8 m, mistake 0.50 m · 10^3 = 500 m.

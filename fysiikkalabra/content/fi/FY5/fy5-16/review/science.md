@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 910884b5c4526936
+CONTENT-HASH: 47bca476407bd800
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 910884b5c4526936
 - none
 
 ## Checked
-- Batch delta review: inquiry.json L181 (tense) and L295: recomputed intensity ratio 16 between 1.0 m and 4.0 m, 15 min at 100 dB, 16 times 15 min = 4 h; the direction of the comparison is right.
+- Batch delta review: summary sentence on the limit value 87 dB(A): it applies with the attenuation of the hearing protectors taken into account. The condition is kept and the value is unchanged.

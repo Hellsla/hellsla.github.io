@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 910884b5c4526936
+CONTENT-HASH: 47bca476407bd800
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 910884b5c4526936
 - none
 
 ## Checked
-- Batch delta review: inquiry.json L181 past-tense criterion; L295 time-ratio reasoning, "siellä" refers to the saw position.
+- Batch delta review: Finnish lesson summary bullet: the limit value sentence now states clearly that protector attenuation is taken into account; action values versus limit value remain distinct.

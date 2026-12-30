@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f3151e6672cf93af
+CONTENT-HASH: 00e14b7de43cccd9
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f3151e6672cf93af
 - none
 
 ## Checked
-- Batch delta review: the halving rule in the noise task. Use for increases that are not multiples of 3 dB is right, and the level at the ear under protectors is still named.
+- Batch delta review: k6 d question and fourth criterion. The solution answers the new question (long distance for a small relative uncertainty, limited by the echo standing out from the noise) and the criterion asks the same. Recomputed: 2.9 %, 0.67 %, 12.7 dB.

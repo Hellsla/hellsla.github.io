@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8ca05724b97f6629
+CONTENT-HASH: db73178f29bcca86
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 8ca05724b97f6629
 - none
 
 ## Checked
-- Batch delta review: halving-rule sentence and pendulum length explanation.
+- Batch delta review: English k6 d question (what distance to choose, justify) and changed criterion (past tense). solutions.md k6 d answers it: long distance for smaller relative uncertainty, as long as the echo stands out from background noise. No disclosure in the question.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49de8b9dee2cec34
+CONTENT-HASH: 670b0390a54632c2
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 49de8b9dee2cec34
 - none
 
 ## Checked
-- Batch delta review: all changed segments (inquiry, lesson, kalvot); theory-1280-1.
+- Batch delta review: inquiry L115 sentence on the arrow of a very small force or acceleration not being to scale: clear (Finnish). Text only; no new captures, as the packet says.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f585ab8331f65df8
+CONTENT-HASH: 3e8f61fc820fb88c
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f585ab8331f65df8
 - none
 
 ## Checked
-- Batch delta review: changed segments ('ideaalisen tilanteen' wording) judged from the diff; no new captures, none opened.
+- Batch delta review: L425 feedback "inversely proportional to the square of the distance": correct and natural (easy Finnish). Text only; no new captures, as the packet says.

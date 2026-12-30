@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49de8b9dee2cec34
+CONTENT-HASH: 670b0390a54632c2
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 49de8b9dee2cec34
 - none
 
 ## Checked
-- Batch delta review: criteria 262-265 and 418-421 in the past tense; equal forces, a = F/m, 1/r² and neutrality claims unchanged.
+- Batch delta review: howto sentence on very small arrows. Checked against sim.js: force and acceleration arrows have a minimum drawn length (Math.max(…, 3·U)), so such an arrow is visible and not to scale, as the text says.

@@ -6299,5 +6299,348 @@
    "content/fi-easy/FY5/fy5-7/exercises/solutions.md": 8,
    "content/fi-easy/FY5/fy5-7/exercises/exercises.json": 6
   }
+ },
+ {
+  "id": "b1220/1",
+  "tiedosto": "content/fi/FY5/fy5-3/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "jotta näet, riippuuko lähtösuunta katkaisukohdasta vai säteestä;",
+  "uusi": "jotta näet, riippuuko kulma $\\\\alpha$ katkaisukohdasta tai säteestä;"
+ },
+ {
+  "id": "b1220/2",
+  "tiedosto": "content/fi-easy/FY5/fy5-3/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "riippuuko lähtösuunta katkaisukohdasta vai säteestä.",
+  "uusi": "riippuuko kulma $\\\\alpha$ katkaisukohdasta tai säteestä."
+ },
+ {
+  "id": "b1220/3",
+  "tiedosto": "content/en/FY5/fy5-3/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "whether the direction of departure depends on the cutting point or on the radius;",
+  "uusi": "whether the angle $\\\\alpha$ depends on the cutting point or on the radius;"
+ },
+ {
+  "id": "b1220/4",
+  "tiedosto": "content/fi/FY5/fy5-3/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kiihtyvyys tarkoittaa nopeuden muutosta, ja nopeus muuttuu",
+  "uusi": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu, ja nopeus muuttuu"
+ },
+ {
+  "id": "b1220/5",
+  "tiedosto": "content/fi-easy/FY5/fy5-3/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kiihtyvyys tarkoittaa nopeuden muutosta. Nopeus",
+  "uusi": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu. Nopeus"
+ },
+ {
+  "id": "b1220/6",
+  "tiedosto": "content/en/FY5/fy5-3/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Acceleration means a change of velocity, and the velocity",
+  "uusi": "Acceleration tells how quickly the velocity changes, and the velocity"
+ },
+ {
+  "id": "b1220/7",
+  "tiedosto": "content/fi/FY5/fy5-3/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kiihtyvyys tarkoittaa nopeuden muutosta, ei pelkästään vauhdin muutosta.",
+  "uusi": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu, eikä nopeuden muutos tarkoita pelkästään vauhdin muutosta."
+ },
+ {
+  "id": "b1220/8",
+  "tiedosto": "content/fi-easy/FY5/fy5-3/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kiihtyvyys tarkoittaa nopeuden muutosta. Se ei tarkoita pelkästään vauhdin muutosta.",
+  "uusi": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu. Nopeuden muutos ei tarkoita pelkästään vauhdin muutosta."
+ },
+ {
+  "id": "b1220/9",
+  "tiedosto": "content/en/FY5/fy5-3/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Acceleration means a change of velocity, not only a change of speed.",
+  "uusi": "Acceleration tells how quickly the velocity changes, and a change of velocity does not mean only a change of speed."
+ },
+ {
+  "id": "b1220/10",
+  "tiedosto": "content/fi/FY5/fy5-5/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Hyvin pieni voima tai kiihtyvyys piirretään lyhimpänä nuolena.",
+  "uusi": "Hyvin pienelläkin voimalla tai kiihtyvyydellä on näkyvä nuoli, mutta sen pituus ei silloin ole mittakaavassa."
+ },
+ {
+  "id": "b1220/11",
+  "tiedosto": "content/fi-easy/FY5/fy5-5/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Hyvin pieni voima tai kiihtyvyys piirretään lyhimpänä nuolena.",
+  "uusi": "Myös hyvin pienellä voimalla tai kiihtyvyydellä on näkyvä nuoli. Sen pituus ei silloin ole mittakaavassa."
+ },
+ {
+  "id": "b1220/12",
+  "tiedosto": "content/en/FY5/fy5-5/inquiry.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "A very small force or acceleration is drawn as the shortest arrow.",
+  "uusi": "Even a very small force or acceleration has a visible arrow, but its length is then not to scale."
+ },
+ {
+  "id": "b1220/13",
+  "tiedosto": "content/fi/FY5/fy5-6/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "**Painottomuus on tuettomuutta ja yhteistä vapaata putoamista:",
+  "uusi": "**Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa:"
+ },
+ {
+  "id": "b1220/14",
+  "tiedosto": "content/fi/FY5/fy5-6/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "- Painottomuus on tuettomuutta ja yhteistä vapaata putoamista:",
+  "uusi": "- Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa:"
+ },
+ {
+  "id": "b1220/15",
+  "tiedosto": "content/fi/FY5/fy5-6/kalvot.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "**Painottomuus** on tuettomuutta ja yhteistä vapaata putoamista.",
+  "uusi": "**Painottomuus** tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa."
+ },
+ {
+  "id": "b1220/16",
+  "tiedosto": "content/en/FY5/fy5-6/kalvot.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "**Weightlessness** means having no support and falling freely together.",
+  "uusi": "**Weightlessness** means that nothing supports the body and it falls freely together with its surroundings."
+ },
+ {
+  "id": "b1220/17",
+  "tiedosto": "content/fi/FY5/fy5-11/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "ei kulje vuoren ohi.",
+  "uusi": "ei taivu vuoren taakse."
+ },
+ {
+  "id": "b1220/18",
+  "tiedosto": "content/fi-easy/FY5/fy5-11/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "ei kulje vuoren ohi.",
+  "uusi": "ei taivu vuoren taakse."
+ },
+ {
+  "id": "b1220/19",
+  "tiedosto": "content/en/FY5/fy5-11/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "does not pass the mountain.",
+  "uusi": "does not bend behind the mountain."
+ },
+ {
+  "id": "b1220/20",
+  "tiedosto": "content/fi/FY5/fy5-16/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "ei saa ylittää kuulonsuojaimet huomioiden.",
+  "uusi": "ei saa ylittää, kun kuulonsuojainten vaimennus otetaan huomioon."
+ },
+ {
+  "id": "b1220/21",
+  "tiedosto": "content/fi-easy/FY5/fy5-16/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "ei saa ylittää, kun kuulonsuojaimet otetaan huomioon.",
+  "uusi": "ei saa ylittää, kun kuulonsuojainten vaimennus otetaan huomioon."
+ },
+ {
+  "id": "b1220/22",
+  "tiedosto": "content/en/FY5/fy5-16/lesson.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": ", with hearing protectors taken into account, must not be exceeded.",
+  "uusi": " must not be exceeded when the attenuation of the hearing protectors is taken into account."
+ },
+ {
+  "id": "b1220/23",
+  "tiedosto": "content/fi/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Intensiteetti pienenee etäisyyden neliössä.",
+  "uusi": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön."
+ },
+ {
+  "id": "b1220/24",
+  "tiedosto": "content/fi-easy/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Intensiteetti pienenee etäisyyden neliössä.",
+  "uusi": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön."
+ },
+ {
+  "id": "b1220/25",
+  "tiedosto": "content/en/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Intensity falls with the square of the distance.",
+  "uusi": "Intensity is inversely proportional to the square of the distance."
+ },
+ {
+  "id": "b1220/26",
+  "tiedosto": "content/fi/FY5/fy5-15/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Intensiteetti heikkenee etäisyyden neliössä.",
+  "uusi": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön."
+ },
+ {
+  "id": "b1220/27",
+  "tiedosto": "content/fi-easy/FY5/fy5-15/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Intensiteetti pienenee etäisyyden neliössä.",
+  "uusi": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön."
+ },
+ {
+  "id": "b1220/28",
+  "tiedosto": "content/en/FY5/fy5-15/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Intensity falls with the square of the distance.",
+  "uusi": "Intensity is inversely proportional to the square of the distance."
+ },
+ {
+  "id": "b1220/29",
+  "tiedosto": "content/fi/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Mitä siitä aineiston mukaan seuraa työpaikalla?",
+  "uusi": "Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus saavuttaa tai ylittää sen?"
+ },
+ {
+  "id": "b1220/30",
+  "tiedosto": "content/fi-easy/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Mitä siitä aineiston mukaan seuraa työpaikalla?",
+  "uusi": "Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus on yhtä suuri kuin se tai suurempi?"
+ },
+ {
+  "id": "b1220/31",
+  "tiedosto": "content/en/FY5/fy5-16/exercises/exercises.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "What follows from it at a workplace according to the source, and where",
+  "uusi": "According to the source, what must be done at a workplace when the exposure reaches or exceeds it, and where"
+ },
+ {
+  "id": "b1220/32",
+  "tiedosto": "content/fi/FY5/fy5-16/exercises/solutions.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa.",
+  "uusi": "kaksi merkitsevää numeroa kuten kestossa."
+ },
+ {
+  "id": "b1220/33",
+  "tiedosto": "content/fi-easy/FY5/fy5-16/exercises/solutions.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa.",
+  "uusi": "kaksi merkitsevää numeroa kuten kestossa."
+ },
+ {
+  "id": "b1220/34",
+  "tiedosto": "content/en/FY5/fy5-16/exercises/solutions.md",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "two significant figures as in the attenuation and the duration.",
+  "uusi": "two significant figures as in the duration."
+ },
+ {
+  "id": "b1220/35",
+  "tiedosto": "content/fi/FY5/koe/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Mitä tulokset kertovat sopivasta etäisyydestä?",
+  "uusi": "Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele."
+ },
+ {
+  "id": "b1220/36",
+  "tiedosto": "content/fi-easy/FY5/koe/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Mitä tulokset kertovat sopivasta etäisyydestä?",
+  "uusi": "Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele."
+ },
+ {
+  "id": "b1220/37",
+  "tiedosto": "content/en/FY5/koe/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "What do the results tell about a suitable distance?",
+  "uusi": "On the basis of the results, what kind of distance should be chosen for the measurement? Justify your answer."
+ },
+ {
+  "id": "b1220/38",
+  "tiedosto": "content/fi/FY5/sovella/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Onko kallistumisella merkitystä?",
+  "uusi": "Onko kallistumisella merkitystä nostotyön kannalta? Perustele."
+ },
+ {
+  "id": "b1220/39",
+  "tiedosto": "content/fi-easy/FY5/sovella/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Onko kallistumisella merkitystä?",
+  "uusi": "Onko kallistumisella merkitystä nostotyön kannalta? Perustele."
+ },
+ {
+  "id": "b1220/40",
+  "tiedosto": "content/en/FY5/sovella/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Does the tilt matter?",
+  "uusi": "Does the tilt matter for the lifting work? Justify your answer."
+ },
+ {
+  "id": "b1220/41",
+  "tiedosto": "content/fi/FY5/sovella/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kirjoitin, onko kallistumisella merkitystä, ja",
+  "uusi": "Kirjoitin, onko kallistumisella merkitystä nostotyön kannalta, ja"
+ },
+ {
+  "id": "b1220/42",
+  "tiedosto": "content/fi-easy/FY5/sovella/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kirjoitin, onko kallistumisella merkitystä. Käytin",
+  "uusi": "Kirjoitin, onko kallistumisella merkitystä nostotyön kannalta. Käytin"
+ },
+ {
+  "id": "b1220/43",
+  "tiedosto": "content/en/FY5/sovella/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "I wrote whether the tilt matters and",
+  "uusi": "I wrote whether the tilt matters for the lifting work and"
+ },
+ {
+  "id": "b1220/44",
+  "tiedosto": "content/fi/FY5/rutiinit/fy5-r-melualtistus.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kuinka pitkä on vertailuaika tällä melutasolla?",
+  "uusi": "Kuinka pitkä on vertailuaika eli aika, jossa altistus saavuttaa ylemmän toiminta-arvon tällä melutasolla?"
+ },
+ {
+  "id": "b1220/45",
+  "tiedosto": "content/fi-easy/FY5/rutiinit/fy5-r-melualtistus.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kuinka pitkä on vertailuaika, eli missä ajassa sama annos kertyy?",
+  "uusi": "Vertailuaika on aika, jossa altistus saavuttaa ylemmän toiminta-arvon. Kuinka pitkä se on tällä melutasolla?"
+ },
+ {
+  "id": "b1220/46",
+  "tiedosto": "content/en/FY5/rutiinit/fy5-r-melualtistus.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "What is the reference exposure time at this noise level?",
+  "uusi": "What is the reference exposure time, that is, the time in which the exposure reaches the upper action value at this noise level?"
+ },
+ {
+  "id": "b1220/47",
+  "tiedosto": "content/fi/FY5/koe/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta, mutta heikko kaiku erottuu huonommin taustamelusta, mikä rajoittaa etäisyyttä.",
+  "uusi": "Kirjoitin, että kannattaa valita pitkä etäisyys, koska se pienentää suhteellista epävarmuutta, mutta niin, että heikko kaiku erottuu vielä taustamelusta."
+ },
+ {
+  "id": "b1220/48",
+  "tiedosto": "content/fi-easy/FY5/koe/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikko kaiku kuitenkin erottuu huonommin taustamelusta, joten etäisyyttä ei voi kasvattaa rajattomasti.",
+  "uusi": "Kirjoitin, että kannattaa valita pitkä etäisyys, koska se pienentää suhteellista epävarmuutta. Heikon kaiun pitää kuitenkin vielä erottua taustamelusta."
+ },
+ {
+  "id": "b1220/49",
+  "tiedosto": "content/en/FY5/koe/tasks.json",
+  "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
+  "vanha": "I wrote that a long distance reduces the relative uncertainty, but a weak echo stands out less from the noise, which limits the distance.",
+  "uusi": "I wrote that a long distance should be chosen because it reduces the relative uncertainty, but the weak echo must still stand out from the background noise."
  }
 ]

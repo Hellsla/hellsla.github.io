@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: edfe8a2c6b865855
+CONTENT-HASH: abb22dfd510c11f4
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: edfe8a2c6b865855
 - none
 
 ## Checked
-- Batch delta review: solutions.md L90: the cable turns the direction of motion; more precise.
+- Batch delta review: Finnish s1 e question and its self-assessment criterion (past tense): "matter for the lifting work? Justify". solutions.md s1 answers the new question (steady turning hardly matters; sudden start or stop swings the load).

@@ -13,7 +13,7 @@ Sama luettelo koneluettavana: `loydokset.json`.
 
 ## Vaihe 2: tehdyt muutokset
 
-Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). Luokan B 32 rivistä on tehty 20 (pelkkä kieli, lupa B 1192), ja 12 odottaa opettajan päätöstä (`asia.md`). Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
+Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). Luokan B 32 rivistä on tehty 20 (pelkkä kieli, lupa B 1192), ja loput 12 opettajan hyväksymin sanamuodoin (B 1220, kohdat 44–55, `asia.md`). Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
 
 `lang/fi.json`: läpiluvussa ei löytynyt korjattavaa, joten `jaetut.json` on tyhjä.
 
@@ -216,6 +216,60 @@ Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). L
 | fi-easy/FY5/fy5-6/lesson.md | jonka ympyrärata tällä etäisyydellä vaatii, jolloin etäisyys keskipisteestä pysyy vakiona. | jonka ympyrärata tällä etäisyydellä vaatii. Silloin etäisyys keskipisteestä pysyy vakiona. |
 | en/FY5/fy5-5/exercises/solutions.md | acts on a body about $81$ times lighter (the mass | acts on a much lighter body (the mass |
 | fi/FY5/fy5-17/exercises/solutions.md | Kulkuaika $903\,\text{s}$ on siksi | Osuuden 3 kulkuaika $903\,\text{s}$ on siksi |
+
+### B 1220: opettajan hyväksymät 12 kohtaa ja sama asia muualla
+
+| Tiedosto | Vanha | Uusi |
+| --- | --- | --- |
+| fi/FY5/fy5-3/inquiry.json | jotta näet, riippuuko lähtösuunta katkaisukohdasta vai säteestä; | jotta näet, riippuuko kulma $\alpha$ katkaisukohdasta tai säteestä; |
+| fi-easy/FY5/fy5-3/inquiry.json | riippuuko lähtösuunta katkaisukohdasta vai säteestä. | riippuuko kulma $\alpha$ katkaisukohdasta tai säteestä. |
+| en/FY5/fy5-3/inquiry.json | whether the direction of departure depends on the cutting point or on the radius; | whether the angle $\alpha$ depends on the cutting point or on the radius; |
+| fi/FY5/fy5-3/inquiry.json | Kiihtyvyys tarkoittaa nopeuden muutosta, ja nopeus muuttuu | Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu, ja nopeus muuttuu |
+| fi-easy/FY5/fy5-3/inquiry.json | Kiihtyvyys tarkoittaa nopeuden muutosta. Nopeus | Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu. Nopeus |
+| en/FY5/fy5-3/inquiry.json | Acceleration means a change of velocity, and the velocity | Acceleration tells how quickly the velocity changes, and the velocity |
+| fi/FY5/fy5-3/lesson.md | Kiihtyvyys tarkoittaa nopeuden muutosta, ei pelkästään vauhdin muutosta. | Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu, eikä nopeuden muutos tarkoita pelkästään vauhdin muutosta. |
+| fi-easy/FY5/fy5-3/lesson.md | Kiihtyvyys tarkoittaa nopeuden muutosta. Se ei tarkoita pelkästään vauhdin muutosta. | Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu. Nopeuden muutos ei tarkoita pelkästään vauhdin muutosta. |
+| en/FY5/fy5-3/lesson.md | Acceleration means a change of velocity, not only a change of speed. | Acceleration tells how quickly the velocity changes, and a change of velocity does not mean only a change of speed. |
+| fi/FY5/fy5-5/inquiry.json | Hyvin pieni voima tai kiihtyvyys piirretään lyhimpänä nuolena. | Hyvin pienelläkin voimalla tai kiihtyvyydellä on näkyvä nuoli, mutta sen pituus ei silloin ole mittakaavassa. |
+| fi-easy/FY5/fy5-5/inquiry.json | Hyvin pieni voima tai kiihtyvyys piirretään lyhimpänä nuolena. | Myös hyvin pienellä voimalla tai kiihtyvyydellä on näkyvä nuoli. Sen pituus ei silloin ole mittakaavassa. |
+| en/FY5/fy5-5/inquiry.json | A very small force or acceleration is drawn as the shortest arrow. | Even a very small force or acceleration has a visible arrow, but its length is then not to scale. |
+| fi/FY5/fy5-6/lesson.md | **Painottomuus on tuettomuutta ja yhteistä vapaata putoamista: | **Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa: |
+| fi/FY5/fy5-6/lesson.md | - Painottomuus on tuettomuutta ja yhteistä vapaata putoamista: | - Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa: |
+| fi/FY5/fy5-6/kalvot.json | **Painottomuus** on tuettomuutta ja yhteistä vapaata putoamista. | **Painottomuus** tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa. |
+| en/FY5/fy5-6/kalvot.json | **Weightlessness** means having no support and falling freely together. | **Weightlessness** means that nothing supports the body and it falls freely together with its surroundings. |
+| fi/FY5/fy5-11/exercises/exercises.json | ei kulje vuoren ohi. | ei taivu vuoren taakse. |
+| fi-easy/FY5/fy5-11/exercises/exercises.json | ei kulje vuoren ohi. | ei taivu vuoren taakse. |
+| en/FY5/fy5-11/exercises/exercises.json | does not pass the mountain. | does not bend behind the mountain. |
+| fi/FY5/fy5-16/lesson.md | ei saa ylittää kuulonsuojaimet huomioiden. | ei saa ylittää, kun kuulonsuojainten vaimennus otetaan huomioon. |
+| fi-easy/FY5/fy5-16/lesson.md | ei saa ylittää, kun kuulonsuojaimet otetaan huomioon. | ei saa ylittää, kun kuulonsuojainten vaimennus otetaan huomioon. |
+| en/FY5/fy5-16/lesson.md | , with hearing protectors taken into account, must not be exceeded. |  must not be exceeded when the attenuation of the hearing protectors is taken into account. |
+| fi/FY5/fy5-16/exercises/exercises.json | Intensiteetti pienenee etäisyyden neliössä. | Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. |
+| fi-easy/FY5/fy5-16/exercises/exercises.json | Intensiteetti pienenee etäisyyden neliössä. | Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. |
+| en/FY5/fy5-16/exercises/exercises.json | Intensity falls with the square of the distance. | Intensity is inversely proportional to the square of the distance. |
+| fi/FY5/fy5-15/exercises/exercises.json | Intensiteetti heikkenee etäisyyden neliössä. | Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. |
+| fi-easy/FY5/fy5-15/exercises/exercises.json | Intensiteetti pienenee etäisyyden neliössä. | Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. |
+| en/FY5/fy5-15/exercises/exercises.json | Intensity falls with the square of the distance. | Intensity is inversely proportional to the square of the distance. |
+| fi/FY5/fy5-16/exercises/exercises.json | Mitä siitä aineiston mukaan seuraa työpaikalla? | Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus saavuttaa tai ylittää sen? |
+| fi-easy/FY5/fy5-16/exercises/exercises.json | Mitä siitä aineiston mukaan seuraa työpaikalla? | Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus on yhtä suuri kuin se tai suurempi? |
+| en/FY5/fy5-16/exercises/exercises.json | What follows from it at a workplace according to the source, and where | According to the source, what must be done at a workplace when the exposure reaches or exceeds it, and where |
+| fi/FY5/fy5-16/exercises/solutions.md | kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. | kaksi merkitsevää numeroa kuten kestossa. |
+| fi-easy/FY5/fy5-16/exercises/solutions.md | kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. | kaksi merkitsevää numeroa kuten kestossa. |
+| en/FY5/fy5-16/exercises/solutions.md | two significant figures as in the attenuation and the duration. | two significant figures as in the duration. |
+| fi/FY5/koe/tasks.json | Mitä tulokset kertovat sopivasta etäisyydestä? | Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele. |
+| fi-easy/FY5/koe/tasks.json | Mitä tulokset kertovat sopivasta etäisyydestä? | Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele. |
+| en/FY5/koe/tasks.json | What do the results tell about a suitable distance? | On the basis of the results, what kind of distance should be chosen for the measurement? Justify your answer. |
+| fi/FY5/sovella/tasks.json | Onko kallistumisella merkitystä? | Onko kallistumisella merkitystä nostotyön kannalta? Perustele. |
+| fi-easy/FY5/sovella/tasks.json | Onko kallistumisella merkitystä? | Onko kallistumisella merkitystä nostotyön kannalta? Perustele. |
+| en/FY5/sovella/tasks.json | Does the tilt matter? | Does the tilt matter for the lifting work? Justify your answer. |
+| fi/FY5/sovella/tasks.json | Kirjoitin, onko kallistumisella merkitystä, ja | Kirjoitin, onko kallistumisella merkitystä nostotyön kannalta, ja |
+| fi-easy/FY5/sovella/tasks.json | Kirjoitin, onko kallistumisella merkitystä. Käytin | Kirjoitin, onko kallistumisella merkitystä nostotyön kannalta. Käytin |
+| en/FY5/sovella/tasks.json | I wrote whether the tilt matters and | I wrote whether the tilt matters for the lifting work and |
+| fi/FY5/rutiinit/fy5-r-melualtistus.json | Kuinka pitkä on vertailuaika tällä melutasolla? | Kuinka pitkä on vertailuaika eli aika, jossa altistus saavuttaa ylemmän toiminta-arvon tällä melutasolla? |
+| fi-easy/FY5/rutiinit/fy5-r-melualtistus.json | Kuinka pitkä on vertailuaika, eli missä ajassa sama annos kertyy? | Vertailuaika on aika, jossa altistus saavuttaa ylemmän toiminta-arvon. Kuinka pitkä se on tällä melutasolla? |
+| en/FY5/rutiinit/fy5-r-melualtistus.json | What is the reference exposure time at this noise level? | What is the reference exposure time, that is, the time in which the exposure reaches the upper action value at this noise level? |
+| fi/FY5/koe/tasks.json | Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta, mutta heikko kaiku erottuu huonommin taustamelusta, mikä rajoittaa etäisyyttä. | Kirjoitin, että kannattaa valita pitkä etäisyys, koska se pienentää suhteellista epävarmuutta, mutta niin, että heikko kaiku erottuu vielä taustamelusta. |
+| fi-easy/FY5/koe/tasks.json | Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikko kaiku kuitenkin erottuu huonommin taustamelusta, joten etäisyyttä ei voi kasvattaa rajattomasti. | Kirjoitin, että kannattaa valita pitkä etäisyys, koska se pienentää suhteellista epävarmuutta. Heikon kaiun pitää kuitenkin vielä erottua taustamelusta. |
+| en/FY5/koe/tasks.json | I wrote that a long distance reduces the relative uncertainty, but a weak echo stands out less from the noise, which limits the distance. | I wrote that a long distance should be chosen because it reduces the relative uncertainty, but the weak echo must still stand out from the background noise. |
 
 ## Kymmenen tärkeintä
 

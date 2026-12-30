@@ -119,7 +119,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the string breaks",
-      "intro": "Test prediction 1. The period stays constant. Choose a radius, press *Start* and then, at the point you want, press the same button, which now says *Cut the string*. Cut the string at clearly different points of the path, for example when the puck is at the top and at the left of the path, and observe in which direction the puck leaves at each point. When the puck has stopped at the side, record the measurement: the table gets the angle $\\alpha$ between the path and the direction of the string, the speed $v$ before the break and the speed $v_\\text{cut}$ after it. Repeat at different cutting points with at least two different radii to see whether the direction of departure depends on the cutting point or on the radius; changing the radius returns the puck to the start.",
+      "intro": "Test prediction 1. The period stays constant. Choose a radius, press *Start* and then, at the point you want, press the same button, which now says *Cut the string*. Cut the string at clearly different points of the path, for example when the puck is at the top and at the left of the path, and observe in which direction the puck leaves at each point. When the puck has stopped at the side, record the measurement: the table gets the angle $\\alpha$ between the path and the direction of the string, the speed $v$ before the break and the speed $v_\\text{cut}$ after it. Repeat at different cutting points with at least two different radii to see whether the angle $\\alpha$ depends on the cutting point or on the radius; changing the radius returns the puck to the start.",
       "initial": {
         "r": 2,
         "T": 4
@@ -354,7 +354,7 @@
         },
         {
           "text": "The car does not accelerate, because acceleration always means an increase in speed.",
-          "feedback": "Acceleration means a change of velocity, and the velocity changes also when only its direction changes. An increase in speed is only one way of changing the velocity."
+          "feedback": "Acceleration tells how quickly the velocity changes, and the velocity changes also when only its direction changes. An increase in speed is only one way of changing the velocity."
         },
         {
           "text": "The velocity of the car points all the time towards the centre of the roundabout.",

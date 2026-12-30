@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75bd23257a4e680a
+CONTENT-HASH: 00f95b0404abe5d5
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 75bd23257a4e680a
 - none
 
 ## Checked
-- Batch delta review: solutions.md L130, unit conversion in two sentences: clear, unit typography intact.
+- Batch delta review: L406 "bend behind / taivu taakse" (mountain shadow): idiomatic, matches the diffraction wording (Finnish). Text only; no new captures, as the packet says.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: df007cae2a6808b6
+CONTENT-HASH: 877185151c2a7788
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md:246 — "kuten kestossa" viittaa konsertin kestoon, jota b-kohdassa ei käytetä — perustele esim. "koska tasot on annettu kokonaisina desibeleinä"
 
 ## Checked
-- Batch delta review: exercises.json L91: question on wall attenuation, data and task unchanged and clearer.
+- Batch delta review: Finnish L2-03 feedback ("inversely proportional"), L2-10 c (new question on workplace duties: solutions.md L2-10 c answers it, hearing protectors and, if exceeded, a noise-control programme) and the L3-05 solution's significant-figure sentence.

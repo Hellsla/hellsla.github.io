@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 910884b5c4526936
+CONTENT-HASH: 47bca476407bd800
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 910884b5c4526936
 - none
 
 ## Checked
-- Batch delta review: inquiry.json solution L295, the Järkevyys comparison "16-kertainen avustajan kohtaan verrattuna": clear.
+- Batch delta review: lesson limit-value sentence (87 dB(A), attenuation of hearing protectors taken into account): clear, unambiguous (Finnish). Text only; no new captures, as the packet says.

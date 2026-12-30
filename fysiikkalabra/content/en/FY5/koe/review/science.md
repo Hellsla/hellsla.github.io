@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8ca05724b97f6629
+CONTENT-HASH: db73178f29bcca86
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md:580 — "as long as the echo still stands out" can be read as a condition instead of a length — "A suitable distance is therefore the longest one at which the echo still stands out clearly from the background noise"
 
 ## Checked
-- Batch delta review: the halving rule in the noise task and the pendulum model answer. The rule for increases that are not multiples of 3 dB is right; the measured length is shorter by the radius of the ball, consistent with the g that comes out too small.
+- Batch delta review: k6 d question and fourth criterion. The solution answers the new question (long distance for a small relative uncertainty, limited by the echo standing out from the noise) and the criterion asks the same. Recomputed: 2.9 %, 0.67 %, 12.7 dB.

@@ -403,7 +403,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Laakso on suoraan vuoren takana. Vuori on poikkisuunnassa $600\\,\\text{m}$ leveä. Lähetinmastot ovat vuoren toisella puolella, ja niiden radioaallot tulevat suoraan vuorta kohti. Radioaaltojen nopeus on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Lähetysten taajuudet ovat taulukossa (esimerkkiaineisto).\n\nTarkastele vain aaltojen diffraktiota vuoren reunoilla. Älä ota huomioon ilmakehän tai maanpinnan vaikutusta.\n\na) Laske lähetysten aallonpituudet.\n\nb) Kuinka monta kertaa leveämpi vuori on kuin FM-radion aallonpituus?\n\nc) Perustele aallonpituuksien avulla, mitkä lähetykset taipuvat vuoren taakse laaksoon ja mitkä jäävät vuoren varjoon. Selitä lisäksi, miksi näkyvä valo ei kulje vuoren ohi. Sen aallonpituus on noin $550\\,\\text{nm}$.\n\nKirjoita vastauskenttään b-kohdan tulos.",
+      "text": "Laakso on suoraan vuoren takana. Vuori on poikkisuunnassa $600\\,\\text{m}$ leveä. Lähetinmastot ovat vuoren toisella puolella, ja niiden radioaallot tulevat suoraan vuorta kohti. Radioaaltojen nopeus on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Lähetysten taajuudet ovat taulukossa (esimerkkiaineisto).\n\nTarkastele vain aaltojen diffraktiota vuoren reunoilla. Älä ota huomioon ilmakehän tai maanpinnan vaikutusta.\n\na) Laske lähetysten aallonpituudet.\n\nb) Kuinka monta kertaa leveämpi vuori on kuin FM-radion aallonpituus?\n\nc) Perustele aallonpituuksien avulla, mitkä lähetykset taipuvat vuoren taakse laaksoon ja mitkä jäävät vuoren varjoon. Selitä lisäksi, miksi näkyvä valo ei taivu vuoren taakse. Sen aallonpituus on noin $550\\,\\text{nm}$.\n\nKirjoita vastauskenttään b-kohdan tulos.",
       "answer": 200,
       "unit": "kertaa",
       "tolerance": 0.02,

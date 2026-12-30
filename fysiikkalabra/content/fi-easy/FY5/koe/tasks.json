@@ -932,7 +932,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "Etäisyyden epävarmuus on $0{,}1\\,\\text{m}$ ja ajan $t$ epävarmuus on $0{,}002\\,\\text{s}$. Arvioi nopeuden suhteellinen epävarmuus lyhimmällä ja pisimmällä etäisyydellä. Kaiku heikkenee, kun etäisyys kasvaa. Kuinka monta desibeliä pienempi kaiun intensiteettitaso on pisimmällä etäisyydellä kuin lyhimmällä? Oleta, että seinä heijastaa äänen kokonaan. Oleta myös, että kaiku heikkenee kuin pistemäisen lähteen ääni, joka on kulkenut matkan $2d$. Mitä tulokset kertovat sopivasta etäisyydestä?",
+     "text": "Etäisyyden epävarmuus on $0{,}1\\,\\text{m}$ ja ajan $t$ epävarmuus on $0{,}002\\,\\text{s}$. Arvioi nopeuden suhteellinen epävarmuus lyhimmällä ja pisimmällä etäisyydellä. Kaiku heikkenee, kun etäisyys kasvaa. Kuinka monta desibeliä pienempi kaiun intensiteettitaso on pisimmällä etäisyydellä kuin lyhimmällä? Oleta, että seinä heijastaa äänen kokonaan. Oleta myös, että kaiku heikkenee kuin pistemäisen lähteen ääni, joka on kulkenut matkan $2d$. Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele.",
      "answer": [
       {
        "name": "lyhin",
@@ -972,7 +972,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikko kaiku kuitenkin erottuu huonommin taustamelusta, joten etäisyyttä ei voi kasvattaa rajattomasti.",
+       "text": "Kirjoitin, että kannattaa valita pitkä etäisyys, koska se pienentää suhteellista epävarmuutta. Heikon kaiun pitää kuitenkin vielä erottua taustamelusta.",
        "tag": "experiment",
        "points": 1
       }

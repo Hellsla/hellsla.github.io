@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1cfec839ff2832f0
+CONTENT-HASH: efc2763b39fb00fa
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1cfec839ff2832f0
 - none
 
 ## Checked
-- Batch delta review: inquiry.json L318 (recomputed 7.67 km/s at 400 km) and lesson.md L144 (one aiming of the dish suffices; recomputed altitude about 35 800 km for 23 h 56 min).
+- Batch delta review: lesson.md theory and summary and the kalvot.json slide, definition of weightlessness: nothing supports the body and it falls freely together with its surroundings. Consistent with N = 0, gravity still acting, and the lesson's theory and summary.

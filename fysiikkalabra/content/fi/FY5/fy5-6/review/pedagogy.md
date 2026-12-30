@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1cfec839ff2832f0
+CONTENT-HASH: efc2763b39fb00fa
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1cfec839ff2832f0
 - none
 
 ## Checked
-- Batch delta review: inquiry.json L318 criterion ("own readings"); lesson L144 geostationary dish sentence.
+- Batch delta review: Finnish definition of weightlessness in the theory text, summary and slide: identical in all three places, a full sentence that is easier to understand than "tuettomuutta ja yhteistä vapaata putoamista".

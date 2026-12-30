@@ -126,7 +126,7 @@
           "id": "e",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuren kulman vaijeri muodostaa pystysuoran kanssa? Onko kallistumisella merkitystä?",
+          "text": "Kuinka suuren kulman vaijeri muodostaa pystysuoran kanssa? Onko kallistumisella merkitystä nostotyön kannalta? Perustele.",
           "answer": {
             "value": 0.6,
             "unit": "°",
@@ -151,7 +151,7 @@
               "detail": "$\\theta \\approx 0{,}60^\\circ$"
             },
             {
-              "text": "Kirjoitin, onko kallistumisella merkitystä, ja käytin syynä esimerkiksi kuorman pientä siirtymää ulospäin, noin $16\\,\\text{cm}$.",
+              "text": "Kirjoitin, onko kallistumisella merkitystä nostotyön kannalta, ja käytin syynä esimerkiksi kuorman pientä siirtymää ulospäin, noin $16\\,\\text{cm}$.",
               "tag": "math",
               "points": 1,
               "detail": "Kuorma siirtyy ulospäin vain noin $15\\,\\text{m} \\cdot \\tan 0{,}60^\\circ \\approx 16\\,\\text{cm}$, joten tasainen kääntäminen ei juuri muuta tilannetta; äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa."

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75bd23257a4e680a
+CONTENT-HASH: 00f95b0404abe5d5
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 75bd23257a4e680a
 - none
 
 ## Checked
-- Batch delta review: solutions.md L130: unit conversion split into two sentences with its purpose kept.
+- Batch delta review: Finnish L3-05 text ("does not bend behind the mountain"): uses the same verb as part c's diffraction question, instruction and answer field unchanged in meaning, no answer disclosed beyond what the task already asked.

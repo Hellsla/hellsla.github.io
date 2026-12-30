@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7df871230bc9834f
+CONTENT-HASH: 8431665d6879e504
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 7df871230bc9834f
 - none
 
 ## Checked
-- Batch delta review: exercises.json feedback L108 and L379: both rewritten sentences are unambiguous and idiomatic.
+- Batch delta review: L425 feedback "inversely proportional to the square of the distance": correct and natural (Finnish). Text only; no new captures, as the packet says.

@@ -1,6 +1,6 @@
-# FY5: kohdat, joissa opettaja päättää (työjono 121.8)
+# FY5: kohdat, jotka opettaja päätti (työjono 121.8)
 
-Näitä ei ole muutettu. Ehdotus muuttaa sisältöä tai koskee turvallisuutta (fy5-16/17, kuulonsuojaus), joten B 1192 ei kata niitä.
+Opettaja hyväksyi nämä 12 ehdotusta 2026-12-30 (B 1220, kohdat 44–55), ja ne on tehty kaikilla kielillä. Muutokset ovat tiedostossa `README.md`.
 
 | Id | Kohta | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |

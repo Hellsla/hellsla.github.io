@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d2b27b9fdd8651f0
+CONTENT-HASH: 834f7a5e15fb8fcd
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: d2b27b9fdd8651f0
 - none
 
 ## Checked
-- Batch delta review: solutions.md L630, "kolmen desibelin monikerta" in words reads clearly after the $3\,\text{dB}$ step named just before; same meaning.
+- Batch delta review: Finnish k6 d question (what distance to choose, justify) and changed criterion (past tense). solutions.md k6 d answers it: long distance for smaller relative uncertainty, as long as the echo stands out from background noise. No disclosure in the question.

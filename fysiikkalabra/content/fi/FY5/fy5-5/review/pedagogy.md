@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49de8b9dee2cec34
+CONTENT-HASH: 670b0390a54632c2
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 49de8b9dee2cec34
 - none
 
 ## Checked
-- Batch delta review: Judged the past-tense criteria inquiry.json L262-265 and L418-421.
+- Batch delta review: Finnish howto: tiny force or acceleration still has a visible arrow but its length is then not to scale; clearer than "drawn as the shortest arrow", tells the student how to read it without giving a result.

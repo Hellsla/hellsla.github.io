@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 406385994bddb5e7
+CONTENT-HASH: ebe8576838ea7165
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 406385994bddb5e7
 - none
 
 ## Checked
-- Batch delta review: Judged the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- Batch delta review: easy Finnish L3-05 text ("does not bend behind the mountain"): uses the same verb as part c's diffraction question, instruction and answer field unchanged in meaning, no answer disclosed beyond what the task already asked.

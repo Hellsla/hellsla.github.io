@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 406385994bddb5e7
+CONTENT-HASH: ebe8576838ea7165
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 406385994bddb5e7
 - none
 
 ## Checked
-- Batch delta review: changed segments (opiskelija wording) judged from the diff; no new captures, none opened.
+- Batch delta review: L406 "bend behind / taivu taakse" (mountain shadow): idiomatic, matches the diffraction wording (easy Finnish). Text only; no new captures, as the packet says.

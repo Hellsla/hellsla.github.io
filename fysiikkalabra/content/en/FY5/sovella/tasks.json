@@ -126,7 +126,7 @@
           "id": "e",
           "kind": "calc",
           "points": 4,
-          "text": "What angle does the cable make with the vertical? Does the tilt matter?",
+          "text": "What angle does the cable make with the vertical? Does the tilt matter for the lifting work? Justify your answer.",
           "answer": {
             "value": 0.6,
             "unit": "°",
@@ -151,7 +151,7 @@
               "detail": "$\\theta \\approx 0.60^\\circ$"
             },
             {
-              "text": "I wrote whether the tilt matters and used as the reason, for example, the small outward shift of the load, about $16\\,\\text{cm}$.",
+              "text": "I wrote whether the tilt matters for the lifting work and used as the reason, for example, the small outward shift of the load, about $16\\,\\text{cm}$.",
               "tag": "math",
               "points": 1,
               "detail": "The load moves outwards by only about $15\\,\\text{m} \\cdot \\tan 0.60^\\circ \\approx 16\\,\\text{cm}$, so steady turning hardly changes the situation; a sudden start or stop, on the other hand, makes the load swing."

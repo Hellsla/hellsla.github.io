@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8ca05724b97f6629
+CONTENT-HASH: db73178f29bcca86
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 8ca05724b97f6629
 - none
 
 ## Checked
-- Batch delta review: reference-time sentence (task source) and the pendulum-length solution sentence; koe-en 390 px captures 08-15 viewed as a montage.
+- Batch delta review: task k6 d question and criterion (L935, L975), read against the solution: the new question is answered and the criterion matches, past tense (English). Text only; no new captures, as the packet says.
