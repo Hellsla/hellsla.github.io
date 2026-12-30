@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8c6a4a3aa32895c5
+CONTENT-HASH: 58906eb5a70f7ed8
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] meeting-condition (t,x) graph (fig-9): the lines run through the label "start"; move it above the origin, clear of both.
+(none)
 
 ## Checked
-batch delta review: sim-390, fig-1–10, 12, fig-row-1280, open Predict with its four graph options.
+- batch delta review: rows 691-692 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-12-en row 692 (mont6.png), fy4-12-en row 691 (mont6.png).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

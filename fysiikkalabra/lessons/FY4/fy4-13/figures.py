@@ -18,7 +18,7 @@ def hero():
     """The chapter's opening illustration: a cart on a laboratory table is pulled by a string over a pulley that carries a hanging weight."""
     f = H.hero("fy413-hero", "Kuvitus: fysiikan luokan pöytä. Pöydällä on kärry, jonka päällä on kaksi metallipunnusta. Kärryyn sidottu lanka kulkee pöydän "
                "reunalla olevan väkipyörän yli, ja langan toisessa päässä roikkuu yksi metallipunnus. Pöydällä on mitta-asteikko ja sekuntikello, "
-               "ja oppilas seisoo pöydän vieressä.")
+               "ja opiskelija seisoo pöydän vieressä.")
     f.rect(0, 0, 1200, 470, grad(f, "fy413h-wall", WHITE, GLASS, y1=0, y2=470))
     H.window(f, 880, 70, 240, 230, "fy413h-win")
     f.rect(70, 110, 300, 14, SAND_DARK, INK, 3, 3)                          # a shelf with a few jars

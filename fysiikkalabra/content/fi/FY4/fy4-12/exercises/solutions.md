@@ -37,7 +37,7 @@
 **Muunnokset:** Akselit ovat valmiiksi yksiköissä $\text{s}$ ja $\text{m}$, joten muunnoksia ei tarvita.
 **Sijoitus:** Luettu pari on $(t;\, x) = (5{,}0\,\text{s};\, 30\,\text{m})$. Laskentatarkistus kuvaajan päätepisteistä: A etenee $60\,\text{m}$ ajassa $10\,\text{s}$, joten $v_\text{A} = 6{,}0\,\text{m/s}$; B siirtyy $40\,\text{m}$:stä $20\,\text{m}$:iin eli $-20\,\text{m}$ ajassa $10\,\text{s}$, joten $v_\text{B} = -2{,}0\,\text{m/s}$. Kaavasta $t = \dfrac{40\,\text{m} - 0}{6{,}0\,\text{m/s} - (-2{,}0\,\text{m/s})} = \dfrac{40\,\text{m}}{8{,}0\,\text{m/s}} = 5{,}0\,\text{s}$.
 **Vastaus:** $5{,}0\,\text{s}$, kuvaajasta luettuna kahden merkitsevän numeron tarkkuudella.
-**Järkevyys:** Kohtaamispaikka $x = 6{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} = 30\,\text{m}$ on kummankin lähtöpaikan välissä ($0$ ja $40\,\text{m}$), kuten pitää. Kärry A on kulkenut $30\,\text{m}$ ja B $10\,\text{m}$, ja A on kolme kertaa nopeampi.
+**Järkevyys:** Kohtaamispaikka $x = 6{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} = 30\,\text{m}$ on kummankin lähtöpaikan välissä ($0$ ja $40\,\text{m}$), kuten pitää. Kärry A on kulkenut $30\,\text{m}$ ja B $10\,\text{m}$, ja A:n nopeus on kolme kertaa niin suuri kuin B:n.
 
 ## fy4-12-L1-05
 **Annettu:** juoksija A: $x_{0\text{A}} = 0$, $v_\text{A} = 3{,}5\,\text{m/s}$; juoksija B: $x_{0\text{B}} = 60\,\text{m}$, $v_\text{B} = -2{,}5\,\text{m/s}$; molemmat liikkuvat tasaisesti
@@ -57,7 +57,7 @@
 **Muunnokset:** $90\,\text{km/h} = 90 : 3{,}6\,\text{m/s} = 25\,\text{m/s}$ ja $72\,\text{km/h} = 72 : 3{,}6\,\text{m/s} = 20\,\text{m/s}$.
 **Sijoitus:** $t = \dfrac{150\,\text{m}}{25\,\text{m/s} - 20\,\text{m/s}} = \dfrac{150\,\text{m}}{5{,}0\,\text{m/s}} = 30\,\text{s}$
 **Vastaus:** $30\,\text{s}$, kaksi merkitsevää numeroa kuten nopeuksissa.
-**Järkevyys:** Nopeusero on $18\,\text{km/h} = 5{,}0\,\text{m/s}$, joten henkilöauto lähestyy $5{,}0\,\text{m}$ sekunnissa ja $150\,\text{m}$ kuluu $30\,\text{s}$:ssa. Tänä aikana henkilöauto ajaa $25\,\text{m/s} \cdot 30\,\text{s} = 750\,\text{m}$ ja linja-auto $$\begin{aligned} &150\,\text{m} + 20\,\text{m/s} \cdot 30\,\text{s} \\ &= 750\,\text{m} \end{aligned}$$.
+**Järkevyys:** Nopeusero on $18\,\text{km/h} = 5{,}0\,\text{m/s}$, joten henkilöauto lähestyy $5{,}0\,\text{m}$ sekunnissa ja välimatka $150\,\text{m}$ pienenee nollaan $30\,\text{s}$:ssa. Tänä aikana henkilöauto ajaa $25\,\text{m/s} \cdot 30\,\text{s} = 750\,\text{m}$ ja linja-auto $$\begin{aligned} &150\,\text{m} + 20\,\text{m/s} \cdot 30\,\text{s} \\ &= 750\,\text{m} \end{aligned}$$.
 
 ## fy4-12-L2-02
 **Annettu:** asemien väli $D = 12\,\text{km}$, nopeudet $v_1 = 90\,\text{km/h}$ ja $v_2 = 54\,\text{km/h}$ kohti toisiaan, lähtö yhtä aikaa
@@ -159,14 +159,14 @@ Väite samoista kiihtyvyyksistä ei päde, koska kiihtyvyys on kulmakerroin, ja 
 
 ## fy4-12-L2-06
 **Annettu:** pyöräilijä $x_{0\text{B}} = 12\,\text{m}$, $v = 4{,}0\,\text{m/s}$ (tasainen); auto $x_0 = 0$, $v_0 = 0$, $a = 2{,}0\,\text{m/s}^2$
-**Kysytty:** mikä oppilaan ratkaisussa on väärin; oikea ohitushetki $t$ yksikössä $\text{s}$
+**Kysytty:** mikä opiskelijan ratkaisussa on väärin; oikea ohitushetki $t$ yksikössä $\text{s}$
 **Periaate:** Ohitus on kohtaaminen, jossa paikat ovat yhtä suuret, $x_\text{A} = x_\text{B}$. Auton paikka on $\tfrac12\,a\,t^2$ ja pyöräilijän $x_{0\text{B}} + v\,t$. Auton liike on tasaisesti kiihtyvää, joten yhtälö on toisen asteen yhtälö.
 **Kaava:** Auto lähtee levosta origosta ja kiihtyy tasaisesti: $x = x_0 + v_0\,t + \tfrac12\,a\,t^2$ antaa $x_\text{A} = \tfrac12\,a\,t^2$. Pyöräilijä liikkuu tasaisesti: $x_\text{B} = x_{0\text{B}} + v\,t$. Ohituksessa $x_\text{A} = x_\text{B}$, eli $\tfrac12\,a\,t^2 = x_{0\text{B}} + v\,t$ ja $\tfrac12\,a\,t^2 - v\,t - x_{0\text{B}} = 0$. Toisen asteen yhtälön ratkaisukaavasta $t = \dfrac{v \pm \sqrt{v^2 + 2\,a\,x_{0\text{B}}}}{a}$, ja positiivinen juuri on $t = \dfrac{v + \sqrt{v^2 + 2\,a\,x_{0\text{B}}}}{a}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** Juurrettava on $v^2 + 2\,a\,x_{0\text{B}} = 16\,\text{m}^2/\text{s}^2 + 48\,\text{m}^2/\text{s}^2 = 64\,\text{m}^2/\text{s}^2$. Siis $t = \dfrac{4{,}0\,\text{m/s} + 8{,}0\,\text{m/s}}{2{,}0\,\text{m/s}^2} = 6{,}0\,\text{s}$
 **Vastaus:** $6{,}0\,\text{s}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
 **Järkevyys:** Auto on hetkellä $6{,}0\,\text{s}$ paikassa $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (6{,}0\,\text{s})^2 \\ &= 36\,\text{m} \end{aligned}$$ ja pyöräilijä paikassa $$\begin{aligned} &12\,\text{m} + 4{,}0\,\text{m/s} \cdot 6{,}0\,\text{s} \\ &= 36\,\text{m} \end{aligned}$$. Paikat ovat samat. Auton nopeus on silloin $12\,\text{m/s}$, kolme kertaa pyöräilijän nopeus, joten auto ohittaa nopeampana.
-**Mallivastaus virheestä:** Oppilas asetti nopeudet yhtä suuriksi, mutta kohtaamisessa yhtä suuria ovat paikat, ei nopeudet. Hänen laskemansa hetki $2{,}0\,\text{s}$ on hetki, jolloin auton ja pyöräilijän nopeudet ovat yhtä suuret. Silloin auto on paikassa $4{,}0\,\text{m}$ ja pyöräilijä paikassa $20\,\text{m}$, joten pyöräilijä on $16\,\text{m}$ edellä. Tämä on etumatkan suurin arvo, ei ohitus.
+**Mallivastaus virheestä:** Opiskelija asetti nopeudet yhtä suuriksi, mutta kohtaamisessa yhtä suuria ovat paikat, ei nopeudet. Hänen laskemansa hetki $2{,}0\,\text{s}$ on hetki, jolloin auton ja pyöräilijän nopeudet ovat yhtä suuret. Silloin auto on paikassa $4{,}0\,\text{m}$ ja pyöräilijä paikassa $20\,\text{m}$, joten pyöräilijä on $16\,\text{m}$ edellä. Tämä on etumatkan suurin arvo, ei ohitus.
 
 ## fy4-12-L2-07
 **Annettu:** taulukosta: A: $v_\text{A} = 12{,}0\,\text{m/s}$ koko ajan; B: nopeus kasvaa $4{,}0\,\text{m/s}$ kahdessa sekunnissa, $v_\text{B} = 0$ hetkellä $0\,\text{s}$ ja $20{,}0\,\text{m/s}$ hetkellä $10\,\text{s}$; lähtö samasta paikasta
@@ -204,7 +204,7 @@ $x_\text{A} = 160\,\text{m} - 64\,\text{m}$, eli $x_\text{A} = 96\,\text{m}$
 
 $x_\text{B} = 12\,\text{m/s} \cdot 8{,}0\,\text{s}$, eli $x_\text{B} = 96\,\text{m}$
 
-Kuvaajassa 3 leikkaus on hetkellä $8{,}0\,\text{s}$, mikä sekoittaa saman nopeuden ja kohtaamisen. Kuvaajassa 2 nopeus pienenee kaarevasti, vaikka tasaisesti hidastuvan nopeus on suora. Kuvaajassa 1 auto alkaa mopon nopeudella, ikään kuin sama paikka tarkoittaisi samaa nopeutta.
+Kuvaajassa 3 leikkaus on hetkellä $8{,}0\,\text{s}$, mikä sekoittaa saman nopeuden ja kohtaamisen. Kuvaajassa 2 nopeus pienenee kaarevasti, vaikka tasaisesti hidastuvan liikkeen nopeuskuvaaja on suora. Kuvaajassa 1 auto alkaa mopon nopeudella, ikään kuin sama paikka tarkoittaisi samaa nopeutta.
 
 **Kuvaajan lukeminen:** Jokaisesta kuvaajasta luetaan auton nopeus hetkillä $0$, $4\,\text{s}$ ja $10\,\text{s}$ sekä mopon vaakasuoran suoran korkeus. Vain kuvaajassa 4 auton suora alkaa arvosta $20\,\text{m/s}$, leikkaa mopon suoran $12\,\text{m/s}$ hetkellä $4\,\text{s}$ ja päättyy nollaan hetkellä $10\,\text{s}$.
 
@@ -224,14 +224,14 @@ Henkilöauton matka:
 $$\begin{aligned} &s_\text{h} = 20\,\text{m/s} \cdot 6{,}0\,\text{s} \\ &+ \tfrac12 \cdot 1{,}5\,\text{m/s}^2 \cdot (6{,}0\,\text{s})^2 \\ &= 120\,\text{m} + 27\,\text{m} \\ &= 147\,\text{m} \end{aligned}$$.
 Vastaantulevan matka: $s_\text{v} = 20\,\text{m/s} \cdot 6{,}0\,\text{s} = 120\,\text{m}$. Siis $d_\text{min} = 147\,\text{m} + 120\,\text{m} = 267\,\text{m}$.
 Loppunopeus: $v = 20\,\text{m/s} + 1{,}5\,\text{m/s}^2 \cdot 6{,}0\,\text{s} = 29\,\text{m/s}$.
-**Vastaus:** Pienin etäisyys on noin $d = 270\,\text{m}$ (kaksi merkitsevää numeroa kuten lähtöarvoissa, ja alaraja pyöristetään ylöspäin). Ohitus kestää $6{,}0\,\text{s}$, ja henkilöauto ajaa sinä aikana $147\,\text{m}$. Etäisyys $300\,\text{m}$ riittää laskennallisesti, ja varaa jää $33\,\text{m}$, mutta ohituksen lopussa se on vain noin $0{,}7\,\text{s}$ kahden auton yhteisellä lähestymisnopeudella $\left(33\,\text{m} : 49\,\text{m/s}\right)$. Loppunopeus $29\,\text{m/s} = 104\,\text{km/h}$ ylittää rajoituksen $80\,\text{km/h}$, joten ohitus ei ole sallittu, vaikka etäisyys riittäisi.
+**Vastaus:** Pienin etäisyys on noin $d = 270\,\text{m}$ (kaksi merkitsevää numeroa kuten lähtöarvoissa, ja alaraja pyöristetään ylöspäin). Ohitus kestää $6{,}0\,\text{s}$, ja henkilöauto ajaa sinä aikana $147\,\text{m}$. Etäisyys $300\,\text{m}$ riittää laskennallisesti, ja varaa jää $33\,\text{m}$, mutta ohituksen lopussa kahden auton yhteisellä lähestymisnopeudella se vastaa vain noin $0{,}7\,\text{s}$:n aikaa $\left(33\,\text{m} : 49\,\text{m/s}\right)$. Loppunopeus $29\,\text{m/s} = 104\,\text{km/h}$ ylittää rajoituksen $80\,\text{km/h}$, joten ohitus ei ole sallittu, vaikka etäisyys riittäisi.
 **Mallivastaus perustelusta:** Ohitusta ei kannata tehdä. Laskennallinen varaväli on liian pieni, koska jo pieni virhe kiihtyvyydessä tai vastaantulevan nopeudessa kuluttaa sen. Lisäksi henkilöauton olisi ylitettävä nopeusrajoitus $80\,\text{km/h}$ noin $24\,\text{km/h}$:lla. Malli olettaa vakiokiihtyvyyden ja tarkat pituudet, joten se on karkea.
 **Järkevyys:** Henkilöauto on ajanut $147\,\text{m}$ ja kuorma-auto $20\,\text{m/s} \cdot 6{,}0\,\text{s} = 120\,\text{m}$, joten ero on $27\,\text{m}$, kuten tarvitaan. Henkilöauton keskinopeus on $147\,\text{m} : 6{,}0\,\text{s} = 24{,}5\,\text{m/s}$, mikä on alku- ja loppunopeuden $20\,\text{m/s}$ ja $29\,\text{m/s}$ keskiarvo.
 
 ## fy4-12-L3-05
 **Annettu:** pyöräilijä: taulukosta $x = 0$ hetkellä $0\,\text{s}$ ja $x = 23{,}9\,\text{m}$ hetkellä $4{,}0\,\text{s}$, tasainen liike; auto lähtee levosta viiveellä $t_0 = 1{,}5\,\text{s}$ pysäytysviivalta, $a = 2{,}0\,\text{m/s}^2$; rajoitus $40\,\text{km/h}$
 **Kysytty:** pyöräilijän nopeus $v$; ohituspaikka $x$ (yksikkö $\text{m}$) ja ohitushetki $t$; auton nopeus ohitushetkellä rajoitukseen verrattuna
-**Periaate:** Pyöräilijän nopeus saadaan taulukon paikan muutoksesta. Auton liike alkaa hetkellä $t_0$, joten sen liikeaika on $t - t_0$. Ohituksessa paikat ovat yhtä suuret, ja yhtälö on toisen asteen yhtälö. Lopuksi auton nopeus verrataan rajoitukseen, jotta nähdään, onko malli todellisuudessa järkevä.
+**Periaate:** Pyöräilijän nopeus saadaan taulukon paikan muutoksesta. Auton liike alkaa hetkellä $t_0$, joten sen liikeaika on $t - t_0$. Ohituksessa paikat ovat yhtä suuret, ja yhtälö on toisen asteen yhtälö. Lopuksi auton nopeutta verrataan rajoitukseen, jotta nähdään, onko malli todellisuudessa järkevä.
 **Kuvaajan lukeminen:** Taulukon pisteet ovat lähes suoralla: paikka kasvaa noin $6{,}0\,\text{m}$ joka sekunti, joten liike on tasaista. Päätepisteistä $v = \dfrac{23{,}9\,\text{m} - 0}{4{,}0\,\text{s} - 0} = 5{,}975\,\text{m/s} \approx 6{,}0\,\text{m/s}$.
 **Kaava:** Pyöräilijä liikkuu tasaisesti, $x_\text{P} = v\,t$, ja auto lähtee levosta hetkellä $t_0$ tasaisesti kiihtyen, $x_\text{A} = \tfrac12\,a\,(t - t_0)^2$. Merkitään $\tau = t - t_0$, jolloin $x_\text{P} = v\,(\tau + t_0)$. Ohituksessa $x_\text{P} = x_\text{A}$, eli $\tfrac12\,a\,\tau^2 = v\,(\tau + t_0)$ ja $\tfrac12\,a\,\tau^2 - v\,\tau - v\,t_0 = 0$. Positiivinen juuri on $\tau = \dfrac{v + \sqrt{v^2 + 2\,a\,v\,t_0}}{a}$.
 **Muunnokset:** $40\,\text{km/h} = 40 : 3{,}6\,\text{m/s} = 11{,}1\,\text{m/s}$. Muut suureet ovat SI-yksiköissä.
@@ -241,6 +241,6 @@ $t = \tau + t_0 = 7{,}243\,\text{s} + 1{,}5\,\text{s} = 8{,}743\,\text{s}$.
 Ohituspaikka:
 $x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}743\,\text{s} = 52{,}5\,\text{m}$.
 Auton nopeus ohituksessa: $v_\text{A} = a\,\tau = 2{,}0\,\text{m/s}^2 \cdot 7{,}243\,\text{s} = 14{,}5\,\text{m/s}$.
-**Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $t = 8{,}7\,\text{s}$; kaksi merkitsevää numeroa kuten nopeus ja kiihtyvyys. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$, mikä ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
+**Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $t = 8{,}7\,\text{s}$; kaksi merkitsevää numeroa kuten nopeus ja kiihtyvyys. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$, mikä ylittää rajoituksen $40\,\text{km/h}$. Auto ei siis mallissa noudata rajoitusta.
 **Mallivastaus rajoituksen vaikutuksesta:** Malli olettaa, että auto kiihtyy koko ajan samalla kiihtyvyydellä. Rajoitus $11{,}1\,\text{m/s}$ saavutetaan jo $5{,}6\,\text{s}$ kuluttua lähdöstä, ennen laskettua ohitushetkeä, joten kiihdytys loppuisi ja auto ajaisi tasaisella nopeudella. Silloin ohitus tapahtuisi myöhemmin ja kauempana kuin laskettu $52\,\text{m}$, mutta auto on silti pyöräilijää nopeampi ($11{,}1\,\text{m/s} > 6{,}0\,\text{m/s}$), joten se ohittaa lopulta.
 **Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}243\,\text{s})^2 \\ &= 52{,}5\,\text{m} \end{aligned}$$, sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.

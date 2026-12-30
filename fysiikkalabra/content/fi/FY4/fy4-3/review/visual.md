@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 536b4665c24d0489
+CONTENT-HASH: 97312dabb968361e
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 536b4665c24d0489
 (none)
 
 ## Checked
-- delta: fig-7 to fig-10 and example-390-1 (aircraft force diagram) at full size; contact-1, -2, -5 (anturit graph, cart and crate options, theory-1280, open tarkista and ennusta).
-- the trailer solution's voimakuvio (not in the captures): own 390 px render of preview/fy4-3.html with details opened; arrow lengths 680 : 420 : 260 to scale, drag pushes on the front face, G and N equal, labels clear.
+- batch delta review: rows 111-123 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-3-fi row 122 (mont1.png), fy4-3-fi row 121 (mont1.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

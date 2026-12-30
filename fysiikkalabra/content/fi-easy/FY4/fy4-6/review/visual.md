@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cbf3c72d8cdfb3d6
+CONTENT-HASH: d33671fbcbb2a224
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] koe-oikea model-answer table — the heading "tulos $F$ (N)" differs from step 4 "laske keskiarvo" — use "keskiarvo $F$ (N)".
+(none)
 
 ## Checked
-- batch delta review: koe-oikea wording only; diff, plus the Finnish 390 and 1280 px captures, which show the same changed strings; no fi-easy capture opened in this round; the × row name is gone.
+- batch delta review: rows 702-703 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-6-fi-easy row 702 (mont7.png), fy4-6-fi-easy row 703 (mont7.png).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

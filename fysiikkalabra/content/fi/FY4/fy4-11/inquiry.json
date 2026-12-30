@@ -57,11 +57,11 @@
         {
           "text": "Noin nelinkertaiseksi.",
           "correct": true,
-          "feedback": "Oikein. Mallin arvoissa jarrutusmatka kasvaa $10{,}7\\,\\text{m}$:stä $42{,}9\\,\\text{m}$:iin. Kaksinkertaisen nopeuden pysäyttäminen kestää kaksi kertaa kauemmin, ja koko sen ajan auto liikkuu kaksi kertaa nopeammin."
+          "feedback": "Oikein. Mallin arvoissa jarrutusmatka kasvaa $10{,}7\\,\\text{m}$:stä $42{,}9\\,\\text{m}$:iin. Kaksinkertaisesta nopeudesta pysähtyminen kestää kaksi kertaa niin kauan, ja koko sen ajan auton nopeus on kaksinkertainen."
         },
         {
           "text": "Noin kaksinkertaiseksi.",
-          "feedback": "Kaksinkertaiseksi kasvaa reaktiomatka, jonka auto kulkee tasaisella nopeudella. Jarrutusmatka kasvaa mallin arvoissa $10{,}7\\,\\text{m}$:stä $42{,}9\\,\\text{m}$:iin eli nelinkertaiseksi: pysäyttäminen kestää kaksi kertaa kauemmin, ja sen ajan auto liikkuu kaksi kertaa nopeammin."
+          "feedback": "Kaksinkertaiseksi kasvaa reaktiomatka, jonka auto kulkee tasaisella nopeudella. Jarrutusmatka kasvaa mallin arvoissa $10{,}7\\,\\text{m}$:stä $42{,}9\\,\\text{m}$:iin eli nelinkertaiseksi: pysähtyminen kestää kaksi kertaa niin kauan, ja sen ajan auton nopeus on kaksinkertainen."
         },
         {
           "text": "Yhtä pitkäksi, koska jarrut ovat samat.",
@@ -149,7 +149,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: nopeus ja pysähtymismatka",
-      "intro": "Testaa ennuste 1. Alkutila valitsee reaktioajan $1{,}0\\,\\text{s}$, kuivan tien eikä estettä. Muuta vain ajonopeutta. Paina *Käynnistä* ja kirjaa mittaus, kun auto on pysähtynyt. Kokeile ainakin nopeuksia $50\\,\\text{km/h}$ ja $100\\,\\text{km/h}$, ja lisäksi esimerkiksi $30\\,\\text{km/h}$ ja $60\\,\\text{km/h}$.",
+      "intro": "Testaa ennuste 1. Paina *Alkutila*: reaktioaika on $1{,}0\\,\\text{s}$ ja tie on kuiva, eikä tiellä ole estettä. Muuta vain ajonopeutta. Paina *Käynnistä* ja kirjaa mittaus, kun auto on pysähtynyt. Kokeile ainakin nopeuksia $50\\,\\text{km/h}$ ja $100\\,\\text{km/h}$, ja lisäksi esimerkiksi $30\\,\\text{km/h}$ ja $60\\,\\text{km/h}$.",
       "initial": {
         "v0": "50",
         "tr": "1",
@@ -226,7 +226,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: pysähtyykö auto ajoissa?",
-      "intro": "Testaa ennuste 2. Alkutila valitsee reaktioajan $1{,}0\\,\\text{s}$, kuivan tien ja pysähtyneen auton $25\\,\\text{m}$:n päähän. Muuta vain ajonopeutta. Aja ensin $50\\,\\text{km/h}$ ja sitten $60\\,\\text{km/h}$, ja kirjaa kumpikin ajo. Kokeile myös $40\\,\\text{km/h}$ ja $80\\,\\text{km/h}$.",
+      "intro": "Testaa ennuste 2. Paina *Alkutila*: reaktioaika on $1{,}0\\,\\text{s}$, tie on kuiva ja pysähtynyt auto on $25\\,\\text{m}$:n päässä. Muuta vain ajonopeutta. Aja ensin $50\\,\\text{km/h}$ ja sitten $60\\,\\text{km/h}$, ja kirjaa kumpikin ajo. Kokeile myös $40\\,\\text{km/h}$ ja $80\\,\\text{km/h}$.",
       "initial": {
         "v0": "50",
         "tr": "1",
@@ -296,7 +296,7 @@
       "type": "experiment",
       "title": "Koe 3: keli",
       "optional": true,
-      "intro": "Tutki kelin vaikutusta. Alkutila valitsee nopeuden $80\\,\\text{km/h}$, reaktioajan $1{,}0\\,\\text{s}$ eikä estettä. Muuta vain keliä ja kirjaa jokainen ajo. Kuinka monikertainen jarrutusmatka on jäisellä tiellä kuivaan tiehen verrattuna?",
+      "intro": "Tutki kelin vaikutusta. Paina *Alkutila*: nopeus on $80\\,\\text{km/h}$ ja reaktioaika $1{,}0\\,\\text{s}$, eikä tiellä ole estettä. Muuta vain keliä ja kirjaa jokainen ajo. Kuinka moninkertainen jarrutusmatka on jäisellä tiellä kuivaan tiehen verrattuna?",
       "initial": {
         "v0": "80",
         "tr": "1",
@@ -377,7 +377,7 @@
       "text": "Taulukossa on pyöristetyt esimerkkiarvot $75\\,\\text{kg}$:n matkustajalle nokkakolarissa, jossa auto törmää $50\\,\\text{km/h}$:n nopeudella ja pysähtyy. Vyöhön kiinnitetty matkustaja hidastuu auton rypistyvän keulan mukana. Ilman vyötä matkustaja jatkaa liikettään, kunnes osuu kojelautaan, ja pysähtyy siihen. Taulukossa $\\Delta t$ on aika, jossa matkustaja pysähtyy.\n\n| Tilanne | $v$ ennen | $v$ jälkeen | $\\Delta t$ |\n|---|---|---|---|\n| vyö ja turvatyyny | $50\\,\\text{km/h}$ | $0$ | $0{,}10\\,\\text{s}$ |\n| ilman vyötä | $50\\,\\text{km/h}$ | $0$ | $0{,}010\\,\\text{s}$ |",
       "question": {
         "type": "choice",
-        "prompt": "Kuinka monikertainen matkustajaan kohdistuva keskimääräinen voima on ilman vyötä verrattuna vyöhön ja turvatyynyyn?",
+        "prompt": "Kuinka moninkertainen matkustajaan kohdistuva keskimääräinen voima on ilman vyötä verrattuna vyöhön ja turvatyynyyn?",
         "choices": [
           {
             "text": "Noin kymmenkertainen.",
@@ -439,12 +439,12 @@
       ],
       "prompt": "Selitä simulaation lukemien avulla, miten pysähtymismatka riippuu nopeudesta ja miksi $10\\,\\text{km/h}$ suurempi nopeus voi muuttaa pysähtymisen törmäykseksi, jonka nopeus on yllättävän suuri. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
-        "Vastaus erottaa reaktiomatkan ja jarrutusmatkan ja kertoo, että reaktiomatka kaksinkertaistuu ja jarrutusmatka nelinkertaistuu, kun nopeus kaksinkertaistuu.",
-        "Vastaus käyttää omia lukuja, esimerkiksi $s_\\text{j}$ $10{,}7\\,\\text{m}$ ja $42{,}9\\,\\text{m}$ nopeuksilla $50$ ja $100\\,\\text{km/h}$.",
-        "Vastaus selittää, että suuremmalla nopeudella reaktiomatka vie suuremman osan matkasta esteeseen, joten jarrutukseen jää liian vähän matkaa.",
-        "Vastaus kertoo kokeen 2 törmäysnopeuden, noin $41\\,\\text{km/h}$, ja sanoo, että luvut ovat mallin arvoja."
+        "Erotin reaktiomatkan ja jarrutusmatkan ja kerroin, että reaktiomatka kaksinkertaistuu ja jarrutusmatka nelinkertaistuu, kun nopeus kaksinkertaistuu.",
+        "Käytin omia lukuja, esimerkiksi $s_\\text{j}$ $10{,}7\\,\\text{m}$ ja $42{,}9\\,\\text{m}$ nopeuksilla $50$ ja $100\\,\\text{km/h}$.",
+        "Selitin, että suuremmalla nopeudella reaktiomatka vie suuremman osan matkasta esteeseen, joten jarrutukseen jää liian vähän matkaa.",
+        "Kerroin kokeen 2 törmäysnopeuden, noin $41\\,\\text{km/h}$, ja sanoin, että luvut ovat mallin arvoja."
       ],
-      "model": "Kokeessa 1 reaktiomatka kasvoi nopeuden mukana suoraan verrannollisesti, mallin arvoissa $13{,}9\\,\\text{m}$:stä $27{,}8\\,\\text{m}$:iin, kun nopeus kasvoi $50\\,\\text{km/h}$:sta $100\\,\\text{km/h}$:iin. Jarrutusmatka kasvoi $10{,}7\\,\\text{m}$:stä $42{,}9\\,\\text{m}$:iin eli nelinkertaiseksi, koska kaksinkertaisen nopeuden poistaminen kestää kaksi kertaa kauemmin ja auto liikkuu sen ajan kaksi kertaa nopeammin. Pysähtymismatka kasvoi $24{,}6\\,\\text{m}$:stä $70{,}6\\,\\text{m}$:iin. Kokeessa 2 auto pysähtyi $50\\,\\text{km/h}$:n nopeudesta ennen $25\\,\\text{m}$:n päässä olevaa autoa, mutta $60\\,\\text{km/h}$:n nopeudesta reaktiomatka oli jo $16{,}7\\,\\text{m}$, ja jarrutukseen jäi noin $8\\,\\text{m}$. Auto törmäsi noin $41\\,\\text{km/h}$:n nopeudella."
+      "model": "Kokeessa 1 reaktiomatka kasvoi nopeuden mukana suoraan verrannollisesti, mallin arvoissa $13{,}9\\,\\text{m}$:stä $27{,}8\\,\\text{m}$:iin, kun nopeus kasvoi $50\\,\\text{km/h}$:sta $100\\,\\text{km/h}$:iin. Jarrutusmatka kasvoi $10{,}7\\,\\text{m}$:stä $42{,}9\\,\\text{m}$:iin eli nelinkertaiseksi, koska kaksinkertaisesta nopeudesta pysähtyminen kestää kaksi kertaa niin kauan ja auton nopeus on sen ajan kaksinkertainen. Pysähtymismatka kasvoi $24{,}6\\,\\text{m}$:stä $70{,}6\\,\\text{m}$:iin. Kokeessa 2 auto pysähtyi $50\\,\\text{km/h}$:n nopeudesta ennen $25\\,\\text{m}$:n päässä olevaa autoa, mutta $60\\,\\text{km/h}$:n nopeudesta reaktiomatka oli jo $16{,}7\\,\\text{m}$, ja jarrutukseen jäi noin $8\\,\\text{m}$. Auto törmäsi noin $41\\,\\text{km/h}$:n nopeudella."
     },
     {
       "id": "theory",
@@ -482,7 +482,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija laskee jarrutusmatkan, kun auton nopeus on $50\\,\\text{km/h}$ ja hidastuvuus $9{,}0\\,\\text{m/s}^2$: $s_\\text{j} = \\dfrac{v_0^2}{2a} = \\dfrac{50^2}{2 \\cdot 9{,}0}\\,\\text{m} \\approx 139\\,\\text{m}$. Tulos on yli kymmenkertainen siihen, mitä Liikenneturvan laskuri antaa. Mikä laskussa on vialla?",
+      "prompt": "Opiskelija laskee jarrutusmatkan, kun auton nopeus on $50\\,\\text{km/h}$ ja hidastuvuus $9{,}0\\,\\text{m/s}^2$: $s_\\text{j} = \\dfrac{v_0^2}{2a} = \\dfrac{50^2}{2 \\cdot 9{,}0}\\,\\text{m} \\approx 139\\,\\text{m}$. Tulos on yli kymmenkertainen Liikenneturvan laskurin antamaan arvoon verrattuna. Mikä laskussa on vialla?",
       "choices": [
         {
           "text": "Nopeutta ei ole muutettu yksikköön $\\text{m/s}$ ennen sijoittamista.",
@@ -558,7 +558,7 @@
         },
         {
           "text": "Se pysyy samana, koska jarrut ja tie ovat samat.",
-          "feedback": "Sama hidastuvuus poistaa saman määrän nopeutta sekunnissa. Suuremman nopeuden poistaminen vie siksi kauemmin, ja sen ajan auto liikkuu nopeammin: jarrutusmatka kertautuu luvulla $1{,}4^2 \\approx 2$."
+          "feedback": "Sama hidastuvuus poistaa saman määrän nopeutta sekunnissa. Suuremmasta nopeudesta pysähtyminen kestää siksi kauemmin, ja sen ajan auto liikkuu nopeammin: jarrutusmatka kasvaa noin kaksinkertaiseksi, koska $1{,}4^2 \\approx 2$."
         },
         {
           "text": "Se kasvaa $20\\,\\%$.",
@@ -603,10 +603,10 @@
       "title": "3. Selitä",
       "prompt": "Selitä impulssiperiaatteen avulla, miksi turvavyö ja turvatyyny pienentävät nokkakolarissa matkustajaan kohdistuvaa voimaa, vaikka matkustaja pysähtyy samasta nopeudesta kuin ilman niitä. Kerro myös, miksi turvatyyny ei korvaa turvavyötä.",
       "criteria": [
-        "Vastaus kertoo, että matkustajan liikemäärän muutos $m\\,\\Delta v$ on sama vyön kanssa ja ilman, koska nopeus muuttuu samasta arvosta nollaan.",
-        "Vastaus käyttää impulssiperiaatetta $F_\\text{ka}\\,\\Delta t = m\\,\\Delta v$: pidempi törmäysaika tarkoittaa pienempää keskimääräistä voimaa.",
-        "Vastaus kertoo, miten vyö pidentää aikaa: matkustaja hidastuu auton rypistyvän keulan mukana eikä osu sisustaan täydellä nopeudella.",
-        "Vastaus mainitsee, että turvatyyny jakaa voiman suurelle alalle ja toimii oikein vain, kun vyö pitää matkustajan paikallaan."
+        "Kerroin, että matkustajan liikemäärän muutos $m\\,\\Delta v$ on sama vyön kanssa ja ilman, koska nopeus muuttuu samasta arvosta nollaan.",
+        "Käytin impulssiperiaatetta $F_\\text{ka}\\,\\Delta t = m\\,\\Delta v$: pidempi törmäysaika tarkoittaa pienempää keskimääräistä voimaa.",
+        "Kerroin, miten vyö pidentää aikaa: matkustaja hidastuu auton rypistyvän keulan mukana eikä osu sisustaan täydellä nopeudella.",
+        "Mainitsin, että turvatyyny jakaa voiman suurelle alalle ja toimii oikein vain, kun vyö pitää matkustajan paikallaan."
       ],
       "model": "Matkustaja pysähtyy samasta nopeudesta, joten hänen liikemääränsä muuttuu arvosta $mv$ nollaan kummassakin tapauksessa. Impulssiperiaatteen mukaan $F_\\text{ka}\\,\\Delta t = m\\,\\Delta v$, joten sama liikemäärän muutos syntyy sitä pienemmällä keskimääräisellä voimalla, mitä pidempi törmäysaika on. Vyö kiinnittää matkustajan autoon, ja hän hidastuu auton rypistyvän keulan mukana noin sekunnin kymmenesosassa. Ilman vyötä hän jatkaa liikettään ja pysähtyy kojelautaan tai tuulilasiin noin sadasosasekunnissa, jolloin voima on noin kymmenkertainen. Turvatyyny pidentää pään ja ylävartalon pysähtymisaikaa ja jakaa voiman suurelle alalle, joten paine kehoon pienenee. Se on suunniteltu vyöhön kiinnitetylle matkustajalle: ilman vyötä keho liukuu eteenpäin, voi osua täyttyvään tyynyyn liian aikaisin tai sen ohi, eikä mikään pidä matkustajaa autossa."
     },

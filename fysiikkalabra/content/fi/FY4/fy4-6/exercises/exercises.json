@@ -90,7 +90,7 @@
     {
       "id": "fy4-6-L1-08",
       "level": 1,
-      "text": "Kappale on levossa $30^\\circ$:n kaltevalla tasolla. Kappaleeseen vaikuttavat vain paino $\\overline{G}$, tukivoima $\\overline{N}$ ja kitka.\n\nMikä väite tukivoiman suuruudesta $N$ ja painon suuruudesta $G$ on oikea?",
+      "text": "Kappale on levossa kaltevalla tasolla, jonka kaltevuuskulma on $30^\\circ$. Kappaleeseen vaikuttavat vain paino $\\overline{G}$, tukivoima $\\overline{N}$ ja kitka.\n\nMikä väite tukivoiman suuruudesta $N$ ja painon suuruudesta $G$ on oikea?",
       "kind": [
         "concept",
         "error"
@@ -148,7 +148,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{N}$",
-          "feedback": "Tämä vastaisi jäälle sopivaa kitkakerrointa: teräksen ja jään liukukitkakerroin on MAFY-taulukon mukaan $0{,}014$, jolloin $F = 0{,}014 \\cdot 981\\,\\text{N} \\approx 14\\,\\text{N}$. Lattia ei ole jäätä, ja kerroin $0{,}5$ on yli kolmekymmentä kertaa suurempi."
+          "feedback": "Tämä vastaisi jäälle sopivaa kitkakerrointa: teräksen ja jään liukukitkakerroin on MAFY-taulukon mukaan $0{,}014$, jolloin $F = 0{,}014 \\cdot 981\\,\\text{N} \\approx 14\\,\\text{N}$. Lattia ei ole jäätä, ja kerroin $0{,}5$ on yli kolmekymmentä kertaa niin suuri kuin jäällä."
         },
         {
           "text": "$10^{2}\\,\\text{N}$",
@@ -171,7 +171,7 @@
       "id": "fy4-6-L2-01",
       "level": 2,
       "core": true,
-      "text": "Pulkka lähtee levosta liukumaan $20^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
+      "text": "Pulkka lähtee levosta liukumaan alas mäkeä, jonka kaltevuuskulma on $20^\\circ$, ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
       "answer": 0.14701,
       "unit": "",
       "tolerance": 0.02,
@@ -189,7 +189,7 @@
     {
       "id": "fy4-6-L2-03",
       "level": 2,
-      "text": "Alla on esimerkkiaineisto: puupalikan liukukitka mitattu eri tukivoimilla. Kuvaajassa ovat mittauspisteet. Määritä kuvaajasta palikan ja pöydän välinen liukukitkakerroin.",
+      "text": "Alla on esimerkkiaineisto, jossa puupalikan liukukitka on mitattu eri tukivoimilla. Kuvaajassa ovat mittauspisteet. Määritä kuvaajasta palikan ja pöydän välinen liukukitkakerroin.",
       "answer": 0.21,
       "unit": "",
       "tolerance": 0.05,
@@ -216,12 +216,12 @@
         "data",
         "graph"
       ],
-      "text": "Oppilaat vetivät puupalikkaa vaakasuoralla pöydällä jousivaa'alla vaakasuoraan ja tasaisella nopeudella. Palikan päälle lisättiin painoja, ja jokaisella massalla luettiin vaa'an näyttämä veto. Alla on esimerkkiaineisto.\n\nPiirrä $(N, F_\\mu)$-kuvaaja ja sovita siihen origon kautta kulkeva suora. Määritä palikan ja pöydän välinen liukukitkakerroin kuvaajasta. Tukivoima lasketaan massasta.",
+      "text": "Opiskelijat vetivät puupalikkaa vaakasuoralla pöydällä jousivaa'alla vaakasuoraan ja tasaisella nopeudella. Palikan päälle lisättiin punnuksia, ja jokaisella massalla luettiin vaa'an näyttämä veto. Alla on esimerkkiaineisto.\n\nPiirrä $(N, F_\\mu)$-kuvaaja ja sovita siihen origon kautta kulkeva suora. Määritä palikan ja pöydän välinen liukukitkakerroin kuvaajasta. Tukivoima lasketaan massasta.",
       "answer": 0.42,
       "unit": "",
       "tolerance": 0.05,
       "data": {
-        "caption": "Palikan ja painojen yhteismassa $m$ ja vaa'an veto $F$",
+        "caption": "Palikan ja punnusten yhteismassa $m$ ja vaa'an veto $F$",
         "columns": [
           "$m\\,(\\text{kg})$",
           "$F\\,(\\text{N})$"
@@ -257,7 +257,7 @@
         "data",
         "graph"
       ],
-      "text": "Voima-anturilla vedettiin $0{,}75\\,\\text{kg}$:n puupalikkaa vaakasuoralla pöydällä. Veto oli koko ajan vaakasuora. Vetoa kasvatettiin hitaasti, kunnes palikka lähti liikkeelle, ja sen jälkeen palikkaa vedettiin vaakasuoraan tasaisella nopeudella. Palikka liikkui tasaisella nopeudella hetkestä $t = 3{,}5\\,\\text{s}$ alkaen. Alla on esimerkkiaineisto.\n\nPiirrä $(t, F)$-kuvaaja ja lue taulukosta suurin lukema lähtökitkaksi ja tasaisen liikkeen aikainen vetovoima. Määritä lepokitkakerroin $\\mu_0$ ja liukukitkakerroin $\\mu$.\n\nKirjoita vastauslaatikkoon liukukitkakerroin $\\mu$.",
+      "text": "Voima-anturilla vedettiin $0{,}75\\,\\text{kg}$:n puupalikkaa vaakasuoralla pöydällä. Veto oli koko ajan vaakasuora. Vetoa kasvatettiin hitaasti, kunnes palikka lähti liikkeelle, ja sen jälkeen palikkaa vedettiin vaakasuoraan tasaisella nopeudella. Palikka liikkui tasaisella nopeudella hetkestä $t = 3{,}5\\,\\text{s}$ alkaen. Alla on esimerkkiaineisto.\n\nPiirrä $(t, F)$-kuvaaja. Lue taulukosta lähtökitka, joka on suurin lukema, ja vetovoima tasaisen liikkeen aikana. Määritä lepokitkakerroin $\\mu_0$ ja liukukitkakerroin $\\mu$.\n\nKirjoita vastauslaatikkoon liukukitkakerroin $\\mu$.",
       "answer": 0.29,
       "unit": "",
       "tolerance": 0.04,
@@ -383,7 +383,7 @@
     {
       "id": "fy4-6-L2-09",
       "level": 2,
-      "text": "Kuvaajan mittauspisteet (esimerkkiaineisto) ovat peräisin kokeesta, jossa puupalikkaa vedettiin pöydällä ja kitkavoima mitattiin usealla eri tukivoimalla. Palikan massa on $0{,}80\\,\\text{kg}$. Se liukuu samalla pöydällä vaakasuoraan, ja siihen vaikuttavat vain paino, tukivoima ja kitka. Palikan tukivoimalla ei ole mittauspistettä, joten lue kitkavoima kuvaajaan sovitetulta suoralta. Kuinka suuri on palikan hidastuvuus?",
+      "text": "Kuvaajan mittauspisteet (esimerkkiaineisto) ovat peräisin kokeesta, jossa puupalikkaa vedettiin pöydällä ja kitkavoima mitattiin usealla eri tukivoimalla. Palikan massa on $0{,}80\\,\\text{kg}$. Se liukuu samalla pöydällä vaakasuoraan, ja siihen vaikuttavat vain paino, tukivoima ja kitka. Palikan tukivoiman kohdalla ei ole mittauspistettä, joten lue kitkavoima kuvaajaan sovitetulta suoralta. Kuinka suuri on palikan hidastuvuus?",
       "kind": [
         "data",
         "graph"
@@ -403,7 +403,7 @@
     {
       "id": "fy4-6-L3-01",
       "level": 3,
-      "text": "Avolava-auton lavalla on $50\\,\\text{kg}$:n laatikko, joka ei ole kiinnitetty. Auto lähtee liikkeelle vaakasuoralla tiellä kiihtyvyydellä $3{,}5\\,\\text{m/s}^2$. Kuinka suuri lavan ja laatikon välisen lepokitkakertoimen on vähintään oltava, jotta laatikko ei liu'u lavalla?",
+      "text": "Avolava-auton lavalla on $50\\,\\text{kg}$:n laatikko, jota ei ole kiinnitetty. Auto lähtee liikkeelle vaakasuoralla tiellä kiihtyvyydellä $3{,}5\\,\\text{m/s}^2$. Kuinka suuri lavan ja laatikon välisen lepokitkakertoimen on vähintään oltava, jotta laatikko ei liu'u lavalla?",
       "answer": 0.36,
       "unit": "",
       "tolerance": 0.02,
@@ -421,7 +421,7 @@
     {
       "id": "fy4-6-L3-03",
       "level": 3,
-      "text": "Maassa laatikko liukuu $30^\\circ$:n rinnettä alas kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Kuinka suuri olisi laatikon kiihtyvyys samalla rinteellä ja samalla pinnalla Kuun pinnalla, jossa putoamiskiihtyvyys on $1{,}62\\,\\text{m/s}^2$? Kuussa ei ole ilmaa, ja ilmanvastus jätetään huomiotta myös Maassa.",
+      "text": "Maassa laatikko liukuu $30^\\circ$:n rinnettä alas kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Kuinka suuri laatikon kiihtyvyys olisi samanlaisella rinteellä Kuussa, jossa putoamiskiihtyvyys on $1{,}62\\,\\text{m/s}^2$? Rinteen pinta on samanlainen kuin Maassa. Kuussa ei ole ilmaa, ja ilmanvastus jätetään huomiotta myös Maassa.",
       "answer": 0.33,
       "unit": "m/s²",
       "tolerance": 0.03,
@@ -434,7 +434,7 @@
         "data",
         "model"
       ],
-      "text": "Henkilöauton jarrutusmatka lasketaan mallilla, jossa pyörät lukkiutuvat ja renkaiden ja tien välillä vaikuttaa liukukitka. Alla on esimerkkiaineisto renkaiden ja tien välisistä liukukitkakertoimista.\n\nAuto jarruttaa nopeudesta $80\\,\\text{km/h}$ pysähdyksiin. Ilmanvastus jätetään huomiotta, ja kiihtyvyys on vakio.\n\na) Määritä jarrutusmatka kuivalla vaakasuoralla asfaltilla.\n\nb) Määritä jarrutusmatka märällä vaakasuoralla asfaltilla.\n\nc) Märkä tie viettää alamäkeen $6{,}0^\\circ$:n kulmassa. Määritä jarrutusmatka alamäessä ja perustele, miksi auton massaa ei tarvita.\n\nKirjoita vastauslaatikkoon kohdan c) jarrutusmatka.",
+      "text": "Henkilöauton jarrutusmatka lasketaan mallilla, jossa pyörät lukkiutuvat ja renkaiden ja tien välillä vaikuttaa liukukitka. Alla on esimerkkiaineisto renkaiden ja tien välisistä liukukitkakertoimista.\n\nAuto jarruttaa nopeudesta $80\\,\\text{km/h}$ pysähdyksiin. Ilmanvastus jätetään huomiotta, ja kiihtyvyys on vakio.\n\na) Määritä jarrutusmatka kuivalla vaakasuoralla asfaltilla.\n\nb) Määritä jarrutusmatka märällä vaakasuoralla asfaltilla.\n\nc) Märkä tie viettää alaspäin $6{,}0^\\circ$:n kulmassa. Määritä jarrutusmatka alamäessä ja perustele, miksi auton massaa ei tarvita.\n\nKirjoita vastauslaatikkoon kohdan c) jarrutusmatka.",
       "answer": 73,
       "unit": "m",
       "tolerance": 0.03,
@@ -464,7 +464,7 @@
         "error",
         "model"
       ],
-      "text": "Laatikko, jonka massa on $20\\,\\text{kg}$, lähtee levosta liukumaan $30^\\circ$:n rinnettä alas. Laatikon ja rinteen välinen liukukitkakerroin on $0{,}35$, ja ilmanvastus jätetään huomiotta.\n\nOppilas ratkaisi tehtävän näin: ”Tukivoima on painon suuruinen, $N = mg$. Liikeyhtälö rinteen suuntaan on $mg\\sin\\alpha - \\mu mg = ma$, joten $a = g(\\sin\\alpha - \\mu) \\approx 1{,}5\\,\\text{m/s}^2$.”\n\na) Selitä oppilaan virhe ja piirrä laatikon voimakuvio.\n\nb) Laske laatikon oikea kiihtyvyys.\n\nc) Kuinka pitkän matkan laatikko liukuu ensimmäisten $3{,}0\\,\\text{s}$:n aikana?\n\nKirjoita vastauslaatikkoon kohdan c) matka.",
+      "text": "Laatikko, jonka massa on $20\\,\\text{kg}$, lähtee levosta liukumaan $30^\\circ$:n rinnettä alas. Laatikon ja rinteen välinen liukukitkakerroin on $0{,}35$, ja ilmanvastus jätetään huomiotta.\n\nOpiskelija ratkaisi tehtävän näin: ”Tukivoima on painon suuruinen, $N = mg$. Liikeyhtälö rinteen suuntaan on $mg\\sin\\alpha - \\mu mg = ma$, joten $a = g(\\sin\\alpha - \\mu) \\approx 1{,}5\\,\\text{m/s}^2$.”\n\na) Selitä opiskelijan virhe ja piirrä laatikon voimakuvio.\n\nb) Laske laatikon oikea kiihtyvyys.\n\nc) Kuinka pitkän matkan laatikko liukuu ensimmäisten $3{,}0\\,\\text{s}$:n aikana?\n\nKirjoita vastauslaatikkoon kohdan c) matka.",
       "answer": 8.7,
       "unit": "m",
       "tolerance": 0.03,

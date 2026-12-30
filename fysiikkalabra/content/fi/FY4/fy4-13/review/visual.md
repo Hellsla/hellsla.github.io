@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 933ecd3fda426b86
+CONTENT-HASH: 1a479271e221774b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json, virhe (wrong-option feedback, twice) — "mikä vuorovaikutus aiheuttaa sen kärryyn": "sen" refers to the arrow, and an interaction does not cause an arrow in the cart. — Suggested: "Tarkista jokaisesta nuolesta, mistä vuorovaikutuksesta sen kuvaama voima kärryyn aiheutuu."
+(none)
 
 ## Checked
-- Delta: the three changed feedback sentences of Esimerkki 2, each opened and captured at 390 px (natural, inside the card, no clipping).
-- Fresh captures (they were stale): fy4-13-fig-9-390, fy4-13-stage-sovella-390-3, contact-3.
+- batch delta review: rows 432-449, 720 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-13-fi row 436 (mont4.png), fy4-13-fi row 440 (mont4.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,6 +1,6 @@
 # Paikka, nopeus ja tasainen liike kuvaajina
 
-> **Miksi** pyöräilijän kuljettu matka voi olla neljä kilometriä, vaikka hänen siirtymänsä on nolla?
+> **Miksi** pyöräilijän kulkema matka voi olla neljä kilometriä, vaikka hänen siirtymänsä on nolla?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: järvi metsän keskellä vinosti ylhäältä nähtynä, ja sen ympäri kiertää hiekkapolku. Polun lähtöpaikalla on lippu ja lähtöviiva. Etualalla pyöräilijä ajaa polkua kohti lähtöpaikkaa: hän on kiertänyt järven ympäri. Nuolet polulla näyttävät kiertosuunnan." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-1-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -94,7 +94,7 @@ Siirtymä kertoo vain alku- ja loppupaikan eron, ja ne ovat samat. Matka on reit
 
 <figure class="unit-photo"><img src="pics/fy4/highway-light-trails.webp" alt="Kaartuva moottoritie yöllä: punaisia ja valkoisia valojuovia, katuvaloja ja lumiset pientareet."><figcaption>Pitkällä valotusajalla otetussa yökuvassa ajoneuvojen valot piirtävät juovia. Punaiset juovat ovat takavaloja, valkoiset ajovaloja.</figcaption></figure>
 
-Liike voidaan esittää **$(t,x)$-kuvaajana**, jossa vaaka-akselilla on aika ja pystyakselilla paikka. Tasaisen liikkeen kuvaaja on suora. Suoran kulmakerroin on nopeus. Mitä suurempi kulmakertoimen itseisarvo on, sitä suurempi on kappaleen vauhti, ja kulmakertoimen etumerkki kertoo liikkeen suunnan: nouseva suora tarkoittaa liikettä positiiviseen suuntaan, laskeva suora liikettä negatiiviseen suuntaan ja vaakasuora suora paikallaan oloa. Kuvaaja ei ole kuva kappaleen radasta: nouseva viiva ei tarkoita ylämäkeä, vaan sitä, että paikka kasvaa.
+Liike voidaan esittää **$(t,x)$-kuvaajana**, jossa vaaka-akselilla on aika ja pystyakselilla paikka. Tasaisen liikkeen kuvaaja on suora. Suoran kulmakerroin on nopeus. Mitä suurempi kulmakertoimen itseisarvo on, sitä suurempi on kappaleen vauhti, ja kulmakertoimen etumerkki kertoo liikkeen suunnan: nouseva suora tarkoittaa liikettä positiiviseen suuntaan, laskeva suora liikettä negatiiviseen suuntaan ja vaakasuora suora paikallaanoloa. Kuvaaja ei ole kuva kappaleen radasta: nouseva viiva ei tarkoita ylämäkeä, vaan sitä, että paikka kasvaa.
 
 ```pysahdy
 Paikka–aika-kuvaajassa suora laskee oikealle. Liikkuuko kappale ylämäkeen, alamäkeen vai johonkin muuhun suuntaan?

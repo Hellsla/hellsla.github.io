@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 23438e92354a8b2a
+CONTENT-HASH: c3fed47a80ccd973
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md figure "heitto" — the $(t,v)$ panel has time gridlines without tick numbers (only the $a$ panel below has them) — repeat 0,5…2,0 on the upper axis.
-- [Minor] lesson.md Ydinajatus first figure — the dashed divider touches the ascenders of "hidastuva liike" (390 and 1280 px) — move the label a few units down.
+(none)
 
 ## Checked
-- batch delta review: contact-1, fig-3-390, fig-row-1280, sim captures, own 390 px render of the new figure "heitto"; feedback, prompt and solution wording read from the diff.
+- batch delta review: rows 70-87 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-2-fi row 83 (mont0.png), fy4-2-fi row 74 (mont0.png), fy4-2-kalvot row 84 (mont8.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -56,7 +56,7 @@
 **Muunnokset:** $m_\text{luoti} = 0{,}50\,\text{g} = 0{,}50 \cdot 10^{-3}\,\text{kg}$
 **Sijoitus:** $v_\text{kiv}' = -\dfrac{0{,}50 \cdot 10^{-3}\,\text{kg} \cdot 180\,\text{m/s}}{3{,}2\,\text{kg}} = -\dfrac{0{,}090\,\text{kg}\cdot\text{m/s}}{3{,}2\,\text{kg}} = -0{,}028125\,\text{m/s}$
 **Vastaus:** $0{,}028\,\text{m/s}$ eli noin $2{,}8\,\text{cm/s}$ taaksepäin, kaksi merkitsevää numeroa kuten luodin massassa $0{,}50\,\text{g}$ ja kiväärin massassa $3{,}2\,\text{kg}$.
-**Järkevyys:** Kivääri on $6400$ kertaa niin raskas kuin luoti, joten sen nopeus on $6400$ kertaa pienempi: $$\begin{aligned} &180\,\text{m/s} : 6400 \\ &\approx 0{,}028\,\text{m/s} \end{aligned}$$. Ilmakiväärin rekyyli on tosiaan tuskin tuntuva.
+**Järkevyys:** Kivääri on $6400$ kertaa niin raskas kuin luoti, joten sen nopeus saadaan jakamalla luodin nopeus luvulla $6400$: $$\begin{aligned} &180\,\text{m/s} : 6400 \\ &\approx 0{,}028\,\text{m/s} \end{aligned}$$. Ilmakiväärin rekyyli on tosiaan tuskin tuntuva.
 
 ## fy4-10-L2-02
 **Annettu:** $m_1 = 85\,\text{kg}$, $v_1 = 6{,}0\,\text{m/s}$, $m_2 = 75\,\text{kg}$, $v_2 = 0$; pelaajat liukuvat törmäyksen jälkeen yhdessä
@@ -93,7 +93,7 @@
 **Kysytty:** nousukorkeus $h$ yksikössä $\text{cm}$
 **Periaate:** Tehtävässä on kaksi vaihetta. (1) Luoti jää palikkaan: valitaan systeemiksi luoti ja palikka. Palikka ei ehdi liikkua törmäyksen aikana, joten naru pysyy pystysuorana ja narun voima ja paino ovat pystysuoria. Vaakasuunnassa ulkoiset voimat eivät muuta liikemäärää, joten vaakasuora liikemäärä säilyy, ja törmäys on täysin kimmoton.
 
-(2) Heilahdus: palikkaan ja luotiin tekee työtä vain paino, koska narun voima on kohtisuorassa liikettä vastaan ja ilmanvastus jätetään huomiotta, joten mekaaninen energia säilyy. Liike-energiaa ei voi käyttää törmäyksen yli, koska törmäys on kimmoton.
+(2) Heilahdus: palikkaan ja luotiin tekee työtä vain paino, koska narun voima on kohtisuorassa liikettä vastaan ja ilmanvastus jätetään huomiotta, joten mekaaninen energia säilyy. Liike-energian ei voi olettaa säilyvän törmäyksessä, koska törmäys on kimmoton.
 **Kaava:** Törmäyksessä $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja palikka on aluksi levossa, joten $mv = (m + M)\,v'$ ja $v' = \dfrac{mv}{m + M}$. Heilahduksessa mekaaninen energia säilyy: $E_\text{k,alku} + E_\text{p,alku}$ on sama kuin $E_\text{k,loppu} + E_\text{p,loppu}$, missä $E_\text{k} = \tfrac12 mv^2$ ja $E_\text{p} = mgh$, joten $\tfrac12 (m + M)\,v'^2 + 0$ on sama kuin $0 + (m + M)\,gh$ ja $h = \dfrac{v'^2}{2 \cdot g}$
 **Muunnokset:** $m = 10\,\text{g} = 0{,}010\,\text{kg}$, ja lopuksi $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $v' = \dfrac{0{,}010\,\text{kg} \cdot 400\,\text{m/s}}{2{,}010\,\text{kg}} = 1{,}990\,\text{m/s}$ ja $h = \dfrac{(1{,}990\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 0{,}2018\,\text{m} = 20{,}18\,\text{cm}$
@@ -120,12 +120,12 @@ Kokonaisliikemäärä aseman suhteen säilyy, ja se on alussa nolla: heitto on r
 **Muunnokset:** Massat ovat kilogrammoina, matka metreinä ja nopeus yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $v_\text{a}' = -\dfrac{3{,}0\,\text{kg} \cdot (-4{,}0\,\text{m/s})}{120\,\text{kg}} = 0{,}10\,\text{m/s}$ ja $t = \dfrac{12{,}0\,\text{m}}{0{,}10\,\text{m/s}} = 120\,\text{s}$
 **Vastaus:** $120\,\text{s}$ eli noin $2{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten työkalun massassa ja nopeudessa.
-**Järkevyys:** Astronautti on $40$ kertaa niin raskas kuin työkalu, joten hänen nopeutensa on $40$ kertaa pienempi: $4{,}0\,\text{m/s} : 40 = 0{,}10\,\text{m/s}$. Hitaalla vauhdilla $12\,\text{m}$:n matka kestää noin kaksi minuuttia, mikä on uskottavaa. Mitä raskaampi ja nopeampi heitetty esine, sitä nopeammin astronautti palaa.
+**Järkevyys:** Astronautti on $40$ kertaa niin raskas kuin työkalu, joten hänen nopeutensa saadaan jakamalla työkalun nopeus luvulla $40$: $4{,}0\,\text{m/s} : 40 = 0{,}10\,\text{m/s}$. Hitaalla vauhdilla $12\,\text{m}$:n matka kestää noin kaksi minuuttia, mikä on uskottavaa. Mitä raskaampi ja nopeampi heitetty esine, sitä nopeammin astronautti palaa.
 
 ## fy4-10-L1-06
 **Kysytty:** mikä väite täysin kimmottomasta törmäyksestä on oikein
 **Periaate:** Kun ulkoisten voimien impulssi on törmäyksen aikana merkityksettömän pieni, vaunujen kokonaisliikemäärä säilyy, koska vaunujen väliset voimat ovat sisäisiä voimia. Kun vaunut jäävät kiinni toisiinsa, törmäys on täysin kimmoton, ja osa liike-energiasta muuttuu muodonmuutoksissa sisäenergiaksi ja ääneksi.
-**Mallivastaus:** Oikea väite on, että liikemäärä säilyy mutta liike-energia pienenee, koska osa siitä muuttuu sisäenergiaksi. Väite, että liike-energia säilyy ja liikemäärä pienenee, on päinvastoin kuin oikein: täysin kimmottomassa törmäyksessä liikemäärä säilyy ja liike-energia pienenee.
+**Mallivastaus:** Oikea väite on, että liikemäärä säilyy mutta liike-energia pienenee, koska osa siitä muuttuu sisäenergiaksi. Väite, että liike-energia säilyy ja liikemäärä pienenee, on päinvastainen kuin oikea väite: täysin kimmottomassa törmäyksessä liikemäärä säilyy ja liike-energia pienenee.
 
 Väite, että molemmat pienenevät, ei päde, koska tarttuminen ei poista liikemäärää, sillä yhteinen nopeus saadaan juuri liikemäärän säilymisestä. Väite, että liike-energia kasvaa, ei päde, koska yhteinen nopeus on pienempi kuin alkunopeus ja liike-energiaa ei synny tyhjästä.
 
@@ -137,7 +137,7 @@ Väite, että molemmat pienenevät, ei päde, koska tarttuminen ei poista liikem
 **Muunnokset:** Massat ovat kilogrammoina ja nopeus yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $v_\text{lu}' = -\dfrac{2{,}0\,\text{kg} \cdot 6{,}0\,\text{m/s}}{35\,\text{kg}} = -\dfrac{12\,\text{kg}\cdot\text{m/s}}{35\,\text{kg}} = -0{,}342857\,\text{m/s}$
 **Vastaus:** $0{,}34\,\text{m/s}$ pallon lentosuuntaan nähden vastakkaiseen suuntaan, kaksi merkitsevää numeroa kuten pallon massassa ja nopeudessa.
-**Järkevyys:** Luistelija on $35 : 2{,}0 = 17{,}5$ kertaa niin raskas kuin pallo, joten hänen nopeutensa on $17{,}5$ kertaa pienempi: $6{,}0\,\text{m/s} : 17{,}5 = 0{,}34\,\text{m/s}$. Luistelijan liikemäärä on $$\begin{aligned} &35 \cdot 0{,}343\,\text{kg}\cdot\text{m/s} \\ &= 12\,\text{kg}\cdot\text{m/s} \end{aligned}$$, sama kuin pallon.
+**Järkevyys:** Luistelija on $35 : 2{,}0 = 17{,}5$ kertaa niin raskas kuin pallo, joten hänen nopeutensa saadaan jakamalla pallon nopeus luvulla $17{,}5$: $6{,}0\,\text{m/s} : 17{,}5 = 0{,}34\,\text{m/s}$. Luistelijan liikemäärä on $$\begin{aligned} &35 \cdot 0{,}343\,\text{kg}\cdot\text{m/s} \\ &= 12\,\text{kg}\cdot\text{m/s} \end{aligned}$$, sama kuin pallon.
 
 ## fy4-10-L1-08
 **Annettu:** molempien pallojen massa $m = 0{,}17\,\text{kg}$, lyöntipallon nopeus $v_1 = 1{,}8\,\text{m/s}$, kohdepallo $v_2 = 0$; törmäys on kimmoisa
@@ -180,18 +180,18 @@ c) Liike-energia ennen on $\tfrac12 \cdot 0{,}40 \cdot 0{,}51^2\,\text{J} = 0{,}
 **Järkevyys:** Liikemäärä säilyy mittaustarkkuuden rajoissa, koska $0{,}204$ ja $0{,}206\,\text{kg}\cdot\text{m/s}$ eroavat alle $1\,\%$. Liike-energiaa jää alle puolet, joten törmäys ei ole kimmoisa. Se ei ole täysin kimmotonkaan, koska vaunut liikkuvat eri nopeuksilla ja erkanevat toisistaan: täysin kimmottomassa törmäyksessä jäisi $\tfrac{m_\text{A}}{m_\text{A} + m_\text{B}} = 40\,\%$.
 
 ## fy4-10-L2-07
-**Annettu:** $m_1 = 0{,}60\,\text{kg}$, $v_1 = +0{,}80\,\text{m/s}$ (oikealle), $m_2 = 0{,}20\,\text{kg}$, $v_2 = -0{,}40\,\text{m/s}$ (vasemmalle); vaunut jäävät kiinni toisiinsa; oppilaan tulos $0{,}70\,\text{m/s}$
-**Kysytty:** oppilaan virhe ja oikea yhteinen nopeus $v'$ etumerkkeineen yksikössä $\text{m/s}$
+**Annettu:** $m_1 = 0{,}60\,\text{kg}$, $v_1 = +0{,}80\,\text{m/s}$ (oikealle), $m_2 = 0{,}20\,\text{kg}$, $v_2 = -0{,}40\,\text{m/s}$ (vasemmalle); vaunut jäävät kiinni toisiinsa; opiskelijan tulos $0{,}70\,\text{m/s}$
+**Kysytty:** opiskelijan virhe ja oikea yhteinen nopeus $v'$ etumerkkeineen yksikössä $\text{m/s}$
 **Periaate:** Valitaan systeemiksi molemmat vaunut ja positiiviseksi suunnaksi oikea. Paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta, joten kokonaisliikemäärä säilyy. Vaunut jatkavat yhdessä, joten törmäys on täysin kimmoton. Liikemäärä on vektorisuure, joten vasemmalle liikkuvan vaunun nopeus on negatiivinen.
 **Kaava:** $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja kokonaisliikemäärä on osien summa, joten $m_1 v_1 + m_2 v_2 = (m_1 + m_2)\,v'$, joten $v' = \dfrac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$
 **Muunnokset:** Massat ovat kilogrammoina ja nopeudet yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $v' = \dfrac{0{,}60 \cdot 0{,}80 + 0{,}20 \cdot (-0{,}40)}{0{,}60 + 0{,}20}\,\text{m/s} = \dfrac{0{,}48 - 0{,}08}{0{,}80}\,\text{m/s} = 0{,}50\,\text{m/s}$
 **Vastaus:** $0{,}50\,\text{m/s}$ oikealle, kaksi merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Oikealle liikkuvan vaunun liikemäärä $0{,}48\,\text{kg}\cdot\text{m/s}$ on suurempi kuin vasemmalle liikkuvan $0{,}08\,\text{kg}\cdot\text{m/s}$, joten vaunut jatkavat oikealle ja kokonaisliikemäärä on $0{,}40\,\text{kg}\cdot\text{m/s}$. Tulos on pienempi kuin raskaamman vaunun alkunopeus, kuten pitää, koska vastakkaissuuntainen liike hidastaa yhteistä liikettä.
-**Mallivastaus virheestä:** Oppilas unohti vasemmalle liikkuvan vaunun nopeuden etumerkin ja laski sen liikemäärän positiivisena, vaikka vaunu liikkuu vastakkaiseen suuntaan kuin positiivinen suunta. Siksi liikemäärät laskettiin yhteen, vaikka niiden pitäisi osittain kumota toisensa. Oikea laskenta on $0{,}48 - 0{,}08 = 0{,}40$ eikä $0{,}48 + 0{,}08 = 0{,}56$. Oppilaan tulos on liian suuri, ja se vastaisi tilannetta, jossa molemmat vaunut liikkuvat oikealle.
+**Mallivastaus virheestä:** Opiskelija unohti vasemmalle liikkuvan vaunun nopeuden etumerkin ja laski sen liikemäärän positiivisena, vaikka vaunu liikkuu vastakkaiseen suuntaan kuin positiivinen suunta. Siksi liikemäärät laskettiin yhteen, vaikka niiden pitäisi osittain kumota toisensa. Oikea laskenta on $0{,}48 - 0{,}08 = 0{,}40$ eikä $0{,}48 + 0{,}08 = 0{,}56$. Opiskelijan tulos on liian suuri, ja se vastaisi tilannetta, jossa molemmat vaunut liikkuvat oikealle.
 
 ## fy4-10-L2-08
-**Kysytty:** mikä oppilaan laskun riveistä on väärin, kun lasketaan vaunun B nopeus $v_\text{B}'$ törmäyksen jälkeen ja oikealle on positiivinen suunta
+**Kysytty:** mikä opiskelijan laskun riveistä on väärin, kun lasketaan vaunun B nopeus $v_\text{B}'$ törmäyksen jälkeen ja oikealle on positiivinen suunta
 **Periaate:** Kitka jätetään huomiotta, ja paino ja radan tukivoima kumoavat toisensa, joten vaunujen kokonaisliikemäärä säilyy törmäyksessä. Yhdessä ulottuvuudessa jokainen nopeus on etumerkillinen luku: vasemmalle eli negatiiviseen suuntaan liikkuvan vaunun nopeus ja liikemäärä ovat negatiivisia. Laskun voi tarkistaa rivi riviltä: liikemäärä ennen, yhtälö, nopeuksien etumerkit ja ratkaiseminen.
 **Mallivastaus:** Rivi 1 on oikein: $m_\text{A} v_\text{A} = 0{,}24\,\text{kg}\cdot\text{m/s}$, ja levossa olevan B:n liikemäärä on nolla.
 
@@ -207,15 +207,15 @@ $v_\text{B}' = \dfrac{m_\text{A} v_\text{A} - m_\text{A} v_\text{A}'}{m_\text{B}
 
 $v_\text{B}' = \dfrac{0{,}24 - (-0{,}060)}{0{,}50}\,\text{m/s}$, eli $v_\text{B}' = 0{,}60\,\text{m/s}$
 
-Oikea vastaus on rivi 3. Tarkistus: kun A kimpoaa taaksepäin, B:n liikemäärän on oltava suurempi kuin kokonaisliikemäärä $0{,}24\,\text{kg}\cdot\text{m/s}$. Oikealla tuloksella se on $$\begin{aligned} &0{,}50\,\text{kg} \cdot 0{,}60\,\text{m/s} \\ &= 0{,}30\,\text{kg}\cdot\text{m/s} \end{aligned}$$, oppilaan tuloksella vain $0{,}18\,\text{kg}\cdot\text{m/s}$, mikä on mahdotonta.
+Oikea vastaus on rivi 3. Tarkistus: kun A kimpoaa taaksepäin, B:n liikemäärän on oltava suurempi kuin kokonaisliikemäärä $0{,}24\,\text{kg}\cdot\text{m/s}$. Oikealla tuloksella se on $$\begin{aligned} &0{,}50\,\text{kg} \cdot 0{,}60\,\text{m/s} \\ &= 0{,}30\,\text{kg}\cdot\text{m/s} \end{aligned}$$, opiskelijan tuloksella vain $0{,}18\,\text{kg}\cdot\text{m/s}$, mikä on mahdotonta.
 
 ## fy4-10-L3-04
 **Annettu:** $m_\text{A} = 1100\,\text{kg}$, $m_\text{B} = 1400\,\text{kg}$, $v_\text{B} = 0$, liukumismatka $s = 8{,}0\,\text{m}$, $\mu = 0{,}60$, $g = 9{,}81\,\text{m/s}^2$, nopeusrajoitus $50\,\text{km/h}$
 **Kysytty:** auton A nopeus ennen törmäystä $v_\text{A}$ yksikössä $\text{km/h}$ ja päätelmä väitteestä
-**Periaate:** Tehtävässä on kaksi vaihetta. (1) Liukuminen törmäyksen jälkeen: autoihin vaikuttavat paino $\overline{G}$ alaspäin, tukivoima $\overline{N}$ ylöspäin ja liukukitka $\overline{F}_\mu$ liikettä vastaan. Paino ja tukivoima kumoavat toisensa, joten $N = (m_\text{A} + m_\text{B})\,g$ ja kitkavoiman suuruus on $\mu N$. Vain kitka tekee työtä, joten energiaperiaatteen mukaan liike-energia muuttuu kitkan tekemäksi työksi.
+**Periaate:** Tehtävässä on kaksi vaihetta. (1) Liukuminen törmäyksen jälkeen: autoihin vaikuttavat paino $\overline{G}$ alaspäin, tukivoima $\overline{N}$ ylöspäin ja liukukitka $\overline{F}_\mu$ liikettä vastaan. Paino ja tukivoima kumoavat toisensa, joten $N = (m_\text{A} + m_\text{B})\,g$ ja kitkavoiman suuruus on $\mu N$. Vain kitka tekee työtä, joten energiaperiaatteen mukaan liike-energian pieneneminen on yhtä suuri kuin kitkan tekemän työn itseisarvo.
 
-(2) Törmäys: valitaan positiiviseksi suunnaksi auton A liikesuunta. Kitka ja ilmanvastus jätetään huomiotta törmäyksen lyhyen ajan, joten kokonaisliikemäärä säilyy. Autot jäävät kiinni toisiinsa, joten törmäys on täysin kimmoton, eikä liike-energiaa voi käyttää törmäyksen yli.
-**Kaava:** Liukumisessa liike-energia muuttuu kitkan tekemäksi työksi: $E_\text{k} = W$, missä $E_\text{k} = \tfrac12 mv^2$, $W = F_\mu s$, $F_\mu = \mu N$ ja $N = (m_\text{A} + m_\text{B})\,g$, joten $\tfrac12 (m_\text{A} + m_\text{B})\,v'^2 = \mu\,(m_\text{A} + m_\text{B})\,g\,s$ ja $v' = \sqrt{2 \mu g s}$. Törmäyksessä $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja $v_\text{B} = 0$, joten $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v'$ ja $v_\text{A} = \dfrac{(m_\text{A} + m_\text{B})\,v'}{m_\text{A}}$
+(2) Törmäys: valitaan positiiviseksi suunnaksi auton A liikesuunta. Kitka ja ilmanvastus jätetään huomiotta törmäyksen lyhyen ajan, joten kokonaisliikemäärä säilyy. Autot jäävät kiinni toisiinsa, joten törmäys on täysin kimmoton eikä liike-energian voi olettaa säilyvän siinä.
+**Kaava:** Liukumisessa liike-energian pieneneminen on yhtä suuri kuin kitkan tekemän työn itseisarvo: $E_\text{k} = W$, missä $E_\text{k} = \tfrac12 mv^2$, $W = F_\mu s$, $F_\mu = \mu N$ ja $N = (m_\text{A} + m_\text{B})\,g$, joten $\tfrac12 (m_\text{A} + m_\text{B})\,v'^2 = \mu\,(m_\text{A} + m_\text{B})\,g\,s$ ja $v' = \sqrt{2 \mu g s}$. Törmäyksessä $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja $v_\text{B} = 0$, joten $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v'$ ja $v_\text{A} = \dfrac{(m_\text{A} + m_\text{B})\,v'}{m_\text{A}}$
 **Muunnokset:** $m_\text{A} + m_\text{B} = 1100\,\text{kg} + 1400\,\text{kg} = 2500\,\text{kg}$, ja lopuksi $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** a) $v' = \sqrt{2 \cdot 0{,}60 \cdot 9{,}81\,\text{m/s}^2 \cdot 8{,}0\,\text{m}} = \sqrt{94{,}18}\,\text{m/s} = 9{,}704\,\text{m/s}$. Massa supistuu pois yhtälöstä.
 
@@ -224,31 +224,31 @@ b) $v_\text{A} = \dfrac{2500\,\text{kg} \cdot 9{,}704\,\text{m/s}}{1100\,\text{k
 c) Vertailu: väite $50\,\text{km/h}$ vastaa nopeutta $13{,}9\,\text{m/s}$. Kun $\mu = 0{,}50$, saadaan $v' = 8{,}86\,\text{m/s}$ ja $v_\text{A} = 20{,}1\,\text{m/s} = 72{,}5\,\text{km/h}$. Kun $\mu = 0{,}70$, saadaan $v' = 10{,}5\,\text{m/s}$ ja $v_\text{A} = 23{,}8\,\text{m/s} = 85{,}8\,\text{km/h}$.
 **Vastaus:** $79\,\text{km/h}$ eli noin $22\,\text{m/s}$, kaksi merkitsevää numeroa kuten kitkakertoimessa ja jarrutusmatkassa.
 **Järkevyys:** Kun $v' = 9{,}70\,\text{m/s}$, liikemäärä säilyy: $1100 \cdot 22{,}06 = 24\,266 \approx 2500 \cdot 9{,}704 = 24\,260\,\text{kg}\cdot\text{m/s}$. Auto A ajoi tuloksen mukaan $79 : 50 = 1{,}6$-kertaisella nopeudella väitteeseen verrattuna. Kitkakertoimen epävarmuus $\pm 0{,}10$ muuttaa tulosta alle $\pm 7\,\text{km/h}$, eikä tulos tule lähellekään rajoitusta $50\,\text{km/h}$: kuljettajan väite ei sovi tulokseen. Törmäyksessä autojen liike-energiasta häviää $\tfrac{m_\text{B}}{m_\text{A} + m_\text{B}} = 56\,\%$, koska B oli levossa.
-**Mallivastaus:** Väite ei sovi tulokseen. Pienin järkevä kitkakerroin antaa silti $72{,}5\,\text{km/h}$, joten ylinopeus on varma johtopäätös, vaikka tarkka nopeus on epävarma. Malli on karkea, koska se olettaa kitkakertoimen vakioksi ja jättää huomiotta esimerkiksi sen, että auto A on voinut jarruttaa ennen törmäystä, jolloin sen todellinen nopeus oli ollut tulosta suurempi.
+**Mallivastaus:** Väite ei sovi tulokseen. Pienin järkevä kitkakerroin antaa silti $72{,}5\,\text{km/h}$, joten ylinopeus on varma johtopäätös, vaikka tarkka nopeus on epävarma. Malli on karkea, koska se olettaa kitkakertoimen vakioksi ja jättää huomiotta esimerkiksi sen, että auto A on voinut jarruttaa ennen törmäystä, jolloin sen todellinen nopeus olisi ollut tulosta suurempi.
 
 ## fy4-10-L3-05
 **Annettu:** $m_\text{A} = 0{,}40\,\text{kg}$, $m_\text{B} = 0{,}20\,\text{kg}$, $v_\text{A} = 1{,}50\,\text{m/s}$, $v_\text{B} = 0$; taulukosta $v$ hetkillä $t$: $0{,}88\,\text{m/s}$ hetkellä $0{,}06\,\text{s}$ ja $0{,}41\,\text{m/s}$ hetkellä $0{,}30\,\text{s}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kitkavoiman suuruus $F_\mu$ yksikössä $\text{N}$ (osa b)); lisäksi hidastuvuus ja nopeus heti törmäyksen jälkeen
 **Periaate:** Valitaan positiiviseksi suunnaksi vaunujen liikesuunta. Törmäyksen jälkeen yhdessä liukuviin vaunuihin vaikuttavat paino alaspäin, tukivoima ylöspäin ja kitka liikettä vastaan. Paino ja tukivoima kumoavat toisensa, joten liikeyhtälön mukaan vaunuparin kiihtyvyys johtuu pelkästä kitkavoimasta: $-F_\mu = (m_\text{A} + m_\text{B})\,a$. Kitka on vakiovoima, joten hidastuvuus on vakio ja nopeus pienenee tasaisesti.
 
-Liikemäärän säilymislakia voi käyttää vain törmäyksen yli, joten tarvitaan nopeus heti törmäyksen jälkeen, ei myöhemmän hetken nopeus. Se saadaan jatkamalla nopeuden tasaista muutosta taaksepäin hetkeen $t = 0$.
+Liikemäärän säilymislakia voi soveltaa vain itse törmäykseen, joten tarvitaan nopeus heti törmäyksen jälkeen, ei myöhemmän hetken nopeus. Se saadaan jatkamalla nopeuden tasaista muutosta taaksepäin hetkeen $t = 0$.
 **Kuvaajan lukeminen:** Taulukon nopeus pienenee tasaisesti, joten $(t,v)$-kuvaaja on laskeva suora, ja sen kulmakerroin on hidastuvuus. Kulmakerroin ensimmäisen ja viimeisen pisteen kautta on $a = \dfrac{0{,}41\,\text{m/s} - 0{,}88\,\text{m/s}}{0{,}30\,\text{s} - 0{,}06\,\text{s}} = -1{,}96\,\text{m/s}^2$, joten hidastuvuuden suuruus on $1{,}96\,\text{m/s}^2$. Suora leikkaa pystyakselin kohdassa $v_0 = 0{,}88\,\text{m/s} + 1{,}96\,\text{m/s}^2 \cdot 0{,}06\,\text{s} = 1{,}00\,\text{m/s}$.
 **Kaava:** Liikeyhtälö $\Sigma F = ma$, ja vaakasuunnassa vaikuttaa vain kitka, joten $-F_\mu = (m_\text{A} + m_\text{B})\,a$ ja $F_\mu = (m_\text{A} + m_\text{B})\,\lvert a \rvert$. Törmäyksessä $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja $v_\text{B} = 0$, joten $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v_0$
 **Muunnokset:** $m_\text{A} + m_\text{B} = 0{,}40\,\text{kg} + 0{,}20\,\text{kg} = 0{,}60\,\text{kg}$. Muita muunnoksia ei tarvita.
 **Sijoitus:** b) $F_\mu = 0{,}60\,\text{kg} \cdot 1{,}958\,\text{m/s}^2 = 1{,}175\,\text{N}$
 
-c) Liikemäärä ennen törmäystä on $$\begin{aligned} &0{,}40 \cdot 1{,}50\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$ ja heti sen jälkeen $$\begin{aligned} &0{,}60 \cdot 1{,}00\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$, joten liikemäärä säilyy. Oppilaan käyttämä ensimmäinen mittauspiste antaisi $$\begin{aligned} &0{,}60 \cdot 0{,}88\,\text{kg}\cdot\text{m/s} \\ &= 0{,}528\,\text{kg}\cdot\text{m/s} \end{aligned}$$, mikä on $12\,\%$ liian pieni.
+c) Liikemäärä ennen törmäystä on $$\begin{aligned} &0{,}40 \cdot 1{,}50\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$ ja heti sen jälkeen $$\begin{aligned} &0{,}60 \cdot 1{,}00\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$, joten liikemäärä säilyy. Opiskelijan käyttämä ensimmäinen mittauspiste antaisi $$\begin{aligned} &0{,}60 \cdot 0{,}88\,\text{kg}\cdot\text{m/s} \\ &= 0{,}528\,\text{kg}\cdot\text{m/s} \end{aligned}$$, mikä on $12\,\%$ liian pieni.
 **Vastaus:** $1{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten nopeuksissa ja massoissa. Vastaava liukukitkakerroin on $\mu = \dfrac{F_\mu}{(m_\text{A} + m_\text{B})\,g} = 0{,}20$.
 **Järkevyys:** Kitkavoima $1{,}2\,\text{N}$ on $20\,\%$ vaunuparin painosta $0{,}60 \cdot 9{,}81\,\text{N} = 5{,}9\,\text{N}$, mikä on tavallinen liukukitkakertoimen suuruus. Vaunupari pysähtyisi ajassa $\dfrac{1{,}00\,\text{m/s}}{1{,}96\,\text{m/s}^2} = 0{,}51\,\text{s}$, joten mittaus loppuu ennen pysähtymistä, kuten pitää.
-**Mallivastaus virheestä:** Oppilaan päättely oli väärin, koska ensimmäinen mittauspiste on hetkellä $0{,}06\,\text{s}$ törmäyksen jälkeen, ja siihen mennessä kitka on jo ehtinyt hidastaa vaunuja. Liikemäärän säilymislaki koskee hetkiä juuri ennen ja juuri jälkeen törmäyksen, ei myöhempää hetkeä, jolloin ulkoinen kitka on vaikuttanut.
+**Mallivastaus virheestä:** Opiskelijan päättely oli väärin, koska ensimmäinen mittauspiste on hetkellä $0{,}06\,\text{s}$ törmäyksen jälkeen, ja siihen mennessä kitka on jo ehtinyt hidastaa vaunuja. Liikemäärän säilymislaki koskee hetkiä juuri ennen ja juuri jälkeen törmäyksen, ei myöhempää hetkeä, jolloin ulkoinen kitka on vaikuttanut.
 
-Kun nopeus ekstrapoloidaan hetkeen $t = 0$, saadaan $1{,}00\,\text{m/s}$ ja liikemäärä säilyy. Oppilaan havaitsema liikemäärän pieneneminen johtui kitkan impulssista mittausvälillä, ei itse törmäyksestä.
+Kun nopeus ekstrapoloidaan hetkeen $t = 0$, saadaan $1{,}00\,\text{m/s}$ ja liikemäärä säilyy. Opiskelijan havaitsema liikemäärän pieneneminen johtui kitkan impulssista mittausvälillä, ei itse törmäyksestä.
 
 ## fy4-10-L2-09
 **Annettu:** $m_\text{A} = 0{,}50\,\text{kg}$; kuvaajasta vaunujen nopeudet ennen ja jälkeen törmäyksen
 **Kysytty:** vaunun B massa $m_\text{B}$ yksikössä $\text{kg}$
 **Periaate:** Törmäyksen aikana vaunujen välinen voima on sisäinen voima, ja kitkan impulssi on lyhyen törmäyksen aikana merkityksettömän pieni, joten kokonaisliikemäärä säilyy. Suunnat otetaan huomioon etumerkeillä.
-**Kuvaajan lukeminen:** Törmäyshetkellä $2{,}0\,\text{s}$ nopeudet vaihtuvat. Ennen: $v_\text{A} = 0{,}8\,\text{m/s}$ ja $v_\text{B} = -0{,}4\,\text{m/s}$ (vaunu B liikkuu vasemmalle, joten nopeus on negatiivinen). Jälkeen: $v_\text{A}' = 0{,}2\,\text{m/s}$ ja $v_\text{B}' = 0{,}6\,\text{m/s}$.
+**Kuvaajan lukeminen:** Törmäyshetkellä $2{,}0\,\text{s}$ nopeudet muuttuvat. Ennen: $v_\text{A} = 0{,}8\,\text{m/s}$ ja $v_\text{B} = -0{,}4\,\text{m/s}$ (vaunu B liikkuu vasemmalle, joten nopeus on negatiivinen). Jälkeen: $v_\text{A}' = 0{,}2\,\text{m/s}$ ja $v_\text{B}' = 0{,}6\,\text{m/s}$.
 **Kaava:** $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja kokonaisliikemäärä on osien summa, joten $m_\text{A} v_\text{A} + m_\text{B} v_\text{B} = m_\text{A} v_\text{A}' + m_\text{B} v_\text{B}'$, joten $m_\text{B} = \dfrac{m_\text{A}(v_\text{A} - v_\text{A}')}{v_\text{B}' - v_\text{B}}$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $m_\text{B} = \dfrac{0{,}50\,\text{kg} \cdot (0{,}8 - 0{,}2)\,\text{m/s}}{(0{,}6 - (-0{,}4))\,\text{m/s}} = \dfrac{0{,}30\,\text{kg}\cdot\text{m/s}}{1{,}0\,\text{m/s}} = 0{,}30\,\text{kg}$
@@ -264,7 +264,7 @@ Kun nopeus ekstrapoloidaan hetkeen $t = 0$, saadaan $1{,}00\,\text{m/s}$ ja liik
 **Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $m_\text{B} = 0{,}30\,\text{kg} \cdot \left(\dfrac{0{,}60}{0{,}20} - 1\right) = 0{,}60\,\text{kg}$ ja $$\begin{aligned} &\Delta E_\text{k} \\ &= \tfrac{1}{2} \cdot 0{,}30\,\text{kg} \\ &\cdot (0{,}60\,\text{m/s})^2 \\ &- \tfrac{1}{2} \cdot 0{,}90\,\text{kg} \\ &\cdot (0{,}20\,\text{m/s})^2 \\ &= 0{,}054\,\text{J} - 0{,}018\,\text{J} \\ &= 0{,}036\,\text{J} \end{aligned}$$
 **Vastaus:** $0{,}036\,\text{J}$, kaksi merkitsevää numeroa kuten massassa $0{,}30\,\text{kg}$.
-**Järkevyys:** Liike-energiasta $0{,}054\,\text{J}$ muuttuu $0{,}036\,\text{J}$ eli kaksi kolmasosaa, mikä sopii täysin kimmottomaan törmäykseen (yhteen jäävät kappaleet menettävät massojen suhteessa $$\begin{aligned} &m_\text{B}/(m_\text{A} + m_\text{B}) \\ &= 0{,}60/0{,}90 \end{aligned}$$ liike-energiasta). Energia ei voi kasvaa, ja tulos on positiivinen, kuten pitää.
+**Järkevyys:** Liike-energiasta $0{,}054\,\text{J}$ muuttuu $0{,}036\,\text{J}$ eli kaksi kolmasosaa, mikä sopii täysin kimmottomaan törmäykseen (kun kappaleet jäävät yhteen, liike-energiasta muuttuu muuksi energiaksi osuus $$\begin{aligned} &m_\text{B}/(m_\text{A} + m_\text{B}) \\ &= 0{,}60/0{,}90 \end{aligned}$$). Energia ei voi kasvaa, ja tulos on positiivinen, kuten pitää.
 
 ## fy4-10-L2-10
 **Kysytty:** a) pallojen nopeudet etumerkkeineen ennen törmäystä ja sen jälkeen, b) systeemin kokonaisliikemäärä $p$ ja kokonaisliike-energia $E_\text{k}$ ennen ja jälkeen, c) elastisuuden vaikutus niiden säilymiseen ja d) selitys sille, miksi liikemäärä säilyy, vaikka liike-energia pienenee

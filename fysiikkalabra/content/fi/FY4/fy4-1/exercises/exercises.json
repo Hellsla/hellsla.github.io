@@ -3,7 +3,7 @@
     {
       "id": "fy4-1-L1-01",
       "level": 1,
-      "text": "Juoksija kulkee tasaisella nopeudella suoraa rataa pitkin $120\\,\\text{m}$:n matkan $15\\,\\text{s}$:ssa liikkeen suuntaan, joka on valittu positiiviseksi. Mikä on juoksijan nopeus?",
+      "text": "Juoksija kulkee tasaisella nopeudella suoraa rataa pitkin $120\\,\\text{m}$:n matkan $15\\,\\text{s}$:ssa. Liikkeen suunta on valittu positiiviseksi. Mikä on juoksijan nopeus?",
       "answer": 8.0,
       "unit": "m/s",
       "tolerance": 0.02
@@ -20,7 +20,7 @@
     {
       "id": "fy4-1-L1-03",
       "level": 1,
-      "text": "Kärry liikkuu tasaisella $3{,}5\\,\\text{m/s}$:n nopeudella positiiviseen suuntaan $12\\,\\text{s}$ ajan. Kuinka suuri on kärryn siirtymä?",
+      "text": "Kärry liikkuu tasaisella $3{,}5\\,\\text{m/s}$:n nopeudella positiiviseen suuntaan $12\\,\\text{s}$:n ajan. Kuinka suuri on kärryn siirtymä?",
       "answer": 42,
       "unit": "m",
       "tolerance": 0.02
@@ -105,7 +105,7 @@
     {
       "id": "fy4-1-L1-08",
       "level": 1,
-      "text": "Oppilas laskee kärryn nopeuden $(t, x)$-kuvaajan suoralta, jonka pisteet ovat $(2{,}0\\,\\text{s};\\, 5{,}0\\,\\text{m})$ ja $(6{,}0\\,\\text{s};\\, 13\\,\\text{m})$.\n\nOppilaan ratkaisu: $v = \\dfrac{13\\,\\text{m}}{6{,}0\\,\\text{s}} = 2{,}2\\,\\text{m/s}$.\n\nMikä virhe oppilaan ratkaisussa on?",
+      "text": "Opiskelija laskee kärryn nopeuden $(t, x)$-kuvaajan suoralta, jonka pisteet ovat $(2{,}0\\,\\text{s};\\, 5{,}0\\,\\text{m})$ ja $(6{,}0\\,\\text{s};\\, 13\\,\\text{m})$.\n\nOpiskelijan ratkaisu: $v = \\dfrac{13\\,\\text{m}}{6{,}0\\,\\text{s}} = 2{,}2\\,\\text{m/s}$.\n\nMikä virhe opiskelijan ratkaisussa on?",
       "kind": [
         "error",
         "concept"
@@ -181,7 +181,7 @@
     {
       "id": "fy4-1-L2-02",
       "level": 2,
-      "text": "Juoksija kulkee suoraa polkua tasaisella $4{,}0\\,\\text{m/s}$:n nopeudella. Kuinka monta minuuttia hänellä kestää $1{,}2\\,\\text{km}$:n matka?",
+      "text": "Juoksija kulkee suoraa polkua tasaisella $4{,}0\\,\\text{m/s}$:n nopeudella. Kuinka monta minuuttia häneltä kuluu $1{,}2\\,\\text{km}$:n matkaan?",
       "answer": 5.0,
       "unit": "min",
       "tolerance": 0.02
@@ -300,7 +300,7 @@
     {
       "id": "fy4-1-L2-07",
       "level": 2,
-      "text": "Robotti liikkuu suoraa rataa, ja sen paikka on mitattu tietyillä hetkillä (esimerkkiaineisto). Kahden mittauspisteen välillä liike on tasaista.\n\nPiirrä robotin $(t, x)$-kuvaaja ja sen perusteella $(t, v)$-kuvaaja kuvaamalla jokaisen aikavälin nopeus. Millä aikavälillä robotti liikkuu negatiiviseen suuntaan?\n\nKirjoita vastauslaatikkoon robotin nopeus tällä aikavälillä etumerkkeineen.",
+      "text": "Robotti liikkuu suoraa rataa, ja sen paikka on mitattu tietyillä hetkillä (esimerkkiaineisto). Kahden mittauspisteen välillä liike on tasaista.\n\nPiirrä robotin $(t, x)$-kuvaaja. Määritä siitä nopeus jokaisella aikavälillä ja piirrä $(t, v)$-kuvaaja. Millä aikavälillä robotti liikkuu negatiiviseen suuntaan?\n\nKirjoita vastauslaatikkoon robotin nopeus tällä aikavälillä etumerkkeineen.",
       "kind": [
         "data",
         "graph"
@@ -347,7 +347,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.4, "feedback": "Jaoit siirtymän ajalla, jolloin paluumatka pienentää tulosta. Vauhdissa lasketaan koko kuljettu matka, myös takaisin päin."},
+        {"value": 0.4, "feedback": "Jaoit siirtymän ajalla, jolloin paluumatka pienentää tulosta. Keskivauhtia varten lasketaan koko kuljettu matka, myös paluumatka."},
         {"value": 1.2, "feedback": "Jätit paluumatkan pois. Kärry kulkee matkaa myös silloin, kun se palaa takaisin."},
         {"value": 1.667, "feedback": "Laskit osien vauhtien keskiarvon. Osat kestävät eri ajan, joten jaa koko matka koko ajalla."},
         {"value": 20, "feedback": "Tämä on kuljettu matka. Kysyttiin keskivauhtia: mihin matka vielä jaetaan?"}
@@ -371,7 +371,7 @@
     {
       "id": "fy4-1-L3-01",
       "level": 3,
-      "text": "Pyöräilijä ajaa suoraa tietä itään $6{,}0\\,\\text{km}$ ajassa $20\\,\\text{min}$ ja kääntyy sitten heti takaisin ajaen saman $6{,}0\\,\\text{km}$:n matkan länteen ajassa $30\\,\\text{min}$. Laske koko matkan keskivauhti eli kuljettu matka jaettuna kuluneella ajalla. Anna vastaus yksikössä m/s.",
+      "text": "Pyöräilijä ajaa suoraa tietä itään $6{,}0\\,\\text{km}$ ajassa $20\\,\\text{min}$, kääntyy sitten heti ja ajaa saman $6{,}0\\,\\text{km}$:n matkan takaisin länteen ajassa $30\\,\\text{min}$. Laske koko matkan keskivauhti eli kuljettu matka jaettuna kuluneella ajalla. Anna vastaus yksikössä m/s.",
       "answer": 4.0,
       "unit": "m/s",
       "tolerance": 0.02

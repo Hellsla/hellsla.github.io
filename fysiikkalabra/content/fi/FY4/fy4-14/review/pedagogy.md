@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bacb6b0a95d84512
+CONTENT-HASH: c205df9c74bc5d8b
 
 ## Blocking
 
 ## Polish
-- Ei huomautettavaa.
 
 ## Checked
-batch delta review: "samanpainoinen" korjattu yhdyssanaksi ja tiivistelmän viittaus "ks. luku Noste" on selvä; ei vaikutusta tehtäviin, palautteisiin tai kuviin.
+delta review, B 1200: fy4-14 [fi] Mallin oletukset: lause vastaa lesson.md:n lukuja (noin viisinkertainen ja yhdeksänkertainen) ja mallin vakioita; turvallisuusviesti on selkeä.

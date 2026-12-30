@@ -80,7 +80,7 @@
   <foreignObject x="255.5" y="298.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{voide B: } 0{,}245\,\text{m/s}^2$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Kummankin laskun pisteet ovat lähes suoralla, joten nopeus kasvaa tasaisesti ja kiihtyvyys on lähes vakio. Kumpaankin pisteistöön sovitetaan oma suora, joka kulkee pisteiden lomitse, eikä pisteitä yhdistetä murtoviivaksi. Pisteiden pieni heilunta suoran molemmin puolin on mittauksen satunnaista vaihtelua. Voiteen A suora on jyrkempi, eli hiihtäjä kiihtyy sillä nopeammin.
+**Mallivastaus:** Kummankin laskun pisteet ovat lähes suoralla, joten nopeus kasvaa tasaisesti ja kiihtyvyys on lähes vakio. Kumpaankin pisteistöön sovitetaan oma suora, joka kulkee pisteiden lomitse, eikä pisteitä yhdistetä murtoviivaksi. Pisteiden pieni hajonta suoran molemmin puolin on mittauksen satunnaista vaihtelua. Voiteen A suora on jyrkempi, eli hiihtäjä kiihtyy sillä nopeammin.
 
 ### b)
 **Kysytty:** hiihtäjän voimakuvio laskun aikana, kun ilmanvastusta ei oteta huomioon
@@ -170,7 +170,7 @@ Mallikuvassa rinne on piirretty jyrkemmäksi ja kitka suuremmaksi kuin tehtävä
 **Annettu:** rinteen kaltevuuskulma $\alpha = 4{,}0^\circ$, $g = 9{,}81\,\text{m/s}^2$ ja a-kohdan kuvaaja; massa $m = 72\,\text{kg}$
 **Kysytty:** liukukitkakertoimet $\mu_\text{A}$ ja $\mu_\text{B}$
 **Periaate:** Kuvaajat ovat suoria, joten kiihtyvyys on vakio ja se on suoran kulmakerroin. Newtonin toisen lain mukaan kiihtyvyyden aiheuttaa voimien summa, joten kiihtyvyydestä päätellään kitkavoima ja siitä kitkakerroin. Rinteessä akselit kannattaa valita rinteen suuntaisesti, koska liike on rinteen suuntaista.
-**Voimakuvio:** b-kohdan kuvio: $x$-akseli rinnettä alas ja $y$-akseli kohtisuoraan rinteestä ulos. Painon komponentit ovat $G_x = mg\sin\alpha$ rinnettä alas ja $G_y = mg\cos\alpha$ rinnettä kohti. Tukivoima on $y$-akselin suuntaan ja kitka $x$-akselia vastaan.
+**Voimakuvio:** b-kohdan kuvio: $x$-akseli rinnettä alas ja $y$-akseli kohtisuoraan rinteestä ulos. Painon komponentit ovat $G_x = mg\sin\alpha$ rinnettä alas ja $G_y = mg\cos\alpha$ rinnettä kohti. Tukivoima osoittaa $y$-akselin suuntaan ja kitka $x$-akselin negatiiviseen suuntaan.
 ```voimakuvio
 pinta -4
 G 706,32
@@ -190,9 +190,9 @@ komponentit G
 ### d)
 **Kysytty:** kuinka luotettava johtopäätös "voide A liukuu paremmin" on
 **Periaate:** Johtopäätös on luotettava, jos voiteiden ero on selvästi suurempi kuin tulosten epävarmuus ja jos virhelähteet eivät voi kääntää eroa toisin päin.
-**Mallivastaus:** *Epävarmuus.* Pisteet ovat lähellä suoria, joten kulmakertoimen voi lukea noin $\pm 0{,}02\,\text{m/s}^2$:n tarkkuudella. Kitkakertoimessa se tarkoittaa $$\begin{aligned} &0{,}02\,\text{m/s}^2 : 9{,}786\,\text{m/s}^2 \\ &\approx 0{,}002 \end{aligned}$$. Rinteen kulman epävarmuus, esimerkiksi $\pm 0{,}1^\circ$, muuttaa kumpaakin kerrointa noin $0{,}002$ samaan suuntaan, joten se ei muuta eroa. Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on monta kertaa suurempi.
+**Mallivastaus:** *Epävarmuus.* Pisteet ovat lähellä suoria, joten kulmakertoimen voi lukea noin $\pm 0{,}02\,\text{m/s}^2$:n tarkkuudella. Kitkakertoimessa se tarkoittaa $$\begin{aligned} &0{,}02\,\text{m/s}^2 : 9{,}786\,\text{m/s}^2 \\ &\approx 0{,}002 \end{aligned}$$. Rinteen kulman epävarmuus, esimerkiksi $\pm 0{,}1^\circ$, muuttaa kumpaakin kerrointa noin $0{,}002$ samaan suuntaan, joten se ei muuta eroa. Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on moninkertainen näihin verrattuna.
 
-*Ilmanvastus.* Ilmanvastus osoittaa rinnettä ylös kuten kitka, joten se pienentää kiihtyvyyttä. Kun se jätetään pois, kaikki hidastava vaikutus lasketaan kitkan ansioksi, ja kumpikin kitkakerroin saadaan todellista suuremmaksi. Ilmanvastus kasvaa nopeuden mukana, ja laskussa A hiihtäjä liikkuu nopeammin, joten voiteen A kerroin on yliarvioitu enemmän. Voiteen A todellinen etu on siis vähintään yhtä suuri kuin laskettu.
+*Ilmanvastus.* Ilmanvastus osoittaa rinnettä ylös kuten kitka, joten se pienentää kiihtyvyyttä. Kun se jätetään pois, kaiken hidastavan vaikutuksen oletetaan johtuvan kitkasta, ja kumpikin kitkakerroin saadaan todellista suuremmaksi. Ilmanvastus kasvaa nopeuden mukana, ja laskussa A hiihtäjä liikkuu nopeammin, joten voiteen A kerroin on yliarvioitu enemmän. Voiteen A todellinen etu on siis vähintään yhtä suuri kuin laskettu.
 
 *Johtopäätös.* Voide A liukuu näillä tiedoilla paremmin. Kumpaakin voidetta on kuitenkin kokeiltu vain kerran, ja lumi tai tuuli voi muuttua laskujen välillä. Varmempi tulos saadaan toistamalla laskut vuorotellen kummallakin voiteella.
 
@@ -264,7 +264,7 @@ komponentit G
 
 Sijoitetaan $a_0$ c-kohdan yhtälöön: $$\begin{aligned} &\mu_\text{A} = \dfrac{g\sin\alpha - a_0}{g\cos\alpha} \\ &= \dfrac{(0{,}684 - 0{,}45)\,\text{m/s}^2}{9{,}786\,\text{m/s}^2} \\ &\approx 0{,}024 \end{aligned}$$.
 
-c-kohdan arvo $0{,}030$ on siis noin $0{,}006$ liian suuri, eli virhe on noin viidesosa c-kohdan arvosta, koska siinä ilmanvastuksen hidastava vaikutus laskettiin kitkan ansioksi.
+c-kohdan arvo $0{,}030$ on siis noin $0{,}006$ liian suuri, eli virhe on noin viidesosa c-kohdan arvosta, koska siinä ilmanvastuksen hidastavan vaikutuksen oletettiin johtuvan kitkasta.
 
 Kyse on systemaattisesta virheestä: se muuttaa tulosta aina samaan suuntaan, eikä laskujen toistaminen poista sitä. Virhe on noin kolme kertaa niin suuri kuin kulmakertoimen lukemisen epävarmuus $0{,}002$, mutta pienempi kuin voiteiden ero $0{,}015$.
 
@@ -308,12 +308,12 @@ Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän, joten voide A liukuu pa
 ### c)
 **Annettu:** $m = 95\,\text{kg}$, $h = 15{,}0\,\text{m}$, $s = 180\,\text{m}$ ja b-kohdan vastusvoiman työ $F_\text{vast}\,s = 5234\,\text{J}$ ($F_\text{vast} \approx 29\,\text{N}$)
 **Kysytty:** painavamman laskijan nopeus $v$ jarrun alussa ohjaajan oletuksella
-**Periaate:** Sama energiaperiaate kuin b-kohdassa, mutta nyt tuntematon on nopeus. Vastusvoiman työ on oletuksen mukaan sama kuin kevyellä laskijalla, mutta potentiaalienergia on massan mukana suurempi.
+**Periaate:** Sama energiaperiaate kuin b-kohdassa, mutta nyt tuntematon on nopeus. Vastusvoiman työ on oletuksen mukaan sama kuin kevyellä laskijalla, mutta potentiaalienergia on suurempi, koska massa on suurempi.
 **Kaava:** Mekaniikan energiaperiaate samoin kuin b-kohdassa: $mgh - F_\text{vast}\,s = \tfrac{1}{2}mv^2$. Ratkaistaan $v^2 = \dfrac{2\,(mgh - F_\text{vast}\,s)}{m}$, josta $v = \sqrt{\dfrac{2\,(mgh - F_\text{vast}\,s)}{m}}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $mgh = 95\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 15{,}0\,\text{m} = 13\,979\,\text{J}$ ja b-kohdan mukaan $F_\text{vast}\,s = 5234\,\text{J}$, joten $E_\text{k} = 13\,979\,\text{J} - 5234\,\text{J} = 8745\,\text{J}$. $v = \sqrt{\dfrac{2 \cdot 8745\,\text{J}}{95\,\text{kg}}} = \sqrt{184{,}1}\,\text{m/s} = 13{,}6\,\text{m/s}$
 **Vastaus:** $v \approx 14\,\text{m/s}$ (tarkemmin $13{,}6\,\text{m/s} \approx 49\,\text{km/h}$). Kaksi merkitsevää numeroa, koska massa $95\,\text{kg}$ ja vastusvoima $29\,\text{N}$ tunnetaan kahden numeron tarkkuudella.
-**Järkevyys:** Nopeus on kevyen laskijan $11{,}2\,\text{m/s}$:n ja kitkattoman mallin $17{,}2\,\text{m/s}$:n välissä, kuten pitääkin: sama vastustyö vie raskaalta laskijalta pienemmän osan energiasta.
+**Järkevyys:** Nopeus on kevyen laskijan $11{,}2\,\text{m/s}$:n ja kitkattoman mallin $17{,}2\,\text{m/s}$:n välissä, kuten pitääkin: vastusvoiman työ on sama, joten raskaan laskijan energiasta kuluu siihen pienempi osa.
 
 ### d)
 **Kysytty:** kummankin ohjaajan mallin arvio ja se, kumman arvion mukaan jarru mitoitetaan
@@ -327,7 +327,7 @@ Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän, joten voide A liukuu pa
 *Mitoitus.* Mallien vertailussa jarru kannattaa mitoittaa suuremman nopeuden mukaan, koska liian pienelle nopeudelle mitoitettu jarru voisi pettää. Kumpikaan luku ei silti ole turvallinen enimmäisnopeus. c-kohdan $14\,\text{m/s}$ on arvio, joka perustuu oletukseen vastusvoimasta, ja kitkattoman mallin $17{,}2\,\text{m/s}$ on tämän yksinkertaistetun energiamallin suurempi vertailuarvo. Todellinen jarrun mitoitus edellyttää erillisiä turvamarginaaleja, kuormitustarkastelua ja todellisia mittauksia, esimerkiksi tutkalla mitattuja painavien laskijoiden nopeuksia.
 
 ### Yleisiä virheitä
-- b-kohdassa koko potentiaalienergian ja liike-energian erotus jaetaan korkeudella $15{,}0\,\text{m}$ eikä vastusvoiman kulkemalla matkalla $180\,\text{m}$.
+- b-kohdassa potentiaalienergian ja liike-energian erotus jaetaan korkeudella $15{,}0\,\text{m}$ eikä vastusvoiman kulkemalla matkalla $180\,\text{m}$.
 - a-kohdassa lasketaan vaijerin suuntaista kiihtyvyyttä ja matkaa kulman avulla, vaikka energian säilymisessä tarvitaan vain korkeusero.
 - c-kohdassa massan oletetaan supistuvan kuten a-kohdassa, jolloin nopeudeksi saadaan sama $11{,}2\,\text{m/s}$ perustelematta, miksi vastusvoima kasvaisi massan mukana.
 - d-kohdassa todetaan vain, että "raskas menee nopeammin" tai "massa ei vaikuta", vertaamatta kumpaakaan väitettä vastusvoimiin.
@@ -375,7 +375,7 @@ Kitka tekee negatiivista työtä, kunnes liike-energia on kulunut loppuun (energ
 **Muunnokset:** Vertailua varten $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $v_\text{B} = \dfrac{2950\,\text{kg} \cdot 7{,}86\,\text{m/s}}{1700\,\text{kg}} = 13{,}6\,\text{m/s}$ ja $13{,}6 \cdot 3{,}6\,\text{km/h} = 49\,\text{km/h}$
 **Vastaus:** $v_\text{B} \approx 14\,\text{m/s}$ (tarkemmin $13{,}6\,\text{m/s} \approx 49\,\text{km/h}$). Kaksi merkitsevää numeroa, koska liukumamatka $4{,}2\,\text{m}$ ja kitkakerroin $0{,}75$ tunnetaan kahden numeron tarkkuudella. Kertomus ei pidä paikkaansa: mallin mukaan auton B nopeus oli juuri ennen törmäystä noin $49\,\text{km/h}$ eli noin $9\,\text{km/h}$ yli rajoituksen.
-**Järkevyys:** Yhteinen nopeus on pienempi kuin $v_\text{B}$, koska sama liikemäärä jakautuu suuremmalle massalle. Liike-energia pienenee törmäyksessä noin $158\,\text{kJ}$:sta noin $91\,\text{kJ}$:en: noin $40\,\%$ siitä kuluu peltien rutistumiseen, mikä sopii kimmottomaan törmäykseen.
+**Järkevyys:** Yhteinen nopeus on pienempi kuin $v_\text{B}$, koska sama liikemäärä jakautuu suuremmalle massalle. Liike-energia pienenee törmäyksessä noin $158\,\text{kJ}$:sta noin $91\,\text{kJ}$:een: noin $40\,\%$ siitä kuluu peltien rutistumiseen, mikä sopii kimmottomaan törmäykseen.
 
 ### c)
 **Annettu:** kuljettajan massa $m = 68\,\text{kg}$, nopeuden muutos $\Delta v = v' - 0 = 7{,}86\,\text{m/s}$ ja törmäyksen kesto $\Delta t = 0{,}12\,\text{s}$

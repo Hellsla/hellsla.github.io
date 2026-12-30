@@ -120,7 +120,7 @@
       "type": "experiment",
       "title": "Koe 1: kärryn massa muuttuu",
       "fbd": "equations",
-      "intro": "Testaa ennuste. Alkutila valitsee kärryn ja riippuvan punnuksen. Punnuksen massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$. Vertaa joka kerta punnuksen voimakuviossa nuolta $\\overline{T}_2$ nuoleen $\\overline{G}_2$: kuinka suuri osa painosta jännitysvoima on? Kuvion mittakaava vaihtuu, kun massa vaihtuu. Vertaa siis vain saman kuvion nuolia ja lue voimien suuruudet taulukosta.",
+      "intro": "Testaa ennuste. Paina *Alkutila*: näet kärryn ja riippuvan punnuksen. Punnuksen massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$. Vertaa joka kerta punnuksen voimakuviossa nuolta $\\overline{T}_2$ nuoleen $\\overline{G}_2$: kuinka suuri osa painosta jännitysvoima on? Kuvion mittakaava vaihtuu, kun massa vaihtuu. Vertaa siis vain saman kuvion nuolia ja lue voimien suuruudet taulukosta.",
       "initial": {
         "tapa": "karry",
         "m2": "0.5",
@@ -193,7 +193,7 @@
       "title": "Koe 2: kaksi riippuvaa kappaletta",
       "optional": true,
       "fbd": "equations",
-      "intro": "Testaa toinen ennuste. Alkutila valitsee kaksi riippuvaa kappaletta. Toisen kappaleen massa $m_2$ on $0{,}50\\,\\text{kg}$. Muuta vain massaa $m_1$. Kirjaa mittaus massoilla $0{,}30\\,\\text{kg}$, $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{kg}$. Vertaa jännitysvoimaa kappaleiden painoihin.",
+      "intro": "Testaa toinen ennuste. Paina *Alkutila*: näet kaksi riippuvaa kappaletta. Toisen kappaleen massa $m_2$ on $0{,}50\\,\\text{kg}$. Muuta vain massaa $m_1$. Kirjaa mittaus massoilla $0{,}30\\,\\text{kg}$, $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{kg}$. Vertaa jännitysvoimaa kappaleiden painoihin.",
       "initial": {
         "tapa": "kaksi",
         "m2": "0.5",

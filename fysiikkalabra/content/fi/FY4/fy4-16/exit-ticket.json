@@ -8,7 +8,7 @@
     "a": "Liikeyhtälö $\\Sigma\\overline{F} = m\\overline{a}$ sopii, kun kysytään voimaa tai kiihtyvyyttä jollakin hetkellä, esimerkiksi vaa'an lukemaa kiihtyvässä hississä. Energiaperiaate sopii, kun kysytään nopeutta jossakin kohdassa tai energian muutosta matkalla, esimerkiksi pulkan nopeutta rinteen juurella. Kummassakin aloitetaan voimakuviosta."
   },
   {
-    "q": "Miksi levosta lähtevän pulkan pysähtymiskohdan vaakamatka mäen huipusta ei riipu pulkan massasta?",
+    "q": "Miksi vaakasuora matka mäen huipusta pysähtymiskohtaan ei riipu levosta lähtevän pulkan massasta?",
     "a": "Painon tekemä työ $mgh$ ja kitkan työ $-\\mu mgx$ ovat kumpikin verrannollisia massaan. Energiaperiaatteessa $mgh - \\mu mgx = 0$ massa supistuu pois, ja $x = h/\\mu$, kun kitkakerroin on sama koko matkalla ja ilmanvastus jätetään huomiotta."
   }
 ]

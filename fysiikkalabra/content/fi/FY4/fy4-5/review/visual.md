@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 649e1b646a1fbb00
+CONTENT-HASH: d0dbfa443fb1cd81
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-17, fig-18, fig-20 (carried over): the label $\overline{N}$ crosses the box edge. Move it left.
-- [Minor] fig-20, wrong option (carried over): $\overline{v}$ is red like a force, although step 6 says velocity is blue. Draw it blue, with the teacher's approval.
+(none)
 
 ## Checked
-- batch delta review: theory-1280-2 (changed step 6 reads well, renders correctly), sim-390, figs 1, 6–9, 12–14, 16–20, fig-row-1280.
+- batch delta review: rows 176-194 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-5-fi row 194 (mont1.png), fy4-5-fi row 190 (mont1.png), fy4-5-kalvot row 189 (mont8.png), fy4-5-kalvot row 188 (mont8.png).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

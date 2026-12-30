@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b9bb10d7ec1ada62
+CONTENT-HASH: cfe02b7d076a386d
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: the conclusion prompt and its fourth criterion now both ask only about the table's numbers, matching the table (source "model"); the earlier mismatch is resolved.
-- The model answer ("Mallin arvoissa $x_1 + x_2$ ...") meets that criterion, and the graph is already labelled invented example data where it is shown.
-- The prompt's Finnish is correct; no premature disclosure or added workload.
+batch delta review, round 3: fy4-16 [fi] lesson: muutos 6 (pred-2:n oikean vaihtoehdon palaute) on luonteva ja vastaa kysymystä ja taulukkoa. Kierroksen 1 kaksi muuta huomiota ovat sisältömuutoksia ja menevät opettajalle.

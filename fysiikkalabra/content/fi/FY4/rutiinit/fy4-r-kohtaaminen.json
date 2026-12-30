@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m}$ ja $\\text{m/s}$.",
     "**Sijoitus.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}+{{v2}}\\,\\text{m/s}}$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin yksin liikkuvalla kappaleella."
+    "**Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin se aika, jonka yksi kappale tarvitsisi koko välimatkaan."
    ]
   },
   "saavutus": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m}$ ja $\\text{m/s}$.",
     "**Sijoitus.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}-{{v2}}\\,\\text{m/s}}$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matka $d$ nopeamman omalla nopeudella."
+    "**Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matkan $d$ kulkeminen nopeamman kappaleen nopeudella."
    ]
   }
  },

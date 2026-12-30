@@ -155,7 +155,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: täysin kimmoton törmäys",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee tarranauhat. Vaunun 1 massa on $0{,}40\\,\\text{kg}$ ja nopeus $0{,}60\\,\\text{m/s}$, ja vaunu 2 on levossa. Ennen törmäystä kokonaisliikemäärä on silloin $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja liike-energia $0{,}072\\,\\text{J}$ (lukemat *Ennen*). Muuta vain vaunun 2 massaa. Paina joka kerta *Käynnistä*. Kirjaa mittaus, kun vaunut ovat tarttuneet yhteen.",
+      "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: tarranauhat on valittu. Vaunun 1 massa on $0{,}40\\,\\text{kg}$ ja nopeus $0{,}60\\,\\text{m/s}$, ja vaunu 2 on levossa. Ennen törmäystä kokonaisliikemäärä on silloin $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja liike-energia $0{,}072\\,\\text{J}$ (lukemat *Ennen*). Muuta vain vaunun 2 massaa. Paina joka kerta *Käynnistä*. Kirjaa mittaus, kun vaunut ovat tarttuneet yhteen.",
       "initial": {
         "tyyppi": "tarra",
         "m1": "0.4",
@@ -236,7 +236,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kimmoisa törmäys",
-      "intro": "Testaa toinen ennuste. Alkutila valitsee jousipuskurin. Vaunun 1 massa on $0{,}40\\,\\text{kg}$ ja nopeus $0{,}60\\,\\text{m/s}$, ja vaunu 2 on levossa. Muuta vain vaunun 2 massaa, esimerkiksi arvoihin $0{,}20$, $0{,}40$ ja $0{,}60\\,\\text{kg}$. Kirjaa mittaus, kun törmäys on ohi.",
+      "intro": "Testaa toinen ennuste. Paina *Alkutila*: jousipuskuri on valittu. Vaunun 1 massa on $0{,}40\\,\\text{kg}$ ja nopeus $0{,}60\\,\\text{m/s}$, ja vaunu 2 on levossa. Muuta vain vaunun 2 massaa, esimerkiksi arvoihin $0{,}20$, $0{,}40$ ja $0{,}60\\,\\text{kg}$. Kirjaa mittaus, kun törmäys on ohi.",
       "initial": {
         "tyyppi": "kimmoisa",
         "m1": "0.4",
@@ -322,7 +322,7 @@
       "type": "experiment",
       "title": "Koe 3: räjähdys",
       "optional": true,
-      "intro": "Testaa kolmas ennuste. Alkutila valitsee räjähdyksen. Vaunun 1 massa on $0{,}40\\,\\text{kg}$. Vaunut ovat aluksi levossa. Muuta vain vaunun 2 massaa. Kirjaa mittaus, kun vaunut ovat irronneet toisistaan.",
+      "intro": "Testaa kolmas ennuste. Paina *Alkutila*: räjähdys on valittu. Vaunun 1 massa on $0{,}40\\,\\text{kg}$. Vaunut ovat aluksi levossa. Muuta vain vaunun 2 massaa. Kirjaa mittaus, kun vaunut ovat irronneet toisistaan.",
       "initial": {
         "tyyppi": "rajahdys",
         "m1": "0.4",
