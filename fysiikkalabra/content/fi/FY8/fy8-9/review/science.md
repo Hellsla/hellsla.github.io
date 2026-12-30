@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 29aa0e979e25bedc
+CONTENT-HASH: 7e04bef73154c76a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; the Cs/Tc half-life ratio (about 44 000) and its turned-round direction confirmed.
+- batch delta review: 3 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4223103b9206b52a
+CONTENT-HASH: 44642f19cd9c9e20
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; gamma/green ratio 2.93e5 recomputed; Am-241 and Co-60 equations unchanged and right.
+- batch delta review: 2 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

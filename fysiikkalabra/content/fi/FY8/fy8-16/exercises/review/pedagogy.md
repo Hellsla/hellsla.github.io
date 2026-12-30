@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ff35aa53fa798141
+CONTENT-HASH: c2c27b189c1a2fda
 
 ## Blocking
 
 ## Polish
-- exercises.json level3[4].text: "laskee samassa suhteessa kuin avaruus venyy" can read as linear; "kun avaruus venyy $k$-kertaiseksi, lämpötila laskee $k$:nteen osaan".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

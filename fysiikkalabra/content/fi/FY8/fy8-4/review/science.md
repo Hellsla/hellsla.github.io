@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b713c4b830478f2d
+CONTENT-HASH: 79f596634d29deed
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; momentum comparisons, reflection factor 2 and the relative-scatter question agree with their answers.
+- batch delta review: 11 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

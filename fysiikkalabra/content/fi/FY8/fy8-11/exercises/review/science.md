@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 96dfc2965bec798e
+CONTENT-HASH: 78122281348a7743
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed 939,6 : 200, the factors 10^7 and 2,8 million and the 250 a; the zero of time in L3-04 agrees between task, solution and answer.
+- batch delta review: 3 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 0.90^10 = 0.349; L3-04 task, solution and answer 250 a agree on the zero of time.

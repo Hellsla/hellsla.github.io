@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ff35aa53fa798141
+CONTENT-HASH: c2c27b189c1a2fda
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed the factors 2000 and 4900; the temperature rule points to the right moment.
+- batch delta review: 10 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 1917 km/s, 18 %, 8.2 K and 69.2 recomputed.

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2c9e904236ad0db5
+CONTENT-HASH: a9202fa3f784a85b
 
 ## Blocking
 
 ## Polish
-- lesson L12: "se on kymmeniätuhansia kertoja niin suuri kuin ytimen halkaisija" -> "atomi on siis halkaisijaltaan kymmeniätuhansia kertoja niin suuri kuin ydin".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-8 lesson, inquiry and other changed lesson files; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

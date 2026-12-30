@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4f9076e275d6fcb5
+CONTENT-HASH: d286e126fa9500c9
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 4f9076e275d6fcb5
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-6 exercises and solutions; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

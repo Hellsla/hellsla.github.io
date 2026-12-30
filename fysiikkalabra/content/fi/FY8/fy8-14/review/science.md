@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f943e8c0a69e8578
+CONTENT-HASH: 45b6d3ba97d62507
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed the factor 15 for lead; bremsstrahlung and dose comparisons keep their meaning.
+- batch delta review: 3 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

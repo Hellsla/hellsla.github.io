@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 2c9e904236ad0db5
+CONTENT-HASH: a9202fa3f784a85b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; ratio 4.7 for energy and wavelength in the right directions; atom/nucleus sizes, 0.1 keV difference and keV/eV scale right.
+- batch delta review: 5 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

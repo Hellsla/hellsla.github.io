@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d881bdaefd8ca007
+CONTENT-HASH: ce5ff0f425ebc414
 
 ## Blocking
 
 ## Polish
-- solutions L343: "Myös päinvastaiset tasovälit" -> "Myös samat tasovälit päinvastaisessa järjestyksessä".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-2 exercises and solutions; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

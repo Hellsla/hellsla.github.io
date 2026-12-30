@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3b55c367c53ad2db
+CONTENT-HASH: b4cb05d058676b1e
 
 ## Blocking
 
 ## Polish
-- `.virheet.he-jaettu-wt`: "Se" now points to the equivalent dose. Proposed: "Painotuskerroin on alle yksi ja pienentää annosta".
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; dose definitions, weighting factors and units keep their meaning.
+- batch delta review: 5 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

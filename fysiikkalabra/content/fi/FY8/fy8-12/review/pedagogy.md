@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: b6d0120315fb4cec
+CONTENT-HASH: 57f2090f11bb8d23
 
 ## Blocking
 
 ## Polish
-- lesson.md L231: add the comparison: "noin seitsemän kertaa niin paksu kuin lyijykerros".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

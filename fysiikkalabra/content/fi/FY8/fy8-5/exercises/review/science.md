@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 0e5a63dd69733842
+CONTENT-HASH: 01a81bd72970c367
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; 590 nm, 241 nm, ratio 2.45, 397.1 nm, 120 Hz and the n = 4 energy recomputed; the turned comparisons are right.
+- batch delta review: 6 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

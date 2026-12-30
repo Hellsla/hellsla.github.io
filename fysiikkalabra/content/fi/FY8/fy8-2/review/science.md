@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 656eda6f991b8cd4
+CONTENT-HASH: 1cf5e1129e9dc503
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; state/level and line/wavelength wordings right; half-wavelength question agrees with its answer.
+- batch delta review: 6 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

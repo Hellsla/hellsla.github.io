@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: dfabef24c9e100c3
+CONTENT-HASH: 5a9e25e82c2a3520
 
 ## Blocking
 
 ## Polish
-- inquiry.json `.activities[3].choices[0].text`: says only that the proton cannot decay into a lighter baryon, so the proton's stability is left unsaid. Proposed: "Baryonien määrä ei muutu, joten hajoamistuotteissa pitäisi olla protonia kevyempi baryoni. Sellaista ei ole."
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; pion/neutron energy ratio 43 recomputed; criteria name the right broken laws.
+- batch delta review: 9 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c7bf4d43827ecd38
+CONTENT-HASH: d880fc984ea84284
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; visible/microwave frequency ratio 2e5 and photon rate 1.9e21 per s recomputed; the one-in-a-thousand yield agrees with its solution.
+- batch delta review: 6 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; calcium limit 387 nm is just below 400 nm.

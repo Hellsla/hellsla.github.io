@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5561ec6eae33836c
+CONTENT-HASH: 65f8ae5c8170fd2f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; absorption at 10.20 and 12.10 eV, none at 11.00 eV, ionisation at 14.00 eV; radius ratios 4 and 9 right.
+- batch delta review: 4 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; recomputed E_k = 1.04 eV.

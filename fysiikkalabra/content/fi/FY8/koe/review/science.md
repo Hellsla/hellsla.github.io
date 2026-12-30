@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: de5bd6bb1d6f766c
+CONTENT-HASH: bfa2c640720fc0a1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed 5,4, 5,5, 15 against 2^4, 90 % and 10^7; reworded distractors stay wrong.
+- batch delta review: 15 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; prediction 31 pulses and the 30 s count N0 agree.

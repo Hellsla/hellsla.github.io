@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c7d1828332a0060b
+CONTENT-HASH: 3e101afd88bbc09d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed 1,24 million (WLAN), 14,5 µeV and its ratio to 10 eV; L3-04 assumptions agree with part d.
+- batch delta review: 7 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 5.6 mm interpolation recomputed.

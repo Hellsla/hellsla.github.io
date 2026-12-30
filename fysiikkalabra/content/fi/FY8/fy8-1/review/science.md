@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d88e5712fadcbc5b
+CONTENT-HASH: 980b967a14abcfd3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; photon counts and energies scale as stated; cut-off of 1.90 eV recomputed 653 nm, sodium 525 nm; option order and correct options unaffected.
+- batch delta review: 6 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

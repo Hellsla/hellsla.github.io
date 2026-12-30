@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c884170b7a177d76
+CONTENT-HASH: 9b836630bcfaea82
 
 ## Blocking
 
 ## Polish
+- lesson.md L239: "Vapautuuko energiaa vai tarvitaanko sitä, kuinka paljon?" -> "Vapautuuko energiaa vai tarvitaanko sitä, ja kuinka paljon?"
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

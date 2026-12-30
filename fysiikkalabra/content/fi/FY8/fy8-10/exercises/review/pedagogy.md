@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 70eaa74ceab55016
+CONTENT-HASH: 5d7e62e69675a84e
 
 ## Blocking
 
 ## Polish
-- exercises.json level2[9].choices[0].feedback: "tulon $P t$ wattitunteja ... käsitellään" is stiff; "mutta tulosta $P t$ saatuja wattitunteja (W h) käsitellään kuin ne olisivat jouleja".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

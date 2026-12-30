@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 70eaa74ceab55016
+CONTENT-HASH: 5d7e62e69675a84e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; recomputed 1020 : 2,2 (about 460) and the 26-fold star power; Ni-62/Fe-56 order right.
+- batch delta review: 4 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 5.8e-12 kg, 6.3 and 25 GWh in 16 h recomputed.

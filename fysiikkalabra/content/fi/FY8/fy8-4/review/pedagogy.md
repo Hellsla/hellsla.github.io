@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b713c4b830478f2d
+CONTENT-HASH: 79f596634d29deed
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: b713c4b830478f2d
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-4 lesson, inquiry and other changed lesson files; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4cefa0851b695b23
+CONTENT-HASH: 565cbf593e8934c1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; shell-volume wording, radial bins and first-person criteria agree with the model answers.
+- batch delta review: 5 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

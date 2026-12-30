@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 74880ac7fc74f77f
+CONTENT-HASH: 9113be78bde2ccec
 
 ## Blocking
 
 ## Polish
-- solutions L269: "jäi tekijän $10^{9}$ verran liian pieneksi" -> "oli vain miljardisosa oikeasta".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-4 exercises and solutions; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

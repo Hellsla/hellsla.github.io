@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 02e323554b466686
+CONTENT-HASH: 733a0a69a289658c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; ionisation from n = 3 recomputed 365 THz, 821 nm; Balmer and series-limit comparisons right.
+- batch delta review: 6 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 4 to 1 line recomputed, 97.3 nm.

@@ -87,7 +87,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 
 *Uraani-238.* Puoliintumisaika on $4{,}47 \cdot 10^{9}\,\text{a} : 87{,}7\,\text{a} \approx 5 \cdot 10^{7}$ kertaa niin pitkä kuin plutonium-238:lla, joten aktiivisuus ytimien määrää kohti on samassa suhteessa pienempi. Saman tehon tuottamiseen tarvittaisiin satoja miljoonia kilogrammoja uraania.
 
-*Koboltti-60.* Puoliintumisaika on lyhyehkö, ja voimakas gammasäteily läpäisee hyvin ainetta. Sen vaimentamiseen tarvittaisiin tonneittain lyijyä, ja se vaurioittaisi mönkijän elektroniikkaa ja mittalaitteita. Plutonium-238:n alfahiukkaset taas pysähtyvät jo polttoaineeseen, jolloin niiden energia muuttuu sisäenergiaksi siellä, missä lämpöä tarvitaan. Plutonium-238 on siis riittävän pitkäikäinen ja silti riittävän aktiivinen.
+*Koboltti-60.* Puoliintumisaika on lyhyehkö, ja voimakas gammasäteily läpäisee hyvin ainetta. Sen vaimentamiseen tarvittaisiin tonneittain lyijyä, ja säteily vaurioittaisi mönkijän elektroniikkaa ja mittalaitteita. Plutonium-238:n alfahiukkaset taas pysähtyvät jo polttoaineeseen, jolloin niiden energia muuttuu sisäenergiaksi siellä, missä lämpöä tarvitaan. Plutonium-238 on siis riittävän pitkäikäinen ja silti riittävän aktiivinen.
 
 *Säteilyturvallisuus.* Alfasäteily ei läpäise generaattorin kuorta, joten ulkoinen säteily on pientä. Plutonium on kuitenkin hyvin vaarallista, jos sitä joutuu elimistöön esimerkiksi hengitettynä pölynä: alfahiukkaset luovuttavat koko energiansa lähisoluihin. Siksi polttoaine on kestävänä keraamisena plutoniumdioksidina tiiviissä kapseleissa, jotka on suunniteltu kestämään räjähdys ja putoaminen laukaisuonnettomuudessa.
 

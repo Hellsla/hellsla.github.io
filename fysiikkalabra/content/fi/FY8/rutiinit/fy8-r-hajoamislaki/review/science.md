@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bfe5a7f5c50604c4
+CONTENT-HASH: 863f69856f0006dc
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; equal fraction in equal times is right.
+- batch delta review: 1 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8ec41627b3e67e27
+CONTENT-HASH: 2f8dfb3e6627b4cc
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; fusion/fission per nucleon 4,1 recomputed; "tiiviimmin sidottu" keeps the direction of the mass change.
+- batch delta review: 4 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; binding energy difference 173 MeV.

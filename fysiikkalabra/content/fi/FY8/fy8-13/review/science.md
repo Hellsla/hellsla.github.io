@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ae13e8eac0536f9f
+CONTENT-HASH: c3b210cd81d84a0b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; 20-fold equivalent dose is the correct option; the 5-fold radon and factor 36 rows agree.
+- batch delta review: 5 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

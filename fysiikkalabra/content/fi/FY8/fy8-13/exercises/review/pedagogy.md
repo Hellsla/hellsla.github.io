@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8e7fd61ff7697f1b
+CONTENT-HASH: e3380e3f4d5a4c35
 
 ## Blocking
 
 ## Polish
-- solutions.md L360: word order; "Oikea arvo on 20-kertainen hänen vastaukseensa $0{,}35\,\text{mSv}$ verrattuna."
+- none
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

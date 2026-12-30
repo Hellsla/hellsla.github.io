@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 49bf03730101bda3
+CONTENT-HASH: d19af66d212be419
 
 ## Blocking
 
 ## Polish
-- solutions.md L33: "vastakkainen kuin" -> "Antiprotonin varauksen on oltava protonin varaukselle $+e$ vastakkainen".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

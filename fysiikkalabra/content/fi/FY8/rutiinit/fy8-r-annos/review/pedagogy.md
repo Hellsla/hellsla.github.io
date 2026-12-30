@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3b55c367c53ad2db
+CONTENT-HASH: b4cb05d058676b1e
 
 ## Blocking
 
 ## Polish
-- variantit.ht.ratkaisu[6]: now restates the method instead of checking; "joten ekvivalenttiannoksen lukuarvon pitää olla $w_\text{R}$-kertainen absorboituneen annoksen lukuarvoon verrattuna".
+- ratkaisu[6]: "suurempi kuin absorboituneen annoksen lukuarvon" -> "suurempi kuin absorboituneen annoksen lukuarvo".
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

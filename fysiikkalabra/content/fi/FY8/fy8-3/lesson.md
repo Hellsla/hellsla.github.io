@@ -247,6 +247,6 @@ Toinen virhe on pitää Bohrin ratoja todellisina kiertoratoina, joilla elektron
 ## Tiivistelmä
 - Vetyatomin energia on kvantittunut: $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$. Perustila on $n = 1$, viritystilat $n \geq 2$, ja ionisaatioenergia perustilasta on $13{,}6\,\text{eV}$.
 - Siirtymässä ylemmältä tasolta alemmalle syntyy fotoni, jonka energia on tasojen erotus: $hf = E_\text{y} - E_\text{a}$ ja $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$.
-- Atomi absorboi fotonin vain, jos fotonin energia on tasojen erotus. Lisäksi fotoni, jonka energia on vähintään ionisaatioenergia, voi ionisoida atomin.
+- Atomi absorboi fotonin vain, jos fotonin energia on kahden tason erotus tai vähintään ionisaatioenergia. Jälkimmäisessä tapauksessa atomi ionisoituu.
 - Tasolle $n = 2$ päättyvät siirtymät (Balmerin sarja) antavat vedyn näkyvät viivat $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ ja $410\,\text{nm}$; tasolle $n = 1$ päättyvät ovat ultraviolettia.
 - Bohrin malli (1913) selitti vedyn spektrin sallituilla radoilla, mutta se toimii vain yhden elektronin atomeille. Aaltomekaaninen malli säilyttää energiatasot ja hylkää radat.

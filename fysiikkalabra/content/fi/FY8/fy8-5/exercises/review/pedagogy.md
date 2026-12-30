@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0e5a63dd69733842
+CONTENT-HASH: 01a81bd72970c367
 
 ## Blocking
 
 ## Polish
-- solutions L183: "se on tarkka noin ... tarkkuudella" -> "se tunnetaan noin kahden tai kolmen merkitsevän numeron tarkkuudella".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-5 exercises and solutions; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

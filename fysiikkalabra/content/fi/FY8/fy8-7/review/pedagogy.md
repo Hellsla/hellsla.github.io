@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 40edaa84943ee403
+CONTENT-HASH: 23673263e57afdbc
 
 ## Blocking
 
 ## Polish
-- kalvot slide title: "... säde mutta taskulampun ei?" -> "... säde, mutta taskulampun valo ei?".
+- none
 
 ## Checked
-batch delta review: changed Finnish wording of fy8-7 lesson, inquiry and other changed lesson files; clarity, fit with model answers and criteria, one right choice.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

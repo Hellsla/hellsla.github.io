@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a35def6b109cb4f2
+CONTENT-HASH: 115b322e38d2d3db
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-batch delta review: changed Finnish wording for clarity, consistency with answers and feedback, and single correct option where choices changed (work queue 121.8).
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

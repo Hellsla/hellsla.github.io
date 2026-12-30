@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 64a0a8a57e5e19d3
+CONTENT-HASH: ed328a86092ef502
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every row of this part's language diff read for meaning, physics and agreement with its context; net rate, half-thickness and remaining percentage keep their meaning.
+- batch delta review: 1 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.

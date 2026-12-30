@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 40edaa84943ee403
+CONTENT-HASH: 23673263e57afdbc
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: every changed row read; inversion, threshold, size-to-wavelength and string-frequency wordings right; 96.3 W rounded up to 97 W.
+- batch delta review: 8 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers.
