@@ -62,7 +62,7 @@
         {
           "text": "Säteen teho kasvaa suoraan verrannollisena pumppaustehoon heti nollasta alkaen.",
           "figure": "fy8-7/opt-suora",
-          "feedback": "Mallissa käy toisin: tehoilla $0{,}5\\,\\text{W}$ ja $1{,}0\\,\\text{W}$ sädettä ei ole lainkaan, ja $2{,}0\\,\\text{W}$:lla säteen teho on $35\\,\\text{mW}$. Valo vahvistuu vasta, kun ylätasolla on tarpeeksi enemmän atomeja kuin alatasolla."
+          "feedback": "Mallissa käy toisin: tehoilla $0{,}5\\,\\text{W}$ ja $1{,}0\\,\\text{W}$ sädettä ei ole lainkaan, ja $2{,}0\\,\\text{W}$:lla säteen teho on $35\\,\\text{mW}$. Valo vahvistuu riittävästi vasta, kun ylemmällä lasertasolla on selvästi enemmän atomeja kuin alemmalla."
         },
         {
           "text": "Sädettä ei synny ennen kuin pumppaus ylittää tietyn rajan, ja sen jälkeen teho kasvaa tasaisesti.",

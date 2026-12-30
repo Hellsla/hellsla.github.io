@@ -345,7 +345,7 @@
    "title": "Koulun cesiumlähde",
    "source": "example",
    "source_note": "Pulssimäärät on laskettu mallilla, ja niihin on lisätty samanlaista satunnaisvaihtelua kuin mittauksissa; ne eivät ole oikean mittauksen tuloksia. Ulkoilman taustasäteilyn annosnopeus: STUK (2026).",
-   "text": "Lukion fysiikan luokassa on suljettu cesium-137-säteilylähde. Opiskelijat asettivat lähteen opettajan valvonnassa pihdeillä GM-putken eteen ja laskivat pulssit $1{,}0\\,\\text{min}$:n ajan eri etäisyyksillä $r$. Etäisyys mitattiin lähteestä putken ikkunaan millimetriasteikolla. Ennen mittausta he mittasivat taustasäteilyä ilman lähdettä ja saivat $112$ pulssia $5{,}0\\,\\text{min}$:n aikana.\n\n| $r\\ (\\text{cm})$ | pulsseja $1{,}0\\,\\text{min}$:n aikana |\n|---|---|\n| $2{,}0$ | $3048$ |\n| $3{,}0$ | $1806$ |\n| $4{,}0$ | $1172$ |\n| $5{,}0$ | $790$ |\n| $6{,}0$ | $617$ |\n| $8{,}0$ | $405$ |\n| $10{,}0$ | $256$ |\n| $14{,}0$ | $152$ |\n| $20{,}0$ | $94$ |\n\nRadioaktiivinen hajoaminen on satunnaista. Kun pulsseja lasketaan $N$, niiden määrän satunnaisvaihtelu on noin $\\sqrt{N}$.",
+   "text": "Lukion fysiikan luokassa on suljettu cesium-137-säteilylähde. Opettajan valvonnassa opiskelijat asettivat lähteen pihdeillä GM-putken eteen ja laskivat pulssit $1{,}0\\,\\text{min}$:n ajan eri etäisyyksillä $r$. Etäisyys mitattiin lähteestä putken ikkunaan millimetriasteikolla. Ennen mittausta he mittasivat taustasäteilyä ilman lähdettä ja saivat $112$ pulssia $5{,}0\\,\\text{min}$:n aikana.\n\n| $r\\ (\\text{cm})$ | pulsseja $1{,}0\\,\\text{min}$:n aikana |\n|---|---|\n| $2{,}0$ | $3048$ |\n| $3{,}0$ | $1806$ |\n| $4{,}0$ | $1172$ |\n| $5{,}0$ | $790$ |\n| $6{,}0$ | $617$ |\n| $8{,}0$ | $405$ |\n| $10{,}0$ | $256$ |\n| $14{,}0$ | $152$ |\n| $20{,}0$ | $94$ |\n\nRadioaktiivinen hajoaminen on satunnaista. Kun pulsseja lasketaan $N$, niiden määrän satunnaisvaihtelu on noin $\\sqrt{N}$.",
    "parts": [
     {
      "id": "a",
@@ -423,7 +423,7 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy ja kerro, miten se vaikuttaa pulssitaajuuteen. Miten kaukaisten ja lähellä olevien pisteiden mittausta voisi parantaa? Perustele.",
+     "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy ja kerro, miten se vaikuttaa pulssitaajuuteen. Miten mittausta voisi parantaa kaukana lähteestä ja lähellä sitä? Perustele.",
      "criteria": [
       {
        "key": "uncertainty",
