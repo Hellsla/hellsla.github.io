@@ -194,6 +194,27 @@ Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). L
 | fi/FY5/fy5-9/inquiry.json | kerroin, mitä yhtä suuretta muutin ja | kerroin, minkä yhden suureen arvoa muutin ja |
 | fi/FY5/fy5-6/inquiry.json | Kirjoitin omista lukemistani ympyräradan nopeuden, noin | Kirjoitin omien lukemieni perusteella ympyräradan nopeuden, noin |
 | fi/FY5/fy5-9/exercises/exercises.json | Yksi neliö näyttää jääneen pois | Amplitudin korotus toiseen potenssiin näyttää jääneen pois |
+| fi/FY5/fy5-4/inquiry.json | Auto ja nuolet on piirretty selvyyden vuoksi liian suuriksi rataan verrattuna, ja | Auto ja nuolet on selvyyden vuoksi piirretty suurennettuina rataan nähden, ja |
+| fi/FY5/fy5-1/inquiry.json | Kuvaajassa yksi momentin raja-arvo erottaa mutterin onnistuneet ja epäonnistuneet yritykset, koska | Kuvaajassa yksi momentin raja-arvo erottaa saman mutterin onnistuneet ja epäonnistuneet avausyritykset, koska |
+| fi/FY5/fy5-6/lesson.md | ja lautasantenni tarvitsee suunnata siihen vain kerran. | ja riittää, että lautasantenni suunnataan siihen kerran. |
+| fi/FY5/fy5-8/lesson.md | Auton jousituksen jousella jousivakio voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousella vain | Auton jousituksessa jousivakio voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousessa vain |
+| fi/FY5/fy5-9/inquiry.json | jaksonajan epävarmuus, kun sitä verrataan kymmenen jakson mittaukseen? | jaksonajan epävarmuus verrattuna kymmenen jakson mittauksesta saatavan jaksonajan epävarmuuteen? |
+| fi/FY5/fy5-10/inquiry.json | joten aallonpituuden lukema riittää. | joten riittää, että luet aallonpituuden lukeman. |
+| fi/FY5/fy5-11/lesson.md | Kun sekä rintamaa että seinää kuvaavaa suoraa käännetään | Kun rintamaa ja seinää kuvaavia suoria käännetään |
+| fi/FY5/fy5-11/kalvot.json | Kun sekä rintamaa että seinää kuvaavaa suoraa käännetään | Kun rintamaa ja seinää kuvaavia suoria käännetään |
+| fi/FY5/fy5-5/exercises/solutions.md | Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa kappaleeseen, jonka massa on noin $81$. osa Maan massasta (Maan | Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna, koska sama voima vaikuttaa kappaleeseen, jonka massa on paljon pienempi (Maan |
+| fi/FY5/fy5-17/exercises/solutions.md | Syvyys on $80$. osa syvän meren syvyydestä, joten syvän meren nopeus pitäisi jakaa noin luvulla $\sqrt{80} \approx 9$: | Valtameren syvyys on tähän verrattuna $80$-kertainen, joten aallon nopeus on valtamerellä noin $\sqrt{80} \approx 9$-kertainen: |
+| fi/FY5/fy5-17/exercises/solutions.md | Osuuden 3 pituus on $15$. osa osuuden 1 pituudesta, mutta nopeus osuudella 3 on vain $22{,}15\,\text{m/s}$ eli noin $9$. osa nopeudesta $198{,}1\,\text{m/s}$. | Osuus 1 on $15$-kertainen osuuden 3 pituuteen verrattuna, mutta osuudella 3 nopeus on vain $22{,}15\,\text{m/s}$, ja osuuden 1 nopeus $198{,}1\,\text{m/s}$ on noin $9$-kertainen siihen verrattuna. |
+| fi/FY5/fy5-16/inquiry.json | Avustajan kohdalla intensiteetti on vain $16$. osa, joten aika on $16  | Intensiteetti on siellä $16$-kertainen avustajan kohtaan verrattuna, joten avustajan aika on $16  |
+| fi/FY5/fy5-8/exercises/solutions.md | kautta, joissa suora kulkee ruudukon viivojen risteyskohdan kautta. | kautta. Ne ovat ruudukon viivojen risteyskohdissa. |
+| fi/FY5/fy5-15/exercises/exercises.json | Pallon ala on $4\\pi \\approx 12{,}6$-kertainen siihen verrattuna, noin $1260\\,\\text{m}^2$. | Pallon oikea ala on noin $1260\\,\\text{m}^2$ eli $4\\pi \\approx 12{,}6$-kertainen tähän väärään alaan verrattuna. |
+| fi/FY5/fy5-2/exercises/exercises.json | Tuelle etsittiin kohta $x$, jossa | Mitalta etsittiin tuen kohta $x$, jossa |
+| fi/FY5/fy5-6/exercises/exercises.json | Toisen radan säde on komeetan pienin etäisyys ja toisen radan säde komeetan suurin etäisyys. | Yhden radan säde on komeetan pienin etäisyys Auringosta ja toisen suurin. |
+| fi/FY5/fy5-11/exercises/solutions.md | $\lambda$ saadaan metreinä, ja $1\,\text{m} = 100\,\text{cm}$, jotta sitä voi verrata rakojen leveyksiin. | $\lambda$ saadaan metreinä. Se muunnetaan senttimetreiksi ($1\,\text{m} = 100\,\text{cm}$), jotta sitä voi verrata rakojen leveyksiin. |
+| fi/FY5/fy5-15/exercises/exercises.json | vain kerran, ei kummastakin koneesta erikseen. | vain kerran, ei erikseen kummankin koneen takia. |
+| fi/FY5/koe/solutions.md | ja puolittuminen pätee jatkuvasti, joten askelten määrä $n$ voi olla myös murtoluku. | ja sääntöä voi käyttää myös silloin, kun nousu ei ole $3\,\text{dB}$:n monikerta, joten askelten määrä $n$ voi olla myös murtoluku. |
+| fi-easy/FY5/fy5-6/lesson.md | jonka ympyrärata tällä etäisyydellä vaatii, jolloin etäisyys keskipisteestä pysyy vakiona. | jonka ympyrärata tällä etäisyydellä vaatii. Silloin etäisyys keskipisteestä pysyy vakiona. |
+| en/FY5/fy5-5/exercises/solutions.md | acts on a body about $81$ times lighter (the mass | acts on a much lighter body (the mass |
 
 ## Kymmenen tärkeintä
 

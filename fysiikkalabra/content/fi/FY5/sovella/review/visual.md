@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8d722e46f034e94e
+CONTENT-HASH: edfe8a2c6b865855
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md fy5-s1 d, fy5-s2 d — list items show as lines starting with a hyphen — add a blank line before each list.
-- [Minor] solutions.md fy5-s4 a Vastaus — "Kaksi tai kolme merkitsevää numeroa" is undecided — state one.
-- [Minor] fig-3 and fig-5 — two moons unnamed; fig-5 has vertical ticks without numbers — name the points, drop the ticks.
+- none
 
 ## Checked
-- fig-1 to fig-5 at 390 px (fresh captures for this hash).
-- page-390 parts 1–47 (every box open), as montages.
-- contact-9 and contact-10 (1280 px layout).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Batch delta review: all changed task texts and solutions; captures stage s2-390-1,2 and s4-390-1,2,3 opened.

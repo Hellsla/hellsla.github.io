@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 109a80e16cfc3d44
+CONTENT-HASH: 8ca05724b97f6629
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-delta review of the F_diver/r_diver rename over the PASS for 32cfcd7a18dfa511: sheet-390.png and sheet-1280.png; subscripts upright, legible, unclipped in rubric text, solution prose and aligned formulas.
+- Batch delta review: reference-time sentence (task source) and the pendulum-length solution sentence; koe-en 390 px captures 08-15 viewed as a montage.

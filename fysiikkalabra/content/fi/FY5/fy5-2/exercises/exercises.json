@@ -225,7 +225,7 @@
   {
    "id": "fy5-2-L2-07",
    "level": 2,
-   "text": "Tasa-aineisen metrimitan ($100{,}0\\,\\text{cm}$) massa määritettiin kokeella. Mitan painopiste on kohdassa $50{,}0\\,\\text{cm}$. Mitan $5{,}0\\,\\text{cm}$:n kohtaan ripustettiin punnus, ja mitta asetettiin terävän tuen päälle. Tuelle etsittiin kohta $x$, jossa mitta pysyi vaakasuorassa. Koe toistettiin eri punnuksilla. Aineisto on esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta mitan massa $M$ ja laske tulosten keskiarvo.\n\nb) Miksi koe kannattaa tehdä usealla eri punnuksella eikä vain yhdellä?\n\nVastauslaatikkoon tulee a)-kohdan keskiarvo grammoina.",
+   "text": "Tasa-aineisen metrimitan ($100{,}0\\,\\text{cm}$) massa määritettiin kokeella. Mitan painopiste on kohdassa $50{,}0\\,\\text{cm}$. Mitan $5{,}0\\,\\text{cm}$:n kohtaan ripustettiin punnus, ja mitta asetettiin terävän tuen päälle. Mitalta etsittiin tuen kohta $x$, jossa mitta pysyi vaakasuorassa. Koe toistettiin eri punnuksilla. Aineisto on esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta mitan massa $M$ ja laske tulosten keskiarvo.\n\nb) Miksi koe kannattaa tehdä usealla eri punnuksella eikä vain yhdellä?\n\nVastauslaatikkoon tulee a)-kohdan keskiarvo grammoina.",
    "kind": [
     "data",
     "experiment"

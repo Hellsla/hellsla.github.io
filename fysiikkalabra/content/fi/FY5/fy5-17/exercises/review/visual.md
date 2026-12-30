@@ -1,15 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 04d5866029b23fa1
+VERDICT: FAIL
+CONTENT-HASH: ff6f513abf48d946
 
 ## Blocking
-- none
+- [Major] solutions.md:49 — 'Syvyys on $80$. osa syvän meren syvyydestä, joten syvän meren nopeus pitäisi jakaa' — ordinal as a fraction, and 'syvän meren nopeus' is a speed of the sea — 'Syvyys on vain kahdeksaskymmenesosa valtameren syvyydestä, joten aallon nopeus valtamerellä jaetaan noin luvulla $\sqrt{80} \approx 9$: …'.
+- [Major] solutions.md:216 — '$15$. osa', '$9$. osa' read as ordinals and look like sentence ends — 'Osuus 3 on pituudeltaan viidestoistaosa osuudesta 1, mutta nopeus osuudella 3 on … eli noin yhdeksäsosa nopeudesta …'.
 
 ## Polish
-- [Minor] figure fy5-17/pulssit (unchanged), for science: the timeline is described as to scale, but the "kaiku 1" bar is drawn before 260 µs to keep it apart from pulse 2 — say so in the description or move the bar.
+- none
 
 ## Checked
-- Delta, own element captures from the current preview (shots stamp matches this hash), every solution open, 1280 px: L1-06, L1-09, L2-06, L3-05: "maapallo", "20 ms:n", one-decimal speeds and "pienimmän" render cleanly, nothing clipped.
-- 390 px captures were taken but not opened for this set: no formula or layout structure changed, and the packet's width checks pass.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Batch delta review: every changed segment judged from the diff (ultrasound and earthquake stems, tsunami, echo-time and magnitude solutions); wording only, no capture opened.

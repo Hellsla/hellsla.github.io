@@ -105,7 +105,7 @@
         },
         {
           "text": "Jokainen kone lisää tasoon kolme desibeliä, joten yhteistaso on $64\\,\\text{dB} + 2 \\cdot 3\\,\\text{dB} = 70\\,\\text{dB}$.",
-          "feedback": "Yhden koneen tasoon lisätään $3\\,\\text{dB}$ vain kerran, ei kummastakin koneesta erikseen. Kaksinkertainen intensiteetti nostaa tason yhteensä vain noin $3\\,\\text{dB}$, ei kuutta desibeliä."
+          "feedback": "Yhden koneen tasoon lisätään $3\\,\\text{dB}$ vain kerran, ei erikseen kummankin koneen takia. Kaksinkertainen intensiteetti nostaa tason yhteensä vain noin $3\\,\\text{dB}$, ei kuutta desibeliä."
         },
         {
           "text": "Kaksi konetta kasvattaa intensiteetin kymmenkertaiseksi, joten taso nousee $10\\,\\text{dB}$ arvoon $74\\,\\text{dB}$.",
@@ -376,7 +376,7 @@
         },
         {
           "text": "$10^{-5}\\,\\text{W/m}^2$",
-          "feedback": "Tämä syntyy, kun pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $I = 10^{-5}\\,\\text{W/m}^2$. Pallon ala on $4\\pi \\approx 12{,}6$-kertainen siihen verrattuna, noin $1260\\,\\text{m}^2$."
+          "feedback": "Tämä syntyy, kun pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $I = 10^{-5}\\,\\text{W/m}^2$. Pallon oikea ala on noin $1260\\,\\text{m}^2$ eli $4\\pi \\approx 12{,}6$-kertainen tähän väärään alaan verrattuna."
         },
         {
           "text": "$10^{-3}\\,\\text{W/m}^2$",

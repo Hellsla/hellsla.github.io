@@ -1,14 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: df5b5c15626a95fc
+VERDICT: FAIL
+CONTENT-HASH: 4a4b378973d733df
 
 ## Blocking
+- [Major] inquiry.json:133 (Mallin oletukset) — "Auto ja nuolet on piirretty selvyyden vuoksi liian suuriksi rataan verrattuna" reads as "drawn too big", i.e. as a mistake — the student cannot tell that the enlargement is deliberate and the sentence is clumsy — write "Auto ja nuolet on selvyyden vuoksi piirretty rataan nähden suurennettuina, ja rata näkyy kuvassa aina samankokoisena."
 
 ## Polish
-- [Minor] sim description under the controls (sim-390; unchanged text) — "Vasemmalla … oikealla" does not match the phone layout, where the force diagram is below the path — name the two parts without relying on left and right.
+- none
 
 ## Checked
-- Delta (orange canvas text colour). Opened: sim-390 and sim-1280.
-- The orange acceleration labels read clearly on the grass and the pale diagram panel, still match the orange arrows and stay distinct from the red force and blue velocity labels; layout intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- Batch delta review: all changed segments (inquiry, lesson, kalvot); theory-1280-1; inquiry.json:133 checked in source.

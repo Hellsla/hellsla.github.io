@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8f6304fbae49cbf9
+CONTENT-HASH: 3d0502897f5c86fb
 
 ## Blocking
+- none
 
 ## Polish
+- inquiry.json:272 — "mutterin onnistuneet ja epäonnistuneet yritykset" sounds like attempts made by the nut — "onnistuneet ja epäonnistuneet avausyritykset"
 
 ## Checked
-- batch delta review: sim-390, live 1280 render ("Yritykset" clear of the button), contact-1 (figures 1-5), fig-row-1280, theory-1280-1.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: all changed segments of inquiry.json and kalvot.json; captures regenerated for this hash, contact-1.

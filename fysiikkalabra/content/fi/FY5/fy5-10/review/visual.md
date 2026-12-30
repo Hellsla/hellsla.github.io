@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bb2b5574ad31dc49
+CONTENT-HASH: 6e0f5c0007f91d85
 
 ## Blocking
+- none
 
 ## Polish
+- inquiry.json:185 — "joten aallonpituuden lukema riittää" is unclear — "joten riittää, että luet aallonpituuden lukeman"
 
 ## Checked
-- batch delta review: sim-390 (v with overline), contact-1 (sim frames and figures), fig-row-1280, theory-1280-2 (changed paragraphs).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: all changed segments (inquiry, lesson, exit ticket, kalvot); theory-1280-1.

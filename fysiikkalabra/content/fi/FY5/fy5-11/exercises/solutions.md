@@ -127,7 +127,7 @@ $$
 **Kysytty:** a) aallonpituus $\lambda$; b) suhde $\tfrac{b}{\lambda}$ siinä mittauksessa, jossa aalto jatkui lähes suorana; c) sääntö, milloin aalto taipuu
 **Periaate:** Aallonpituus saadaan yhtälöstä $v = f\lambda$. Diffraktion voimakkuus riippuu siitä, kuinka leveä rako on aallonpituuteen verrattuna, joten taulukon rakoleveydet kannattaa jakaa aallonpituudella.
 **Kaava:** $\lambda = \dfrac{v}{f}$ ja suhde $\dfrac{b}{\lambda}$
-**Muunnokset:** $\lambda$ saadaan metreinä, ja $1\,\text{m} = 100\,\text{cm}$, jotta sitä voi verrata rakojen leveyksiin.
+**Muunnokset:** $\lambda$ saadaan metreinä. Se muunnetaan senttimetreiksi ($1\,\text{m} = 100\,\text{cm}$), jotta sitä voi verrata rakojen leveyksiin.
 **Sijoitus:**
 $$
 \begin{aligned}

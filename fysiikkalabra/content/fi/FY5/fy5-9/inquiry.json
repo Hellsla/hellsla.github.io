@@ -491,7 +491,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Miksi kymmenen jaksoa?",
-      "prompt": "Toinen opiskelija mittaa saman heilurin yhden jakson ajan. Hänenkin ajanottonsa epävarmuus on noin $0{,}2\\,\\text{s}$. Kuinka suuri on hänen mittaamansa jaksonajan epävarmuus, kun sitä verrataan kymmenen jakson mittaukseen?",
+      "prompt": "Toinen opiskelija mittaa saman heilurin yhden jakson ajan. Hänenkin ajanottonsa epävarmuus on noin $0{,}2\\,\\text{s}$. Kuinka suuri on hänen mittaamansa jaksonajan epävarmuus verrattuna kymmenen jakson mittauksesta saatavan jaksonajan epävarmuuteen?",
       "choices": [
         {
           "text": "Noin $0{,}2\\,\\text{s}$ eli kymmenkertainen.",

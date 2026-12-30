@@ -189,7 +189,7 @@ $$\begin{aligned}
 **Periaate:** Gravitaatio on kahden kappaleen välinen vuorovaikutus. Newtonin kolmannen lain mukaan vuorovaikutuksen osapuolet vaikuttavat toisiinsa yhtä suurilla ja vastakkaissuuntaisilla voimilla, ja Newtonin gravitaatiolain mukaan voiman suuruus on $F = \gamma \tfrac{m_1 m_2}{r^2}$, jossa kumpikin massa on tulossa mukana.
 **Mallivastaus:** Kuu vetää Maata täsmälleen yhtä suurella voimalla kuin Maa vetää Kuuta, koska voimat ovat saman vuorovaikutuksen vastavoimia. Gravitaatiolaissa massat ovat symmetrisessä tulossa $m_1 m_2$, joten voima on kummallekin kappaleelle sama.
 
-Massojen ero ei näy voimassa vaan kiihtyvyydessä: Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa kappaleeseen, jonka massa on noin $81$. osa Maan massasta (Maan massa on noin $81$-kertainen Kuun massaan verrattuna). Liike ei vaikuta voimaan, ja pienikin kappale vetää suurta.
+Massojen ero ei näy voimassa vaan kiihtyvyydessä: Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna, koska sama voima vaikuttaa kappaleeseen, jonka massa on paljon pienempi (Maan massa on noin $81$-kertainen Kuun massaan verrattuna). Liike ei vaikuta voimaan, ja pienikin kappale vetää suurta.
 
 ## fy5-5-L1-07
 **Kysytty:** mikä on gravitaatiovoima, kun toisen kappaleen massa ja kappaleiden etäisyys kaksinkertaistuvat.

@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 81c9f6bf3214e8d6
+CONTENT-HASH: c2072a5bc715b21e
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- exercises.json:330 — 'Toisen radan … ja toisen radan' is heavy when read aloud — 'Yhden radan säde on komeetan pienin etäisyys Auringosta ja toisen suurin.'
 
 ## Checked
-- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
-- 1280: 6-12, 6-13, 6-16, 6-18, 6-19, 6-21; 390: end of 6-21. Longer γM value wraps cleanly; diagrams intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Batch delta review: every changed segment judged from the diff (orbit questions, comet comparison task, satellite meeting task and ratio solutions); wording only, no capture opened.

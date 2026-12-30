@@ -182,7 +182,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vain taajuus muuttuu",
-      "intro": "Testaa ennuste 2. Naru ja sen jännitys pysyvät samoina; muuta vain lähteen taajuutta. Käynnistä aalto ja odota, että narussa näkyy ainakin kaksi harjaa. Kirjaa mittaus ainakin taajuuksilla $1{,}0\\,\\text{Hz}$ ja $2{,}0\\,\\text{Hz}$. Halutessasi voit kirjata mittauksen myös taajuudella $0{,}5\\,\\text{Hz}$. Silloin $\\lambda = 4{,}0\\,\\text{m}$ ja kuvassa näkyy vain hetkittäin kaksi harjaa, joten aallonpituuden lukema riittää. Tarkista aallonpituus myös viivaimesta.",
+      "intro": "Testaa ennuste 2. Naru ja sen jännitys pysyvät samoina; muuta vain lähteen taajuutta. Käynnistä aalto ja odota, että narussa näkyy ainakin kaksi harjaa. Kirjaa mittaus ainakin taajuuksilla $1{,}0\\,\\text{Hz}$ ja $2{,}0\\,\\text{Hz}$. Halutessasi voit kirjata mittauksen myös taajuudella $0{,}5\\,\\text{Hz}$. Silloin $\\lambda = 4{,}0\\,\\text{m}$ ja kuvassa näkyy vain hetkittäin kaksi harjaa, joten riittää, että luet aallonpituuden lukeman. Tarkista aallonpituus myös viivaimesta.",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",

@@ -6103,6 +6103,153 @@
   "uusi": "Päättelin, että energia nelinkertaistuu mutta nopeus vain kaksinkertaistuu, koska liike-energia on verrannollinen nopeuden neliöön."
  },
  {
+  "id": "katselmointi/r3-1",
+  "tiedosto": "content/fi/FY5/fy5-4/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Auto ja nuolet on piirretty selvyyden vuoksi liian suuriksi rataan verrattuna, ja",
+  "uusi": "Auto ja nuolet on selvyyden vuoksi piirretty suurennettuina rataan nähden, ja"
+ },
+ {
+  "id": "katselmointi/r3-2",
+  "tiedosto": "content/fi/FY5/fy5-1/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Kuvaajassa yksi momentin raja-arvo erottaa mutterin onnistuneet ja epäonnistuneet yritykset, koska",
+  "uusi": "Kuvaajassa yksi momentin raja-arvo erottaa saman mutterin onnistuneet ja epäonnistuneet avausyritykset, koska"
+ },
+ {
+  "id": "katselmointi/r3-3",
+  "tiedosto": "content/fi/FY5/fy5-6/lesson.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "ja lautasantenni tarvitsee suunnata siihen vain kerran.",
+  "uusi": "ja riittää, että lautasantenni suunnataan siihen kerran."
+ },
+ {
+  "id": "katselmointi/r3-4",
+  "tiedosto": "content/fi/FY5/fy5-8/lesson.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Auton jousituksen jousella jousivakio voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousella vain",
+  "uusi": "Auton jousituksessa jousivakio voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousessa vain"
+ },
+ {
+  "id": "katselmointi/r3-5",
+  "tiedosto": "content/fi/FY5/fy5-9/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "jaksonajan epävarmuus, kun sitä verrataan kymmenen jakson mittaukseen?",
+  "uusi": "jaksonajan epävarmuus verrattuna kymmenen jakson mittauksesta saatavan jaksonajan epävarmuuteen?"
+ },
+ {
+  "id": "katselmointi/r3-6",
+  "tiedosto": "content/fi/FY5/fy5-10/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "joten aallonpituuden lukema riittää.",
+  "uusi": "joten riittää, että luet aallonpituuden lukeman."
+ },
+ {
+  "id": "katselmointi/r3-7",
+  "tiedosto": "content/fi/FY5/fy5-11/lesson.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Kun sekä rintamaa että seinää kuvaavaa suoraa käännetään",
+  "uusi": "Kun rintamaa ja seinää kuvaavia suoria käännetään"
+ },
+ {
+  "id": "katselmointi/r3-8",
+  "tiedosto": "content/fi/FY5/fy5-11/kalvot.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Kun sekä rintamaa että seinää kuvaavaa suoraa käännetään",
+  "uusi": "Kun rintamaa ja seinää kuvaavia suoria käännetään"
+ },
+ {
+  "id": "katselmointi/r3-9",
+  "tiedosto": "content/fi/FY5/fy5-5/exercises/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa kappaleeseen, jonka massa on noin $81$. osa Maan massasta (Maan",
+  "uusi": "Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna, koska sama voima vaikuttaa kappaleeseen, jonka massa on paljon pienempi (Maan"
+ },
+ {
+  "id": "katselmointi/r3-10",
+  "tiedosto": "content/fi/FY5/fy5-17/exercises/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Syvyys on $80$. osa syvän meren syvyydestä, joten syvän meren nopeus pitäisi jakaa noin luvulla $\\sqrt{80} \\approx 9$:",
+  "uusi": "Valtameren syvyys on tähän verrattuna $80$-kertainen, joten aallon nopeus on valtamerellä noin $\\sqrt{80} \\approx 9$-kertainen:"
+ },
+ {
+  "id": "katselmointi/r3-11",
+  "tiedosto": "content/fi/FY5/fy5-17/exercises/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Osuuden 3 pituus on $15$. osa osuuden 1 pituudesta, mutta nopeus osuudella 3 on vain $22{,}15\\,\\text{m/s}$ eli noin $9$. osa nopeudesta $198{,}1\\,\\text{m/s}$.",
+  "uusi": "Osuus 1 on $15$-kertainen osuuden 3 pituuteen verrattuna, mutta osuudella 3 nopeus on vain $22{,}15\\,\\text{m/s}$, ja osuuden 1 nopeus $198{,}1\\,\\text{m/s}$ on noin $9$-kertainen siihen verrattuna."
+ },
+ {
+  "id": "katselmointi/r3-12",
+  "tiedosto": "content/fi/FY5/fy5-16/inquiry.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Avustajan kohdalla intensiteetti on vain $16$. osa, joten aika on $16 ",
+  "uusi": "Intensiteetti on siellä $16$-kertainen avustajan kohtaan verrattuna, joten avustajan aika on $16 "
+ },
+ {
+  "id": "katselmointi/r3-13",
+  "tiedosto": "content/fi/FY5/fy5-8/exercises/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "kautta, joissa suora kulkee ruudukon viivojen risteyskohdan kautta.",
+  "uusi": "kautta. Ne ovat ruudukon viivojen risteyskohdissa."
+ },
+ {
+  "id": "katselmointi/r3-14",
+  "tiedosto": "content/fi/FY5/fy5-15/exercises/exercises.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Pallon ala on $4\\\\pi \\\\approx 12{,}6$-kertainen siihen verrattuna, noin $1260\\\\,\\\\text{m}^2$.",
+  "uusi": "Pallon oikea ala on noin $1260\\\\,\\\\text{m}^2$ eli $4\\\\pi \\\\approx 12{,}6$-kertainen tähän väärään alaan verrattuna."
+ },
+ {
+  "id": "katselmointi/r3-15",
+  "tiedosto": "content/fi/FY5/fy5-2/exercises/exercises.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Tuelle etsittiin kohta $x$, jossa",
+  "uusi": "Mitalta etsittiin tuen kohta $x$, jossa"
+ },
+ {
+  "id": "katselmointi/r3-16",
+  "tiedosto": "content/fi/FY5/fy5-6/exercises/exercises.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "Toisen radan säde on komeetan pienin etäisyys ja toisen radan säde komeetan suurin etäisyys.",
+  "uusi": "Yhden radan säde on komeetan pienin etäisyys Auringosta ja toisen suurin."
+ },
+ {
+  "id": "katselmointi/r3-17",
+  "tiedosto": "content/fi/FY5/fy5-11/exercises/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "$\\lambda$ saadaan metreinä, ja $1\\,\\text{m} = 100\\,\\text{cm}$, jotta sitä voi verrata rakojen leveyksiin.",
+  "uusi": "$\\lambda$ saadaan metreinä. Se muunnetaan senttimetreiksi ($1\\,\\text{m} = 100\\,\\text{cm}$), jotta sitä voi verrata rakojen leveyksiin."
+ },
+ {
+  "id": "katselmointi/r3-18",
+  "tiedosto": "content/fi/FY5/fy5-15/exercises/exercises.json",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "vain kerran, ei kummastakin koneesta erikseen.",
+  "uusi": "vain kerran, ei erikseen kummankin koneen takia."
+ },
+ {
+  "id": "katselmointi/r3-19",
+  "tiedosto": "content/fi/FY5/koe/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "ja puolittuminen pätee jatkuvasti, joten askelten määrä $n$ voi olla myös murtoluku.",
+  "uusi": "ja sääntöä voi käyttää myös silloin, kun nousu ei ole $3\\,\\text{dB}$:n monikerta, joten askelten määrä $n$ voi olla myös murtoluku."
+ },
+ {
+  "id": "katselmointi/r3-20",
+  "tiedosto": "content/fi-easy/FY5/fy5-6/lesson.md",
+  "kohta": "katselmoijan parannus, kierros 3",
+  "vanha": "jonka ympyrärata tällä etäisyydellä vaatii, jolloin etäisyys keskipisteestä pysyy vakiona.",
+  "uusi": "jonka ympyrärata tällä etäisyydellä vaatii. Silloin etäisyys keskipisteestä pysyy vakiona."
+ },
+ {
+  "id": "katselmointi/r3-21",
+  "tiedosto": "content/en/FY5/fy5-5/exercises/solutions.md",
+  "kohta": "en, sama kohta kuin suomessa",
+  "vanha": "acts on a body about $81$ times lighter (the mass",
+  "uusi": "acts on a much lighter body (the mass"
+ },
+ {
   "id": "oppilas",
   "tiedosto": "content/fi ja content/fi-easy, FY5",
   "kohta": "tehtävät, ratkaisut, kalvojen opettajan muistiinpanot",

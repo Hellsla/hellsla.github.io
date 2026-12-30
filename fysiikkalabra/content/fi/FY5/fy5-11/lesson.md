@@ -114,7 +114,7 @@ Kysytään tulokulmaa $\alpha$, heijastuskulmaa $\beta$ ja heijastuneen säteen 
 
 <!-- vaihe -->
 
-**Periaate.** Säde on kohtisuorassa aaltorintamaa vastaan ja normaali kohtisuorassa seinää vastaan. Kun sekä rintamaa että seinää kuvaavaa suoraa käännetään $90^\circ$, niiden välinen kulma ei muutu, joten säteen ja normaalin välinen kulma on sama kuin rintaman ja seinän välinen kulma. Heijastuslain mukaan heijastuskulma on yhtä suuri kuin tulokulma, kun molemmat mitataan normaalista.
+**Periaate.** Säde on kohtisuorassa aaltorintamaa vastaan ja normaali kohtisuorassa seinää vastaan. Kun rintamaa ja seinää kuvaavia suoria käännetään $90^\circ$, niiden välinen kulma ei muutu, joten säteen ja normaalin välinen kulma on sama kuin rintaman ja seinän välinen kulma. Heijastuslain mukaan heijastuskulma on yhtä suuri kuin tulokulma, kun molemmat mitataan normaalista.
 
 <!-- vaihe -->
 

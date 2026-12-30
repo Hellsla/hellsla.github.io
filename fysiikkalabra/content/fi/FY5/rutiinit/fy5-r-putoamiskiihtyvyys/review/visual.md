@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 80df3538cd631f87
+CONTENT-HASH: 715991a9bfab3879
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] Given row, all languages — two colons in one sentence ("Annettu: M ja R ovat ...: M_p=...") — "Annettu: M_p=…, R_p=…, g=…, missä M ja R ovat Maan massa ja säde."
-- [Minor] en "nurin" feedback — plain "g" → "$g$".
+- none
 
 ## Checked
-- Delta: captures fi-1, en-1, fi-easy-1 (360 px, solution open).
-- Formulas render; nothing clipped.
-
-## Scores
-illustrations — (none) · typography 4 · Finnish 4 · accessibility 4
+- Batch delta review: feedback wording, judged from diff; card seen rendered. Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

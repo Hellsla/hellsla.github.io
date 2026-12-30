@@ -146,7 +146,7 @@ Voima kaksinkertaistuu, mutta myös venytysmatka on kaksinkertainen, ja siksi en
 **Annettu:** kuvaajan jousen B suora (katkoviiva), $F_\text{v}$ venymän $x$ funktiona
 **Kysytty:** jousen B jousivakio $k_\text{B}$ yksikössä $\text{N/m}$
 **Periaate:** Venyttävä voima on suoraan verrannollinen venymään, $F_\text{v} = kx$, joten kuvaaja on origon kautta kulkeva suora, ja sen kulmakerroin on jousivakio.
-**Kuvaajan lukeminen:** Jousen B suora on loivempi katkoviiva. Se kulkee ruudukon pisteiden $(0{,}08\,\text{m};\ 2{,}0\,\text{N})$ ja $(0{,}12\,\text{m};\ 3{,}0\,\text{N})$ kautta, joissa suora kulkee ruudukon viivojen risteyskohdan kautta. Valitaan nämä kaksi pistettä, koska ne voi lukea tarkasti.
+**Kuvaajan lukeminen:** Jousen B suora on loivempi katkoviiva. Se kulkee ruudukon pisteiden $(0{,}08\,\text{m};\ 2{,}0\,\text{N})$ ja $(0{,}12\,\text{m};\ 3{,}0\,\text{N})$ kautta. Ne ovat ruudukon viivojen risteyskohdissa. Valitaan nämä kaksi pistettä, koska ne voi lukea tarkasti.
 **Kaava:** $k_\text{B} = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Muunnokset:** Kuvaajan arvot ovat newtoneina ja metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $k_\text{B} = \dfrac{3{,}0\,\text{N} - 2{,}0\,\text{N}}{0{,}12\,\text{m} - 0{,}08\,\text{m}} = \dfrac{1{,}0\,\text{N}}{0{,}04\,\text{m}} = 25\,\text{N/m}$

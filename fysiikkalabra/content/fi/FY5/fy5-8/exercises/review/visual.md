@@ -1,15 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 05035cfaa31510ba
+VERDICT: FAIL
+CONTENT-HASH: 240b519ae29fca19
 
 ## Blocking
-- none
+- [Major] solutions.md:149 — 'pisteiden … kautta, joissa suora kulkee ruudukon viivojen risteyskohdan kautta' is garbled (kautta twice, one crossing for two points) — 'Se kulkee pisteiden $(0{,}08\,\text{m};\ 2{,}0\,\text{N})$ ja $(0{,}12\,\text{m};\ 3{,}0\,\text{N})$ kautta, jotka ovat ruudukon viivojen risteyskohdissa.'
 
 ## Polish
-- [Minor] solutions fy5-8-L3-05 Vastaus (card 8-21, unchanged) — the sentence after the boxed $73\,\%$ starts "Varastoituneesta energiasta muuttui …" without its amount — write "Näin suuri osa varastoituneesta energiasta muuttui …".
+- none
 
 ## Checked
-- Delta. Card 8-20 (fy5-8-L3-04): the new comparison "noin $60\,\%$ suurempi kuin pienin" reads well and renders; layout intact. Card 8-21 seen as context.
-- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- Batch delta review: every changed segment judged from the diff (spring graph task stems, energy feedback, graph-reading and suspension solutions); wording only, no capture opened.

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5c3befa4c3c6aaf2
+CONTENT-HASH: 6059a5cb7b471929
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md, "Työmelu laissa" (mostly older text) — one paragraph of well over 120 words — break it before "Altistuksen raja-arvo on".
+- inquiry.json:295 — "vain 16. osa" is awkward in running text — "vain kuudestoistaosa"
 
 ## Checked
-- Delta (noise-decree sentences). Opened: stage-selita-390-2 and theory-1280-1.
-- The split lower-action-value sentences read clearly, quantities render in KaTeX, the figure and surrounding layout are intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Batch delta review: all changed segments (inquiry, lesson and figure description, exit ticket, kalvot); Tutki 390 px part 1 (changed sentences, table).

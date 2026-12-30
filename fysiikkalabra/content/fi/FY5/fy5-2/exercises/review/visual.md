@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 19cbec3c10c924ad
+CONTENT-HASH: e547d4e8b3bfb5fb
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md fy5-2-L2-06 (2-14), Järkevyys — the total weight reads $843{,}7\,\text{N}$ and on the next line $843{,}66\,\text{N}$ — write $843{,}66\,\text{N}$ in both.
+- exercises.json:228 — 'Tuelle etsittiin kohta $x$' is slightly odd — 'Mitalta etsittiin tuen kohta $x$, jossa mitta pysyi vaakasuorassa.'
 
 ## Checked
-- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
-- 1280: 2-1, 2-7, 2-13, 2-14; 390: end of 2-14. Figure in 2-1 and new displays clear.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+- Batch delta review: every changed segment judged from the diff (momenttiehto feedback, mitta experiment wording, tipping and ladder tasks, lever-ruler and centre-of-mass solutions); wording only, no capture opened.
