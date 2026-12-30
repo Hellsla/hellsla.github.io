@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0c9a0676bf85e546
+CONTENT-HASH: ca139264e34ab6e7
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Uudet valintapalautteet ja ratkaisujen perustelurivit.
+Tehtävien ja ratkaisujen "kylmempään ympäristöön" -muutokset.

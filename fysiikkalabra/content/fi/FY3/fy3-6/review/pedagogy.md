@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f1a51d347cbecc3a
+CONTENT-HASH: 31910d3d167f1926
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ydinajatus (myös pysähdyskohdan asiayhteys), vaihtoteksti, ennusteet, pohdinta, siirto, check-kohdat, exit ticket ja kalvot.
+Ydinajatuksen hiekkaa ja vettä vertaava virke.

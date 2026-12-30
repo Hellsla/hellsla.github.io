@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2105a8046dfa4f71
+CONTENT-HASH: fdefac4b636f6abc
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta: muuttuneet rivit; 4,0 MPa / 30 kPa ≈ 133, 1,42/101 = 1,4 %, 3,3 + 15,7 = 19,0 kPa, kulmakertoimet 15/10 = 1,5, 1,0 km / 10 m = 100.
+Delta, kierros 2: L3-05: lineaarisesta paineesta seuraa, että osan voima on reunojen paineiden keskiarvo kertaa ala; alin osa (147,15 + 196,2)/2 kPa · 5,0 m² ≈ 858 kN.

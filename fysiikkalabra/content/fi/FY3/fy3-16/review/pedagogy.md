@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 25a9111c5f3b9775
+CONTENT-HASH: 902293e1bb7da33b
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Lukuteksti, ennusteet, siirtotehtävä, selitystehtävä, kriteerit, exit-tehtävä ja kalvot.
+Siirtotehtävän loppuvirke ja ennustetehtävän tehovertailukysymys.

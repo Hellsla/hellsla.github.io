@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: afb544346927192c
+CONTENT-HASH: 6362bbc827f01480
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tehtävänannot L1-04–L2-07 ja ratkaisujen tarkkuusperustelut.
+Muunnosrivin lämpötilan muutosta koskevat virkkeet.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3fe25b872bbd7c2d
+CONTENT-HASH: 7e03c755f52d94f3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Vaihtoteksti, ennuste 3, siirtotehtävä, check-c2 ja check-3:n kriteerit.
+Kaksi pohjan alaa koskevaa palautetta ja tiheysvertailu; selviä.

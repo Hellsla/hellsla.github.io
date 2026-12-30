@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: b70f71dafe9594e5
+VERDICT: PASS
+CONTENT-HASH: fbd84b022b7fd725
 
 ## Blocking
-- `inquiry.json:259`: "jäätä jää sulamatta juuri sen verran enemmän kuin tämä lämpömäärä olisi sulattanut" kuulostaa siltä, että lisäys on suurempi kuin määrä, jonka lämpö olisi sulattanut. Ehdotus: "joten sulamatta jää enemmän jäätä: juuri sen verran, kuin tämä lämpömäärä olisi sulattanut."
+None.
 
 ## Polish
 None.
 
 ## Checked
-Sulamisen virkkeet, tutkimuksen ohjeet, palautteet, ratkaisut, kriteerit ja kalvot.
+Jäämäärän lisäystä koskeva perusteluvirke.

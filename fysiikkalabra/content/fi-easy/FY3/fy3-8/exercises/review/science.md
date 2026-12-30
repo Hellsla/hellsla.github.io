@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 287de858002840ee
+CONTENT-HASH: 20a03a0400c91d0c
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:262 – ei muuttunut tässä erässä, mutta sama merkkivirhe kuin suomessa: "Muutos asennuksesta talveen on … 40 K" – "Lämpötila laskee asennuksesta talveen".
-- solutions.md:213 – "kylmempi vesi on kevyempää" – "harvempaa", kuten suomessa.
+None.
 
 ## Checked
-- Muuttuneet rivit: 0,012 m/K, järven jäähtyminen syksyllä, suora kuvaaja ja 53 °C, reiän suureneminen.
+- Kierros 3, yksi korjattu virke (solutions.md:104): metrin kappale pitenee 50 K:lla noin millimetrin (teräs 0,60, kupari 0,85, alumiini 1,15 mm). Muu sisältö on sama kuin kierroksella 2.

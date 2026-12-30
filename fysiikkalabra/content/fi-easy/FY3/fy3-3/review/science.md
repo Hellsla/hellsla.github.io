@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1275647edc28574b
+CONTENT-HASH: 8982699a38bf266b
 
 ## Blocking
 None.
 
 ## Polish
-- `inquiry.json`:224: "monikertaiseksi", pitää olla "moninkertaiseksi" (suomi on korjattu).
+None.
 
 ## Checked
-Delta: kriteerit, vaihtoteksti ja kuvan $p = 0$ -tekstin uusi paikka.
+Delta, kierros 2: johtopäätöksen kehote r224: vain kirjoitusvirhe korjattu, kysymys sama.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8b1833bc9b771b1c
+CONTENT-HASH: f6b09fb4f733e095
 
 ## Blocking
 None.
 
 ## Polish
-- `inquiry.json:297`: "Kokeellisesta tuloksesta pitää aina arvioida mittausten hajonta ja koejärjestelyn virheet" -> "Kokeellista tulosta arvioitaessa pitää aina tarkastella mittausten hajontaa ja koejärjestelyn virheitä."
+None.
 
 ## Checked
-Luvun muuttuneet virkkeet, ennusteiden palaute, simulaation johdanto, johtopäätös, kriteerit ja kalvot.
+Johtopäätöksen virhearviointivirke.

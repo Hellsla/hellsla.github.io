@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 52c69e4c6546f5cc
+CONTENT-HASH: ecf658d5090af55b
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Muuttuneet rivit: suhteet 8,7, 5,2, 1,6 ja 3,3, kivien massa 12 kg, kuuman veden nelinkertainen määrä, 60 °C:n vaatimus 84 kJ.
+- Kierros 2, yksi korjattu virke: veden 5,2-kertainen $c$ suurentaa kivien tarvittavaa massaa; 5,2/8,7 ≈ 0,60 ja 12 kg.

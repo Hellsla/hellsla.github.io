@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9223e70862eb9ec7
+CONTENT-HASH: be21858304ad494a
 
 ## Blocking
 None.
 
 ## Polish
-- `solutions.md`:95 ja 160: "kuudesosa(n) Maan painosta" on kirjaimellisesti Maan oma paino; ehdotus: "kuudesosa(n) siitä, mitä se on Maassa". Rivi 79 on jo korjattu.
+None.
 
 ## Checked
-Delta: muuttuneet rivit; 3,71/9,81 ≈ 0,38, lisäkuorma 682 kg, 4,9 kg painaa 48 N; L1-06:ssa ja L1-09:ssä palaute ja oikea vaihtoehto ennallaan.
+Delta, kierros 2: solutions.md r84, 95 ja 160: erotus 1422 N − 235 N = 1187 N on paino Maassa miinus paino Kuussa, suhde ≈ 1/6.

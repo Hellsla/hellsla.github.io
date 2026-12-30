@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6ebcc1fcea65059e
+CONTENT-HASH: 479bcb2e263d79bf
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet virkkeet ja kalvot: energiatase 390 − 240 = 150 W/m², 3,6/1,2 = 3,0 K, −18 °C ja +15 °C, U-arvovertailut, vapaat elektronit.
+Kierroksen 2 muutokset: vapaat elektronit kuljettavat suurimman osan energiasta metallissa; 1,4544 kW · 24 h = 34,9 kWh; taseet 390 ja 236,4 + 3,6 = 240,0 W/m².

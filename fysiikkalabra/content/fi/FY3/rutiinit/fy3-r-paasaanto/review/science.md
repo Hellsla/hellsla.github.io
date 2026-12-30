@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b6e9a114ef3d1e2c
+CONTENT-HASH: 0ae0240a57cb3a5d
 
 ## Blocking
 None.
 
 ## Polish
-- hoyrykone: tilanteessa on nyt ”höyry”, kysymyksessä ja ratkaisussa ”kaasu”. Fysiikka on oikein.
+None.
 
 ## Checked
-Höyrykoneen tilanne: höyry laajenee ja tekee työn; merkkisääntö ΔU = Q + W ennallaan.
+Kierros 2: höyrykoneen tilanteessa on taas kaasu, kuten kysymyksessä ja ratkaisussa; merkkisääntö ΔU = Q + W ennallaan.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 57679449ff0e8edc
+CONTENT-HASH: 540656505c340a52
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet tehtävä- ja ratkaisurivit; uusi kieli on selvää ja vastaa kysymyksiä.
+Ratkaisun sulamisen ja lämpenemisen vertailulause; yksiköt ja kieli kunnossa.

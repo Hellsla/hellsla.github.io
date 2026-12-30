@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1275647edc28574b
+CONTENT-HASH: 8982699a38bf266b
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-check-3:n kriteerit, vaihtoteksti ja kuvan sanarivit.
+Korjattu taivutus (moninkertaiseksi).

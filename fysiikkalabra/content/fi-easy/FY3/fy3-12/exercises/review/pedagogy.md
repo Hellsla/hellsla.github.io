@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6570ef3630c935a1
+CONTENT-HASH: 2d8c21a8034c2461
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tehtävänannot L1-09–L2-07 ja ratkaisurivit.
+L2-08:n yläpohjaperustelu, L2-06:n suhdevirkkeet ja L1-09:n virkejärjestys.

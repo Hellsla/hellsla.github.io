@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c25fdabfa30dc843
+CONTENT-HASH: aa57b98c20b70a5c
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet rivit ja lista 15.20–15.25, 15.32 ja 15.33. Laskettu L2-10 1730 t (kymmenesosa lämpöarvosta 17 000 t, tuhannesosa 10^6 t), L3-03 87,7 kWh ja L2-05:n hyötysuhteet.
+Kierros 2: L2-10:n palaute, 25 kJ/kg on tuhannesosa arvosta 25 MJ/kg ja antaa noin 10^6 t. Kierros 1: muuttuneet rivit ja lista 15.20–15.25, 15.32 ja 15.33; L2-05, L2-10 ja L3-03 laskettu.

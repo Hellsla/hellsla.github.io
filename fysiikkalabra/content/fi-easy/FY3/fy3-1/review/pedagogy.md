@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d6edbe122dd34960
+CONTENT-HASH: c2f159aa6e359150
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Selkosuomen vaihtotekstit, ennustepalaute, check-3:n otsikko ja kriteerit sekä figures.json; lauseet ovat lyhyitä ja selviä.
+Ennusteen palautteen uusi lause; selvä.

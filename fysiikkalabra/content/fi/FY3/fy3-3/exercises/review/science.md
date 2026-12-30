@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0d47af294c5d7dac
+CONTENT-HASH: 7962b1bc7aa5908e
 
 ## Blocking
 None.
 
 ## Polish
-- `solutions.md`:144: vastaus "$1{,}7$ kertaa" ei vastaa kysymykseen "Kuinka moninkertainen"; ehdotus "$1{,}7$-kertainen".
+None.
 
 ## Checked
-Delta: muuttuneet rivit; 400/100 = 4,00, 10,1/5,8 = 1,74, 1001/701 = 1,43 ja 418,6 K, erot 12,0:3,6:0,9:0,3, 85–97 °C on ±7 %; L1-03:n väärä vaihtoehto on yhä väärä.
+Delta, kierros 2: L2-04: 400/100 = 4,00; L2-06: 10,1/5,8 ≈ 1,7; L2-08: 85 ja 97 °C poikkeavat arvosta 90,9 °C 6,5 % ja 6,7 %, eli enintään noin 7 %.

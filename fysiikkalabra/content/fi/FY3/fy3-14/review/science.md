@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b70f71dafe9594e5
+CONTENT-HASH: fbd84b022b7fd725
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet rivit, kalvot ja lista 14.22–14.42. Laskettu raja 26,6 °C, 40 °C:n vedellä 10,1 °C, jäljellä 62,4 g ja 24,7 g sekä kylmän jään lisäys 12,6 g; neljä lopputilaa rajatapauksineen oikein; kuvaajan 26,6 °C:n teksti on rajaviivan vieressä.
+Kierros 2: koe-2:n periaate (sulamatta jää lisää se massa, jonka 4,2 kJ sulattaisi, 12,6 g) oikein. Kierros 1: muuttuneet rivit, kalvot ja lista 14.22–14.42; raja 26,6 °C, 10,1 °C, 62,4 g ja 24,7 g laskettu.

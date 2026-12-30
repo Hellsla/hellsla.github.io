@@ -101,7 +101,7 @@ $$
 **Conversions:** $\Delta l = 3.0\,\text{mm} = 0.0030\,\text{m}$, so that the units cancel. The change in temperature is the same in degrees Celsius and in kelvins. The result is given in the unit $10^{-6}\,\tfrac{1}{\text{K}}$, so the factor $10^{-6}$ is left in the unit.
 **Substitution:** $\alpha = \dfrac{0.0030\,\text{m}}{5.00\,\text{m} \cdot 50\,\text{K}} = \dfrac{0.0030}{250}\,\tfrac{1}{\text{K}} = 0.000012\,\tfrac{1}{\text{K}} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
 **Answer:** $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, so the beam is steel. Two significant figures, because the change in length $3.0\,\text{mm}$ was read with two figures. The values are read exactly from the grid, so $11.6\ldots12.4$ is accepted.
-**Reasonableness:** Units: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Comparison with the table: an aluminium beam would lengthen $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5.00\,\text{m} \cdot 50\,\text{K} = 5.75\,\text{mm}$ and a copper beam $4.25\,\text{mm}$, so only steel gives the $3.0\,\text{mm}$ that was read. A fraction of a millimetre per metre of length is typical of metals.
+**Reasonableness:** Units: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Comparison with the table: an aluminium beam would lengthen $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5.00\,\text{m} \cdot 50\,\text{K} = 5.75\,\text{mm}$ and a copper beam $4.25\,\text{mm}$, so only steel gives the $3.0\,\text{mm}$ that was read. About a millimetre per metre of length is typical of metals.
 
 ## fy3-8-L2-08
 **Find:** how the change in length $\Delta l$ changes when we move from rod A to rod B

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0d47af294c5d7dac
+CONTENT-HASH: 7962b1bc7aa5908e
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY3/fy3-3/exercises/solutions.md:294 | "hyväksytään arvot 85–97 °C eli noin 7 %:n poikkeama" | "hyväksytään arvot 85–97 °C (poikkeama enintään noin 7 %)" | Arvoväli ei itse ole poikkeama.
+None.
 
 ## Checked
-Tehtävätekstit, vaihtoehtojen palautteet ja muuttuneet ratkaisut; palaute vastaa vaihtoehtoja.
+Ratkaisujen vastausrivit ja lukemavirheen hyväksymisraja.

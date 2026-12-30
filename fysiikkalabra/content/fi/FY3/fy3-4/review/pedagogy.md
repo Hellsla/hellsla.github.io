@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9f43b165f1c7caa6
+CONTENT-HASH: 65b951811baf8895
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Lesson-rivit, ennuste 3, simulaation ja kokeen 1 tekstit, siirtotehtävä, check-3 ja kalvojen rivit.
+Ennusteen 3 palaute ja siirtotehtävän tiheysvertailu.

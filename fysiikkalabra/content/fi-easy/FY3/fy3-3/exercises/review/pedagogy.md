@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f2780798d5d30914
+CONTENT-HASH: 8a3ffcadf2ff84df
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tehtävien L1-03, L2-04 ja L2-06 uudet muotoilut; selviä.
+Vastausrivit ja sana lukemavirhe.

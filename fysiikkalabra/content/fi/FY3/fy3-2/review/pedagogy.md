@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b413873fc04e692f
+CONTENT-HASH: 08941ab6475d6532
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ydinajatus, ennusteiden palautteet, check-c2, selitystehtävä, kriteerit ja mallivastaus; ne vastaavat toisiaan.
+Kolme Teoria-osaan viittaavaa ja voiman komponenttia koskevaa lausetta; selviä ja yhdenmukaisia.

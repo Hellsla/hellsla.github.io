@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 25a9111c5f3b9775
+CONTENT-HASH: 902293e1bb7da33b
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json r282: ”Hyvin pienenkin vesimäärän” → ”Jo 0,15 kg:n vesimäärän höyrystämiseen kuluu siis kiukaan koko teho noin minuutin ajan.” Aika on verrannollinen massaan, joten minuutti koskee vain tätä massaa.
+None.
 
 ## Checked
-Muuttuneet rivit, exit-ticket, kalvot ja lista 16.10–16.29. Laskettu 67 kJ, 452 kJ, 64,9 s, 8,4 s, 13 %, 2,8 h ja 334/4,19 ≈ 80 K; valintatehtävissä yksi oikea.
+Kierros 2: siirto-ratkaisun viimeinen virke koskee nyt vain tehtävän 0,15 kg:n massaa (64,9 s), ja pr-teho-kysymyksen oikea vaihtoehto on yhä kaksinkertainen teho. Kierros 1: muuttuneet rivit, exit-ticket, kalvot ja lista 16.10–16.29, luvut laskettu.

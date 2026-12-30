@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d6edbe122dd34960
+CONTENT-HASH: c2f159aa6e359150
 
 ## Blocking
 None.
 
 ## Polish
-- `inquiry.json`:425: "kuudesosa(n) Maan painosta" on kirjaimellisesti Maan oma paino; ehdotus: "kuudesosa(n) siitä, mitä se on Maassa".
+None.
 
 ## Checked
-Delta: vaihtoteksti (Kuun voima noin 1/6), pred-1 (294/98,1 = 3) ja kriteerit.
+Delta, kierros 2: check-3:n malli: 1,62/9,81 ≈ 1/6, vertailukohta on saman kappaleen paino Maassa.

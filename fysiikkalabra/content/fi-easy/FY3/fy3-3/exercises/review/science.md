@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f2780798d5d30914
+CONTENT-HASH: 8a3ffcadf2ff84df
 
 ## Blocking
 None.
 
 ## Polish
-- `solutions.md`:119 ja 144: "$4{,}00$ kertaa" ja "$1{,}7$ kertaa"; ehdotus "-kertainen", kuten uusi kysymys.
+None.
 
 ## Checked
-Delta: L1-03 (väärä vaihtoehto yhä väärä), L2-04 (4,00) ja L2-06 (1,74): kysymys ja vastaus sama suhde.
+Delta, kierros 2: L2-04: 400/100 = 4,00; L2-06: 10,1/5,8 ≈ 1,7; L2-08: 85–97 °C on noin ±7 % arvosta 90,9 °C.

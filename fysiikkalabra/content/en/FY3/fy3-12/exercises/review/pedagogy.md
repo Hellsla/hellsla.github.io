@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 61f44fa2c4c541ad
+CONTENT-HASH: ec555073849ff3d1
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-L1-09, L2-05 ja L2-01:n englanninkieliset muutokset.
+L2-08:n perustelu (roof) lukuarvoja vastaan.

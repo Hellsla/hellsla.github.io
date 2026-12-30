@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6ebcc1fcea65059e
+CONTENT-HASH: 479bcb2e263d79bf
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Lukutekstin, ennusteiden palautteiden, johtopäätöksen, kriteerien ja kalvojen muutokset.
+Tasetarkistus, metallien johtumisvirke ja esimerkin tulosvirke.

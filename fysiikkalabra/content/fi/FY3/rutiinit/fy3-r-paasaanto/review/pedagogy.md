@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b6e9a114ef3d1e2c
+CONTENT-HASH: 0ae0240a57cb3a5d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY3/rutiinit/fy3-r-paasaanto.json:23 | "höyryyn siirtyy lämpöä ... Samalla kaasu laajenee" | "... Samalla se laajenee" | Sanan vaihtaminen kesken tilanteen voi näyttää toiselta aineelta.
 
 ## Checked
-Höyrykoneen tilanne (höyry laajenee).
+Höyrykoneen tilanneteksti.

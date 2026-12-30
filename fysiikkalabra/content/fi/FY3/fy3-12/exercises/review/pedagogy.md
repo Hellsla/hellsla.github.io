@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1ddf5eac372869ac
+CONTENT-HASH: ec0bf0bc00d3232d
 
 ## Blocking
 None.
 
 ## Polish
-- `exercises/exercises.json:120`: "Kylmyys ei siirry mihinkään" -> "Kylmyys ei ole siirtyvä asia" (sama `solutions.md:139`).
-- `exercises/solutions.md:192`: "jäätön alue oletetaan jäättömäksi" -> "menetetyn jääalan oletetaan olevan avointa merta koko vuoden".
+None.
 
 ## Checked
-L1-08:n palautteet, tehtävänannot ja ratkaisujen perustelut.
+L2-08:n järjestysperustelu lukuarvoja vastaan, kylmyyspalaute, jäämerimallin yksinkertaistus ja tasetarkistus.

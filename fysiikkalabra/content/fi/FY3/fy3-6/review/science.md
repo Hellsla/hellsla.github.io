@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f1a51d347cbecc3a
+CONTENT-HASH: 31910d3d167f1926
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Kaikki muuttuneet rivit, poistumislippu ja kalvot: hiekka 5,2-kertainen, rauta 9,3-kertainen, 35 °C, pata 4500 J/K ja vesi 838 J/K (massasuhde 50); yhtä suuret massat ja energiat sanotaan kysymyksissä.
+- Kierros 2, yksi korjattu virke: sama energia nostaa hiekan lämpötilaa monta kertaa niin paljon kuin veden; 4190/800 = 5,2.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 52c69e4c6546f5cc
+CONTENT-HASH: ecf658d5090af55b
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-6/exercises/solutions.md:230 | "ja se suurentaa sitä" | "ja se suurentaa tarvittavaa massaa" | Selkokielessä "se" ja "sitä" jäävät epäselviksi.
+None.
 
 ## Checked
-Tehtävien sanamuutokset ja muuttuneet ratkaisurivit.
+Järkevyyslauseen viittaus on nyt selvä.

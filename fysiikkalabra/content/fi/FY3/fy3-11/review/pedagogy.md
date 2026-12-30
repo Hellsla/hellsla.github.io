@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5c381370d2daa1a3
+CONTENT-HASH: ca5fed3bc4de0bb0
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tavoitteet, palautteet, avoimen tutkimuksen ja suunnittelutehtävän tekstit, kriteerit ja kalvot.
+Lukutekstin ja inquiry-tekstien "kylmempään ympäristöön" -muutokset ja niiden yhtenäisyys.

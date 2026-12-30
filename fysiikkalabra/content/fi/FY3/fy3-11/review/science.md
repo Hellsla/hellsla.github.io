@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5c381370d2daa1a3
+CONTENT-HASH: ca5fed3bc4de0bb0
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet virkkeet, vaihtoteksti ja kalvot: työn merkki (550 J:n virhe syntyy Q + 150 J), pinta-ala, Q₂ > 0, 60 K:n tila, tehotaseet 800 MW.
+Kierroksen 2 muutokset: "kylmempään ympäristöön" viidessä kohdassa; sopii toiseen pääsääntöön, yhteistuotantoon ja kaavaosan Q₂:n määritelmään.

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0cee27145aaca27c
+CONTENT-HASH: fbd84b022b7fd725
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- lesson.md r160/r193: teksti "kuvan astiaa", kuvaajan nimike "alun lasi" -> tekstiin "kuvan lasia" (nimike ennallaan).
 
 ## Checked
-- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet captures sim-390, fig-5-390, fig-row-1280. Changed sentences read naturally, KaTeX renders, nothing clipped, no overflow at 390 px.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+Diff; kuvat: teoria 1280, kuva 5.

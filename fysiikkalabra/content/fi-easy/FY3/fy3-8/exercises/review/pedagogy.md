@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 287de858002840ee
+CONTENT-HASH: 20a03a0400c91d0c
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tehtävien L1-08, L2-05, L2-11 ja ratkaisujen muutokset.
+Ratkaisun L2-04 uusi järkevyyslause; lyhyt ja selvä.

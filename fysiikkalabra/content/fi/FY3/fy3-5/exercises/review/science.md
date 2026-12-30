@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6b99f14942b2eb55
+CONTENT-HASH: b1b5c35da78b0a02
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:19 – "ympäristön sisäenergia muutos on" – "ympäristön sisäenergian muutos on".
+None.
 
 ## Checked
-- Kaikki muuttuneet rivit; työ 18,72 J, häviö 34,8 kJ eli 0,29 kW ja 14,5 %, kiertoprosessin taulukon otsikko ja merkit, sisäenergiatehtävän oikea vaihtoehto.
+- Kierros 2, kaksi korjattua kohtaa: ympäristön sisäenergian muutos +8,4 kJ ja kokonaisenergian säilyminen; energiaa siirtyy pois kumpaakin reittiä, joten $Q < 0$ ja $W < 0$.

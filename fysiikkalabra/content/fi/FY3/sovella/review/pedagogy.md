@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1bca9d7b0b53d54b
+CONTENT-HASH: 91087e559378bc02
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Sukellustehtävän c-kohta ja muuttuneet järkevyys- ja virhelauseet.
+Sukellustehtävän c-kohdan muuttunut vertailulause; selvä.

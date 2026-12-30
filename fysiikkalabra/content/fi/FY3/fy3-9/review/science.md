@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8b1833bc9b771b1c
+CONTENT-HASH: f6b09fb4f733e095
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet virkkeet, vaihtoteksti ja kalvot. 313/293 = 1,07; pred-3:n pudotukset 100 ja 50 kPa; valinnoissa yksi oikea vastaus.
+Kierroksen 2 muutos: johtopäätöksen mallivastauksen viimeinen virke hajonnasta ja koejärjestelyn virheistä on oikein.

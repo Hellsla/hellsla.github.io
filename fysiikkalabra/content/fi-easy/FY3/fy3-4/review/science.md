@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3fe25b872bbd7c2d
+CONTENT-HASH: 7e03c755f52d94f3
 
 ## Blocking
 None.
 
 ## Polish
-- `inquiry.json`:118 ja 433: "tuhat kertaa suuremmalle"; ehdotus "tuhatkertaiselle", kuten suomessa.
+None.
 
 ## Checked
-Delta: muuttuneet rivit; 13 600/1000 = 13,6, h = 0,757 m, p2 = p1/3; vaihtoehdot ennallaan.
+Delta, kierros 2: pred-3 ja check-c2: tuhatkertainen pohjan ala; siirto: 13 600/1000 = 13,6 veteen verrattuna.
