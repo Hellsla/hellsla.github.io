@@ -444,7 +444,7 @@ Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso**, ei k
 
 ### Ioni syntyy, kun elektronien määrä muuttuu
 
-Kun atomi luovuttaa elektronin, sille jää enemmän protoneja kuin elektroneja, ja syntyy **positiivinen ioni**. Kun atomi vastaanottaa elektronin, syntyy **negatiivinen ioni**. Protonien määrä ei muutu, joten alkuaine pysyy samana. Kuvissa uloimman kuoren elektronit ovat oransseja.
+Kun atomi luovuttaa elektronin, sille jää enemmän protoneja kuin elektroneja, ja syntyy **positiivinen ioni**. Kun atomi vastaanottaa elektronin, syntyy **negatiivinen ioni**. Protonien määrä ei muutu, joten alkuaine pysyy samana. Seuraavassa kuvassa uloimman kuoren elektronit ovat oransseja.
 
 <svg data-fig="ionit" viewBox="0 0 600 600" role="img" aria-label="Ionin synty, malli, ei mittakaavassa. Ylhäällä natriumatomi (2, 8, 1) luovuttaa uloimman elektronin, ja syntyy natriumioni Na plus (2, 8). Alhaalla klooriatomi (2, 8, 7) vastaanottaa elektronin, ja syntyy kloridi-ioni Cl miinus (2, 8, 8)." style="max-width:100%;font-size:24px">
   <circle cx="130" cy="140" r="36" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
