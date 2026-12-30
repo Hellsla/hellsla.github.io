@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 936fd942be63a3ec
+CONTENT-HASH: 517196f8a592e894
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-Delta-katselmointi: hy-eta-alue 20–80 % on edelleen hyödyllinen ja moottorille uskottava; testisyöte 480/600 = 80,0 % oikein. Virhekaavat ja tekstit ennallaan.
+- 3 changed template rows read.
+- three percent-conversion feedbacks: each still names its own slip.

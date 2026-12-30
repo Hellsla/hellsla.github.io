@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 01bcec52225ebcdc
+CONTENT-HASH: aab1e761f9e310b1
 
-Delta review (23.12.2026) of the s3 c tolerance (2.5 %); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,8 @@ None.
 None.
 
 ## Checked
-- 360 px captures, s3 captures with model answer opened: answer field and layout intact; no text or figure changed.
+- Read all 2 changed en rows outside the task bank in the old/new list (inquiry 2): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No en capture of this unit opened: judged from the list only, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

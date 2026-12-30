@@ -10,7 +10,7 @@ def fade(f, T):
 
 
 def system():
-    f = Fig("fy33-system", 340, "Periaatekuva, ei mittakaavassa: kaasua sylinterissä, jonka yläpäätä sulkee liikkuva mäntä. "
+    f = Fig("fy33-system", 340, "Periaatekuva, ei mittakaavassa: kaasua sylinterissä, jonka yläpään sulkee liikkuva mäntä. "
             "Kaasu on termodynaaminen systeemi; sen rajapinta on piirretty katkoviivalla kaasun ympärille. Sylinterin "
             "seinät, mäntä ja koko muu maailma ovat ympäristöä. Systeemin tilaa kuvaavat tilanmuuttujat: paine p, "
             "tilavuus V ja lämpötila T.")

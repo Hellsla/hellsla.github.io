@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bedfa6f35e721563
+CONTENT-HASH: 9515a01e9e67a0fc
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: 'simulaation lukemat' replaces 'mittaukset' consistently, ideal-gas condition in summary; figures legible.
+Ennusteen otsikko ja palautteet, virhetehtävä, kriteerit ja vaihtotekstit.

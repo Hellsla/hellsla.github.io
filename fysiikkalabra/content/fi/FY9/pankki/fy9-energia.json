@@ -50,7 +50,7 @@
         "fy3-2"
       ],
       "nimi": "Vakiovoiman tekemä työ",
-      "kysymys": "Laatikkoa vedetään vaakasuoraan voimalla $40\\,\\text{N}$ matka $5{,}0\\,\\text{m}$. Voima on liikkeen suuntainen. Laske voiman tekemä työ.",
+      "kysymys": "Laatikkoa vedetään vaakasuoraan $40\\,\\text{N}$:n voimalla $5{,}0\\,\\text{m}$:n matka. Voima on liikkeen suuntainen. Laske voiman tekemä työ.",
       "answer": 200,
       "unit": "J",
       "tolerance": 0.02,
@@ -92,14 +92,14 @@
         },
         {
           "value": 60,
-          "feedback": "Tässä on käytetty matkan $0 \\ldots 6\\,\\text{m}$ aikana voimaa $10\\,\\text{N}$. Tällä matkalla voima on $25\\,\\text{N}$."
+          "feedback": "Tässä on käytetty matkalla $0 \\ldots 6\\,\\text{m}$ voimaa $10\\,\\text{N}$. Tällä matkalla voima on $25\\,\\text{N}$."
         }
       ],
       "ratkaisu": [
         "**Kuvaajan lukeminen:** matkalla $0 \\ldots 6\\,\\text{m}$ voima on vakio $25\\,\\text{N}$.",
         "**Periaate:** Vakiovoiman työ on $W = Fs$, ja kuvaajassa se on suorakulmion pinta-ala.",
         "**Sijoitus:** $W = 25\\,\\text{N} \\cdot 6\\,\\text{m} = 150\\,\\text{J}$.",
-        "**Järkevyys:** Suorakulmio on $6$ ruudun leveä ja $5$ ruudun korkea, ja jokainen ruutu on $5\\,\\text{J}$: $30 \\cdot 5\\,\\text{J} = 150\\,\\text{J}$."
+        "**Järkevyys:** Suorakulmio on $6$ ruutua leveä ja $5$ ruutua korkea, ja jokainen ruutu on $5\\,\\text{J}$: $30 \\cdot 5\\,\\text{J} = 150\\,\\text{J}$."
       ]
     },
     {
@@ -336,7 +336,7 @@
         },
         {
           "text": "Laite B muuntaa enemmän energiaa, koska sen suora on lyhyempi.",
-          "feedback": "Suorat jatkuvat samaan aikaan $80\\,\\text{s}$, ja A:n energia on suurempi."
+          "feedback": "Kumpikin suora jatkuu hetkeen $80\\,\\text{s}$ asti, ja A:n energia on suurempi."
         },
         {
           "text": "Laitteet muuntavat yhtä paljon energiaa, mutta A kuluttaa sen nopeammin.",
@@ -487,7 +487,7 @@
         "**Kuvaajan lukeminen:** bensiinin lämpöarvo on $H = 43\\,\\text{MJ/kg}$.",
         "**Periaate:** Palamisessa vapautuva energia on $E = Hm$.",
         "**Sijoitus:** $E = 43\\,\\text{MJ/kg} \\cdot 2{,}0\\,\\text{kg} = 86\\,\\text{MJ}$.",
-        "**Järkevyys:** Kaksi kilogrammaa vapauttaa kaksinkertaisen energian yhteen kilogrammaan verrattuna."
+        "**Järkevyys:** Kahdesta kilogrammasta vapautuu kaksi kertaa niin paljon energiaa kuin yhdestä."
       ]
     },
     {
@@ -522,7 +522,7 @@
         "**Kuvaajan lukeminen:** tuulivoiman pylväs näyttää $20{,}2\\,\\text{TWh}$.",
         "**Periaate:** Osuus on osa jaettuna kokonaisuudella: $\\dfrac{E_\\text{tuuli}}{E_\\text{yht.}}$.",
         "**Sijoitus:** $\\dfrac{20{,}2\\,\\text{TWh}}{79{,}9\\,\\text{TWh}} = 0{,}253 = 25{,}3\\,\\%$.",
-        "**Järkevyys:** Tuulivoiman pylväs on hieman alle ydinvoiman pylvään ja noin neljäsosa kokonaisuudesta."
+        "**Järkevyys:** Tuulivoiman pylväs on noin kaksi kolmasosaa ydinvoiman pylväästä ja noin neljäsosa kokonaisuudesta."
       ]
     },
     {
@@ -557,7 +557,7 @@
         "**Kuvaajan lukeminen:** $P_\\text{o} = 400\\,\\text{MW}$ ja $P_1 = 350\\,\\text{MW}$.",
         "**Periaate:** Vaiheen hyötysuhde on ulos tuleva teho jaettuna sisään tulevalla: $\\eta = \\dfrac{P_1}{P_\\text{o}}$.",
         "**Sijoitus:** $\\eta = \\dfrac{350\\,\\text{MW}}{400\\,\\text{MW}} = 0{,}875 = 87{,}5\\,\\%$.",
-        "**Järkevyys:** Kattilassa menetetään $50\\,\\text{MW}$ eli kahdeksasosa, ja loppu $87{,}5\\,\\%$ on järkevä kattilalle."
+        "**Järkevyys:** Kattilassa menetetään $50\\,\\text{MW}$ eli kahdeksasosa, ja hyötysuhde $87{,}5\\,\\%$ on kattilalle järkevä."
       ]
     },
     {
@@ -582,7 +582,7 @@
         {
           "text": "$5$ ruutua",
           "correct": true,
-          "feedback": "Oikein. Energia säilyy, joten hyöty- ja häviönuolen leveydet ovat yhteensä yhtä leveät kuin tuleva nuoli: $8 - 3 = 5$."
+          "feedback": "Oikein. Energia säilyy, joten hyöty- ja häviönuolen leveydet ovat yhteensä yhtä suuret kuin tulevan nuolen leveys: $8 - 3 = 5$."
         },
         {
           "text": "$8$ ruutua",
@@ -612,7 +612,7 @@
       ],
       "figure": "fy2-2/tikapuut-kohteet",
       "nimi": "Energia kymmenpotenssiasteikolta",
-      "kysymys": "Kuvan asteikolla jokainen pieni väli on kymmenkertainen edelliseen verrattuna. Teeveden kiehautus on kaksi pientä väliä merkinnän $1\\,\\text{kJ}$ oikealla puolella. Kuinka paljon energiaa kiehautukseen tarvitaan?",
+      "kysymys": "Kuvan asteikolla jokainen pieni väli tarkoittaa energian kasvamista kymmenkertaiseksi. Teeveden kiehautus on kaksi pientä väliä merkinnän $1\\,\\text{kJ}$ oikealla puolella. Kuinka paljon energiaa kiehautukseen tarvitaan?",
       "answer": 100,
       "unit": "kJ",
       "tolerance": 0.02,
@@ -630,7 +630,7 @@
         "**Kuvaajan lukeminen:** lähtöarvo on $1\\,\\text{kJ}$ ja teeveden kiehautus on kaksi pientä väliä oikealla.",
         "**Periaate:** Jokainen väli kertoo energian luvulla $10$, joten kahden välin kerroin on $10 \\cdot 10 = 100$.",
         "**Sijoitus:** $E = 1\\,\\text{kJ} \\cdot 100 = 100\\,\\text{kJ}$.",
-        "**Järkevyys:** Neljännes litraa vettä lämpenee noin $80\\,\\text{K}$ käyttäen noin $84\\,\\text{kJ}$, joten tulos on oikeaa suuruusluokkaa."
+        "**Järkevyys:** Kun neljännes litraa vettä lämpenee noin $80\\,\\text{K}$, energiaa tarvitaan noin $84\\,\\text{kJ}$, joten tulos on oikeaa suuruusluokkaa."
       ]
     },
     {
@@ -824,7 +824,7 @@
         "fy2-4"
       ],
       "nimi": "Moottorin hukkateho",
-      "kysymys": "Polttomoottori ottaa polttoaineesta tehon $5{,}0\\,\\text{kW}$, ja sen hyötysuhde on $35\\,\\%$. Laske teho, joka muuttuu hukkalämmöksi eli sisäenergiaksi, joka siirtyy ympäristöön.",
+      "kysymys": "Polttomoottori ottaa polttoaineesta tehon $5{,}0\\,\\text{kW}$, ja sen hyötysuhde on $35\\,\\%$. Laske moottorin hukkateho eli teho, jolla energiaa siirtyy lämpönä ympäristöön.",
       "answer": 3.25,
       "unit": "kW",
       "tolerance": 0.02,
@@ -930,7 +930,7 @@
         "fy4-8"
       ],
       "nimi": "Jousiaseen ampuman kuulan nopeus",
-      "kysymys": "Jousiaseen jousen jousivakio on $250\\,\\text{N/m}$, ja jousta puristetaan $0{,}12\\,\\text{m}$. Jousi ampuu vaakasuoraan kuulan, jonka massa on $0{,}050\\,\\text{kg}$. Kitka on mitätön. Laske kuulan nopeus jousen irrotessa kuulasta.",
+      "kysymys": "Jousiaseen jousen jousivakio on $250\\,\\text{N/m}$, ja jousta puristetaan $0{,}12\\,\\text{m}$. Jousi ampuu vaakasuoraan kuulan, jonka massa on $0{,}050\\,\\text{kg}$. Kitka on mitätön. Laske kuulan nopeus, kun kuula irtoaa jousesta.",
       "answer": 8.5,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -966,7 +966,7 @@
         "fy2-3"
       ],
       "nimi": "Nosturin nostoteho",
-      "kysymys": "Nosturi nostaa $200\\,\\text{kg}$:n kuorman tasaisella nopeudella $15\\,\\text{m}$ korkeudelle ajassa $20\\,\\text{s}$. Laske nosturin kuormalle antama keskimääräinen teho. Käytä $g = 9{,}81\\,\\text{m/s}^2$.",
+      "kysymys": "Nosturi nostaa $200\\,\\text{kg}$:n kuorman tasaisella nopeudella $15\\,\\text{m}$:n korkeudelle ajassa $20\\,\\text{s}$. Laske nosturin kuormalle antama keskimääräinen teho. Käytä $g = 9{,}81\\,\\text{m/s}^2$.",
       "answer": 1.5,
       "unit": "kW",
       "tolerance": 0.03,

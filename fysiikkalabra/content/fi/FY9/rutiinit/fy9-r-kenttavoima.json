@@ -20,8 +20,8 @@
   },
   "kv-kentta": {
    "tilanne": {
-    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima, ja pallon varaus on ${{q}}\\,\\text{nC}$.",
-    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima, ja pallon varaus on ${{q}}\\,\\text{nC}$."
+    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Palloon kohdistuu sähköinen voima, jonka suuruus on ${{force}}\\,\\mu\\text{N}$, ja pallon varaus on ${{q}}\\,\\text{nC}$.",
+    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Palloon kohdistuu sähköinen voima, jonka suuruus on ${{force}}\\,\\mu\\text{N}$, ja pallon varaus on ${{q}}\\,\\text{nC}$."
    },
    "kysymys": "Laske sähkökentän voimakkuus.",
    "ratkaisu": [
@@ -36,8 +36,8 @@
   },
   "kv-varaus": {
    "tilanne": {
-    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima sähkökentässä, jonka voimakkuus on ${{e}}\\,\\text{kV/m}$.",
-    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima sähkökentässä, jonka voimakkuus on ${{e}}\\,\\text{kV/m}$."
+    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Palloon kohdistuu sähköinen voima, jonka suuruus on ${{force}}\\,\\mu\\text{N}$. Sähkökentän voimakkuus on ${{e}}\\,\\text{kV/m}$.",
+    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Palloon kohdistuu sähköinen voima, jonka suuruus on ${{force}}\\,\\mu\\text{N}$. Sähkökentän voimakkuus on ${{e}}\\,\\text{kV/m}$."
    },
    "kysymys": "Laske pallon varauksen suuruus.",
    "ratkaisu": [

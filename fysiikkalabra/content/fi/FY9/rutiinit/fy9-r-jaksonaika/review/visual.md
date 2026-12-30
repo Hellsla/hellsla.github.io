@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4c1ce61f2874d969
-Round: 1
+CONTENT-HASH: 6ff9e18b7e0b73e9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] fi capture (spring weight) — mixes "värähdys" and "heilahdus" — use "värähdys" throughout that variant.
+- [Minor] variantit/jakso10 and jakso20 tilanne (fi) — "Hän mittaa kellolla, että kymmenen ... kestää t s" — "Hän mittaa kellolla, kuinka kauan kymmenen ... kestää: t s." (as in the epavarmuus10 variants).
 
 ## Checked
-- Captures fi, en, fi-easy for fy9-r-jaksonaika (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
-- Only value ranges changed (rutiini JSON). fi, en and fi-easy show correct numbers and clean layout.
+- Read 10 changed rows (fi, fi-easy): variantit/epavarmuus10/tilanne/heiluri; variantit/epavarmuus10/tilanne/jousi; variantit/epavarmuus10/tilanne/keinu; variantit/jakso10/tilanne/heiluri; variantit/jakso10/tilanne/jousi and others.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 5
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

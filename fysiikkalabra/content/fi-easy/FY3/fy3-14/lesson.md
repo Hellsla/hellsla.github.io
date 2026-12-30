@@ -55,7 +55,7 @@ Merkinnät:
 - $\Delta T_\text{j} = 0\,{}^\circ\text{C} - T_\text{j}$ on jään lämpötilan nousu sulamispisteeseen (K).
 - $s$ on jään ominaissulamislämpö (J/kg).
 
-<svg data-fig="energy-balance" viewBox="0 0 600 392" role="img" aria-label="Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25,1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2,1 kJ ja sulamiseen 33,4 kJ eli yhteensä 35,5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa." style="max-width:100%;font-size:24px">
+<svg data-fig="energy-balance" viewBox="0 0 600 392" role="img" aria-label="Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25,1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2,1 kJ ja sulamiseen 33,4 kJ eli yhteensä 35,5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka jää sulamatta." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-14-energy-balance.webp" x="0" y="0" width="600" height="397.5" preserveAspectRatio="none"/>
   <foreignObject x="36" y="317.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="36" y="257.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$10$</div></foreignObject>
@@ -141,7 +141,7 @@ Ennen kuin lasket lämpötilan, ratkaise siis, mitä olomuotoja lopputilassa on.
 ```pysahdy
 $Q_\text{v}$ on pienempi kuin $Q_\text{j}$, mutta vähintään $Q_\text{j,läm}$. Mikä on lopputilan lämpötila ja mitä astiassa on?
 ---
-Lämpötila on $0\,{}^\circ\text{C}$. Kaikki jää ei ehdi sulaa. Astiassa on siis jäätä ja vettä yhtä aikaa.
+Lämpötila on $0\,{}^\circ\text{C}$. Osa jäästä jää sulamatta. Astiassa on siis jäätä ja vettä yhtä aikaa.
 ```
 
 Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa. Silloin veden luovuttama lämpö kuluu jään lämmittämiseen ja sulattamiseen. Loput lämmittää koko vesimäärän $m_\text{v} + m_\text{j}$ lämpötilaan $T$. Energiatase on
@@ -158,7 +158,7 @@ T = 0\,{}^\circ\text{C} + \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} 
 ```
 Rajatapauksessa $Q_\text{v} = Q_\text{j}$ kaava antaa $T = 0\,{}^\circ\text{C}$. Silloin kaikki jää on juuri sulanut. Sulamisvesi ei kuitenkaan lämpene.
 
-Toinen mahdollisuus on, että $Q_\text{v} < Q_\text{j}$, mutta vesi riittää lämmittämään jään $0\,{}^\circ\text{C}$:seen. Silloin kaikki jää ei ehdi sulaa. Astiassa on jäätä ja vettä yhtä aikaa, joten $T = 0\,{}^\circ\text{C}$. Sulaneen jään massa $m_\text{s}$ saadaan lämmöstä, joka jää jäljelle jään lämmittämisen jälkeen:
+Toinen mahdollisuus on, että $Q_\text{v} < Q_\text{j}$, mutta vesi riittää lämmittämään jään $0\,{}^\circ\text{C}$:seen. Silloin osa jäästä jää sulamatta. Astiassa on jäätä ja vettä yhtä aikaa, joten $T = 0\,{}^\circ\text{C}$. Sulaneen jään massa $m_\text{s}$ saadaan lämmöstä, joka jää jäljelle jään lämmittämisen jälkeen:
 ```latex
 m_\text{s} = \frac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
 ```

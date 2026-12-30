@@ -7,13 +7,13 @@
 </svg>
 
 ## Ydinajatus
-Kun kappaleeseen siirtyy lämpöä eikä sen olomuoto muutu, sen sisäenergia kasvaa ja lämpötila nousee. Kokeissa on havaittu, että tarvittava lämpömäärä on suoraan verrannollinen kahteen asiaan: lämpötilan muutokseen ja kappaleen massaan. Kaksi kertaa suurempi lämpötilan nousu vaatii kaksinkertaisen lämpömäärän. Kaksinkertainen vesimäärä vaatii myös kaksinkertaisen lämpömäärän. Lisäksi lämpömäärä riippuu aineesta. Kilogramman veden lämmittäminen yhdellä asteella vaatii noin $4{,}2\,\text{kJ}$. Kilogramman raudan lämmittäminen vaatii vain noin $0{,}45\,\text{kJ}$. Aineelle ominainen kerroin on ominaislämpökapasiteetti $c$. Sen yksikkö on J/(kg·K). Se kertoo, kuinka paljon energiaa tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä. Sama määrä energiaa vapautuu, kun aine jäähtyy yhden kelvinin.
+Kun kappaleeseen siirtyy lämpöä eikä sen olomuoto muutu, sen sisäenergia kasvaa ja lämpötila nousee. Kokeissa on havaittu, että tarvittava lämpömäärä on suoraan verrannollinen kahteen asiaan: lämpötilan muutokseen ja kappaleen massaan. Kaksinkertainen lämpötilan nousu vaatii kaksinkertaisen lämpömäärän. Kaksinkertainen vesimäärä vaatii myös kaksinkertaisen lämpömäärän. Lisäksi lämpömäärä riippuu aineesta. Kilogramman veden lämmittäminen yhdellä asteella vaatii noin $4{,}2\,\text{kJ}$. Kilogramman raudan lämmittäminen vaatii vain noin $0{,}45\,\text{kJ}$. Aineelle ominainen kerroin on ominaislämpökapasiteetti $c$. Sen yksikkö on J/(kg·K). Se kertoo, kuinka paljon energiaa tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä. Sama määrä energiaa vapautuu, kun aine jäähtyy yhden kelvinin.
 
 <figure class="unit-photo"><img src="pics/fy3/steaming-kettle.webp" alt="Vedenkeittimestä kaadetaan kuumaa vettä lasikannuun."><figcaption>Kuumaa vettä kaadetaan keittimestä. Näkyvä huuru on pieniä vesipisaroita.</figcaption></figure>
 
 Rannan hiekka kuumenee nopeammin kuin vesi. Tärkeä syy on tämä: veden ominaislämpökapasiteetti on poikkeuksellisen suuri. Vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta. Siksi hiekka kuumenee samalla energialla moninkertaisesti enemmän. Lisäksi aurinko lämmittää hiekasta vain ohuen pintakerroksen. Vedessä lämpeneminen ulottuu syvemmälle. Veden suuren ominaislämpökapasiteetin takia järvet tasaavat rannikon lämpötiloja. Samasta syystä vesi on hyvä lämmönsiirtoaine lämmitysputkissa.
 
-<svg data-fig="water-sand" viewBox="0 0 600 384" role="img" aria-label="Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q. Sitä kuvaavat yhtä pitkät nuolet. Veden lämpömittarin lukema nousee vähän. Hiekan lukema nousee noin viisi kertaa enemmän, koska hiekan ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on tiheämpää kuin vesi." style="max-width:100%;font-size:24px">
+<svg data-fig="water-sand" viewBox="0 0 600 384" role="img" aria-label="Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q. Sitä kuvaavat yhtä pitkät nuolet. Veden lämpömittarin lukema nousee vähän. Hiekan lämpötilan nousu on noin viisinkertainen, koska hiekan ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on tiheämpää kuin vesi." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-6-water-sand.webp" x="0" y="1.2" width="600" height="392.5" preserveAspectRatio="none"/>
   <foreignObject x="221" y="9.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sama } Q \text{ ja sama } m$</div></foreignObject>
   <foreignObject x="216" y="65.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$Q$</div></foreignObject>
@@ -29,7 +29,7 @@ Rannan hiekka kuumenee nopeammin kuin vesi. Tärkeä syy on tämä: veden ominai
 ```pysahdy
 Yhtä suureen massaan vettä ja hiekkaa siirtyy yhtä paljon energiaa. Kumpi lämpenee enemmän ja miksi?
 ---
-Hiekka. Sen ominaislämpökapasiteetti on noin viidesosa veden arvosta. Siksi sama energia nostaa sen lämpötilaa noin viisi kertaa enemmän.
+Hiekka. Sen ominaislämpökapasiteetti on noin viidesosa veden arvosta. Siksi sama energia aiheuttaa noin viisinkertaisen lämpötilan nousun veteen verrattuna.
 ```
 
 Kuuma ja kylmä kappale laitetaan yhteen eristettyyn astiaan. Silloin lämpöä siirtyy kuumemmasta kylmempään, kunnes molemmilla on sama lämpötila. Tätä tilaa sanotaan lämpötasapainoksi. Energia säilyy: kuuman kappaleen luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen vastaanottama. Eristettyä astiaa, jossa tämä mitataan, sanotaan kalorimetriksi. Mittausta sanotaan kalorimetriseksi mittaukseksi. Sillä voi määrittää tuntemattoman aineen ominaislämpökapasiteetin, kun veden ominaislämpökapasiteetti tunnetaan.
@@ -207,7 +207,7 @@ Toinen virhe on laskea tasapainolämpötila keskiarvona. Esimerkki: $1{,}0\,\tex
 &T = 35\,{}^\circ\text{C}
 \end{aligned}
 ```
-Kuuma vesi on vasemmalla puolella, kuten yleisessä yhtälössä. Viimeisen ryhmän ensimmäisellä rivillä yhtälö on jaettu puolittain kilogrammalla ja sulut on kerrottu auki. Lopputulos ei siis ole $50\,{}^\circ\text{C}$ vaan $35\,{}^\circ\text{C}$. Kylmää vettä on nimittäin kolme kertaa enemmän kuin kuumaa. Saman tuloksen saa painotetulla keskiarvolla: $$\begin{aligned} &T \\ &= (3{,}0\,\text{kg} \cdot 20\,{}^\circ\text{C} + 1{,}0\,\text{kg} \cdot 80\,{}^\circ\text{C}) \\ &: 4{,}0\,\text{kg} \\ &= 35\,{}^\circ\text{C} \end{aligned}$$.
+Kuuma vesi on vasemmalla puolella, kuten yleisessä yhtälössä. Viimeisen ryhmän ensimmäisellä rivillä yhtälö on jaettu puolittain kilogrammalla ja sulut on kerrottu auki. Lopputulos ei siis ole $50\,{}^\circ\text{C}$ vaan $35\,{}^\circ\text{C}$. Kylmää vettä on nimittäin kolminkertainen määrä kuumaan verrattuna. Saman tuloksen saa painotetulla keskiarvolla: $$\begin{aligned} &T \\ &= (3{,}0\,\text{kg} \cdot 20\,{}^\circ\text{C} + 1{,}0\,\text{kg} \cdot 80\,{}^\circ\text{C}) \\ &: 4{,}0\,\text{kg} \\ &= 35\,{}^\circ\text{C} \end{aligned}$$.
 
 Kolmas virhe on muuntaa $\Delta T$ kelvineiksi lisäämällä 273. Lämpötilan muutos on sama kummallakin asteikolla.
 

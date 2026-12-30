@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 04ae71951e5d2ba6
+CONTENT-HASH: 698e5e1f2ced4fb4
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,10 +10,8 @@ None.
 None.
 
 ## Checked
-- fbd.png (all force diagrams of the unit): F_d renders with overline and upright subscript, in force red, nothing clipped or colliding.
-- fy9-voimat-360.png and -1280.png (recognition chart): F_d on the arrow and F_d = G fit; velocity labels stay v.
-- preview/en/fy9-voimat.html searched: no F_v left.
-- Slide deck figures not rendered.
+- Read all 1 changed en rows outside the task bank in the old/new list (Sovella 1): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No en capture of this unit opened: judged from the list only, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

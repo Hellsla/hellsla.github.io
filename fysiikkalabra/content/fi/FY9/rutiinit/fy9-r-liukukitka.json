@@ -56,7 +56,7 @@
  },
  "virheet": {
   "lk-f-ei-g": "Massa ei ole voima. Tukivoima on $N=mg$, joten $g$ puuttuu.",
-  "lk-f-paino": "Laskit painon. Kitka on vain $\\mu$-kertainen osa tukivoimasta: $F_\\mu=\\mu N$.",
+  "lk-f-paino": "Laskit painon. Kitka on kitkakerroin $\\mu$ kertaa tukivoima: $F_\\mu=\\mu N$.",
   "lk-m-ei-g": "Massa ei ole $F/\\mu$, koska se olisi voima. Jaa myös luvulla $g$.",
   "lk-m-kertolasku": "Kitkakerroin on jakajassa: $m=F/(\\mu g)$.",
   "lk-veto-ei-kiihtyvyytta": "Laskit vain kitkan. Kiihdyttämiseen tarvitaan lisäksi voima $ma$.",

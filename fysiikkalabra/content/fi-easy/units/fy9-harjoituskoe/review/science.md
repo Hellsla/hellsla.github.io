@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b4bc8b219b394910
+CONTENT-HASH: 75325bdf59b9e6f8
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- s9, source_note (aiempi, yhä auki): ”suunnilleen yhtä paljon kuin Suomessa yleensä” on hieman vahvempi kuin b-kohdan ”hieman suurempi, mutta samaa suuruusluokkaa”; lähde sanoo ”tyypillistä suuruusluokkaa”.
+None.
 
 ## Checked
-- Kaksi yksikköineen-korjausta (Osat II ja III, Osa I:n arviointi). Ratkaisun vaiheet ja pisteet (2 p / 1 p / 0 p, 15 p, 20 p) ennallaan ja keskenään ristiriidattomat.
+- Rows 841, 860, 899, 900: net force proportional to the displacement; 4.41 m/s² = 0.45 g; gamma attenuation in rock gives 1 % left at 32-44 cm (1.46 and 2.6 MeV), so 'tens of centimetres at most' holds.
+- All changed easy-Finnish sentences read old against new. No statement became false and no condition was lost.
+- Round 2: the s10 graph text now says 'jaksonajan neliö' for T², as proposed.

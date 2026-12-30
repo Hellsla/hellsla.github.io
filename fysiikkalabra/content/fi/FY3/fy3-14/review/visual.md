@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2fa9ccbc6e4ac02b
+CONTENT-HASH: aa014982b4286798
 
 ## Blocking
+None.
 
 ## Polish
+- inquiry.json koe-oikea: taulukkoarvo $333\,\text{kJ/kg}$, muualla luvussa (lesson.md r76) $334$ -> $334$ ja "noin $2\,\%$" (tieteelle: kumpi on MAFY-arvo).
+- lesson.md r160/r193: teksti "kuvan astiaa", kuvaajan nimike "alun lasi" -> tekstiin "kuvan lasia".
 
 ## Checked
-- batch delta review: koe-oikea wording only; docs/audits/2026-12-30-117-5-kokeet-fy3-fy4/fy3-14-puhelin-390.png (opened box); new record prompt reads naturally, maths renders, nothing clipped.
+Tutki-vaihe 390 ja 1280; koe-oikea avattuna mallivastauksineen 390 px.

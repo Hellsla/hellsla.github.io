@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 955890fd448f7681
+CONTENT-HASH: 8982699a38bf266b
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: case endings, decimal formatting, 'Mallissa käy juuri näin' feedback and rounded conversion read well; figures legible, colour with labels.
+Korjattu taivutus (moninkertaiseksi).

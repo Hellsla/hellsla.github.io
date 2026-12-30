@@ -119,7 +119,7 @@
    ]
   },
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Milloin käämiin indusoituu jännite?", "sim": "fy7-5", "poster": "fy9-magnetismi-valo/hero", "notes": "Aja käämi kentän läpi. Kysy ensin, missä kohdissa jännite on nolla. Muuta vauhtia, magneettivuon tiheyttä ja kierrosten määrää."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Milloin käämiin indusoituu jännite?", "sim": "fy7-5", "poster": "fy9-magnetismi-valo/hero", "notes": "Liikuta käämiä kentän läpi. Kysy ensin, missä kohdissa jännite on nolla. Muuta vauhtia, magneettivuon tiheyttä ja kierrosten määrää."},
   {
    "type": "teoria",
    "id": "valo",
@@ -244,11 +244,11 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Tanko liukuu kiskoilla vakionopeudella $2{,}5\\,\\text{m/s}$. Kiskojen väli on $0{,}40\\,\\text{m}$, kohtisuoran magneettikentän vuontiheys $0{,}30\\,\\text{T}$ ja piirin resistanssi $0{,}60\\,\\Omega$. Kitka on häviävän pieni.",
+     "p": "Tanko liukuu kiskoilla vakionopeudella $2{,}5\\,\\text{m/s}$. Kiskojen väli on $0{,}40\\,\\text{m}$, kohtisuoran magneettikentän magneettivuon tiheys $0{,}30\\,\\text{T}$ ja piirin resistanssi $0{,}60\\,\\Omega$. Kitka on häviävän pieni.",
      "f": false
     },
     {
-     "p": "**a)** Kuinka suuri induktiojännite ja virta syntyvät?",
+     "p": "**a)** Kuinka suuri induktiojännite syntyy, ja kuinka suuri virta piirissä kulkee?",
      "f": false
     },
     {

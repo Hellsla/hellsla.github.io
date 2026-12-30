@@ -59,7 +59,7 @@
   "vuo-ei-n": "Tulos on vain yhden kierroksen jännite. Kierrokset ovat sarjassa, joten jännite kerrotaan kierrosluvulla $N$.",
   "kentta-cm2": "Pinta-ala on vielä neliösenttimetreinä. Muunna se: $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
   "kentta-cm2-sata": "Pinta-alan muunnoskerroin on väärä. Koska kyse on neliöstä, $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$, ei $10^{-2}\\,\\text{m}^2$.",
-  "kentta-mt": "Magneettivuon tiheys on vielä milliteslalukuna. Muunna: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+  "kentta-mt": "Magneettivuon tiheys on vielä millitesloina. Muunna: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
   "kentta-ei-n": "Tulos on vain yhden kierroksen jännite. Kerro se kierrosluvulla $N$.",
   "aika-s": "Tulos on vielä sekunteina. Kysytty yksikkö on millisekunti: $1\\,\\text{s}=1000\\,\\text{ms}$.",
   "aika-mwb": "Vuon muutos on vielä millivebereinä. Muunna se vebereiksi: $1\\,\\text{mWb}=0{,}001\\,\\text{Wb}$."

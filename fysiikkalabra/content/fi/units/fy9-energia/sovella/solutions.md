@@ -184,12 +184,12 @@ Kuvaajassa ympyröidyt kohdat ovat ne kaksi suoran pistettä, joista b-kohdan ku
 ### b)
 **Annettu:** a-kohdan kuvaaja ja suoralta luetut pisteet; vuorokausi $t = 24\,\text{h}$
 **Kysytty:** suoran kulmakerroin $k$ ja lämmitystehon kasvu kelviniä kohti $\dfrac{\Delta P}{\Delta T}$ yksikössä $\text{W/K}$
-**Periaate:** Suora kertoo, että vuorokauden energia kasvaa yhtä paljon jokaista lämpötila-asteen laskua kohti. Kulmakerroin on energian muutos asteelta. Koska vuorokauden energia on keskiteho kertaa vuorokauden pituus, tehon muutos saadaan jakamalla energian muutos ajalla (luku *Teho*). Lämpötilaeron muutos on sama celsiusasteina ja kelvineinä.
+**Periaate:** Suora kertoo, että vuorokauden energia kasvaa yhtä paljon jokaista lämpötila-asteen laskua kohti. Kulmakerroin on energian muutos yhtä astetta kohti. Koska vuorokauden energia on keskiteho kertaa vuorokauden pituus, tehon muutos saadaan jakamalla energian muutos ajalla (luku *Teho*). Lämpötilaeron muutos on sama celsiusasteina ja kelvineinä.
 **Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä, ei mittauspisteitä: $(-20\,{}^\circ\text{C};\ 191\,\text{kWh})$ ja $(0\,{}^\circ\text{C};\ 93\,\text{kWh})$.
 **Kaava:** $k = \dfrac{\Delta E}{\Delta T}$ ja $P = \dfrac{E}{t}$, joten $\dfrac{\Delta P}{\Delta T} = \dfrac{|k|}{t}$
 **Muunnokset:** $1\,\text{kWh} : 1\,\text{h} = 1\,\text{kW} = 1000\,\text{W}$, joten $\text{kWh}$ jaettuna tunneilla antaa kilowatteja. $1\,{}^\circ\text{C}$:n muutos on $1\,\text{K}$.
 **Sijoitus:** $k = \dfrac{93\,\text{kWh} - 191\,\text{kWh}}{0\,{}^\circ\text{C} - (-20\,{}^\circ\text{C})} = \dfrac{-98\,\text{kWh}}{20\,{}^\circ\text{C}} = -4{,}9\,\text{kWh}/{}^\circ\text{C}$ ja $\dfrac{\Delta P}{\Delta T} = \dfrac{4{,}9\,\text{kWh}}{24\,\text{h} \cdot 1\,\text{K}} = 0{,}204\,\text{kW}/\text{K} = 204\,\text{W}/\text{K}$
-**Vastaus:** Kulmakerroin on noin $-4{,}9\,\text{kWh}$ asteelta vuorokaudessa, eli lämmitysteho kasvaa noin $200\,\text{W}$ jokaista kelviniä kohti, jonka ulkolämpötila laskee. Kaksi merkitsevää numeroa, koska kuvaajalta luettu kulmakerroin on noin $\pm 0{,}2\,\text{kWh}$ asteelta tarkka.
+**Vastaus:** Kulmakerroin on noin $-4{,}9\,\text{kWh}$ astetta kohti vuorokaudessa, eli lämmitysteho kasvaa noin $200\,\text{W}$ jokaista kelviniä kohti, jonka ulkolämpötila laskee. Kaksi merkitsevää numeroa, koska kuvaajalta luetun kulmakertoimen epävarmuus on noin $\pm 0{,}2\,\text{kWh}$ astetta kohti.
 **Järkevyys:** Mallin mukaan lämmitystä tarvitaan alle noin $17\,{}^\circ\text{C}$:n ulkolämpötilassa (d-kohta). Kun ulkona on $-20\,{}^\circ\text{C}$, lämmitysteho on noin $$
 \begin{aligned}
 &36{,}5\,\text{K} \cdot 0{,}204\,\text{kW}/\text{K} \\
@@ -200,10 +200,10 @@ $$, sama kuin $$
 &(191 - 12)\,\text{kWh} : 24\,\text{h} \\
 &\approx 7{,}5\,\text{kW}
 \end{aligned}
-$$, mikä sopii omakotitalon sähkölämmitykseen. Pienimmän neliösumman suora antaa saman: $-4{,}89\,\text{kWh}$ asteelta eli $204\,\text{W/K}$.
+$$, mikä sopii omakotitalon sähkölämmitykseen. Pienimmän neliösumman suora antaa saman: $-4{,}89\,\text{kWh}$ astetta kohti eli $204\,\text{W/K}$.
 
 ### c)
-**Annettu:** a-kohdan suora, b-kohdan kulmakerroin $k = -4{,}9\,\text{kWh}$ asteelta ja suoran piste $(T_0;\ E_0) = (0\,{}^\circ\text{C};\ 93\,\text{kWh})$; arvioitava lämpötila $T = -28\,{}^\circ\text{C}$
+**Annettu:** a-kohdan suora, b-kohdan kulmakerroin $k = -4{,}9\,\text{kWh}$ astetta kohti ja suoran piste $(T_0;\ E_0) = (0\,{}^\circ\text{C};\ 93\,\text{kWh})$; arvioitava lämpötila $T = -28\,{}^\circ\text{C}$
 **Kysytty:** vuorokauden kulutus $E$ kilowattitunteina ja arvion luotettavuus
 **Periaate:** Suora on malli kulutuksesta. Mitatun alueen ulkopuolinen arvo saadaan jatkamalla suoraa eli ekstrapoloimalla, mikä on perusteltua vain, jos sama malli pätee myös siellä.
 **Kuvaajan lukeminen:** Katkoviivana jatketulta suoralta luetaan lämpötilan $-28\,{}^\circ\text{C}$ kohdalta noin $230\,\text{kWh}$.
@@ -219,7 +219,7 @@ E &= 93\,\text{kWh} \\
 \end{aligned}
 $$
 **Vastaus:** noin $230\,\text{kWh}$ vuorokaudessa, kaksi merkitsevää numeroa kuten kulmakerroin. Arvio on ekstrapolointi $9\,\text{K}$ kylmimmän mittauksen $-19\,{}^\circ\text{C}$ ulkopuolelle. Se pätee, jos lämpöhäviöt kasvavat edelleen suoraan lämpötilaeron mukana; kova tuuli suurentaa kulutusta, ja jos lämmittimien yhteenlaskettu teho on alle noin $9\,\text{kW}$, ne eivät riitä ja sisälämpötila laskee.
-**Järkevyys:** Kulutus on suunnilleen kaksi ja puoli kertaa nollan asteen kulutus, ja keskiteho $230\,\text{kWh} : 24\,\text{h} \approx 9{,}6\,\text{kW}$ on omakotitalon sähkölämmityksen yläpäässä. Esimerkkihinnalla $0{,}20\,\text{€/kWh}$ päivä maksaisi noin $46\,\text{€}$.
+**Järkevyys:** Kulutus on suunnilleen kaksi ja puoli kertaa niin suuri kuin nollassa asteessa, ja keskiteho $230\,\text{kWh} : 24\,\text{h} \approx 9{,}6\,\text{kW}$ on omakotitalon sähkölämmityksen yläpäässä. Esimerkkihinnalla $0{,}20\,\text{€/kWh}$ päivä maksaisi noin $46\,\text{€}$.
 
 ### d)
 **Kysytty:** ulkolämpötila, jossa lämmitystä ei mallin mukaan tarvita, ja miksi se ei ole $21\,{}^\circ\text{C}$
@@ -236,7 +236,7 @@ Lisäksi asukkaat lämmittävät taloa, ja ikkunoista tuleva auringonsäteily li
 - d-kohdassa vastataan, että lämmitys loppuu $21\,{}^\circ\text{C}$:ssa, koska sisällä on silloin sama lämpötila.
 
 ### Hyväksytään myös
-- Kulmakerroin $-4{,}7$…$-5{,}1\,\text{kWh}$ asteelta, kun suora on sovitettu silmämääräisesti pisteiden lomitse, ja sen mukaiset tulokset: b-kohdassa $192$–$216\,\text{W/K}$, c-kohdassa $220$–$240\,\text{kWh}$ ja d-kohdassa $15$–$18\,{}^\circ\text{C}$.
+- Kulmakerroin $-4{,}7$…$-5{,}1\,\text{kWh}$ astetta kohti, kun suora on sovitettu silmämääräisesti pisteiden lomitse, ja sen mukaiset tulokset: b-kohdassa $192$–$216\,\text{W/K}$, c-kohdassa $220$–$240\,\text{kWh}$ ja d-kohdassa $15$–$18\,{}^\circ\text{C}$.
 
 ## fy9-energia-s4
 
@@ -254,7 +254,7 @@ Vuoden keskiarvo ei kuitenkaan riitä, koska sähköä on tuotettava joka hetki 
 
 - *Säädettävyys ja toimitusvarmuus.* Dieselvoimala on säädettävä ja riittää huippuun ($1{,}5\,\text{MW} > 1{,}2\,\text{MW}$). Tuulivoima on sääriippuvaista, eikä akku kata pitkää tyyntä. Kaapeli tuo saarelle koko mantereen verkon säätövoiman, ja sen $5\,\text{MW}$ riittää huippuun.
 - *Päästöt.* Diesel tuottaa noin $2100\,\text{t}$ hiilidioksidia vuodessa (c-kohta). Tuulivoiman elinkaaren päästöt ovat siitä vain pieni osa, ja kaapelin sähkön päästöt riippuvat mantereen tuotantotavoista.
-- *Kuljetus ja häviöt.* Diesel on tuotava laivalla, mikä on kallista ja altis jäätalvelle. Kaapelin siirtohäviö on vain noin $3\,\%$: saaren $3{,}0\,\text{GWh}$:a varten mantereelta lähetetään noin $3{,}1\,\text{GWh}$.
+- *Kuljetus ja häviöt.* Diesel on tuotava laivalla, mikä on kallista, ja jäätalvi voi keskeyttää kuljetukset. Kaapelin siirtohäviö on vain noin $3\,\%$: saaren $3{,}0\,\text{GWh}$:a varten mantereelta lähetetään noin $3{,}1\,\text{GWh}$.
 - *Hinta.* Kaapeli ja tuulivoimalat ovat suuria investointeja, mutta niissä ei ole polttoainekuluja.
 
 Suositus: merikaapeli ja tuulivoimalat yhdessä. Kaapeli takaa sähkön tyynellä ja vie ylijäämän mantereelle, tuulivoima vähentää päästöjä, ja nykyinen dieselvoimala jää varavoimaksi kaapelivian varalle.
@@ -299,7 +299,7 @@ Elinkaaren päästökerroin on siksi muutamia kymmeniä grammoja kilowattituntia
 - *Teho arvokilvestä.* Arvokilven teho on nimellisarvo, ei mitattu, ja todellinen teho riippuu verkkojännitteestä. Jos se olisi $2100\,\text{W}$, hyötysuhteeksi tulisi $87\,\%$; jos yli $2200\,\text{W}$, tulos olisi alle $83\,\%$. Sähköenergia pitäisi mitata energiamittarilla.
 - *Loppulämpötila.* Vesi kiehui eli oli noin $100\,{}^\circ\text{C}$, kun keitin sammui, mutta lämpötila mitattiin vasta kannen avaamisen jälkeen. Mittaus antaa liian pienen lämpötilaeron ja siksi liian pienen hyötysuhteen; $100\,{}^\circ\text{C}$:lla tulos olisi $88\,\%$.
 - *Vesimäärä.* Kannun asteikko on epätarkka. Jos vettä oli $1{,}05\,\text{kg}$, tulos olisi $88\,\%$; jos $0{,}95\,\text{kg}$, se olisi $79\,\%$. Vesi pitäisi punnita.
-- *Kannun lämpeneminen ja höyrystyminen.* Osa energiasta lämmittää kannua ja osa höyrystää vettä kiehumisen aikana. Ne ovat todellisia häviöitä, mutta riippuvat siitä, mitä valmistaja laskee hyödyksi.
+- *Kannun lämpeneminen ja höyrystyminen.* Osa energiasta lämmittää kannua ja osa höyrystää vettä kiehumisen aikana. Ne ovat todellisia häviöitä, mutta se, otetaanko ne huomioon, riippuu siitä, mitä valmistaja laskee hyödyksi.
 
 Myöhään luettu loppulämpötila pienentää tulosta varmasti. Arvokilven teho ja kannun asteikko voivat muuttaa sitä kumpaan suuntaan tahansa: todellinen teho riippuu verkkojännitteestä ja voi olla yli tai alle $2200\,\text{W}$. Todellinen hyötysuhde voi siis hyvin olla lähellä $90\,\%$. Väitteen kumoamiseen tarvitaan mitattu sähköenergia, punnittu vesi ja useita toistoja.
 
@@ -315,7 +315,7 @@ Myöhään luettu loppulämpötila pienentää tulosta varmasti. Arvokilven teho
 Jos hyötysuhde kasvaa vesimäärän kasvaessa, syy on todennäköisesti kannun lämpeneminen: se vie lähes saman energian joka kerta, joten se on suurempi osa pienen vesimäärän energiasta.
 
 ### Yleisiä virheitä
-- a-kohdassa lämpötilaero muutetaan kelvineiksi lisäämällä $273$ kumpaankin lämpötilaan eri tavalla tai käytetään loppulämpötilaa $96\,{}^\circ\text{C}$ lämpötilaerona.
+- a-kohdassa lämpötilaeroon lisätään $273$, vaikka ero on kelvineinä ja celsiusasteina yhtä suuri, tai käytetään loppulämpötilaa $96\,{}^\circ\text{C}$ lämpötilaerona.
 - Aika kirjoitetaan $3{,}5\,\text{min}$:ksi; $3\,\text{min}\ 5\,\text{s}$ on $185\,\text{s}$.
 - b-kohdassa todetaan vain ”mittausvirheitä oli”, nimeämättä virhelähdettä tai sen vaikutuksen suuntaa.
 - c-kohdassa muutetaan samaan aikaan vesimäärää ja keitintä tai lämmitetään eri lämpötiloihin, jolloin vaikutuksia ei voi erottaa.
@@ -375,7 +375,7 @@ $$, sama kuin hyötysuhteiden tulo. Noin neljännes energiasta muuttuu putkissa,
 **Periaate:** Energia säilyy: voimala voi antaa sähkönä enintään sen energian, joka siihen on pumppaamalla varastoitu, ja häviöiden takia vähemmän (luku *Energialajit ja energian säilyminen*). Varasto siirtää energiaa ajassa (luku *Energian siirtäminen: sähkö ja lämpö*).
 **Mallivastaus:** Väite on harhaanjohtava. Pumppuvoimala ei tuota energiaa vaan varastoi sitä: jokaisella täytöllä ja tyhjennyksellä se ottaa verkosta noin $289\,\text{MWh}$ ja antaa takaisin noin $216\,\text{MWh}$, joten noin $73\,\text{MWh}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Voimala on silti hyödyllinen, koska se siirtää energiaa ajassa.
 
-Se täytetään, kun sähköä on tarjolla paljon ja halvalla, esimerkiksi tuulisena yönä, ja se tyhjennetään kulutushuipun aikaan tai tyynellä, kun sähköä on niukasti. Vesivoimana se on myös nopeasti säädettävää tehoa, jota sääriippuvainen tuulivoima tarvitsee rinnalleen. Oikea muotoilu olisi: ”Voimala antaa verkkoon $216\,\text{MWh}$ ottamaansa $289\,\text{MWh}$:a myöhemmin, silloin kun sähköä tarvitaan.”
+Se täytetään, kun sähköä on tarjolla paljon ja halvalla, esimerkiksi tuulisena yönä, ja se tyhjennetään kulutushuipun aikaan tai tyynellä, kun sähköä on niukasti. Vesivoimana se on myös nopeasti säädettävää tehoa, jota sääriippuvainen tuulivoima tarvitsee rinnalleen. Oikea muotoilu olisi: ”Voimala ottaa verkosta $289\,\text{MWh}$ ja antaa takaisin $216\,\text{MWh}$ myöhemmin, silloin kun sähköä tarvitaan.”
 
 ### Yleisiä virheitä
 - a-kohdassa massa lasketaan suoraan tilavuudesta ilman tiheyttä tai kilometrit unohdetaan muuntaa metreiksi.
@@ -564,7 +564,7 @@ $$
 
 ### Hyväksytään myös
 - c-kohdassa kitkavoima kolmella merkitsevällä numerolla, $58{,}8\,\text{N}$, tai todellinen vauhti d-kohdassa kolmella merkitsevällä numerolla, $4{,}71\,\text{m/s}$ ja $5{,}58\,\text{m/s}$.
-- a-kohdassa luettu vastaus suoraan pylväiden summista kuvaajasta, kun mekaanisten energioiden summat näytetään.
+- a-kohdassa vastaus, joka on luettu suoraan kuvaajan pylväistä, kun mekaanisten energioiden summat on kirjoitettu näkyviin.
 
 ## fy9-energia-s9
 
@@ -598,7 +598,7 @@ E_\text{B} &= 0{,}50\,\text{kW} \cdot 90\,\text{h} = 45\,\text{kWh} \\
 C_\text{B} &= 45\,\text{kWh} \cdot 0{,}16\,\text{€/kWh} = 7{,}2\,\text{€}
 \end{aligned}
 $$
-**Vastaus:** A:n sähkö maksaa noin $22\,\text{€}$ ja B:n $7{,}2\,\text{€}$ kahdessa merkitsevässä numerossa.
+**Vastaus:** A:n sähkö maksaa noin $22\,\text{€}$ ja B:n $7{,}2\,\text{€}$ kahden merkitsevän numeron tarkkuudella.
 **Järkevyys:** Hintojen suhde on $22\,\text{€} : 7{,}2\,\text{€} \approx 3$, sama kuin tehojen suhde, koska käyttöaika ja hinta ovat samat. Pattereille kuukauden kustannus kymmenissä euroissa on tuttu suuruusluokka.
 
 ### c)

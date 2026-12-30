@@ -2,7 +2,7 @@
 **Annettu:** jää, $m = 0{,}050\,\text{kg}$, lämpötila $0\,{}^\circ\text{C}$; taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** jään sulamiseen tarvittava lämpömäärä $Q$ kilojouleina
 **Periaate:** Jää on jo sulamislämpötilassaan ja sulaa kokonaan vedeksi, jonka lämpötila on myös $0\,{}^\circ\text{C}$. Lämpötila ei muutu, joten lämpö kuluu vain olomuodon muutokseen, ja sulamislämpö on verrannollinen massaan.
-**Kaava:** $Q = s m$, joten kysytty on suoraan $Q = s m$
+**Kaava:** $Q = s m$, joten kysytty lämpömäärä on suoraan $Q = s m$
 **Muunnokset:** Tulos halutaan kilojouleina ja $s$ on jo kilojouleina kilogrammaa kohti, joten muunnosta ei tarvita.
 **Sijoitus:** $Q = 334\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}050\,\text{kg} = 16{,}7\,\text{kJ}$
 **Vastaus:** $17\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}050\,\text{kg}$.
@@ -12,11 +12,11 @@
 **Annettu:** vesi, $m = 0{,}25\,\text{kg}$, lämpötila $0\,{}^\circ\text{C}$; taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** jäätyessä vapautuva lämpömäärä $Q$ kilojouleina
 **Periaate:** Vesi jäätyy kokonaan jääksi, jonka lämpötila on $0\,{}^\circ\text{C}$, joten lämpötila ei muutu. Jäätyminen on sulamisen vastakohta: vesi luovuttaa saman lämpömäärän $s m$, jonka sama massa jäätä ottaisi sulaessaan.
-**Kaava:** $Q = s m$, joten kysytty on suoraan $Q = s m$
+**Kaava:** $Q = s m$, joten kysytty lämpömäärä on suoraan $Q = s m$
 **Muunnokset:** $s$ on jo kilojouleina kilogrammaa kohti ja vastaus halutaan kilojouleina, joten muunnosta ei tarvita.
 **Sijoitus:** $Q = 334\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}25\,\text{kg} = 83{,}5\,\text{kJ}$
 **Vastaus:** $84\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}25\,\text{kg}$.
-**Järkevyys:** Neljännes kilosta vettä luovuttaa neljänneksen luvusta $334\,\text{kJ}$ eli noin $334\,\text{kJ} / 4 \approx 84\,\text{kJ}$. Sama massa jäätä vaatisi sulaessaan täsmälleen saman lämpömäärän, joten pakastimen on poistettava $84\,\text{kJ}$ vaikka veden lämpötila ei laske.
+**Järkevyys:** Neljännes kilosta vettä luovuttaa neljänneksen luvusta $334\,\text{kJ}$ eli noin $334\,\text{kJ} / 4 \approx 84\,\text{kJ}$. Sama massa jäätä vaatisi sulaessaan täsmälleen saman lämpömäärän, joten pakastimen on poistettava $84\,\text{kJ}$, vaikka veden lämpötila ei laske.
 
 ## fy3-14-L1-03
 **Annettu:** kuvaajasta veden luovuttama lämpö sen jäähtyessä $0\,{}^\circ\text{C}$:seen $Q_\text{v} = 25\,\text{kJ}$, jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvittava lämpö $c_\text{j} m_\text{j} \Delta T_\text{j} = 5\,\text{kJ}$ ja kaiken jään sulattamiseen tarvittava lämpö $s m_\text{j} = 60\,\text{kJ}$; taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -52,7 +52,7 @@ m &= \dfrac{Q}{s}
 **Muunnokset:** Lämpötilan muutos on sama celsiusasteina ja kelvineinä: $\Delta T = 0\,{}^\circ\text{C} - (-12\,{}^\circ\text{C}) = 12\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $Q = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}20\,\text{kg} \cdot 12\,\text{K} = 5040\,\text{J} = 5{,}04\,\text{kJ}$
 **Vastaus:** $5{,}0\,\text{kJ}$, kaksi merkitsevää numeroa, koska massa $0{,}20\,\text{kg}$ ja lämpötilan muutos $0\,{}^\circ\text{C} - (-12\,{}^\circ\text{C}) = 12\,\text{K}$ ovat kahdella numerolla.
-**Järkevyys:** Arvio: $2\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0{,}2\,\text{kg} \cdot 12\,\text{K} \approx 5\,\text{kJ}$. Saman jään sulattaminen vaatisi $334\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}20\,\text{kg} = 66{,}8\,\text{kJ}$, joten lämmitys on vain noin kolmastoistaosa sulamisen energiasta.
+**Järkevyys:** Arvio: $2\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0{,}2\,\text{kg} \cdot 12\,\text{K} \approx 5\,\text{kJ}$. Saman jään sulattaminen vaatisi $334\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}20\,\text{kg} = 66{,}8\,\text{kJ}$, joten lämmittämiseen kuluu vain noin kolmastoistaosa sulattamisen vaatimasta energiasta.
 
 ## fy3-14-L2-01
 **Annettu:** vesi $m_\text{v} = 0{,}35\,\text{kg}$, $T_\text{v} = 30\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}060\,\text{kg}$, $T_\text{j} = 0\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -63,7 +63,7 @@ Q_\text{v} &= s m_\text{j} + c_\text{v} (m_\text{v} + m_\text{j}) T \\
 Q_\text{v} - s m_\text{j} &= c_\text{v} (m_\text{v} + m_\text{j}) T \\
 T &= \dfrac{Q_\text{v} - s m_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}
 \end{aligned}$$, kun $Q_\text{v} > s m_\text{j}$
-**Muunnokset:** Lämpötila on $0\,{}^\circ\text{C}$:sta mitattuna sama kelvineinä ja celsiusasteina, joten $T_\text{v} = 30\,{}^\circ\text{C}$ vastaa $30\,\text{K}$:n laskua. Sulamislämpö $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
+**Muunnokset:** Lämpötilan muutos on sama kelvineinä ja celsiusasteina: kun vesi, jonka lämpötila on $T_\text{v} = 30\,{}^\circ\text{C}$, jäähtyy $0\,{}^\circ\text{C}$:seen, sen lämpötila laskee $30\,\text{K}$. Sulamislämpö $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $Q_\text{v} = 4190 \cdot 0{,}35 \cdot 30\,\text{J} = 43\,995\,\text{J}$ ja $s m_\text{j} = 334\,000 \cdot 0{,}060\,\text{J} = 20\,040\,\text{J}$. Koska $43\,995 > 20\,040$, kaikki jää sulaa. $T = \dfrac{43\,995\,\text{J} - 20\,040\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}41\,\text{kg}} = \dfrac{23\,955\,\text{J}}{1717{,}9\,\tfrac{\text{J}}{\text{K}}} = 13{,}94\,{}^\circ\text{C}$
 **Vastaus:** $14\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska veden massa $0{,}35\,\text{kg}$, sen lämpötila $30\,{}^\circ\text{C}$ ja jään massa $0{,}060\,\text{kg}$ ovat kaikki kahdella numerolla; lämpömäärien erotus $43\,995 - 20\,040$ ei lisää numeroita.
 **Järkevyys:** Tulos on välillä $0\,{}^\circ\text{C}$ ja $30\,{}^\circ\text{C}$. Ilman sulamislämpöä tulos olisi $\dfrac{0{,}35 \cdot 30}{0{,}41} \approx 26\,{}^\circ\text{C}$, joten sulaminen vie noin $85\,\%$ veden luovuttamasta lämmöstä. Energiatase: vesi luovuttaa $$\begin{aligned} &4190 \cdot 0{,}35 \cdot (30 - 13{,}944)\,\text{J} \\ &\approx 23{,}55\,\text{kJ} \end{aligned}$$ ja jää ottaa $$\begin{aligned} &20\,040\,\text{J} + 4190 \cdot 0{,}060 \cdot 13{,}944\,\text{J} \\ &\approx 23{,}55\,\text{kJ} \end{aligned}$$, eli taseet täsmäävät.
@@ -79,7 +79,7 @@ m_\text{j} &= \dfrac{c_\text{v} m_\text{v} \Delta T}{s}
 **Muunnokset:** Lämpötilan lasku on sama kelvineinä: $\Delta T = 18\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 18\,\text{K}$. Sulamislämpö $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ ja lopuksi $1\,\text{kg} = 1000\,\text{g}$.
 **Sijoitus:** $m_\text{j} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}30\,\text{kg} \cdot 18\,\text{K}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = \dfrac{22\,626\,\text{J}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = 0{,}06774\,\text{kg} = 67{,}74\,\text{g}$
 **Vastaus:** $68\,\text{g}$, kaksi merkitsevää numeroa, koska massa $0{,}30\,\text{kg}$ ja lämpötilan muutos $18\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 18\,\text{K}$ ovat kahdella numerolla.
-**Järkevyys:** Arvio: vesi luovuttaa noin $4 \cdot 0{,}3 \cdot 18 \approx 22\,\text{kJ}$, ja $22\,\text{kJ} / 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 0{,}066\,\text{kg}$. Noin $68\,\text{g}$ on kaksi tai kolme jääkuutiota, mikä on vähän verrattuna vesimäärään, koska sulaminen on energiaintensiivistä.
+**Järkevyys:** Arvio: vesi luovuttaa noin $4 \cdot 0{,}3 \cdot 18 \approx 22\,\text{kJ}$, ja $22\,\text{kJ} / 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 0{,}066\,\text{kg}$. Noin $68\,\text{g}$ on kaksi tai kolme jääkuutiota. Se on vesimäärään verrattuna vähän, koska jään sulattaminen vaatii paljon energiaa.
 
 ## fy3-14-L2-03
 **Annettu:** jää $m = 0{,}40\,\text{kg}$, $T_\text{alku} = -10\,{}^\circ\text{C}$, loppu vesi $0\,{}^\circ\text{C}$; teho $P = 800\,\text{W}$; taulukosta $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -151,7 +151,7 @@ m_\text{s} &= \dfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
 ## fy3-14-L3-03
 **Annettu:** vesi $m_\text{v} = 0{,}100\,\text{kg}$, $T_\text{v} = 10{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}500\,\text{kg}$, $T_\text{j} = -40{,}0\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** lopputilan lämpötila $T$ celsiusasteina
-**Periaate:** Astia on eristetty, joten energian säilymislain mukaan sen sisällön kokonaisenergia ei muutu. Vesi voi luovuttaa enintään sen lämmön, joka vapautuu, kun se jäähtyy $0\,{}^\circ\text{C}$:seen ja jäätyy. Jos tämä on vähemmän kuin jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvittava lämpö, kaikki vesi jäätyy ja koko sisältö jää jääksi, jonka lämpötila on alle $0\,{}^\circ\text{C}$.
+**Periaate:** Astia on eristetty, joten energian säilymislain mukaan sen sisällön kokonaisenergia ei muutu. Vesi voi luovuttaa enintään sen lämmön, joka vapautuu, kun se jäähtyy $0\,{}^\circ\text{C}$:seen ja jäätyy. Jos tämä on vähemmän kuin jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvittava lämpö, kaikki vesi jäätyy ja astiassa on lopuksi pelkkää jäätä, jonka lämpötila on alle $0\,{}^\circ\text{C}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
 &\quad + s m_\text{v} + c_\text{j} m_\text{v} (0 - T) \\
@@ -174,7 +174,7 @@ Osoittajan termit ovat $4190\,\text{J}$, $33\,400\,\text{J}$ ja $$\begin{aligned
 $$\begin{aligned} T &= \dfrac{4190\,\text{J} + 33\,400\,\text{J} - 42\,000\,\text{J}}{1260\,\tfrac{\text{J}}{\text{K}}} \\ &= \dfrac{-4410\,\text{J}}{1260\,\tfrac{\text{J}}{\text{K}}} \\ &= -3{,}5\,{}^\circ\text{C} \end{aligned}$$
 
 **Vastaus:** $-3{,}5\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska osoittajan erotus $37\,590 - 42\,000 = -4410\,\text{J}$ tunnetaan vain sadan joulen tarkkuudella (sulamislämpö $334\,000 \cdot 0{,}100 = 33\,400\,\text{J}$ rajoittaa), joten tulokseen jää kaksi numeroa vaikka lähtöarvot ovat kolmella.
-**Järkevyys:** Tulos on alle $0\,{}^\circ\text{C}$ ja yli kylmän jään alkulämpötilan $-40\,{}^\circ\text{C}$, kuten pitääkin. Vaikka jäätä on viisinkertainen massa, lämpötila nousee lähelle $0\,{}^\circ\text{C}$:ta, koska jäätyvä vesi luovuttaa $33{,}4\,\text{kJ}$ eli suurimman osan jään lämmittämiseen tarvittavasta $42\,\text{kJ}$:sta; vain $4{,}4\,\text{kJ}$ jää puuttumaan. Energiatase: jää ottaa $$\begin{aligned} &2100 \cdot 0{,}50 \cdot 36{,}5\,\text{J} \\ &= 38\,325\,\text{J} \end{aligned}$$ ja vesi luovuttaa $$\begin{aligned} &37\,590\,\text{J} + 2100 \cdot 0{,}10 \cdot 3{,}5\,\text{J} \\ &= 38\,325\,\text{J} \end{aligned}$$.
+**Järkevyys:** Tulos on alle $0\,{}^\circ\text{C}$ ja yli kylmän jään alkulämpötilan $-40\,{}^\circ\text{C}$, kuten pitääkin. Vaikka jäätä on viisi kertaa niin paljon kuin vettä, lämpötila nousee lähelle $0\,{}^\circ\text{C}$:ta, koska jäätyvä vesi luovuttaa $33{,}4\,\text{kJ}$ eli suurimman osan jään lämmittämiseen tarvittavasta $42\,\text{kJ}$:sta; vain $4{,}4\,\text{kJ}$ jää puuttumaan. Energiatase: jää ottaa $$\begin{aligned} &2100 \cdot 0{,}50 \cdot 36{,}5\,\text{J} \\ &= 38\,325\,\text{J} \end{aligned}$$ ja vesi luovuttaa $$\begin{aligned} &37\,590\,\text{J} + 2100 \cdot 0{,}10 \cdot 3{,}5\,\text{J} \\ &= 38\,325\,\text{J} \end{aligned}$$.
 
 
 ## fy3-14-L1-06
@@ -259,7 +259,7 @@ $Q_\text{j} = 26\,720\,\text{J} \approx 27\,\text{kJ}$
 
 Väitteet 1, 3 ja 4 ovat tosia. Koska $Q_\text{v} < Q_\text{j}$, kaikki jää ei sula. Sulaneen jään massa on $m_\text{s} = \dfrac{Q_\text{v}}{s}$, eli $m_\text{s} = 0{,}056\,\text{kg}$, ja jäätä jää noin $24\,\text{g}$.
 
-Astiassa on jäätä ja vettä yhtä aikaa, joten lämpötila on $0\,{}^\circ\text{C}$. Väite 2 on epätosi: massojen vertailu ei ratkaise sulamista vaan lämpömäärien vertailu. Väite 5 on epätosi: keskiarvo $\tfrac{18 + 0}{2}\,{}^\circ\text{C} = 9\,{}^\circ\text{C}$ unohtaisi sulamislämmön, ja lopputilan lämpötila on $0\,{}^\circ\text{C}$.
+Astiassa on jäätä ja vettä yhtä aikaa, joten lämpötila on $0\,{}^\circ\text{C}$. Väite 2 on epätosi: sulamista ei ratkaise massojen vaan lämpömäärien vertailu. Väite 5 on epätosi: keskiarvo $\tfrac{18 + 0}{2}\,{}^\circ\text{C} = 9\,{}^\circ\text{C}$ unohtaisi sulamislämmön, ja lopputilan lämpötila on $0\,{}^\circ\text{C}$.
 
 ## fy3-14-L3-04
 **Annettu:** vesi $m_\text{v} = 0{,}200\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}0500\,\text{kg}$; mittaus 1: $T_\text{j} = 0{,}0\,{}^\circ\text{C}$, $T = 8{,}2\,{}^\circ\text{C}$; mittaus 2: $T_\text{j} = -18{,}0\,{}^\circ\text{C}$, $T = 6{,}2\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -297,7 +297,7 @@ $$\begin{aligned} s_2' &= \dfrac{4190 \cdot 4{,}45\,\text{J} - 1890\,\text{J}}{0
 
 **Vastaus:** a) Alkuperäiset tulokset ovat mittaukselle 1 noin $331\,\tfrac{\text{kJ}}{\text{kg}}$ ja mittaukselle 2 noin $373\,\tfrac{\text{kJ}}{\text{kg}}$; jälkimmäinen poikkeaa taulukkoarvosta noin $12\,\%$ ylöspäin.
 
-b) Syy on se, että pakastimesta otetun jään lämmittäminen $0\,{}^\circ\text{C}$:seen vei osan veden luovuttamasta lämmöstä, mutta lasku katsoi sen sulamisen lämmöksi, joten $s$ tuli liian suureksi.
+b) Syy on se, että pakastimesta otetun jään lämmittäminen $0\,{}^\circ\text{C}$:seen vei osan veden luovuttamasta lämmöstä. Laskussa sekin tulkittiin sulattamiseen kuluneeksi lämmöksi, joten $s$ tuli liian suureksi.
 
 c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$, kolme merkitsevää numeroa kuten massoissa ja lämpötilaerossa $23{,}8\,\text{K}$; se poikkeaa taulukkoarvosta alle $1\,\%$.
 
@@ -308,7 +308,7 @@ c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$, kolme merkits
 **Kysytty:** a) rivit, joilla jäätä jää jäljelle, b) jään alkulämpötila $T_\text{j}$, c) pienin veden alkulämpötila $T_\text{v,min}$, jolla kaikki jää sulaa, celsiusasteina
 **Periaate:** Niin kauan kuin astiassa on jäätä ja vettä yhtä aikaa, lopputilan lämpötila on $0\,{}^\circ\text{C}$. Siksi rivit, joilla $T = 0{,}0\,{}^\circ\text{C}$, ovat rivejä, joilla jäätä jäi. Kun lopputilan lämpötila on yli $0\,{}^\circ\text{C}$, kaikki jää on sulanut, ja energian säilymislain mukaan veden luovuttama lämpö kuluu jään lämmittämiseen, sulattamiseen ja sulamisveden lämmittämiseen.
 
-Rajalla $T_\text{v,min}$ veden luovuttama lämpö $c_\text{v} m_\text{v} (T_\text{v,min} - 0\,{}^\circ\text{C})$ on juuri yhtä suuri kuin jään tarvitsema $Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}$. Taulukon riveiltä $T_\text{v} = 10\,{}^\circ\text{C}$ ja $T_\text{v} = 20\,{}^\circ\text{C}$ lopputilan lämpötila on $0{,}0\,{}^\circ\text{C}$, joten niillä jäätä jäi. Riveillä $30$, $40$ ja $60\,{}^\circ\text{C}$ lämpötila on yli $0\,{}^\circ\text{C}$, joten niillä kaikki jää suli.
+Rajalla $T_\text{v,min}$ veden luovuttama lämpö $c_\text{v} m_\text{v} (T_\text{v,min} - 0\,{}^\circ\text{C})$ on juuri yhtä suuri kuin jään tarvitsema $Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}$. Taulukon riveillä $T_\text{v} = 10\,{}^\circ\text{C}$ ja $T_\text{v} = 20\,{}^\circ\text{C}$ lopputilan lämpötila on $0{,}0\,{}^\circ\text{C}$, joten niillä jäätä jäi jäljelle. Riveillä $30$, $40$ ja $60\,{}^\circ\text{C}$ lämpötila on yli $0\,{}^\circ\text{C}$, joten niillä kaikki jää suli.
 
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} \Delta T_\text{v} &= Q_\text{j} \\
@@ -336,7 +336,7 @@ b) Jään lämpötila oli noin $-16\,{}^\circ\text{C}$.
 
 c) Pienin veden alkulämpötila on $29\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska veden alkulämpötila $40\,{}^\circ\text{C}$ on annettu asteen tarkkuudella.
 
-Taulukko on sopusoinnussa: $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$ jäätä jää, ja $30\,{}^\circ\text{C} > 29\,{}^\circ\text{C}$ kaikki jää sulaa pienellä ylijäämällä ($T = 0{,}6\,{}^\circ\text{C}$).
+Taulukko sopii tulokseen: alkulämpötilalla $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$ jäätä jää jäljelle, ja alkulämpötilalla $30\,{}^\circ\text{C} > 29\,{}^\circ\text{C}$ kaikki jää sulaa ja lämpöä jää hieman yli ($T = 0{,}6\,{}^\circ\text{C}$).
 
 **Järkevyys:** Tarkistus riviltä $30\,{}^\circ\text{C}$: $$T = \dfrac{\begin{aligned}4190 \cdot 0{,}300 \cdot 30 \\ - 36\,704{,}4\end{aligned}}{1676}\,{}^\circ\text{C}$$ $$\begin{aligned} &= \dfrac{37\,710 - 36\,704{,}4}{1676}\,{}^\circ\text{C} \\ &= 0{,}60\,{}^\circ\text{C} \end{aligned}$$, mikä on taulukon arvo. Rivi $60\,{}^\circ\text{C}$ antaa saman $Q_\text{j}$:n: $$\begin{aligned} &4190 \cdot 0{,}300 \cdot 60 \\ &- 4190 \cdot 0{,}400 \cdot 23{,}1 \\ &= 75\,420 - 38\,715{,}6 \\ &= 36\,704{,}4\,\text{J} \end{aligned}$$. Jään tarvitsema lämpö on lähes kokonaan sulamista ($33\,400\,\text{J}$), koska jään lämmitys vie vain $3300\,\text{J}$.
 
@@ -347,7 +347,7 @@ Taulukko on sopusoinnussa: $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$ jäät�
 **Kaava:** $Q = sm$
 **Muunnokset:** $m = 80\,\text{g} = 0{,}080\,\text{kg}$
 **Sijoitus:** $Q = 333\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}080\,\text{kg} = 26{,}64\,\text{kJ}$
-**Vastaus:** $Q \approx 27\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $80\,\text{g}$. Arvo $s = 333\,\text{kJ/kg}$ on MAFY-taulukosta (aineiden olomuodon muutokset, vesi); muissa tämän luvun tehtävissä käytetty arvo $334\,\text{kJ/kg}$ poikkeaa siitä alle prosentin, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $Q \approx 27\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $80\,\text{g}$. Arvo $s = 333\,\text{kJ/kg}$ on MAFY-taulukosta (aineiden olomuodon muutokset, vesi); muissa tämän luvun tehtävissä käytetty arvo $334\,\text{kJ/kg}$ poikkeaa siitä alle prosentin, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Karkea arvio: $$\begin{aligned} &330\,\text{kJ/kg} \cdot 0{,}08\,\text{kg} \\ &\approx 26\,\text{kJ} \end{aligned}$$. Sama lämpö lämmittäisi $0{,}25\,\text{kg}$ vettä noin $\dfrac{26{,}6\,\text{kJ}}{4{,}19\,\text{kJ/(kg}\cdot\text{K)} \cdot 0{,}25\,\text{kg}} \approx 25\,\text{K}$, joten jää jäähdyttää juomaa tehokkaasti.
 
 ## fy3-14-L2-09

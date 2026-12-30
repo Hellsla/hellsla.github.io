@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 103019b7498e0ce4
+CONTENT-HASH: 5b0486fba12d7ecc
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: sim-390, figures 1-4 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash). Re-shot after the mid-review commit added a sentence to the Johtopäätös prompt; new stage-tutki-390 and sim-390 opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+Muuttunut kysymysvirke (lesson.md); teksti.

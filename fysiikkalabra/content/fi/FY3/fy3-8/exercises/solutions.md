@@ -11,7 +11,7 @@
 ## fy3-8-L1-02
 **Annettu:** alumiinijohto, $l_0 = 50{,}0\,\text{m}$, $T_0 = 18\,{}^\circ\text{C}$, $T = -27\,{}^\circ\text{C}$, $\alpha = 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** pituuden muutos $\Delta l$ etumerkkeineen millimetreinä
-**Periaate:** Jäähtyessään hiukkasten värähtely heikkenee ja niiden keskimääräinen etäisyys pienenee, joten johto lyhenee. Johdon olomuoto ei muutu, joten sama kaava $\Delta l = \alpha l_0 \Delta T$ kuvaa sekä lämpenemistä että jäähtymistä, ja negatiivinen $\Delta T$ antaa negatiivisen $\Delta l$:n.
+**Periaate:** Kun johto jäähtyy, sen hiukkasten värähtely heikkenee ja niiden keskimääräinen etäisyys pienenee, joten johto lyhenee. Johdon olomuoto ei muutu, joten sama kaava $\Delta l = \alpha l_0 \Delta T$ kuvaa sekä lämpenemistä että jäähtymistä, ja negatiivinen $\Delta T$ antaa negatiivisen $\Delta l$:n.
 **Kaava:** $\Delta l = \alpha l_0 \Delta T$, missä $\Delta T = T - T_0$ (loppu miinus alku).
 **Muunnokset:** Lämpötilan muutos on sama kelvineinä: $\Delta T = -27\,{}^\circ\text{C} - 18\,{}^\circ\text{C} = -45\,\text{K}$. Tulos tulee metreinä, ja $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:** $\Delta l = 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 50{,}0\,\text{m} \cdot (-45\,\text{K}) = -0{,}05175\,\text{m} = -51{,}75\,\text{mm}$
@@ -31,12 +31,12 @@
 ## fy3-8-L1-04
 **Annettu:** vesi, $V_0 = 200{,}0\,\textsf{l}$, $T_0 = 12\,{}^\circ\text{C}$, $T = 32\,{}^\circ\text{C}$, $\gamma = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** veden tilavuuden kasvu $\Delta V$ litroina
-**Periaate:** Neste laajenee kaikkiin suuntiin, joten sen tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen. Vesi pysyy nesteenä alle $100\,{}^\circ\text{C}$:ssa, joten tilavuuden lämpötilakerroin $\gamma$ kuvaa tilannetta. Säiliö ei rajoita laajenemista, koska kyse on vain veden tilavuuden kasvusta.
+**Periaate:** Neste laajenee kaikkiin suuntiin, joten sen tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen. Vesi pysyy nesteenä alle $100\,{}^\circ\text{C}$:n lämpötilassa, joten tilavuuden lämpötilakerroin $\gamma$ kuvaa tilannetta. Säiliö ei rajoita laajenemista, koska kyse on vain veden tilavuuden kasvusta.
 **Kaava:** $\Delta V = \gamma V_0 \Delta T$, missä $\Delta T = T - T_0$.
 **Muunnokset:** $\Delta T = 32\,{}^\circ\text{C} - 12\,{}^\circ\text{C} = 20\,\text{K}$, sama kelvineinä. Litroja ei tarvitse muuntaa, koska $V_0$ on litroina ja myös $\Delta V$ tulee litroina.
 **Sijoitus:** $\Delta V = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 200{,}0\,\textsf{l} \cdot 20\,\text{K} = 0{,}84\,\textsf{l}$
 **Vastaus:** $\Delta V = 0{,}84\,\textsf{l}$, kaksi merkitsevää numeroa. Rajoittava tieto on $\gamma = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ (kaksi numeroa); tilavuus $200{,}0\,\textsf{l}$ on neljän numeron arvo ja kokonaisasteiden erotus $\Delta T = 20\,\text{K}$ kahden numeron arvo, joten kumpikaan ei rajoita enempää.
-**Järkevyys:** Suhteellinen kasvu on $\gamma \Delta T = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 0{,}42\,\%$, ja $0{,}42\,\%$ luvusta $200{,}0\,\textsf{l}$ on $0{,}84\,\textsf{l}$. Kasvu on positiivinen, koska vesi lämpenee. Täyteen suljettuun säiliöön lähes litra lisää ei mahtuisi, joten säiliössä on ylivuoto tai ilmatilaa.
+**Järkevyys:** Suhteellinen kasvu on $\gamma \Delta T = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 0{,}42\,\%$, ja $0{,}42\,\%$ luvusta $200{,}0\,\textsf{l}$ on $0{,}84\,\textsf{l}$. Kasvu on positiivinen, koska vesi lämpenee. Vesi tarvitsee lähes litran lisää tilaa, joten säiliössä on ylivuoto tai ilmatilaa.
 
 ## fy3-8-L1-05
 **Annettu:** tavallinen lasi, leveys $l_0 = 1{,}5\,\text{m}$, $T_0 = 20\,{}^\circ\text{C}$, $T = 45\,{}^\circ\text{C}$, $\alpha = 9{,}0 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
@@ -59,7 +59,7 @@ $$
 **Muunnokset:** $\Delta l = 50{,}0\,\text{mm} = 0{,}0500\,\text{m}$, jotta tulos tulee metreinä. $\Delta T = 90\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä.
 **Sijoitus:** $l_0 = \dfrac{0{,}0500\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = \dfrac{0{,}0500\,\text{m}}{9{,}6 \cdot 10^{-4}} = 52{,}083\,\text{m}$
 **Vastaus:** $l_0 \approx 52\,\text{m}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ ja kokonaisasteiden erotus $\Delta T = 80\,\text{K}$ (kumpikin kaksi numeroa); sallittu muutos $50{,}0\,\text{mm}$ on kolmen numeron arvo eikä rajoita.
-**Järkevyys:** Tarkistus eteenpäin: $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 52\,\text{m} \cdot 80\,\text{K} = 0{,}0499\,\text{m} \approx 50\,\text{mm}$. Suuri sallittu muutos tai pieni lämpötilaero sallisi pidemmän putken, joten tulos kulkee oikeaan suuntaan. Jos millimetrejä ei muuntaisi metreiksi, tulos olisi tuhat kertaa liian suuri.
+**Järkevyys:** Tarkistus eteenpäin: $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 52\,\text{m} \cdot 80\,\text{K} = 0{,}0499\,\text{m} \approx 50\,\text{mm}$. Jos sallittu muutos olisi suurempi tai lämpötilaero pienempi, putki voisi olla pidempi, joten kaava toimii oikeaan suuntaan. Jos millimetrejä ei muuntaisi metreiksi, tulos olisi tuhat kertaa liian suuri.
 
 ## fy3-8-L2-02
 **Annettu:** teräksinen kahvakuula, $V_0 = 2{,}0\,\text{dm}^3$, $T_0 = -22\,{}^\circ\text{C}$, $T = 20\,{}^\circ\text{C}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
@@ -84,10 +84,10 @@ $$
 T &= T_0 + \Delta T
 \end{aligned}
 $$
-**Muunnokset:** $\Delta l = 7{,}2\,\text{mm} = 0{,}0072\,\text{m}$, jotta pituudet ovat samassa yksikössä. Lämpötilan muutos $\Delta T$ saadaan kelvineinä, ja se on sama kuin celsiusasteissa, joten se lisätään suoraan lämpötilaan $T_0$.
+**Muunnokset:** $\Delta l = 7{,}2\,\text{mm} = 0{,}0072\,\text{m}$, jotta pituudet ovat samassa yksikössä. Lämpötilan muutos $\Delta T$ saadaan kelvineinä, ja se on sama celsiusasteina, joten se lisätään suoraan lämpötilaan $T_0$.
 **Sijoitus:** $\Delta T = \dfrac{0{,}0072\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m}} = \dfrac{0{,}0072\,\text{m}}{3{,}0 \cdot 10^{-4}\,\text{m/K}} = 24\,\text{K}$, ja $T = 12\,{}^\circ\text{C} + 24\,\text{K} = 36\,{}^\circ\text{C}$.
 **Vastaus:** $T = 36\,{}^\circ\text{C}$, kaksi merkitsevää numeroa. Lämpötilan muutoksen $\Delta T = 24\,\text{K}$ numeroita rajoittavat rako $7{,}2\,\text{mm}$ ja kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (kumpikin kaksi numeroa; pituus $25{,}0\,\text{m}$ on kolmen). Summa $12\,{}^\circ\text{C} + 24\,\text{K}$ on kokonaisasteina, joten $36\,{}^\circ\text{C}$ säilyttää nuo kaksi numeroa.
-**Järkevyys:** Tarkistus: $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 24\,\text{K} = 7{,}2\,\text{mm}$, joten kisko täyttää raon. Lämpötila on yli alkulämpötilan, koska kisko pitenee vain lämmetessään. Tumma kisko kuumenee helteellä helposti yli $36\,{}^\circ\text{C}$:n. Myös naapurikisko pitenee, mutta kumpikin kisko pitenee kumpaankin suuntaansa: raon kumpikin reuna liikkuu $\tfrac{1}{2}\Delta l$, joten rakoa kohti tulee yhteensä yhden kiskon pidennys $\Delta l$, ja tehtävän oletus pätee.
+**Järkevyys:** Tarkistus: $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 24\,\text{K} = 7{,}2\,\text{mm}$, joten kisko täyttää raon. Lämpötila on korkeampi kuin alkulämpötila, koska kisko pitenee vain lämmetessään. Tumma kisko kuumenee helteellä helposti yli $36\,{}^\circ\text{C}$:n. Myös naapurikisko pitenee, mutta kumpikin kisko pitenee kumpaankin suuntaansa: raon kumpikin reuna liikkuu $\tfrac{1}{2}\Delta l$, joten rakoa kohti tulee yhteensä yhden kiskon pidennys $\Delta l$, ja tehtävän oletus pätee.
 
 ## fy3-8-L2-04
 **Annettu:** metallipalkki, $l_0 = 5{,}00\,\text{m}$ lämpötilassa $20\,{}^\circ\text{C}$; pituuden muutos lämpötilan funktiona kuvaajassa; taulukosta $\alpha_\text{teräs} = 12$, $\alpha_\text{alumiini} = 23$, $\alpha_\text{kupari} = 17$ (yksikössä $10^{-6}\,\tfrac{1}{\text{K}}$)
@@ -101,7 +101,7 @@ $$
 **Muunnokset:** $\Delta l = 3{,}0\,\text{mm} = 0{,}0030\,\text{m}$, jotta yksiköt supistuvat. Lämpötilan muutos on sama celsiusasteina ja kelvineinä. Tulos ilmoitetaan yksikössä $10^{-6}\,\tfrac{1}{\text{K}}$, joten kerroin $10^{-6}$ jätetään yksikköön.
 **Sijoitus:** $\alpha = \dfrac{0{,}0030\,\text{m}}{5{,}00\,\text{m} \cdot 50\,\text{K}} = \dfrac{0{,}0030}{250}\,\tfrac{1}{\text{K}} = 0{,}000012\,\tfrac{1}{\text{K}} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
 **Vastaus:** $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, joten palkki on terästä. Kaksi merkitsevää numeroa, koska pituuden muutos $3{,}0\,\text{mm}$ on luettu kahdella numerolla. Arvot luetaan tarkasti ruudukosta, joten hyväksytään $11{,}6\ldots12{,}4$.
-**Järkevyys:** Yksiköt: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Vertailu taulukkoon: alumiinipalkki pitenisi $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5{,}00\,\text{m} \cdot 50\,\text{K} = 5{,}75\,\text{mm}$ ja kuparipalkki $4{,}25\,\text{mm}$, joten vain teräs antaa luetun $3{,}0\,\text{mm}$. Millimetrin murto-osa metriä kohti on tyypillistä metalleille.
+**Järkevyys:** Yksiköt: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Vertailu taulukkoon: alumiinipalkki pitenisi $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5{,}00\,\text{m} \cdot 50\,\text{K} = 5{,}75\,\text{mm}$ ja kuparipalkki $4{,}25\,\text{mm}$, joten vain teräs antaa luetun $3{,}0\,\text{mm}$. Metalleille on tyypillistä, että metrin pituinen kappale pitenee tällaisella lämpötilan muutoksella vain noin millimetrin.
 
 ## fy3-8-L2-08
 **Kysytty:** miten pituuden muutos $\Delta l$ muuttuu sauvasta A sauvaan B siirryttäessä
@@ -119,7 +119,7 @@ Arvio: jos kerroin on noin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, sauva A pite
 ## fy3-8-L3-01
 **Annettu:** teräksinen hammaspyörä, reiän halkaisija $d_0 = 75{,}000\,\text{mm}$ lämpötilassa $T_0 = 20\,{}^\circ\text{C}$, akselin halkaisija $d = 75{,}090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** pienin lämpötila $T$, jossa reikä on vähintään akselin kokoinen
-**Periaate:** Tasaisesti lämpenevä metallikappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa, myös reikä. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa $\Delta d = \alpha d_0 \Delta T$ kuin pituuden. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$, mutta akseli on tiellä, ja pyörä puristuu kiinni.
+**Periaate:** Tasaisesti lämpenevän metallikappaleen kaikki mitat kasvavat samassa suhteessa, aivan kuin valokuvaa suurennettaisiin. Myös reikä suurenee. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa $\Delta d = \alpha d_0 \Delta T$ kuin pituuden muutos. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Kun pyörä jäähtyy, reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$, mutta akseli on tiellä, ja pyörä puristuu kiinni.
 **Kaava:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T
@@ -161,7 +161,7 @@ $$
 **Muunnokset:** $V_0 = 20{,}0\,\textsf{l} = 20\,000\,\text{cm}^3$, koska $1\,\textsf{l} = 1000\,\text{cm}^3$. $\Delta T = 35\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 25\,\text{K}$, sama kelvineinä.
 **Sijoitus:** $$\begin{aligned} \Delta V_\text{bensiini} &= 0{,}95 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 20\,000\,\text{cm}^3 \cdot 25\,\text{K} \\ &= 475\,\text{cm}^3 \end{aligned}$$ ja $$\begin{aligned} \Delta V_\text{kanisteri} &= 3 \cdot 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 20\,000\,\text{cm}^3 \cdot 25\,\text{K} \\ &= 18\,\text{cm}^3 \end{aligned}$$. Siis $\Delta V_\text{yli} = 475\,\text{cm}^3 - 18\,\text{cm}^3 = 457\,\text{cm}^3$.
 **Vastaus:** $\Delta V_\text{yli} \approx 460\,\text{cm}^3$, kaksi merkitsevää numeroa. Bensiinin kasvu $475\,\text{cm}^3$ on rajoitettu kertoimella $\gamma = 0{,}95 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ (kaksi numeroa), joten se tunnetaan vain kymmenien kuutiosenttimetrien tarkkuudella. Erotuksessa $475 - 18$ vähemmän tarkka luku määrää desimaalit, joten tulos pyöristetään kymmeniin: $460\,\text{cm}^3$. Teräksen $\alpha$ ja tilavuus $20{,}0\,\textsf{l}$ vaikuttavat vain pieneen $18\,\text{cm}^3$:n osaan.
-**Järkevyys:** Bensiinin kasvu on $$\begin{aligned} &0{,}95 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 25\,\text{K} \\ &= 2{,}4\,\% \end{aligned}$$ ja kanisterin vain $0{,}09\,\%$, joten erotus on lähes koko bensiinin kasvu, noin $0{,}46\,\textsf{l}$. Kanisterin laajeneminen ei riitä kompensoimaan, koska bensiinin $\gamma$ on yli 25 kertaa teräksen $\gamma$. Siksi kanisteriin jätetään ilmatilaa.
+**Järkevyys:** Bensiinin kasvu on $$\begin{aligned} &0{,}95 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 25\,\text{K} \\ &= 2{,}4\,\% \end{aligned}$$ ja kanisterin vain $0{,}09\,\%$, joten erotus on lähes koko bensiinin kasvu, noin $0{,}46\,\textsf{l}$. Kanisterin laajeneminen ei riitä kompensoimaan, koska bensiinin $\gamma$ on yli 25 kertaa niin suuri kuin teräksen $\gamma$. Siksi kanisteriin jätetään ilmatilaa.
 
 ## fy3-8-L1-06
 **Kysytty:** miksi kuuma vesi auttaa irrottamaan tiukan teräskannen lasipurkista
@@ -171,18 +171,18 @@ $$
 ## fy3-8-L1-07
 **Kysytty:** mikä kolmesta näytteestä (teräs, vesi, ilma) laajenee suhteellisesti eniten, kun lämpötila nousee $10\,\text{K}$, ja miksi
 **Periaate:** Suhteellinen tilavuuden kasvu on $\dfrac{\Delta V}{V_0} = \gamma \Delta T$, ja kaikilla näytteillä $\Delta T$ on sama, joten ero tulee lämpötilakertoimesta $\gamma$. Kertoimen suuruus kertoo, kuinka tiukasti hiukkaset ovat sitoutuneet toisiinsa: kiinteässä aineessa tiukimmin, kaasussa löyhimmin.
-**Mallivastaus:** Ilma laajenee eniten, koska kaasun hiukkasia sitovat toisiinsa vain heikot vuorovaikutukset ja hiukkasvälit kasvavat helposti. Taulukon mukaan ilman $\gamma = 3{,}4 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ on noin 16 kertaa veden $0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ ja noin 90 kertaa teräksen $\gamma \approx 3\alpha = 36 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$. Sama lämpötilan muutos ei siis laajenna kaikkia yhtä paljon, ja kiinteä aine laajenee vähiten.
+**Mallivastaus:** Ilma laajenee eniten, koska kaasun hiukkasia sitovat toisiinsa vain heikot vuorovaikutukset ja hiukkasvälit kasvavat helposti. Taulukon mukaan ilman $\gamma = 3{,}4 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ on noin 16 kertaa niin suuri kuin veden $0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ ja noin 90 kertaa niin suuri kuin teräksen $\gamma \approx 3\alpha = 36 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$. Sama lämpötilan muutos ei siis laajenna kaikkia yhtä paljon, ja kiinteä aine laajenee vähiten.
 
 ## fy3-8-L1-08
 **Annettu:** alumiinitanko, $l_0 = 2{,}0\,\text{m}$, $T_0 = 15\,{}^\circ\text{C}$, $T = 65\,{}^\circ\text{C}$, $\alpha = 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
-**Kysytty:** tangon pituuden muutos $\Delta l$ millimetreinä (oppilaan laskun virhe)
-**Periaate:** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan **muutokseen**, ei lopulliseen lämpötilaan. Oppilas sijoitti kaavaan loppulämpötilan $65$ lämpötilan muutoksen sijaan.
+**Kysytty:** tangon pituuden muutos $\Delta l$ millimetreinä (opiskelijan laskun virhe)
+**Periaate:** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan **muutokseen**, ei lopulliseen lämpötilaan. Opiskelija sijoitti kaavaan loppulämpötilan $65$ lämpötilan muutoksen sijaan.
 **Kaava:** $\Delta l = \alpha l_0 \Delta T$, missä $\Delta T = T - T_0$. Kysytty $\Delta l$ on jo yksin vasemmalla puolella.
 **Muunnokset:** Lämpötilan muutos on sama celsiusasteina ja kelvineinä: $\Delta T = 65\,{}^\circ\text{C} - 15\,{}^\circ\text{C} = 50\,\text{K}$. Pituus on metreinä, joten $\Delta l$ tulee metreinä; lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:**
 $$\begin{aligned} \Delta l &= 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 2{,}0\,\text{m} \cdot 50\,\text{K} \\ &= 0{,}0023\,\text{m} \\ &= 2{,}3\,\text{mm} \end{aligned}$$
 **Vastaus:** $\Delta l = 2{,}3\,\text{mm}$, kaksi merkitsevää numeroa kuten annetuissa tiedoissa.
-**Järkevyys:** Oppilaan tulos $3{,}0\,\text{mm}$ syntyi kertoimella $65$ eikä $50$, joten se on $\tfrac{65}{50} = 1{,}3$-kertainen eli $30\,\%$ liian suuri. Jos tanko olisi lämmitetty $0\,{}^\circ\text{C}$:sta $65\,{}^\circ\text{C}$:seen, oppilaan luku olisi ollut oikein. Tangon suhteellinen pituuden muutos $\alpha \Delta T = 0{,}12\,\%$ on metallille tyypillinen.
+**Järkevyys:** Opiskelijan tulos $3{,}0\,\text{mm}$ syntyi kertoimella $65$ eikä $50$, joten se on $\tfrac{65}{50} = 1{,}3$-kertainen eli $30\,\%$ liian suuri. Jos tanko olisi lämmitetty $0\,{}^\circ\text{C}$:sta $65\,{}^\circ\text{C}$:seen, opiskelijan luku olisi ollut oikein. Tangon suhteellinen pituuden muutos $\alpha \Delta T = 0{,}12\,\%$ on metallille tyypillinen.
 
 ## fy3-8-L2-05
 **Annettu:** $1{,}000\,\text{kg}$ vettä: tilavuus lämpötilassa $4\,{}^\circ\text{C}$ on $V_4 = 1{,}00003\,\text{dm}^3$ ja lämpötilassa $10\,{}^\circ\text{C}$ $V_{10} = 1{,}00030\,\text{dm}^3$; pienin taulukon tilavuus on $1{,}00003\,\text{dm}^3$
@@ -215,7 +215,7 @@ Syksyllä järven pintavesi jäähtyy, tihenee ja vajoaa, kunnes koko vesi on no
 
 **Kysytty:** a) $\alpha$ yksikössä $10^{-6}\,\tfrac{1}{\text{K}}$; b) sauvan aine ja miksi pisteet eivät ole täsmälleen suoralla
 
-**Periaate:** Sauva pitenee verrannollisesti lämpötilan muutokseen ja alkupituuteen, ja kerroin $\alpha$ on aineelle ominainen. Suora pisteiden läpi kertoo muutoksen jokaista kelviniä kohti, ja sama ominaisuus antaa kertoimen.
+**Periaate:** Sauva pitenee verrannollisesti lämpötilan muutokseen ja alkupituuteen, ja kerroin $\alpha$ on aineelle ominainen. Pisteiden kautta kulkevan suoran kulmakerroin kertoo pituuden muutoksen yhtä kelviniä kohti, ja kun se jaetaan alkupituudella, saadaan lämpötilakerroin.
 
 **Taulukon lukeminen:** Ensimmäisestä pisteestä viimeiseen lämpötila muuttuu $\Delta T = 80\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 60\,\text{K}$ ja pituus $\Delta l = 1{,}10\,\text{mm}$.
 
@@ -261,7 +261,7 @@ Pieni muutos mitataan välineellä, joka lukee sadasosamillimetrin, kuten mittak
 **Annettu:** teräskiskot, $l_0 = 25{,}0\,\text{m}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu); kiskon lämpötila talven alin $T_\text{min} = -32\,{}^\circ\text{C}$, asennus $T_\text{as} = 8\,{}^\circ\text{C}$, kesän ylin $T_\text{max} = 52\,{}^\circ\text{C}$ (esimerkkiaineisto); rako ei saa sulkeutua, eikä se saa ylittää talvella $30\,\text{mm}$:ä
 **Kysytty:** a) pienin asennusrako $g_\text{min}$; b) suurin asennusrako $g_\text{max}$; c) miksi rako $15\,\text{mm}$ kelpaa asennuslämpötilassa mutta ei talvipakkasella
 **Periaate:** Raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos, $\Delta l = \alpha l_0 \Delta T$. Kesällä kisko pitenee ja rako kapenee, joten asennusraon on oltava vähintään tämä muutos. Talvella kisko lyhenee ja rako levenee, joten asennusrako lisättynä talven muutoksella saa olla enintään $30\,\text{mm}$.
-**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpenemisen lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Jäähtymisen muutos asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
+**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Lämpötilan lasku asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\
 g_\text{min} &= \Delta l_\text{kesä} \\
 &= \alpha l_0 \Delta T_\text{kesä} \\
@@ -278,7 +278,7 @@ b) Talven muutos on $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m
 
 Mallivastaus c): rako $15\,\text{mm}$ on välillä $13{,}2\,\text{mm} \ldots 18\,\text{mm}$, joten se kelpaa asennettaessa lämpötilassa $8\,{}^\circ\text{C}$: kesällä rakoa jää $15\,\text{mm} - 13{,}2\,\text{mm} = 1{,}8\,\text{mm}$ ja talvella se on $$\begin{aligned} &15\,\text{mm} + 12{,}0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
 
-Jos kiskot asennettaisiin pakkasella $-32\,{}^\circ\text{C}$ samalla raolla, kisko lämpenisi kesään $\Delta T = 84\,\text{K}$ ja pidentyisi $$\begin{aligned} &12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 84\,\text{K} \\ &= 25{,}2\,\text{mm} \end{aligned}$$.
+Jos kiskot asennettaisiin pakkasella $-32\,{}^\circ\text{C}$ samalla raolla, kisko lämpenisi kesään mennessä $\Delta T = 84\,\text{K}$ ja pidentyisi $$\begin{aligned} &12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 84\,\text{K} \\ &= 25{,}2\,\text{mm} \end{aligned}$$.
 
 Se on enemmän kuin rako $15\,\text{mm}$, joten rako sulkeutuisi ja kiskot puristuisivat vastakkain. Asennusrako riippuu siis asennuslämpötilasta.
 **Järkevyys:** Koko vuoden muutos on $$\begin{aligned} &12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 84\,\text{K} \\ &= 25{,}2\,\text{mm} \end{aligned}$$, ja se on summa $13{,}2\,\text{mm} + 12{,}0\,\text{mm}$, joten välin leveys $$\begin{aligned} &g_\text{max} - g_\text{min} \\ &= 18\,\text{mm} - 13{,}2\,\text{mm} \\ &= 4{,}8\,\text{mm} \\ &= 30\,\text{mm} - 25{,}2\,\text{mm} \end{aligned}$$ täsmää. Käytännössä rako valitaan välin keskeltä, noin $15\,\text{mm}$, ja pitkät kiskot hitsataan nykyään yhteen ilman rakoa.
@@ -306,7 +306,7 @@ Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}
 
 Pallon laajeneminen on siis pieni mutta ei mitätön korjaus.
 
-Mallivastaus c): vedellä $\gamma = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ tilavuuden kasvu olisi $4{,}2\,\text{mm}^3$, josta pallon osuus $0{,}54\,\text{mm}^3$ jättää $3{,}66\,\text{mm}^3$ eli nousuksi vain $12{,}9\,\text{mm}$. Se on alle viidesosa etanolin noususta, joten asteikko olisi tiheä ja lukemisen epätarkkuus suuri.
+Mallivastaus c): vedellä $\gamma = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ tilavuuden kasvu olisi $4{,}2\,\text{mm}^3$. Kun siitä vähennetään pallon tilavuuden kasvu $0{,}54\,\text{mm}^3$, jäljelle jää $3{,}66\,\text{mm}^3$, ja pylväs nousee vain $12{,}9\,\text{mm}$. Se on alle viidesosa etanolin noususta, joten asteikko olisi tiheä ja lukemisen epätarkkuus suuri.
 
 Lisäksi vesi kutistuu välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ ja jäätyy, joten pylväs ei toimisi kylmässä oikein.
 **Järkevyys:** Asteikossa yhden kelvinin väli on $\dfrac{75{,}9\,\text{mm}}{20\,\text{K}} = 3{,}8\,\tfrac{\text{mm}}{\text{K}}$, joten yhden asteen lukeminen onnistuu, ja pylvään pituus $76\,\text{mm}$ mahtuu tavalliseen lämpömittariin. Etanolin suhteellinen tilavuuden kasvu on $1{,}1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2{,}2\,\%$, ja pallon vain $0{,}054\,\%$, joten pallon vaikutus on pieni kuten tulos osoittaa.
@@ -318,8 +318,8 @@ Lisäksi vesi kutistuu välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}
 **Kaava:** $\Delta l = \alpha l_0 \Delta T$
 **Muunnokset:** Lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:** $\Delta l = 12 \cdot 10^{-6}\,\dfrac{1}{\text{K}} \cdot 25\,\text{m} \cdot 50\,\text{K} = 0{,}015\,\text{m} = 15\,\text{mm}$
-**Vastaus:** $15\,\text{mm}$, kaksi merkitsevää numeroa kuten tiedoissa $25\,\text{m}$ ja $50\,\text{K}$. Kertoimen $12 \cdot 10^{-6}\,\text{1/K}$ arvo on MAFY-taulukosta; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Teräspalkki pitenee noin $1{,}2\,\text{mm}$ metriä kohti, kun lämpötila nousee $100\,\text{K}$, eli $0{,}6\,\text{mm}$ metriä kohti $50\,\text{K}$:lla. Kertaa $25\,\text{m}$ antaa $15\,\text{mm}$. Tulos on järkevä, ja se selittää, miksi kiskojen väliin jätetään liikuntasauma.
+**Vastaus:** $15\,\text{mm}$, kaksi merkitsevää numeroa kuten tiedoissa $25\,\text{m}$ ja $50\,\text{K}$. Kertoimen $12 \cdot 10^{-6}\,\text{1/K}$ arvo on MAFY-taulukosta; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
+**Järkevyys:** Teräspalkki pitenee noin $1{,}2\,\text{mm}$ metriä kohti, kun lämpötila nousee $100\,\text{K}$, eli $0{,}6\,\text{mm}$ metriä kohti $50\,\text{K}$:lla. $25\,\text{m}$:n kisko pitenee siis $15\,\text{mm}$. Tulos on järkevä, ja se selittää, miksi kiskojen väliin jätetään liikuntasauma.
 
 ## fy3-8-L2-09
 **Annettu:** pituuden muutos $\Delta l = 2{,}0\,\text{mm}$ alkulämpötilasta $20\,{}^\circ\text{C}$ alkaen; $(T,\Delta l)$-kuvaaja
@@ -336,7 +336,7 @@ $$
 **Muunnokset:** Ei tarvita: kaikki pituudet ovat millimetreinä ja lämpötilan muutokset kelvineinä.
 **Sijoitus:** $k = \dfrac{3{,}0\,\text{mm}}{50\,\text{K}} = 0{,}060\,\dfrac{\text{mm}}{\text{K}}$, joten $\Delta T = \dfrac{2{,}0\,\text{mm}}{0{,}060\,\text{mm/K}} = 33{,}3\,\text{K}$ ja $T = 20\,{}^\circ\text{C} + 33{,}3\,\text{K} = 53{,}3\,{}^\circ\text{C}$
 **Vastaus:** $53\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten tiedossa $2{,}0\,\text{mm}$. Lämpötilan voi lukea myös suoraan kuvaajasta korkeudelta $2{,}0\,\text{mm}$. Lukemistarkkuuden vuoksi hyväksytään $51{,}7\ldots54{,}9\,{}^\circ\text{C}$.
-**Järkevyys:** Pituuden muutos $2{,}0\,\text{mm}$ on kaksi kolmasosaa koko muutoksesta $3{,}0\,\text{mm}$, joten lämpötilan pitää olla kaksi kolmasosaa tietä $20\,{}^\circ\text{C}$:sta $70\,{}^\circ\text{C}$:seen: $20 + \dfrac{2}{3} \cdot 50 \approx 53\,{}^\circ\text{C}$. Tulos on mitatulla välillä $20\ldots70\,{}^\circ\text{C}$.
+**Järkevyys:** Pituuden muutos $2{,}0\,\text{mm}$ on kaksi kolmasosaa koko muutoksesta $3{,}0\,\text{mm}$, joten myös lämpötila on noussut kaksi kolmasosaa lämpötilojen $20\,{}^\circ\text{C}$ ja $70\,{}^\circ\text{C}$ välistä: $20 + \dfrac{2}{3} \cdot 50 \approx 53\,{}^\circ\text{C}$. Tulos on mitatulla välillä $20\ldots70\,{}^\circ\text{C}$.
 
 ## fy3-8-L2-10
 **Annettu:** lähteestä (luettu 16. marraskuuta 2026): kuvaaja alkaa vuoden 1993 alusta arvosta $0\,\text{mm}$; viimeisin mittaus on lokakuulta 2026, ja sen arvo on $115{,}8\,\text{mm}$ (epävarmuus $\pm 4{,}0\,\text{mm}$); noususta noin kaksi kolmasosaa johtuu sulavasta mannerjäästä ja noin yksi kolmasosa meriveden lämpenemisestä. Tehtävästä: $h_0 = 1000\,\text{m}$, $\Delta T = 0{,}30\,{}^\circ\text{C}$, $\gamma = 2{,}0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$, poikkipinta-ala $A$ vakio

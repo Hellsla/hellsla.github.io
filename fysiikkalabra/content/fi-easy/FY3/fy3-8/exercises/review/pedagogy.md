@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8d0e735746d04f39
+CONTENT-HASH: 20a03a0400c91d0c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "lämpötilan muutos on kolminkertainen" on selkeä ja vastaa suhdetta 30 K : 10 K = 3 samassa ratkaisussa.
-- Judged from the packet diff and the surrounding solution; captures not opened.
+Ratkaisun L2-04 uusi järkevyyslause; lyhyt ja selvä.

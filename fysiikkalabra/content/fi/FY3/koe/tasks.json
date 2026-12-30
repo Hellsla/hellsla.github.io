@@ -152,7 +152,7 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Suljetussa jäykässä terässäiliössä on kaasua. Kaasun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $40\\,{}^\\circ\\text{C}$:een. Miten kaasun paine muuttuu?",
+     "text": "Suljetussa jäykässä terässäiliössä on kaasua. Kaasun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $40\\,{}^\\circ\\text{C}$:seen. Miten kaasun paine muuttuu?",
      "options": [
       "Paine kaksinkertaistuu.",
       "Paine pysyy samana, koska säiliön tilavuus ei muutu.",
@@ -247,7 +247,7 @@
      },
      "criteria": [
       {
-       "text": "Luin suoralta kulmakertoimen kahdesta kaukana olevasta pisteestä tai suoran ja vaaka-akselin leikkauskohdan jatketulta suoralta.",
+       "text": "Luin suoralta kulmakertoimen kahdesta kaukana toisistaan olevasta pisteestä tai suoran ja vaaka-akselin leikkauskohdan jatketulta suoralta.",
        "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, tai suoran ja vaaka-akselin leikkauskohta luetaan jatketulta suoralta."
@@ -345,7 +345,7 @@
      "id": "a",
      "kind": "calc",
      "points": 5,
-     "text": "Ilman paine on ulkoilman paineen ja männän ja punnuksen painon aiheuttaman paineen summa. Laske ilman paine ja ainemäärä.",
+     "text": "Ilman paine on kahden paineen summa: ulkoilman paineen ja sen paineen, jonka männän ja punnuksen paino aiheuttaa. Laske ilman paine ja ainemäärä.",
      "answer": [
       {
        "name": "p",
@@ -511,7 +511,7 @@
      },
      "criteria": [
       {
-       "text": "Otin laskuun kaksi lämpenemistä: lumi lämpenee $0\\,{}^\\circ\\text{C}$:een ja sulamisvesi $100\\,{}^\\circ\\text{C}$:een.",
+       "text": "Otin laskuun kaksi lämpenemistä: lumi lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulamisvesi $100\\,{}^\\circ\\text{C}$:seen.",
        "tag": "transfer",
        "points": 1
       },
@@ -772,7 +772,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Virtaus menettää painetta putken kitkaan, joten paine on mäellä vielä pienempi ja todellinen raja on matalampi; siksi verkossa pidetään varmuusmarginaali."
+       "detail": "Virtaavan veden paine pienenee putken kitkan vuoksi, joten paine on mäellä vielä pienempi ja todellinen raja on matalampi; siksi verkossa pidetään varmuusmarginaali."
       }
      ]
     }
@@ -967,7 +967,7 @@
    "rasti": true,
    "source": "example",
    "source_note": "Talon tiedot on laadittu esimerkiksi. Hiilidioksidin päästökertoimet ovat IPCC:n oletusarvoja (IPCC 2006 Guidelines for National Greenhouse Gas Inventories).",
-   "text": "Vanhassa omakotitalossa pidetään sisällä lämpötila $21\\,{}^\\circ\\text{C}$. Lämmityskausi kestää vuodessa noin $5100\\,\\text{h}$, ja ulkolämpötilan keskiarvo on silloin $+1{,}0\\,{}^\\circ\\text{C}$. Taulukossa ovat talon rakennusosien pinta-alat $A$ ja U-arvot $U$. Ilmanvaihdon ja lämpimän käyttöveden lämmittämiseen kuluu lisäksi $8{,}0\\,\\text{MWh}$ lämpöä vuodessa.\n\n| rakennusosa | $A\\ (\\text{m}^2)$ | $U\\ \\big(\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}}\\big)$ |\n|---|---|---|\n| ulkoseinät | $140$ | $0{,}40$ |\n| yläpohja | $100$ | $0{,}25$ |\n| ikkunat | $20$ | $2{,}0$ |",
+   "text": "Vanhan omakotitalon sisälämpötila pidetään $21\\,{}^\\circ\\text{C}$:ssa. Lämmityskausi kestää vuodessa noin $5100\\,\\text{h}$, ja ulkolämpötilan keskiarvo on silloin $+1{,}0\\,{}^\\circ\\text{C}$. Taulukossa ovat talon rakennusosien pinta-alat $A$ ja U-arvot $U$. Ilmanvaihdon ja lämpimän käyttöveden lämmittämiseen kuluu lisäksi $8{,}0\\,\\text{MWh}$ lämpöä vuodessa.\n\n| rakennusosa | $A\\ (\\text{m}^2)$ | $U\\ \\big(\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}}\\big)$ |\n|---|---|---|\n| ulkoseinät | $140$ | $0{,}40$ |\n| yläpohja | $100$ | $0{,}25$ |\n| ikkunat | $20$ | $2{,}0$ |",
    "parts": [
     {
      "id": "a",
@@ -1136,7 +1136,7 @@
      ],
      "criteria": [
       {
-       "text": "Laskin polttoaineen määrän kummallekin: lämpöpumpulle noin $3000\\,\\text{MJ}$ ja öljykattilalle noin $4000\\,\\text{MJ}$ yhtä lämpö-MWh:a kohti.",
+       "text": "Laskin polttoaineen määrän kummallekin: lämpöpumpulle noin $3000\\,\\text{MJ}$ ja öljykattilalle noin $4000\\,\\text{MJ}$ yhtä lämmön megawattituntia kohti.",
        "tag": "transfer",
        "points": 1
       },

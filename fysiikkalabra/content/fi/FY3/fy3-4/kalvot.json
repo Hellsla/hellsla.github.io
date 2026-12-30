@@ -194,7 +194,7 @@
      "f": false
     }
    ],
-   "notes": "Anna oppilaiden ehdottaa seuraava rivi ennen paljastusta. Kaasussa paine syntyy hiukkasten törmäyksistä seinämään."
+   "notes": "Anna opiskelijoiden ehdottaa seuraava rivi ennen paljastusta. Kaasussa paine syntyy hiukkasten törmäyksistä seinämään."
   },
   {
    "type": "muistiinpano",
@@ -479,7 +479,7 @@
   {
    "type": "tilanne",
    "id": "kooste",
-   "title": "Kolme asiaa mukaan",
+   "title": "Muista nämä kolme asiaa",
    "box": "Kooste",
    "cols": "c46",
    "left": [

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8a0ed10f783efa06
+CONTENT-HASH: fa90b21e294ba98b
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- `unit.md` rivi 232: teksti sanoo 198 MW, kuva sen alla 198,5 MW (tarkka 198,45). Opettajan hyväksymä muotoilu sallii tämän; "noin 198 MW" tai 198,5 MW olisi yhtenäinen.
+None.
 
 ## Checked
-Delta: 450 = 202,5 + 247,5; 202,5 = 198,5 + 4,0; 50 + 247,5 + 4,0 + 198,5 = 500; hyötysuhde 0,397 ≈ 0,40. Kuvan luvut ja aria-label täsmäävät.
+- Row 339: a temperature difference is the same in kelvins and degrees Celsius; the described mistake (adding 273 to it) is a real one.
+- All changed easy-Finnish sentences read old against new. No statement became false and no condition was lost.
+- Round 5, teacher.md line 3: the split formula keeps its numbers; 17 h, 7.5 · 43 = 322 MJ and 90 kWh recomputed.

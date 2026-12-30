@@ -17,7 +17,7 @@
      "id": "a",
      "kind": "calc",
      "points": 6,
-     "text": "Kuinka paljon lämpöä kylmäkoneen on vähintään poistettava, jotta koko vesimäärästä tulee $-4{,}0\\,{}^\\circ\\text{C}$:sta jäätä?",
+     "text": "Kuinka paljon lämpöä kylmäkoneen on vähintään poistettava, jotta koko vesimäärästä tulee $-4{,}0\\,{}^\\circ\\text{C}$:ista jäätä?",
      "hints": [
       "Vesi muuttuu $15{,}0\\,{}^\\circ\\text{C}$:n vedestä $-4{,}0\\,{}^\\circ\\text{C}$:n jääksi. Mitä kaikkea veden on tällä matkalla tapahduttava? Mistä saat selville, kuinka paljon vettä on?",
       "Jaa matka vaiheisiin ja laske jokaiselle oma lämpö: veden jäähtyminen $Q = c_\\text{v} m \\Delta T_\\text{v}$, jäätyminen $Q = sm$ ja jään jäähtyminen $Q = c_\\text{j} m \\Delta T_\\text{j}$. Massa saadaan tilavuudesta ja tiheydestä: $m = \\rho A d$.",
@@ -140,7 +140,7 @@
     "fy2-5",
     "fy2-4"
    ],
-   "text": "Omakotitalossa on vuolukivestä muurattu varaava takka. Iltaisin takassa poltetaan $12{,}0\\,\\text{kg}$ ilmakuivaa koivuklapia, ja tulen sammuttua pelti suljetaan. Kivimassa luovuttaa lämpöä huoneisiin seuraavan vuorokauden aikana ja jäähtyy takaisin alkulämpötilaansa.\n\n| Tieto | Arvo |\n|---|---|\n| kivimassa | $1800\\,\\text{kg}$ |\n| vuolukiven $c$ | $980\\,\\text{J/(kg}\\cdot\\text{K)}$ |\n| koivun lämpöarvo | $15\\,\\text{MJ/kg}$ |\n| kiveen siirtyvä osuus | $80\\,\\%$ |\n\nTalo menettää lämpöä seinien, ikkunoiden, katon ja ilmanvaihdon kautta yhteensä $150\\,\\text{W}$ jokaista sisä- ja ulkolämpötilan eron kelviniä kohti. Sisälämpötila pidetään $21\\,{}^\\circ\\text{C}$:ssa.",
+   "text": "Omakotitalossa on vuolukivestä muurattu varaava takka. Iltaisin takassa poltetaan $12{,}0\\,\\text{kg}$ ilmakuivaa koivuklapia, ja tulen sammuttua pelti suljetaan. Kivimassa luovuttaa lämpöä huoneisiin seuraavan vuorokauden aikana ja jäähtyy takaisin alkulämpötilaansa.\n\n| Tieto | Arvo |\n|---|---|\n| kivimassa | $1800\\,\\text{kg}$ |\n| vuolukiven $c$ | $980\\,\\text{J/(kg}\\cdot\\text{K)}$ |\n| koivun lämpöarvo | $15\\,\\text{MJ/kg}$ |\n| kiveen siirtyvä osuus | $80\\,\\%$ |\n\nTalo menettää lämpöä seinien, ikkunoiden, katon ja ilmanvaihdon kautta yhteensä teholla, joka on $150\\,\\text{W}$ jokaista kelviniä kohti sisä- ja ulkolämpötilan erossa. Sisälämpötila pidetään $21\\,{}^\\circ\\text{C}$:ssa.",
    "parts": [
     {
      "id": "a",
@@ -292,7 +292,7 @@
     "fy1-4",
     "fy3-12"
    ],
-   "text": "Ryhmä määritti veden ominaishöyrystymislämmön. Avoin teräsastia, jossa oli vettä, oli vaa'an päällä, ja vedessä oli uppokuumennin, jonka tehon sai säädettyä. Kun vesi kiehui tasaisesti, ryhmä luki vaa'an lukeman muutoksen $\\Delta m$ viiden minuutin ($300\\,\\text{s}$) aikana. Mittaus toistettiin viidellä teholla $P$.\n\n| $P\\ (\\text{W})$ | $\\Delta m\\ (\\text{g})$ |\n|---|---|\n| $200$ | $17{,}9$ |\n| $400$ | $43{,}1$ |\n| $600$ | $70{,}8$ |\n| $800$ | $96{,}4$ |\n| $1000$ | $123{,}8$ |\n\nRyhmän jäsen laski tuloksen pelkästä $600\\,\\text{W}$:n mittauksesta: $r = \\dfrac{P\\,t}{\\Delta m} \\approx 2{,}54\\,\\text{MJ/kg}$.",
+   "text": "Ryhmä määritti veden ominaishöyrystymislämmön. Vaa'alla oli avoin teräsastia, jossa oli vettä ja uppokuumennin. Kuumentimen tehoa voitiin säätää. Kun vesi kiehui tasaisesti, ryhmä luki vaa'an lukeman muutoksen $\\Delta m$ viiden minuutin ($300\\,\\text{s}$) aikana. Mittaus toistettiin viidellä teholla $P$.\n\n| $P\\ (\\text{W})$ | $\\Delta m\\ (\\text{g})$ |\n|---|---|\n| $200$ | $17{,}9$ |\n| $400$ | $43{,}1$ |\n| $600$ | $70{,}8$ |\n| $800$ | $96{,}4$ |\n| $1000$ | $123{,}8$ |\n\nRyhmän jäsen laski tuloksen pelkästä $600\\,\\text{W}$:n mittauksesta: $r = \\dfrac{P\\,t}{\\Delta m} \\approx 2{,}54\\,\\text{MJ/kg}$.",
    "parts": [
     {
      "id": "a",
@@ -411,7 +411,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Yhden mittauksen laskussa koko teho oletetaan höyrystämiseen, vaikka noin $70\\,\\text{W}$ johtuu huoneeseen. Silloin energiaa on laskettu liikaa, ja tulos on liian suuri, noin $13\\,\\%$."
+       "detail": "Yhden mittauksen laskussa koko tehon oletetaan kuluvan höyrystämiseen, vaikka noin $70\\,\\text{W}$ johtuu huoneeseen. Silloin energiaa on laskettu liikaa, ja tulos on liian suuri, noin $13\\,\\%$."
       },
       {
        "key": "conclusion",
@@ -497,7 +497,7 @@
        "points": 2
       },
       {
-       "text": "Perustelee, että paksun jääkerroksen läpi johtuu sama lämpötilaero huomioiden pienempi teho (paksumman kerroksen U-arvo on pienempi), joten jäätä syntyy hitaammin.",
+       "text": "Perustelee, että paksun jääkerroksen läpi johtuu samalla lämpötilaerolla pienempi teho (paksumman kerroksen U-arvo on pienempi), joten jäätä syntyy hitaammin.",
        "tag": "transfer",
        "points": 2
       }
@@ -520,7 +520,7 @@
        "points": 2
       },
       {
-       "text": "Päättelee, että lumen alla jään alapinnalta johtuu vähemmän energiaa pois, joten jää kasvaa hitaammin ja jää ohuemmaksi.",
+       "text": "Päättelee, että lumen alla jään alapinnalta johtuu vähemmän energiaa pois, joten jää kasvaa hitaammin ja on lopulta ohuempaa.",
        "tag": "transfer",
        "points": 2
       },
@@ -617,7 +617,7 @@
       {
        "key": "conclusion",
        "points": 2,
-       "detail": "Johtopäätös ei pidä: korjattu tulos on taulukkoarvon mukainen, ja ero johtui virheellisestä oletuksesta eikä taulukosta. Muki ei selitä eroa: se jäähtyy veden mukana ja luovuttaa energiaa jäälle, joten sen huomiotta jättäminen pienentäisi tulosta eikä suurentaisi sitä."
+       "detail": "Johtopäätös ei pidä paikkaansa: korjattu tulos on taulukkoarvon mukainen, ja ero johtui virheellisestä oletuksesta eikä taulukosta. Muki ei selitä eroa: se jäähtyy veden mukana ja luovuttaa energiaa jäälle, joten sen huomiotta jättäminen pienentäisi tulosta eikä suurentaisi sitä."
       }
      ]
     },
@@ -680,7 +680,7 @@
      "points": 4,
      "text": "Auto pysäytetään tasaisella tiellä nopeudesta $90\\,\\text{km/h}$. Kuinka paljon jarrulevyjen lämpötila nousee?",
      "hints": [
-      "Auton liike-energia häviää jarrutuksessa, mutta energia ei katoa. Minne se menee, ja mikä yhteys kertoo, kuinka paljon levyjen lämpötila nousee, kun niihin siirtyy energiaa?",
+      "Auton liike-energia pienenee jarrutuksessa nollaan, mutta energia ei katoa. Minne se menee, ja mikä yhteys kertoo, kuinka paljon levyjen lämpötila nousee, kun niihin siirtyy energiaa?",
       "Liike-energia on $E_\\text{k} = \\tfrac{1}{2} m v^2$, ja levyihin siirtyy siitä osuus $0{,}85$: $0{,}85\\,E_\\text{k} = c\\,m_\\text{l}\\,\\Delta T$.",
       "Muunna nopeus ensin yksikköön $\\text{m/s}$. Käytä liike-energiassa koko auton massaa ja lämpenemisessä pelkkien levyjen massaa."
      ],
@@ -818,17 +818,17 @@
     "fy1-4"
    ],
    "figure": "fy3-6/heating-line",
-   "text": "Opiskelija lämmittää metallikappaletta, jonka massa on $0{,}50\\,\\text{kg}$, sähkövastuksella. Vastus luovuttaa kappaleeseen tehon $100\\,\\text{W}$. Opiskelija mittaa kappaleen lämpötilan $T$ ajan $t$ funktiona ja piirtää kuvaajan. Tee a–c-kohdissa oletus, että vastuksen koko teho siirtyy kappaleeseen ja että kuvaajan suora jatkuu samanlaisena. Alumiinin ominaislämpökapasiteetti on $896\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+   "text": "Opiskelija lämmittää metallikappaletta, jonka massa on $0{,}50\\,\\text{kg}$, sähkövastuksella. Vastus luovuttaa kappaleeseen energiaa teholla $100\\,\\text{W}$. Opiskelija mittaa kappaleen lämpötilan $T$ ajan $t$ funktiona ja piirtää kuvaajan. Tee a–c-kohdissa oletus, että vastuksen koko teho siirtyy kappaleeseen ja että kuvaajan suora jatkuu samanlaisena. Alumiinin ominaislämpökapasiteetti on $896\\,\\text{J/(kg}\\cdot\\text{K)}$.",
    "parts": [
     {
      "id": "a",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka monta kelvintä kappaleen lämpötila nousee sekunnissa?",
+     "text": "Kuinka monta kelviniä kappaleen lämpötila nousee sekunnissa?",
      "hints": [
       "Kuvaajassa lämpötila on ajan funktiona. Mikä kuvaajan ominaisuus kertoo, kuinka monta kelvintä lämpötila nousee sekunnissa?",
       "Se on suoran kulmakerroin: $\\dfrac{\\Delta T}{\\Delta t}$.",
-      "Valitse suoralta kaksi pistettä kaukana toisistaan ja lue niiden aika ja lämpötila. Laske lämpötilan muutos ja ajan muutos erikseen ja jaa ne."
+      "Valitse suoralta kaksi pistettä kaukana toisistaan ja lue niiden aika ja lämpötila. Laske lämpötilan muutos ja ajan muutos erikseen ja jaa lämpötilan muutos ajan muutoksella."
      ],
      "answer": {
       "value": 0.222,
@@ -1055,7 +1055,7 @@
      ],
      "criteria": [
       {
-       "text": "Vertaa veden luovuttamaa energiaa ($20{,}1\\,\\text{kJ}$) jään lämmittämiseen ja sulattamiseen tarvittavaan energiaan ($53{,}9\\,\\text{kJ}$) ja päättelee, ettei kaikki jää ehdi sulaa.",
+       "text": "Vertaa veden luovuttamaa energiaa ($20{,}1\\,\\text{kJ}$) jään lämmittämiseen ja sulattamiseen tarvittavaan energiaan ($53{,}9\\,\\text{kJ}$) ja päättelee, ettei energia riitä sulattamaan kaikkea jäätä.",
        "tag": "concept",
        "points": 1
       },
@@ -1126,7 +1126,7 @@
     "fy3-10",
     "fy3-9"
    ],
-   "text": "Olohuoneen ilman lämpötila on $20{,}0\\,{}^\\circ\\text{C}$ ja suhteellinen kosteus $70{,}0\\,\\%$. Huoneen tilavuus on $40{,}0\\,\\text{m}^3$. Huoneeseen tuodaan juomalasi, jonka pinta on $10{,}0\\,{}^\\circ\\text{C}$. Kylläisen vesihöyryn arvot (MAFY-taulukot): paine on lämpötilassa $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$, ja tiheys on lämpötilassa $10\\,{}^\\circ\\text{C}$ $9{,}41\\,\\text{g/m}^3$. Vesihöyryn moolimassa on $18{,}0\\,\\text{g/mol}$, kaasuvakio $R = 8{,}31\\,\\text{J/(mol K)}$, ja vesihöyry käyttäytyy kuin ideaalikaasu.",
+   "text": "Olohuoneen ilman lämpötila on $20{,}0\\,{}^\\circ\\text{C}$ ja suhteellinen kosteus $70{,}0\\,\\%$. Huoneen tilavuus on $40{,}0\\,\\text{m}^3$. Huoneeseen tuodaan juomalasi, jonka pinta on $10{,}0\\,{}^\\circ\\text{C}$. Kylläisen vesihöyryn arvot (MAFY-taulukot): paine on $1{,}227\\,\\text{kPa}$ lämpötilassa $10\\,{}^\\circ\\text{C}$ ja $2{,}339\\,\\text{kPa}$ lämpötilassa $20\\,{}^\\circ\\text{C}$, ja tiheys on $9{,}41\\,\\text{g/m}^3$ lämpötilassa $10\\,{}^\\circ\\text{C}$. Vesihöyryn moolimassa on $18{,}0\\,\\text{g/mol}$, kaasuvakio $R = 8{,}31\\,\\text{J/(mol K)}$, ja vesihöyry käyttäytyy kuin ideaalikaasu.",
    "parts": [
     {
      "id": "a",
@@ -1269,7 +1269,7 @@
     "fy3-10",
     "fy3-9"
    ],
-   "text": "Jäykkä ja tiivis astia, jonka tilavuus on $1{,}0\\,\\text{l}$, suljetaan lämpötilassa $20\\,{}^\\circ\\text{C}$. Astiassa on ilmaa ja vähän vettä, ja astian kokonaispaine on suljettaessa $101\\,\\text{kPa}$. Vettä on niin paljon, että nestettä on jäljellä myös lämmitettäessä. Nesteen tilavuus ja astian laajeneminen jätetään huomiotta. Astian vesihöyry on aina kylläistä. Ilma käyttäytyy kuin ideaalikaasu, ja sen ainemäärä pysyy vakiona. Kylläisen vesihöyryn paine (MAFY-taulukot) on lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$, lämpötilassa $30\\,{}^\\circ\\text{C}$ $4{,}246\\,\\text{kPa}$ ja lämpötilassa $100\\,{}^\\circ\\text{C}$ $101{,}325\\,\\text{kPa}$.",
+   "text": "Jäykkä ja tiivis astia, jonka tilavuus on $1{,}0\\,\\text{l}$, suljetaan lämpötilassa $20\\,{}^\\circ\\text{C}$. Astiassa on ilmaa ja vähän vettä, ja astian kokonaispaine on suljettaessa $101\\,\\text{kPa}$. Vettä on niin paljon, että nestettä on jäljellä myös lämmitettäessä. Nesteen tilavuus ja astian laajeneminen jätetään huomiotta. Astian vesihöyry on aina kylläistä. Ilma käyttäytyy kuin ideaalikaasu, ja sen ainemäärä pysyy vakiona. Kylläisen vesihöyryn paine (MAFY-taulukot) on $2{,}339\\,\\text{kPa}$ lämpötilassa $20\\,{}^\\circ\\text{C}$, $4{,}246\\,\\text{kPa}$ lämpötilassa $30\\,{}^\\circ\\text{C}$ ja $101{,}325\\,\\text{kPa}$ lämpötilassa $100\\,{}^\\circ\\text{C}$.",
    "parts": [
     {
      "id": "a",
@@ -1369,10 +1369,10 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Vertaa, kuinka paljon ilman osapaine ja kuinka paljon vesihöyryn paine kasvavat lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $100\\,{}^\\circ\\text{C}$. Selitä, miksi vesihöyryn paine kasvaa niin paljon enemmän.",
+     "text": "Vertaa, kuinka paljon ilman osapaine ja kuinka paljon vesihöyryn paine kasvaa, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen. Selitä, miksi vesihöyryn paine kasvaa niin paljon enemmän.",
      "hints": [
       "Mitä ilman ja vesihöyryn hiukkasmäärille tapahtuu, kun astiaa lämmitetään?",
-      "Ilman ainemäärä on vakio, joten sen paine kasvaa verrannollisena lämpötilaan. Vesihöyryn paine seuraa höyrynpainekäyrää, ja sitä ylläpitää nesteen haihtuminen."
+      "Ilman ainemäärä on vakio, joten sen paine on suoraan verrannollinen kelvinlämpötilaan. Vesihöyryn paine seuraa höyrynpainekäyrää, ja sitä ylläpitää nesteen haihtuminen."
      ],
      "criteria": [
       {

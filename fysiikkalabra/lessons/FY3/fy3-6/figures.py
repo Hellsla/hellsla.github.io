@@ -14,7 +14,7 @@ def defs(f):
 
 def water_sand():
     f = Fig("fy36-ws", 384, "Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q, mitä kuvaavat yhtä pitkät "
-            "nuolet. Veden lämpömittarin lukema nousee vähän, hiekan noin viisi kertaa enemmän, koska hiekan "
+            "nuolet. Veden lämpömittarin lukema nousee vähän, ja hiekan lämpötilan nousu on noin viisinkertainen, koska hiekan "
             "ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on "
             "piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on "
             "tiheämpää kuin vesi.")
