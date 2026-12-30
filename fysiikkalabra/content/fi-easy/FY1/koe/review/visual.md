@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 682971fb0af6d95f
+CONTENT-HASH: c64e97405e5d90bb
 
 ## Blocking
 - none
 
 ## Polish
 - [Minor] fi-easy-360 capture (earlier) — coordinate pairs break after the semicolon on a phone — keep each pair together if the renderer allows it.
-- [Minor] tasks.json 1 e — "suuruusluokka" is not explained (NOTES.md §12.3) — optionally add "eli lähin kymmenpotenssi".
 
 ## Checked
-- Mode: delta (parts 1 e, 1 j, solutions, common-errors line).
-- koe-1e-fi-easy, koe-1j-fi-easy, koe-1ej-ratkaisu-fi-easy at 390 and 1280 opened: powers and fraction render, nothing clipped, natural plain Finnish.
-- Coordinate-pair note rests on earlier captures.
+- Mode: delta of the language edit: two criterion texts in tasks.json, read in their context; natural and clear.
+- Built fi-easy preview at 390 px: both changed blocks wrap cleanly, maths renders.
+- Old polish item on "suuruusluokka" dropped: the term is explained where it first appears in the exam (tasks.json, an earlier part).
+- Not covered: the rest of the exam, other widths.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

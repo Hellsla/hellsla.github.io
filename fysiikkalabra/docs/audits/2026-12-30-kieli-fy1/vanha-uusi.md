@@ -1735,7 +1735,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Tilavuus on vain litroja, joten massan pitää olla paljon pienempi, kuten ${{a}}\,\text{kg}$ onkin.
 - **rutiinit/6** fy1-r-sijoitus.json, variantit.massa-litra.ratkaisu[6]
   - VANHA: Yksi kuutiometri ainetta olisi massaltaan ${{r}}\,\text{kg}$.
-  - UUSI: Yhden kuutiometrin massa olisi ${{r}}\,\text{kg}$.
+  - UUSI: Jos ainetta olisi yksi kuutiometri, sen massa olisi ${{r}}\,\text{kg}$.
 - **rutiinit/7** fy1-r-sn.json, variantit.pyorista-3.ratkaisu[2]
   - VANHA: Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä.
   - UUSI: Pyöristyssääntö: jos ensimmäinen pois jäävä numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä.

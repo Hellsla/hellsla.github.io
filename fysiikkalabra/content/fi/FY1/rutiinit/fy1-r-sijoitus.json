@@ -64,7 +64,7 @@
     "**Muunnokset.** Tilavuus on litroina, mutta tiheydessä on $\\text{m}^{3}$: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $V={{V}}\\cdot0{,}001\\,\\text{m}^{3}$.",
     "**Sijoitus.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}\\end{aligned}$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Yhden kuutiometrin massa olisi ${{r}}\\,\\text{kg}$. Tilavuus on vain litroja, joten massan pitää olla paljon pienempi, kuten ${{a}}\\,\\text{kg}$ onkin."
+    "**Järkevyys.** Jos ainetta olisi yksi kuutiometri, sen massa olisi ${{r}}\\,\\text{kg}$. Tilavuus on vain litroja, joten massan pitää olla paljon pienempi, kuten ${{a}}\\,\\text{kg}$ onkin."
    ]
   }
  },
