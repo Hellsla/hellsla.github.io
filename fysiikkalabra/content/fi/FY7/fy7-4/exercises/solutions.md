@@ -61,7 +61,7 @@
 **Muunnokset:** Ei tarvita: etäisyyksiä verrataan keskenään, joten senttimetrit supistuvat.
 **Sijoitus:** $F_2 = 0{,}60\,\text{N} \cdot \dfrac{4{,}0\,\text{cm}}{8{,}0\,\text{cm}} = 0{,}60\,\text{N} \cdot 0{,}50 = 0{,}30\,\text{N}$
 **Vastaus:** $0{,}30\,\text{N}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Etäisyys kaksinkertaistui, joten kenttä ja voima puolittuivat: $0{,}60\,\text{N} : 2 = 0{,}30\,\text{N}$. Voima ei muutu neljännekseen, koska se on verrannollinen etäisyyden ensimmäiseen potenssiin eikä neliöön.
+**Järkevyys:** Etäisyys kaksinkertaistui, joten kenttä ja voima puolittuivat: $0{,}60\,\text{N} : 2 = 0{,}30\,\text{N}$. Voima ei pienene neljäsosaan, koska se on kääntäen verrannollinen etäisyyteen eikä etäisyyden neliöön.
 
 ## fy7-4-L1-08
 **Annettu:** kulma $\alpha_1 = 20^\circ$, voima $F_1 = 0{,}050\,\text{N}$, uusi kulma $\alpha_2 = 40^\circ$; $I$, $l$ ja $B$ pysyvät samoina
