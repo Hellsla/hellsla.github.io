@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9f02ec56156dffbf
+CONTENT-HASH: 7ce904aae3de600a
 
 ## Blocking
 
 ## Polish
+- inquiry.json (Prediction 2, prompt), carried over, not re-examined — the bare observation "almost all galaxies recede" does not alone rule out the centre option — ask which explanation agrees with the present understanding of the universe.
 
 ## Checked
-- batch delta review: feedback, model answer, tarkistus solution and the two helium sentences. Recomputed: 0,0635/0,0060 = 10,6 ("yli kymmenkertainen"); c·z gives 1800 and 19 030 km/s; H₀d = 3150, 7700 and 19 250 km/s, so the galaxies lie 140–310 km/s off the 70 line ("muutamia satoja"); 18 000/250 = 72,0; 1/H₀ = 13,6 and 14,0 billion years. Three figures fit a line through a grid point and match exercise L3-05/L3-06. "Tavallisen aineen massasta" is the right condition for 25 % helium (n:p = 1:7), the same in theory and summary. One correct option, the other feedbacks right. Hash the same at the start and the end.
+- Delta review: only the changed lines and what they touch were judged.
+- lesson.md, section on heavier elements: one comma removed; the condition is unchanged and right (fusion releases energy only as long as the product nucleus is more tightly bound than the starting nuclei), and it agrees with the maximum near iron and nickel.
+- Hash the same at start and end.

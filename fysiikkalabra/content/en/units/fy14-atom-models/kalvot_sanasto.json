@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["nucleus"], ["line-spectrum"], ["energy-level"]],
+  "why": [["hydrogen"]],
+  "p1": [["alpha-particle"]],
+  "paths": [["alpha-particle"], ["nucleus", "left3"]],
+  "nucleus": [["nucleus"], ["atom", "g1"]],
+  "problem": [["electron"], ["continuous-spectrum", "left3"]],
+  "spectra": [["line-spectrum", "left3"], ["grating"]],
+  "red": [["photon"], ["wavelength"]],
+  "bohr": [["stationary-state"], ["energy-level"], ["photon", "g1"]],
+  "p2": [["wavelength"], ["energy"]],
+  "levels": [["energy-level"], ["ground-state", "g1"]],
+  "jump52": [["electron"], ["energy-level"]],
+  "absorb": [["ground-state"], ["absorption"]],
+  "closest": [["alpha-particle"], ["nucleus"]],
+  "solution": [["kinetic-energy"], ["potential-energy"]],
+  "back": [["energy-level", "left1"], ["repulsion", "left4"]]
+}}
