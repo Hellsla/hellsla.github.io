@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2de4413b30b5f34d
+CONTENT-HASH: 1910cead47be9b0b
 
 ## Blocking
 - None.
 
 ## Polish
-- fi-easy situations (carried over, unchanged): "nuolen paksuus kertoo, kuinka paljon energiaa on" leaves out the proportionality; the solution now states it. Suggest adding: "Kun nuoli on kaksi kertaa niin paksu, energiaa on kaksi kertaa niin paljon."
+- fi-easy situations (carried over): "nuolen paksuus kertoo, kuinka paljon energiaa on" leaves out the proportionality that fi and en state; only the solution says it. Suggest adding: "Kun nuoli on kaksi kertaa niin paksu, energiaa on kaksi kertaa niin paljon."
 
 ## Checked
-Delta re-review. The previous PASS hash (7e315e390e900f6e) equals the hash of the committed version, and the diff from it is fi-easy text only: template, unit table, fi and en are unchanged. Changed text: the principle of `hyoty`, `havio` and `otto` now says that arrow thickness is proportional to energy and that the ratio of thicknesses (in squares) therefore equals the ratio of energies. This is right, matches fi, and agrees with the 2/8, 6/8 and 8/2 of the formulas and with E_o = E_a + E_h. Recomputed with own formulas: all 900 rows, 1800 error values, no difference. The picture was not reopened (unchanged).
+Mode: delta, from bfea125a74c9e59b. Read: the whole diff and the nine current en situation texts it touches.
+
+- Changed text (en only): "the energy taken in by the motor $E_o$" is now "the energy $E_o$ taken in by the motor" in all nine situations. The symbol now sits next to the energy it names, so it cannot be read as the motor's symbol. E_o is still the input energy, E_a the useful energy and E_h the losses; the proportionality of arrow thickness to energy is unchanged. No number, unit or formula changes.
+- Carried over from the previous PASS, not redone: the check of the picture's scale (8 = 2 + 6) and the recomputation of the 900 answers and 1800 error values.
+- Not checked: the rendered page.

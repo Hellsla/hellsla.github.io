@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c3240176a611f1f9
+CONTENT-HASH: 3ab2a1910a6d377b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim.js, sim-390 — the T line starts at the mean label's level, leaving a gap under the label T — start it just under T, if the coinciding case stays readable.
+- [Minor] sim.js, sim-1280 — a small gap remains between the label T and the top of the dashed T line — start the line just under the label.
 
 ## Checked
-- batch delta review: sim-390, lab-1280, exp-exp-1-390-1, fig-1–5-390, fig-row-1280; the tables are empty in the captures, so the three-decimal column is judged from the diff and templates/inquiry.js.
+- Delta: simulation captures contact-1 (triage), sim-t100-390, sim-1280, exp-exp-3-390-1, lab-1280.
+- Long ticks now sit under the labels 1,6–3,2 (decimal point in en); readouts wrap without clipping.
+- The unsigned zero case appears in no opened capture; judged from the diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

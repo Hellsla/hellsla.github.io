@@ -58,7 +58,13 @@ $$
 **Given:** $E_\text{grid} = 42.7\,\text{kWh}$, $P = 11\,\text{kW}$
 **Find:** the charging time $t$
 **Principle:** The charging point takes a power of $11\,\text{kW}$ from the grid, so the time is calculated from the energy taken from the grid. Power is energy per unit of time.
-**Formula:** $P = \dfrac{E}{t} \Rightarrow t = \dfrac{E}{P}$
+**Formula:**
+$$
+\begin{aligned}
+P &= \dfrac{E}{t} \\
+t &= \dfrac{E}{P}
+\end{aligned}
+$$
 **Conversions:** $0.88\,\text{h} = 0.88 \cdot 60\,\text{min} \approx 53\,\text{min}$
 **Substitution:** $t = \dfrac{42.7\,\text{kWh}}{11\,\text{kW}} \approx 3.88\,\text{h}$
 **Answer:** The charging takes about $3.9\,\text{h}$, that is, just under four hours (about $3\,\text{h}\ 50\,\text{min}$).

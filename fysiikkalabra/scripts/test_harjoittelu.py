@@ -1,0 +1,308 @@
+"""Learning guidance, the task marks (work queue 115; templates/harjoittelu.js).
+Usage: python scripts/test_harjoittelu.py [site]   (default: site, else preview with fy4-1 built)
+
+Static:  the script is on the goal map's chapters only and makes no network call
+In a browser on fy4-1:
+  - without the trial switch: nothing is recorded or marked, even with old saved work; old keys stay byte for byte
+  - with it (?ohjaus=1): old saved work gives no mark; right alone, after a hint, after the solution, wrong, own solution;
+    a reload keeps the mark and the day's hint; a later day can turn an aided success into an own one; a choice missed
+    today is not solved by the next pick; a damaged store is left alone; ?ohjaus=0 switches it off
+  - the records in the backup file, the QR packet and the whole-work file, and merged back, on the privacy page; none of
+    it, and no sentence about it there, without the switch
+  - the module page's goals panel and practice results, and the task link under a chapter-end rating
+  - Tänään sinulle and Muistatko vielä?: the revision days, the limit of three, the skip for one day
+Exit status 1 on any failure."""
+import datetime, tempfile, functools, http.server, json, pathlib, re, sys, threading
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from courses import ROOT
+from _browser import launch
+from playwright.sync_api import sync_playwright
+
+args = sys.argv[1:]
+SITE = ROOT / (args[0] if args and (ROOT / args[0]).is_dir() else ("site" if (ROOT / "site" / "fy4-1.html").is_file() else "preview"))
+KEY = "ruukkilabra:harjoittelu"
+fails = 0
+
+
+def expect(name, ok, detail=""):
+    global fails
+    print(("ok   " if ok else "FAIL ") + name + ("" if ok else f"\n     {detail}"))
+    fails += not ok
+
+
+code = re.sub(r"/\*.*?\*/|//.*", "", (ROOT / "templates/harjoittelu.js").read_text(), flags=re.S)
+expect("no network call", not [w for w in ("fetch", "XMLHttpRequest", "sendBeacon", "WebSocket", "EventSource", "importScripts") if w in code])
+if not (SITE / "fy4-1.html").is_file():
+    print("FAIL fy4-1.html is not built in", SITE); sys.exit(1)
+chapters = {g["id"].rsplit("-", 1)[0] for f in (ROOT / "tavoitteet").glob("*.json") for g in json.loads(f.read_text())["goals"]}
+with_js = {p.stem for p in SITE.rglob("*.html") if re.search(r'<script src="harjoittelu\.js[?"]', p.read_text(errors="ignore"))}
+expect("the script is on the goal map's chapters only", with_js and with_js <= chapters, with_js - chapters)
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(SITE)))
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+PAGE = f"http://127.0.0.1:{srv.server_port}/fy4-1.html"
+OLD = {"ruukkilabra:tarkistettu": json.dumps({"fy4-1-L1-02": {"parts": [0], "of": 1, "done": "2026-11-01T10:00:00.000Z"}}),
+       "ruukkilabra:ratkaistu": json.dumps({"fy4-1-L2-05": "2026-11-01T10:00:00.000Z"}),
+       "ruukkilabra:itsearvio:fy4-1": json.dumps({"v": 1, "items": {"tavoite-1": {"level": "b", "history": []}}})}
+ALL = "() => Object.fromEntries(Object.keys(localStorage).map((k) => [k, localStorage.getItem(k)]))"
+
+with sync_playwright() as pw:
+    browser = launch(pw)
+    page = browser.new_page(service_workers="block")   # the worker would serve the page past page.route
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    HINTED = "fy4-1-L1-04"   # fy4 has no hints in its exercises: the test puts one into this task's card
+
+    def with_hint(route):
+        response = route.fetch()
+        body = re.sub(rf'(id="{HINTED}-q">.*?</p>)', r'\1<div class="hints"><details class="hint"><summary>Vihje</summary><p>x</p></details></div>', response.text(), count=1, flags=re.S)
+        route.fulfill(response=response, body=body)
+
+    page.route("**/fy4-1.html*", with_hint)
+
+    def seed(values, url=PAGE):
+        page.goto(PAGE.replace("fy4-1.html", "tietosuoja.html"))
+        page.evaluate("(v) => { localStorage.clear(); for (const k in v) localStorage.setItem(k, v[k]); }", values)
+        page.goto(url); page.wait_for_load_state("load")
+        page.evaluate("() => document.querySelectorAll('#exercises details.level').forEach((d) => { d.open = true; })")
+
+    def mark(tid):
+        return page.evaluate("(i) => { const m = document.querySelector('#' + i + ' .pr-chip'); return m ? m.className.replace('pr-chip pr-', '') : ''; }", tid)
+
+    def record(tid):
+        v = page.evaluate(f"() => localStorage.getItem('{KEY}')")
+        return json.loads(v)["tasks"].get(tid, {}) if v else {}
+
+    def check(tid, value):
+        page.fill(f"#{tid} form.check input[type=text]", value)
+        page.click(f"#{tid} form.check button[type=submit]")
+
+    def opened(tid, selector):
+        page.evaluate("([i, s]) => { document.querySelector('#' + i + ' ' + s).open = true; }", [tid, selector]); page.wait_for_timeout(80)
+
+    def answer_of(tid):
+        return page.get_attribute(f"#{tid} form.check", "data-answer").replace(".", ",")
+
+    seed(OLD)
+    before = page.evaluate(ALL)
+    check("fy4-1-L1-03", "1")
+    expect("switch off: no record, no mark, old keys unchanged", page.evaluate(f"() => localStorage.getItem('{KEY}')") is None and not page.query_selector(".pr-chip")
+           and all(page.evaluate(ALL).get(k) == OLD[k] for k in ("ruukkilabra:ratkaistu", "ruukkilabra:itsearvio:fy4-1")))
+
+    seed(OLD, PAGE + "?ohjaus=1")
+    expect("switch on: old saved work gets no mark", not page.query_selector(".pr-chip"))
+    check("fy4-1-L1-03", answer_of("fy4-1-L1-03"))
+    expect("right alone", mark("fy4-1-L1-03") == "own", record("fy4-1-L1-03"))
+    opened("fy4-1-L1-03", "details.solution")
+    check("fy4-1-L1-03", "1")
+    expect("the solution afterwards and a repeat take nothing away", mark("fy4-1-L1-03") == "own", record("fy4-1-L1-03"))
+    check("fy4-1-L1-01", "999")
+    expect("wrong", mark("fy4-1-L1-01") == "todo" and record("fy4-1-L1-01")["w"] == 1, record("fy4-1-L1-01"))
+    opened("fy4-1-L1-01", "details.solution")
+    check("fy4-1-L1-01", answer_of("fy4-1-L1-01"))
+    expect("after the solution", mark("fy4-1-L1-01") == "sol", record("fy4-1-L1-01"))
+    opened(HINTED, "details.hint")
+    page.reload(); page.wait_for_load_state("load")
+    page.evaluate("() => document.querySelectorAll('#exercises details.level').forEach((d) => { d.open = true; })")
+    check(HINTED, answer_of(HINTED))
+    expect("a hint is remembered over a reload", mark(HINTED) == "hint", record(HINTED))
+    expect("marks stay after a reload", mark("fy4-1-L1-01") == "sol" and mark("fy4-1-L1-03") == "own")
+    page.evaluate(f"""() => {{ const v = JSON.parse(localStorage.getItem('{KEY}')); for (const r of Object.values(v.tasks)) {{ r.day.d = '2000-01-01'; r.d = r.d.map((e) => ['2000-01-01', e[1]]); }} localStorage.setItem('{KEY}', JSON.stringify(v)); }}""")
+    check("fy4-1-L1-01", answer_of("fy4-1-L1-01"))
+    expect("a later day turns an aided success into an own one", mark("fy4-1-L1-01") == "own" and len(record("fy4-1-L1-01")["d"]) == 2, record("fy4-1-L1-01"))
+
+    choice = page.evaluate("() => { const li = [...document.querySelectorAll('#exercises li[id]')].find((l) => l.querySelector('fieldset.choice') && !l.querySelector('form.check')); return li ? li.id : null; }")
+    if choice:
+        def pick(right):
+            page.evaluate("([i, r]) => { const f = document.querySelector('#' + i + ' fieldset.choice'); [...f.querySelectorAll('input[type=radio]')].find((x) => (x.dataset.correct === '1') === r).click(); [...f.querySelectorAll('button')].pop().click(); }", [choice, right])
+        pick(False); pick(True)
+        expect("a choice missed today is not solved by the next pick", mark(choice) == "todo", record(choice))
+    else: expect("fy4-1 has a choice task", False)
+
+    written = page.evaluate("() => { const li = document.querySelector('#exercises li#fy4-1-L2-06'); return li ? li.id : null; }")
+    page.evaluate("(i) => { localStorage.setItem('ruukkilabra:ratkaistu', JSON.stringify({ [i]: new Date().toISOString() })); document.getElementById(i).dispatchEvent(new CustomEvent('fl:written')); }", written)
+    expect("an own solution", mark(written) == "saved", record(written))
+    expect("the old keys are untouched", all(page.evaluate(ALL).get(k) == v for k, v in OLD.items() if k == "ruukkilabra:itsearvio:fy4-1")
+           and "fy4-1-L1-02" in page.evaluate("() => localStorage.getItem('ruukkilabra:tarkistettu')"))
+
+    page.evaluate(f"() => localStorage.setItem('{KEY}', '{{broken')")
+    page.reload(); page.wait_for_load_state("load")
+    page.evaluate("() => document.querySelectorAll('#exercises details.level').forEach((d) => { d.open = true; })")
+    check("fy4-1-L1-03", "1")
+    expect("a damaged store is left alone", page.evaluate(f"() => localStorage.getItem('{KEY}')") == "{broken" and not page.query_selector(".pr-chip"))
+    # ---- what the review found: looking is not practising ----
+    ON = {"ruukkilabra:ohjaus-kokeilu": "1"}
+    seed(ON)
+    page.evaluate("() => document.getElementById('fy4-1-L1-05').dispatchEvent(new CustomEvent('fl:written', { bubbles: true }))")
+    opened("fy4-1-L1-05", "details.solution")
+    check("fy4-1-L1-05", answer_of("fy4-1-L1-05"))
+    expect("a solution looked at after starting an own one: not 'on your own'", mark("fy4-1-L1-05") == "sol", (mark("fy4-1-L1-05"), record("fy4-1-L1-05")))
+    old_rec = {"c": "own", "last": "2026-12-01", "d": [["2026-12-01", "own"]]}
+    seed({**ON, KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": old_rec}})})
+    opened("fy4-1-L1-02", "details.solution")
+    page.evaluate("() => document.getElementById('fy4-1-L1-02').dispatchEvent(new CustomEvent('fl:written', { bubbles: true }))")
+    r = record("fy4-1-L1-02")
+    expect("looking later moves neither the day last practised nor the history", r["last"] == "2026-12-01" and r["d"] == old_rec["d"] and r["c"] == "own", r)
+    seed(ON)
+    page.evaluate("() => { window.dispatchEvent(new Event('beforeprint')); document.querySelectorAll('#exercises details').forEach((d) => { d.open = true; }); }")
+    page.wait_for_timeout(200); page.evaluate("() => window.dispatchEvent(new Event('afterprint'))"); page.wait_for_timeout(700)
+    expect("printing records nothing", page.evaluate(f"() => localStorage.getItem('{KEY}')") is None, page.evaluate(f"() => localStorage.getItem('{KEY}')"))
+
+    # ---- step 3: the records move with the backup, the QR packet and the whole-work file; only where the trial is on ----
+    REC = {"v": 1, "tasks": {"fy4-1-L1-01": {"c": "own", "w": 1, "last": "2026-12-01", "d": [["2026-12-01", "own"]], "day": {"d": "2026-12-01", "h": 1}}}}
+    PRIV = PAGE.replace("fy4-1.html", "tietosuoja.html")
+    COLLECT = "(c) => (window.flTransfer.collect(null, c) || {}).practice || null"
+    shown = "() => [...document.querySelectorAll('.ohjaus-vain')].map((n) => n.hidden)"
+    seed({KEY: json.dumps(REC)}, PRIV)
+    expect("switch off: no privacy sentence, nothing in a backup or a QR packet",
+           page.evaluate(shown) == [True, True, True] and page.evaluate(COLLECT, False) is None and page.evaluate(COLLECT, True) is None,
+           (page.evaluate(shown), page.evaluate(COLLECT, False)))
+    with page.expect_download() as dl:
+        page.click("#kaikki-tyo button")
+    doc = json.loads(pathlib.Path(dl.value.path()).read_text())
+    expect("switch off: not in the whole-work file", KEY not in doc["site"] and "practice" not in doc)
+    seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    expect("switch on: the privacy sentences show", page.evaluate(shown) == [False, False, False], page.evaluate(shown))
+    full, compact = page.evaluate(COLLECT, False), page.evaluate(COLLECT, True)
+    expect("a backup has outcome, days and history, not today's notes",
+           full["tasks"]["fy4-1-L1-01"] == {k: v for k, v in REC["tasks"]["fy4-1-L1-01"].items() if k != "day"}, full)
+    expect("a QR packet has the outcome and the day only", compact["tasks"]["fy4-1-L1-01"] == {"c": "own", "last": "2026-12-01"}, compact)
+    with page.expect_download() as dl:
+        page.click("#kaikki-tyo button")
+    doc = json.loads(pathlib.Path(dl.value.path()).read_text())
+    expect("switch on: in the whole-work file, outside the checksummed parts", json.loads(doc["practice"]) == REC and KEY not in doc["site"])
+    def open_work(changes):
+        f = pathlib.Path(tempfile.mkdtemp()) / "kaikki.json"
+        f.write_text(json.dumps({**doc, **changes}))
+        seed({}, PRIV)
+        page.set_input_files("#kaikki-tyo input[type=file]", str(f))
+        page.wait_for_timeout(1500)
+        return page.evaluate(f"() => localStorage.getItem('{KEY}')"), page.inner_text("#kaikki-tyo")
+    got, _ = open_work({})
+    expect("the whole-work file brings the records back", got is not None and json.loads(got) == REC, got)
+    got, said = open_work({"practice": "{broken"})
+    expect("a broken practice entry is left out, the file still opens", got is None and "vioitt" not in said, (got, said))
+    seed({KEY: "{broken", "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    with page.expect_download() as dl:
+        page.click("#kaikki-tyo button")
+    expect("a damaged store is not put in the file", "practice" not in json.loads(pathlib.Path(dl.value.path()).read_text()))
+    seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    with page.expect_download() as dl:
+        page.click(".siirto .work-row button")
+    backup = dl.value.path()
+    seed({"ruukkilabra:ohjaus-kokeilu": "1", KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": {"c": "todo", "last": "2026-12-02"}}})}, PRIV)
+    page.set_input_files(".siirto input[type=file]", backup)
+    page.wait_for_selector(".siirto-preview button")
+    page.click(".siirto-preview .work-row button")
+    page.wait_for_load_state("load"); page.wait_for_function(f"() => (localStorage.getItem('{KEY}') || '').includes('L1-01')")
+    got = json.loads(page.evaluate(f"() => localStorage.getItem('{KEY}')"))["tasks"]
+    expect("a backup adds its records and keeps this browser's own", got.get("fy4-1-L1-01", {}).get("c") == "own" and got.get("fy4-1-L1-02", {}).get("c") == "todo", got)
+    merged = page.evaluate("""() => { const X = window.flTransfer, data = { practice: X.groups.find((g) => g.name === 'practice').check({ tasks: {
+        'fy4-1-L1-01': { c: 'todo', last: '2026-11-30', d: [['2026-11-30', 'todo']] }, 'fy4-1-L1-02': { c: 'own', last: '2026-12-03' } } }) };
+        const pl = X.plan(data, null); X.apply(pl, { data }); return [pl.counts.practiceNew, JSON.parse(localStorage.getItem('ruukkilabra:harjoittelu')).tasks]; }""")
+    expect("the newer outcome wins, an older one changes nothing", merged[0] == 1 and merged[1]["fy4-1-L1-01"]["c"] == "own" and merged[1]["fy4-1-L1-02"]["c"] == "own", merged)
+    bad = page.evaluate("""() => { try { window.flTransfer.groups.find((g) => g.name === 'practice').check({ tasks: { 'fy4-1-L1-01': { c: '<b>', last: 'x' } } }); return 'taken'; } catch (e) { return 'refused'; } }""")
+    expect("a wrong record is refused", bad == "refused", bad)
+
+    # ---- step 4: the module page's goals panel and practice results, and the link under a chapter-end rating ----
+    MOD = PAGE.replace("fy4-1.html", "FY4.html")
+    def rate(items):
+        return json.dumps({"v": 1, "items": {f"tavoite-{k}": {"level": v, "history": []} for k, v in items.items()}})
+    def done(**c):
+        return json.dumps({"v": 1, "tasks": {i.replace("_", "-"): {"c": v, "last": "2026-12-01"} for i, v in c.items()}})
+    seed({"ruukkilabra:itsearvio:fy4-1": rate({1: "c"})}, MOD)
+    page.click(".my-toggle")
+    page.wait_for_selector(".sm-grid")
+    expect("switch off: the grid is one picture, no buttons, panel or results",
+           page.evaluate("() => document.querySelector('.sm-grid').getAttribute('role')") == "img" and not page.query_selector(".oh-col, .oh-panel, .oh-res"))
+    seed({"ruukkilabra:ohjaus-kokeilu": "1", "ruukkilabra:itsearvio:fy4-1": rate({1: "c", 2: "b"}),
+          KEY: done(fy4_1_L1_05="own", fy4_1_L1_09="own", fy4_1_L2_04="own", fy4_1_L1_01="todo", fy4_1_L1_02="sol", fy4_1_L1_04="hint")}, MOD)
+    page.click(".my-toggle")
+    page.wait_for_selector(".oh-col")
+    expect("one button for each mapped chapter's column", page.eval_on_selector_all(".oh-col", "(b) => b.map((x) => x.dataset.ch)") == ["fy4-1", "fy4-2", "fy4-3"])
+    expect("a column's button reaches the grid's last row", page.evaluate("() => { const b = document.querySelector('.oh-col').getBoundingClientRect(), g = document.querySelector('.sm-grid').getBoundingClientRect(); return b.height >= g.height - 4; }"))
+    expect("every cell's name says its level", page.eval_on_selector_all(".sm-cell:not(.sm-gap)", "(c) => c.every((x) => x.getAttribute('role') === 'img' && /\\(.+\\)$/.test(x.getAttribute('aria-label')))"))
+    expect("the panel is closed until a chapter is chosen", not page.is_visible(".oh-panel"))
+    page.click('.oh-col[data-ch="fy4-1"]')
+    expect("the chapter's three goals", page.locator(".oh-goal").count() == 3 and page.inner_text(".oh-panel h3").startswith("Luku 1 · "))
+    page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+    goals = [page.locator(".oh-goal").nth(i).inner_text().replace("\xa0", " ") for i in range(3)]
+    expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "3 itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
+    expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "1 harjoiteltavaa" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
+    expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "1 vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
+    href = page.eval_on_selector(".oh-goal:nth-of-type(2) .oh-go", "(a) => a.getAttribute('href')")
+    expect("the next task is the one to practise", href == "fy4-1.html#fy4-1-L1-01", href)
+    for t in [t for t in page.evaluate("() => [...document.querySelectorAll('.oh-links a, .oh-go')].map((a) => a.getAttribute('href'))") if t.startswith("fy4-1.html#")]:
+        anchor = t.split("#")[1]
+        if f'id="{anchor}"' not in (SITE / "fy4-1.html").read_text():
+            expect("a panel link leads to a place on the page", False, t)
+    res = page.inner_text(".oh-res")
+    expect("results are closed, and count each outcome", not page.evaluate("() => document.querySelector('.oh-res').open") and "Harjoittelun tulokset" in res)
+    page.click(".oh-res > summary")
+    res = [x.strip() for x in page.eval_on_selector_all(".oh-res li", "(l) => l.map((x) => x.textContent)")]
+    expect("3 own, 1 hint, 1 solution, 1 to practise", [x.split()[0] for x in res] == ["3", "1", "1", "1", "0"], res)
+    starts = page.eval_on_selector_all(".oh-res .oh-sym", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().right))")
+    expect("the results' texts line up, with and without a symbol", len(starts) == 5 and len(set(starts)) == 1, starts)
+    page.set_viewport_size({"width": 390, "height": 900})
+    expect("390 px: no horizontal scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
+    page.set_viewport_size({"width": 1280, "height": 900})
+    # ---- step 5: Tänään sinulle and Muistatko vielä?, only inside Näytä edistyminen ----
+    def ago(n):
+        return (datetime.date.today() - datetime.timedelta(days=n)).isoformat()
+    def hist(**c):   # task -> (outcome, days ago)
+        return {i.replace("_", "-"): {"c": v, "last": ago(n), "d": [[ago(n), v]]} for i, (v, n) in c.items()}
+    on = "ruukkilabra:ohjaus-kokeilu"
+    def plan(tasks, self_=None, **extra):
+        seed({on: "1", KEY: json.dumps({"v": 1, "tasks": tasks, **extra}), **({"ruukkilabra:itsearvio:fy4-3": rate(self_)} if self_ else {})}, MOD)
+        page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    texts = lambda sel: page.eval_on_selector_all(sel, "(l) => l.map((x) => x.textContent)")
+    seed({KEY: json.dumps({"v": 1, "tasks": hist(fy4_1_L1_01=("todo", 2))})}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".sm-grid")
+    expect("switch off: no boxes for today", not page.query_selector("#oh-tanaan"))
+    plan({})
+    expect("nothing to revise: no box", page.inner_text("#oh-tanaan").strip() == "")
+    plan(hist(fy4_1_L1_01=("todo", 2), fy4_1_L1_05=("own", 1), fy4_1_L1_04=("own", 0)), {1: "d"})
+    today = [t.replace("\xa0", " ") for t in texts(".oh-today li")]
+    expect("a difficulty and an unsure goal today, in that order", len(today) == 2 and "siirtymä ja nopeus" in today[0] and "jäi vielä harjoiteltavaksi: 1" in today[0] and "Newtonin ensimmäinen" in today[1] and "Harjoittelen vielä" in today[1], today)
+    href = page.get_attribute(".oh-today .oh-go", "href")
+    expect("another task than the last one", href.startswith("fy4-1.html#fy4-1-L") and not href.endswith("L1-01"), href)
+    due = texts(".oh-recall li .oh-why")
+    expect("an own success a day ago is due; a goal practised today is not offered", len(due) == 1 and "paikka ajan funktiona" in due[0] and "1\xa0tehtävä" in page.text_content(".oh-recall summary") and not page.evaluate("() => document.querySelector('.oh-recall').open"), due)
+    page.click(".oh-recall summary"); page.click(".oh-recall .oh-skip")
+    expect("skipping hides it today", not page.query_selector(".oh-recall"))
+    expect("focus stays in the page's controls", page.evaluate("() => document.activeElement !== document.body"))
+    page.reload(); page.wait_for_load_state("load"); page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    expect("the skip is remembered, the records unchanged", not page.query_selector(".oh-recall") and json.loads(page.evaluate(f"() => localStorage.getItem('{KEY}')"))["tasks"]["fy4-1-L1-05"]["c"] == "own")
+    plan(hist(fy4_1_L1_05=("own", 2)), None, skip={"d": ago(1), "g": ["fy4-1-t1"]})
+    expect("yesterday's skip does not count today", page.locator(".oh-recall li").count() == 1)
+    two = {"fy4-1-L1-05": {"c": "own", "last": ago(2), "d": [[ago(5), "own"], [ago(2), "own"]]}}
+    plan({"fy4-1-L1-05": {**two["fy4-1-L1-05"], "d": [None, *two["fy4-1-L1-05"]["d"]]}})
+    expect("a broken history entry does not empty the box by an error", not errors, errors[:2])
+    plan(two)
+    expect("two own days: next in three days, not after two", page.inner_text("#oh-tanaan").strip() == "")
+    plan(hist(fy4_1_L1_01=("todo", 3), fy4_1_L1_04=("todo", 3), fy4_2_L1_06=("todo", 3), fy4_3_L1_06=("todo", 3), fy4_3_L1_03=("own", 9)))
+    expect("at most three a day, one place for something not a difficulty", page.locator(".oh-today li").count() == 2 and page.locator(".oh-recall li").count() == 1,
+           (texts(".oh-today li"), texts(".oh-recall li")))
+    page.set_viewport_size({"width": 390, "height": 900})
+    page.click(".oh-recall summary")
+    expect("390 px: no horizontal scroll, today's boxes", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
+    page.set_viewport_size({"width": 1280, "height": 900})
+
+    seed({"ruukkilabra:ohjaus-kokeilu": "1"}, PAGE)
+    page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="d"]')
+    go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] .pr-go')
+    expect("a goal rated 'harjoittelen vielä' offers a task", go is not None and go.get_attribute("href") == "#fy4-1-L1-01" and "1-1" in go.inner_text())
+    page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="a"]')
+    expect("a goal rated 'osaan opettaa' offers none", page.query_selector('#itsearvio-tavoitteet .pr-go') is None)
+
+    page.goto(PAGE + "?ohjaus=0")
+    expect("?ohjaus=0 switches it off", page.evaluate("() => localStorage.getItem('ruukkilabra:ohjaus-kokeilu')") is None)
+    expect("no page errors", not errors, errors[:3])
+    browser.close()
+srv.shutdown()
+sys.exit(1 if fails else 0)

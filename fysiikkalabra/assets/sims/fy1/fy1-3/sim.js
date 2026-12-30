@@ -68,7 +68,7 @@ new p5((p) => {
     lN.html(__('toistot', { n: n })); lSat.html(__('satunnaisvirhe', { v: tx(sat, 2) })); lSys.html(__('systemaattinen', { v: sg(sys, 2) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukema_rivi', { n: n, t: tx(rs[n - 1], 2) }) + __('keskiarvo_rivi', { m: tx(mean, 3), lo: tx(tmin, 2), hi: tx(tmax, 2) }) +
-      __('puolikas_rivi', { d: tx((tmax - tmin) / 2, 3), e: sg(mean - T, 3) }));
+      __('puolikas_rivi', { d: tx((tmax - tmin) / 2, 3), e: Math.abs(mean - T) < 0.0005 ? tx(0, 3) : sg(mean - T, 3) }));   // no sign on a shown zero
     window.simState = { n, T, sat, sys, last: rs[n - 1], mean, tmin, tmax, puoli: (tmax - tmin) / 2, vir: mean - T, rs, running, speed, labels: null };
 
     k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
@@ -172,7 +172,7 @@ new p5((p) => {
     // axis with arrowhead, ticks every 0,1 s, numbers every 0,4 s
     p.stroke(60); p.strokeWeight(2); p.line(PX.x0 - 12, yB, PX.x1 + 14, yB);
     p.noStroke(); p.fill(60); p.triangle(PX.x1 + 24, yB, PX.x1 + 14, yB - 4.5, PX.x1 + 14, yB + 4.5);
-    for (let t = 1.4; t <= 3.4001; t += 0.1) { const big = Math.abs(((t - 1.4) / 0.4) % 1) < 1e-6 || Math.abs(((t - 1.4) / 0.4) % 1 - 1) < 1e-6; p.stroke(60); p.strokeWeight(big ? 2 : 1.2); p.line(X(t), yB, X(t), yB + (big ? 8 : 5)); }
+    for (let t = 1.4; t <= 3.4001; t += 0.1) { const big = Math.abs(((t - 1.2) / 0.4) % 1) < 1e-6 || Math.abs(((t - 1.2) / 0.4) % 1 - 1) < 1e-6; p.stroke(60); p.strokeWeight(big ? 2 : 1.2); p.line(X(t), yB, X(t), yB + (big ? 8 : 5)); }
     for (let t = 1.6; t <= 3.2001; t += 0.4) lab(`$${tx(t, 1)}$`, X(t), yB + 10 + fh, 'c', fh);
     lab('$t\\ (\\text{s})$', PX.x1 + 30, yB + 0.36 * fh, 'l', fh);
     // marker labels in their own rows above the dots
