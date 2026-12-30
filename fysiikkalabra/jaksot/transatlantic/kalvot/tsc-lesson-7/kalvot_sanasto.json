@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["mvp"], ["documentation"]],
+  "question": [],
+  "mvp": [["mvp"], ["prototype"]],
+  "three": [["mvp"]],
+  "examples": [["simulation", "g1"], ["research-question", "g1"], ["threshold"]],
+  "book": [["constraint"], ["trade-off", "g1"]],
+  "budget": [],
+  "predict": [["prototype"], ["prediction"]],
+  "safety": [],
+  "build": [["mvp"]],
+  "trouble": [],
+  "document": [["sketch"]],
+  "show": [["sketch"], ["prototype", "g1"]],
+  "card": [["prototype"], ["sketch"]],
+  "check": [],
+  "log": [["mvp"], ["constraint"]]
+}}

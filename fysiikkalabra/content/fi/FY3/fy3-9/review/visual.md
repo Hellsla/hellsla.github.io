@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bd68635ae3a1a299
+CONTENT-HASH: bd448ce48335f77b
 
 ## Blocking
 
 ## Polish
+- [Minor] exit-ticket.json, question 2 answer — "… $V_2 : T_2$ kelvinlämpötiloilla" is slightly compressed — "…, kun lämpötilat ilmaistaan kelvineinä".
 
 ## Checked
-- batch delta review: sim-390, figures 1-5 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash). Re-shot after the mid-review commit added a sentence to the Johtopäätös prompt; new stage-tutki-390 and sim-390 opened.
+- batch delta review: open-exit-1280 (new question and opened answer; layout, typography and calculation rows fine).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

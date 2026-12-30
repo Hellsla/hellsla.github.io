@@ -1,0 +1,391 @@
+{
+ "title": "Pinchit, laserit ja muut tiet fuusioon",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Pinch-laitteet** ja laserit",
+    "**Kohtiovahvistus** NIF:ssä",
+    "Tulos, suunnitelma vai väite?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Miksi niin monta laitetta?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi fuusiotutkijat ovat rakentaneet niin monta erilaista laitetta eivätkä sopineet yhdestä?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Joulukuussa 2022 laserlaboratorio ilmoitti läpimurrosta; yritykset lupaavat fuusiosähköä pian; ITER suunnittelee ensimmäisiä D–T-kokeita vuodelle 2039."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Virta plasmassa",
+   "left": [
+    {
+     "p": "Hyvin suuri virta kulkee plasmapylvästä **pitkin**. **Mitä sen oma magneettikenttä tekee?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Työntää sen seinille."
+      },
+      {
+       "text": "Puristaa sitä sisäänpäin.",
+       "right": true
+      },
+      {
+       "text": "Ei mitään."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Samansuuntaiset virrat vetävät toisiaan: pylväs **kuroutuu**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/current",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "pinches",
+   "title": "Kaksi pinch-laitetta",
+   "left": [
+    {
+     "fig": "kalvo/pinch",
+     "f": false
+    },
+    {
+     "p": "**Z-pinch**: virta plasmaa pitkin, ympyräkenttä. **Theta-pinch**: virta putken ympäri, kenttä sen suuntaan.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "1950-luvun varhaisimmat fuusiolaitteet olivat pinch-laitteita."
+  },
+  {
+   "type": "pohdi",
+   "id": "unstable",
+   "title": "Puristaa hyvin, pitää huonosti",
+   "left": [
+    {
+     "p": "**Miksi Z-pinch puristaa plasmaa mutta pitää sitä huonosti?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/unstable",
+     "f": false
+    },
+    {
+     "p": "Pylväs on epävakaa: **mutkia** ja **makkaroita**. Plasma pääsee pakoon.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "ZETA raportoi neutroneja 1958, mutta ne tulivat epävakauksista. Theta-pinch Scylla I tuotti aitoa lämpöydinfuusiota 1958, mutta plasma karkasi avoimista päistä."
+  },
+  {
+   "type": "teoria",
+   "id": "inertial",
+   "title": "Hyvin nopea puristus",
+   "left": [
+    {
+     "fig": "kalvo/icf",
+     "f": false
+    },
+    {
+     "p": "**Inertiakoossapito**: ei magneettikenttää. Vain **hitaus** pitää kapselin koossa.",
+     "f": "g1"
+    },
+    {
+     "p": "NIF: 192 lasersädettä kuumentaa kultasylinterin; sen röntgensäteet puristavat kapselin.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kultasylinteri on hohlraum. Kapseli on pippurin kokoinen; koossapito kestää alle sekunnin miljardisosan."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Vuoden 2022 läpimurto",
+   "left": [
+    {
+     "p": "Laserit antoivat kohtiolle $2{,}05\\,\\text{MJ}$; siitä vapautui $3{,}15\\,\\text{MJ}$. **Tuottiko laitos enemmän energiaa kuin kulutti?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Kyllä, noin $50\\,\\%$ enemmän."
+      },
+      {
+       "text": "Ei: laservalon tekeminen vei paljon enemmän sähköä.",
+       "right": true
+      },
+      {
+       "text": "Kukaan ei tiedä."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Laserit ottivat noin $300\\,\\text{MJ}$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nif",
+     "f": false,
+     "credit": "Photo: Lawrence Livermore National Security, CC BY-SA 3.0, via Wikimedia Commons"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "gain",
+   "title": "Kohtiovahvistus",
+   "left": [
+    {
+     "math": "G = \\frac{E_\\text{fusion}}{E_\\text{laser}}",
+     "f": false
+    },
+    {
+     "p": "**5.12.2022**: $3{,}15\\,\\text{MJ}$ $2{,}05\\,\\text{MJ}$:sta, ensimmäinen $G > 1$.",
+     "f": "g1"
+    },
+    {
+     "p": "LLNL:n käytössä tämä on **syttyminen**.",
+     "f": "g2"
+    },
+    {
+     "p": "Tieteellinen virstanpylväs, ei voimalaitos.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Vuoden 2026 puoliväliin mennessä NIF oli saavuttanut syttymisen yhteensä yksitoista kertaa, kohtiovahvistus enimmillään noin 4. Vuonna 2014 NIF ampui noin yhden laukauksen kahdessa päivässä; voimalaitos tarvitsisi useita sekunnissa."
+  },
+  {
+   "type": "tulkitse",
+   "id": "record",
+   "title": "Ennätyslaukaus",
+   "left": [
+    {
+     "fig": "kalvo/shots",
+     "f": false
+    },
+    {
+     "p": "**Mikä oli kohtiovahvistus 7.4.2025?**",
+     "f": false
+    },
+    {
+     "p": "$G = 8{,}6 : 2{,}08 \\approx 4{,}1$.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Lähde: Lawrence Livermore National Laboratory. Energiat julkaistussa muodossa; vuoden 2024 fuusioenergia on vain arvio."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Kaksi eri vahvistusta",
+   "left": [
+    {
+     "p": "$E_\\text{laser} = 2{,}05\\,\\text{MJ}$, $E_\\text{fuusio} = 3{,}15\\,\\text{MJ}$, $E_\\text{el} \\approx 300\\,\\text{MJ}$.",
+     "f": false
+    },
+    {
+     "p": "**Laske kohtiovahvistus sekä fuusioenergian ja otetun sähkön suhde.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ulos tuleva jaettuna sisään menevällä",
+   "left": [
+    {
+     "math": "G = \\frac{3{,}15\\,\\text{MJ}}{2{,}05\\,\\text{MJ}} = 1{,}54",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{E_\\text{fusion}}{E_\\text{el}} = \\frac{3{,}15\\,\\text{MJ}}{300\\,\\text{MJ}} = 0{,}0105",
+     "f": "g2"
+    },
+    {
+     "answer": "$G \\approx 1{,}5$, mutta vain noin $1\\,\\%$ otetusta sähköstä",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Noin 0,7 % sähköstä päätyy kohtioon laservalona. Sähkön määrä tunnetaan vain likimain."
+  },
+  {
+   "type": "sovella",
+   "id": "needed",
+   "title": "Millainen vahvistus tarvittaisiin?",
+   "left": [
+    {
+     "p": "Ennätyslaukaus: laserit ottivat noin $300\\,\\text{MJ}$ saadakseen kohtioon $2{,}08\\,\\text{MJ}$. **Millä $G$:llä fuusioenergia olisi yhtä suuri kuin sähkö?**",
+     "f": false
+    },
+    {
+     "math": "G = \\frac{300\\,\\text{MJ}}{2{,}08\\,\\text{MJ}} = 144",
+     "f": "g1"
+    },
+    {
+     "answer": "Noin $140$, noin $35$ kertaa ennätys",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shots",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Laserit, jotka muuttavat alle 1 % sähköstä valoksi, tarvitsevat yli sadan vahvistuksen edes nollatulokseen."
+  },
+  {
+   "type": "teoria",
+   "id": "compact",
+   "title": "Pienemmät tokamakit",
+   "left": [
+    {
+     "p": "**Pallotokamak**: muotosuhde $R : a$ alle $2$ (ITER noin $3$).",
+     "f": false
+    },
+    {
+     "p": "**Korkean lämpötilan suprajohteet**: noin $20\\,\\text{K}$; magneetti saavutti $20\\,\\text{T}$ vuonna 2021.",
+     "f": "g1"
+    },
+    {
+     "p": "Voimakkaampi kenttä voi pitää plasman paljon pienemmässä laitteessa.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/aspect",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "START (Culham, 1991) osoitti, että muoto pitää korkean paineen annetulla kentällä; MAST Upgrade käynnistyi 2020. Kapeassa keskipylväässä on vähän tilaa käämeille ja säteilysuojalle. STEP suunnittelee prototyyppivoimalaa vuoteen 2040."
+  },
+  {
+   "type": "teoria",
+   "id": "private",
+   "title": "Yritysten väitteet",
+   "left": [
+    {
+     "fig": "kalvo/private",
+     "f": false
+    },
+    {
+     "p": "Nämä ovat yritysten omia **väitteitä** ja tavoitteita; moni aiempi on lipsunut.",
+     "f": "g1"
+    },
+    {
+     "p": "Marraskuuhun 2026 mennessä mikään fuusiolaite ei ole tuottanut nettosähköä.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "CFS toivoo yli yhden vahvistusta. Vuonna 2023 Helion sopi myyvänsä sähköä Microsoftille vuodesta 2028; 2026 kerrottiin, että täysi teho tulisi aikaisintaan 2029 tai 2030. General Fusion irtisanoi neljänneksen henkilöstöstään 2025; sen osakkeet noteerataan nyt Nasdaqissa. Tarkista uusimmat tiedot ennen tuntia."
+  },
+  {
+   "type": "sovella",
+   "id": "sort",
+   "title": "Tulos, suunnitelma vai väite?",
+   "left": [
+    {
+     "fig": "kalvo/claims",
+     "f": false
+    },
+    {
+     "p": "**Lajittele A, B ja C.**",
+     "f": false
+    },
+    {
+     "p": "**A** mitattu tulos, **B** julkinen suunnitelma, **C** yrityksen väite.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Mitattu tulos on tapahtunut ja raportoitu datalla. Julkinen suunnitelma on julkisen hankkeen tavoite. Yrityksen väite on yrityksen itselleen asettama tavoite."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "p": "**Miksi niin monta ratkaisua yhä kokeillaan?**",
+     "f": false
+    },
+    {
+     "p": "Kukin vaihtaa yhden vaikeuden toiseen: pinchit ovat epävakaita, laserit tarvitsevat paremmat ajurit, pienet laitteet kohtaavat lämmön pienessä tilassa.",
+     "f": true
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

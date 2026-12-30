@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9f13828f6cdd5142
+CONTENT-HASH: e5bcb0a30d90b3cb
 
 ## Blocking
 None.
 
 ## Polish
-None. The three old items are fixed.
+None. The old item (15 against 15.7 million kelvin in inquiry.json) is fixed.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review, not a full review: the Sun's core temperature in the table "Fusion in the laboratory" (1.6e7 -> 1.57e7 K) and in two places of inquiry.json (15 -> 15.7 million kelvin: the opening phenomenon and the feedback of the newspaper question).
 
-- Barrier figure viewed: curve U = 1.44 MeV fm : r gives 0.48 MeV at 3 fm, 0.072 MeV at 20 fm and a turning point of 14.4 fm at 0.10 MeV, as drawn. The solid line is outside the turning point, the dashed tunnelling arrow inside the barrier, ending at 3 fm. The new labels no longer cover the curve; the green arrow points from "strong force" into the well.
-- Coal task recomputed: 1.037e7 kg, so 1.04e7 kg with three figures, roughly ten thousand tonnes; the listed mistake is 9.64e-8.
-- check-1: momenta of equal size and a lighter neutron is right; shares 14.05 and 3.54 MeV agree with the feedback.
+- 1.57e7 K = 15.7 million K: table, theory text, opening, both feedbacks and the unit's source entry now agree; no "15 million" is left.
+- Recomputed: 3kT/2 = 2.03 keV (text: about 2 keV); 150 / 15.7 = 9.6, so "ten times hotter" holds as a rounded comparison; about 0.48 MeV / 2.03 keV = 240 (text: more than 200 times too little).
+- The newspaper question's feedback is still right: that option gives the Sun's core ITER's temperature, and the density claim is unchanged.

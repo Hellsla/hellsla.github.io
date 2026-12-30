@@ -1,0 +1,342 @@
+{
+ "title": "Inside the largest fusion reactor: a video investigation",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "A video as a **source**",
+    "Claims and **facts**",
+    "Who, when, **why**?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Useful and out of date",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can a popular video about ITER be both useful and out of date at the same time?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-date",
+   "title": "The date in the video",
+   "left": [
+    {
+     "p": "The B1M, a channel about construction, published the video in April 2022. **Which year for ITER's first plasma do you expect it to give?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "2025",
+       "right": true
+      },
+      {
+       "text": "2034"
+      },
+      {
+       "text": "2039"
+      }
+     ]
+    },
+    {
+     "p": "**A.** 2025: the 2016 baseline was not yet replaced. In 2024 research operation moved to 2034.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/play",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-focus",
+   "title": "What will it focus on?",
+   "left": [
+    {
+     "p": "The video has a paid promotion from a company that manages contracts. **What will it spend most time on?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Plasma physics and equations"
+      },
+      {
+       "text": "Cold War history"
+      },
+      {
+       "text": "Size, transport and teamwork",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** The channel's own text spends most words on building, transport and collaboration.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tilanne",
+   "id": "watch",
+   "title": "While watching",
+   "left": [
+    {
+     "p": "Watch once without stopping, then again and make notes in **four frames**.",
+     "f": false
+    },
+    {
+     "list": [
+      "Main ideas",
+      "Technical concepts",
+      "International collaboration",
+      "Construction challenges"
+     ],
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/play",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Short notes: key words, numbers, names."
+  },
+  {
+   "type": "vertaa",
+   "id": "ok",
+   "title": "Claims that hold",
+   "left": [
+    {
+     "fig": "kalvo/ok",
+     "f": false
+    },
+    {
+     "p": "The numbers about size agree with ITER's facts.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "old",
+   "title": "Claims that are outdated",
+   "left": [
+    {
+     "p": "**Which claims in the video are out of date?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/old",
+     "f": true
+    },
+    {
+     "p": "\"35\" counted the EU states of that time, Switzerland and six others; the UK has left.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "ctx",
+   "title": "Claims that need context",
+   "left": [
+    {
+     "fig": "kalvo/ctx",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "A US estimate of 65 billion dollars counts much more and is disputed by ITER; the 2024 repairs added about 5 billion euros. NIF's target released more than the laser delivered, not more than the facility used. Tritium comes mainly from fission reactors today."
+  },
+  {
+   "type": "pohdi",
+   "id": "hot",
+   "title": "Ten times hotter?",
+   "left": [
+    {
+     "p": "The video says ITER is ten times hotter than the Sun's core. **Why is that incomplete?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/thermo",
+     "f": true
+    },
+    {
+     "p": "It compares temperature only. The Sun's core is far denser, so temperature alone does not tell how much fusion happens.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "net",
+   "title": "\"Net energy\"",
+   "left": [
+    {
+     "p": "\"Net energy\" can mean plasma gain or electricity for the grid. **Which does ITER aim at?**",
+     "f": false
+    },
+    {
+     "math": "Q = \\frac{500\\,\\text{MW}}{50\\,\\text{MW}} = 10",
+     "f": true
+    },
+    {
+     "p": "A plasma gain of $Q = 10$. ITER produces **no electricity**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "pohdi",
+   "id": "sponsor",
+   "title": "A paid promotion",
+   "left": [
+    {
+     "p": "**What is the best way to deal with it as a viewer?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Check facts elsewhere",
+       "right": true
+      },
+      {
+       "text": "Ignore the whole video"
+      },
+      {
+       "text": "Trust it more"
+      }
+     ]
+    },
+    {
+     "p": "**A.** A sponsor does not make facts wrong, but can decide which topics get time.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/play",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ask",
+   "title": "Questions for a source",
+   "left": [
+    {
+     "fig": "kalvo/ask",
+     "f": false
+    },
+    {
+     "p": "Separate **results** (23,000 tonnes), **plans** (research operation 2034) and **hopes** (\"fusion could change everything\").",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "up",
+   "title": "Up to date?",
+   "left": [
+    {
+     "p": "The video says first power-on is planned for 2025. **How should you report this in November 2026?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "\"ITER started in 2025\""
+      },
+      {
+       "text": "Old and new date",
+       "right": true
+      },
+      {
+       "text": "\"The video lied\""
+      }
+     ]
+    },
+    {
+     "p": "**B.** Old plan and new plan, both dated.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/old",
+     "f": true
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "write",
+   "title": "What will ITER do?",
+   "left": [
+    {
+     "p": "A classmate has watched only this video. Write 80–100 words: what will ITER do and what will it **not** do? Correct one claim with dated information.",
+     "f": false
+    },
+    {
+     "p": "Include: a plasma gain $Q = 10$, no turbines or electricity, research operation 2034.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

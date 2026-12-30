@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e2a4d8a70739a3af
+CONTENT-HASH: 83d18009b5762787
 
 ## Blocking
 None.
 
 ## Polish
-- "1.16·10^7 K" is accepted but "11600000 K", the same temperature, is rejected by the listed mistake 11600000. Its feedback is true (the task asks for millions of kelvins), so this is not blocking, but the two are treated differently.
+- The solution's "T-3's electrons were nearly as hot as the Sun's core": 11.6 / 15.7 = 0.74 (0.77 with the old 15). The order of magnitude and the conclusion hold, but "nearly" is generous; "about three quarters as hot as the Sun's core" would say what the numbers give.
+- Outside the delta, from the previous report: "1.16·10^7 K" is accepted but "11600000 K" is rejected by the listed mistake 11600000.
 
 ## Checked
-Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+Delta review, not a full review: one number in the reasonableness check of the keV-to-kelvin task in inquiry.json (Sun's core 15 -> 15.7 million kelvin).
 
-- T = 1.602·10^-16 J / 1.381·10^-23 J/K = 1.160·10^7 K; answer 11.6 with the label "· 10⁶ K" is right and agrees with the prompt and the solution.
-- Built page: 11.6 and 1.16·10^7 K are accepted; 1.16 is rejected.
+- 15.7 million K is the value of the other FY14 pages. Right.
+- T = 1.602e-16 J / 1.381e-23 J/K = 1.160e7 K = 11.6 million K; the answer does not depend on the changed number.
+- The sentence speaks of the electrons only and says that the plasma was far less dense, so it leaves no wrong picture of T-3 as a whole.

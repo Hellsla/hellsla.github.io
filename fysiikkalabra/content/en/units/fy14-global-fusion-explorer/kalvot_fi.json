@@ -1,0 +1,368 @@
+{
+ "title": "Maailman fuusiokartta",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Laitteet** kartalla",
+    "Salaisuudesta **yhteistyöhön**",
+    "Lue tietoja kriittisesti"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Politiikan kartta",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi fuusiokoneiden kartta kertoo fysiikan lisäksi myös politiikasta?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuonna 1955 Princetonin fuusiofyysikko ei voinut kertoa moskovalaiselle kollegalle työstään. Nykyään monen maan fyysikot rakentavat yhtä konetta yhdessä."
+  },
+  {
+   "type": "teoria",
+   "id": "read",
+   "title": "Kartan lukeminen",
+   "left": [
+    {
+     "p": "$63$ fuusio**laitetta**; jokainen merkki on paikka. Suodattimet: maa, tyyppi, tila ja vuosi.",
+     "f": false
+    },
+    {
+     "p": "Se on **valikoima**, ja *maa* tarkoittaa nykyistä maata.",
+     "f": "g1"
+    },
+    {
+     "p": "Tuntemattomat loppuvuodet, yritysten ilmoitukset ja suunnitellut vuodet vaativat varovaisuutta.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/panel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Varhainen kartta",
+   "left": [
+    {
+     "p": "**Monessako maassa kartta näyttää ennen vuotta 1970 käynnistyneitä koneita?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "3 maassa",
+       "right": true
+      },
+      {
+       "text": "7 maassa"
+      },
+      {
+       "text": "12 maassa"
+      }
+     ]
+    },
+    {
+     "p": "**A.** USA, Britannia ja Neuvostoliitto, kolme ydinasevaltaa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Valikoimasta puuttuvat esimerkiksi Länsi-Saksan ensimmäiset Wendelstein-stellaraattorit vuodelta 1960."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "secrecy",
+   "title": "Salailu päättyy",
+   "left": [
+    {
+     "fig": "kalvo/secret",
+     "f": false
+    },
+    {
+     "p": "1950-luvun alussa jokainen työskenteli yksin. Syyskuussa 1958 Genevessä nämä kolme **purkivat tutkimustensa salassapidon**.",
+     "f": false
+    },
+    {
+     "p": "Kaikki olivat törmänneet samaan: plasmat olivat epävakaita ja vuotivat.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuoden 1958 suodatin näyttää kartalla kuusi konetta näissä kolmessa maassa."
+  },
+  {
+   "type": "pohdi",
+   "id": "t3",
+   "title": "Yllätyksen tarkistus",
+   "left": [
+    {
+     "fig": "kalvo/laser",
+     "f": false
+    },
+    {
+     "p": "Vuonna 1968 neuvostotutkijat ilmoittivat noin kymmenen miljoonaa astetta T-3:ssa. **Miksi brittien lasermittaus 1969 oli tärkeä?**",
+     "f": false
+    },
+    {
+     "p": "Se oli **riippumaton** tarkistus, joten muut uskoivat ja alkoivat rakentaa tokamakeja.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Culhamin ryhmä vei laserin Moskovaan. Kartalla Ranskan TFR ja Länsi-Saksan Pulsator käynnistyivät molemmat 1973."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sharing",
+   "title": "Yhteiset koneet",
+   "left": [
+    {
+     "fig": "kalvo/share",
+     "f": false
+    },
+    {
+     "p": "**JET**: eurooppalainen yhteisyritys Culhamissa. ITER: seitsemän jäsentä allekirjoitti 2006.",
+     "f": false
+    },
+    {
+     "p": "Koneet ylittävät rajoja: ASDEXista tuli Kiinan HL-2A; COMPASS muutti Prahaan; Japani ja Eurooppa rakensivat JT-60SA:n.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Kartta nyt",
+   "left": [
+    {
+     "p": "**Kuinka monessa maassa ja kuinka monella mantereella on käytössä olevia laitteita vuonna 2026?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "4 maata, 2 mannerta"
+      },
+      {
+       "text": "12 maata, 3 mannerta",
+       "right": true
+      },
+      {
+       "text": "25 maata, 5 mannerta"
+      }
+     ]
+    },
+    {
+     "p": "**B.** Kanadasta Etelä-Koreaan, moni liittyy ITERiin.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Maat: USA, Kanada, Britannia, Ranska, Saksa, Sveitsi, Espanja, Venäjä, Kiina, Japani, Etelä-Korea ja Intia. Yksityiset yritykset ovat lisänneet uusia paikkoja 2010-luvulta."
+  },
+  {
+   "type": "tulkitse",
+   "id": "count",
+   "title": "Verkoston laskeminen",
+   "left": [
+    {
+     "fig": "kalvo/years",
+     "f": false
+    },
+    {
+     "p": "**Miten maiden määrä muuttui vuodesta 1958 vuoteen 2026?**",
+     "f": false
+    },
+    {
+     "p": "$3$:sta $12$:een: nelinkertaiseksi.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuonna 1985 luettelossa on kahdeksan konetta kuudessa maassa; Britannian JET oli Euroopan maiden yhteinen."
+  },
+  {
+   "type": "pohdi",
+   "id": "drivers",
+   "title": "Mikä ajoi muutosta?",
+   "left": [
+    {
+     "fig": "kalvo/network",
+     "f": false
+    },
+    {
+     "p": "**Mitkä kolme asiaa muuttivat salaiset kilpailevat ohjelmat verkostoksi?**",
+     "f": false
+    },
+    {
+     "p": "Salassapidon purkaminen (1958), yllättävien tulosten riippumattomat tarkistukset ja yhdelle maalle liian kalliit koneet.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kilpailu ei hävinnyt: maat ja yritykset kilpailevat yhä ennätyksistä. Mutta ne jakavat tietoa, ihmisiä ja osia."
+  },
+  {
+   "type": "sovella",
+   "id": "unknown",
+   "title": "Mitä ? tarkoittaa?",
+   "left": [
+    {
+     "fig": "kalvo/panel",
+     "f": false
+    },
+    {
+     "p": "Luettelossa on ”Model A, 1953–?”. **Mitä kysymysmerkki tarkoittaa, ja miten vuosisuodatin käsittelee sen?**",
+     "f": false
+    },
+    {
+     "p": "Mikään lähde ei kerro loppuvuotta, joten se lasketaan vain vuoteen 1963. Arvaus, ei tieto.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "company",
+   "title": "Yrityksen ilmoittama",
+   "left": [
+    {
+     "fig": "kalvo/claim",
+     "f": false
+    },
+    {
+     "p": "**Yksityinen yritys ilmoittaa ennätyksestä. Miksi se merkitään yrityksen ilmoittamaksi eikä vain tulokseksi?**",
+     "f": false
+    },
+    {
+     "p": "Vain yritys on tarkistanut sen: kunnes riippumattomat asiantuntijat näkevät aineiston, se on **väite**.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "”Vuonna 1965 vain kolmessa maassa tutkittiin fuusiota: luettelossa on vain amerikkalaisia, brittiläisiä ja neuvostokoneita.”",
+     "f": false
+    },
+    {
+     "p": "**Mikä päätelmässä on vialla?**",
+     "f": false
+    },
+    {
+     "p": "Kartta on valikoima: Saksan IPP perustettiin 1960, ja sen ensimmäiset stellaraattorit toimivat vuodesta 1960.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "mission",
+   "title": "Tutki karttaa",
+   "left": [
+    {
+     "fig": "kalvo/pins",
+     "f": false
+    },
+    {
+     "p": "Parin kanssa: aseta vuosi **1958**, sitten **1985** ja **2026**. Laske laitteet ja maat. Mikä on yhteinen?",
+     "f": false
+    },
+    {
+     "p": "Luettelo antaa saman vastauksen ilman karttaa. Kirjaa löydöt.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Poista rasti kohdasta mikä tahansa vuosi ennen liukusäädintä. Karttapohja tulee OpenStreetMapista ja vaatii verkkoyhteyden; luettelo ja paneelit toimivat ilman sitä. Avaa vuonna 1958 ZETA ja T-1."
+  },
+  {
+   "type": "sovella",
+   "id": "best",
+   "title": "Mikä näyttää yhteistyön?",
+   "left": [
+    {
+     "fig": "kalvo/pick",
+     "f": false
+    },
+    {
+     "p": "**Mikä on paras esimerkki siitä, että maat rakentavat yhden koneen yhdessä?**",
+     "f": false
+    },
+    {
+     "p": "JT-60SA Nakassa, Japanin ja EU:n rakentama ja käyttämä. Myös ITER, JET ja HL-2A.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "write",
+   "title": "Kilpailusta yhteistyöhön",
+   "left": [
+    {
+     "p": "**Vertaa karttaa ennen vuotta 1970 nykyiseen. Anna kaksi todistetta, yksi muutoksen syy ja yksi aineiston rajoitus.**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Silloin kolme maata, nyt kaksitoista; yhteisiä koneita kuten ITER; kartta on vain valikoima.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

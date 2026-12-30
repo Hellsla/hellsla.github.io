@@ -35,14 +35,8 @@ def isotopes():
 
 
 def chart():
-    """The page's chart with "liian vähän neutroneja" written out, on two lines so that it stays left of N = Z."""
-    svg = page.chart()
-    few, neutrons = translate("liian vähän: ", tex=False), translate("neutroneja: ", tex=False)
-    assert few in svg
-    svg = widen(svg.replace(few, neutrons), [r"N = Z", neutrons], 90)
-    f = Fig("kal-chartl", 380, "lisänimiö")
-    f.tex(91, 110, r"\text{liian vähän}", "start", HOT, 24, 220)
-    return svg.replace("</svg>", f.body[-1] + "</svg>")
+    """The page's chart, widened so that the labels stay left of N = Z."""
+    return widen(page.chart(), [r"N = Z", translate("neutroneja: ", tex=False)], 90)
 
 
 def decays():

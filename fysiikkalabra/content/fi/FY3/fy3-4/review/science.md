@@ -1,10 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6b4e20be263aedb5
+CONTENT-HASH: e57d2003892ec297
 
 ## Blocking
+None.
 
 ## Polish
-- `lesson.md` Yleinen virhekäsitys ("Paine riippuu vain syvyydestä, tiheydestä ja pinnan paineesta") and the same words in an `inquiry.json` option feedback do not name $g$, which the theory and the summary now do. True on Earth with a fixed $g$, so not blocking; adding "samassa paikassa" or $g$ would align them.
+- inquiry.json:286 — exp-3 model answer: "joten aineisto antaa saman tiheyden" — the slider value lies inside the uncertainty interval, which shows agreement, not equality (guardrails, "Showing uncertainty") — "joten aineisto sopii liukusäätimen tiheyteen". Not blocking: the preceding clause states the comparison correctly and the text is teacher-approved.
+- lesson.md:186 — pressure "only" on depth, density and surface pressure leaves out g, which the theory and the summary name — add g. True with g fixed, so not blocking.
 
 ## Checked
-batch delta review: recomputed 150,05 and 199,1 kPa, 49,05 and 98,1 kPa, 49,0/5,0 = 9,8 kPa/m, +24 % and +12 %; mean pressure for an uneven force, constant ρ and g, dependence on g are right; one-decimal readings agree with the solution; the new prompt sentence is covered by the model answer and criterion 4.
+- Theory: p = F/A (perpendicular force, mean pressure), p = p₀ + ρgh with constant ρ and g, isotropy at rest, dam loaded by gauge pressure; the changed air pressure sentence is right.
+- Worked example: 117 720 Pa, 218 720 Pa, 1765,8 N, 180 kg; dam at 30 m 294 kPa.
+- pred-1 to pred-3: 150,05 → 199,1 kPa (1,33×), 98,1 → 121,6 kPa (+24 %), total +12 %; one correct option each; the new pred-3 feedback is right and points to the derivation.
+- exp-1 to exp-3: only the named parameter varies; simState gives pOver and pTotal at those values.
+- exp-3 recomputed from the five exported pressures: slope 12,165 kPa/m, intercept 101,34 kPa, ρ = 1240 kg/m³.
+- exp-3 extreme lines by an independent scan of all slopes: 12,275 kPa/m (1251 kg/m³, 100,6 kPa) and 12,042 kPa/m (1227 kg/m³, 102,5 kPa), half-range 12 kg/m³; contact depths 4 and 8 m, 8 and 20 m are right.
+- exp-3 noise: σ = 1 kPa clipped at 2σ, so ±2 kPa is a fair stated uncertainty; the data are called simulated.
+- Numeric tasks: 9,80 kPa/m; mercury 0,757 m (water 10,3 m); density 891,9 → 890 kg/m³; mistake values; eardrum 1,8 N.
+- sim.js implements the model; limits are said; the graph figure is to scale.
+- Exit ticket, model answers and criteria agree with the theory. Hash the same at start and end.
