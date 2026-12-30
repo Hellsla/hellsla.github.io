@@ -28,7 +28,7 @@
       "unit": "kJ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 57.6, "feedback": "Vähensit nopeudet ennen neliöön korottamista. Liike-energia riippuu nopeuden neliöstä: laske energiat erikseen."},
+        {"value": 57.6, "feedback": "Vähensit nopeudet toisistaan ennen neliöön korottamista. Liike-energia riippuu nopeuden neliöstä: laske energiat erikseen."},
         {"value": 108.9, "feedback": "Tämä on vaunun liike-energia alussa. Onko vaunulla liike-energiaa vielä lopussa?"}
       ]
     },
@@ -145,7 +145,7 @@
       "unit": "A",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3, "feedback": "Tämä on induktiojännite. Kysytään virtaa: mitä resistanssista seuraa?"},
+        {"value": 3, "feedback": "Tämä on induktiojännite. Kysytään virtaa: miten se lasketaan jännitteestä ja resistanssista?"},
         {"value": 0.001, "feedback": "Käytit vain yhden kierroksen jännitettä. Käämissä kierrokset ovat sarjassa."}
       ]
     },

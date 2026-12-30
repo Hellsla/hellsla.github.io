@@ -8,7 +8,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 840, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
+        {"value": 840, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
         {"value": 558.6, "feedback": "Aalto, joka heijastuu takapinnasta, kulkee kalvon läpi kahdesti."}
       ]
     },
@@ -31,7 +31,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 125, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
+        {"value": 125, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
         {"value": 181.2, "feedback": "Tarkista interferenssiehto. Tutki kumpikin pinta erikseen: kääntyykö heijastuva aalto siinä? Päättele siitä, kuinka suuri matkaero heikentää heijastusta."}
       ]
     },
@@ -44,8 +44,8 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 225.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka monta aallonpituuden osaa matkaeron pitää olla."},
-        {"value": 150, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 225.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka suuri osa aallonpituudesta matkaeron pitää olla."},
+        {"value": 150, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
@@ -102,7 +102,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 193.9, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka monta aallonpituuden osaa matkaeron pitää olla."}
+        {"value": 193.9, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka suuri osa aallonpituudesta matkaeron pitää olla."}
       ]
     },
     {
@@ -116,7 +116,7 @@
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.128, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
+        {"value": 1.128, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."},
         {"value": 0.75, "feedback": "Aalto, joka heijastuu takapinnasta, kulkee kalvon läpi kahdesti."}
       ]
     },
@@ -166,7 +166,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 480, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 480, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
@@ -177,7 +177,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 440, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 440, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
@@ -189,7 +189,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 94.2, "feedback": "Tämä on ohuin mahdollinen pinnoite. Kysytään toiseksi ohuinta."},
-        {"value": 390, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 390, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {
@@ -200,7 +200,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 119.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka monta aallonpituuden osaa matkaeron pitää olla."}
+        {"value": 119.6, "feedback": "Tarkista interferenssiehto. Mieti, kummassa pinnassa heijastuva aalto kääntyy ja kuinka suuri osa aallonpituudesta matkaeron pitää olla."}
       ]
     },
     {
@@ -257,7 +257,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 665, "feedback": "Tämä on oppilaan päättelyn arvo. Kääntyykö aalto heijastuessaan jommassakummassa pinnassa?"}
+        {"value": 665, "feedback": "Tämä on opiskelijan päättelyn arvo. Kääntyykö aalto heijastuessaan jommassakummassa pinnassa?"}
       ]
     },
     {
@@ -412,7 +412,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 787.5, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Aallon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
+        {"value": 787.5, "feedback": "Et ottanut kalvon taitekerrointa huomioon. Valon aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa."}
       ]
     },
     {

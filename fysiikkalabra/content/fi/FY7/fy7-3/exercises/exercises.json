@@ -370,7 +370,7 @@
       "mistakes": [
         {"value": 6.062, "feedback": "Kateettien suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma: kumpi kenttä on sen vastainen kateetti?"},
         {"value": 3.5, "feedback": "Käytit johtimen kenttänä Maan kenttää sellaisenaan. Neula kääntyy vain $30^\\circ$: mitä se kertoo kenttien suuruuksista?"},
-        {"value": 1.75, "feedback": "Tarkista trigonometrinen funktio. Kumpikin tunnettu ja kysytty kenttä on kolmion kateetti."}
+        {"value": 1.75, "feedback": "Tarkista trigonometrinen funktio. Sekä tunnettu että kysytty kenttä on kolmion kateetti."}
       ]
     },
     {

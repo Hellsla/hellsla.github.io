@@ -90,7 +90,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.15, "feedback": "Voima ei pienene etäisyyden neliössä. Tarkista, miten suoran johtimen kenttä riippuu etäisyydestä."},
+        {"value": 0.15, "feedback": "Voima ei pienene etäisyyden neliön mukaan. Tarkista, miten suoran johtimen kenttä riippuu etäisyydestä."},
         {"value": 1.2, "feedback": "Voima kasvoi, vaikka johtimet ovat nyt kauempana toisistaan. Tarkista riippuvuuden suunta."}
       ]
     },

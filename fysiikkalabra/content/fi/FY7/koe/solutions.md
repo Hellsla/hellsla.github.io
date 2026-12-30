@@ -8,7 +8,7 @@ Vaihtoehto, jossa kappaleet ovat pelkkiä napoja, tulee käsityksestä, että na
 ### b)
 **Perustelu:** Pitkän käämin sisällä $$\begin{aligned} B &= \mu_0 \dfrac{N}{l} I \\ &= 4\pi \cdot 10^{-7}\,\text{Tm/A} \\ &\cdot \dfrac{500}{0{,}250\,\text{m}} \cdot 1{,}20\,\text{A} \\ &\approx 3{,}02\,\text{mT} \end{aligned}$$.
 
-Vastaus $0{,}754\,\text{mT}$ jättää pituuden pois, $30{,}2\,\mu\text{T}$ käyttää pituutta senttimetreinä, ja $6{,}03\,\mu\text{T}$ jättää kierrosluvun pois.
+Vastaus $0{,}754\,\text{mT}$ saadaan, jos pituus jätetään pois, $30{,}2\,\mu\text{T}$, jos pituus sijoitetaan senttimetreinä, ja $6{,}03\,\mu\text{T}$, jos kierrosluku jätetään pois.
 
 ### c)
 **Perustelu:** Johdin, jossa kulkee virta $I_1$, aiheuttaa etäisyydellä $r$ olevan toisen johtimen (virta $I_2$) kohdalle kentän $B = \tfrac{\mu_0 I_1}{2\pi r}$, ja voima johdinpituutta kohti on $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. Voima on verrannollinen virtaan $I_1$ ja kääntäen verrannollinen etäisyyteen $r$ (ei sen neliöön), joten kaksinkertainen virta ja kaksinkertainen etäisyys kumoavat toisensa: voima pysyy $F$:nä.
@@ -36,7 +36,7 @@ Kymmenesosa tulee, kun virran neliöllistä vaikutusta ei huomioida. Häviöteho
 ### h)
 **Perustelu:** Snellin lain mukaan $n_1 \sin\alpha_1 = n_2 \sin\alpha_2$, joten $$\begin{aligned} \sin\alpha_2 &= \dfrac{n_1}{n_2}\sin\alpha_1 \\ &= \dfrac{1{,}000}{1{,}333} \cdot \sin 45{,}0^\circ \approx 0{,}5305 \end{aligned}$$ ja $\alpha_2 \approx 32{,}0^\circ$. Vedessä valo kulkee hitaammin, joten säde taittuu normaaliin päin.
 
-Vastaus $33{,}8^\circ$ jakaa kulman eikä sen siniä, $45{,}0^\circ$ olettaa, ettei säde taitu, ja $70{,}5^\circ$ on laskettu taitekertoimet väärin päin.
+Vastaus $33{,}8^\circ$ saadaan, jos taitekertoimella jaetaan kulma eikä sen siniä, $45{,}0^\circ$, jos oletetaan, ettei säde taitu, ja $70{,}5^\circ$, jos taitekertoimet sijoitetaan väärin päin.
 
 ### i)
 **Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$, jolle $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, joten $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulma $76^\circ$ on rajakulmaa suurempi, joten valo heijastuu kokonaan; kulma $70^\circ$ on rajakulmaa pienempi, joten osa valosta taittuu kuoreen.
@@ -294,7 +294,7 @@ Samalla teholla $P = UI$ virta on suuremmalla jännitteellä pienempi, ja johdon
 
 ### d)
 **Kysytty:** kuvio valkoisella valolla ja sen selitys
-**Periaate:** Maksimi syntyy, kun matkaero $d\sin\theta$ on kokonaisluku aallonpituuksia, $d\sin\theta = k\lambda$, ja suuntakulma riippuu aallonpituudesta.
+**Periaate:** Maksimi syntyy, kun matkaero $d\sin\theta$ on aallonpituuden monikerta, $d\sin\theta = k\lambda$, ja suuntakulma riippuu aallonpituudesta.
 **Mallivastaus:** Keskimaksimissa $k = 0$ matkaero on nolla kaikilla aallonpituuksilla, joten kaikki värit vahvistavat toisiaan samassa kohdassa ja keskimaksimi on valkoinen. Ensimmäisen kertaluvun maksimi syntyy, kun vierekkäisistä raoista tulevien aaltojen matkaero on täsmälleen yksi aallonpituus, $d\sin\theta = \lambda$. Pidemmällä aallonpituudella sama matkaero saavutetaan suuremmalla kulmalla, joten valo hajoaa spektriksi: violetti on lähimpänä keskimaksimia ja punainen kauimpana. Keskimaksimin kummallakin puolella on oma spektrinsä.
 
 Korkeammilla kertaluvuilla spektrit ovat leveämpiä ja menevät päällekkäin; esimerkiksi kertaluvun $3$ violetti ($3 \cdot 400\,\text{nm} = 1200\,\text{nm}$) on lähempänä keskimaksimia kuin kertaluvun $2$ punainen ($2 \cdot 700\,\text{nm} = 1400\,\text{nm}$).

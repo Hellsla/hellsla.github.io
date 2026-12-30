@@ -279,7 +279,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 13.18, "feedback": "Käytit kulmaa, joka on mitattu pinnasta. Taittumis- ja heijastuslaissa kulmat mitataan pinnan normaalista."},
-        {"value": 46.67, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        {"value": 46.67, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
       ]
     },
     {
@@ -419,7 +419,7 @@
       "unit": "ns",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 5142, "feedback": "Tämä on siksak-valon koko kulkuaika. Kysytään eroa akselin suuntaiseen valoon."}
+        {"value": 5142, "feedback": "Tämä on siksakkia kulkevan valon koko kulkuaika. Kysytään eroa akselin suuntaiseen valoon."}
       ]
     },
     {
@@ -430,7 +430,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 50.16, "feedback": "Taitekerroin on suhteessa väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."}
+        {"value": 50.16, "feedback": "Taitekertoimien suhde on väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."}
       ]
     },
     {

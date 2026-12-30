@@ -45,7 +45,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 33.87, "feedback": "Tämä kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki ja tarkista, mistä aineesta valo tulee."},
-        {"value": 42.16, "feedback": "Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
+        {"value": 42.16, "feedback": "Tämä on laskettu kokonaisheijastumisen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
       ]
     },
     {
@@ -57,7 +57,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 22.45, "feedback": "Tämä kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki ja tarkista, mistä aineesta valo tulee."},
-        {"value": 24.41, "feedback": "Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
+        {"value": 24.41, "feedback": "Tämä on laskettu kokonaisheijastumisen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
       ]
     },
     {
@@ -112,7 +112,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 34.41, "feedback": "Tämä kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki ja tarkista, mistä aineesta valo tulee."},
-        {"value": 43.23, "feedback": "Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
+        {"value": 43.23, "feedback": "Tämä on laskettu kokonaisheijastumisen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
       ]
     },
     {
@@ -213,7 +213,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.8434, "feedback": "Tarkista Brewsterin lain funktio. Aineen taitekerroin on vähintään 1."},
-        {"value": 1.186, "feedback": "Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
+        {"value": 1.186, "feedback": "Tämä on laskettu kokonaisheijastumisen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
       ]
     },
     {
@@ -353,7 +353,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 36.33, "feedback": "Tämä on opiskelijan virheellinen tulos. Kumpi taitekerroin kuuluu Brewsterin laissa osoittajaan?"},
-        {"value": 47.33, "feedback": "Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
+        {"value": 47.33, "feedback": "Tämä on laskettu kokonaisheijastumisen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
       ]
     },
     {
@@ -405,7 +405,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 53.06, "feedback": "Tarkista, kummasta aineesta valo tulee pintaan."},
-        {"value": 48.75, "feedback": "Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
+        {"value": 48.75, "feedback": "Tämä on laskettu kokonaisheijastumisen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on?"}
       ]
     },
     {
@@ -416,7 +416,7 @@
       "unit": "lx",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 105, "feedback": "Taustavalo ei kulje kalvon läpi samalla tavalla. Erota se ennen Malusin lakia."},
+        {"value": 105, "feedback": "Taustavalon osuus lukemasta ei riipu kalvon kulmasta. Vähennä se ennen kuin käytät Malusin lakia."},
         {"value": 218, "feedback": "Kosinia ei ole korotettu toiseen potenssiin. Malusin laki koskee intensiteettiä, ei sähkökentän amplitudia."}
       ]
     },

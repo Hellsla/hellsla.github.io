@@ -167,7 +167,7 @@
      "points": 2,
      "text": "Pystysuora saippuakalvo valaistaan valkoisella valolla, ja sitä katsotaan heijastuneessa valossa. Kalvon yläreuna on ohentunut niin, että sen paksuus on paljon valon aallonpituutta pienempi, ja reuna näyttää mustalta. Mikä selittää tämän?",
      "options": [
-      "Etupinnalla heijastuva aalto vaihtaa vaihetta mutta takapinnalla ei, joten ohuessa kohdassa aallot kumoavat toisensa.",
+      "Etupinnasta heijastuvan aallon vaihe kääntyy mutta takapinnasta heijastuvan ei, joten ohuessa kohdassa aallot kumoavat toisensa.",
       "Ohut kalvo absorboi kaiken siihen osuvan valon, joten kalvosta ei heijastu valoa lainkaan.",
       "Kalvon molemmilla pinnoilla heijastus tapahtuu samalla tavalla, ja aallot vahvistavat toisiaan vain, kun kalvo on paksu.",
       "Kalvon paksuus on puolet aallonpituudesta, jolloin kaikki aallonpituudet kumoavat toisensa ja heijastus katoaa."
@@ -293,7 +293,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Tulos $(1{,}74 \\pm 0{,}08) \\cdot 10^{11}\\,\\text{C/kg}$, ja tunnettu arvo kuuluu väliin: mittaus on sopusoinnussa."
+       "detail": "Tulos $(1{,}74 \\pm 0{,}08) \\cdot 10^{11}\\,\\text{C/kg}$, ja tunnettu arvo on tällä välillä: mittaustulos on sopusoinnussa tunnetun arvon kanssa."
       }
      ]
     },
@@ -506,7 +506,7 @@
      ],
      "criteria": [
       {
-       "text": "Luin kuvaajalta jännitteen huippuarvon ja jakson.",
+       "text": "Luin kuvaajalta jännitteen huippuarvon ja jaksonajan.",
        "tag": "graph",
        "points": 1,
        "detail": "Huippuarvo $e_0 \\approx 17{,}5\\,\\text{V}$ ja jaksonaika $T = 25\\,\\text{ms}$ (esimerkiksi joka toisen nollakohdan väli on $25\\,\\text{ms}$)."
@@ -760,10 +760,10 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että korkeammat kertaluvut leviävät leveämmiksi ja menevät päällekkäin.",
+       "text": "Kirjoitin, että korkeampien kertalukujen spektrit ovat leveämpiä ja menevät päällekkäin.",
        "tag": "concept",
        "points": 1,
-       "detail": "Esimerkiksi kertaluvun $3$ violetti on kertaluvun $2$ punaisen sisäpuolella."
+       "detail": "Esimerkiksi kertaluvun $3$ violetti on lähempänä keskimaksimia kuin kertaluvun $2$ punainen."
       }
      ]
     }
@@ -858,7 +858,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Samalla teholla jännite on $5{,}5$-kertainen, virta $5{,}5$ kertaa pienempi ja häviö neliöllisesti $30$ kertaa pienempi."
+       "detail": "Samalla teholla jännite on $5{,}5$-kertainen, virta vain noin $18\\,\\%$ vaihtoehdon A virrasta ja häviö virran neliön mukaan noin kolmaskymmenesosa."
       }
      ]
     },
@@ -924,7 +924,7 @@
      ],
      "criteria": [
       {
-       "text": "Kirjoitin, että häviöenergia on $E = P_\\text{h} t$ ja että sen arvo saadaan sähkön hinnalla.",
+       "text": "Kirjoitin, että häviöenergia on $E = P_\\text{h} t$ ja että sen arvo saadaan kertomalla se sähkön hinnalla.",
        "tag": "transfer",
        "points": 1
       },
@@ -1156,7 +1156,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Malli on testattu vain alueella $2200$–$3000\\,\\text{K}$, joten päättely ulkopuolisesta alueesta on ekstrapolointia; todellinen lanka ei ole täysin musta kappale, eikä Wienin laki kerro, kuinka suuri osa säteilystä on näkyvää."
+       "detail": "Malli on testattu vain alueella $2200$–$3000\\,\\text{K}$, joten päättely tämän alueen ulkopuolella on ekstrapolointia; todellinen lanka ei ole täysin musta kappale, eikä Wienin laki kerro, kuinka suuri osa säteilystä on näkyvää."
       }
      ]
     }

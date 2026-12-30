@@ -25,7 +25,7 @@
    "kysymys": "Kuinka suuri on johdon tehohäviö? Vastaa yksikössä $\\text{kW}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{MW}$, $U={{U}}\\,\\text{kV}$, $R={{R}}\\,\\Omega$. Kysytty: tehohäviö $P_\\text{h}$.",
-    "**Periaate.** Johdossa sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Häviöteho riippuu virran neliöstä.",
+    "**Periaate.** Johdossa sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Häviöteho on verrannollinen virran neliöön.",
     "**Kaava.** $I=\\dfrac{P}{U}$ ja $P_\\text{h}=RI^2=R\\left(\\dfrac{P}{U}\\right)^2$",
     "**Muunnokset.** $1\\,\\text{MW}=10^{6}\\,\\text{W}$ ja $1\\,\\text{kV}=1000\\,\\text{V}$. Tulos muunnetaan kilowateiksi.",
     "**Sijoitus.** $P_\\text{h}={{R}}\\,\\Omega\\cdot\\left(\\dfrac{ {{P}}\\cdot10^{6}\\,\\text{W}}{ {{U}}\\cdot1000\\,\\text{V}}\\right)^2$",

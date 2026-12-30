@@ -9,7 +9,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 37.54, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        {"value": 37.54, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
       ]
     },
     {
@@ -31,7 +31,7 @@
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.619, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
+        {"value": 1.619, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
         {"value": 0.6596, "feedback": "Tarkista tuloksen suuruus. Valo etenee aineessa hitaammin kuin tyhjiössä, ja aineen taitekerroin on vähintään 1."}
       ]
     },

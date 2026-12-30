@@ -43,7 +43,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 39.47, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
+        {"value": 39.47, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
         {"value": 19.2, "feedback": "Käytit kulmaa, joka on mitattu pinnasta. Taittumis- ja heijastuslaissa kulmat mitataan pinnan normaalista."}
       ]
     },
@@ -55,8 +55,8 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 28.9, "feedback": "Taitekerroin on suhteessa väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."},
-        {"value": 53.2, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        {"value": 28.9, "feedback": "Taitekertoimien suhde on väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."},
+        {"value": 53.2, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
       ]
     },
     {
@@ -115,7 +115,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 28.1, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        {"value": 28.1, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
       ]
     },
     {
@@ -130,7 +130,7 @@
         "Arvo löytyy MAFY-taulukosta *Taitekertoimia*."
       ],
         "mistakes": [
-          {"value": 39.01, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+          {"value": 39.01, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
         ]
     }
   ],
