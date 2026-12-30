@@ -82,6 +82,7 @@ Kaikki osat katselmoitiin deltana: fysiikka, pedagogiikka ja ulkoasu, luvut 1–
 - Työkalu merkitsi osan luvuista täyteen katselmointiin, koska kuvan vaihtoteksti muuttui. Ne katselmoitiin deltana, koska piirros on sama.
 - Kalvot mitattiin 1920×1080- ja 390 px -kokoisina: 99 huomautusta sekä mainissa että tässä haarassa, eikä yhtään uutta.
 - Tekemättä jätetty: "oppitunnin taulukko" → "luvun taulukko" (sama nimitys yli kymmenessä kohdassa), kuvan "astia" → "lasi" luvussa 14, luvun 5 pyöristykset 3,5-kertainen ja neljäsosa sekä luvun 8 englannin kaksi vanhaa pyöristystä (`solutions.md` 258 ja 395).
+- Mainin yhdistämisen (#2222, #2230) jälkeen luvun 14 uusi mittaustehtävä ja korjattu teksti katselmoitiin yhdessä kolmella kielellä: läpi.
 
 
 ## Koko kurssia koskevat valinnat
@@ -1035,7 +1036,8 @@ Vain luettelo, ei ehdotusta. Rivinumerot ovat tämän haaran tiedostoista. "Tulo
 | `fy3-14/exercises/solutions.md` | 334 | fy3-14-L1-01: 2, 7, 9; fy3-14-L1-02: 12, 17, 19; fy3-14-L1-03: 22, 31, 33; fy3-14-L1-04: 36, 43, 45; fy3-14-L1-05: 55; fy3-14-L2-01: 58, 66, 67; fy3-14-L2-02: 72, 79, 80, 82; fy3-14-L2-03: 85, 94, 95, 100; fy3-14-L2-04: 122; fy3-14-L3-01: 125, 133, 134, 135, 136; fy3-14-L3-02: 139, 146, 147, 149; fy3-14-L3-03: 152, 169, 170, 176; fy3-14-L1-07: 195; fy3-14-L2-05: 203, 215, 218; fy3-14-L2-06: 221, 229, 231; fy3-14-L2-07: 234; fy3-14-L2-08: 241, 256; fy3-14-L3-04: 265, 304; fy3-14-L3-05: 307, 329, 330; fy3-14-L1-09: 350 |
 | `fy3-14/exercises/solutions.md` | 333 | fy3-14-L2-04 (tulos): 119, 121; fy3-14-L1-09: 344, 349, 350 |
 | `fy3-14/exit-ticket.json` | 334 | alku: 3, 4, 8 |
-| `fy3-14/inquiry.json` | 334 | kertaus: 26, 28, 31, 36, 40; simulaatio: 114; koe-1: 178; koe-2: 256, 259; pohdi: 277; virhe: 302; siirto: 327, 336, 339; harjoitukset: 346; tarkistus-1: 362; check-c2: 380, 388; tarkistus-2: 408, 420; tarkistus-3: 429, 434 |
+| `fy3-14/inquiry.json` | 334 | kertaus: 26, 28, 31, 36, 40; simulaatio: 114; koe-1: 178; koe-2: 256, 259; pohdi: 295; virhe: 320; siirto: 345, 354, 357; harjoitukset: 364; tarkistus-1: 380; check-c2: 398, 406; tarkistus-2: 426, 438; tarkistus-3: 447, 452 |
+| `fy3-14/inquiry.json` | 333 | koe-oikea: 269, 277 |
 | `fy3-14/kalvot.json` | 334 | alku: 7, 12, 13; jaa-vai-vesi: 75; tasapaino: 110; ratk: 300, 330 |
 | `fy3-14/lesson.md` | 334 | Ydinajatus: 10, 35; Kaava: Lämpötasapaino ja sulaminen: 76; Esimerkki: 211, 232, 244; Tiivistelmä: 277 |
 | `fy3-16/exercises/exercises.json` | 334 | fy3-16-L1-04: 31; fy3-16-L2-01: 131; fy3-16-L2-04: 155; fy3-16-L2-07: 238; fy3-16-L3-02: 308; fy3-16-L3-03: 316; fy3-16-L3-05: 370 |

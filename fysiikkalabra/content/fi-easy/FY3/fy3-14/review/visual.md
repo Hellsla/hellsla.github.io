@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cffc4767885a099a
+CONTENT-HASH: 6bc704041b7f3fef
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json koe-oikea: taulukkoarvo $333\,\text{kJ/kg}$, muualla luvussa $334$ -> sama arvo ja prosenttiluku sen mukaan.
 
 ## Checked
-Diff; kuvat: selkosuomen itsearviointi 1280.
+Tutki-vaihe 390; koe-oikea avattuna mallivastauksineen 1280 px.

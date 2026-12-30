@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fbd84b022b7fd725
+CONTENT-HASH: aa014982b4286798
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md r160/r193: teksti "kuvan astiaa", kuvaajan nimike "alun lasi" -> tekstiin "kuvan lasia" (nimike ennallaan).
+- inquiry.json koe-oikea: taulukkoarvo $333\,\text{kJ/kg}$, muualla luvussa (lesson.md r76) $334$ -> $334$ ja "noin $2\,\%$" (tieteelle: kumpi on MAFY-arvo).
+- lesson.md r160/r193: teksti "kuvan astiaa", kuvaajan nimike "alun lasi" -> tekstiin "kuvan lasia".
 
 ## Checked
-Diff; kuvat: teoria 1280, kuva 5.
+Tutki-vaihe 390 ja 1280; koe-oikea avattuna mallivastauksineen 390 px.

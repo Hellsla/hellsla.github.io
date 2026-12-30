@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6893d6cb0dc364f2
+CONTENT-HASH: adff3e7a7e61da79
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json koe-oikea: table value $333\,\text{kJ/kg}$, elsewhere in the chapter $334$ -> use one value and match the percentage.
 
 ## Checked
-Diff; kuvat: englannin teoria 1280.
+koe-oikea avattuna mallivastauksineen 390 px.
