@@ -42,26 +42,38 @@ def scale_body(f, cx, top, w, h, reading=None, size=24):
         f.tex(cx, top + h * 0.61, reading, "middle", size=size, w=w * 0.4)
 
 
+def flask_body(bottom, r, hw):
+    """The left side of the flask's body from the foot of the neck to the flat base, as (half width, y) points."""
+    jy = bottom - 1.75 * r
+    def bez(a, b, c, d, t):
+        return tuple((1 - t) ** 3 * a[i] + 3 * (1 - t) ** 2 * t * b[i] + 3 * (1 - t) * t * t * c[i] + t ** 3 * d[i] for i in (0, 1))
+    pts = [bez((hw, jy), (hw, jy + 0.35 * r), (r, bottom - r), (r, bottom - 0.5 * r), k / 16) for k in range(17)]
+    return pts + [bez((r, bottom - 0.5 * r), (r, bottom - 0.2 * r), (0.85 * r, bottom), (0.65 * r, bottom), k / 12) for k in range(1, 13)]
+
+
 def flask(f, cx, bottom, r, fill=WATER_LIGHT, level=None, mark=True, op=None):
-    """A volumetric flask: round bulb of radius r with a narrow neck and the mark on the neck. level: 'mark' (to the
-    mark), a fraction of the bulb height, or None (empty)."""
-    cy = bottom - r
-    nw, ntop = max(16, r * 0.34), cy - r - r * 1.5
-    hw = nw / 2
-    jy = cy - math.sqrt(r * r - hw * hw)
-    outline = f"M{cx - hw},{ntop} V{jy} A{r},{r} 0 1 0 {cx + hw},{jy} V{ntop}"
+    """A volumetric flask: a long narrow neck with the mark, a pear-shaped body of half width r and a flat base.
+    level: 'mark' (to the mark), a fraction of the body height, or None (empty)."""
+    jy = bottom - 1.75 * r
+    hw = max(16, r * 0.34) / 2
+    ntop = jy - r * 1.5
+    right = (f"C{cx + 0.85 * r},{bottom} {cx + r},{bottom - 0.2 * r} {cx + r},{bottom - 0.5 * r} "
+             f"C{cx + r},{bottom - r} {cx + hw},{jy + 0.35 * r} {cx + hw},{jy}")
+    outline = (f"M{cx - hw},{ntop} V{jy} C{cx - hw},{jy + 0.35 * r} {cx - r},{bottom - r} {cx - r},{bottom - 0.5 * r} "
+               f"C{cx - r},{bottom - 0.2 * r} {cx - 0.85 * r},{bottom} {cx - 0.65 * r},{bottom} H{cx + 0.65 * r} {right} V{ntop}")
     f.path(outline + " Z", GLASS)
     mark_y = ntop + (jy - ntop) * 0.45
-    if level == "mark":
-        f.path(f"M{cx - hw},{mark_y} H{cx + hw} V{jy} A{r},{r} 0 1 1 {cx - hw},{jy} Z", fill, extra=f'fill-opacity="{op}"' if op is not None else "")
-        f.line(cx - hw, mark_y, cx + hw, mark_y, WATER, 2)
-    elif level:
-        yl = bottom - 2 * r * level
-        dx = math.sqrt(max(0.0, r * r - (yl - cy) ** 2))
-        big = 1 if yl < cy else 0
-        f.path(f"M{cx - dx},{yl} H{cx + dx} A{r},{r} 0 {big} 1 {cx - dx},{yl} Z", fill, extra=f'fill-opacity="{op}"' if op is not None else "")
-        f.line(cx - dx, yl, cx + dx, yl, WATER, 2)
-    f.path(outline, stroke=INK, w=3)
+    if level:
+        yl = mark_y if level == "mark" else bottom - 1.75 * r * level
+        side = [(w, y) for w, y in flask_body(bottom, r, hw) if y > yl]
+        if level == "mark":
+            side = [(hw, yl)] + side
+        else:
+            side = [(side[0][0], yl)] + side
+        pts = [(cx - w, y) for w, y in side] + [(cx + w, y) for w, y in reversed(side)]
+        f.path("M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + " Z", fill, extra=f'fill-opacity="{op}"' if op is not None else "")
+        f.line(pts[0][0], yl, pts[-1][0], yl, WATER, 2)
+    f.path(outline, stroke=INK, w=3, extra='stroke-linejoin="round"')
     f.line(cx - hw - 3, ntop, cx + hw + 3, ntop, INK, 3.5)
     if mark: f.line(cx - hw - 8, mark_y, cx + hw + 8, mark_y, HOT, 3)
     return mark_y
@@ -118,7 +130,7 @@ def naytteet():
     f = Fig("ke18-naytteet", 340, "Suuresta astiasta otetaan pieni näyte. Isossa astiassa on enemmän sokerin hiukkasia, mutta "
             "hiukkasten tiheys on sama kuin pienessä näytteessä. Malli, ei mittakaavassa.")
     beaker(f, 40, 40, 250, 220, 0.8, dots=40, seed=7, r=6)
-    beaker(f, 400, 130, 125, 130, 0.68, dots=8, seed=11, r=6)
+    beaker(f, 400, 130, 125, 130, 0.68, dots=10, seed=11, r=6)
     f.arrow(310, 120, 385, 160, INK, 4, 18)
     f.tex(165, 292, r"\text{koko liuos}", "middle", w=220)
     f.tex(462, 292, r"\text{näyte}", "middle", w=160)
@@ -215,20 +227,22 @@ def t_kolme():
         f.tex(x + 68, 292, rf"\text{{{name}}}", "middle", w=60)
     for k in range(1, 4):
         y = 260 - 220 * 0.3 * k
-        f.line(20, y, 580, y, RULE, 1.5, "6 6")
+        f.line(34, y, 580, y, RULE, 1.5, "6 6")
+        f.tex(18, y, str(k), "middle", MUTED, w=30)
+    f.tex(12, 22, r"\text{tilavuusyksikköä}", w=240)
     return f.svg()
 
 
 def t_pullo():
     f = Fig("ke18-pullo-teht", 420, "Mittapullo, jonka tilavuus on 500 ml ja jossa liuoksen pinta on kaulan viivalla. Pullon "
             "lapussa lukee: glukoosia 0,15 mol.")
-    flask(f, 220, 380, 130, level="mark")
+    flask(f, 220, 380, 100, level="mark")
     f.rect(160, 270, 120, 80, WHITE, INK, 2.5, 8)
     f.tex(220, 294, r"\text{glukoosia}", "middle", w=120)
     f.tex(220, 326, r"0{,}15\,\text{mol}", "middle", w=120)
     f.rect(400, 60, 160, 60, SAND_LIGHT, INK, 2.5, 8)
     f.tex(480, 90, r"500\,\textsf{ml}", "middle", w=140)
-    f.line(400, 100, 250, 118, INK, 2)
+    f.line(400, 100, 239, 145, INK, 2)
     return f.svg()
 
 

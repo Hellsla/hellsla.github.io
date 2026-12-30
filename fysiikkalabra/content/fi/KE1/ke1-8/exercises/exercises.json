@@ -128,7 +128,7 @@
   {
    "id": "ke1-8-L2-01",
    "level": 2,
-   "text": "Glukoosia $\\ce{C6H12O6}$ liuotetaan $18{,}0\\,\\text{g}$, ja liuosta tulee $400\\,\\textsf{ml}$. Mikä on glukoosin konsentraatio?",
+   "text": "Glukoosia $\\ce{C6H12O6}$ liuotetaan $18{,}0\\,\\text{g}$, ja liuosta tulee $400\\,\\textsf{ml}$. Käytä jaksollisen järjestelmän atomimassoja. Mikä on glukoosin konsentraatio?",
    "answer": 0.25,
    "unit": "mol/l",
    "tolerance": 0.02,
@@ -140,7 +140,7 @@
   {
    "id": "ke1-8-L2-02",
    "level": 2,
-   "text": "Tarvitset $2{,}00\\,\\textsf{l}$ ruokasuolaliuosta, jonka konsentraatio on $0{,}150\\,\\text{mol/}\\textsf{l}$. Kuinka monta grammaa ruokasuolaa $\\ce{NaCl}$ punnitset?",
+   "text": "Tarvitset $2{,}00\\,\\textsf{l}$ ruokasuolaliuosta, jonka konsentraatio on $0{,}150\\,\\text{mol/}\\textsf{l}$. Käytä jaksollisen järjestelmän atomimassoja. Kuinka monta grammaa ruokasuolaa $\\ce{NaCl}$ punnitset?",
    "answer": 17.5,
    "unit": "g",
    "tolerance": 0.02,
@@ -180,7 +180,7 @@
   {
    "id": "ke1-8-L2-04",
    "level": 2,
-   "text": "Ruokasuolaliuoksen konsentraatio on $0{,}50\\,\\text{mol/}\\textsf{l}$, ja sitä on $3{,}0\\,\\textsf{l}$. Siitä otetaan $200\\,\\textsf{ml}$:n näyte. Kuinka monta grammaa ruokasuolaa $\\ce{NaCl}$ näytteessä on?",
+   "text": "Ruokasuolaliuoksen konsentraatio on $0{,}50\\,\\text{mol/}\\textsf{l}$, ja sitä on $3{,}0\\,\\textsf{l}$. Siitä otetaan $200\\,\\textsf{ml}$:n näyte. Käytä jaksollisen järjestelmän atomimassoja. Kuinka monta grammaa ruokasuolaa $\\ce{NaCl}$ näytteessä on?",
    "answer": 5.8,
    "unit": "g",
    "tolerance": 0.02,
@@ -237,23 +237,23 @@
   {
    "id": "ke1-8-L3-01",
    "level": 3,
-   "text": "Kuvassa on saman väriaineen liuoksia, joiden pitoisuudet ovat 1, 2, 4 ja 8 mg/l, sekä tuntematon näyte X. Minkä kahden tunnetun liuoksen väliin näytteen X pitoisuus kuuluu silmämääräisesti?",
-   "answer": "2 ja 4 mg/l:n väliin.",
+   "text": "Kuvassa on saman väriaineen liuoksia, joiden pitoisuudet ovat $1$, $2$, $4$ ja $8\\,\\text{mg/}\\textsf{l}$, sekä tuntematon näyte X. Arvioi silmämääräisesti, minkä kahden tunnetun liuoksen pitoisuuksien väliin näytteen X pitoisuus kuuluu. Perustele valintasi ja kerro, miten väliä voisi kaventaa.",
+   "answer": "$2$ ja $4\\,\\text{mg/}\\textsf{l}$:n väliin.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "1 ja 2 mg/l:n väliin.",
-     "feedback": "X on selvästi voimakkaamman värinen kuin liuos, jonka pitoisuus on 2."
+     "text": "$1$ ja $2\\,\\text{mg/}\\textsf{l}$:n väliin.",
+     "feedback": "X on selvästi voimakkaamman värinen kuin liuos, jonka pitoisuus on $2\\,\\text{mg/}\\textsf{l}$."
     },
     {
-     "text": "2 ja 4 mg/l:n väliin.",
-     "feedback": "Oikein: X on voimakkaamman värinen kuin 2 ja vaaleampi kuin 4. Tarkkaa lukuarvoa silmä ei anna.",
+     "text": "$2$ ja $4\\,\\text{mg/}\\textsf{l}$:n väliin.",
+     "feedback": "Oikein: X on voimakkaamman värinen kuin liuos, jonka pitoisuus on $2\\,\\text{mg/}\\textsf{l}$, ja vaaleampi kuin liuos, jonka pitoisuus on $4\\,\\text{mg/}\\textsf{l}$. Tarkkaa lukuarvoa silmä ei anna.",
      "correct": true
     },
     {
-     "text": "4 ja 8 mg/l:n väliin.",
-     "feedback": "X on vaaleampi kuin liuos, jonka pitoisuus on 4."
+     "text": "$4$ ja $8\\,\\text{mg/}\\textsf{l}$:n väliin.",
+     "feedback": "X on vaaleampi kuin liuos, jonka pitoisuus on $4\\,\\text{mg/}\\textsf{l}$."
     },
     {
      "text": "Ei mihinkään väliin, koska silmä ei voi verrata värejä.",
@@ -284,7 +284,7 @@
   {
    "id": "ke1-8-L3-03",
    "level": 3,
-   "text": "Sokeriliuoksen litrassa on $50\\,\\text{g}$ sokeria, ja yhden litran massa on $1{,}02\\,\\text{kg}$. Mikä on liuoksen massaprosentti?",
+   "text": "Litrassa sokeriliuosta on $50\\,\\text{g}$ sokeria, ja yhden liuoslitran massa on $1{,}02\\,\\text{kg}$. Mikä on liuoksen massaprosentti?",
    "answer": 4.9,
    "unit": "%",
    "tolerance": 0.02,
@@ -293,12 +293,18 @@
    ],
    "hints": [
     "Massaprosentin nimittäjä on liuoksen massa, ei tilavuus."
+   ],
+   "mistakes": [
+    {
+     "value": 5.0,
+     "feedback": "Jaoit sokerin massan $1000\\,\\text{g}$:lla. Nimittäjään kuuluu liuoslitran massa, $1{,}02\\,\\text{kg}$."
+    }
    ]
   },
   {
    "id": "ke1-8-L3-04",
    "level": 3,
-   "text": "Haluat selvittää meriveden suolapitoisuuden massaprosentteina haihduttamalla vesi. a) Kerro, mitkä massat mittaat ja miten lasket niistä massaprosentin. b) Esimerkkiaineisto: $200{,}0\\,\\text{g}$:sta merivettä jää haihdutuksen jälkeen $6{,}8\\,\\text{g}$ kuivaa suolaa. Kirjoita kenttään massaprosentti.",
+   "text": "Haluat selvittää valtameren veden suolapitoisuuden massaprosentteina haihduttamalla veden. a) Kerro, mitkä massat mittaat ja miten lasket niistä massaprosentin. b) Esimerkkiaineisto: $200{,}0\\,\\text{g}$:sta valtameren vettä jää haihdutuksen jälkeen $6{,}8\\,\\text{g}$ kuivaa suolaa. Kirjoita kenttään massaprosentti.",
    "answer": 3.4,
    "unit": "%",
    "tolerance": 0.02,
@@ -313,7 +319,7 @@
   {
    "id": "ke1-8-L3-05",
    "level": 3,
-   "text": "Juoman etiketissä sokeria on $9{,}5\\,\\text{g}$ sadassa millilitrassa. Arvioi sokerin konsentraatio juomassa, kun oletat, että kaikki sokeri on sakkaroosia $\\ce{C12H22O11}$.",
+   "text": "Juoman etiketin mukaan sadassa millilitrassa on $9{,}5\\,\\text{g}$ sokeria. Oleta, että kaikki sokeri on sakkaroosia $\\ce{C12H22O11}$. Käytä jaksollisen järjestelmän atomimassoja. Arvioi sokerin konsentraatio juomassa.",
    "answer": 0.28,
    "unit": "mol/l",
    "tolerance": 0.02,

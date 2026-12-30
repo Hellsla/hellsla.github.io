@@ -46,7 +46,7 @@
 **Muunnokset:** $V = 125\,\textsf{ml} = 0{,}125\,\textsf{l}$
 **Sijoitus:** $$\begin{aligned} &c(\ce{C12H22O11}) \\ &= \dfrac{n(\ce{C12H22O11})}{V} \\ &= \dfrac{0{,}060\,\text{mol}}{0{,}125\,\textsf{l}} \\ &= 0{,}48\,\text{mol/}\textsf{l} \end{aligned}$$
 **Vastaus:** $0{,}48\,\text{mol/}\textsf{l}$, kaksi merkitsevää numeroa kuten ainemäärässä.
-**Järkevyys:** Litrassa olisi $8$ kertaa tämä liuosmäärä, joten ainemäärä litraa kohti on $8 \cdot 0{,}060 = 0{,}48\,\text{mol}$.
+**Järkevyys:** Litra on $8$ kertaa niin paljon kuin $125\,\textsf{ml}$, joten litrassa on $8 \cdot 0{,}060\,\text{mol} = 0{,}48\,\text{mol}$.
 
 ## ke1-8-L1-06
 **Kysytty:** massaprosentin laskukaavan nimittäjä
@@ -86,7 +86,7 @@
 **Muunnokset:** Ei tarvita: tilavuus on litroina.
 **Sijoitus:** $$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} \\ &\quad + 35{,}45\,\text{g/mol} \\ &= 58{,}44\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &m(\ce{NaCl}) \\ &= c(\ce{NaCl}) \cdot V \cdot M(\ce{NaCl}) \\ &= 0{,}150\,\text{mol/}\textsf{l} \cdot 2{,}00\,\textsf{l} \\ &\quad \cdot 58{,}44\,\text{g/mol} \\ &= 17{,}532\,\text{g} \end{aligned}$$
 **Vastaus:** $17{,}5\,\text{g}$, kolme merkitsevää numeroa kuten tilavuudessa ja konsentraatiossa.
-**Järkevyys:** Ainemäärä on $0{,}30\,\text{mol}$, ja kolmasosa $60\,\text{g}$:n moolin massasta on noin $20\,\text{g}$, lähellä tulosta.
+**Järkevyys:** Yhden moolin massa on noin $60\,\text{g}$, joten $0{,}30\,\text{mol}$ on noin $0{,}30 \cdot 60\,\text{g} = 18\,\text{g}$, lähellä tulosta.
 
 ## ke1-8-L2-03
 **Kysytty:** väkevämpi liuos massaprosentin perusteella
@@ -101,7 +101,7 @@
 **Muunnokset:** $V = 200\,\textsf{ml} = 0{,}200\,\textsf{l}$
 **Sijoitus:** $$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} \\ &\quad + 35{,}45\,\text{g/mol} \\ &= 58{,}44\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &m(\ce{NaCl}) \\ &= c(\ce{NaCl}) \cdot V \cdot M(\ce{NaCl}) \\ &= 0{,}50\,\text{mol/}\textsf{l} \cdot 0{,}200\,\textsf{l} \\ &\quad \cdot 58{,}44\,\text{g/mol} \\ &= 5{,}844\,\text{g} \end{aligned}$$
 **Vastaus:** $5{,}8\,\text{g}$, kaksi merkitsevää numeroa kuten konsentraatiossa.
-**Järkevyys:** Näytteessä on $0{,}10\,\text{mol}$ suolaa, eli noin kymmenesosa $58\,\text{g}$:sta.
+**Järkevyys:** Näytteessä on $0{,}10\,\text{mol}$ suolaa. Yhden moolin massa on noin $58\,\text{g}$, joten näytteen suolan massa on noin kymmenesosa siitä.
 
 ## ke1-8-L2-05
 **Annettu:** etiketistä massaprosentti $6{,}0\,\%$ ja liemen massa $750\,\text{g}$
@@ -116,7 +116,7 @@
 ## ke1-8-L2-06
 **Annettu:** $V(\text{juoma}) = 1{,}5\,\textsf{l}$, tilavuusprosentti $30\,\%$
 **Kysytty:** täysmehun tilavuus litroina
-**Periaate:** Tilavuusprosentti kertoo liuenneen aineen tilavuuden osuuden liuoksen tilavuudesta.
+**Periaate:** Tilavuusprosentti kertoo täysmehun tilavuuden osuuden juoman tilavuudesta.
 **Kaava:** $$\begin{aligned} &V(\text{mehu}) \\ &= \dfrac{\text{tilavuusprosentti}}{100\,\%} \\ &\quad \cdot V(\text{juoma}) \end{aligned}$$
 **Muunnokset:** Ei tarvita: tilavuus on litroina.
 **Sijoitus:** $$\begin{aligned} &V(\text{mehu}) \\ &= \dfrac{30\,\%}{100\,\%} \cdot 1{,}5\,\textsf{l} \\ &= 0{,}45\,\textsf{l} \end{aligned}$$
@@ -134,9 +134,11 @@
 **Järkevyys:** $15\,\text{g}$ on kymmenesosa $150\,\text{g}$:sta.
 
 ## ke1-8-L3-01
-**Kysytty:** näytteen X pitoisuusväli
+**Kysytty:** näytteen X pitoisuusväli, perustelu ja keino kaventaa väliä
 **Periaate:** Samanlaisissa astioissa saman väriaineen liuos näyttää sitä voimakkaamman väriseltä, mitä suurempi pitoisuus on.
-**Mallivastaus:** X on voimakkaamman värinen kuin liuos, jonka pitoisuus on $2\,\text{mg/}\textsf{l}$, ja vaaleampi kuin liuos, jonka pitoisuus on $4\,\text{mg/}\textsf{l}$. Siis sen pitoisuus on näiden välissä. Tarkkaa lukuarvoa silmä ei anna.
+**Mallivastaus:** X on voimakkaamman värinen kuin liuos, jonka pitoisuus on $2\,\text{mg/}\textsf{l}$, ja vaaleampi kuin liuos, jonka pitoisuus on $4\,\text{mg/}\textsf{l}$. Siksi sen pitoisuus on näiden välissä. Tarkkaa lukuarvoa silmä ei anna.
+
+Väliä voisi kaventaa valmistamalla samasta väriaineesta lisää vertailuliuoksia, joiden pitoisuudet ovat $2$ ja $4\,\text{mg/}\textsf{l}$:n välissä, esimerkiksi $2{,}5$, $3{,}0$ ja $3{,}5\,\text{mg/}\textsf{l}$. Näytettä verrataan niihin samanlaisessa astiassa.
 
 ## ke1-8-L3-02
 **Annettu:** kuvaajan pisteet, joista viimeinen on $(0{,}40\,\textsf{l};\ 0{,}240\,\text{mol})$
@@ -150,7 +152,7 @@
 **Järkevyys:** Pisteen $(0{,}20\,\textsf{l};\ 0{,}120\,\text{mol})$ kohdalla suhde on sama.
 
 ## ke1-8-L3-03
-**Annettu:** litrassa liuosta $50\,\text{g}$ sokeria, liuoksen litran massa $1{,}02\,\text{kg}$
+**Annettu:** litrassa liuosta $50\,\text{g}$ sokeria, yhden liuoslitran massa $1{,}02\,\text{kg}$
 **Kysytty:** liuoksen massaprosentti
 **Periaate:** Massaprosentin nimittäjässä on liuoksen massa. Annettu pitoisuus grammoina litraa kohti ei ole sama asia.
 **Kaava:** $\text{massaprosentti} = \dfrac{m(\text{sokeri})}{m(\text{liuos})} \cdot 100\,\%$
@@ -161,13 +163,14 @@
 
 ## ke1-8-L3-04
 **Annettu:** $m(\text{merivesi}) = 200{,}0\,\text{g}$, $m(\text{suola}) = 6{,}8\,\text{g}$ (esimerkkiaineisto)
-**Kysytty:** meriveden suolojen massaprosentti
-**Periaate:** a) Punnitaan tyhjä astia, sitten astia ja merivesinäyte, ja haihdutuksen jälkeen astia ja kuiva jäännös. Näytteen ja jäännöksen massat saadaan vähentämällä astian massa. b) Vesi haihtuu ja suolat jäävät, joten jäännöksen massa on näytteen suolojen massa.
+**Kysytty:** valtameren veden suolojen massaprosentti
+**Periaate:** Vesi haihtuu ja suolat jäävät astiaan, joten jäännöksen massa on näytteen suolojen massa.
+**Mallivastaus a):** Punnitaan tyhjä astia, sitten astia ja merivesinäyte, ja haihdutuksen jälkeen astia ja kuiva jäännös. Jäännöstä kuivataan, kunnes massa ei enää muutu. Näytteen ja jäännöksen massat saadaan vähentämällä astian massa. Massaprosentti on jäännöksen massa jaettuna näytteen massalla, prosentteina.
 **Kaava:** $\text{massaprosentti} = \dfrac{m(\text{suola})}{m(\text{merivesi})} \cdot 100\,\%$
 **Muunnokset:** Ei tarvita: massat ovat grammoina.
 **Sijoitus:** $$\begin{aligned} &\text{massaprosentti}(\text{suola}) \\ &= \dfrac{m(\text{suola})}{m(\text{merivesi})} \cdot 100\,\% \\ &= \dfrac{6{,}8\,\text{g}}{200{,}0\,\text{g}} \cdot 100\,\% \\ &= 3{,}4\,\% \end{aligned}$$
 **Vastaus:** $3{,}4\,\%$, kaksi merkitsevää numeroa kuten suolan massassa $6{,}8\,\text{g}$.
-**Järkevyys:** Meriveden suolapitoisuus on noin $3{,}5\,\%$, joten tulos on samaa suuruusluokkaa.
+**Järkevyys:** Valtameren veden suolapitoisuus on noin $3{,}5\,\%$, joten tulos on samaa suuruusluokkaa.
 
 ## ke1-8-L3-05
 **Annettu:** $9{,}5\,\text{g}$ sokeria $100\,\textsf{ml}$:ssa juomaa; taulukosta $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$ ja $M(\ce{O}) = 16{,}00\,\text{g/mol}$

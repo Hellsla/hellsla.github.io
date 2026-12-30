@@ -1,12 +1,13 @@
 // ke1-8 Pitoisuus: "Liuos astiassa". Two views that are never converted into one another (that would need the density of
 // the solution). View "massa": solute mass m and water mass mv on a scale, m(solution) = m + mv, mass percent m/m(solution).
 // View "tilavuus": solute mass m in a volumetric flask filled to the mark V, n = m / M, c = n / V. The particles are a
-// MODEL: one dot stands for 0,01 mol of solute (ions of one formula unit, or one molecule); at least one dot. The amounts
+// MODEL, scattered evenly: one circle stands for 0,01 mol of sucrose or glucose; NaCl is drawn as separate Na+ and Cl-
+// circles, one of each for 0,01 mol of NaCl; at least one (of each). The amounts
 // are capped below the solubility of each substance (at most 30 g in at least 90 g of water or 100 ml of solution).
 // No motion. On a narrow screen the values stand under the picture. p5.js 1.9 instance mode.
 new p5((p) => {
   const SUB = { NaCl: { M: 58.44, key: 'suola', f: '\\ce{NaCl}' }, sak: { M: 342.296, key: 'sakkaroosi', f: '\\ce{C12H22O11}' }, glu: { M: 180.156, key: 'glukoosi', f: '\\ce{C6H12O6}' } };
-  const PER = 0.01;
+  const PER = 0.01, NECK = 95, FLASK_R = { 100: 62, 250: 80, 500: 100 };
   const INK = [31, 41, 51], MUTED = [107, 116, 128], ALU = [196, 204, 212], EDGE = [138, 150, 163], GLASS = [238, 245, 249],
         WATERL = [169, 209, 240], WATER = [47, 116, 181], PAPER = [246, 241, 230], HOT = [201, 42, 42], HEAT = [232, 89, 12],
         GREEN = [43, 138, 62], GRAIN = [169, 122, 53];
@@ -45,7 +46,7 @@ new p5((p) => {
     narrow = cw < 500;
     const k = narrow ? 600 / cw : 1;
     fh = narrow ? Math.round(13 * k) : 16;
-    const H = narrow ? 900 : 400;
+    const H = narrow ? 960 : 400;
     if (p.height !== H) p.resizeCanvas(600, H);
     const mass = view === 'massa';
     lW.elt.style.display = mass ? '' : 'none';
@@ -65,12 +66,13 @@ new p5((p) => {
     const vx = narrow ? 300 : 455, vy = narrow ? 540 : 80, gap = narrow ? 2.4 * fh : 2.5 * fh;
     rows.forEach(([s, col], i) => lab(s, vx, vy + i * gap, 'c', col));
     if (mass) bar(narrow ? 100 : 360, narrow ? 540 + 3.7 * gap : 260, narrow ? 400 : 190, mp);
-    lab(__('piste'), 300, H - 8, 'c', MUTED);
+    legend(narrow ? 300 : vx, narrow ? H - 8 - 1.7 * fh : 352, key);
+    lab(__(key === 'NaCl' ? 'ympyra_ionit' : 'ympyra'), 300, H - 8, 'c', MUTED);
     readout.html(mass
       ? __('lukemat_massa', { aine: __(S.key), f: S.f, m: m, mv: mv, ml: mliuos, mp: tx(mp, 1) })
       : __('lukemat_tilavuus', { aine: __(S.key), f: S.f, m: m, M: tx(S.M, key === 'NaCl' ? 2 : 3), n: sig(n), V: V, c: sig(c) }));
     window.simState = { view, aine: key, m, mv, mliuos: mass ? mliuos : null, mp: mass ? mp : null, V, M: S.M,
-      n: mass ? null : n, c: mass ? null : c, dots, labels };
+      n: mass ? null : n, c: mass ? null : c, dots, circles: key === 'NaCl' ? 2 * dots : dots, labels };
   };
 
   // --- the bar of the solution's mass, the solute part drawn to scale ---
@@ -86,7 +88,7 @@ new p5((p) => {
     p.noStroke(); p.fill(...GLASS); p.rect(x0, top, bw, bottom - top, 0, 0, 14, 14);
     p.fill(...WATERL); p.rect(x0 + 2, bottom - level, bw - 4, level - 2, 0, 0, 12, 12);
     p.stroke(...WATER); p.strokeWeight(2); p.line(x0 + 2, bottom - level, x0 + bw - 2, bottom - level);
-    particles(x0 + 12, bottom - level + 8, bw - 24, level - 18, dots, key);
+    particles(dots, key, bottom - level + 6, bottom - 6, () => [x0 + 10, x0 + bw - 10]);
     p.noFill(); p.stroke(...INK); p.strokeWeight(3.5);
     p.beginShape(); p.vertex(x0, top); p.vertex(x0, bottom - 12); p.vertex(x0 + 12, bottom); p.vertex(x0 + bw - 12, bottom); p.vertex(x0 + bw, bottom - 12); p.vertex(x0 + bw, top); p.endShape();
     // the scale under the glass; it shows only grams
@@ -98,37 +100,73 @@ new p5((p) => {
     lab('$m = ' + (Math.round(mliuos)) + '\\,\\text{g}$', cx, st + 46 + 0.3 * fh, 'c', INK);
   }
 
+  // a volumetric flask: a long narrow neck and a pear-shaped body with a flat base. The left side of the body as points
+  // (x offset from the axis, height y) from the foot of the neck down to the base.
+  function body(bottom, r, hw) {
+    const jy = bottom - 1.75 * r, pts = [];
+    const bez = (a, b, c, d, t) => [0, 1].map((i) => (1 - t) ** 3 * a[i] + 3 * (1 - t) ** 2 * t * b[i] + 3 * (1 - t) * t * t * c[i] + t ** 3 * d[i]);
+    for (let i = 0; i <= 16; i++) pts.push(bez([hw, jy], [hw, jy + 0.35 * r], [r, bottom - r], [r, bottom - 0.5 * r], i / 16));
+    for (let i = 1; i <= 12; i++) pts.push(bez([r, bottom - 0.5 * r], [r, bottom - 0.2 * r], [0.85 * r, bottom], [0.65 * r, bottom], i / 12));
+    return pts;
+  }
+
   function flask(cx, bottom, V, dots, key) {
-    const r = V === 100 ? 72 : V === 250 ? 90 : 110, cy = bottom - r, nw = Math.max(26, r * 0.36), hw = nw / 2;
-    const jy = cy - Math.sqrt(r * r - hw * hw), top = cy - r - 90, mark = top + (jy - top) * 0.55;
-    const c = p.drawingContext;
-    const shape = () => { c.beginPath(); c.moveTo(cx - hw, top); c.lineTo(cx - hw, jy);
-      c.arc(cx, cy, r, Math.atan2(jy - cy, -hw), Math.atan2(jy - cy, hw), true); c.lineTo(cx + hw, top); };
+    const r = FLASK_R[V], hw = Math.max(13, r * 0.17), jy = bottom - 1.75 * r, top = jy - NECK, mark = top + NECK * 0.55;
+    const pts = body(bottom, r, hw), c = p.drawingContext;
+    const shape = () => { c.beginPath(); c.moveTo(cx - hw, top);
+      pts.forEach(([w, y]) => c.lineTo(cx - w, y));
+      pts.slice().reverse().forEach(([w, y]) => c.lineTo(cx + w, y));
+      c.lineTo(cx + hw, top); };
     c.save(); shape(); c.fillStyle = 'rgb(' + GLASS.join(',') + ')'; c.fill(); c.clip();
     c.fillStyle = 'rgb(' + WATERL.join(',') + ')'; c.fillRect(cx - r - 4, mark, 2 * r + 8, bottom - mark + 4); c.restore();
     p.stroke(...WATER); p.strokeWeight(2); p.line(cx - hw, mark, cx + hw, mark);
-    particles(cx - r * 0.72, cy - r * 0.7, r * 1.44, r * 1.42, dots, key);
-    c.save(); shape(); c.lineWidth = 3.5; c.strokeStyle = 'rgb(' + INK.join(',') + ')'; c.stroke(); c.restore();
+    particles(dots, key, jy + 0.3 * r, bottom - 6, (y) => { let i = 1; while (i < pts.length - 1 && pts[i][1] < y) i++; return [cx - pts[i - 1][0] + 4, cx + pts[i - 1][0] - 4]; });
+    c.save(); shape(); c.lineWidth = 3.5; c.lineJoin = 'round'; c.strokeStyle = 'rgb(' + INK.join(',') + ')'; c.stroke(); c.restore();
     p.stroke(...INK); p.strokeWeight(4); p.line(cx - hw - 4, top, cx + hw + 4, top);
     p.stroke(...HOT); p.strokeWeight(3); p.line(cx - hw - 12, mark, cx + hw + 12, mark);
     lab(__('viiva'), cx - hw - 20, mark + 0.3 * fh, 'r', HOT);
     lab('$' + V + '\\,\\textsf{ml}$', cx, bottom + 1.8 * fh, 'c', INK);
   }
 
-  // particles on a jittered grid inside a box; the jitter is a fixed function of the index
-  function particles(x, y, w, h, dots, key) {
-    const cols = Math.max(1, Math.round(Math.sqrt(dots * w / h))), rows = Math.ceil(dots / cols);
-    const dx = w / cols, dy = h / rows;
-    const rnd = (k, s) => { const v = Math.sin(k * 12.9898 + s * 78.233) * 43758.5453; return v - Math.floor(v); };
-    const r = Math.min(6, Math.max(3.5, Math.min(dx, dy) * 0.26));
-    for (let i = 0; i < dots; i++) {
-      const px = x + dx * (i % cols + 0.5) + (rnd(i, 1) - 0.5) * Math.max(0, dx - 4 * r - 2);
-      const py = y + dy * (Math.floor(i / cols) + 0.5) + (rnd(i, 2) - 0.5) * Math.max(0, dy - 2 * r - 2);
-      p.stroke(...INK); p.strokeWeight(1.2);
-      if (key === 'NaCl') { p.fill(...HEAT); p.circle(px - r, py, 1.7 * r); p.fill(...GREEN); p.circle(px + r, py, 2 * r); }
-      else if (key === 'glu') { p.fill(...GRAIN); p.circle(px, py, 2.4 * r); }
-      else { p.fill(...GRAIN); p.circle(px - r * 0.8, py, 2 * r); p.circle(px + r * 0.8, py, 2 * r); }
+  // one particle: Na+ (small, a plus), Cl- (larger, a minus) or a molecule
+  function particle(kind, x, y, r) {
+    p.stroke(...INK); p.strokeWeight(1.2);
+    p.fill(...(kind === 'Na' ? HEAT : kind === 'Cl' ? GREEN : GRAIN));
+    p.circle(x, y, (kind === 'Na' ? 1.8 : kind === 'Cl' ? 2.4 : 2.2) * r);
+    if (kind === 'mol') return;
+    p.stroke(255); p.strokeWeight(1.4); p.line(x - 0.5 * r, y, x + 0.5 * r, y);
+    if (kind === 'Na') p.line(x, y - 0.5 * r, x, y + 0.5 * r);
+  }
+
+  // particles scattered evenly between the heights y0 and y1, inside the walls span(y): positions are a fixed
+  // pseudo-random sequence, a new one is kept only if it is far enough from the earlier ones
+  function particles(dots, key, y0, y1, span) {
+    const n = key === 'NaCl' ? 2 * dots : dots;
+    const rnd = (i, s) => { const v = Math.sin(i * 12.9898 + s * 78.233) * 43758.5453; return v - Math.floor(v); };
+    let area = 0, lo = 600, hi = 0;
+    for (let y = y0; y < y1; y += 4) { const [a, b] = span(y); area += 4 * (b - a); lo = Math.min(lo, a); hi = Math.max(hi, b); }
+    const cell = Math.sqrt(area / n), r = Math.min(6.5, Math.max(3, cell * 0.24)), placed = [];
+    let gap = cell * 0.8, fails = 0;
+    for (let i = 1; placed.length < n && i < 60000; i++) {
+      const y = y0 + r + rnd(i, 1) * (y1 - y0 - 2 * r), x = lo + rnd(i, 2) * (hi - lo), [a, b] = span(y);
+      if (x < a + 1.3 * r || x > b - 1.3 * r || placed.some(([u, v]) => Math.hypot(u - x, v - y) < gap)) {
+        if (++fails > 150) { gap *= 0.92; fails = 0; }
+        continue;
+      }
+      placed.push([x, y]); fails = 0;
     }
+    placed.forEach(([x, y], i) => particle(key === 'NaCl' ? (i % 2 ? 'Cl' : 'Na') : 'mol', x, y, r));
+  }
+
+  // which circle is which
+  function legend(x, y, key) {
+    const items = key === 'NaCl' ? [['Na', '$\\ce{Na+}$'], ['Cl', '$\\ce{Cl-}$']] : [['mol', '$' + SUB[key].f + '$']];
+    const step = 5 * fh;
+    items.forEach(([kind, s], i) => {
+      const cx = x + (i - (items.length - 1) / 2) * step;
+      particle(kind, cx - 1.4 * fh, y - 0.25 * fh, 0.4 * fh);
+      lab(s, cx - 0.6 * fh, y, 'l', INK);
+    });
   }
 
   // every canvas text: its box pushed to simState.labels (canvas coordinates)

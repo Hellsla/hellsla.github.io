@@ -1,12 +1,13 @@
 VERDICT: DONE
 
-Draft, Finnish only; `check_lesson.py ke1-8` all ok; reviews missing.
+Round 1 findings (lesson and exercises) fixed; `check_lesson.py ke1-8` all ok, reviews stale.
 
-- content/fi/KE1/ke1-8/: meta, lesson.md, inquiry.json (2 predictions, 3 experiments, Koe 1 and 2 optional, 3 checks), exit-ticket.json, exercises (8+7+5, 6 figure tasks) with solutions.
-- lessons/KE1/ke1-8/: figures.py, answers.py, lesson-answers.py, sim-spec.md.
-- assets/sims/ke1/ke1-8/sim.js, tests/sims/ke1-8.json; lang/fi.json `sims.ke1-8`.
-- Three photos (pics/ke1, photos.json), sim preview, glossary (6 terms), example-names, ci_durations.
+- sim.js: particles evenly scattered; separate Na+/Cl- with legend, sucrose and glucose one circle; flat-bottomed flasks, neck fits; canvas texts typeset. Test: two added assertions; sim-spec.md; lang/fi.json.
+- figures.py: flat-bottomed flasks (8-8, 8-16 too), sample 10 dots, unit lines labelled.
+- lesson.md: opening question, "samanlainen", caption without formula ("ammiini"), photo alt.
+- inquiry.json: pred-1, model text, exp-2/3, criteria, siirto check, Kotikoe/Luokkakoe, new check-1, valtameri, molar-mass line removed.
+- exercises, solutions: atomic-mass sentence, L3-01 justification and narrowing, L3-03 mistake feedback, L3-04 a) model answer and drying, wording and plausibility checks.
 
-For the teacher before publishing: Koe 1 instruction and safety text, Koe 2 safety line (food colouring, water, glass vessels, safety glasses); drawings and photo captions.
+Not changed: no new safety sentences (decision). Experiment tables: the varied column's header has no unit (the shared component strips it; cells carry units).
 
-Atomic masses as in ke1-7; MAOL comparison open.
+Teacher before publishing: home and class experiment safety texts.

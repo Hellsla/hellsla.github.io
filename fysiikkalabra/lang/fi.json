@@ -2928,11 +2928,12 @@
       "mp": "$\\text{massaprosentti}({{f}}) = {{v}}\\,\\%$",
       "moolimassa": "$M({{f}}) = {{M}}\\,\\text{g/mol}$",
       "ainemaara": "$n({{f}}) = {{n}}\\,\\text{mol}$",
-      "tilavuus": "liuos $V = {{V}}\\,\\textsf{ml}$",
+      "tilavuus": "$V(\\text{liuos}) = {{V}}\\,\\textsf{ml}$",
       "konsentraatio": "$c({{f}}) = {{c}}\\,\\text{mol/}\\textsf{l}$",
-      "palkki": "aineen osuus massasta",
-      "viiva": "viiva",
-      "piste": "$\\text{1 piste} = 0{,}01\\,\\text{mol ainetta (malli)}$",
+      "palkki": "$\\text{aineen osuus massasta}$",
+      "viiva": "$\\text{viiva}$",
+      "ympyra": "$\\text{1 ympyrä} = 0{,}01\\,\\text{mol ainetta (malli)}$",
+      "ympyra_ionit": "$\\text{1 }\\ce{Na+}\\text{ ja 1 }\\ce{Cl-} = 0{,}01\\,\\text{mol }\\ce{NaCl}\\text{ (malli)}$",
       "lukemat_massa": "<strong>{{aine}}</strong>: $m({{f}}) = {{m}}\\,\\text{g}$, $m(\\ce{H2O}) = {{mv}}\\,\\text{g}$, $m(\\text{liuos}) = {{ml}}\\,\\text{g}$, massaprosentti ${{mp}}\\,\\%$",
       "lukemat_tilavuus": "<strong>{{aine}}</strong>: $m({{f}}) = {{m}}\\,\\text{g}$, $M({{f}}) = {{M}}\\,\\text{g/mol}$, $n({{f}}) = {{n}}\\,\\text{mol}$, liuosta $V = {{V}}\\,\\textsf{ml}$, $c({{f}}) = {{c}}\\,\\text{mol/}\\textsf{l}$"
     }
