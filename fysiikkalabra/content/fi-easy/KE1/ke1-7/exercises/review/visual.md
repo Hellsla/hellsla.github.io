@@ -1,15 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 9b15c1b3db3d4f1b
+VERDICT: FAIL
+CONTENT-HASH: 80e1cc4a5e750abf
 
 ## Blocking
+- [Major] solutions.md ke1-7-L2-05 (7-13), Järkevyys, 390 and 1280 px — the molar mass renders as a display box in mid-sentence and the obligatory comma before "joten" is missing; "joten 12,5 g on noin 0,05 mol sitä. Viisinkertaisena se on ..." reads clumsily — new student-facing text with a language error — use: "Kidevedellisen kupari(II)sulfaatin moolimassa on noin $250\,\text{g/mol}$, joten näytteessä sitä on noin $0{,}05\,\text{mol}$. Vettä on viisinkertainen määrä eli noin $0{,}25\,\text{mol}$." (no "=", so it stays in the text).
 
 ## Polish
-- [Minor] exercises.json, iron-tablet task — "Kirjoita kenttään suurempi massoista." — "Kirjoita kenttään näistä kahdesta massasta suurempi."
-- [Minor] solutions.md, copper sulfate, Järkevyys — "ja viisinkertaisena se on noin 0,25 mol vettä" — "ja vettä on viisinkertainen määrä eli noin /bin/bash{,}25\,\text{mol}$."
+- [Minor] solutions.md 7-4 (ke1-7-L1-04), Substitution, first block, 1280 px (open-exercises-1280-2) — still shows: the continuation rows "= ..." start left of the first row's equals sign (aligned in the second block; phone wraps fine) — align in the shared math layout.
 
 ## Checked
-- Delta: open-exercises-1280-2 (level 1), open-exercises-L2-1280-2; added Finnish lines of the diff (maths blocks read from source).
-- The aligned solution blocks in these captures render cleanly; no clipping.
+- Delta. 7-4 alignment checked on this language at 1280 px.
+- Own element captures from preview (scratchpad) of 7-4 (L1-04), 7-13 (L2-05), 7-20 (L3-05): 390 px cards, every solution open; 7-4 and the end of 7-13 also at 1280 px.
+- L1-04 Kaava with n = m/M and Valmiste A/B labels in L3-05 render clearly, nothing clipped.
+- check_layout.py ke1-7 --width 390 rerun: OK in all three languages (the packet shows an older FAIL).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4

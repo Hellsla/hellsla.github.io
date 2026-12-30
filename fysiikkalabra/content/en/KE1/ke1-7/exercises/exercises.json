@@ -32,7 +32,7 @@
         },
         {
           "text": "$6.022 \\cdot 10^{23}\\,\\text{g/mol}$",
-          "feedback": "This is the numerical value of the Avogadro constant. The Avogadro constant gives the number of particles per mole, not a mass."
+          "feedback": "This is the numerical value of the Avogadro constant, which gives the number of particles per mole, not a mass."
         }
       ],
       "kind": [

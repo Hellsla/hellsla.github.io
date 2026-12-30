@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9b15c1b3db3d4f1b
+CONTENT-HASH: 80e1cc4a5e750abf
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/KE1/ke1-7/exercises/solutions.md (L1 task 7-6, Vastaus) — sivulla "45" jää kehykseen ja seuraava rivi alkaa irrallisella sanalla "Atomia." — "$45$. Molekyylissä on siis 45 atomia. Lukumäärä on tarkka, koska se lasketaan kaavasta."
-- content/fi-easy/KE1/ke1-7/exercises/solutions.md (L2-03, Annettu) — "$= 18{,}0\,\text{g}$ kumpaakin ainetta, vettä … ja hiilidioksidia" on sekava — "vaakojen näytöistä veden ja hiilidioksidin massat $m(\ce{H2O}) = m(\ce{CO2}) = 18{,}0\,\text{g}$".
+- content/fi-easy/KE1/ke1-7/exercises/exercises.json (L2-05) — "kidevedellistä" on vaikea sana — "Sininen aine $\ce{CuSO4.5H2O}$ on kupari(II)sulfaattia, jossa on kidevettä."
+- content/fi-easy/KE1/ke1-7/exercises/solutions.md:115 — Järkevyys on yksi pitkä virke, pilkku puuttuu ja yhtälö voi katkaista sen — "Aineen moolimassa on noin $250\,\text{g/mol}$. Siksi $12{,}5\,\text{g}$ ainetta on noin $0{,}05\,\text{mol}$."
 
 ## Checked
-- Changed task wordings are plainer and each still ends with a clear question.
-- Added symbolic steps and substance-labelled symbols make solutions easier to follow.
-- L3-05 B: the molar mass chain now shows every atom count.
-- L2-07 wrong calculation still has the intended single error.
-- Captures: multi-row substitutions render aligned and unclipped at 1280 px.
-- Levels, answers and task set unchanged; updated figure descriptions give no answer away.
+- Delta only.
+- L1-04 (CaCO3): Kaava starts from n = m/M, then solves m.
+- L2-05: name agrees with the formula; the sense check follows (0.05 mol, times five 0.25 mol).
+- L3-05: separate "Valmiste A" and "Valmiste B" blocks are easier to follow; steps and results are kept.

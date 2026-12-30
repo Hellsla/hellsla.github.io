@@ -197,7 +197,7 @@
     {
       "id": "ke1-7-L2-05",
       "level": 2,
-      "text": "Sininen aine $\\ce{CuSO4.5H2O}$ on kidevedellistä kupari(II)sulfaattia. Kuinka monta moolia kidevettä on $12{,}5\\,\\text{g}$:n näytteessä?",
+      "text": "Sininen aine $\\ce{CuSO4.5H2O}$ on kidevedellistä kupari(II)sulfaattia. Siinä on siis kidevettä. Kuinka monta moolia kidevettä on $12{,}5\\,\\text{g}$:n näytteessä?",
       "answer": 0.25,
       "unit": "mol",
       "tolerance": 0.02,

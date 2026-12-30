@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f317eec26a90f662
+CONTENT-HASH: 99d59bc0b50a397f
 
 ## Blocking
 
 ## Polish
-- solutions.md (L2-03, Annettu) — "m(H2O) = m(CO2) = 18,0 g kumpaakin ainetta, vettä H2O ja hiilidioksidia CO2" says the same thing twice — "vaakojen näytöistä: vettä m(H2O) = 18,0 g ja hiilidioksidia m(CO2) = 18,0 g".
-- solutions.md (L1-04, Kaava) — starts from m = n · M — start from the lesson's n = m/M and solve for m.
+- content/fi/KE1/ke1-7/exercises/solutions.md:115 — Järkevyys: pilkku puuttuu ennen "joten", ja yhtälö voi katkaista virkkeen omalle rivilleen — "Kidevedellisen kupari(II)sulfaatin moolimassa on noin $250\,\text{g/mol}$, joten $12{,}5\,\text{g}$ on sitä noin $0{,}05\,\text{mol}$."
 
 ## Checked
-- All earlier Blocking language findings are fixed (L1-01, L1-02, L1-04, L2-05, L2-06, L3-01, L3-02, L3-04, L3-05, "tuhannesosamoolia").
-- L2-03 question wording is kept by the coordinator's decision.
-- New quantity notation (n(H2O), M(CaCO3)) is consistent; substitutions show each molar mass.
-- L2-05 reasonableness check now follows step by step.
-- L3-01 open solution (1280 px capture) is aligned and readable.
-- Changed task texts put the situation first and the question last or follow it with an answer instruction.
+- Delta only.
+- L1-04 (CaCO3): Kaava starts from n = m/M, then solves m; matches the lesson.
+- L2-05: the new name is correct and agrees with the formula; the sense check follows (about 0.05 mol, times five 0.25 mol).
+- L3-05: separate "Valmiste A" and "Valmiste B" blocks are easier to follow; all molar mass steps and results are kept.

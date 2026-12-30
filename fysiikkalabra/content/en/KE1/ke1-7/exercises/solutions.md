@@ -112,7 +112,7 @@
 **Conversions:** None needed: the mass is in grams and the molar mass in $\text{g/mol}$.
 **Substitution:** $$\begin{aligned} &M(\ce{CuSO4}) \\ &= M(\ce{Cu}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 63.55\,\text{g/mol} \\ &\quad + 32.06\,\text{g/mol} \\ &\quad + 4 \cdot 16.00\,\text{g/mol} \\ &= 159.61\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1.008\,\text{g/mol} \\ &\quad + 16.00\,\text{g/mol} \\ &= 18.016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= M(\ce{CuSO4}) \\ &\quad + 5 \cdot M(\ce{H2O}) \\ &= 159.61\,\text{g/mol} \\ &\quad + 5 \cdot 18.016\,\text{g/mol} \\ &= 249.69\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} n(\ce{H2O}) &= \dfrac{5 \cdot m(\ce{CuSO4.5H2O})}{M(\ce{CuSO4.5H2O})} \\ &= \dfrac{5 \cdot 12.5\,\text{g}}{249.69\,\text{g/mol}} \\ &= 0.2503\,\text{mol} \end{aligned}$$
 **Answer:** $0.250\,\text{mol}$, three significant figures as in the mass.
-**Sense check:** The molar mass of hydrated copper(II) sulfate is $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= 249.69\,\text{g/mol} \end{aligned}$$ so $12.5\,\text{g}$ is about $0.05\,\text{mol}$ of it. Five times that is about $0.25\,\text{mol}$ of water.
+**Sense check:** The molar mass of hydrated copper(II) sulfate is $249.69\,\text{g/mol}$, so the sample contains about $0.05\,\text{mol}$ of it. There is five times as much water, about $0.25\,\text{mol}$.
 
 ## ke1-7-L2-06
 **Given:** from the label salt $1.2\,\text{g}$ / $100\,\text{g}$, portion $150\,\text{g}$; $M(\ce{Na}) = 22.99\,\text{g/mol}$, $M(\ce{Cl}) = 35.45\,\text{g/mol}$
@@ -182,9 +182,7 @@
 **Reading the table:** The table gives the compound of each product and its mass.
 **Formula:** $m(\ce{Fe}) = n \cdot M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
 **Conversions:** None needed. The result comes directly in milligrams, because the ratio of molar masses has no unit.
-**Substitution:**
-
-**Product A** ($\ce{FeSO4}$):
+**Substitution:** **Product A** ($\ce{FeSO4}$):
 
 $$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55.85\,\text{g/mol} \\ &\quad + 32.06\,\text{g/mol} \\ &\quad + 4 \cdot 16.00\,\text{g/mol} \\ &= 151.91\,\text{g/mol} \end{aligned}$$
 

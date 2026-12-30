@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f317eec26a90f662
+CONTENT-HASH: 99d59bc0b50a397f
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:114 (L2-05) — "$12{,}5\,\text{g}$ on noin $0{,}05\,\text{mol}$ kuparisulfaattia ($M \approx 250\,\text{g/mol}$)": arvo on kidevedellisen aineen, kun taas ratkaisu antaa $\ce{CuSO4}$:lle $159{,}61\,\text{g/mol}$ — "kidevedellistä kuparisulfaattia $\ce{CuSO4.5H2O}$".
-- exercises.json:200 (L2-05) — (avoin edellisestä raportista) "kuparisulfaatti" ilman hapetuslukua — "kupari(II)sulfaatti".
+- exercises/solutions.md:154 (L3-02, ei tässä deltassa) — "näin suuria lukumääriä tarvitaan vain hiukkasten laskemisessa" on ehdoton väite — "tarvitaan yleensä".
 
 ## Checked
-- Delta edellisestä PASSista (04b800567df65e03): vain paketin diff arvioitu; muut tehtävät ovat edellisen katselmoinnin varassa.
-- Laskin itse diffissä näkyvien ratkaisujen luvut: täsmäävät.
-- L1-02: palautteet oikein; Avogadron vakio on nyt lukumäärä moolia kohti, ei pelkkä lukumäärä.
-- L2-05: 12,5 g / 249,69 g/mol = 0,0501 mol; viisinkertaisena 0,250 mol vettä.
-- L2-06: uusi kysymys kysyy samaa suuretta; 1,8 g / 58,44 g/mol = 0,031 mol.
-- L2-02 ja L3-03: tuhannesosamoolit 1,4 ja 2,5 oikein.
-- L3-01: 55,87 g/mol; tunnistus raudaksi oikein.
-- L3-04: 62,5 g/mol, lähinnä kuparia.
-- L3-05: A 36,8 mg ja B 32,9 mg; perustelu kolmelle numerolle oikein. "Ei annosteluohje" säilyy, ei turvallisuusohjeita.
+- Delta edellisestä PASSista (f317eec26a90f662): vain paketin diff arvioitu; muut tehtävät ovat edellisten katselmointien varassa.
+- L2-05: nimi kidevedellinen kupari(II)sulfaatti vastaa kaavaa CuSO4·5H2O; edellisen raportin molemmat huomautukset on korjattu.
+- L2-05, järkevyys: moolimassa 249,69 g/mol on nyt kidevedellisen aineen; 12,5 g on 0,0501 mol ja vettä 0,2503 mol (laskettu itse).
+- L1-04: n = m/M ratkaistu oikein muotoon m = n · M; 0,250 mol · 100,09 g/mol = 25,02 g, vastaus 25,0 g.
+- L3-05: otsikot Valmiste A (FeSO4) ja Valmiste B (FeC4H2O4) vastaavat tehtävän taulukkoa ja vastausta.
+- L3-05: 151,91 ja 169,906 g/mol; rautaa 36,8 mg ja 32,9 mg (laskettu itse). "Ei annosteluohje" säilyy.
 - Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon (ei repossa).

@@ -112,7 +112,7 @@
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{CuSO4}) \\ &= M(\ce{Cu}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 63{,}55\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 159{,}61\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 16{,}00\,\text{g/mol} \\ &= 18{,}016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= M(\ce{CuSO4}) \\ &\quad + 5 \cdot M(\ce{H2O}) \\ &= 159{,}61\,\text{g/mol} \\ &\quad + 5 \cdot 18{,}016\,\text{g/mol} \\ &= 249{,}69\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} n(\ce{H2O}) &= \dfrac{5 \cdot m(\ce{CuSO4.5H2O})}{M(\ce{CuSO4.5H2O})} \\ &= \dfrac{5 \cdot 12{,}5\,\text{g}}{249{,}69\,\text{g/mol}} \\ &= 0{,}2503\,\text{mol} \end{aligned}$$
 **Vastaus:** $0{,}250\,\text{mol}$, kolme merkitsevää numeroa kuten massassa.
-**Järkevyys:** Kidevedellisen kupari(II)sulfaatin moolimassa on $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= 249{,}69\,\text{g/mol} \end{aligned}$$ joten $12{,}5\,\text{g}$ on noin $0{,}05\,\text{mol}$ sitä. Viisinkertaisena se on noin $0{,}25\,\text{mol}$ vettä.
+**Järkevyys:** Kidevedellisen kupari(II)sulfaatin moolimassa on $249{,}69\,\text{g/mol}$, joten näytteessä sitä on noin $0{,}05\,\text{mol}$. Vettä on viisinkertainen määrä eli noin $0{,}25\,\text{mol}$.
 
 ## ke1-7-L2-06
 **Annettu:** pakkausmerkinnästä suolaa $1{,}2\,\text{g}$ / $100\,\text{g}$, annos $150\,\text{g}$; $M(\ce{Na}) = 22{,}99\,\text{g/mol}$, $M(\ce{Cl}) = 35{,}45\,\text{g/mol}$
@@ -182,9 +182,7 @@
 **Taulukon lukeminen:** Taulukosta luetaan kummankin valmisteen yhdiste ja sen massa.
 **Kaava:** $m(\ce{Fe}) = n \cdot M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
 **Muunnokset:** Ei tarvita. Tulos saadaan suoraan milligrammoina, koska moolimassojen suhteella ei ole yksikköä.
-**Sijoitus:**
-
-**Valmiste A** ($\ce{FeSO4}$):
+**Sijoitus:** **Valmiste A** ($\ce{FeSO4}$):
 
 $$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 151{,}91\,\text{g/mol} \end{aligned}$$
 
