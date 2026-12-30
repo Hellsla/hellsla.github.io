@@ -93,6 +93,40 @@
       const st = tickState(); Object.keys(st.done).forEach((id) => { if (inScope(scope, id)) delete st.done[id]; }); st.log = st.log.filter((r) => !inScope(scope, r[0])); if (Object.keys(st.done).length || st.log.length) set(K.done, st); else drop(K.done); },
   });
 
+  // ---- learning guidance trial (work queue 115): the practice records of harjoittelu.js, only where the trial is on ----
+  // A backup carries each task's outcome, days and history; a QR packet (compact) only the outcome and the day last practised.
+  // Today's notes of hints and solutions seen (day) stay on the device they were made on.
+  const PK = 'ruukkilabra:harjoittelu', OUTCOME = /^(own|hint|sol|todo|saved)$/, DAY = /^\d{4}-\d\d-\d\d$/;
+  const trial = () => { try { return localStorage.getItem('ruukkilabra:ohjaus-kokeilu') === '1'; } catch (e) { return false; } };
+  document.querySelectorAll('.ohjaus-vain').forEach((n) => { n.hidden = !trial(); });   // the privacy page's sentences about it
+  // null where the trial is off, or where the store is damaged or newer: then nothing is read, written or removed
+  const practice = () => { if (!trial()) return null; try { const raw = localStorage.getItem(PK); if (raw === null) return { v: 1, tasks: {} };
+    const v = JSON.parse(raw); return is.obj(v) && v.v === 1 && is.obj(v.tasks) ? v : null; } catch (e) { return null; } };
+  const rec = (r) => { if (!is.obj(r) || !OUTCOME.test(r.c) || !DAY.test(r.last)) return null; const o = { c: r.c, last: r.last };
+    if (is.int(r.w, 1, 1e6)) o.w = r.w;
+    const d = (Array.isArray(r.d) ? r.d : []).filter((e) => Array.isArray(e) && e.length === 2 && DAY.test(e[0]) && OUTCOME.test(e[1])).slice(-8);
+    if (d.length) o.d = d.map((e) => [e[0], e[1]]); return o; };
+  X.register({
+    name: 'practice',
+    collect: (scope, compact) => { const s = practice(), out = {}; if (!s) return out;
+      Object.keys(s.tasks).forEach((id) => { const r = rec(s.tasks[id]); if (r && is.tid(id) && inScope(scope, id)) out[id] = compact ? { c: r.c, last: r.last } : r; });
+      return Object.keys(out).length ? { tasks: out } : {}; },
+    check: (p) => { obj(p, 1); const t = obj(p.tasks, 20000), tasks = {};
+      Object.keys(t).forEach((id) => { tidOk(id); const r = rec(t[id]); need(courseOf(id) && r); tasks[id] = r; }); return { tasks }; },
+    plan: (p, scope) => { const s = practice(), items = []; if (!s) return { items, keys: [], counts: {} };
+      Object.keys(p.tasks).forEach((id) => { if (!inScope(scope, id)) return; const f = p.tasks[id], l = rec(s.tasks[id]);
+        if (!l || f.last > l.last) items.push({ id, f }); });
+      return { items, keys: [PK], counts: { practiceNew: items.length } }; },
+    apply: (pl) => { const s = practice(); if (!s || !pl.items.length) return;
+      pl.items.forEach(({ id, f }) => { const have = is.obj(s.tasks[id]) ? s.tasks[id] : {}, l = rec(have), days = new Map((l && l.d) || []);
+        (f.d || [[f.last, f.c]]).forEach(([d, c]) => days.set(d, c));
+        const d = [...days].sort((a, b) => (a[0] < b[0] ? -1 : 1)).slice(-8), w = Math.max((l && l.w) || 0, f.w || 0);
+        s.tasks[id] = Object.assign({}, have, { c: f.c, last: f.last }, w ? { w } : {}, d.length ? { d } : {}); });
+      set(PK, s); },
+    purge: (scope) => { const s = practice(); if (!s) return; Object.keys(s.tasks).forEach((id) => { if (inScope(scope, id)) delete s.tasks[id]; });
+      if (Object.keys(s.tasks).length) set(PK, s); else drop(PK); },
+  });
+
   // ---- self-assessment of the chapter goals ----
   const selfKeys = (scope) => keys().filter((k) => /^ruukkilabra:itsearvio:fy\d+-[a-z0-9-]+$/.test(k) && inScope(scope, k.slice(22)));
   const lastT = (it) => { const h = it && Array.isArray(it.history) ? it.history : []; const t = h.length ? h[h.length - 1][1] : ''; return is.iso(t) ? t : ''; };
@@ -261,9 +295,10 @@
       if (c.tasksNew || c.tasksSame) li(S('siirto_prev_tasks', { n: c.tasksNew + c.tasksSame, new: c.tasksNew, same: c.tasksSame }));
       if (c.stagesNew) li(S('siirto_prev_stages', { n: c.stagesNew }));
       if (c.selfNew || c.conflicts) li(S('siirto_prev_self', { n: c.selfNew, c: c.conflicts }));
+      if (c.practiceNew) li(S('siirto_prev_practice', { n: c.practiceNew }));
       const other = (c.cardsNew || 0) + (c.routinesNew || 0) + (c.coachNew || 0);
       if (other) li(S('siirto_prev_other', { cards: c.cardsNew || 0, rout: c.routinesNew || 0, coach: c.coachNew || 0 }));
-      const nothing = !(c.tasksNew || c.stagesNew || c.selfNew || c.conflicts || other);
+      const nothing = !(c.tasksNew || c.stagesNew || c.selfNew || c.conflicts || c.practiceNew || other);
       if (nothing) li(S('siirto_prev_none'));
       const choices = {};
       if (pl.conflicts.length) {
@@ -281,7 +316,7 @@
       const rb = btn(S('siirto_replace_go')); rb.disabled = true; chk.addEventListener('change', () => { rb.disabled = !chk.checked; });
       rep.append(lab, el('br'), rb); view.append(rep); view.hidden = false;
       no.addEventListener('click', clear);
-      const run = (replace) => { try { const done = X.apply(pl, { replace, scope, data, choices }); reload(S('siirto_done', { n: done.tasksNew + done.stagesNew + done.selfNew + (done.cardsNew || 0) + (done.routinesNew || 0) + (done.coachNew || 0) })); } catch (e) { fail(e); } };
+      const run = (replace) => { try { const done = X.apply(pl, { replace, scope, data, choices }); reload(S('siirto_done', { n: done.tasksNew + done.stagesNew + done.selfNew + (done.practiceNew || 0) + (done.cardsNew || 0) + (done.routinesNew || 0) + (done.coachNew || 0) })); } catch (e) { fail(e); } };
       go.addEventListener('click', () => run(false));
       rb.addEventListener('click', () => { if (chk.checked) run(true); });
     } catch (e) { fail(e); } finally { busy = false; }
