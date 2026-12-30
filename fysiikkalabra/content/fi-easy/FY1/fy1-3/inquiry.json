@@ -84,7 +84,7 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "Kellossa on systemaattinen virhe: se näyttää jokaisella mittauskerralla $0{,}30\\,\\text{s}$ liikaa. Lisäksi mittauksissa on satunnaisvirhe. Mittaus toistetaan 40 kertaa, ja siitä lasketaan keskiarvo. Mihin suuntaan keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?",
+      "prompt": "Kellossa on systemaattinen virhe: se näyttää jokaisella mittauskerralla $0{,}30\\,\\text{s}$ liikaa. Lisäksi mittauksissa on satunnaisvirhe. Mittaus toistetaan 40 kertaa, ja siitä lasketaan keskiarvo. Mihin keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?",
       "choices": [
         {
           "text": "Oikeaan aikaan, koska toistot poistavat myös tämän virheen.",

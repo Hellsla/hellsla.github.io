@@ -237,7 +237,7 @@
           },
           {
             "text": "Nopeus pienenee, kun massa kasvaa.",
-            "feedback": "Sarake $v_\\text{B}$ pysyy samana kaikilla riveillä, ei pienene. Raskaampi pallo ei ole hitaampi."
+            "feedback": "Sarake $v_\\text{B}$ ei pienene, vaan sen luku on sama kaikilla riveillä. Raskaampi pallo ei ole hitaampi."
           },
           {
             "text": "Taulukosta ei voi päätellä mitään, koska pallo A on koko ajan sama.",

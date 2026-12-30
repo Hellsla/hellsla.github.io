@@ -154,7 +154,7 @@ missä $\varepsilon$ on suhteellinen epävarmuus (ilmoitetaan usein prosentteina
 </svg>
 
 ```pysahdy
-Ajan epävarmuus on $0{,}2\,\text{s}$. Suhteellinen epävarmuus saa olla enintään $2{,}0\,\%$. Kuinka pitkä aika pitää vähintään mitata?
+Ajan epävarmuus on $0{,}2\,\text{s}$. Suhteellinen epävarmuus saa olla enintään $2{,}0\,\%$. Kuinka pitkä mitattavan ajan pitää vähintään olla?
 ---
 Ajan pitää olla vähintään $t = \Delta t/\varepsilon_\text{max}$, joten $t = 0{,}2\,\text{s}/0{,}020 = 10\,\text{s}$.
 ```

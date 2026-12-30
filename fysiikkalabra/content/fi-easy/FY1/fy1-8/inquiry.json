@@ -87,7 +87,7 @@
         "choices": [
           {
             "text": "Nopeus kasvaa matkan mukana, koska lyhimmällä matkalla se on $0{,}39\\,\\text{m/s}$ ja pidemmillä $0{,}42\\,\\text{m/s}$.",
-            "feedback": "Ero $0{,}03\\,\\text{m/s}$ on pienempi kuin lyhimmän matkan epävarmuus: $\\varepsilon = 12\\,\\%$ tarkoittaa noin $\\pm 0{,}05\\,\\text{m/s}$. Kolmella pisimmällä matkalla nopeus ei kasva lainkaan. Ero ei siis näytä muutokselta vaan mittauksen heitolta."
+            "feedback": "Ero $0{,}03\\,\\text{m/s}$ on pienempi kuin lyhimmän matkan epävarmuus: $\\varepsilon = 12\\,\\%$ tarkoittaa noin $\\pm 0{,}05\\,\\text{m/s}$. Kolmella pisimmällä matkalla nopeus ei kasva lainkaan. Ero ei siis näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta."
           },
           {
             "text": "Nopeus on kaikilla matkoilla sama epävarmuuden rajoissa, noin $0{,}42\\,\\text{m/s}$. Epävarmuus on suurin lyhimmällä matkalla.",
@@ -96,7 +96,7 @@
           },
           {
             "text": "Nopeudesta ei voi sanoa mitään, koska saman matkan kolme aikaa eroavat toisistaan.",
-            "feedback": "Toistojen ero ei estä päättelyä. Se on epävarmuuden mitta. Puolet vaihteluvälistä $\\Delta t$ kertoo, kuinka paljon tulos voi heittää. Sen perusteella voi arvioida, mitkä erot ovat todellisia."
+            "feedback": "Toistojen ero ei estä päättelyä. Se on epävarmuuden mitta. Puolet vaihteluvälistä $\\Delta t$ kertoo, kuinka paljon tulos voi vaihdella. Sen perusteella voi arvioida, mitkä erot ovat todellisia."
           }
         ]
       }

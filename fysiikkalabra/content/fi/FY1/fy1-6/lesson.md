@@ -61,7 +61,7 @@ Kun muoto, koko ja nopeus ilman suhteen ovat samat, ilmanvastus hidastaa kevytt�
 ```
 
 ## Kaava: Vapaan pudotuksen nopeus
-Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu: se on nopeuden muutos jaettuna aikav채lill채, jossa muutos tapahtuu. Kun kiihtyvyys on vakio, nopeuden muutos on kiihtyvyys kertaa aikav채li:
+Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu: se on nopeuden muutos jaettuna aikav채lill채, jonka aikana muutos tapahtuu. Kun kiihtyvyys on vakio, nopeuden muutos on kiihtyvyys kertaa aikav채li:
 
 ```kaavat
 keskikiihtyvyys :: a = \frac{\Delta v}{\Delta t}

@@ -102,7 +102,7 @@
 ## fy1-1-L3-02
 **Annettu:** suuruusluokat: Planckin pituus $1{,}6\cdot10^{-35}\,\text{m}$, protoni $1{,}7\cdot10^{-15}\,\text{m}$, ihminen $1{,}7\,\text{m}$
 **Kysytty:** kummassa välissä on enemmän suuruusluokkia, ja kuinka monta
-**Periaate:** Ensin määritetään kunkin koon suuruusluokka: kerroin on jokaisessa luvussa alle noin 3, joten suuruusluokan eksponentti on sama kuin luvun eksponentti. Sitten kahden koon ero on eksponenttien erotus.
+**Periaate:** Ensin määritetään kunkin koon suuruusluokka: kerroin on jokaisessa luvussa alle noin 3, joten suuruusluokan eksponentti on sama kuin luvun eksponentti. Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
 **Kaava:** $$\begin{aligned} n_\text{Planck} &= -35 \\ n_\text{protoni} &= -15 \\ n_\text{ihminen} &= 0 \\ \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \end{aligned}$$
 **Muunnokset:** Ei tarvita: eksponentit ovat yksiköttömiä lukuja.
 **Sijoitus:** Planckin pituudesta protoniin $-15 - (-35) = 20$ askelta ja protonista ihmiseen $0 - (-15) = 15$ askelta
