@@ -58,15 +58,15 @@ def shells(f, cx, cy, counts, radii, symbol=None, er=8, core=22, outer=True, siz
 def hero():
     f = H.hero("ke14-hero", "Kuvitus: alkuaineiden jaksollisen järjestelmän ruudukko, josta yksi ruutu on suurennettu. Suurennuksessa "
                "on atomin kuorimalli, jossa elektronit ovat kolmella kuorella. Suurennos ei ole mittakaavassa.")
-    x0, y0, cw, ch = 110, 130, 76, 90
+    x0, y0, cw, ch = 60, 130, 70, 90
+    sx, sy = x0, y0 + 2 * ch
+    f.line(sx + 30, sy, 910, 90, MUTED, 2.5, "8 8"); f.line(sx + 30, sy + ch, 910, 510, MUTED, 2.5, "8 8")
     for j, row in enumerate(ROWS):
         for i, s in enumerate(row):
             if not s: continue
             f.rect(x0 + cw * i + 4, y0 + ch * j + 4, cw - 8, ch - 8, FILL[CLASS[s]], INK, 2.5, 10)
             f.circle(x0 + cw * i + cw / 2, y0 + ch * j + ch / 2, 10, INK)
-    sx, sy = x0 + 0 * cw, y0 + 2 * ch
     f.rect(sx - 2, sy - 2, cw + 4, ch + 4, "none", HOT, 7, 12)
-    f.line(sx + 30, sy, 910, 90, MUTED, 2.5, "8 8"); f.line(sx + 30, sy + ch, 910, 510, MUTED, 2.5, "8 8")
     f.circle(910, 300, 215, WHITE, HOT, 6)
     for i, c in enumerate((2, 8, 1)):
         rr = (80, 128, 178)[i]
@@ -229,7 +229,7 @@ def t_portaat():
         f.path(stair_path(70, 66, 62, 56), stroke=COLD, w=7)
         f.tex(400, 312, r"\text{paksu porrasviiva}", "start", COLD, w=200)
     return blank_table("ke14-tpo", 340, "Pääryhmien ruudukko, jossa paksu porrasviiva kulkee boorin kohdan vasemmalta puolelta ja alta sekä piin kohdan vasemmalta puolelta ja alta. Kirjain A on "
-                       "ryhmässä 2 jaksolla 3, B ryhmässä 16 jaksolla 2 ja C ryhmässä 13 jaksolla 3.", {"Mg": "A", "O": "B", "Al": "C"}, stairs)
+                       "ryhmässä 2 jaksossa 3, B ryhmässä 16 jaksossa 2 ja C ryhmässä 13 jaksossa 3.", {"Mg": "A", "O": "B", "Al": "C"}, stairs)
 
 
 def t_kuori_pii():
@@ -269,7 +269,7 @@ def t_johtavuus():
 
 def t_naapurit():
     f = Fig("ke14-tn", 340, "Jaksollisen järjestelmän osa: keskellä ruutu, jossa on kysymysmerkki. Sen yläpuolella on rikki (16), alapuolella telluuri "
-            "(52), vasemmalla arseeni (33) ja oikealla bromi (35). Keskiruutu on ryhmien 15, 16 ja 17 keskimmäisessä sarakkeessa jaksolla 4.")
+            "(52), vasemmalla arseeni (33) ja oikealla bromi (35). Keskiruutu on ryhmien 15, 16 ja 17 keskimmäisessä sarakkeessa jaksossa 4.")
     for i, g in enumerate((15, 16, 17)):
         f.tex(190 + 110 * i, 22, r"\text{ryhmä }%d" % g, "middle", MUTED, w=110)
     for j, p in enumerate((3, 4, 5)):
@@ -287,7 +287,7 @@ def t_naapurit():
 
 
 def t_sulamis():
-    f = Fig("ke14-ts", 400, "Pylväskaavio alkalimetallien sulamispisteistä celsiusasteina: litium noin 181, natrium noin 98, kalium noin 64 ja "
+    f = Fig("ke14-ts", 436, "Pylväskaavio alkalimetallien sulamispisteistä celsiusasteina: litium noin 181, natrium noin 98, kalium noin 64 ja "
             "rubidium noin 39 astetta. Cesiumin kohdalla on kysymysmerkki.")
     base, top, vmax = 330, 50, 200
     Y = lambda v: base - v / vmax * (base - top)
@@ -301,6 +301,7 @@ def t_sulamis():
         else: f.tex(x, Y(20), "?", "middle", size=36, w=50)
         f.tex(x, base + 26, r"\mathrm{%s}" % s, "middle", w=70)
     f.tex(100, 22, r"\text{sulamispiste } (^\circ\mathrm{C})", "start", w=300)
+    f.tex(300, 410, r"\text{Lähde: Python-kirjaston mendeleev alkuainetiedot}", "middle", MUTED, w=580)
     return f.svg()
 
 

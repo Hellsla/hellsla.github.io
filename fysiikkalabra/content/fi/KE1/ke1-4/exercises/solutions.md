@@ -5,7 +5,7 @@
 **Kaava:** $N_\mathrm{p} = Z$
 **Muunnokset:** Ei tarvita: lasketaan hiukkasten lukumääriä.
 **Sijoitus:** $$\begin{aligned} N_\mathrm{p} &= Z \\ &= 35 \end{aligned}$$
-**Vastaus:** $35$ protonia. Lukumäärä on tarkka.
+**Vastaus:** Ytimessä on $35$ protonia.
 **Järkevyys:** Alempi luku $79{,}90$ on atomimassa, joka on suurempi kuin protonien lukumäärä.
 
 ## ke1-4-L1-02
@@ -16,7 +16,7 @@
 ## ke1-4-L1-03
 **Kysytty:** alkuaineen X ryhmä ja jakso
 **Periaate:** Pystysarake on ryhmä ja vaakarivi jakso.
-**Mallivastaus:** X on sarakkeessa $16$ ja kolmannella rivillä, joten se on ryhmässä $16$ jaksolla $3$.
+**Mallivastaus:** X on sarakkeessa $16$ ja kolmannella rivillä, joten se on ryhmässä $16$ jaksossa $3$.
 
 ## ke1-4-L1-04
 **Annettu:** antimoni on ryhmässä $G = 15$
@@ -25,13 +25,13 @@
 **Kaava:** $N_\mathrm{u} = G - 10$
 **Muunnokset:** Ei tarvita: lasketaan hiukkasten lukumääriä.
 **Sijoitus:** $$\begin{aligned} N_\mathrm{u} &= G - 10 \\ &= 15 - 10 \\ &= 5 \end{aligned}$$
-**Vastaus:** $5$ ulkoelektronia. Lukumäärä on tarkka.
+**Vastaus:** Atomilla on $5$ ulkoelektronia.
 **Järkevyys:** Myös fosforilla, joka on antimonin yläpuolella samassa ryhmässä, on viisi ulkoelektronia.
 
 ## ke1-4-L1-05
 **Kysytty:** epämetallin paikka
 **Periaate:** Epämetallit ovat järjestelmässä oikealla ylhäällä. Metallit ovat porrasviivan vasemmalla puolella (vetyä lukuun ottamatta), ja heti viivan oikealla puolella ovat puolimetallit boori ja pii.
-**Mallivastaus:** B on ryhmässä $16$ jaksolla $2$, porrasviivan oikealla puolella eikä viivan vieressä olevien puolimetallien paikalla, joten se on epämetalli. A ja C eli magnesium ja alumiini ovat viivan vasemmalla puolella, joten ne ovat metalleja.
+**Mallivastaus:** B on ryhmässä $16$ jaksossa $2$, porrasviivan oikealla puolella eikä viivan vieressä olevien puolimetallien paikalla, joten se on epämetalli. A ja C eli magnesium ja alumiini ovat viivan vasemmalla puolella, joten ne ovat metalleja.
 
 ## ke1-4-L1-06
 **Kysytty:** ryhmän $17$ nimi
@@ -45,7 +45,7 @@
 **Kaava:** $N_\mathrm{e} = Z$
 **Muunnokset:** Ei tarvita: lasketaan hiukkasten lukumääriä.
 **Sijoitus:** $$\begin{aligned} N_\mathrm{e} &= Z \\ &= 29 \end{aligned}$$
-**Vastaus:** $29$ elektronia. Lukumäärä on tarkka.
+**Vastaus:** Neutraalissa atomissa on $29$ elektronia.
 **Järkevyys:** Protoneja on myös $29$, joten atomin varaus on nolla.
 
 ## ke1-4-L1-08
@@ -86,7 +86,7 @@
 ## ke1-4-L2-07
 **Kysytty:** päättelyn virhe
 **Periaate:** Yksi ominaisuus ei riitä luokitteluun, ja paikka järjestelmässä kertoo luokasta.
-**Mallivastaus:** Hiili on ryhmässä $14$ jaksolla $2$, porrasviivan oikealla puolella, joten se on epämetalli. Grafiitti on poikkeus: se on hiiltä ja johtaa sähköä, vaikka hiili ei ole metalli eikä puolimetalli.
+**Mallivastaus:** Hiili on ryhmässä $14$ jaksossa $2$, porrasviivan oikealla puolella, joten se on epämetalli. Grafiitti on poikkeus: se on hiiltä ja johtaa sähköä, vaikka hiili ei ole metalli eikä puolimetalli.
 
 ## ke1-4-L3-01
 **Kysytty:** järjestysluku, ulkoelektronien lukumäärä, tyypillinen ioni ja luokka sekä perustelut
@@ -115,7 +115,7 @@ Atomimassan mukainen järjestys veisi siis alkuaineet väärään ryhmään, jot
 ## ke1-4-L3-04
 **Kysytty:** germaniumin atomimassan arvio, arvion vertailu mitattuun ja päätelmä ennusteiden luotettavuudesta
 **Periaate:** Ominaisuudet muuttuvat järjestelmässä usein säännöllisesti, joten puuttuvaa arvoa voi arvioida naapureiden keskiarvolla.
-**Mallivastaus:** Piin ja tinan keskiarvo on
+**Mallivastaus:** Tässä $m_1$ ja $m_2$ ovat valitun naapuriparin atomimassat. Piin ja tinan keskiarvo on
 $$\begin{aligned} m &= \dfrac{m_1 + m_2}{2} \\ &= \dfrac{28{,}09\,\text{u} + 118{,}7\,\text{u}}{2} \\ &\approx 73{,}4\,\text{u} \end{aligned}$$
 
 Galliumin ja arseenin keskiarvo on

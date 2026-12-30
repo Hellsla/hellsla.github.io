@@ -207,7 +207,7 @@
       "type": "explain",
       "core": true,
       "title": "Koe 3: johtaako se sähköä?",
-      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta, ja LED on kytketty oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella: alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED. Raudan, kuparin ja sinkin paikan löydätte MAFY-taulukkokirjan jaksollisesta järjestelmästä.\n3. Päätelkää, riittääkö johtavuus yksin luokitteluun.\n\nJos koetta ei tehdä, käyttäkää teorian taulukkoa.\n\n*Turvallisuus:* käyttäkää vain paristoa (enintään $9\\,\\text{V}$), ei verkkovirtaa. Näytteitä ei jauheta, ja pii- ja rikkikappaleet pidetään ehjinä. Käyttäkää suojalaseja ja peskää kädet kokeen jälkeen.",
+      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta, ja LED on kytketty oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella: alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED. Raudan, kuparin ja sinkin paikan löydätte MAFY-taulukkokirjan jaksollisesta järjestelmästä.\n3. Päätelkää, riittääkö johtavuus yksin luokitteluun.\n\nJos koetta ei tehdä, käyttäkää teorian taulukkoa.\n\n*Turvallisuus:* Käyttäkää vain paristoa (enintään $9\\,\\text{V}$), ei verkkovirtaa. Näytteitä ei jauheta, ja pii- ja rikkikappaleet pidetään ehjinä. Käyttäkää suojalaseja ja peskää kädet kokeen jälkeen. Palauttakaa näytteet opettajalle. Jos näyte murenee, älkää koskeko siihen, vaan kertokaa opettajalle.",
       "model": "Metallit (alumiini, kupari, rauta ja sinkki) johtavat sähköä. Rikki on epämetalli eikä johda. Grafiitti johtaa, vaikka se on hiiltä eli epämetalli. Pii on puolimetalli ja puolijohde, joten LED voi palaa vain heikosti tai jäädä pimeäksi. Johtavuus yksin ei riitä luokitteluun, ja hapettunut pinta tai huono kosketus voi johtaa harhaan.",
       "criteria": [
         "Kirjasin näytteet ja sen, palaako LED.",
@@ -309,7 +309,7 @@
           "feedback": "Ryhmässä $2$ ulkoelektroneja on kaksi, ei yhtä."
         }
       ],
-      "solution": "**Annettu:** $\\ce{Ba}$, järjestysluku $Z = 56$ ja ryhmä $2$\n\n**Kysytty:** ionin elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Ryhmän $2$ atomilla on kaksi ulkoelektronia, ja se luovuttaa ne tyypillisesti. Syntyy ioni, jonka varaus on $+2$. Merkintä $q$ on ionin varaus alkeisvarauksina.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 56 - 2 \\\\ &= 54 \\end{aligned}$$\n\n**Vastaus:** $54$ elektronia. Lukumäärä on tarkka.\n\n**Järkevyys:** Ionissa on kaksi elektronia vähemmän kuin protoneja, joten varaus on $+2$."
+      "solution": "**Annettu:** $\\ce{Ba}$, järjestysluku $Z = 56$ ja ryhmä $2$\n\n**Kysytty:** ionin elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Ryhmän $2$ atomilla on kaksi ulkoelektronia, ja se luovuttaa ne tyypillisesti. Syntyy ioni, jonka varaus on $+2$. Merkintä $q$ on ionin varaus alkeisvarauksina.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 56 - 2 \\\\ &= 54 \\end{aligned}$$\n\n**Vastaus:** Bariumin ionissa on $54$ elektronia.\n\n**Järkevyys:** Ionissa on kaksi elektronia vähemmän kuin protoneja, joten varaus on $+2$."
     },
     {
       "id": "harjoitukset",
@@ -366,15 +366,15 @@
           "feedback": "Kahdeksan ulkoelektronia on jalokaasuilla ryhmässä $18$ (heliumilla kaksi)."
         }
       ],
-      "solution": "**Annettu:** lyijy on ryhmässä $G = 14$\n\n**Kysytty:** ulkoelektronien lukumäärä $N_\\mathrm{u}$\n\n**Periaate:** Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen.\n\n**Kaava:** $N_\\mathrm{u} = G - 10$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{u} &= G - 10 \\\\ &= 14 - 10 \\\\ &= 4 \\end{aligned}$$\n\n**Vastaus:** $4$ ulkoelektronia. Lukumäärä on tarkka.\n\n**Järkevyys:** Pii on lyijyn yläpuolella samassa ryhmässä, ja sillä on neljä ulkoelektronia."
+      "solution": "**Annettu:** lyijy on ryhmässä $G = 14$\n\n**Kysytty:** ulkoelektronien lukumäärä $N_\\mathrm{u}$\n\n**Periaate:** Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen.\n\n**Kaava:** $N_\\mathrm{u} = G - 10$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{u} &= G - 10 \\\\ &= 14 - 10 \\\\ &= 4 \\end{aligned}$$\n\n**Vastaus:** Atomilla on $4$ ulkoelektronia.\n\n**Järkevyys:** Pii on lyijyn yläpuolella samassa ryhmässä, ja sillä on neljä ulkoelektronia."
     },
     {
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
       "title": "3. Ennuste paikan perusteella",
-      "prompt": "Alkuaine on ryhmässä $1$ jaksolla $5$. Mitä voit ennustaa sen ominaisuuksista ja reaktiivisuudesta verrattuna natriumiin?",
-      "model": "Se on alkalimetalli, jolla on yksi ulkoelektroni. Se on metalli, reagoi veden kanssa muodostaen vetyä ja emäksisen liuoksen ja muodostaa tyypillisesti ionin, jonka varaus on $+1$. Koska se on ryhmässä natriumia alempana, se on reaktiivisempi kuin natrium.",
+      "prompt": "Cesium $\\ce{Cs}$ on ryhmässä $1$ jaksossa $6$. Mitä voit ennustaa sen ominaisuuksista ja reaktiivisuudesta verrattuna natriumiin?",
+      "model": "Cesium on alkalimetalli, jolla on yksi ulkoelektroni. Se on metalli, reagoi veden kanssa muodostaen vetyä ja emäksisen liuoksen ja muodostaa tyypillisesti ionin, jonka varaus on $+1$. Koska se on ryhmässä natriumia alempana, se on reaktiivisempi kuin natrium.",
       "criteria": [
         "Mainitsin, että se on metalli, jolla on yksi ulkoelektroni.",
         "Ennustin reaktion veden kanssa tai ionin varauksen.",

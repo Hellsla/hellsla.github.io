@@ -4,49 +4,49 @@
 > **Miten** yhden alkuaineen paikasta voi päätellä, millainen aine se on?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: alkuaineiden jaksollisen järjestelmän ruudukko, josta yksi ruutu on suurennettu. Suurennuksessa on atomin kuorimalli, jossa elektronit ovat kolmella kuorella. Suurennos ei ole mittakaavassa." class="fig-hero" style="max-width:100%;font-size:24px">
-  <rect x="114" y="134" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="148" cy="175" r="10" fill="#1f2933"/>
-  <rect x="646" y="134" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="680" cy="175" r="10" fill="#1f2933"/>
-  <rect x="114" y="224" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="148" cy="265" r="10" fill="#1f2933"/>
-  <rect x="190" y="224" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="224" cy="265" r="10" fill="#1f2933"/>
-  <rect x="266" y="224" width="68" height="82" rx="10" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="300" cy="265" r="10" fill="#1f2933"/>
-  <rect x="342" y="224" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="376" cy="265" r="10" fill="#1f2933"/>
-  <rect x="418" y="224" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="452" cy="265" r="10" fill="#1f2933"/>
-  <rect x="494" y="224" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="528" cy="265" r="10" fill="#1f2933"/>
-  <rect x="570" y="224" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="604" cy="265" r="10" fill="#1f2933"/>
-  <rect x="646" y="224" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="680" cy="265" r="10" fill="#1f2933"/>
-  <rect x="114" y="314" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="148" cy="355" r="10" fill="#1f2933"/>
-  <rect x="190" y="314" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="224" cy="355" r="10" fill="#1f2933"/>
-  <rect x="266" y="314" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="300" cy="355" r="10" fill="#1f2933"/>
-  <rect x="342" y="314" width="68" height="82" rx="10" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="376" cy="355" r="10" fill="#1f2933"/>
-  <rect x="418" y="314" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="452" cy="355" r="10" fill="#1f2933"/>
-  <rect x="494" y="314" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="528" cy="355" r="10" fill="#1f2933"/>
-  <rect x="570" y="314" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="604" cy="355" r="10" fill="#1f2933"/>
-  <rect x="646" y="314" width="68" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="680" cy="355" r="10" fill="#1f2933"/>
-  <rect x="114" y="404" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="148" cy="445" r="10" fill="#1f2933"/>
-  <rect x="190" y="404" width="68" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="224" cy="445" r="10" fill="#1f2933"/>
-  <rect x="108" y="308" width="80" height="94" rx="12" fill="none" stroke="#c92a2a" stroke-width="7"/>
-  <line x1="140" y1="310" x2="910" y2="90" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 8"/>
-  <line x1="140" y1="400" x2="910" y2="510" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 8"/>
+  <line x1="90" y1="310" x2="910" y2="90" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 8"/>
+  <line x1="90" y1="400" x2="910" y2="510" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 8"/>
+  <rect x="64" y="134" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="95" cy="175" r="10" fill="#1f2933"/>
+  <rect x="554" y="134" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="585" cy="175" r="10" fill="#1f2933"/>
+  <rect x="64" y="224" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="95" cy="265" r="10" fill="#1f2933"/>
+  <rect x="134" y="224" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="165" cy="265" r="10" fill="#1f2933"/>
+  <rect x="204" y="224" width="62" height="82" rx="10" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="235" cy="265" r="10" fill="#1f2933"/>
+  <rect x="274" y="224" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="305" cy="265" r="10" fill="#1f2933"/>
+  <rect x="344" y="224" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="375" cy="265" r="10" fill="#1f2933"/>
+  <rect x="414" y="224" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="445" cy="265" r="10" fill="#1f2933"/>
+  <rect x="484" y="224" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="515" cy="265" r="10" fill="#1f2933"/>
+  <rect x="554" y="224" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="585" cy="265" r="10" fill="#1f2933"/>
+  <rect x="64" y="314" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="95" cy="355" r="10" fill="#1f2933"/>
+  <rect x="134" y="314" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="165" cy="355" r="10" fill="#1f2933"/>
+  <rect x="204" y="314" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="235" cy="355" r="10" fill="#1f2933"/>
+  <rect x="274" y="314" width="62" height="82" rx="10" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="305" cy="355" r="10" fill="#1f2933"/>
+  <rect x="344" y="314" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="375" cy="355" r="10" fill="#1f2933"/>
+  <rect x="414" y="314" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="445" cy="355" r="10" fill="#1f2933"/>
+  <rect x="484" y="314" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="515" cy="355" r="10" fill="#1f2933"/>
+  <rect x="554" y="314" width="62" height="82" rx="10" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="585" cy="355" r="10" fill="#1f2933"/>
+  <rect x="64" y="404" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="95" cy="445" r="10" fill="#1f2933"/>
+  <rect x="134" y="404" width="62" height="82" rx="10" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="165" cy="445" r="10" fill="#1f2933"/>
+  <rect x="58" y="308" width="74" height="94" rx="12" fill="none" stroke="#c92a2a" stroke-width="7"/>
   <circle cx="910" cy="300" r="215" fill="#ffffff" stroke="#c92a2a" stroke-width="6"/>
   <circle cx="910" cy="300" r="80" fill="none" stroke="#6b7480" stroke-width="3" stroke-dasharray="8 7"/>
   <circle cx="910" cy="220" r="15" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
@@ -495,7 +495,7 @@ Ryhmän $1$ atomi luovuttaa tyypillisesti yhden elektronin ($\ce{Na+}$) ja ryhm�
 
 **Alkalimetallit** reagoivat veden kanssa, jolloin syntyy vetykaasua ja emäksinen liuos. Kun litium pannaan veteen, se kuplii rauhallisesti. Natrium sulaa palloksi ja liikkuu vilkkaasti veden pinnalla. Myös natriumin reaktiossa vety voi syttyä. Kalium reagoi niin rajusti, että vety syttyy ja liekki on violetti. Reaktiivisuus kasvaa ryhmässä alaspäin.
 
-Alkalimetallien ja veden reaktiota ei saa kokeilla itse. Se katsotaan vain videolta.
+Alkalimetallien ja veden reaktiota ei saa kokeilla itse. Kokeen 4 taulukossa on havaintoja reaktioista.
 
 <svg data-fig="reaktiivisuus" viewBox="0 0 600 440" role="img" aria-label="Reaktiivisuus ryhmässä. Alkalimetalleilla (Li, Na, K, Rb, Cs) reaktiivisuus kasvaa alaspäin, halogeeneilla (F, Cl, Br, I) se pienenee alaspäin. Nuoli osoittaa kasvavan reaktiivisuuden suunnan." style="max-width:100%;font-size:24px">
   <foreignObject x="20" y="11.5" width="240" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alkalimetallit}$</div></foreignObject>

@@ -23,7 +23,7 @@
    "choices": [
     {
      "text": "kalium",
-     "feedback": "Oikein: kalium on ryhmän $1$ metalli jaksolla $4$.",
+     "feedback": "Oikein: kalium on ryhmän $1$ metalli jaksossa $4$.",
      "correct": true
     },
     {
@@ -47,7 +47,7 @@
   {
    "id": "ke1-4-L1-03",
    "level": 1,
-   "text": "Ruudukossa ovat pääryhmät jaksoilta $1$–$4$. Missä ryhmässä ja jaksossa kirjaimella X merkitty alkuaine on?",
+   "text": "Ruudukossa ovat pääryhmät jaksoista $1$–$4$. Missä ryhmässä ja jaksossa kirjaimella X merkitty alkuaine on?",
    "answer": "ryhmä $16$, jakso $3$",
    "unit": "",
    "tolerance": 0.02,
@@ -104,7 +104,7 @@
     },
     {
      "text": "C",
-     "feedback": "C on ryhmässä $13$ jaksolla $3$, porrasviivan vasemmalla puolella. Siellä on metalli."
+     "feedback": "C on ryhmässä $13$ jaksossa $3$, porrasviivan vasemmalla puolella. Siellä on metalli."
     }
    ],
    "figure": "ke1-4/t-portaat",
@@ -191,25 +191,25 @@
    "id": "ke1-4-L2-01",
    "level": 2,
    "text": "Kuvassa on neutraalin atomin kuorimalli. Mikä väite alkuaineesta pitää paikkansa?",
-   "answer": "Se on halogeeni jaksolla $2$.",
+   "answer": "Se on halogeeni jaksossa $2$.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Se on halogeeni jaksolla $2$.",
+     "text": "Se on halogeeni jaksossa $2$.",
      "feedback": "Oikein: kaksi kuorta ja seitsemän ulkoelektronia.",
      "correct": true
     },
     {
-     "text": "Se on jalokaasu jaksolla $2$.",
+     "text": "Se on jalokaasu jaksossa $2$.",
      "feedback": "Jalokaasun uloimmalla kuorella on kahdeksan elektronia, heliumilla kaksi."
     },
     {
-     "text": "Se on halogeeni jaksolla $3$.",
+     "text": "Se on halogeeni jaksossa $3$.",
      "feedback": "Kuoria on vain kaksi."
     },
     {
-     "text": "Se on maa-alkalimetalli jaksolla $7$.",
+     "text": "Se on maa-alkalimetalli jaksossa $7$.",
      "feedback": "Seitsemän on ulkoelektronien lukumäärä, ei jakson numero."
     }
    ],
@@ -403,7 +403,7 @@
   {
    "id": "ke1-4-L3-02",
    "level": 3,
-   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä (lähde: Python-kirjaston mendeleev alkuainetiedot). Arvioi cesiumin sulamispiste sen perusteella, miten sulamispiste muuttuu ryhmässä alaspäin.",
+   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä. Arvioi cesiumin sulamispiste sen perusteella, miten sulamispiste muuttuu ryhmässä alaspäin.",
    "answer": "noin $30\\,{}^\\circ\\text{C}$",
    "unit": "",
    "tolerance": 0.02,
