@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a437da699268af99
+CONTENT-HASH: 0ec8150a1d0fd4b7
 
 ## Blocking
-(none)
+None.
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: the three experiment intros now say to record the simulation readings instead of measurements, which is right, because the student reads a model fit and measures nothing. Initial values, locked quantities, the varied parameter, the key d and min 3 in inquiry.json agree with the intros. The minimum of d is still among the readings asked for. No number, option or feedback changed. Hash the same at the start and the end.
+Mode: delta. Only the added third exit question (when a line does not fit) was judged.
+- Points above the line at both ends and below it in the middle are a systematic pattern, so a curved dependence and a non-linear model is the right conclusion. Random error alone would scatter the points without a pattern.
+- The question gives all that the answer needs, holds no numbers, and does not contradict the two earlier questions.
+- Easy Finnish: same meaning as the Finnish text; no number or condition lost.
+- Everything else rests on the earlier passes.
