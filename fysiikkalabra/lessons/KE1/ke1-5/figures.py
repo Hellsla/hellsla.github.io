@@ -207,7 +207,7 @@ def esim_kayrat():
     ax.line([(0, 28), (3, 17), (9, 17), (11.5, 6)], COLD)
     ax.line([(0, 24), (4, 12), (8.5, 9), (10, 2)], HEAT)
     f.tex(ax.X(6), ax.Y(17) - 18, r"\text{näyte 1}", "middle", COLD, w=140)
-    f.tex(ax.X(6), ax.Y(8.5), r"\text{näyte 2}", "middle", HEAT, w=140)
+    f.tex(ax.X(6), ax.Y(6.5), r"\text{näyte 2}", "middle", HEAT, w=140)
     return f.svg()
 
 

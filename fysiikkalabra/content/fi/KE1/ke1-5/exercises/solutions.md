@@ -42,11 +42,11 @@
 **Annettu:** jäähtymiskäyrä, jossa on tasainen osa
 **Kysytty:** jäätymislämpötila $T$ yksikössä $^\circ\text{C}$
 **Periaate:** Puhdas aine jäätyy tietyssä lämpötilassa, joka pysyy jäätymisen ajan samana.
-**Kuvaajan lukeminen:** Tasainen osa on ajankohtien $3\,\text{min}$ ja $7\,\text{min}$ välissä. Sen korkeus lukuakselilla on $31\,{}^\circ\text{C}$.
+**Kuvaajan lukeminen:** Tasainen osa on ajankohtien $3\,\text{min}$ ja $7\,\text{min}$ välissä. Sen korkeus lämpötila-akselilla on $31\,{}^\circ\text{C}$.
 **Kaava:** $T = T_\text{tasainen}$
 **Muunnokset:** Ei tarvita: lämpötila on valmiiksi celsiusasteina.
 **Sijoitus:** $$\begin{aligned} T &= T_\text{tasainen} \\ &= 31\,{}^\circ\text{C} \end{aligned}$$
-**Vastaus:** $31\,{}^\circ\text{C}$, kuvan lukutarkkuudella.
+**Vastaus:** $31\,{}^\circ\text{C}$. Arvo on luettu kuvasta, joten se on niin tarkka kuin kuvan asteikko sallii.
 **Järkevyys:** Lämpötila laski ennen tasaista osaa ja sen jälkeen, joten tasainen osa on jäätymisen aikaa. Tasainen lämpötila viittaa puhtaaseen aineeseen, mutta ei todista sitä.
 
 ## ke1-5-L2-02
@@ -74,7 +74,7 @@
 **Kysytty:** seos
 **Periaate:** Puhtaan aineen lämpötila pysyy jäätymisen ajan samana, seoksen yleensä laskee.
 **Taulukon lukeminen:** Jäätymisajan lämpötilat luetaan hetkestä $2{,}0\,\text{min}$ alkaen.
-**Mallivastaus:** Hetken $2{,}0\,\text{min}$ jälkeen P:n lämpötila on koko ajan $5\,{}^\circ\text{C}$, mutta Q:n laskee $4\,{}^\circ\text{C}$:sta nollaan. Siksi Q on todennäköisesti seos.
+**Mallivastaus:** Ajankohdan $2{,}0\,\text{min}$ jälkeen P:n lämpötila on koko ajan $5\,{}^\circ\text{C}$, mutta Q:n laskee $4\,{}^\circ\text{C}$:sta nollaan. Siksi Q on todennäköisesti seos.
 
 ## ke1-5-L2-07
 **Kysytty:** vesi, jossa on litraa kohti enemmän liuennutta kiinteää ainetta, ja se, onko kumpikaan puhdas aine

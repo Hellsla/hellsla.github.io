@@ -405,7 +405,7 @@ b) Kahta kirkasta nestettä, näytteitä 1 ja 2, jäähdytettiin. Jäähtymiskä
   <polyline points="96,67.5 192,162.5 384,162.5 464,258" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <polyline points="96,102 224,206 368,232 416,292.5" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="218" y="130" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{näyte 1}$</div></foreignObject>
-  <foreignObject x="218" y="222" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\text{näyte 2}$</div></foreignObject>
+  <foreignObject x="218" y="239" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\text{näyte 2}$</div></foreignObject>
 </svg>
 
 <!-- vaihe -->
