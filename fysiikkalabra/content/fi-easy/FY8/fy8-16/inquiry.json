@@ -92,7 +92,7 @@
         "after": "teoria-osa",
         "pending": "Palaute avautuu, kun olet lukenut Teorian kohdan Maailmankaikkeus laajenee."
       },
-      "prompt": "Lähes kaikki galaksit loittonevat meistä, ja sitä nopeammin, mitä kauempana ne ovat. Mikä selitys sopii havaintoon?",
+      "prompt": "Lähes kaikki galaksit loittonevat meistä. Mikä selitys sopii havaintoon?",
       "choices": [
         {
           "text": "Linnunrata on keskipisteessä, josta alkuräjähdys lähti, ja muut galaksit lentävät siitä poispäin.",
@@ -104,7 +104,7 @@
           "feedback": "Oikein. Kaikki etäisyydet kasvavat samassa suhteessa. Siksi kaksi kertaa kauempana oleva galaksi siirtyy samassa ajassa kaksi kertaa pidemmän matkan, olipa katsoja missä galaksissa tahansa. Laajenemisella ei ole keskipistettä."
         },
         {
-          "text": "Linnunradan painovoima hylkii muita galakseja, ja hylkiminen on sitä suurempi, mitä kauempana ne ovat.",
+          "text": "Linnunradan painovoima hylkii muita galakseja ja työntää niitä poispäin.",
           "feedback": "Painovoima vetää kappaleita toisiaan kohti eikä hylji niitä. Lisäksi se heikkenee etäisyyden kasvaessa. Galaksit loittonevat, koska avaruus itse laajenee. Painovoima pitää galaksit ja galaksijoukot koossa."
         }
       ]
@@ -357,7 +357,7 @@
       "type": "explain",
       "title": "3. Selitä: mistä kulta tulee?",
       "prompt": "Kultasormuksen kulta-197-ytimissä on $197$ nukleonia. Miksi kultaa ei syntynyt alkuräjähdyksessä eikä Auringon kaltaisen tähden fuusiossa? Missä se syntyi? Käytä perustelussa sidosenergiakäyrää.",
-      "model": "Alkuräjähdyksen jälkeen fuusiota kesti vain noin $20$ minuuttia, ja siinä syntyi lähinnä heliumia. Tähdissä fuusio vapauttaa energiaa vain niin kauan, kuin syntyvä ydin on tiiviimmin sidottu kuin lähtöytimet. Silloin sidosenergia nukleonia kohti kasvaa. Sidosenergia nukleonia kohti on suurimmillaan raudan ja nikkelin alueella, noin $8{,}8\\,\\text{MeV}$. Yksittäisistä nuklideista suurin arvo on nikkeli-62:lla. Rautaryhmän ytimiä raskaampien ytimien tekeminen fuusiolla vaatisi energiaa eikä vapauttaisi sitä. Lisäksi Auringon kaltainen tähti fuusioi vain vetyä heliumiksi ja lopuksi heliumia hiileksi ja hapeksi. Kulta syntyi neutronisieppauksessa. Kun ytimeen tarttuu nopeasti paljon neutroneja ja osa niistä muuttuu beeta miinus -hajoamisessa protoneiksi, syntyy raskaita ytimiä. Tällaista nopeaa neutronisieppausta tapahtuu supernovissa ja neutronitähtien törmäyksissä. Sormuksen kulta on siis syntynyt tähtien räjähdyksissä tai törmäyksissä ennen Aurinkokunnan syntyä.",
+      "model": "Alkuräjähdyksen jälkeen fuusiota kesti vain noin $20$ minuuttia, ja siinä syntyi lähinnä heliumia. Tähdissä fuusio vapauttaa energiaa vain niin kauan kuin syntyvä ydin on tiiviimmin sidottu kuin lähtöytimet. Silloin sidosenergia nukleonia kohti kasvaa. Sidosenergia nukleonia kohti on suurimmillaan raudan ja nikkelin alueella, noin $8{,}8\\,\\text{MeV}$. Yksittäisistä nuklideista suurin arvo on nikkeli-62:lla. Rautaryhmän ytimiä raskaampien ytimien tekeminen fuusiolla vaatisi energiaa eikä vapauttaisi sitä. Lisäksi Auringon kaltainen tähti fuusioi vain vetyä heliumiksi ja lopuksi heliumia hiileksi ja hapeksi. Kulta syntyi neutronisieppauksessa. Kun ytimeen tarttuu nopeasti paljon neutroneja ja osa niistä muuttuu beeta miinus -hajoamisessa protoneiksi, syntyy raskaita ytimiä. Tällaista nopeaa neutronisieppausta tapahtuu supernovissa ja neutronitähtien törmäyksissä. Sormuksen kulta on siis syntynyt tähtien räjähdyksissä tai törmäyksissä ennen Aurinkokunnan syntyä.",
       "criteria": [
         "Selitän sidosenergiakäyrällä, että fuusio vapauttaa energiaa vain rautaan asti.",
         "Totean, että alkuräjähdyksen fuusio kesti vain minuutteja ja tuotti lähinnä heliumia.",

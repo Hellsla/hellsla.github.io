@@ -285,6 +285,20 @@
       ]
     },
     {
+      "id": "oikea-koe",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Mittaa kielen pituus ja taajuus",
+      "optional": true,
+      "prompt": "**Turvallisuus:** Älä kiristä kieliä. Kireä kieli voi katketa ja osua silmään. Näppäile rauhallisesti.\n\n**Välineet:** akustinen kitara, mittanauha (mm-asteikko), puhelin ja viritinsovellus, joka näyttää taajuuden hertseinä (opettajan hyväksymä). Viritinsovellus on puhelimen ohjelma, joka mittaa äänen taajuuden.\n\n**Tehtävä:** Miten kielen värähtelevän osan pituus vaikuttaa perustaajuuteen? Kuinka nopeasti aalto etenee kielessä?\n\n1. Valitse yksi kieli. Käytä koko ajan samaa kieltä.\n2. Mittaa vapaan kielen pituus $L$ satulasta tallaan. Satula on kaulan päässä oleva pieni palkki, ja talla on kielten kiinnityskohta rungossa.\n3. Näppäile kieltä keskeltä. Kirjoita ylös sovelluksen näyttämä taajuus $f$.\n4. Paina kieli nauhaa vasten. Nauha on kitaran kaulassa oleva metallilista. Mittaa uusi pituus nauhasta tallaan ja mittaa taajuus.\n5. Mittaa ainakin viidellä eri nauhalla.\n6. Piirrä kuvaaja: taajuus $f$ pituuden käänteisarvon $\\tfrac{1}{L}$ funktiona. Sovita pisteisiin suora, joka kulkee origon kautta. Laske aallon nopeus.\n\n**Kirjaa:** nauha, $L$ (m), $f$ (Hz).",
+      "model": "Perustaajuus on $f_1 = \\dfrac{v}{2L}$. Siksi $(\\tfrac{1}{L}, f_1)$-kuvaajan suoran kulmakerroin on $\\tfrac{v}{2}$.\n\n**Esimerkkiaineisto**, G-kieli:\n\n| $L$ (m) | $f$ (Hz) |\n|---|---|\n| $0{,}650$ | $196$ |\n| $0{,}547$ | $234$ |\n| $0{,}487$ | $262$ |\n| $0{,}434$ | $295$ |\n| $0{,}325$ | $394$ |\n\nKulmakerroin on noin $128\\,\\text{m/s}$, joten $v = 2 \\cdot 128\\,\\text{m/s} \\approx 256\\,\\text{m/s}$. Kun pituus puolittuu, taajuus kaksinkertaistuu (tässä aineistossa $196 \\to 394\\,\\text{Hz}$).\n\n**Jos tulos on väärä**\n\n- Sovellus näyttää yläsäveltä, ei perustaajuutta. Silloin taajuus on noin kaksi tai kolme kertaa liian suuri. Näppäile kieltä keskeltä ja mittaa uudestaan.\n- Pituus mitattiin väärästä kohdasta (sormen kohdalta eikä nauhan kohdalta).\n- Sormi venyttää kieltä. Silloin taajuus on vähän liian suuri.\n- Melu tai muut soivat kielet häiritsevät mittausta. Vaimenna muut kielet.",
+      "criteria": [
+        "Vertasin taajuuksia eri pituuksilla ja kerroin, miten taajuus muuttui, kun värähtelevä osa lyheni.",
+        "Laskin aallon nopeuden $(\\tfrac{1}{L}, f)$-kuvaajan suoran kulmakertoimesta.",
+        "Kerroin, mikä omissa tuloksissani voi aiheuttaa virhettä."
+      ]
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",

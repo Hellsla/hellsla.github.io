@@ -101,7 +101,7 @@ def chart():
             "järjestysluku Z nollasta 90:een. Vihreä vyö on pysyvien ytimien alue. Kevyillä ytimillä se kulkee katkoviivan N = Z "
             "lähellä, raskailla se kaartuu sen alapuolelle, koska raskaissa pysyvissä ytimissä on enemmän neutroneja kuin "
             "protoneja. Vyön alapuolella neutroneja on liikaa ja ydin hajoaa beeta miinus -hajoamisella, yläpuolella neutroneja "
-            "on liian vähän ja ydin hajoaa beeta plus -hajoamisella. Vyön yläpäässä, Z yli 82, raskaat ytimet hajoavat usein "
+            "on liian vähän ja ydin hajoaa beeta plus -hajoamisella tai elektroninsieppauksella. Vyön yläpäässä, Z yli 82, raskaat ytimet hajoavat usein "
             "alfahajoamisella: violetti nuoli vyön yläpään oikealla puolella osoittaa vinosti alas vasemmalle, koska alfahajoaminen "
             "pienentää sekä neutronilukua että järjestyslukua kahdella.")
     ax = Axes(f, (80, 336), (470, 76), x=(0, 140), y=(0, 90), xticks=[20, 40, 60, 80, 100, 120, 140], yticks=[20, 40, 60, 80],
@@ -117,7 +117,8 @@ def chart():
     pts = top + bot[::-1]
     f.add('<polygon points="' + " ".join(f"{n(X(a))},{n(Y(b))}" for a, b in pts) + f'" fill="{GOOD_LIGHT}" stroke="{GOOD}" stroke-width="2"/>')
     f.tex(X(84), Y(22), r"\text{liikaa neutroneja: } \beta^-", "start", BETA)
-    f.tex(X(4), Y(68), r"\text{liian vähän: } \beta^+", "start", HOT)
+    f.tex(91, 110, r"\text{liian vähän}", "start", HOT, 24, 220)     # two lines, so that the label stays left of N = Z
+    f.tex(X(4), Y(68), r"\text{neutroneja: } \beta^+", "start", HOT)
     # alpha: a heavy nucleus beyond the top end of the band steps down and left: (N, Z) -> (N - 2, Z - 2) per decay
     f.circle(X(139), Y(91), 5, ALPHA, WHITE, 1.5)
     f.arrow(X(139) - 3, Y(91) + 3, X(132), Y(84), ALPHA, 2.5, 12)
