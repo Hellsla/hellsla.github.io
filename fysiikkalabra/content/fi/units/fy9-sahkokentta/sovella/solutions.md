@@ -466,7 +466,7 @@ v &= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1100\,\text{V}}
 \end{aligned}
 $$ ja $E = \dfrac{1100\,\text{V}}{0{,}0010\,\text{m}} = 1{,}1 \cdot 10^{6}\,\text{V/m}$
 **Vastaus:** $v \approx 40{,}2\,\text{km/s}$, kolme merkitsevää numeroa kuten jännitteessä $1{,}10\,\text{kV}$, ja $E \approx 1{,}1\,\text{MV/m}$, kaksi merkitsevää numeroa kuten etäisyydessä $1{,}0\,\text{mm}$.
-**Järkevyys:** Ionin liike-energia on $1100\,\text{eV}$. Elektroni saisi saman energian, mutta ksenonionin massa on noin $2{,}4 \cdot 10^{5}$-kertainen elektronin massaan verrattuna, joten elektronin nopeus olisi $\sqrt{2{,}4 \cdot 10^{5}} \approx 490$-kertainen ksenonionin nopeuteen verrattuna. Silti ksenonionin nopeus on noin kymmenkertainen kemiallisen rakettimoottorin pakokaasujen nopeuteen verrattuna, joka on noin $3\text{–}4\,\text{km/s}$. Kenttä $1{,}1\,\text{MV/m}$ on vain noin kolmasosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, eikä tyhjiössä ole kaasua, joka voisi johtaa.
+**Järkevyys:** Ionin liike-energia on $1100\,\text{eV}$. Elektroni saisi saman energian, mutta ksenonionin massa on noin $2{,}4 \cdot 10^{5}$-kertainen elektronin massaan verrattuna, joten elektronin nopeus olisi $\sqrt{2{,}4 \cdot 10^{5}} \approx 490$-kertainen ksenonionin nopeuteen verrattuna. Silti ksenonionin nopeus on noin kymmenkertainen kemiallisen rakettimoottorin pakokaasujen nopeuteen (noin $3\text{–}4\,\text{km/s}$) verrattuna. Kenttä $1{,}1\,\text{MV/m}$ on vain noin kolmasosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, eikä tyhjiössä ole kaasua, joka voisi johtaa.
 
 ### b)
 **Annettu:** ionisuihkun virta $I = 1{,}60\,\text{A}$; a-kohdasta $v = 4{,}021 \cdot 10^{4}\,\text{m/s}$; $m = 2{,}180 \cdot 10^{-25}\,\text{kg}$; $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
@@ -520,7 +520,7 @@ m_\text{Xe} &= 2{,}177 \cdot 10^{-6}\,\text{kg/s} \\
 \end{aligned}
 $$
 **Vastaus:** $\Delta v \approx 349\,\text{m/s}$ ja $m_\text{Xe} \approx 5{,}64\,\text{kg}$, kolme merkitsevää numeroa kuten työntövoimassa.
-**Järkevyys:** Ksenonia kuluu alle $1\,\%$ satelliitin massasta, joten vakiomassan oletus on hyvä. Kemiallinen moottori, jonka pakokaasujen nopeus on noin $3\,\text{km/s}$, tarvitsisi saman nopeuden muutokseen impulssiperiaatteen mukaan noin $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ polttoainetta eli yli kymmenen kertaa niin paljon kuin ionimoottori. Todellisuudessa rata nousee vähitellen, ja satelliitin ratanopeus pienenee gravitaation takia.
+**Järkevyys:** Ksenonia kuluu alle $1\,\%$ satelliitin massasta, joten vakiomassan oletus on hyvä. Kemiallinen moottori, jonka pakokaasujen nopeus on noin $3\,\text{km/s}$, tarvitsisi saman nopeuden muutokseen impulssiperiaatteen mukaan noin $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ polttoainetta eli yli kymmenen kertaa niin paljon kuin ionimoottori kuluttaa ksenonia. Todellisuudessa rata nousee vähitellen, ja satelliitin ratanopeus pienenee gravitaation takia.
 
 ### d)
 **Kysytty:** riittävätkö aurinkopaneelit, miksi työntövoima on pieni suuresta tehosta huolimatta, ja miksi ionimoottoria silti käytetään

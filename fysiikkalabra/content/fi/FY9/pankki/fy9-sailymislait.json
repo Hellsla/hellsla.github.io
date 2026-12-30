@@ -707,7 +707,7 @@
       "mistakes": [
         {
           "value": 0.4,
-          "feedback": "Se on vaunun A massa. Vaunun B massa on eri, koska nopeus ei puolitu vaan pienenee kolmasosaan."
+          "feedback": "Se on vaunun A massa. Vaunun B massa ei ole sama, koska nopeus ei puolitu vaan pienenee kolmasosaan."
         },
         {
           "value": 1.2,

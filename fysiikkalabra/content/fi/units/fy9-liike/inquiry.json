@@ -451,7 +451,7 @@
    "unit": "m",
    "tolerance": 0.02,
    "hints": [
-    "Hahmottele $(t,v)$-kuvaaja. Mikä sen alle jäävä alue vastaa hissin nousemaa matkaa?",
+    "Hahmottele $(t,v)$-kuvaaja. Mikä pinta-ala kuvaajassa vastaa hissin nousemaa matkaa?",
     "Alue on kaksi kolmiota ja suorakulmio.",
     "$$\n\\begin{aligned}\n&\\tfrac{1}{2} \\cdot 1{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\\\\n&+ 1{,}6\\,\\text{m/s} \\cdot 8{,}0\\,\\text{s} \\\\\n&+ \\tfrac{1}{2} \\cdot 1{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s}\n\\end{aligned}\n$$"
    ],

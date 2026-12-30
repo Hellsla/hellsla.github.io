@@ -923,7 +923,7 @@ $$ eli noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin nimelli
 
 ### a)
 **Kysytty:** kuvaaja, jonka kulmakertoimesta $g$ saadaan, ja sen vaatimat lasketut sarakkeet
-**Periaate:** Mittauksesta saadaan kymmenen heilahduksen aika ja langan pituus senttimetreinä, mutta mallissa ovat jaksonaika ja pituus metreinä. Malli $T = 2\pi\sqrt{L/g}$ ei ole suora, joten se neliöidään: $T^2 = \dfrac{4\pi^2}{g}\,L$. Tämä on muotoa $y = kx$, kun $y = T^2$ ja $x = L$, joten kulmakerroin on $k = \tfrac{4\pi^2}{g}$ (luku *Graafinen esitys ja suoran sovittaminen*).
+**Periaate:** Mittauksesta saadaan kymmenen heilahduksen aika ja langan pituus senttimetreinä, mutta mallissa tarvitaan jaksonaika ja pituus metreinä. Malli $T = 2\pi\sqrt{L/g}$ ei ole suora, joten se neliöidään: $T^2 = \dfrac{4\pi^2}{g}\,L$. Tämä on muotoa $y = kx$, kun $y = T^2$ ja $x = L$, joten kulmakerroin on $k = \tfrac{4\pi^2}{g}$ (luku *Graafinen esitys ja suoran sovittaminen*).
 **Mallivastaus:** Lasketaan kolme uutta saraketta: jaksonaika $T = \dfrac{t_{10}}{10}$, pituus metreinä $L = L_\text{cm} \cdot 0{,}01\,\text{m/cm}$ ja $T^2$.
 
 | $L\ (\text{m})$ | $0{,}200$ | $0{,}300$ | $0{,}400$ | $0{,}500$ | $0{,}600$ | $0{,}800$ |

@@ -581,7 +581,7 @@ $$ Suhde on $$
 &= \sqrt{\dfrac{100\,\text{kg}}{75{,}0\,\text{kg}}} \\
 &= 1{,}155
 \end{aligned}
-$$. Raskaamman hyppääjän rajanopeus on noin $56\,\text{m/s}$ eli noin $15\,\%$ suurempi. Massa on kuitenkin $33\,\%$ suurempi. Syy on se, että rajanopeus on suoraan verrannollinen massan neliöjuureen. Raskaampi hyppääjä saavuttaa rajanopeuden myös hitaammin. Hänen painonsa on suurempi, joten ilmanvastuksen on kasvettava suuremmaksi.
+$$. Raskaamman hyppääjän rajanopeus on noin $56\,\text{m/s}$ eli noin $15\,\%$ suurempi. Massa on kuitenkin $33\,\%$ suurempi. Rajanopeus kasvaa vähemmän kuin massa, koska se on suoraan verrannollinen massan neliöjuureen. Raskaampi hyppääjä saavuttaa rajanopeuden myös hitaammin. Hänen painonsa on suurempi, joten ilmanvastuksen on kasvettava suuremmaksi.
 
 ### Yleisiä virheitä
 - Kiihtyvyys luetaan yhdestä pisteestä tai nopeuden arvosta. Kiihtyvyys on kuitenkin nopeuden muutos jaettuna ajalla, ei nopeus.

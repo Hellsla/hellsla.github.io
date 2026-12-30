@@ -414,7 +414,7 @@
      "points": 5,
      "text": "Piirrä mittauksista kuvaaja, josta putoamiskiihtyvyys voidaan määrittää, ja sovita pisteisiin suora.",
      "hints": [
-      "Mikä on heilurin jaksonajan ja pituuden yhteys? Mitkä suureet valitset akseleille, jotta pisteiden pitäisi mallin mukaan asettua suoralle?",
+      "Mikä on heilurin jaksonajan ja pituuden yhteys? Mitkä suureet valitset akseleille, jotta pisteet asettuisivat mallin mukaan suoralle?",
       "Neliöi malli $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$. Minkä suureen suoraan verrannollinen $T^2$ on?",
       "Taulukossa on kymmenen heilahduksen aika. Laske jokaiselle riville jaksonaika $T = t_{10} : 10$ ja sitten $T^2$. Piirrä pisteet ja sovita suora niiden lomitse."
      ],
