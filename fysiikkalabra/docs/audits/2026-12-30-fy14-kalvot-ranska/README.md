@@ -39,6 +39,11 @@ Ranskan kielelle on tehty yksi riippumaton tarkistus (ks. alla). Tiede-, ulkoasu
 - bonjour: ”Voin hyvin, kiitos. (vous-muotoon)”. lire: vastaus kertoo vain kappaleen ennätyksen.
 - Riippumaton ranskan tarkistus oli tehty edellisen kierroksen lopussa; sitä ei ajettu uudelleen.
 
+### Neljäs kierros
+
+- cadarache 9 ja 13 sekä café 14 palautettiin kahteen palstaan (merkitys fraasin alla); riveinä ne olivat sekavia. Muut fraasilistat ovat rivejä. `kolme-kalvoa.jpg` näyttää nämä kolme.
+- `main` yhdistettiin haaraan (#2230); testit ajettiin uudelleen: bonjour, cafe, lire 320, cadarache, nombres 297, common 954, 0 virhettä. (Yllä olevat testiluvut ovat ennen yhdistämistä.)
+
 ## Riippumaton ranskan tarkistus
 
 Yksi erillinen tarkastaja luki kaikki viisi sarjaa (noin 149 k). Oikeinkirjoituksessa, aksenteissa, artikkeleissa, typografiassa, ääntämisohjeissa ja sidontaesimerkeissä ei virheitä. Korjattu:

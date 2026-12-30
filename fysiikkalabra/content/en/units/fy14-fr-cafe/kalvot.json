@@ -396,36 +396,58 @@
    "title": "Your phrases",
    "left": [
     {
-     "symbols": [
-      [
-       "Bonjour, madame / monsieur. Excusez-moi !",
-       "Hello, madam / sir. Excuse me!"
-      ],
-      [
-       "Je voudrais un thé, s’il vous plaît.",
-       "I would like a tea, please."
-      ],
-      [
-       "Je vais prendre un croissant.",
-       "I'll have a croissant."
-      ],
-      [
-       "C’est combien, la tarte ?",
-       "How much is the tart?"
-      ],
-      [
-       "L’addition, s’il vous plaît. Voilà.",
-       "The bill, please. Here you are."
-      ],
-      [
-       "Merci beaucoup. Bonne journée ! Au revoir !",
-       "Thank you very much. Have a nice day! Goodbye!"
-      ]
-     ],
+     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
+     "f": false
+    },
+    {
+     "p": "Hello, madam / sir. Excuse me!",
+     "f": false
+    },
+    {
+     "p": "**Je voudrais un thé, s’il vous plaît.**",
+     "f": false
+    },
+    {
+     "p": "I would like a tea, please.",
+     "f": false
+    },
+    {
+     "p": "**Je vais prendre un croissant.**",
+     "f": false
+    },
+    {
+     "p": "I'll have a croissant.",
      "f": false
     }
    ],
-   "pen": true
+   "cols": "c55",
+   "pen": true,
+   "right": [
+    {
+     "p": "**C’est combien, la tarte ?**",
+     "f": false
+    },
+    {
+     "p": "How much is the tart?",
+     "f": false
+    },
+    {
+     "p": "**L’addition, s’il vous plaît. Voilà.**",
+     "f": false
+    },
+    {
+     "p": "The bill, please. Here you are.",
+     "f": false
+    },
+    {
+     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
+     "f": false
+    },
+    {
+     "p": "Thank you very much. Have a nice day! Goodbye!",
+     "f": false
+    }
+   ]
   },
   {
    "type": "teoria",
