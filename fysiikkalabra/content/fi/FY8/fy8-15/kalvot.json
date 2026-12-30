@@ -72,7 +72,7 @@
        {"p": "Vuorovaikutus välittyy, kun hiukkaset lähettävät ja absorboivat **välittäjähiukkasia**."}
      ],
      "right": [{"fig": "fy8-15/valittaja", "crop": "0 5 540 320", "f": false}, {"p": "Kun kaksi elektronia hylkii toisiaan, ne vaihtavat fotoneja.", "f": false}],
-     "notes": "Kantama: sähkömagneettinen ja gravitaatio rajaton, vahva noin $10^{-15}\\,\\text{m}$, heikko noin $10^{-18}\\,\\text{m}$. Kysy: kahden protonin sähköinen hylkiminen on noin $10^{36}$ kertaa gravitaatiota suurempi, miksi planeettoja silti hallitsee gravitaatio? Vastaus: suuret kappaleet ovat lähes neutraaleja, mutta massat summautuvat."},
+     "notes": "Kantama: sähkömagneettinen ja gravitaatio rajaton, vahva noin $10^{-15}\\,\\text{m}$, heikko noin $10^{-18}\\,\\text{m}$. Kysy: kahden protonin välinen sähköinen hylkimisvoima on noin $10^{36}$ kertaa niin suuri kuin niiden välinen gravitaatiovoima. Miksi gravitaatio silti hallitsee planeettojen liikettä? Vastaus: suuret kappaleet ovat lähes neutraaleja, mutta massat summautuvat."},
 
     {"type": "muistiinpano", "id": "sailymislait", "title": "Säilymislait hiukkasreaktioissa", "cols": "c46",
      "left": [

@@ -103,7 +103,7 @@
        {"answer": "$h \\approx {n:exh:3} \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, noin ${n:exdev:2}\\,\\%$ pienempi"}
      ],
      "right": [{"fig": "kalvo/ex-sol", "f": false}],
-     "notes": "Järkevyys: $1{,}2\\,\\text{V} : (3 \\cdot 10^{14}\\,\\text{Hz}) = 4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$ ja $4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s} \\cdot 1{,}6 \\cdot 10^{-19}\\,\\text{C} \\approx 6{,}4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Ero on pieni, kun jännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella."},
+     "notes": "Järkevyys: $1{,}2\\,\\text{V} : (3 \\cdot 10^{14}\\,\\text{Hz}) = 4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$ ja $4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s} \\cdot 1{,}6 \\cdot 10^{-19}\\,\\text{C} \\approx 6{,}4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Ero on pieni ottaen huomioon, että jännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella."},
 
     {"type": "tilanne", "id": "spektrit", "title": "Hehkulamppu, LED ja laserdiodi", "cols": "c46",
      "left": [

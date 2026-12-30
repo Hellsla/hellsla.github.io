@@ -259,7 +259,7 @@
     {
       "id": "fy8-8-L2-06",
       "level": 2,
-      "text": "Oppilas kirjoitti americium-241:n alfahajoamisen yhtälöksi ${}^{241}_{95}\\text{Am} \\to {}^{237}_{94}\\text{Np} + {}^{4}_{2}\\text{He}$. Hän perusteli: ”Alfahiukkanen on yksi hiukkanen, joten järjestysluku pienenee yhdellä.”\n\na) Etsi oppilaan virhe. Tarkista, säilyvätkö massaluku ja varausluku yhtälössä.\n\nb) Kirjoita oikea hajoamisyhtälö ja laske, kuinka monta neutronia tytärytimessä on.\n\nKirjoita b-kohdan neutronien määrä vastauskenttään.",
+      "text": "Opiskelija kirjoitti amerikium-241:n alfahajoamisen yhtälöksi ${}^{241}_{95}\\text{Am} \\to {}^{237}_{94}\\text{Np} + {}^{4}_{2}\\text{He}$. Hän perusteli: ”Alfahiukkanen on yksi hiukkanen, joten järjestysluku pienenee yhdellä.”\n\na) Etsi opiskelijan virhe. Tarkista, säilyvätkö massaluku ja varausluku yhtälössä.\n\nb) Kirjoita oikea hajoamisyhtälö ja laske, kuinka monta neutronia tytärytimessä on.\n\nKirjoita b-kohdan neutronien määrä vastauskenttään.",
       "kind": [
         "error",
         "concept"

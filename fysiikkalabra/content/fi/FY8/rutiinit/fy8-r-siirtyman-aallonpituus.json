@@ -61,6 +61,6 @@
   "energiaero-jouleina": "Vastauksesi on jouleina. Muunna se elektronivolteiksi: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
   "energiaero-taajuus": "Laskit valon taajuuden terahertseinä. Energia on taajuuden ja Planckin vakion tulo: $\\Delta E=hf$.",
   "ylataso-vain-ero": "Laskit vain fotonin energian. Ylemmän tason energia saadaan lisäämällä se alemman tason energiaan.",
-  "ylataso-jouleja-lisatty": "Lisäsit fotonin energian jouleina alemman tason elektronivoltteihin. Muunna fotonin energia ensin elektronivolteiksi."
+  "ylataso-jouleja-lisatty": "Lisäsit jouleina olevan fotonin energian alemman tason energiaan, joka on elektronivoltteina. Muunna fotonin energia ensin elektronivolteiksi."
  }
 }

@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 727b751723405385
+CONTENT-HASH: d19af66d212be419
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta: lambda decay answer 37,841 MeV now matches the three-decimal data and the solution's Vastaus; tolerance unchanged in relative terms.
-- The existing mistake value 177,4 still matches the pion-omitted error.
-- Spelling fixes (omegabaryoni, vety-ytimeen, antileptoni) are correct and applied consistently.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

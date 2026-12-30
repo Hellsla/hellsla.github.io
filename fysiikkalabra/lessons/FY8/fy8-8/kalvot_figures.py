@@ -73,7 +73,7 @@ def _tracks(f, x, y, lengths, angles):
 
 
 def title():
-    f = Fig("kal-title", 540, "Savuilmaisin halkileikattuna: kahden metallilevyn välisessä kammiossa pieni americiumnäyte lähettää alfahiukkasia ilmaan.", size=34)
+    f = Fig("kal-title", 540, "Savuilmaisin halkileikattuna: kahden metallilevyn välisessä kammiossa pieni amerikiumnäyte lähettää alfahiukkasia ilmaan.", size=34)
     f.path("M20,40 L580,40 L545,230 Q300,330 55,230 Z", "none", INK, 4)
     for x in (70, 110, 478, 518):
         f.rect(x, 100, 16, 90, RULE_LIGHT, INK, 2.5, 6)
@@ -83,7 +83,7 @@ def title():
     f.rect(268, 342, 64, 30, HEAT, INK, 3, 5)
     _tracks(f, 300, 342, (150, 175, 200, 205, 180, 150), (-155, -128, -102, -76, -52, -26))
     f.circle(540, 75, 14, HOT, INK, 3)
-    f.tex(300, 480, r"\text{americium-241}", "middle", INK, 40, 420)
+    f.tex(300, 480, r"\text{amerikium-241}", "middle", INK, 40, 420)
     return crop(f.svg(), 5, 20, 590, 500)
 
 
@@ -194,7 +194,7 @@ def cesium():
 
 def americium():
     """Two stages: the alpha leaves Am-241; the daughter comes with the answer (step "v"), its gamma photon after that ("g")."""
-    f = Fig("kal-am", 560, "Ennen hajoamista americium-241-ydin, josta lähtee alfahiukkanen. Vastauksen mukana näkyy tytärydin, ja sen jälkeen viritystilaan jäänyt tytärydin lähettää gammafotonin.", size=36)
+    f = Fig("kal-am", 560, "Ennen hajoamista amerikium-241-ydin, josta lähtee alfahiukkanen. Vastauksen mukana näkyy tytärydin, ja sen jälkeen viritystilaan jäänyt tytärydin lähettää gammafotonin.", size=36)
     page.nucleus(f, 150, 160, 95, 146, r=6, seed=13)
     f.tex(150, 30, r"{}^{241}_{\phantom{1}95}\text{Am}", "middle", INK, 40, 220)
     f.arrow(265, 130, 385, 95, ALPHA, 6, 22)

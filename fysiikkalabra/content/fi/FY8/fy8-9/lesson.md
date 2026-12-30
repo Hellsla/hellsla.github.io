@@ -65,7 +65,7 @@ Näytteen **aktiivisuus** $A$ on siinä tapahtuvien hajoamisten määrä aikayks
 Kolme tunnusta tarkoittaa tässä luvussa muuta kuin luvussa *Atomiydin ja radioaktiivinen hajoaminen*. Siellä $A$ oli massaluku, $N$ neutroniluku ja $\lambda$ aallonpituus. Hajoamislaissa $A$ on aktiivisuus, $N$ hajoamattomien ytimien määrä ja $\lambda$ hajoamisvakio. Yksikkö kertoo, kummasta on kyse: aktiivisuus on becquereleinä ja hajoamisvakio yksikössä $\tfrac{1}{\text{s}}$, aallonpituus metreinä.
 
 ### Puoliintumisaika lain muodossa
-Jos näytteessä on alussa $N_0$ hajoamatonta ydintä, jokainen puoliintumisaika kertoo määrän luvulla $\tfrac{1}{2}$. Ajan $t$ kuluttua hajoamattomia ytimiä on
+Jos näytteessä on alussa $N_0$ hajoamatonta ydintä, määrä puolittuu jokaisen puoliintumisajan aikana eli kerrotaan luvulla $\tfrac{1}{2}$. Ajan $t$ kuluttua hajoamattomia ytimiä on
 ```latex
 N = N_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
@@ -135,7 +135,7 @@ Puoliintumisajan kohdalla $N = \tfrac{1}{2}N_0$, joten $e^{-\lambda T_{1/2}} = \
 ```kaavat
 hajoamisvakio :: \lambda = \frac{\ln 2}{T_{1/2}}
 ```
-missä $\ln 2 \approx 0{,}693$. Esimerkiksi teknetium-$99\text{m}$:lle $\lambda = \tfrac{0{,}693}{6{,}01 \cdot 3600\,\text{s}} \approx 3{,}20 \cdot 10^{-5}\,\tfrac{1}{\text{s}}$: miljoonasta ytimestä hajoaa sekunnissa keskimäärin noin $32$. Koska $A = \lambda N$ ja $\lambda$ on vakio, aktiivisuus pienenee samaa lakia kuin ytimien määrä:
+missä $\ln 2 \approx 0{,}693$. Esimerkiksi teknetium-$99\text{m}$:lle $\lambda = \tfrac{0{,}693}{6{,}01 \cdot 3600\,\text{s}} \approx 3{,}20 \cdot 10^{-5}\,\tfrac{1}{\text{s}}$: miljoonasta ytimestä hajoaa sekunnissa keskimäärin noin $32$. Koska $A = \lambda N$ ja $\lambda$ on vakio, aktiivisuus pienenee saman lain mukaan kuin ytimien määrä:
 ```latex
 A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
@@ -155,7 +155,7 @@ t &= T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}
 Sama kaava toimii aktiivisuudelle, kun $N_0/N$ korvataan suhteella $A_0/A$, ja massalle suhteella $m_0/m$. Kun aika ratkaistaan tällä kaavalla, $T_{1/2}$ ja $t$ ovat samassa yksikössä, ja suhteen $N_0/N$ on oltava suurempi kuin $1$.
 
 ```pysahdy
-Aineen B puoliintumisaika on kaksinkertainen aineen A puoliintumisaikaan verrattuna. Kumman hajoamisvakio on suurempi, ja kuinka monta kertaa suurempi?
+Aineen B puoliintumisaika on kaksinkertainen aineen A puoliintumisaikaan verrattuna. Kumman hajoamisvakio on suurempi, ja kuinka moninkertainen se on toiseen verrattuna?
 ---
 Aineen A hajoamisvakio on kaksinkertainen, koska $\lambda = \tfrac{\ln 2}{T_{1/2}}$ on kääntäen verrannollinen puoliintumisaikaan.
 ```
@@ -180,7 +180,7 @@ Graphical Analysis Pro -ohjelmassa sovitus tehdään näin:
 3. Valitse pudotusvalikosta eksponenttisovitus, jonka yhtälö on muotoa $A \cdot \exp(-C \cdot x) + B$ (englanninkielisessä versiossa *Natural Exponent*), ja hyväksy painikkeella **Ota käyttöön**.
 4. Lue tulosruudusta kertoimet $A$, $B$ ja $C$. Ohjelma kirjoittaa ne desimaalipisteellä; kirjoita raporttiin desimaalipilkku.
 
-Kuvan aineisto on simuloitu barium-$137\text{m}$:n hajoamiskokeesta. Sovitus antaa $C = 0{,}004564\,\tfrac{1}{\text{s}}$, joten $T_{1/2} = 0{,}6931 : 0{,}004564\,\tfrac{1}{\text{s}} \approx 152\,\text{s}$. Kirjallisuusarvo on $2{,}552\,\text{min} = 153\,\text{s}$, joten ero on alle prosentin. Sovituksen kerroin $B \approx 4{,}8$ pulssia $10\,\text{s}$:n jaksossa on taustasäteilyn taso, jota kohti pisteet lähestyvät.
+Kuvan aineisto on simuloitu barium-$137\text{m}$:n hajoamiskokeesta. Sovitus antaa $C = 0{,}004564\,\tfrac{1}{\text{s}}$, joten $T_{1/2} = 0{,}6931 : 0{,}004564\,\tfrac{1}{\text{s}} \approx 152\,\text{s}$. Kirjallisuusarvo on $2{,}552\,\text{min} = 153\,\text{s}$, joten ero on alle prosentin. Sovituksen kerroin $B \approx 4{,}8$ pulssia $10\,\text{s}$:n jaksossa on taustasäteilyn taso, jota pisteet lähestyvät.
 
 <svg data-fig="sovitus" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa, simuloitu esimerkkiaineisto: barium-137m-näytteen pulssimäärä 10 sekunnin jaksoissa ajan funktiona, aika nollasta 900 sekuntiin, 16 mittauspistettä 60 sekunnin välein. Ensimmäisessä jaksossa on 249 pulssia, ja määrä pienenee eksponentiaalisesti kohti taustasäteilyn tasoa, noin 5 pulssia 10 sekunnissa. Pisteiden läpi on piirretty sovitettu käyrä A kertaa e potenssiin miinus C t plus B, ja taustasäteilyn taso B on vaakasuora katkoviiva. Pisteet ovat käyrän molemmin puolin." style="max-width:100%;font-size:24px">
   <line x1="162.5" y1="312" x2="162.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -298,5 +298,5 @@ Toinen virhe on ajatella, että pitkään säilynyt ydin on "vuorossa" ja hajoaa
 ## Tiivistelmä
 - Yksittäisen ytimen hajoamishetkeä ei voi ennustaa. Jokaisella saman isotoopin ytimellä on sama hajoamistodennäköisyys aikayksikössä, eikä se riipu ytimen iästä.
 - Puoliintumisaika $T_{1/2}$ on aika, jonka kuluessa hajoamattomista ytimistä hajoaa keskimäärin puolet: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
-- Hajoamisvakio on $\lambda = \tfrac{\ln 2}{T_{1/2}}$, ja aktiivisuus on $A = \lambda N$, yksikkönä $1\,\text{Bq} = 1\,\tfrac{1}{\text{s}}$. Aktiivisuus pienenee samaa hajoamislakia kuin ytimien määrä.
+- Hajoamisvakio on $\lambda = \tfrac{\ln 2}{T_{1/2}}$, ja aktiivisuus on $A = \lambda N$, yksikkönä $1\,\text{Bq} = 1\,\tfrac{1}{\text{s}}$. Aktiivisuus pienenee saman hajoamislain mukaan kuin ytimien määrä.
 - Puoliintumisaika määritetään sovittamalla mittauspisteisiin funktio $y = A\,e^{-Ct} + B$: $C$ on hajoamisvakio ja $B$ taustasäteily, ja $T_{1/2} = \tfrac{\ln 2}{C}$.

@@ -408,7 +408,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "optional": true,
       "prompt": "Helium löydettiin vuonna 1868 Auringon spektristä ennen kuin sitä oli löydetty Maasta. Spektrissä oli keltainen viiva aallonpituudella, jota yhdenkään tunnetun alkuaineen spektrissä ei ollut. Selitä energiatilojen avulla, miksi tämä viiva oli todiste uudesta alkuaineesta.",
       "model": "Jokaisen alkuaineen atomeilla on omat energiatilansa. Spektriviivan aallonpituus määräytyy kahden tilan erotuksesta: $\\lambda = \\tfrac{hc}{E_\\text{y} - E_\\text{a}}$. Saman alkuaineen atomit tuottavat aina samat viivat. Eri alkuaineilla on erilaiset tilat ja siksi erilaiset viivat. Auringon spektrissä oli viiva, jota yhdenkään tunnetun alkuaineen viivoissa ei ollut. Sen täytyi siis syntyä atomeista, joiden energiatilat poikkeavat kaikista tunnetuista. Myöhemmin heliumkaasu löydettiin myös Maasta, ja sen spektrissä oli sama viiva.",

@@ -13,7 +13,7 @@
 
 **Vastaus:** $92{,}8\,\text{MBq}$, kolme merkitsevää numeroa kuten puoliintumisajassa $6{,}01\,\text{h}$ ja ajassa $18{,}0\,\text{h}$.
 
-**Järkevyys:** Aikaa kului lähes tasan kolme puoliintumisaikaa, joten aktiivisuuden pitäisi olla noin kahdeksasosa alkuarvosta: $740\,\text{MBq} : 8 = 92{,}5\,\text{MBq}$. Tulos on hieman suurempi, koska kolmea puoliintumisaikaa puuttuu vielä vähän.
+**Järkevyys:** Aikaa kului lähes tasan kolme puoliintumisaikaa, joten aktiivisuuden pitäisi olla noin kahdeksasosa alkuarvosta: $740\,\text{MBq} : 8 = 92{,}5\,\text{MBq}$. Tulos on hieman suurempi, koska kolmen puoliintumisajan täyttymiseen puuttuu vielä vähän.
 
 ## fy8-9-L1-02
 **Annettu:** puoliintumisaika $T_{1/2} = 3{,}82\,\text{d}$, aika $t = 10{,}0\,\text{d}$, astiaan ei synny uutta radonia
@@ -92,9 +92,9 @@ $$ on kaksi puolittumista.
 
 **Periaate:** Jokaisessa puoliintumisajassa hajoaa puolet silloin jäljellä olevista ytimistä, ei puolta alkuperäisistä. Hajoaminen ei pysähdy eikä kiihdy, koska ytimellä ei ole muistia ja sen hajoamistodennäköisyys pysyy samana.
 
-**Mallivastaus:** Oikea väite on se, jonka mukaan jäljellä on neljäsosa ytimistä, koska kumpikin puoliintumisaika poistaa puolet silloin jäljellä olevista. Ensimmäisen $4{,}0\,\text{h}$:n jälkeen jäljellä on $\tfrac{1}{2}$ ja toisen jälkeen $\tfrac{1}{2} \cdot \tfrac{1}{2} = \tfrac{1}{4}$ alkuperäisistä ytimistä.
+**Mallivastaus:** Oikea väite on se, jonka mukaan jäljellä on neljäsosa ytimistä, koska kummankin puoliintumisajan aikana hajoaa puolet silloin jäljellä olevista. Ensimmäisen $4{,}0\,\text{h}$:n jälkeen jäljellä on $\tfrac{1}{2}$ ja toisen jälkeen $\tfrac{1}{2} \cdot \tfrac{1}{2} = \tfrac{1}{4}$ alkuperäisistä ytimistä.
 
-Väite, että kaikki ovat hajonneet, on virhe, koska toinen puoliintumisaika poistaa vain puolet jäljelle jääneistä. Väite hajoamisen pysähtymisestä on virheellinen, koska jäljellä olevat ytimet hajoavat edelleen samalla todennäköisyydellä. Väite iän vaikutuksesta on virheellinen, koska ytimen hajoamistodennäköisyys ei riipu sen iästä.
+Väite, että kaikki ovat hajonneet, on virhe, koska toisen puoliintumisajan aikana hajoaa vain puolet jäljelle jääneistä. Väite hajoamisen pysähtymisestä on virheellinen, koska jäljellä olevat ytimet hajoavat edelleen samalla todennäköisyydellä. Väite iän vaikutuksesta on virheellinen, koska ytimen hajoamistodennäköisyys ei riipu sen iästä.
 
 ## fy8-9-L1-07
 **Annettu:** puoliintumisaika $T_{1/2} = 28{,}8\,\text{a}$, aika $t = 144\,\text{a}$
@@ -232,7 +232,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina
 
-**Periaate:** Mittari laskee sekä näytteen että taustan pulsseja. Vain näytteen osuus pienenee hajoamislain mukaan, joten tausta vähennetään ensin. Mittauspisteet vaihtelevat satunnaisesti, joten puoliintumisaika luetaan kahden pisteen kautta, jotka ovat kaukana toisistaan.
+**Periaate:** Mittari laskee sekä näytteen että taustan pulsseja. Vain näytteen osuus pienenee hajoamislain mukaan, joten tausta vähennetään ensin. Mittauspisteet vaihtelevat satunnaisesti, joten puoliintumisaika lasketaan kahdesta pisteestä, jotka ovat kaukana toisistaan.
 
 **Kaava:** $$\begin{aligned} \dfrac{R}{R_0} &= \left(\tfrac{1}{2}\right)^{t/T_{1/2}} \\ \ln\dfrac{R_0}{R} &= \dfrac{t}{T_{1/2}} \ln 2 \\ T_{1/2} &= \dfrac{t \ln 2}{\ln (R_0 / R)} \end{aligned}$$, missä $R_0$ ja $R$ ovat nettopulssimäärät
 
@@ -245,9 +245,9 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 **Järkevyys:** Alkuarvon puolikas on $\tfrac{283}{2} = 141{,}5$. Taulukossa nettopulssimäärä on $170$ ajanhetkellä $120\,\text{s}$ ja $135$ hetkellä $160\,\text{s}$, joten puolittuminen tapahtuu noin $150\,\text{s}$:n kohdalla. Se sopii tulokseen. Pisteet eivät ole täsmälleen käyrällä, koska pulssimäärät vaihtelevat satunnaisesti.
 
 ## fy8-9-L2-06
-**Annettu:** taulukon pulssimäärät $10\,\text{s}$:n jaksoissa, tausta $20$ pulssia $10\,\text{s}$:n jaksossa, oppilaan tulos $70\,\text{s}$
+**Annettu:** taulukon pulssimäärät $10\,\text{s}$:n jaksoissa, tausta $20$ pulssia $10\,\text{s}$:n jaksossa, opiskelijan tulos $70\,\text{s}$
 
-**Kysytty:** a) puoliintumisaika $T_{1/2}$ sekunteina, b) miksi oppilaan tulos on liian suuri
+**Kysytty:** a) puoliintumisaika $T_{1/2}$ sekunteina, b) miksi opiskelijan tulos on liian suuri
 
 **Periaate:** Vain näytteen aiheuttama nettopulssimäärä pienenee hajoamislain mukaan. Tausta pysyy samana koko mittauksen ajan, joten se on vähennettävä ennen puolittumisen etsimistä.
 
@@ -261,7 +261,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Järkevyys:** a) Tulos $60\,\text{s}$ sopii taulukkoon: nettomäärä $88$ on lähellä alkuarvon puolikasta $90$.
 
-**Selitys kohtaan b):** Oppilas puolitti mitatun kokonaispulssimäärän $200$. Siitä $20$ pulssia on taustaa, joka ei hajoa, joten kokonaismäärä ei puolitu samassa ajassa kuin nettomäärä: kun nettomäärä on $90$, kokonaismäärä on vielä $110$. Mitattu määrä saavuttaa arvon $100$ vasta myöhemmin, noin $70\,\text{s}$:n kohdalla, ja tulos on liian suuri. Tausta hidastaa kokonaispulssimäärän pienenemistä ja siirtää kokonaismäärän puolittumisen myöhemmäksi.
+**Selitys kohtaan b):** Opiskelija puolitti mitatun kokonaispulssimäärän $200$. Siitä $20$ pulssia on taustaa, joka ei hajoa, joten kokonaismäärä ei puolitu samassa ajassa kuin nettomäärä: kun nettomäärä on $90$, kokonaismäärä on vielä $110$. Mitattu määrä saavuttaa arvon $100$ vasta myöhemmin, noin $70\,\text{s}$:n kohdalla, ja tulos on liian suuri. Tausta hidastaa kokonaispulssimäärän pienenemistä ja siirtää kokonaismäärän puolittumisen myöhemmäksi.
 
 ## fy8-9-L2-07
 **Annettu:** taustan pulssimäärien summa $80$ kymmenessä $10\,\text{s}$:n jaksossa, näytteen kanssa $340$ pulssia yhdessä $10\,\text{s}$:n jaksossa, jaksoja $n = 10$
@@ -285,7 +285,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Kysytty:** a) cesium-$137$:n alkuperä; b) jäljellä oleva osuus $\dfrac{N}{N_0}$ prosentteina; c) pitoisuuksien vaihtelun syyt; d) miksi yhden näytteen tulosta ei voi yleistää
 
-**Periaate:** Cesium-$137$ ei häviä ympäristöstä muuten kuin radioaktiivisesti hajoamalla, joten jäljellä oleva määrä noudattaa hajoamislakia. Jokainen puoliintumisaika puolittaa määrän, eikä aika tarvitse olla puoliintumisajan monikerta. Ytimiä on valtavasti, joten laki kuvaa niiden määrää hyvin.
+**Periaate:** Cesium-$137$ ei häviä ympäristöstä muuten kuin radioaktiivisesti hajoamalla, joten jäljellä oleva määrä noudattaa hajoamislakia. Jokainen puoliintumisaika puolittaa määrän, eikä ajan tarvitse olla puoliintumisajan monikerta. Ytimiä on valtavasti, joten laki kuvaa niiden määrää hyvin.
 
 **Kaava:** $N = N_0 \left(\dfrac{1}{2}\right)^{t/T_{1/2}}$, josta jäljellä oleva osuus on $\dfrac{N}{N_0} = \left(\dfrac{1}{2}\right)^{t/T_{1/2}}$
 
@@ -297,11 +297,11 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Kohta c):** Tämä on ratkaisun oma perustelu eikä aineiston väite; aineistosta tiedetään vain, että Tampereen seutu kuuluu Tšernobylin suurimman laskeuman alueeseen. Laskeuma levisi epätasaisesti, koska sen määrä riippui siitä, missä satoi keväällä $1986$ radioaktiivisen pilven kulkiessa ohi. Maaperän laatu vaikuttaa siihen, kuinka syvälle cesium on painunut ja kuinka hyvin kasvit ja sienet voivat ottaa sitä.
 
-Sienilajeilla on eri syvyydellä kasvava rihmasto, joten ne saavat cesiumia eri määrän. Siksi sama laskeuma voi tuottaa kymmenien kertojen eroja sienten pitoisuuksiin.
+Sienilajeilla on eri syvyydellä kasvava rihmasto, joten ne saavat cesiumia eri määrän. Siksi sama laskeuma voi johtaa monikymmenkertaisiin eroihin sienten pitoisuuksissa.
 
-**Kohta d):** Yhden näytteen tulos on vain yksi arvo koko jakaumasta. Taulukossa Tampereen $13$ näytteen pitoisuudet ovat välillä $3{,}5$–$670\,\text{Bq/kg}$, joten yksi näyte voi osua melkein mihin tahansa tästä välistä, eli noin $190$-kertaiseen eroon: $670 : 3{,}5 = 191$. Pitoisuus riippuu lajista ja paikasta, ja näytteitä on usein vähän: Rovaniemellä vain $2$. Pienessä otoksessa sattuma vaikuttaa paljon.
+**Kohta d):** Yhden näytteen tulos on vain yksi arvo koko jakaumasta. Taulukossa Tampereen $13$ näytteen pitoisuudet ovat välillä $3{,}5$–$670\,\text{Bq/kg}$, joten yksi näyte voi osua melkein mihin tahansa tällä välillä. Suurin pitoisuus on noin $190$-kertainen pienimpään verrattuna: $670 : 3{,}5 = 191$. Pitoisuus riippuu lajista ja paikasta, ja näytteitä on usein vähän: Rovaniemellä vain $2$. Pienessä otoksessa sattuma vaikuttaa paljon.
 
-Lisäksi mittauksella on oma epävarmuutensa, ja hajoamisten satunnaisuus vaihtelee mittauksesta toiseen. Luotettava arvio vaatii monta näytettä samasta lajista ja paikasta.
+Lisäksi mittauksella on oma epävarmuutensa, ja hajoamisten satunnaisuuden vuoksi tulos vaihtelee mittauksesta toiseen. Luotettava arvio vaatii monta näytettä samasta lajista ja paikasta.
 
 **Vastaus:** $40\,\%$ on jäljellä (tarkemmin $39{,}7\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska todellinen puoliintumisaika on $30{,}1\,\text{a}$ ja $30\,\text{a}$ on pyöristys.
 
@@ -427,9 +427,9 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina.
 
-**Periaate:** Vain näytteen pulssit hajoavat hajoamislain mukaan, joten tausta $B$ vähennetään ensin. Nettopulssimäärä on verrannollinen aktiivisuuteen ja noudattaa lakia $y_\text{netto} = (y_0 - B) \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
+**Periaate:** Vain näytteen pulssimäärä pienenee hajoamislain mukaan, joten tausta $B$ vähennetään ensin. Nettopulssimäärä on verrannollinen aktiivisuuteen ja noudattaa lakia $y_\text{netto} = (y_0 - B) \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
 
-**Kuvaajan lukeminen:** Kuvan pisteistä luettiin pulssimäärät kohdista $t = 0$ ja $t = 200\,\text{s}$: noin $380$ ja $58$. Pisteet eivät ole tarkasti käyrällä satunnaisen vaihtelun vuoksi, joten luvut ovat vain likiarvoja, ja vastaus hyväksytään $2\,\%$:n tarkkuudella. Se erottaa tuloksen vielä taustaa vähentämättä saatavasta $73{,}7\,\text{s}$:sta.
+**Kuvaajan lukeminen:** Kuvan pisteistä luettiin pulssimäärät kohdista $t = 0$ ja $t = 200\,\text{s}$: noin $380$ ja $58$. Pisteet eivät ole tarkasti käyrällä satunnaisen vaihtelun vuoksi, joten luvut ovat vain likiarvoja, ja vastaus hyväksytään $2\,\%$:n tarkkuudella. Tarkkuus riittää erottamaan tuloksen arvosta $73{,}7\,\text{s}$, joka saadaan, jos taustaa ei vähennetä.
 
 **Kaava:** $$\begin{aligned} y_1 - B &= (y_0 - B) \left(\tfrac{1}{2}\right)^{t_1/T_{1/2}} \\ \ln \dfrac{y_0 - B}{y_1 - B} &= \dfrac{t_1}{T_{1/2}} \ln 2 \\ T_{1/2} &= \dfrac{t_1 \ln 2}{\ln\left(\dfrac{y_0 - B}{y_1 - B}\right)} \end{aligned}$$
 
@@ -439,7 +439,7 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Vastaus:** noin $71\,\text{s}$, kaksi merkitsevää numeroa kuten pulssimäärässä $58$ ($70{,}9$ käy myös). Pulssimäärän $58$ satunnaisvaihtelu on noin $\sqrt{58} \approx 8$ pulssia, joten puoliintumisajan epävarmuus on noin $\pm 5\,\text{s}$.
 
-**Järkevyys:** Netto putosi $375 \to 53$, eli noin kolme puolitusta ($375 : 8 \approx 47$), joten $T_{1/2} \approx 200\,\text{s} : 2{,}8 \approx 71\,\text{s}$. Ilman taustan vähennystä saataisiin $\tfrac{200\,\text{s} \cdot 0{,}69315}{\ln \dfrac{380}{58}} = 73{,}7\,\text{s}$, liian pitkä aika, koska tausta ei hajoa.
+**Järkevyys:** Nettopulssimäärä putosi $375 \to 53$, eli noin kolme puolitusta ($375 : 8 \approx 47$), joten $T_{1/2} \approx 200\,\text{s} : 2{,}8 \approx 71\,\text{s}$. Ilman taustan vähennystä saataisiin $\tfrac{200\,\text{s} \cdot 0{,}69315}{\ln \dfrac{380}{58}} = 73{,}7\,\text{s}$, liian pitkä aika, koska tausta ei hajoa.
 
 ## fy8-9-L2-10
 **Annettu:** kuvaajasta luettuna alkuaktiivisuus $A_0 = 720\,\text{kBq}$ hetkellä $t = 0$.
