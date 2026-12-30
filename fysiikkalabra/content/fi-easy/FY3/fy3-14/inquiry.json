@@ -265,6 +265,24 @@
       "optional": true
     },
     {
+      "id": "koe-oikea",
+      "stage": "tutki",
+      "type": "interpret",
+      "title": "Mittaa jään ominaissulamislämpö",
+      "optional": true,
+      "text": "**Turvallisuus:** Käytä enintään $50\\,{}^\\circ\\text{C}$:n vettä. Tarkista lämpötila, ennen kuin kaadat vettä. Pyyhi roiskeet heti, ettei kukaan liukastu. Älä koske jäätä pitkään paljain käsin.\n\n**Välineet:**\n\n- styroksimuki ja kansi, jossa on reikä lämpömittaria varten\n- vaaka, joka näyttää grammoja ($0{,}1\\,\\text{g}$ tarkkuus)\n- lämpömittari ($0{,}1\\,{}^\\circ\\text{C}$)\n- noin $45$-asteista vettä\n- jääpaloja astiassa, jossa on myös vettä\n- talouspaperia\n\n**Tehtävä:** Kuinka paljon energiaa tarvitaan yhden jääkilogramman sulattamiseen?\n\n1. Anna jääpalojen olla jäävedessä vähintään viisi minuuttia. Silloin jään lämpötila on $0\\,{}^\\circ\\text{C}$.\n2. Aseta tyhjä muki vaa'alle ja nollaa vaaka. Kaada mukiin noin $200\\,\\text{g}$ lämmintä vettä. Kirjaa veden massa $m_\\text{v}$.\n3. Sekoita vettä. Kirjaa veden alkulämpötila $T_1$.\n4. Ota noin $40\\,\\text{g}$ jääpaloja ja kuivaa ne paperilla. Laita ne heti mukiin. Sulje kansi ja työnnä lämpömittari reiästä veteen.\n5. Sekoita vettä heiluttamalla mukia varovasti. Kun kaikki jää on sulanut, kirjaa loppulämpötila $T_2$.\n6. Ota kansi ja lämpömittari pois. Punnitse muki uudestaan. Massa on kasvanut, ja kasvu on jään massa $m_\\text{j}$.\n7. Laske ominaissulamislämpö $s$. Vertaa sitä taulukkoarvoon $333\\,\\text{kJ/kg}$. Selitä, mistä ero voi johtua.",
+      "question": {
+        "type": "explain",
+        "prompt": "**Kirjaa:** $m_\\text{v}$, $T_1$, $m_\\text{j}$, $T_2$.",
+        "model": "Lämmin vesi luovuttaa eli antaa pois energiaa. Tällä energialla jää sulaa. Lisäksi sulanut $0$-asteinen vesi lämpenee loppulämpötilaan:\n\n$$c m_\\text{v}(T_1 - T_2) = s m_\\text{j} + c m_\\text{j}(T_2 - 0\\,{}^\\circ\\text{C})$$\n\nKaavassa $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$. Tästä saadaan\n\n$$s = \\dfrac{c m_\\text{v}(T_1 - T_2) - c m_\\text{j}(T_2 - 0\\,{}^\\circ\\text{C})}{m_\\text{j}}$$\n\n**Esimerkkiaineisto:**\n\n| $m_\\text{v}$ (g) | $T_1$ (°C) | $m_\\text{j}$ (g) | $T_2$ (°C) |\n|---|---|---|---|\n| $200{,}0$ | $45{,}0$ | $40{,}0$ | $23{,}9$ |\n\nVesi luovuttaa $17{,}7\\,\\text{kJ}$. Sulaneen jään lämmittämiseen kuluu $4{,}0\\,\\text{kJ}$. Sulamiseen jää $13{,}7\\,\\text{kJ}$, joten $s \\approx 342\\,\\text{kJ/kg}$. Tulos on noin $3\\,\\%$ suurempi kuin taulukkoarvo.\n\n**Jos tulos on väärä**\n\n- **Liian suuri:** vesi luovutti energiaa myös ilmaan. Siksi $T_2$ jäi liian pieneksi.\n- **Liian pieni:** jään mukana oli vettä, joka ei enää tarvinnut energiaa sulamiseen. Jo $2\\,\\text{g}$ vettä jään mukana voi pienentää tulosta noin $5\\,\\%$. Myös lämmin muki luovuttaa energiaa.",
+        "criteria": [
+          "Vastaus kirjaa $m_\\text{v}$, $T_1$, $m_\\text{j}$ ja $T_2$.",
+          "Vastaus laskee ominaissulamislämmön $s$.",
+          "Vastaus vertaa tulosta taulukkoarvoon $333\\,\\text{kJ/kg}$ ja selittää, mistä ero voi johtua."
+        ]
+      }
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",

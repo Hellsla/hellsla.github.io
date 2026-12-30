@@ -294,6 +294,24 @@
       }
     },
     {
+      "id": "koe-oikea",
+      "stage": "tutki",
+      "type": "interpret",
+      "title": "Investigate sliding friction with a spring balance",
+      "optional": true,
+      "text": "**Safety:** Pull the block calmly. Do not let the weights fall off the table, and do not keep your feet under the weights.\n\n**Equipment:** a wooden block with a hook and faces of different sizes, a spring balance (newton meter, scale $0$–$5\\,\\text{N}$), weights, a balance for measuring mass, different surfaces (table, paper, cloth).\n\n**Task:** What does the coefficient of sliding friction depend on? Choose one thing that you change: the size of the contact area, the material of the surface or the mass of the block. Write down your prediction first.\n\n1. Zero the spring balance while it is horizontal.\n2. Weigh the block (and the weights).\n3. Pull the block horizontally at a constant velocity and read the force $F$.\n4. Repeat the measurement three times and calculate the mean.\n5. Change the thing you chose, keep the others the same and measure again.\n6. For each situation, calculate $\\mu = \\dfrac{F}{mg}$. Compare the results with your prediction.",
+      "question": {
+        "type": "explain",
+        "prompt": "**Record:** what you changed, what you kept the same, $m$, three readings of $F$ and $\\mu$.",
+        "model": "The block moves at a constant velocity, so the pulling force is equal in magnitude to the sliding friction. On a horizontal table the normal force is $mg$, so $\\mu = \\dfrac{F}{mg}$.\n\n**Example data**, block $0.400\\,\\text{kg}$, table:\n\n| situation | $m$ (kg) | readings $F$ (N) | mean (N) | $\\mu$ |\n|---|---|---|---|---|\n| wide face down | $0.400$ | $1.1$; $1.2$; $1.2$ | $1.17$ | $0.30$ |\n| narrow face down | $0.400$ | $1.2$; $1.1$; $1.2$ | $1.17$ | $0.30$ |\n| mass doubled | $0.800$ | $2.3$; $2.4$; $2.3$ | $2.33$ | $0.30$ |\n\nThe coefficient of friction did not depend on the size of the contact area or on the mass. When the mass doubled, the friction force doubled. The material of the surface changes the coefficient of friction.\n\n**If the result is wrong**\n\n- The velocity was not constant, or the reading was taken as the block started to move (then you measure static friction, which is larger).\n- The pull was not horizontal, or the spring balance was not zeroed in the horizontal position.\n- The surface was different in different places (dust, scratches).",
+        "criteria": [
+          "The answer says what was changed and what was kept the same.",
+          "The answer records the mass $m$, three readings of $F$ and the coefficient of friction $\\mu$.",
+          "The answer compares the results with the prediction."
+        ]
+      }
+    },
+    {
       "id": "theory",
       "stage": "selita",
       "type": "theory",
