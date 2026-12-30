@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d18c92edf737fe28
+CONTENT-HASH: 5e2e8dc3328a0ade
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:7 — not in this diff: the 5,5 mm half-value thickness of lead is given for gamma radiation in general; it holds for one energy (Cs-137) — name the source.
 
 ## Checked
-- batch delta review: the diff only; one visible-light photon cannot ionise water however bright the light, the narrow-beam condition and the constant μ for one material and energy, and the new feedback openings are right; unchanged text not re-read.
+- batch delta review: safety line, time estimate, task question and the three criteria judged. "Other radioactive sources" now agrees with KCl being a weak source, and the question no longer gives its own answer away (previous Polish fixed). Five measurements of 5 min make 25 min, so about 30 min with set-up is right. The question matches step 6, the model answer (mostly beta radiation) and the criteria; NaCl stays as the control. Net rates recomputed: 0.6, 42.8, 39.8, 2.0 per min. Hash identical at the start and the end.

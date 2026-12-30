@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 270e7c3d8490c7c8
+CONTENT-HASH: cbf3c72d8cdfb3d6
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] koe 1:n ratkaisu (inquiry.json) — "Kuvassa on rivi $m = 1{,}00\,\text{kg}$" on hämärä — "Kuva on piirretty taulukon riville $m = 1{,}00\,\text{kg}$."
-- [Minor] mittaustehtävän taulukko — pitkä otsikkosolu katkeaa 390 px:llä neljälle riville — lyhennä otsikoksi "$m$ (kg) yhteensä" ja selitä tekstissä, että massaan kuuluvat palikka ja punnukset.
+- [Minor] koe-oikea model-answer table — the heading "tulos $F$ (N)" differs from step 4 "laske keskiarvo" — use "keskiarvo $F$ (N)".
 
 ## Checked
-- batch delta review: sim-390, figs 1, 8–12, 14–18, fig-row-1280 (before a later inquiry.json-only edit); after it, own 390 px captures of the new table header and voimakuvio solution (nothing clipped).
+- batch delta review: koe-oikea wording only; diff, plus the Finnish 390 and 1280 px captures, which show the same changed strings; no fi-easy capture opened in this round; the × row name is gone.

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6099efd2e9f82136
+CONTENT-HASH: aab42fceb4aabe6c
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, Mittaus text — "Ryhmä määritti sen mittaamalla. Ryhmä mittasi …" repeats the subject and reads stiffly — "Ryhmä määritti sen mittaamalla magneettivuon tiheyttä käämin keskeltä magneettikenttäanturilla."
+- none
 
 ## Checked
-- batch delta review: sim-390, figs 1-11 and 15-18, tutki and Esimerkit stages 390.
+- batch delta review: docs/audits/2026-12-30-117-5-kokeet-fy7-fy8/fy7-3-puhelin-390-mallivastaus.png (opened optional activity, model answer and self-assessment at 390 px); changed wording, numbers and criteria render correctly, natural language, nothing clipped.

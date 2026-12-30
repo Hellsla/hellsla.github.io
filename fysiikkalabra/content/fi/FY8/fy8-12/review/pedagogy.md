@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d18c92edf737fe28
+CONTENT-HASH: 5e2e8dc3328a0ade
 
 ## Blocking
 
 ## Polish
-- lesson.md, "heikennyslaki": the new sentence about a narrow beam stands after the unit sentence; it reads slightly better as a paragraph of its own.
+- "Älä käytä muita radioaktiivisia lähteitä": "muita" viittaa KCl:ään, joka mainitaan vasta seuraavassa virkkeessä.
 
 ## Checked
-- batch delta review: feedback openings, the reworded photon, narrow-beam and summary sentences and the recoloured figures (captures at 390 px; each colour has a letter or name label) are clear and consistent.
+batch delta review: the single task question matches step 6 and the model answer without adding disclosure; safety wording, the 30 min workload note and the first-person criteria are clear and consistent.
