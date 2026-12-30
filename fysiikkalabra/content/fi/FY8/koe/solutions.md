@@ -623,7 +623,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 **Sijoitus:** $\Delta N_\text{netto} = \sqrt{870 + 80} = 31$ ja $\dfrac{31}{870 - 80} = \dfrac{31}{790} \approx 0{,}039$
 **Vastaus:** Suhteellinen epävarmuus on noin $3{,}9\,\%$. Pisteet asettuvat hyvin suoralle, joten malli sopii mitatulle alueelle $0\text{–}24\,\text{mm}$, mutta tulos $32\,\text{mm}$ on ekstrapolointia mitatun alueen ulkopuolelle.
 
-Mallissa säteilykimppu oletetaan kapeaksi ja fotonien energiat yhtä suuriksi. Todellisessa tilanteessa on myös sironnutta säteilyä, joten paksussa suojassa vaimennus voi poiketa mallista. Suojan paksuus kannattaa valita turvallisuuden vuoksi mallin antamaa arvoa paksummaksi, esimerkiksi $35\,\text{mm}$, tai mittaus kannattaa toistaa suuremmilla paksuuksilla.
+Mallissa säteilykimppu oletetaan kapeaksi ja fotonien energiat yhtä suuriksi. Todellisessa tilanteessa on myös sironnutta säteilyä, joten paksussa suojassa vaimennus voi poiketa mallista. Turvallisuuden vuoksi suoja kannattaa valita paksummaksi kuin mallilla laskettu arvo, esimerkiksi $35\,\text{mm}$:n paksuiseksi, tai mittaus kannattaa toistaa suuremmilla paksuuksilla.
 **Järkevyys:** Epävarmuus pienenee, kun lukumäärä kasvaa: nelinkertainen mittausaika nelinkertaistaisi pulssien määrän ja puolittaisi suhteellisen epävarmuuden.
 
 ### Yleisiä virheitä

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d3062efeb25aec29
+CONTENT-HASH: 55abf99dcac7424b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: part d) wording only; still two assumptions, answer unchanged.
+- batch delta review: model answer c) covers every part asked: meter, distance, background, dose as dose rate times time, and type of radiation by absorbers. Part b) untouched.

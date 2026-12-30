@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5a52d17c1fa86411
+CONTENT-HASH: 8ee5bc4ee13ced01
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review: changed rationale in koe/solutions.md read in the diff; text only.
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

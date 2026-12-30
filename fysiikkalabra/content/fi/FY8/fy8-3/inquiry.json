@@ -306,7 +306,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mallin arvoihin. Palaa sitten alun kysymykseen: miksi vetylampun valosta näkyy selvästi juuri neljä viivaa? Mitä tapahtuu siirtymille, jotka päättyvät tasoille $n = 1$ ja $n = 3$?",
+      "prompt": "Vertaa ennusteitasi mallin arvoihin. Palaa sitten alun kysymykseen: miksi vetylampun valosta näkyy selvästi juuri neljä viivaa? Missä spektrin osassa ovat viivat, jotka syntyvät siirtymissä tasoille $n = 1$ ja $n = 3$?",
       "predictions": [
         "ennuste-1",
         "ennuste-2",

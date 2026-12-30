@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cf37b8491c3e27e0
+CONTENT-HASH: d1f8258e46f9569f
 
 ## Blocking
 
 ## Polish
-- None.
+- none
 
 ## Checked
-batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.
+batch delta review: "mallilla laskettu paksuus" is clear and consistent.

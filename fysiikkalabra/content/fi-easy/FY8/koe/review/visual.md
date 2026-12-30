@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cf37b8491c3e27e0
+CONTENT-HASH: d1f8258e46f9569f
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.
+batch delta review: judged from text only (git diff; no captures opened); "thickness"/"paksuus" wording and typography; earlier Polish resolved.

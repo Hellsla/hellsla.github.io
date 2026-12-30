@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5a52d17c1fa86411
+CONTENT-HASH: 8ee5bc4ee13ced01
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 5a52d17c1fa86411
 - none
 
 ## Checked
-batch delta review: solutions h) wording; clear, natural and consistent.
+batch delta review: shield-thickness sentence clear and consistent.

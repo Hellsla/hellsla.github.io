@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c3b210cd81d84a0b
+CONTENT-HASH: 0015f6aaeb5316c3
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: c3b210cd81d84a0b
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+batch delta review: radon sentence clear and correct.

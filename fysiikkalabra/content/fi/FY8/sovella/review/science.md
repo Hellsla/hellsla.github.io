@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d42343da1ab89937
+CONTENT-HASH: 0e778dbfd0efe8e3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 1 changed row of kieli-fy8 R3 read in context; meaning and conditions unchanged, consistent with the answer; the subject is now clearly the gamma radiation.
+- batch delta review: the rubric criterion now states the counting-time condition, as the solution does; the source is lost in the background only gradually beyond 36 cm, which suits the level. Conclusion unchanged and right.

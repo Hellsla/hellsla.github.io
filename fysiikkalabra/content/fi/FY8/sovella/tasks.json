@@ -68,7 +68,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Oletus: kaikki energia kuluu tähän viritykseen. Todellisuudessa osa kuluu ionisaatioon, typpimolekyylien virittämiseen ja muihin tasoihin, joten virityksiä on vähemmän."
+       "detail": "Oletus: kaikki energia kuluu tähän viritykseen. Todellisuudessa osa kuluu ionisaatioon, typpimolekyylien ja happiatomin muiden tasojen virittämiseen, joten virityksiä on vähemmän."
       }
      ]
     },
@@ -473,7 +473,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Säteily ei lopu, vaan sen annosnopeus pienenee taustan suuruusluokkaan, ja sen kauempana peittää pian taustan satunnainen vaihtelu. Päättely on väärä, mutta etäisyys on hyvä suojautumiskeino."
+       "detail": "Säteily ei lopu, vaan sen annosnopeus pienenee taustan suuruusluokkaan, eikä sitä kauempana tällä laskenta-ajalla enää erota taustan satunnaisesta vaihtelusta. Päättely on väärä, mutta etäisyys on hyvä suojautumiskeino."
       }
      ]
     }
