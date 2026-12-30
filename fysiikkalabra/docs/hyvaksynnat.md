@@ -842,6 +842,7 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 1220 | Sisältöä tarkentavat korjaukset FY1–FY9 ja KE1, kohdat 1–93 (myös turvallisuuskohdat 49, 68, 73, 78, 82–84 ja 86–93): sanatarkat tekstit `docs/audits/2026-12-30-sisaltokorjaukset/README.md` | opettaja 2026-12-30: "Hyväksyn kaikki 93 korjausta" (vastaus kysymykseen "Hyväksytkö PDF-listan 90 korjausta ja nämä kolme uutta turvallisuuskohtaa (91–93)?") |
 | 1221 | FY4:n kielen läpiluku (PR #2251, 684ec51bd5): kielikorjaukset, merkitys ei muutu, katselmoitu fi, en ja fi-easy | valtuutus B 910: koordinaattori tarkisti 2026-12-30, kerrottu opettajalle |
 | 1222 | FY6:n kielen läpiluku (PR #2250, 3a3e2bff80): kielikorjaukset, merkitys ei muutu, katselmoitu fi, en ja fi-easy; luvun fy6-16 kalvon "Yksi vaihe vai kolme?" kuvatekstit "nopeus on 1,7-kertainen" ja "nopeus on 3-kertainen" | valtuutus B 910: koordinaattori tarkisti 2026-12-30, kerrottu opettajalle |
+| 1223 | FY8 Sovella itsenäisesti, fy8-s3 d:n arviointikriteeri (B 1220, kohta 84), tarkennettu teksti: "eikä sitä kauempana tällä laskenta-ajalla enää erota taustan satunnaisesta vaihtelusta." | opettaja 2026-12-30: "Lisää sanat kohtaan 84" (vastaus kysymykseen "Lisäänkö kohtaan 84 sanat ”tällä laskenta-ajalla”?") |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
