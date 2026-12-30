@@ -161,8 +161,8 @@ Lämpöä johtuu kupin seinän ja kannen läpi ympäröivään ilmaan, ja kuppi 
 **Muunnokset:** Lämpötilaero on sama celsiusasteina ja kelvineinä, joten muunnoksia ei tarvita: $\Delta T = 21\,{}^\circ\text{C} - (-15\,{}^\circ\text{C}) = 36\,\text{K}$. Muut yksiköt ovat jo $\text{m}^2$ ja $\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
 **Sijoitus:** $P = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 1{,}6\,\text{m}^2 \cdot 36\,\text{K} = 57{,}6\,\text{W}$
 **Vastaus:** $58\,\text{W}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat $U = 1{,}0$, $A = 1{,}6\,\text{m}^2$ ja täysien asteiden erotus $\Delta T = 36\,\text{K}$.
-**Järkevyys:** Opiskelija laski $21 - 15 = 6$. Hän käsitteli ulkolämpötilan pakkaslukemaa kuin positiivista lukua. Oikea ero on $21 + 15 = 36\,\text{K}$. Virheen huomaa pyöristetyillä luvuilla. Huoneen ja pakkasen lämpötilaero on noin $20 + 15 = 35\,\text{K}$. Teho on silloin noin $1{,}0 \cdot 1{,}6 \cdot 35 \approx 56\,\text{W}$, ei $9{,}6\,\text{W}$. Opiskelijan luku on $36 / 6 = 6$ kertaa liian pieni. Takaisinlasku: $57{,}6 / (1{,}0 \cdot 1{,}6) = 36\,\text{K}$.
-**Mallivastaus a):** Opiskelija laski lämpötilaeron väärin. Hän vähensi luvusta $21$ luvun $15$ sen sijaan, että olisi vähentänyt luvun $-15$. Pyöristetyillä luvuilla virheen huomaa. Huoneen ja pakkasen ero on selvästi yli $30\,\text{K}$. Tulos $9{,}6\,\text{W}$ on siis noin kuusi kertaa liian pieni.
+**Järkevyys:** Opiskelija laski $21 - 15 = 6$. Hän käsitteli ulkolämpötilan pakkaslukemaa kuin positiivista lukua. Oikea ero on $21 + 15 = 36\,\text{K}$. Virheen huomaa pyöristetyillä luvuilla. Huoneen ja pakkasen lämpötilaero on noin $20 + 15 = 35\,\text{K}$. Teho on silloin noin $1{,}0 \cdot 1{,}6 \cdot 35 \approx 56\,\text{W}$, ei $9{,}6\,\text{W}$. Oikea teho on $36 / 6 = 6$ kertaa niin suuri kuin opiskelijan luku. Takaisinlasku: $57{,}6 / (1{,}0 \cdot 1{,}6) = 36\,\text{K}$.
+**Mallivastaus a):** Opiskelija laski lämpötilaeron väärin. Hän vähensi luvusta $21$ luvun $15$ sen sijaan, että olisi vähentänyt luvun $-15$. Pyöristetyillä luvuilla virheen huomaa. Huoneen ja pakkasen ero on selvästi yli $30\,\text{K}$. Tulos $9{,}6\,\text{W}$ on siis vain noin kuudesosa oikeasta.
 
 ## fy3-12-L2-07
 **Annettu:** $A = 0{,}50\,\text{m}^2$; taulukon pisteet $(\Delta T, P)$; suora kulkee likimain pisteiden $(0\,\text{K};\ 0\,\text{W})$ ja $(50{,}0\,\text{K};\ 8{,}75\,\text{W})$ kautta
@@ -217,7 +217,7 @@ Ikkunat: $UA = 9{,}6\,\text{W/K}$, $P = 9{,}6\,\text{W/K} \cdot 30\,\text{K} = 2
 
 Seinä: $UA = 15{,}3\,\text{W/K}$, $P = 15{,}3\,\text{W/K} \cdot 30\,\text{K} = 459\,\text{W}$
 
-Pienimmästä suurimpaan: ovi, yläpohja, ikkunat, seinä. Pelkkä U-arvo antaisi väärän järjestyksen. Ikkunoilla ja ovella U-arvo on suuri, mutta pinta-ala on pieni. Pelkkä pinta-ala antaisi myös väärän järjestyksen. Seinällä U-arvo on pieni, mutta pinta-ala on suuri.
+Pienimmästä suurimpaan: ovi, yläpohja, ikkunat, seinä. Pelkkä U-arvo antaisi väärän järjestyksen. Ikkunoilla ja ovella U-arvo on suuri, mutta pinta-ala on pieni. Pelkkä pinta-ala antaisi myös väärän järjestyksen. Yläpohjalla U-arvo on pieni, mutta pinta-ala on suuri.
 
 Tulokset annetaan kahdella merkitsevällä numerolla, koska U-arvot on annettu kahdella: noin $60\,\text{W}$, $220\,\text{W}$, $290\,\text{W}$ ja $460\,\text{W}$. Arvio: seinän $UA \approx 0{,}2 \cdot 90 = 18\,\text{W/K}$ on suurin ja oven $2\,\text{W/K}$ pienin. Se sopii tuloksiin.
 

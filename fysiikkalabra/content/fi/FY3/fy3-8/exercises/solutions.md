@@ -36,7 +36,7 @@
 **Muunnokset:** $\Delta T = 32\,{}^\circ\text{C} - 12\,{}^\circ\text{C} = 20\,\text{K}$, sama kelvineinä. Litroja ei tarvitse muuntaa, koska $V_0$ on litroina ja myös $\Delta V$ tulee litroina.
 **Sijoitus:** $\Delta V = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 200{,}0\,\textsf{l} \cdot 20\,\text{K} = 0{,}84\,\textsf{l}$
 **Vastaus:** $\Delta V = 0{,}84\,\textsf{l}$, kaksi merkitsevää numeroa. Rajoittava tieto on $\gamma = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ (kaksi numeroa); tilavuus $200{,}0\,\textsf{l}$ on neljän numeron arvo ja kokonaisasteiden erotus $\Delta T = 20\,\text{K}$ kahden numeron arvo, joten kumpikaan ei rajoita enempää.
-**Järkevyys:** Suhteellinen kasvu on $\gamma \Delta T = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 0{,}42\,\%$, ja $0{,}42\,\%$ luvusta $200{,}0\,\textsf{l}$ on $0{,}84\,\textsf{l}$. Kasvu on positiivinen, koska vesi lämpenee. Täyteen suljettuun säiliöön ei mahtuisi lähes litraa lisää vettä, joten säiliössä on ylivuoto tai ilmatilaa.
+**Järkevyys:** Suhteellinen kasvu on $\gamma \Delta T = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 0{,}42\,\%$, ja $0{,}42\,\%$ luvusta $200{,}0\,\textsf{l}$ on $0{,}84\,\textsf{l}$. Kasvu on positiivinen, koska vesi lämpenee. Vesi tarvitsee lähes litran lisää tilaa, joten säiliössä on ylivuoto tai ilmatilaa.
 
 ## fy3-8-L1-05
 **Annettu:** tavallinen lasi, leveys $l_0 = 1{,}5\,\text{m}$, $T_0 = 20\,{}^\circ\text{C}$, $T = 45\,{}^\circ\text{C}$, $\alpha = 9{,}0 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
@@ -101,7 +101,7 @@ $$
 **Muunnokset:** $\Delta l = 3{,}0\,\text{mm} = 0{,}0030\,\text{m}$, jotta yksiköt supistuvat. Lämpötilan muutos on sama celsiusasteina ja kelvineinä. Tulos ilmoitetaan yksikössä $10^{-6}\,\tfrac{1}{\text{K}}$, joten kerroin $10^{-6}$ jätetään yksikköön.
 **Sijoitus:** $\alpha = \dfrac{0{,}0030\,\text{m}}{5{,}00\,\text{m} \cdot 50\,\text{K}} = \dfrac{0{,}0030}{250}\,\tfrac{1}{\text{K}} = 0{,}000012\,\tfrac{1}{\text{K}} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
 **Vastaus:** $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, joten palkki on terästä. Kaksi merkitsevää numeroa, koska pituuden muutos $3{,}0\,\text{mm}$ on luettu kahdella numerolla. Arvot luetaan tarkasti ruudukosta, joten hyväksytään $11{,}6\ldots12{,}4$.
-**Järkevyys:** Yksiköt: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Vertailu taulukkoon: alumiinipalkki pitenisi $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5{,}00\,\text{m} \cdot 50\,\text{K} = 5{,}75\,\text{mm}$ ja kuparipalkki $4{,}25\,\text{mm}$, joten vain teräs antaa luetun $3{,}0\,\text{mm}$. Metalleille on tyypillistä, että metrin pituinen kappale pitenee tällaisella lämpötilan muutoksella vain millimetrin murto-osan.
+**Järkevyys:** Yksiköt: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Vertailu taulukkoon: alumiinipalkki pitenisi $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5{,}00\,\text{m} \cdot 50\,\text{K} = 5{,}75\,\text{mm}$ ja kuparipalkki $4{,}25\,\text{mm}$, joten vain teräs antaa luetun $3{,}0\,\text{mm}$. Metalleille on tyypillistä, että metrin pituinen kappale pitenee tällaisella lämpötilan muutoksella vain noin millimetrin.
 
 ## fy3-8-L2-08
 **Kysytty:** miten pituuden muutos $\Delta l$ muuttuu sauvasta A sauvaan B siirryttäessä
@@ -261,7 +261,7 @@ Pieni muutos mitataan välineellä, joka lukee sadasosamillimetrin, kuten mittak
 **Annettu:** teräskiskot, $l_0 = 25{,}0\,\text{m}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu); kiskon lämpötila talven alin $T_\text{min} = -32\,{}^\circ\text{C}$, asennus $T_\text{as} = 8\,{}^\circ\text{C}$, kesän ylin $T_\text{max} = 52\,{}^\circ\text{C}$ (esimerkkiaineisto); rako ei saa sulkeutua, eikä se saa ylittää talvella $30\,\text{mm}$:ä
 **Kysytty:** a) pienin asennusrako $g_\text{min}$; b) suurin asennusrako $g_\text{max}$; c) miksi rako $15\,\text{mm}$ kelpaa asennuslämpötilassa mutta ei talvipakkasella
 **Periaate:** Raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos, $\Delta l = \alpha l_0 \Delta T$. Kesällä kisko pitenee ja rako kapenee, joten asennusraon on oltava vähintään tämä muutos. Talvella kisko lyhenee ja rako levenee, joten asennusrako lisättynä talven muutoksella saa olla enintään $30\,\text{mm}$.
-**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Lämpötilan muutos asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
+**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Lämpötilan lasku asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\
 g_\text{min} &= \Delta l_\text{kesä} \\
 &= \alpha l_0 \Delta T_\text{kesä} \\

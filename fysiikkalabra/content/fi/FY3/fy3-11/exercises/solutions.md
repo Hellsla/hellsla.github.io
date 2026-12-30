@@ -31,7 +31,7 @@ $$
 **Muunnokset:** Molemmat tehot ovat megawatteina, joten yksikkö supistuu eikä muunnosta tarvita. Desimaaliluku muutetaan prosenteiksi kertomalla sadalla.
 **Sijoitus:** $\eta = \dfrac{1{,}60 \cdot 10^3\,\text{MW}}{4{,}30 \cdot 10^3\,\text{MW}} = 0{,}3721 = 37{,}21\,\%$
 **Vastaus:** $37{,}2\,\%$, kolme merkitsevää numeroa. Molemmat tehot ($1{,}60 \cdot 10^3\,\text{MW}$ ja $4{,}30 \cdot 10^3\,\text{MW}$) on annettu kolmella numerolla.
-**Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten lämpövoimakoneella pitääkin, koska osa lämmöstä on luovutettava kylmempään, ja ydinvoimalaitoksen tyypillinen arvo on noin $35\,\%$. Energiatase: merivesi vie lauhduttimesta $$\begin{aligned} &4300\,\text{MW} - 1600\,\text{MW} \\ &= 2700\,\text{MW} \end{aligned}$$, enemmän kuin yksikkö tuottaa sähköä. Arvio: $\tfrac{1600}{4300} \approx \tfrac{1}{2{,}7} \approx 0{,}37$.
+**Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten lämpövoimakoneella pitääkin, koska osa lämmöstä on luovutettava kylmempään ympäristöön, ja ydinvoimalaitoksen tyypillinen arvo on noin $35\,\%$. Energiatase: merivesi vie lauhduttimesta $$\begin{aligned} &4300\,\text{MW} - 1600\,\text{MW} \\ &= 2700\,\text{MW} \end{aligned}$$, enemmän kuin yksikkö tuottaa sähköä. Arvio: $\tfrac{1600}{4300} \approx \tfrac{1}{2{,}7} \approx 0{,}37$.
 
 ## fy3-11-L1-04
 **Annettu:** kuvaajasta luettuna paine pysyy vakiona $p = 250\,\text{kPa}$, ja tilavuus kasvaa arvosta $V_1 = 1{,}0\,\textsf{l}$ arvoon $V_2 = 4{,}0\,\textsf{l}$
@@ -214,7 +214,7 @@ Muilla kuormilla samalla tavalla: $20{,}0\,\text{kW}$ antaa $21{,}2\,\%$, $40{,}
 
 ## fy3-11-L2-06
 **Kysytty:** mikä opiskelijan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
-**Periaate:** Lämpövoimakone ottaa lämmön $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$. Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan, ja jäähdytyksessä lämpöä siirtyy kylmempään. Siksi $Q_2 > 0$ ja $\eta = W/Q_1 < 100\,\%$.
+**Periaate:** Lämpövoimakone ottaa lämmön $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$. Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan, ja jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Siksi $Q_2 > 0$ ja $\eta = W/Q_1 < 100\,\%$.
 **Mallivastaus:** Väite on virheellinen, koska kone voi toistaa työnsä vain jäähdyttämällä kaasun, ja siksi osa lämmöstä on aina luovutettava kylmempään ympäristöön. Energia kyllä säilyy, mutta se ei tarkoita, että kaikki lämpö voisi muuttua työksi: osa lämmöstä siirtyy jäähdytyksessä ympäristöön. Kitkan poistaminen parantaa hyötysuhdetta, mutta raja ei poistu. Koneen koko tai polttoaineen lämpöarvo ei muuta tätä rajaa.
 
 ## fy3-11-L2-07

@@ -111,7 +111,7 @@
       "choices": [
         {
           "text": "Bea: altaassa, koska siinä on enemmän vettä ja vesi painaa enemmän.",
-          "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta paino jakautuu myös pohjalle, jonka ala on tuhatkertainen. Paine on voima jaettuna alalla, $p = F/A$. Teoria-osassa vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
+          "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta se jakautuu myös tuhatkertaiselle pohjan alalle. Paine on voima jaettuna alalla, $p = F/A$. Teoria-osassa vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
         },
         {
           "text": "Aino: paine on sama, koska pohjan jokaisen kohdan yläpuolella on yhtä korkea vesipatsas.",

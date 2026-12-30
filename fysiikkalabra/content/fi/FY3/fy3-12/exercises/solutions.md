@@ -77,7 +77,7 @@
 **Muunnokset:** Lämpötilaero on sama kelvineinä: $\Delta T = 21\,{}^\circ\text{C} - (-24\,{}^\circ\text{C}) = 45\,\text{K}$. Aika on $t = 7 \cdot 24\,\text{h} = 168\,\text{h}$, ja teho muutetaan kilowateiksi.
 **Sijoitus:** $$\begin{aligned} \Delta P &= (2{,}8 - 0{,}80)\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \\ &\cdot 14\,\text{m}^2 \cdot 45\,\text{K} \\ &= 1260\,\text{W} \\ &= 1{,}26\,\text{kW} \end{aligned}$$. $E = 1{,}26\,\text{kW} \cdot 168\,\text{h} = 211{,}68\,\text{kWh}$
 **Vastaus:** $210\,\text{kWh}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat U-arvojen erotus $2{,}8 - 0{,}80 = 2{,}0$ (erotuksella on epätarkemman luvun $2{,}8$ desimaalit, joten kaksi numeroa), ala $14\,\text{m}^2$ ja lämpötilaero $45\,\text{K}$, kaikki kaksi numeroa; aika $7\,\text{vrk} = 168\,\text{h}$ on tarkka.
-**Järkevyys:** Tase kuntoon: vanhoista ikkunoista karkasi $2{,}8 \cdot 14 \cdot 45\,\text{W} = 1{,}76\,\text{kW}$ ja uusista $$\begin{aligned} &0{,}80 \cdot 14 \cdot 45\,\text{W} \\ &= 0{,}50\,\text{kW} \end{aligned}$$, erotus $1{,}26\,\text{kW}$. Viikossa vanhat veisivät $296\,\text{kWh}$ ja uudet $85\,\text{kWh}$. Säästö on suurin pakkasella, kun $\Delta T$ on suuri.
+**Järkevyys:** Tarkistetaan tase: vanhoista ikkunoista karkasi $2{,}8 \cdot 14 \cdot 45\,\text{W} = 1{,}76\,\text{kW}$ ja uusista $$\begin{aligned} &0{,}80 \cdot 14 \cdot 45\,\text{W} \\ &= 0{,}50\,\text{kW} \end{aligned}$$, erotus $1{,}26\,\text{kW}$. Viikossa vanhat veisivät $296\,\text{kWh}$ ja uudet $85\,\text{kWh}$. Säästö on suurin pakkasella, kun $\Delta T$ on suuri.
 
 ## fy3-12-L2-04
 **Annettu:** $P_\text{tulo} = 340\,\tfrac{\text{W}}{\text{m}^2}$, $r_1 = 30{,}0\,\% = 0{,}300$, $r_2 = 29{,}0\,\% = 0{,}290$
@@ -136,7 +136,7 @@ Otsonikato on eri asia: se lisää ultraviolettisäteilyä mutta ei juuri lämmi
 ## fy3-12-L1-08
 **Kysytty:** mikä väite lämmön siirtymisestä seinän läpi on oikein, kun sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$
 **Periaate:** Lämpötilaero siirtää energiaa nettomääräisesti lämpimämmästä kappaleesta kylmempään. Lämpösäteilyä lähtee kuitenkin molemmista, ja lämpimämmästä lähtee enemmän. Siirtyvä suure on energia, ei kylmyys.
-**Mallivastaus:** Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaeron vuoksi energiaa siirtyy lämpimämmästä kylmempään. Kylmyys ei siirry mihinkään: sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti.
+**Mallivastaus:** Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaeron vuoksi energiaa siirtyy lämpimämmästä kylmempään. Kylmyyttä ei siirry: sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti.
 
 Lämpöä ei siirry yhtä paljon molempiin suuntiin, sillä silloin sisälämpötila pysyisi pakkasellakin ennallaan ilman lämmitystä, eikä niin käy. Lämpö johtuu myös umpinaisen seinän läpi, ja eristys vain pienentää tehoa, joka sen läpi kulkee.
 
@@ -189,7 +189,7 @@ Se jäähtyy silti, koska lämpöä johtuu kupin seinän ja kannen läpi ympär�
 
 Todellisuudessa Auringon säteily vaihtelee voimakkaasti vuodenajan mukaan, jään albedo muuttuu sulamislammikoiden vuoksi ja pilvet muuttavat imeytyvää tehoa. Jään väheneminen ei voi jatkua loputtomiin, koska jäätä on vain rajallinen määrä.
 
-Suurin yksinkertaistus on, että syyskuun minimissä jäätön alue oletetaan jäättömäksi koko vuodeksi ja säteilylle käytetään vuosikeskiarvoa $90\,\tfrac{\text{W}}{\text{m}^2}$, joten arvio on yläraja.
+Suurin yksinkertaistus on, että alue, josta jää on syyskuussa sulanut, oletetaan jäättömäksi koko vuodeksi ja säteilylle käytetään vuosikeskiarvoa $90\,\tfrac{\text{W}}{\text{m}^2}$, joten arvio on yläraja.
 
 ## fy3-12-L3-05
 **Annettu:** $P_\text{im} = 239\,\tfrac{\text{W}}{\text{m}^2}$, ilmakehän imemä osuus $f = 0{,}80$, loput $1 - f = 0{,}20$ menee suoraan avaruuteen; ilmakehä säteilee puoliksi ylös ja puoliksi alas; taulukon pisteet $(T, P)$
@@ -217,7 +217,7 @@ Ikkunat: $UA = 9{,}6\,\text{W/K}$, $P = 9{,}6\,\text{W/K} \cdot 30\,\text{K} = 2
 
 Seinä: $UA = 15{,}3\,\text{W/K}$, $P = 15{,}3\,\text{W/K} \cdot 30\,\text{K} = 459\,\text{W}$
 
-Pienimmästä suurimpaan: ovi, yläpohja, ikkunat, seinä. Pelkän U-arvon perusteella järjestys olisi väärä, koska ikkunoiden ja oven U-arvo on suuri mutta pinta-ala pieni. Myös pelkän pinta-alan perusteella järjestys olisi väärä, koska seinän pinta-ala on suuri mutta U-arvo pieni.
+Pienimmästä suurimpaan: ovi, yläpohja, ikkunat, seinä. Pelkän U-arvon perusteella järjestys olisi väärä, koska ikkunoiden ja oven U-arvo on suuri mutta pinta-ala pieni. Myös pelkän pinta-alan perusteella järjestys olisi väärä, koska yläpohjan pinta-ala on suuri mutta U-arvo pieni.
 
 Tulokset annetaan kahdella merkitsevällä numerolla, koska U-arvot on annettu kahdella: noin $60\,\text{W}$, $220\,\text{W}$, $290\,\text{W}$ ja $460\,\text{W}$. Arvio: seinän $UA \approx 0{,}2 \cdot 90 = 18\,\text{W/K}$ on suurin ja oven $2\,\text{W/K}$ pienin, mikä sopii.
 

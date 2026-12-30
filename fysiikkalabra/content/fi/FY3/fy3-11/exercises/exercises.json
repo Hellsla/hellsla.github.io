@@ -216,12 +216,12 @@
         },
         {
           "text": "Kone toistaa työnsä vain jäähdyttämällä kaasun, joten osa lämmöstä on aina luovutettava kylmempään ympäristöön.",
-          "feedback": "Oikein: kun mäntä palautetaan, kaasu on jäähdytettävä, ja jäähdytyksessä lämpöä siirtyy kylmempään. Siksi $Q_2 > 0$ ja hyötysuhde $\\eta = W/Q_1$ jää alle $100\\,\\%$:n.",
+          "feedback": "Oikein: kun mäntä palautetaan, kaasu on jäähdytettävä, ja jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Siksi $Q_2 > 0$ ja hyötysuhde $\\eta = W/Q_1$ jää alle $100\\,\\%$:n.",
           "correct": true
         },
         {
           "text": "Väite on oikein, jos kone on riittävän suuri, koska suuressa koneessa kitkan osuus jää mitättömäksi.",
-          "feedback": "Koneen koko ei poista rajaa. Vaikka kitka olisi nolla, lämpöä on luovutettava kylmempään, joten hyötysuhde jää alle $100\\,\\%$:n."
+          "feedback": "Koneen koko ei poista rajaa. Vaikka kitka olisi nolla, lämpöä on luovutettava kylmempään ympäristöön, joten hyötysuhde jää alle $100\\,\\%$:n."
         },
         {
           "text": "Väite on oikein, jos polttoaineen lämpöarvo on riittävän suuri, koska silloin lämpöä on aina yli tarpeen.",

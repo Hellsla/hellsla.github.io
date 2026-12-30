@@ -227,7 +227,7 @@ $$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: $T - T_\text{v} = 30\,\text{K}$ ja $T_\text{k} - T = 260\,\text{K}$. Muut suureet ovat SI-yksiköissä.
 **Sijoitus:** $m_\text{k} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 20\,\text{kg} \cdot 30\,\text{K}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 260\,\text{K}} = \dfrac{2\,514\,000\,\text{J}}{208\,000\,\tfrac{\text{J}}{\text{kg}}} = 12{,}09\,\text{kg}$
 **Vastaus:** $12\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $20\,\text{kg}$.
-**Järkevyys:** Kivien lämpötilan muutos on 8,7-kertainen veden lämpötilan muutokseen verrattuna. Se pienentää tarvittavaa massaa. Veden $c$ on 5,2-kertainen kivien arvoon verrattuna, ja se suurentaa sitä. Yhdessä nämä antavat $\dfrac{m_\text{k}}{m_\text{v}} = \dfrac{5{,}2}{8{,}7} \approx 0{,}60$, ja $0{,}60 \cdot 20\,\text{kg} = 12\,\text{kg}$.
+**Järkevyys:** Kivien lämpötilan muutos on 8,7-kertainen veden lämpötilan muutokseen verrattuna. Se pienentää tarvittavaa massaa. Veden $c$ on 5,2-kertainen kivien arvoon verrattuna, ja se suurentaa tarvittavaa massaa. Yhdessä nämä antavat $\dfrac{m_\text{k}}{m_\text{v}} = \dfrac{5{,}2}{8{,}7} \approx 0{,}60$, ja $0{,}60 \cdot 20\,\text{kg} = 12\,\text{kg}$.
 
 ## fy3-6-L3-02
 **Annettu:** $A = 2000\,\text{m}^2$, $h = 1{,}2\,\text{m}$, energia $18\,\text{MJ}$ jokaista neliömetriä kohti, $1000\,\text{kg}$ vettä kuutiometrissä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$

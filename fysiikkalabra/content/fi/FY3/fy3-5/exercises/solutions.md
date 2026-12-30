@@ -16,7 +16,7 @@
 **Muunnokset:** Ei tarvita: $Q$ on annettu kilojouleina ja vastaus halutaan kilojouleina, joten $W = 0\,\text{kJ}$ riittää.
 **Sijoitus:** $\Delta U = -8{,}4\,\text{kJ} + 0\,\text{kJ} = -8{,}4\,\text{kJ}$
 **Vastaus:** $-8{,}4\,\text{kJ}$, kaksi merkitsevää numeroa kuten lämpömäärässä $8{,}4\,\text{kJ}$.
-**Järkevyys:** Etumerkki on negatiivinen, koska kahvi luovuttaa energiaa ja jäähtyy. Energia ei katoa: sama $8{,}4\,\text{kJ}$ siirtyy pöytään ja huoneen ilmaan, joten ympäristön sisäenergia muutos on $+8{,}4\,\text{kJ}$ eikä kokonaisenergia muutu.
+**Järkevyys:** Etumerkki on negatiivinen, koska kahvi luovuttaa energiaa ja jäähtyy. Energia ei katoa: sama $8{,}4\,\text{kJ}$ siirtyy pöytään ja huoneen ilmaan, joten ympäristön sisäenergian muutos on $+8{,}4\,\text{kJ}$ eikä kokonaisenergia muutu.
 
 ## fy3-5-L1-03
 **Annettu:** systeemi on pallon ilma; $Q = +350\,\text{J}$ (lämpöä siirtyy ilmaan), $W = -100\,\text{J}$ (ilma tekee työtä ympäristöön laajetessaan)
@@ -31,7 +31,7 @@
 ## fy3-5-L1-04
 **Annettu:** systeemi on palokaasu; $W = -320\,\text{J}$ (kaasu tekee työtä mäntään), $Q = -180\,\text{J}$ (lämpöä siirtyy kaasusta seiniin)
 **Kysytty:** kaasun sisäenergian muutos $\Delta U$ etumerkkeineen
-**Periaate:** Energia säilyy, joten sisäenergian muutos on lämmön ja työn summa. Tässä kaasu luovuttaa energiaa kahta reittiä: työnä laajetessaan ja lämpönä seinille. Kummassakin energiaa siirtyy systeemistä pois, joten sekä lämpömäärä että työ on negatiivinen.
+**Periaate:** Energia säilyy, joten sisäenergian muutos on lämmön ja työn summa. Tässä kaasu luovuttaa energiaa kahta reittiä: työnä laajetessaan ja lämpönä seinille. Kumpaakin reittiä energiaa siirtyy systeemistä pois, joten sekä lämpömäärä että työ on negatiivinen.
 **Kaava:** $\Delta U = Q + W$, ja kysytty $\Delta U$ on jo yhtälön vasemmalla puolella
 **Muunnokset:** Ei tarvita: kumpikin siirto on annettu jouleina.
 **Sijoitus:** $\Delta U = -180\,\text{J} + (-320\,\text{J}) = -500\,\text{J}$

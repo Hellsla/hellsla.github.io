@@ -299,7 +299,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{t}$",
-          "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan kilojouleina eikä megajouleina eli tuhannesosana oikeasta. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
+          "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan kilojouleina eikä megajouleina. Silloin lämpöarvo on vain tuhannesosa oikeasta. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
         }
       ],
       "reason_prompt": "Miten päättelit vastauksesi?",

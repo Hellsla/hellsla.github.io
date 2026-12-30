@@ -210,7 +210,7 @@ Toisin kuin useimmat nesteet, vesi kutistuu lämmetessään välillä $0\,{}^\ci
 
 Syksyllä järven pintavesi jäähtyy, tihenee ja vajoaa. Tämä jatkuu, kunnes koko vesi on noin $4\,{}^\circ\text{C}$:ssa.
 
-Sen jälkeen kylmempi vesi on kevyempää ja jää pintaan. Pohjan vesi pysyy talvellakin noin $4\,{}^\circ\text{C}$:ssa, ja järvi jäätyy pinnalta.
+Sen jälkeen kylmempi vesi on harvempaa ja jää pintaan. Pohjan vesi pysyy talvellakin noin $4\,{}^\circ\text{C}$:ssa, ja järvi jäätyy pinnalta.
 **Järkevyys:** Kerroin $45 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on selvästi pienempi kuin kohdan c) vertailuarvo. Se on noin viidesosa siitä, koska $\gamma$ kasvaa lämpötilan mukana. Välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ tilavuus pienenee, joten kerroin on siellä negatiivinen.
 
 ## fy3-8-L2-06
@@ -259,7 +259,7 @@ Kymmenen metrin höyryputki on epäkäytännöllinen koulun laboratoriossa. Mitt
 **Annettu:** teräskiskot, $l_0 = 25{,}0\,\text{m}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu); kiskon lämpötila talven alin $T_\text{min} = -32\,{}^\circ\text{C}$, asennus $T_\text{as} = 8\,{}^\circ\text{C}$, kesän ylin $T_\text{max} = 52\,{}^\circ\text{C}$ (esimerkkiaineisto); rako ei saa sulkeutua, eikä se saa olla talvella yli $30\,\text{mm}$
 **Kysytty:** a) pienin asennusrako $g_\text{min}$; b) suurin asennusrako $g_\text{max}$; c) miksi rako $15\,\text{mm}$ kelpaa asennuslämpötilassa mutta ei talvipakkasella
 **Periaate:** Raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos, $\Delta l = \alpha l_0 \Delta T$. Kesällä kisko pitenee ja rako kapenee. Asennusraon on siis oltava vähintään tämä muutos. Talvella kisko lyhenee ja rako levenee. Asennusrako lisättynä talven muutoksella saa siis olla enintään $30\,\text{mm}$.
-**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Muutos asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
+**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Lämpötilan lasku asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\
 g_\text{min} &= \Delta l_\text{kesä} \\
 &= \alpha l_0 \Delta T_\text{kesä} \\

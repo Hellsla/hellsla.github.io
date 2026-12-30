@@ -81,7 +81,7 @@ $$
 ## fy3-1-L2-03
 **Annettu:** $m = 145\,\text{kg}$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$
 **Kysytty:** painon pieneneminen $\Delta G = G_\text{Maa} - G_\text{Kuu}$ newtoneina
-**Periaate:** Massa on sama molemmissa paikoissa, ja paino on kummassakin $G = m g$ sen paikan $g$:llä. Erotus saadaan vähentämällä Kuun paino Maan painosta.
+**Periaate:** Massa on sama molemmissa paikoissa, ja paino on kummassakin $G = m g$ sen paikan $g$:llä. Erotus on paino Maassa miinus paino Kuussa.
 **Kaava:** $$\begin{aligned} \Delta G &= G_\text{Maa} - G_\text{Kuu} \\
 G_\text{Maa} &= m g_\text{Maa} \\
 G_\text{Kuu} &= m g_\text{Kuu} \\
@@ -92,7 +92,7 @@ $$
 **Muunnokset:** Massa on kilogrammoina ja $g$-arvot yksikössä $\text{m/s}^2$, joten tulos tulee newtoneina eikä muunnoksia tarvita.
 **Sijoitus:** $$\begin{aligned} \Delta G &= 145\,\text{kg} \\ &\cdot (9{,}81\,\text{m/s}^2 - 1{,}62\,\text{m/s}^2) \\ &= 145\,\text{kg} \cdot 8{,}19\,\text{m/s}^2 \\ &= 1187{,}55\,\text{N} \end{aligned}$$
 **Vastaus:** $1190\,\text{N}$, kolme merkitsevää numeroa kuten massassa $145\,\text{kg}$.
-**Järkevyys:** Maassa paino on noin $145 \cdot 9{,}81\,\text{N} \approx 1422\,\text{N}$ ja Kuussa noin $145 \cdot 1{,}62\,\text{N} \approx 235\,\text{N}$, ja erotus on $1422\,\text{N} - 235\,\text{N} \approx 1187\,\text{N}$. Kuussa paino on $\dfrac{1{,}62}{9{,}81} \approx \dfrac{1}{6}$ Maan painosta, joten se pienenee noin $\dfrac{5}{6}$ eli $83\,\%$.
+**Järkevyys:** Maassa paino on noin $145 \cdot 9{,}81\,\text{N} \approx 1422\,\text{N}$ ja Kuussa noin $145 \cdot 1{,}62\,\text{N} \approx 235\,\text{N}$, ja erotus on $1422\,\text{N} - 235\,\text{N} \approx 1187\,\text{N}$. Kuussa paino on $\dfrac{1{,}62}{9{,}81} \approx \dfrac{1}{6}$ siitä, mitä se on Maassa, joten se pienenee noin $\dfrac{5}{6}$ eli $83\,\%$.
 
 ## fy3-1-L2-04
 **Annettu:** $m = 0{,}20\,\text{kg}$ ja sen venymä $x_1 = 1{,}5\,\text{cm}$ Maassa; uusi venymä $x = 4{,}5\,\text{cm}$; taulukosta $g = 9{,}81\,\text{m/s}^2$
@@ -157,7 +157,7 @@ $$
 ## fy3-1-L1-06
 **Kysytty:** miten astronautin massa ja paino muuttuvat, kun hän siirtyy Maasta Kuuhun.
 **Periaate:** Massa kertoo, kuinka paljon ainetta kappaleessa on, ja aineen määrä pysyy samana paikasta riippumatta. Paino $G = m g$ on voima, joka kuvaa taivaankappaleen ja kappaleen välisen vuorovaikutuksen voimakkuutta, ja se riippuu paikan $g$:stä. Kuun $g = 1{,}62\,\text{m/s}^2$ on pienempi kuin Maan $9{,}81\,\text{m/s}^2$.
-**Mallivastaus:** Astronautin massa pysyy samana, koska ainetta on hänessä yhtä paljon kuin Maassa. Hänen painonsa pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi: Kuussa paino on noin kuudesosa Maan painosta. Väite, jonka mukaan massa pienenee, sekoittaa aineen määrän ja vuorovaikutuksen voimakkuuden. Väite, jonka mukaan paino ei muutu, ohittaa sen, että $g$ on Kuussa eri.
+**Mallivastaus:** Astronautin massa pysyy samana, koska ainetta on hänessä yhtä paljon kuin Maassa. Hänen painonsa pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi: Kuussa paino on noin kuudesosa siitä, mitä se on Maassa. Väite, jonka mukaan massa pienenee, sekoittaa aineen määrän ja vuorovaikutuksen voimakkuuden. Väite, jonka mukaan paino ei muutu, ohittaa sen, että $g$ on Kuussa eri.
 
 ## fy3-1-L1-07
 **Kysytty:** minkä kahden kappaleen välistä vuorovaikutusta kirjan paino kuvaa.

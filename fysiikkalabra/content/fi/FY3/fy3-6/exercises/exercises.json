@@ -103,7 +103,7 @@
     {
       "id": "fy3-6-L1-10",
       "level": 1,
-      "text": "Täyteen ammeeseen mahtuu vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$:n vesimäärän massa on $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
+      "text": "Täydessä ammeessa on vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$:n vesimäärän massa on $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
       "kind": [
         "model",
         "reasoning"
@@ -289,15 +289,15 @@
         },
         {
           "text": "Rivi 2: lämpömäärän kaava",
-          "feedback": "Rivi 2 on oikein: kun olomuoto ei muutu, $Q = c m \\Delta T$ kuvaa sekä lämpenemistä että jäähtymistä. Jäähtymiselle ei ole omaa kaavaa; merkki tulee $\\Delta T$:sta. Jos rivin luulee virheelliseksi, ajattelee, että jäähtymiseen tarvitaan eri kaava."
+          "feedback": "Rivi 2 on oikein: kun olomuoto ei muutu, $Q = c m \\Delta T$ kuvaa sekä lämpenemistä että jäähtymistä. Jäähtymiselle ei ole omaa kaavaa; merkki tulee $\\Delta T$:sta. Jos valitsit tämän rivin, ajattelit ehkä, että jäähtymiseen tarvitaan eri kaava."
         },
         {
           "text": "Rivi 3: sijoitus ja laskutoimitus",
-          "feedback": "Rivi 3 on oikein: $450 \\cdot 3{,}0 = 1350$ ja $1350 \\cdot (-180) = -243\\,000$. Perusyksiköillä tulos on jouleina. Jos rivin luulee virheelliseksi, ajattelee, että miinusmerkki on laskuvirhe, koska lämpömäärän pitäisi aina olla positiivinen."
+          "feedback": "Rivi 3 on oikein: $450 \\cdot 3{,}0 = 1350$ ja $1350 \\cdot (-180) = -243\\,000$. Perusyksiköillä tulos on jouleina. Jos valitsit tämän rivin, ajattelit ehkä, että miinusmerkki on laskuvirhe, koska lämpömäärän pitäisi aina olla positiivinen."
         },
         {
           "text": "Rivi 4: tuloksen tulkinta",
-          "feedback": "Rivi 4 on oikein: negatiivinen $Q$ tarkoittaa, että levy luovuttaa energiaa. Jos rivin luulee virheelliseksi, ajattelee, että levyyn siirtyy energiaa, vaikka se jäähtyy."
+          "feedback": "Rivi 4 on oikein: negatiivinen $Q$ tarkoittaa, että levy luovuttaa energiaa. Jos valitsit tämän rivin, ajattelit ehkä, että levyyn siirtyy energiaa, vaikka se jäähtyy."
         },
         {
           "text": "Laskussa ei ole virhettä",

@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Lämpötilaeron vuoksi energiaa siirtyy itsestään nettomääräisesti lämpimämmästä kappaleesta kylmempään. Näin siirtyvää energiaa sanotaan lämmöksi, ja se siirtyy kolmella tavalla. Johtumisessa energia siirtyy aineen läpi hiukkasesta toiseen, kun nopeammin värähtelevät hiukkaset tönivät hitaampia naapureitaan. Metallit johtavat lämpöä hyvin, koska niissä energiaa kuljettavat lisäksi ja pääosin vapaat elektronit; ilma ja villa johtavat huonosti. Konvektiossa lämmin neste tai kaasu virtaa ja kuljettaa energiaa mukanaan: lämmin ilma nousee patterin yläpuolella, koska se on laajentunut ja kevyempää kuin ympäröivä ilma.
+Lämpötilaeron vuoksi energiaa siirtyy itsestään nettomääräisesti lämpimämmästä kappaleesta kylmempään. Näin siirtyvää energiaa sanotaan lämmöksi, ja se siirtyy kolmella tavalla. Johtumisessa energia siirtyy aineen läpi hiukkasesta toiseen, kun nopeammin värähtelevät hiukkaset tönivät hitaampia naapureitaan. Metallit johtavat lämpöä hyvin, koska niissä suurimman osan energiasta kuljettavat vapaat elektronit; ilma ja villa johtavat huonosti. Konvektiossa lämmin neste tai kaasu virtaa ja kuljettaa energiaa mukanaan: lämmin ilma nousee patterin yläpuolella, koska se on laajentunut ja kevyempää kuin ympäröivä ilma.
 
 Lämpösäteilyssä kappale lähettää sähkömagneettista säteilyä, joka ei tarvitse väliainetta. Näin Auringon energia tulee Maahan tyhjän avaruuden läpi, ja näin takan hehku lämmittää kasvoja. Kaikki kappaleet säteilevät, ja mitä kuumempi kappale on, sitä enemmän ja sitä lyhytaaltoisempaa säteilyä se lähettää. Lämpösäteilyä lähtee siis molemmista kappaleista, joten myös kylmempi kappale säteilee lämpimämpää kohti. Lämpimämpi säteilee kuitenkin enemmän, joten energiaa siirtyy nettona kylmempään.
 
@@ -124,7 +124,7 @@ Kysytään lämpötehoa $P$ ja energiaa $E$ vuorokaudessa.
 
 <!-- vaihe -->
 
-**Tulos.** Seinien ja ikkunoiden läpi johtuu teho $P \approx 1{,}5\,\text{kW}$, ja vuorokaudessa se siirtää energian $E \approx 35\,\text{kWh}$. Tulos annetaan kahdella merkitsevällä numerolla. Rajoittavat tiedot ovat U-arvot $0{,}17$ ja $1{,}0$ sekä lämpötilaero $36\,\text{K}$ (kokonaisasteiden erotus), kaikki kaksi numeroa; pinta-alat $120\,\text{m}^2$ ja $20{,}0\,\text{m}^2$ ovat tarkempia.
+**Tulos.** Seinien ja ikkunoiden läpi johtuu teho $P \approx 1{,}5\,\text{kW}$, ja vuorokaudessa niiden läpi siirtyy energia $E \approx 35\,\text{kWh}$. Tulos annetaan kahdella merkitsevällä numerolla. Rajoittavat tiedot ovat U-arvot $0{,}17$ ja $1{,}0$ sekä lämpötilaero $36\,\text{K}$ (kokonaisasteiden erotus), kaikki kaksi numeroa; pinta-alat $120\,\text{m}^2$ ja $20{,}0\,\text{m}^2$ ovat tarkempia.
 
 <!-- vaihe -->
 

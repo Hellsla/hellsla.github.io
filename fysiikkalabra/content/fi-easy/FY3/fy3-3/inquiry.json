@@ -221,7 +221,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Kirjoita kokeen 1 taulukon perusteella lyhyt johtopäätös. Kuinka monikertaiseksi paine kasvoi, kun kelvinlämpötila kaksinkertaistui? Kuinka paljon hiukkasten nopeus kasvoi? Miten mikromalli selittää, että paine kasvaa nopeutta enemmän? Miksi lämpötilojen suhde pitää laskea kelvineinä?",
+      "prompt": "Kirjoita kokeen 1 taulukon perusteella lyhyt johtopäätös. Kuinka moninkertaiseksi paine kasvoi, kun kelvinlämpötila kaksinkertaistui? Kuinka paljon hiukkasten nopeus kasvoi? Miten mikromalli selittää, että paine kasvaa nopeutta enemmän? Miksi lämpötilojen suhde pitää laskea kelvineinä?",
       "model": "Kun lämpötila nousi $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin, mitattu paine kaksinkertaistui (noin $100 \\to 200$). Hiukkasten nopeus kasvoi vain noin $1{,}41$-kertaiseksi. Nopeammat hiukkaset osuvat seinään sekä useammin että kovempaa. Siksi paine kasvaa kahdesta syystä ja on verrannollinen kelvinlämpötilaan. Celsiusasteina sama muutos on $27\\,{}^\\circ\\text{C} \\to 327\\,{}^\\circ\\text{C}$ eli yli kymmenkertainen, mutta paine vain kaksinkertaistui. Paine seuraa siis kelvinlämpötilaa. Simulaation mitattu paine syntyy laskemalla simuloituja törmäyksiä, joten se vaihtelee hieman. Mallin oletus, että nopeus määräytyy lämpötilasta, on kuitenkin mallin osa eikä mittaustulos.",
       "criteria": [
         "Kerroin lukujen avulla, miten paine ja nopeus muuttuivat.",

@@ -117,7 +117,7 @@
         {
           "text": "Kylmyys siirtyy seinän läpi ulkoa sisälle, ja siksi seinän sisäpinta tuntuu kylmältä.",
           "figure": "fy3-12/pick-wall-cold",
-          "feedback": "Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Siirtyvä asia on aina energia, ja se kulkee lämpimästä kylmään."
+          "feedback": "Kylmyyttä ei siirry. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Siirtyvä asia on aina energia, ja se kulkee lämpimästä kylmään."
         },
         {
           "text": "Lämpöä siirtyy seinän läpi yhtä paljon kumpaankin suuntaan, joten sisälämpötila pysyy ilman lämmitystäkin samana.",

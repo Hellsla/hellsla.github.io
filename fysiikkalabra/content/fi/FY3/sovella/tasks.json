@@ -383,7 +383,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Esimerkiksi: pinnalla sama ilma riittäisi noin $2{,}5$ kertaa pidempään, koska syvyydessä paine on noin $2{,}5$-kertainen."
+              "detail": "Esimerkiksi: pinnalla sama ilma riittäisi noin $2{,}5$-kertaisen ajan, koska syvyydessä paine on noin $2{,}5$-kertainen."
             },
             {
               "key": "units_precision",
