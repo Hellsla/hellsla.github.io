@@ -220,62 +220,36 @@
    "title": "Vastaa",
    "left": [
     {
-     "p": "**Je m’appelle …**",
-     "f": false
-    },
-    {
-     "p": "Nimeni on …",
-     "f": false
-    },
-    {
-     "p": "**Ça va bien, merci.**",
-     "f": false
-    },
-    {
-     "p": "Hyvää, kiitos.",
-     "f": false
-    },
-    {
-     "p": "**Je vais bien, merci.**",
-     "f": false
-    },
-    {
-     "p": "Vastaus kysymykseen Comment allez-vous ?",
-     "f": false
-    },
-    {
-     "p": "**Je parle un peu français.**",
-     "f": false
-    },
-    {
-     "p": "Puhun vähän ranskaa.",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**Je viens de Finlande.**",
-     "f": false
-    },
-    {
-     "p": "Olen Suomesta.",
-     "f": false
-    },
-    {
-     "p": "**Je suis finlandais(e).**",
-     "f": false
-    },
-    {
-     "p": "Olen suomalainen.",
-     "f": false
-    },
-    {
-     "p": "**J’habite à Espoo.**",
-     "f": false
-    },
-    {
-     "p": "Asun Espoossa.",
+     "symbols": [
+      [
+       "Je m’appelle …",
+       "Nimeni on …"
+      ],
+      [
+       "Ça va bien, merci.",
+       "Hyvää, kiitos."
+      ],
+      [
+       "Je vais bien, merci.",
+       "Voin hyvin, kiitos. (vous-muotoon)"
+      ],
+      [
+       "Je parle un peu français.",
+       "Puhun vähän ranskaa."
+      ],
+      [
+       "Je viens de Finlande.",
+       "Olen Suomesta."
+      ],
+      [
+       "Je suis finlandais(e).",
+       "Olen suomalainen."
+      ],
+      [
+       "J’habite à Espoo.",
+       "Asun Espoossa."
+      ]
+     ],
      "f": false
     }
    ]

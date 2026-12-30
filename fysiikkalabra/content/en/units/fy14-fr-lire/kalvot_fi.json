@@ -134,7 +134,7 @@
      "f": false
     },
     {
-     "p": "**Lue vain nimet ja luvut. Mistä teksti kertoo?** Fuusioennätyksestä: plasmaa pidettiin koossa ennätyksellisen kauan.",
+     "p": "**Lue vain nimet ja luvut. Mistä teksti kertoo?** Fuusioennätyksestä: WEST piti plasmaa koossa 1 337 sekuntia.",
      "f": true
     }
    ]
@@ -221,7 +221,7 @@
    "title": "Samannäköinen sana",
    "left": [
     {
-     "p": "Teksti päättyy: « Selon le calendrier actuel … » **Mitä actuel tarkoittaa?**",
+     "p": "Teksti päättyy: « Selon le calendrier actuel … » **Mitä actuel tarkoittaa?**",
      "f": false
     },
     {
@@ -251,62 +251,36 @@
    "title": "Pettävät ystävät",
    "left": [
     {
-     "p": "**actuel**",
-     "f": false
-    },
-    {
-     "p": "nykyinen",
-     "f": false
-    },
-    {
-     "p": "**éventuellement**",
-     "f": false
-    },
-    {
-     "p": "mahdollisesti (ei lopulta)",
-     "f": false
-    },
-    {
-     "p": "**une expérience**",
-     "f": false
-    },
-    {
-     "p": "koe tai kokemus",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**un milliard**",
-     "f": false
-    },
-    {
-     "p": "miljardi, $10^{9}$ (ei miljoona)",
-     "f": false
-    },
-    {
-     "p": "**un billion**",
-     "f": false
-    },
-    {
-     "p": "biljoona, $10^{12}$",
-     "f": false
-    },
-    {
-     "p": "**une librairie**",
-     "f": false
-    },
-    {
-     "p": "kirjakauppa (ei kirjasto)",
-     "f": false
-    },
-    {
-     "p": "**le calendrier**",
-     "f": false
-    },
-    {
-     "p": "kalenteri mutta myös aikataulu",
+     "symbols": [
+      [
+       "actuel",
+       "nykyinen"
+      ],
+      [
+       "éventuellement",
+       "mahdollisesti (ei lopulta)"
+      ],
+      [
+       "une expérience",
+       "koe tai kokemus"
+      ],
+      [
+       "un milliard",
+       "miljardi, $10^{9}$ (ei miljoona)"
+      ],
+      [
+       "un billion",
+       "biljoona, $10^{12}$"
+      ],
+      [
+       "une librairie",
+       "kirjakauppa (ei kirjasto)"
+      ],
+      [
+       "le calendrier",
+       "kalenteri mutta myös aikataulu"
+      ]
+     ],
      "f": false
     }
    ]

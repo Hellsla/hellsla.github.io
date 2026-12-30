@@ -189,54 +189,32 @@
      "f": false
     },
     {
-     "p": "**Excusez-moi ! / Pardon !**",
-     "f": false
-    },
-    {
-     "p": "1. Herätä huomio, lisää madame tai monsieur.",
-     "f": false
-    },
-    {
-     "p": "**Je cherche …**",
-     "f": false
-    },
-    {
-     "p": "2. Kerro, mitä tarvitset: etsin …",
-     "f": false
-    },
-    {
-     "p": "**Où est … ?**",
-     "f": false
-    },
-    {
-     "p": "… tai: missä on …?",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**s’il vous plaît**",
-     "f": false
-    },
-    {
-     "p": "3. Ole kohtelias: kiitos, olkaa hyvä (pyynnössä).",
-     "f": false
-    },
-    {
-     "p": "**Merci beaucoup, c’est très gentil.**",
-     "f": false
-    },
-    {
-     "p": "4. Paljon kiitoksia, todella ystävällistä.",
-     "f": false
-    },
-    {
-     "p": "**Je vous en prie.**",
-     "f": false
-    },
-    {
-     "p": "Tavallinen vastaus: olkaa hyvä.",
+     "symbols": [
+      [
+       "Excusez-moi ! / Pardon !",
+       "1. Herätä huomio, lisää madame tai monsieur."
+      ],
+      [
+       "Je cherche …",
+       "2. Kerro, mitä tarvitset: etsin …"
+      ],
+      [
+       "Où est … ?",
+       "… tai: missä on …?"
+      ],
+      [
+       "s’il vous plaît",
+       "3. Ole kohtelias: kiitos, olkaa hyvä (pyynnössä)."
+      ],
+      [
+       "Merci beaucoup, c’est très gentil.",
+       "4. Paljon kiitoksia, todella ystävällistä."
+      ],
+      [
+       "Je vous en prie.",
+       "Tavallinen vastaus: olkaa hyvä."
+      ]
+     ],
      "f": false
     }
    ]
@@ -247,70 +225,40 @@
    "title": "Suunnat",
    "left": [
     {
-     "p": "**à gauche**",
-     "f": false
-    },
-    {
-     "p": "vasemmalla",
-     "f": false
-    },
-    {
-     "p": "**à droite**",
-     "f": false
-    },
-    {
-     "p": "oikealla",
-     "f": false
-    },
-    {
-     "p": "**tout droit**",
-     "f": false
-    },
-    {
-     "p": "suoraan eteenpäin",
-     "f": false
-    },
-    {
-     "p": "**au bout du couloir**",
-     "f": false
-    },
-    {
-     "p": "käytävän päässä",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**à côté de …**",
-     "f": false
-    },
-    {
-     "p": "jonkin vieressä",
-     "f": false
-    },
-    {
-     "p": "**en face de …**",
-     "f": false
-    },
-    {
-     "p": "vastapäätä",
-     "f": false
-    },
-    {
-     "p": "**au rez-de-chaussée**",
-     "f": false
-    },
-    {
-     "p": "pohjakerroksessa",
-     "f": false
-    },
-    {
-     "p": "**au premier étage**",
-     "f": false
-    },
-    {
-     "p": "yhtä kerrosta ylempänä",
+     "symbols": [
+      [
+       "à gauche",
+       "vasemmalla"
+      ],
+      [
+       "à droite",
+       "oikealla"
+      ],
+      [
+       "tout droit",
+       "suoraan eteenpäin"
+      ],
+      [
+       "au bout du couloir",
+       "käytävän päässä"
+      ],
+      [
+       "à côté de …",
+       "jonkin vieressä"
+      ],
+      [
+       "en face de …",
+       "vastapäätä"
+      ],
+      [
+       "au rez-de-chaussée",
+       "pohjakerroksessa"
+      ],
+      [
+       "au premier étage",
+       "yhtä kerrosta ylempänä"
+      ]
+     ],
      "f": false
     }
    ]
@@ -373,46 +321,28 @@
    "title": "Esittele ja kysy",
    "left": [
     {
-     "p": "**Je m’appelle … Je suis lycéen / lycéenne.**",
-     "f": false
-    },
-    {
-     "p": "Nimeni on … Olen lukiolainen.",
-     "f": false
-    },
-    {
-     "p": "**Je viens de Finlande, d’Espoo, près d’Helsinki.**",
-     "f": false
-    },
-    {
-     "p": "Olen Suomesta, Espoosta, Helsingin läheltä.",
-     "f": false
-    },
-    {
-     "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
-     "f": false
-    },
-    {
-     "p": "Vierailemme luokkamme kanssa ITERissä. Minulla on tapaaminen, tapaan: …",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
-     "f": false
-    },
-    {
-     "p": "Mitä teette täällä? Mistä olette kotoisin?",
-     "f": false
-    },
-    {
-     "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
-     "f": false
-    },
-    {
-     "p": "Voitteko auttaa minua? Voitteko toistaa hitaammin?",
+     "symbols": [
+      [
+       "Je m’appelle … Je suis lycéen / lycéenne.",
+       "Nimeni on … Olen lukiolainen."
+      ],
+      [
+       "Je viens de Finlande, d’Espoo, près d’Helsinki.",
+       "Olen Suomesta, Espoosta, Helsingin läheltä."
+      ],
+      [
+       "Nous visitons ITER avec notre classe. J’ai rendez-vous avec …",
+       "Vierailemme luokkamme kanssa ITERissä. Minulla on tapaaminen, tapaan: …"
+      ],
+      [
+       "Qu’est-ce que vous faites ici ? Vous venez d’où ?",
+       "Mitä teette täällä? Mistä olette kotoisin?"
+      ],
+      [
+       "Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?",
+       "Voitteko auttaa minua? Voitteko toistaa hitaammin?"
+      ]
+     ],
      "f": false
     }
    ]

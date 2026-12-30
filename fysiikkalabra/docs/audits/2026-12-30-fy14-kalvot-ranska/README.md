@@ -33,6 +33,12 @@ Ranskan kielelle on tehty yksi riippumaton tarkistus (ks. alla). Tiede-, ulkoasu
 - café: otsikkonumerot 1–5 kuten kuvassa, selitys kunkin kupin alla, ”roolipeli”. lire ja nombres: koordinaattorin sanamuodot.
 - Poikkeama pyydetystä: ”Konsonantin edellä loppukonsonantti on mykkä” rajattiin sanoihin six ja dix, koska se ei päde esimerkiksi sanaan sept.
 
+### Kolmas kierros
+
+- Lyijykynäkalvojen kaksipalstaiset fraasilistat ovat nyt rivejä (fraasi ja merkitys vierekkäin), koska jaettu tyyli aloittaa oikean palstan alempaa.
+- bonjour: ”Voin hyvin, kiitos. (vous-muotoon)”. lire: vastaus kertoo vain kappaleen ennätyksen.
+- Riippumaton ranskan tarkistus oli tehty edellisen kierroksen lopussa; sitä ei ajettu uudelleen.
+
 ## Riippumaton ranskan tarkistus
 
 Yksi erillinen tarkastaja luki kaikki viisi sarjaa (noin 149 k). Oikeinkirjoituksessa, aksenteissa, artikkeleissa, typografiassa, ääntämisohjeissa ja sidontaesimerkeissä ei virheitä. Korjattu:

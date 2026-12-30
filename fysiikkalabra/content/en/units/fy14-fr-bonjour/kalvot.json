@@ -220,62 +220,36 @@
    "title": "Answer",
    "left": [
     {
-     "p": "**Je m’appelle …**",
-     "f": false
-    },
-    {
-     "p": "My name is …",
-     "f": false
-    },
-    {
-     "p": "**Ça va bien, merci.**",
-     "f": false
-    },
-    {
-     "p": "I'm fine, thanks.",
-     "f": false
-    },
-    {
-     "p": "**Je vais bien, merci.**",
-     "f": false
-    },
-    {
-     "p": "The answer to Comment allez-vous ?",
-     "f": false
-    },
-    {
-     "p": "**Je parle un peu français.**",
-     "f": false
-    },
-    {
-     "p": "I speak a little French.",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**Je viens de Finlande.**",
-     "f": false
-    },
-    {
-     "p": "I come from Finland.",
-     "f": false
-    },
-    {
-     "p": "**Je suis finlandais(e).**",
-     "f": false
-    },
-    {
-     "p": "I am Finnish.",
-     "f": false
-    },
-    {
-     "p": "**J’habite à Espoo.**",
-     "f": false
-    },
-    {
-     "p": "I live in Espoo.",
+     "symbols": [
+      [
+       "Je m’appelle …",
+       "My name is …"
+      ],
+      [
+       "Ça va bien, merci.",
+       "I'm fine, thanks."
+      ],
+      [
+       "Je vais bien, merci.",
+       "I'm well, thank you. (answer with vous)"
+      ],
+      [
+       "Je parle un peu français.",
+       "I speak a little French."
+      ],
+      [
+       "Je viens de Finlande.",
+       "I come from Finland."
+      ],
+      [
+       "Je suis finlandais(e).",
+       "I am Finnish."
+      ],
+      [
+       "J’habite à Espoo.",
+       "I live in Espoo."
+      ]
+     ],
      "f": false
     }
    ]

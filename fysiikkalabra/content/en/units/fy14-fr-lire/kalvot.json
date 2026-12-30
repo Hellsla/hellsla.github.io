@@ -134,7 +134,7 @@
      "f": false
     },
     {
-     "p": "**Read only the names and numbers. What is the text about?** A fusion record: a plasma held for a very long time.",
+     "p": "**Read only the names and numbers. What is the text about?** A fusion record: WEST held a plasma for 1,337 seconds.",
      "f": true
     }
    ]
@@ -221,7 +221,7 @@
    "title": "A look-alike",
    "left": [
     {
-     "p": "The text ends: « Selon le calendrier actuel … » **What does actuel mean?**",
+     "p": "The text ends: « Selon le calendrier actuel … » **What does actuel mean?**",
      "f": false
     },
     {
@@ -251,62 +251,36 @@
    "title": "False friends",
    "left": [
     {
-     "p": "**actuel**",
-     "f": false
-    },
-    {
-     "p": "current",
-     "f": false
-    },
-    {
-     "p": "**éventuellement**",
-     "f": false
-    },
-    {
-     "p": "possibly (not eventually)",
-     "f": false
-    },
-    {
-     "p": "**une expérience**",
-     "f": false
-    },
-    {
-     "p": "an experiment, or an experience",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**un milliard**",
-     "f": false
-    },
-    {
-     "p": "a billion, $10^{9}$ (not a million)",
-     "f": false
-    },
-    {
-     "p": "**un billion**",
-     "f": false
-    },
-    {
-     "p": "a trillion, $10^{12}$",
-     "f": false
-    },
-    {
-     "p": "**une librairie**",
-     "f": false
-    },
-    {
-     "p": "a bookshop (not a library)",
-     "f": false
-    },
-    {
-     "p": "**le calendrier**",
-     "f": false
-    },
-    {
-     "p": "a calendar, but also a schedule",
+     "symbols": [
+      [
+       "actuel",
+       "current"
+      ],
+      [
+       "éventuellement",
+       "possibly (not eventually)"
+      ],
+      [
+       "une expérience",
+       "an experiment, or an experience"
+      ],
+      [
+       "un milliard",
+       "a billion, $10^{9}$ (not a million)"
+      ],
+      [
+       "un billion",
+       "a trillion, $10^{12}$"
+      ],
+      [
+       "une librairie",
+       "a bookshop (not a library)"
+      ],
+      [
+       "le calendrier",
+       "a calendar, but also a schedule"
+      ]
+     ],
      "f": false
     }
    ]

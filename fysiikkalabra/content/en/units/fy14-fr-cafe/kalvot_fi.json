@@ -106,19 +106,19 @@
      "f": false
     },
     {
-     "p": "**Je voudrais …**",
+     "p": "**Je voudrais …**",
      "f": "a0"
     },
     {
-     "p": "Haluaisin …",
+     "p": "Haluaisin …",
      "f": "a0"
     },
     {
-     "p": "**Je vais prendre …**",
+     "p": "**Je vais prendre …**",
      "f": "a1"
     },
     {
-     "p": "Otan …",
+     "p": "Otan …",
      "f": "a1"
     },
     {
@@ -374,11 +374,11 @@
      "f": false
     },
     {
-     "p": "**Ça fait …**",
+     "p": "**Ça fait …**",
      "f": "a0"
     },
     {
-     "p": "Se tekee …",
+     "p": "Se tekee …",
      "f": "a0"
     }
    ],
@@ -396,58 +396,36 @@
    "title": "Omat lauseesi",
    "left": [
     {
-     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
-     "f": false
-    },
-    {
-     "p": "Hyvää päivää, rouva / herra. Anteeksi!",
-     "f": false
-    },
-    {
-     "p": "**Je voudrais un thé, s’il vous plaît.**",
-     "f": false
-    },
-    {
-     "p": "Haluaisin teen, kiitos.",
-     "f": false
-    },
-    {
-     "p": "**Je vais prendre un croissant.**",
-     "f": false
-    },
-    {
-     "p": "Otan croissantin.",
+     "symbols": [
+      [
+       "Bonjour, madame / monsieur. Excusez-moi !",
+       "Hyvää päivää, rouva / herra. Anteeksi!"
+      ],
+      [
+       "Je voudrais un thé, s’il vous plaît.",
+       "Haluaisin teen, kiitos."
+      ],
+      [
+       "Je vais prendre un croissant.",
+       "Otan croissantin."
+      ],
+      [
+       "C’est combien, la tarte ?",
+       "Paljonko piirakka maksaa?"
+      ],
+      [
+       "L’addition, s’il vous plaît. Voilà.",
+       "Lasku, kiitos. Olkaa hyvä."
+      ],
+      [
+       "Merci beaucoup. Bonne journée ! Au revoir !",
+       "Paljon kiitoksia. Mukavaa päivää! Näkemiin!"
+      ]
+     ],
      "f": false
     }
    ],
-   "cols": "c55",
-   "pen": true,
-   "right": [
-    {
-     "p": "**C’est combien, la tarte ?**",
-     "f": false
-    },
-    {
-     "p": "Paljonko piirakka maksaa?",
-     "f": false
-    },
-    {
-     "p": "**L’addition, s’il vous plaît. Voilà.**",
-     "f": false
-    },
-    {
-     "p": "Lasku, kiitos. Olkaa hyvä.",
-     "f": false
-    },
-    {
-     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
-     "f": false
-    },
-    {
-     "p": "Paljon kiitoksia. Mukavaa päivää! Näkemiin!",
-     "f": false
-    }
-   ]
+   "pen": true
   },
   {
    "type": "teoria",

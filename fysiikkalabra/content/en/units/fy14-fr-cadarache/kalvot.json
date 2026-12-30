@@ -189,54 +189,32 @@
      "f": false
     },
     {
-     "p": "**Excusez-moi ! / Pardon !**",
-     "f": false
-    },
-    {
-     "p": "1. Get attention, with madame or monsieur.",
-     "f": false
-    },
-    {
-     "p": "**Je cherche …**",
-     "f": false
-    },
-    {
-     "p": "2. Say what you need: I am looking for …",
-     "f": false
-    },
-    {
-     "p": "**Où est … ?**",
-     "f": false
-    },
-    {
-     "p": "… or: where is …?",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**s’il vous plaît**",
-     "f": false
-    },
-    {
-     "p": "3. Be polite: please.",
-     "f": false
-    },
-    {
-     "p": "**Merci beaucoup, c’est très gentil.**",
-     "f": false
-    },
-    {
-     "p": "4. Thank you very much, that is very kind.",
-     "f": false
-    },
-    {
-     "p": "**Je vous en prie.**",
-     "f": false
-    },
-    {
-     "p": "The usual answer: you are welcome.",
+     "symbols": [
+      [
+       "Excusez-moi ! / Pardon !",
+       "1. Get attention, with madame or monsieur."
+      ],
+      [
+       "Je cherche …",
+       "2. Say what you need: I am looking for …"
+      ],
+      [
+       "Où est … ?",
+       "… or: where is …?"
+      ],
+      [
+       "s’il vous plaît",
+       "3. Be polite: please."
+      ],
+      [
+       "Merci beaucoup, c’est très gentil.",
+       "4. Thank you very much, that is very kind."
+      ],
+      [
+       "Je vous en prie.",
+       "The usual answer: you are welcome."
+      ]
+     ],
      "f": false
     }
    ]
@@ -247,70 +225,40 @@
    "title": "Directions",
    "left": [
     {
-     "p": "**à gauche**",
-     "f": false
-    },
-    {
-     "p": "on the left",
-     "f": false
-    },
-    {
-     "p": "**à droite**",
-     "f": false
-    },
-    {
-     "p": "on the right",
-     "f": false
-    },
-    {
-     "p": "**tout droit**",
-     "f": false
-    },
-    {
-     "p": "straight on",
-     "f": false
-    },
-    {
-     "p": "**au bout du couloir**",
-     "f": false
-    },
-    {
-     "p": "at the end of the corridor",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**à côté de …**",
-     "f": false
-    },
-    {
-     "p": "next to …",
-     "f": false
-    },
-    {
-     "p": "**en face de …**",
-     "f": false
-    },
-    {
-     "p": "opposite …",
-     "f": false
-    },
-    {
-     "p": "**au rez-de-chaussée**",
-     "f": false
-    },
-    {
-     "p": "on the ground floor",
-     "f": false
-    },
-    {
-     "p": "**au premier étage**",
-     "f": false
-    },
-    {
-     "p": "on the first floor (one level up)",
+     "symbols": [
+      [
+       "à gauche",
+       "on the left"
+      ],
+      [
+       "à droite",
+       "on the right"
+      ],
+      [
+       "tout droit",
+       "straight on"
+      ],
+      [
+       "au bout du couloir",
+       "at the end of the corridor"
+      ],
+      [
+       "à côté de …",
+       "next to …"
+      ],
+      [
+       "en face de …",
+       "opposite …"
+      ],
+      [
+       "au rez-de-chaussée",
+       "on the ground floor"
+      ],
+      [
+       "au premier étage",
+       "on the first floor (one level up)"
+      ]
+     ],
      "f": false
     }
    ]
@@ -373,46 +321,28 @@
    "title": "Introduce and ask",
    "left": [
     {
-     "p": "**Je m’appelle … Je suis lycéen / lycéenne.**",
-     "f": false
-    },
-    {
-     "p": "My name is … I am an upper secondary student.",
-     "f": false
-    },
-    {
-     "p": "**Je viens de Finlande, d’Espoo, près d’Helsinki.**",
-     "f": false
-    },
-    {
-     "p": "I come from Finland, from Espoo, near Helsinki.",
-     "f": false
-    },
-    {
-     "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
-     "f": false
-    },
-    {
-     "p": "We are visiting ITER with our class. I have an appointment with …",
-     "f": false
-    }
-   ],
-   "cols": "c55",
-   "right": [
-    {
-     "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
-     "f": false
-    },
-    {
-     "p": "What do you do here? Where do you come from?",
-     "f": false
-    },
-    {
-     "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
-     "f": false
-    },
-    {
-     "p": "Can you help me, please? Can you repeat more slowly?",
+     "symbols": [
+      [
+       "Je m’appelle … Je suis lycéen / lycéenne.",
+       "My name is … I am an upper secondary student."
+      ],
+      [
+       "Je viens de Finlande, d’Espoo, près d’Helsinki.",
+       "I come from Finland, from Espoo, near Helsinki."
+      ],
+      [
+       "Nous visitons ITER avec notre classe. J’ai rendez-vous avec …",
+       "We are visiting ITER with our class. I have an appointment with …"
+      ],
+      [
+       "Qu’est-ce que vous faites ici ? Vous venez d’où ?",
+       "What do you do here? Where do you come from?"
+      ],
+      [
+       "Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?",
+       "Can you help me, please? Can you repeat more slowly?"
+      ]
+     ],
      "f": false
     }
    ]
