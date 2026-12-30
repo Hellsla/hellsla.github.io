@@ -348,7 +348,7 @@
       "title": "3. Vertailu",
       "prompt": "Salamanisku vapauttaa keskimäärin noin $1{,}0\\,\\text{GJ}$ energiaa, ja päivän ruoan energia on $10\\,\\text{MJ}$. Kuinka monen päivän ruokaa salaman energia vastaa?",
       "answer": 100,
-      "unit": "päivää",
+      "unit": "vrk",
       "tolerance": 0.02,
       "hints": [
         "Kummankin energian on oltava samassa yksikössä, jotta ne voi verrata.",
