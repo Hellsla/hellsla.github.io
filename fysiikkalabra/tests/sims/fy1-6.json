@@ -226,5 +226,12 @@
   "expected": 1,
   "tol": 0,
   "note": "vacuum, 1,0 and 8,0 kg, t = 4 s: A's orange line and ring stay visible around B's (same curve) (work queue 111, FY1 report: fy1-6 P1)"
+ },
+ {
+  "setup": "window.simAdapter.reset(); document.querySelector('#sim-root button').click();",
+  "expr": "(() => { document.querySelector('#sim-root button').click(); window.flSimRedraw && window.flSimRedraw(); const S=window.simState; return S.running===false && Math.abs(S.t*10-Math.round(S.t*10))<1e-9 && (S.t===0 || Math.abs(S.qA-9.81)<1e-9) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Tauko stops on a shown tenth of a second, so that v : t = g in vacuum"
  }
 ]

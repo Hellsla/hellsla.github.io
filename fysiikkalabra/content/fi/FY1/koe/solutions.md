@@ -102,7 +102,7 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Lukema $6\,\t
 **Annettu:** a-kohdan suora
 **Kysytty:** lyheneminen minuutissa eli suoran kulmakertoimen itseisarvo, ja mallin yhtälö
 **Periaate:** Pisteet ovat suoralla, joten pituus muuttuu tasaisesti: malli on $L = kt + b$. Kulmakerroin $k$ kertoo pituuden muutoksen minuutissa, ja se lasketaan suoralta kahdesta kaukana toisistaan olevasta pisteestä.
-**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0\,\text{min};\ 15{,}0\,\text{cm})$ ja $(51\,\text{min};\ 9{,}0\,\text{cm})$. Ne ovat suoran pisteitä, eivät mittauspisteitä. Vakiotermi on $b = 15{,}0\,\text{cm}$.
+**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0\,\text{min};\ 15{,}0\,\text{cm})$ ja $(51\,\text{min};\ 9{,}0\,\text{cm})$. Molemmat pisteet ovat suoralla. Ensimmäinen niistä on samalla ensimmäinen mittauspiste, mutta toinen ei ole mittauspiste. Vakiotermi on $b = 15{,}0\,\text{cm}$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta L}{\Delta t} \\ &= \dfrac{L_2 - L_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lyheneminen kysytään yksikössä $\text{cm/min}$.
 **Sijoitus:** $k = \dfrac{9{,}0\,\text{cm} - 15{,}0\,\text{cm}}{51\,\text{min} - 0\,\text{min}} = \dfrac{-6{,}0\,\text{cm}}{51\,\text{min}} \approx -0{,}118\,\tfrac{\text{cm}}{\text{min}}$

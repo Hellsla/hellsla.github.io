@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f1c838d2817fc864
+CONTENT-HASH: f2745a1da057ce88
 
 ## Blocking
 
 ## Polish
+- [Minor] sim-t25 captures (legend of the (t, v) graph) — near t = 1.1–1.2 s the dashed time cursor crosses the legend letters — move the legend right or draw it on a paper-coloured patch.
 
 ## Checked
-Delta (en): only change is the darker colour of ball A's canvas caption in sim.js. Captures opened (as montages): sim, sim-t25, -t50, -t100 at 390 and 1280; exp-exp-1-, -2-, -3-390-1; lab-1280; enlarged crops of the captions.
-Caption "A" is darker, clearly tied to the orange ball, legible in vacuum and air views (about 4.8:1 on the canvas, on a par with "B"). Ball, trail, curve and legend colours unchanged; no clipping or layout shift seen.
-Figures, theory and exercises are unaffected by the diff and were not reopened.
+Delta (en): pausing stops at the shown tenth of a second. Opened (as montages): sim, sim-t25, -t50, -t100 at 390 and 1280.
+Paused states show a slider, clock, readout and graph point that agree; v : t reads 9.81 m/s². No clipping or layout shift seen. Theory and exercises not reopened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
