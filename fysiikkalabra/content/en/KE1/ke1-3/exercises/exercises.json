@@ -1,0 +1,498 @@
+{
+  "level1": [
+    {
+      "id": "ke1-3-L1-01",
+      "level": 1,
+      "text": "How many neutrons are in the nucleus of the atom $\\ce{^{27}_{13}Al}$?",
+      "answer": 14,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "The mass number tells you the protons and neutrons together."
+      ]
+    },
+    {
+      "id": "ke1-3-L1-02",
+      "level": 1,
+      "text": "The nucleus of an atom has eight protons and eight neutrons. What is its mass number?",
+      "answer": 16,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-03",
+      "level": 1,
+      "text": "The atomic numbers of the elements are: magnesium $12$, aluminium $13$, silicon $14$ and phosphorus $15$. The shell model in the picture shows one of these elements. Which element is it?",
+      "answer": "alumiini",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "alumiini",
+          "feedback": "Correct: the nucleus has $13$ protons, and atomic number $13$ belongs to aluminium.",
+          "correct": true
+        },
+        {
+          "text": "magnesium",
+          "feedback": "The atomic number of magnesium is $12$. Count the protons in the nucleus in the picture."
+        },
+        {
+          "text": "fosfori",
+          "feedback": "The atomic number of phosphorus is $15$. The nucleus in the picture has $13$ protons."
+        },
+        {
+          "text": "pii",
+          "feedback": "The atomic number of silicon is $14$. The nucleus in the picture has $13$ protons."
+        }
+      ],
+      "figure": "ke1-3/tunnista",
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-3-L1-04",
+      "level": 1,
+      "text": "The atomic number of a sodium atom is $11$. How are its electrons divided between the shells K, L and M?",
+      "answer": "$2$, $8$, $1$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$2$, $8$, $1$",
+          "feedback": "Correct: two in the K shell, eight in the L shell and one in the M shell.",
+          "correct": true
+        },
+        {
+          "text": "$2$, $9$",
+          "feedback": "The L shell holds at most eight electrons."
+        },
+        {
+          "text": "$2$, $8$, $2$",
+          "feedback": "There would then be $12$ electrons, but sodium has $11$."
+        },
+        {
+          "text": "$1$, $8$, $2$",
+          "feedback": "The K shell fills first, and it holds two electrons."
+        }
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-05",
+      "level": 1,
+      "text": "The picture shows the shell model of an atom. How many outer electrons does the atom have?",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-3/ulko",
+      "hints": [
+        "The outer electrons are in the outermost shell."
+      ]
+    },
+    {
+      "id": "ke1-3-L1-06",
+      "level": 1,
+      "text": "An ion has $16$ protons and $18$ electrons. What is the charge of the ion?",
+      "answer": "$-2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$-2$",
+          "feedback": "Correct: there are two more electrons than protons.",
+          "correct": true
+        },
+        {
+          "text": "$+2$",
+          "feedback": "A positive charge arises when there are more protons than electrons. Here there are more electrons."
+        },
+        {
+          "text": "$-18$",
+          "feedback": "The protons cancel the charge of $16$ electrons. Only the extra electrons show in the charge."
+        },
+        {
+          "text": "$0$",
+          "feedback": "An atom is neutral only when there are equally many protons and electrons."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-07",
+      "level": 1,
+      "text": "The picture shows three nuclei. Which two are isotopes of the same element?",
+      "answer": "A and B",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A and B",
+          "feedback": "Correct: both have five protons but a different number of neutrons.",
+          "correct": true
+        },
+        {
+          "text": "A and C",
+          "feedback": "A has five protons and C has six, so they are different elements."
+        },
+        {
+          "text": "B and C",
+          "feedback": "B and C have the same mass number but different numbers of protons. They are not isotopes of the same element."
+        }
+      ],
+      "figure": "ke1-3/t-isotoopit",
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-08",
+      "level": 1,
+      "text": "Which particle in an atom has no charge?",
+      "answer": "neutroni",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "neutroni",
+          "feedback": "Correct: the neutron has no charge.",
+          "correct": true
+        },
+        {
+          "text": "protoni",
+          "feedback": "The proton has a positive charge."
+        },
+        {
+          "text": "elektroni",
+          "feedback": "The electron has a negative charge."
+        }
+      ],
+      "kind": [
+        "concept"
+      ]
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-3-L2-01",
+      "level": 2,
+      "text": "An aluminium atom $\\ce{^{27}_{13}Al}$ forms the ion $\\ce{Al^3+}$. How are the electrons of the ion divided between the shells?",
+      "answer": "$2$, $8$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$2$, $8$",
+          "feedback": "Correct: the neutral atom has $13$ electrons, and the ion is missing three, so $10$ remain.",
+          "correct": true
+        },
+        {
+          "text": "$2$, $8$, $3$",
+          "feedback": "This is the shell model of a neutral aluminium atom. The ion $\\ce{Al^3+}$ has given up three electrons."
+        },
+        {
+          "text": "$2$, $8$, $6$",
+          "feedback": "There would be $16$ electrons. A positive ion has fewer electrons than protons."
+        },
+        {
+          "text": "$2$, $8$, $8$",
+          "feedback": "There would be $18$ electrons, but the ion has $13 - 3 = 10$."
+        }
+      ],
+      "core": true,
+      "hints": [
+        "First work out the number of electrons in the ion."
+      ]
+    },
+    {
+      "id": "ke1-3-L2-02",
+      "level": 2,
+      "text": "The picture shows the shell model of a neutral atom, and the number of neutrons in the nucleus is marked in the picture. What is the mass number of the atom?",
+      "answer": 39,
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-3/tuntematon",
+      "core": true,
+      "kind": [
+        "reasoning"
+      ],
+      "hints": [
+        "A neutral atom has as many protons as electrons."
+      ]
+    },
+    {
+      "id": "ke1-3-L2-03",
+      "level": 2,
+      "text": "Compare the numbers of protons, neutrons and electrons in the isotopes carbon-12 and carbon-14. What is the same and what is different?",
+      "answer": "The numbers of protons and electrons are the same, the number of neutrons is different.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L2-04",
+      "level": 2,
+      "text": "A student has drawn the shell model of a magnesium atom in the picture. What is the mistake in the drawing?",
+      "answer": "The L shell has nine electrons, but it holds at most eight.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The L shell has nine electrons, but it holds at most eight.",
+          "feedback": "Correct: the right arrangement is $2$, $8$, $2$.",
+          "correct": true
+        },
+        {
+          "text": "Magnesium should have only $11$ electrons.",
+          "feedback": "A neutral magnesium atom has $12$ electrons, because the atomic number is $12$."
+        },
+        {
+          "text": "The K shell should have eight electrons.",
+          "feedback": "The K shell holds at most two electrons."
+        },
+        {
+          "text": "The nucleus should have $24$ protons.",
+          "feedback": "$24$ is the mass number of the most common isotope of magnesium. The number of protons equals the atomic number, that is $12$."
+        }
+      ],
+      "figure": "ke1-3/virhe",
+      "kind": [
+        "error"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L2-05",
+      "level": 2,
+      "text": "Three known salts and an unknown sample X were studied in a flame test. What can be concluded about sample X from the picture?",
+      "answer": "It probably contains lithium, because the flame colour is the same as with lithium chloride.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "It probably contains lithium, because the flame colour is the same as with lithium chloride.",
+          "feedback": "Correct: the flame colour is the same as with lithium chloride. The conclusion concerns the metal in the sample, and the colour is judged by eye.",
+          "correct": true
+        },
+        {
+          "text": "It contains sodium, because the colour of sodium always shows.",
+          "feedback": "The flame of sample X is not yellow. Sodium would colour the flame yellow."
+        },
+        {
+          "text": "It contains potassium, because the potassium flame is also red.",
+          "feedback": "In the picture the potassium flame is lilac, not red."
+        },
+        {
+          "text": "Nothing can be concluded about the sample, because the flame colour does not depend on the substance.",
+          "feedback": "Metal atoms give the flame characteristic colours, so the colour gives a clue."
+        }
+      ],
+      "figure": "ke1-3/liekkitulos",
+      "kind": [
+        "data",
+        "experiment"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L2-06",
+      "level": 2,
+      "text": "The table shows the numbers of protons, neutrons and electrons of four particles. Which two are neutral isotopes of the same element?",
+      "answer": "A and B",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A and B",
+          "feedback": "Correct: both have $17$ protons and $17$ electrons but a different number of neutrons.",
+          "correct": true
+        },
+        {
+          "text": "A and C",
+          "feedback": "C has $18$ electrons but $17$ protons, so it is a negative ion."
+        },
+        {
+          "text": "B and D",
+          "feedback": "D has $18$ protons, so it is a different element from B."
+        },
+        {
+          "text": "C and D",
+          "feedback": "C and D are different elements, because the number of protons is different."
+        }
+      ],
+      "kind": [
+        "data"
+      ],
+      "core": true,
+      "data": {
+        "caption": "Numbers of particles (example data)",
+        "columns": [
+          "Particle",
+          "Protons",
+          "Neutrons",
+          "Electrons"
+        ],
+        "rows": [
+          [
+            "A",
+            "17",
+            "18",
+            "17"
+          ],
+          [
+            "B",
+            "17",
+            "20",
+            "17"
+          ],
+          [
+            "C",
+            "17",
+            "18",
+            "18"
+          ],
+          [
+            "D",
+            "18",
+            "22",
+            "18"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-3-L2-07",
+      "level": 2,
+      "text": "The nineteenth electron of a potassium atom $\\ce{K}$ goes into the N shell, although the M shell could hold $18$ electrons. Explain why.",
+      "answer": "The electron goes into the shell where its energy is lowest; in potassium that is the N shell.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ],
+      "core": true
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-3-L3-01",
+      "level": 3,
+      "text": "The electron shell model is useful but simplified. Name two things that the model does not describe correctly or does not tell you, and say what the model is still good for.",
+      "answer": "For example, the model does not tell you the exact position of the electrons or the fine structure of the energy levels.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "model",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-02",
+      "level": 3,
+      "text": "In a flame test a student saw only a bright yellow colour and concluded that the sample contains no potassium. Why may the conclusion be wrong? Suggest how the sample could be studied more closely.",
+      "answer": "The yellow of sodium can hide the colour of potassium.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "error",
+        "experiment"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-03",
+      "level": 3,
+      "text": "The atomic mass of boron in the periodic table is $10.81$. Natural boron contains two isotopes, boron-10 and boron-11. Explain why the atomic mass is not a whole number, and estimate what fraction of boron atoms are boron-11.",
+      "answer": "The atomic mass is a weighted average of the isotopes, and about four fifths of the atoms are boron-11.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-04",
+      "level": 3,
+      "text": "The picture shows the line spectra of hydrogen, helium and sodium, and the spectrum of sample X. Which elements are in sample X?",
+      "answer": "hydrogen and sodium",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "hydrogen and sodium",
+          "feedback": "Correct: the lines of X are in the same places as the lines of hydrogen and sodium.",
+          "correct": true
+        },
+        {
+          "text": "hydrogen and helium",
+          "feedback": "The helium lines (for example $502\\,\\text{nm}$) do not appear in the spectrum of X."
+        },
+        {
+          "text": "helium and sodium",
+          "feedback": "The helium lines at $447$ and $668\\,\\text{nm}$ are missing from X. Besides the sodium line, X shows the hydrogen lines."
+        },
+        {
+          "text": "only sodium",
+          "feedback": "In the picture sodium has only one line, but X has several."
+        }
+      ],
+      "figure": "ke1-3/spektri",
+      "kind": [
+        "data",
+        "graph"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-05",
+      "level": 3,
+      "text": "The table shows the wavelengths of the spectral lines of three metals and the lines read from the spectra of two metal salt solutions. Which metals do samples 1 and 2 contain? Give reasons and explain why each element has its own lines.",
+      "answer": "Sample 1 contains lithium, and sample 2 contains sodium and potassium.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "data": {
+        "caption": "Spectral lines (rounded values)",
+        "columns": [
+          "Substance or sample",
+          "Lines (nm)"
+        ],
+        "rows": [
+          [
+            "litium",
+            "610, 671"
+          ],
+          [
+            "natrium",
+            "589"
+          ],
+          [
+            "kalium",
+            "404, 766, 770"
+          ],
+          [
+            "sample 1",
+            "610, 671"
+          ],
+          [
+            "sample 2",
+            "404, 589, 766, 770"
+          ]
+        ]
+      }
+    }
+  ]
+}
