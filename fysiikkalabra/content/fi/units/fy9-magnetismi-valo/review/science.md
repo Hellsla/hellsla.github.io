@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1a471070efcd0e16
+CONTENT-HASH: c0d1238851b46afa
 
 Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
@@ -14,3 +14,4 @@ None.
 - Row 642: P = UI is the transmitted power, right.
 - All changed Finnish sentences read old against new. Reworded comparison factors (1000 times too large, 100 times too small) recomputed; field, flux and force directions unchanged.
 - Round 2, s15 d: the peak value is √2 times the effective value: right.
+- Round 6, s5 c hint: the hint now speaks of safety rules, as en and fi-easy already did; it still leads to the criteria.

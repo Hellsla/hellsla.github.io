@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7bdb4f722eb3269d
+CONTENT-HASH: 43ef9812b389a3ae
 
 Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
@@ -10,4 +10,4 @@ None.
 None.
 
 ## Checked
-- Changed physics statements recomputed: 1.05² = 1.10 (deceleration 10 % too large), sine uncertainty ratio 7.5, volume uncertainty about 50 times that of the mass.
+- Round 6, teacher.md: 'at least two wrong' of questions 1, 2 and 4 is a usable limit (the old 'more than two' meant all three). It is the only English sentence of this unit changed in the read-through.
