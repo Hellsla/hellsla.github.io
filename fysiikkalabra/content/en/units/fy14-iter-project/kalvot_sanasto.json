@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["iter-member"], ["baseline"]],
+  "why": [["tokamak"]],
+  "tokamak": [["tokamak"], ["coil"], ["plasma-current", "g1"], ["stellarator", "g2"]],
+  "p1": [["tokamak"]],
+  "story": [["summit"]],
+  "members": [["iter-member"], ["in-kind", "g1"]],
+  "france": [["iter-member", "left3"], ["in-kind"]],
+  "site": [["host-country"]],
+  "host": [["host-country"], ["iter-member"]],
+  "p2": [["baseline"]],
+  "schedule": [["baseline"]],
+  "delay": [["vacuum-vessel"]],
+  "progress": [["vacuum-vessel"], ["central-solenoid"]],
+  "date": [["baseline"]],
+  "errors": [["iter-member", "left3"], ["baseline"]],
+  "back": [["baseline"]]
+}}

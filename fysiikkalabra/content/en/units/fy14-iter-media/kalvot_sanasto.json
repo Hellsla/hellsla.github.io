@@ -1,0 +1,16 @@
+{"slides": {
+  "title": [["claim"]],
+  "why": [],
+  "p1": [["claim", "left3"], ["institutional-plan", "left3"]],
+  "kinds": [["claim"]],
+  "thennow": [],
+  "thennow2": [],
+  "pit": [["vacuum-vessel"], ["central-solenoid", "g1"]],
+  "same": [],
+  "wrong": [],
+  "energy": [["fusion"]],
+  "hard": [["deuterium", "left2"], ["plasma", "left2"]],
+  "result": [["vacuum-vessel"]],
+  "source": [["primary-source", "left3"], ["baseline"]],
+  "write": [["baseline", "left2"]]
+}}

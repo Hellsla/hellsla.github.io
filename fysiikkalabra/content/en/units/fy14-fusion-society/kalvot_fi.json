@@ -1,0 +1,390 @@
+{
+ "title": "Fuusio energiajärjestelmässä",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Maailman **energiantarve**",
+    "D–T-polttoaine ja **tritium**",
+    "Tulokset, suunnitelmat ja **väitteet**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Tuleeko fuusio koteihin?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi on niin vaikea sanoa, tuleeko fuusio koskaan tuottamaan kotien sähköä?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Yksikään fuusiolaite ei ole vielä syöttänyt sähköä verkkoon (marraskuu 2026). Britannian julkinen STEP-prototyyppisuunnitelma tähtää vuoteen 2040."
+  },
+  {
+   "type": "tulkitse",
+   "id": "mix",
+   "title": "Sähkö vuonna 2025",
+   "left": [
+    {
+     "p": "**Kuinka suuren osan maailman sähköstä tuuli ja aurinko tuottivat yhdessä?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    },
+    {
+     "p": "$8{,}5\\,\\% + 8{,}7\\,\\% = 17{,}2\\,\\%$. Hiili ja kaasu antoivat yli puolet.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vesivoima riippuu osin säästä (sade); aurinko ja tuuli riippuvat. Osuuksien lähde: Ember."
+  },
+  {
+   "type": "teoria",
+   "id": "grid",
+   "title": "Verkon on pysyttävä tasapainossa",
+   "left": [
+    {
+     "p": "Vuonna 2024 maailma käytti noin $590\\,\\text{EJ}$ **primäärienergiaa**, yli neljä viidesosaa **fossiilisista polttoaineista**.",
+     "f": false
+    },
+    {
+     "p": "**Säädettävä** tuotanto voidaan lisätä tai vähentää; tuuli ja aurinko ovat **vaihtelevia**.",
+     "f": "g1"
+    },
+    {
+     "p": "Ilmastotavoite: **nettonollapäästöt** noin 2050.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/grid",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "IPCC 2018: jotta lämpeneminen rajoittuisi 1,5 °C:seen, CO₂-nettopäästöjen on vähennyttävä noin 45 % vuoden 2010 tasosta vuoteen 2030 mennessä. Paljon tuulta ja aurinkoa sisältävä järjestelmä tarvitsee myös varastointia, joustavaa kysyntää, vahvat verkot tai vakaata vähähiilistä tehoa."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Kuinka paljon polttoainetta?",
+   "left": [
+    {
+     "p": "Vuonna 2023 JET vapautti yhdessä kuuden sekunnin pulssissa $69\\,\\text{MJ}$ lämpöä, kuten $1{,}5\\,\\text{kg}$ bensiiniä. **Paljonko D+T:tä se kulutti?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Noin 0,2 mg",
+       "right": true
+      },
+      {
+       "text": "Noin 0,2 g"
+      },
+      {
+       "text": "Noin 20 g"
+      }
+     ]
+    },
+    {
+     "p": "**A.** $0{,}21\\,\\text{mg}$, miljoonia kertoja pienempi massa kuin bensiinillä.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/petrol",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fuel",
+   "title": "Polttoainekierto",
+   "left": [
+    {
+     "math": "{}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He} + \\text{n}",
+     "f": false
+    },
+    {
+     "p": "Neutroni saa $14{,}1\\,\\text{MeV}$, helium $3{,}5\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "**Deuteriumia** on kaikessa vedessä. **Tritium** on **hyödettävä** litiumista **vaipassa**.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cycle",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "stock",
+   "title": "Miksi hyötää?",
+   "left": [
+    {
+     "p": "Maailman siviilitritiumvarasto oli noin $25\\,\\text{kg}$ (2024). **Miksi voimalan on tehtävä omansa?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    },
+    {
+     "p": "Tritium hajoaa, joten luonnossa sitä on tuskin ollenkaan. Vaipan on tuotettava hieman yli yksi ydin kulutettua kohti; voimalamittakaavassa tätä ei ole vielä osoitettu.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Puoliintumisaika on 12,3 vuotta; tritium hajoaa beetahajoamisessa helium-3:ksi. Varasto on peräisin lähinnä kanadalaisista fissioreaktoreista. ITERissä kokeillaan pieniä koevaippamoduuleja."
+  },
+  {
+   "type": "esimerkki",
+   "id": "perkg",
+   "title": "Energia kilogrammaa kohti",
+   "left": [
+    {
+     "p": "Yksi D–T-reaktio vapauttaa $17{,}6\\,\\text{MeV}$; $m_\\text{D} = 2{,}014\\,\\text{u}$, $m_\\text{T} = 3{,}016\\,\\text{u}$. Bensiini antaa $46{,}4\\,\\text{MJ/kg}$. **Energia $1\\,\\text{kg}$:sta polttoainetta, ja montako kertaa bensiiniin verrattuna?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "perkg-sol",
+   "title": "Energia massaa kohti",
+   "left": [
+    {
+     "math": "m_1 = (2{,}014 + 3{,}016)\\,\\text{u} = 8{,}355 \\cdot 10^{-27}\\,\\text{kg}",
+     "f": "g1"
+    },
+    {
+     "math": "e = \\frac{E_1}{m_1} = \\frac{2{,}820 \\cdot 10^{-12}\\,\\text{J}}{8{,}355 \\cdot 10^{-27}\\,\\text{kg}} = 3{,}37 \\cdot 10^{14}\\,\\text{J/kg}",
+     "f": "g2"
+    },
+    {
+     "math": "\\frac{e}{e_\\text{petrol}} = \\frac{3{,}37 \\cdot 10^{14}}{4{,}64 \\cdot 10^{7}} = 7{,}27 \\cdot 10^{6}",
+     "f": "g3"
+    },
+    {
+     "answer": "noin $7$ miljoonaa kertaa enemmän kuin bensiinistä",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "JETin ennätys: 69,26 MJ / 0,21 mg ≈ 3,3·10¹⁴ J/kg, sama. ITERin sivuilla sanotaan lähes neljä miljoonaa kertaa hiileen, öljyyn tai kaasuun verrattuna: vertailut riippuvat polttoaineesta ja lasketusta massasta, mutta kaikki antavat miljoonia."
+  },
+  {
+   "type": "sovella",
+   "id": "year",
+   "title": "Voimalan vuosi",
+   "left": [
+    {
+     "p": "Voimala tuottaa $1{,}0\\,\\text{GW}$ fuusiotehoa vuoden, $3{,}156 \\cdot 10^{7}\\,\\text{s}$. **Paljonko tritiumia se kuluttaa?**",
+     "f": false
+    },
+    {
+     "math": "N = \\frac{Pt}{E_1} = \\frac{1{,}0 \\cdot 10^{9} \\cdot 3{,}156 \\cdot 10^{7}}{2{,}820 \\cdot 10^{-12}} = 1{,}119 \\cdot 10^{28}",
+     "f": "g1"
+    },
+    {
+     "math": "m = N m_\\text{T} = 1{,}119 \\cdot 10^{28} \\cdot 5{,}010 \\cdot 10^{-27}\\,\\text{kg}",
+     "f": "g1"
+    },
+    {
+     "answer": "$m \\approx 56\\,\\text{kg}$: yli kaksinkertainen siviilivarastoon nähden",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Tritiumatomin massa: 3,016 u = 5,010·10⁻²⁷ kg. Voimala ei voi ostaa tritiumiaan; sen on hyödettävä se."
+  },
+  {
+   "type": "teoria",
+   "id": "fission",
+   "title": "Fuusio ja fissio",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "Fissio tuotti $8{,}9\\,\\%$ sähköstä vuonna 2025; fuusio ei mitään.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Mikä muuttuu radioaktiiviseksi?",
+   "left": [
+    {
+     "p": "**Mikä on D–T-fuusiovoimalan merkittävin radioaktiivinen jäte?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Neutronien aktivoima teräs ja osat",
+       "right": true
+      },
+      {
+       "text": "Vuosituhansia säteilevä käytetty polttoaine"
+      },
+      {
+       "text": "Fuusiossa syntyvä helium"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Matala- ja keskiaktiivista jätettä; suurin osa aktiivisuudesta häviää noin $100$ vuodessa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "runaway",
+   "title": "Voiko se riistäytyä?",
+   "left": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    },
+    {
+     "p": "Fission ketjureaktiota on hallittava. **Miksei fuusioplasma voi riistäytyä?**",
+     "f": false
+    },
+    {
+     "p": "Siinä on vain grammoja polttoainetta, ja häiriö jäähdyttää sen sekunneissa. Helium ei ole radioaktiivista.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fuusiossa on silti todellisia riskejä: tritium on pidettävä suljettuna, neutronit aktivoivat materiaalit, ja mukana on voimakkaita magneetteja, hyvin kylmää heliumia ja suurta kuumuutta."
+  },
+  {
+   "type": "teoria",
+   "id": "claims",
+   "title": "Tulokset, suunnitelmat, väitteet",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "**Tulos**: NIF 5.12.2022, $3{,}15\\,\\text{MJ}$ kun laservaloa $2{,}05\\,\\text{MJ}$. **Suunnitelma**: ITERin D–T 2039 (vuoden 2024 suunnitelma). **Väite**: CFS: SPARCin ensimmäinen plasma 2027 (sanottu 2026).",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Yrityksen ilmoitus tuloksesta, jota kukaan riippumaton ei ole tarkistanut, on yhä väite. Kysy, kuka sanoo, voivatko muut tarkistaa sen ja milloin se sanottiin."
+  },
+  {
+   "type": "sovella",
+   "id": "sort",
+   "title": "Mikä tyyppi?",
+   "left": [
+    {
+     "fig": "kalvo/news",
+     "f": false
+    },
+    {
+     "p": "**Tulos, suunnitelma vai väite? Miksei aikamuoto ratkaise?**",
+     "f": false
+    },
+    {
+     "p": "**Väite**: ”On saavuttanut” kuulostaa tehdyltä, mutta kukaan riippumaton ei ole tarkistanut sitä.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "nif-err",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "”Joulukuussa 2022 NIF sai ulos $3{,}15\\,\\text{MJ}$, kun sisään meni $2{,}05\\,\\text{MJ}$. Laserfuusio tuottaa siis nyt enemmän sähköä kuin kuluttaa.”",
+     "f": false
+    },
+    {
+     "p": "**Missä virhe on?**",
+     "f": false
+    },
+    {
+     "p": "$2{,}05\\,\\text{MJ}$ oli laservaloa, jonka tekemiseen kului noin $300\\,\\text{MJ}$ sähköä. Sähköä ei tuotettu.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nif",
+     "f": false,
+     "credit": "Kuva: Lawrence Livermore National Security, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Noin 1,5:n vahvistus vertaa fuusioenergiaa kohtioon osuneeseen laserenergiaan; koko laitos käytti noin sata kertaa enemmän energiaa kuin kohtio vapautti. Talous: vuonna 2006 ITERin rakentamisen arvioitiin maksavan 5,9 miljardia euroa; myöhemmät arviot rakentamisesta ja käytöstä yhteensä ovat 18–22 miljardia euroa."
+  }
+ ]
+}

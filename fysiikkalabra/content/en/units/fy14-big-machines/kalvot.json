@@ -1,0 +1,382 @@
+{
+ "title": "Big machines and world politics: 1970s to 1985",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Neutral beams** and radio waves",
+    "**Superconducting** magnets",
+    "Money and the Geneva **summit**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Why so big?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**What made fusion machines grow so big in the 1970s and 1980s?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "The T-3 tokamak of 1968 fitted into one room; JET (1983) stands in a hall the size of a cathedral and was paid for by a whole group of countries."
+  },
+  {
+   "type": "teoria",
+   "id": "problems",
+   "title": "Three problems",
+   "left": [
+    {
+     "p": "A useful plasma needs about $100$ million K, enough **density** and energy kept long enough. Early tokamaks reached about ten million K.",
+     "f": false
+    },
+    {
+     "p": "So: more **heating**, stronger **magnets** and **much larger machines**, because a bigger plasma loses heat more slowly.",
+     "f": "g1"
+    },
+    {
+     "fig": "kalvo/needs",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Heating with the current",
+   "left": [
+    {
+     "p": "The plasma current heats the plasma like a current heats a kettle. A hotter plasma has **less resistance**. **What happens to this heating?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "It gets weaker.",
+       "right": true
+      },
+      {
+       "text": "It gets stronger."
+      },
+      {
+       "text": "It stays the same."
+      }
+     ]
+    },
+    {
+     "p": "**A.** $P = RI^2$: same current, smaller $R$, less power. Above $20$–$30$ million K it is not enough.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/current",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "heating",
+   "title": "Beyond the current",
+   "left": [
+    {
+     "p": "**Neutral beam**: ions are accelerated to tens of keV, then made **neutral**, so the field does not deflect them.",
+     "f": false
+    },
+    {
+     "p": "**Radio waves** at the frequency of the particles' circling motion.",
+     "f": "g1"
+    },
+    {
+     "p": "Princeton's PLT: about $60$ million K on 24 July 1978.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heating",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "The result was shown at a conference in Innsbruck in August 1978: a tokamak could reach the temperatures a reactor needs. Density and confinement time still had to improve."
+  },
+  {
+   "type": "pohdi",
+   "id": "neutral",
+   "title": "Why neutral?",
+   "left": [
+    {
+     "fig": "kalvo/beam",
+     "f": false
+    },
+    {
+     "p": "**Why are the beam particles made neutral before they enter?**",
+     "f": false
+    },
+    {
+     "p": "The magnetic force would bend ions away. Neutral atoms fly in, are ionised and trapped.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "magnets",
+   "title": "Stronger magnets",
+   "left": [
+    {
+     "p": "Copper coils have resistance: a strong field needs huge power, so pulses were short.",
+     "f": false
+    },
+    {
+     "p": "A **superconductor**, cooled to a few K with liquid helium, has **no resistance**.",
+     "f": "g1"
+    },
+    {
+     "p": "T-7 (1979) was the first superconducting tokamak; the larger T-15 made its first plasma in 1988.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stamp",
+     "f": false,
+     "credit": "Photo: scanned and processed by Mariluna, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "The oil crisis",
+   "left": [
+    {
+     "p": "In 1973 the US spent about $40$ million dollars a year on fusion; then came the oil crisis. **Estimate the yearly budget in 1978.**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "About 40 million."
+      },
+      {
+       "text": "About 80 million."
+      },
+      {
+       "text": "About 330 million.",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** $332$ million, about eight times more.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/oil",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "The oil embargo lasted from October 1973 to March 1974 and made energy security a political priority."
+  },
+  {
+   "type": "tulkitse",
+   "id": "budget",
+   "title": "Money for fusion",
+   "left": [
+    {
+     "fig": "kalvo/budget",
+     "f": false
+    },
+    {
+     "p": "**How much did the budget grow from 1978 to 1984?**",
+     "f": false
+    },
+    {
+     "p": "From $332$ to $469$ million: about $1.4$ times, far slower than 1973–1978.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "machines",
+   "title": "The big machines",
+   "left": [
+    {
+     "p": "**TFTR** (USA, 1982) burned D–T fuel from 1993: $10.7\\,\\text{MW}$ of fusion power in 1994.",
+     "f": false
+    },
+    {
+     "p": "**JET** (Europe, Culham): first plasma 25 June 1983. **JT-60** (Japan): 1985.",
+     "f": "g1"
+    },
+    {
+     "p": "**INTOR** (from 1978): a shared study of four powers. It was never built.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jet",
+     "f": false,
+     "credit": "Photo: EFDA JET, CC BY-SA 3.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "The oil crisis money made these machines possible. In the Soviet Union the superconducting T-15 followed in 1988."
+  },
+  {
+   "type": "tulkitse",
+   "id": "size",
+   "title": "Two radii",
+   "left": [
+    {
+     "fig": "kalvo/radius",
+     "f": false
+    },
+    {
+     "p": "**Which machine has the largest minor radius $r$, and what does a large plasma do for it?**",
+     "f": false
+    },
+    {
+     "p": "JET, $r = 1.25\\,\\text{m}$: the heat must travel further, so it keeps longer.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "beam-ex",
+   "title": "Fast atoms",
+   "left": [
+    {
+     "p": "PLT's beams gave deuterium atoms $E_\\text{k} = 40\\,\\text{keV}$. $m = 3.344 \\cdot 10^{-27}\\,\\text{kg}$. **Find the speed.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/beamfast",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "beam-sol",
+   "title": "Kinetic energy",
+   "left": [
+    {
+     "math": "E_\\text{k} = 40 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 6.408 \\cdot 10^{-15}\\,\\text{J}",
+     "f": "g1"
+    },
+    {
+     "math": "v = \\sqrt{\\frac{2E_\\text{k}}{m}} = \\sqrt{\\frac{2 \\cdot 6.408 \\cdot 10^{-15}\\,\\text{J}}{3.344 \\cdot 10^{-27}\\,\\text{kg}}}",
+     "f": "g2"
+    },
+    {
+     "answer": "$v \\approx 1.96 \\cdot 10^{6}\\,\\text{m/s}$, about $0.65\\,\\%$ of light speed",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/beamfast",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "The classical formula is accurate enough, since the speed is far below that of light. The atoms are much faster than the plasma ions (about 5 keV at 60 million K) and share their energy in collisions."
+  },
+  {
+   "type": "teoria",
+   "id": "geneva",
+   "title": "Geneva 1985",
+   "left": [
+    {
+     "p": "19–21 November 1985: Gorbachev and Reagan meet. No agreement on arms, but Gorbachev suggests a **joint fusion experiment**.",
+     "f": false
+    },
+    {
+     "p": "From 1987 four partners designed it: **ITER**, Latin for *way*. The ITER Agreement was signed on 21 November 2006.",
+     "f": "g1"
+    },
+    {
+     "fig": "kalvo/geneva",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "The idea came from Gorbachev's adviser Evgeny Velikhov, a fusion physicist. As of November 2026 the plan of 2024 starts research operation in 2034 and D–T operation in 2039: these are plans, not results."
+  },
+  {
+   "type": "pohdi",
+   "id": "easier",
+   "title": "Why fusion, not weapons?",
+   "left": [
+    {
+     "fig": "kalvo/geneva",
+     "f": false
+    },
+    {
+     "p": "**They could not agree on arms control. Why was fusion easier? Give two reasons.**",
+     "f": false
+    },
+    {
+     "p": "Fusion power was decades away, so it gave neither side a military advantage. The machines were too costly for one.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "news-err",
+   "title": "Find the error",
+   "left": [
+    {
+     "fig": "kalvo/news",
+     "f": false
+    },
+    {
+     "p": "A newspaper's claim in August 1978. **What is the main error?**",
+     "f": false
+    },
+    {
+     "p": "Temperature is one of three conditions: **density** and **confinement time** were still far off, and no D–T fuel was used.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Even today no fusion machine has produced electricity (as of November 2026). A forecast of power stations is a claim, not a result."
+  }
+ ]
+}

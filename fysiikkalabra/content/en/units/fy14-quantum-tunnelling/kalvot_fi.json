@@ -1,0 +1,399 @@
+{
+ "title": "Aallot, todennäköisyys ja kvanttitunneloituminen",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Hiukkaset etenevät **aaltoina**",
+    "**De Broglien aallonpituus**",
+    "**Tunneloituminen** pitää Auringon käynnissä"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Liian hitaita kohtaamaan",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi Aurinko voi loistaa, vaikka sen protonit ovat aivan liian hitaita päästäkseen toisiinsa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Auringon keskustan lämpötila on noin 15,7 miljoonaa kelviniä. Klassisen fysiikan mukaan fuusiota ei siellä pitäisi käytännössä tapahtua. Kysy: onko se mahdotonta vai vain epätodennäköistä?"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Yksi elektroni kerrallaan",
+   "left": [
+    {
+     "p": "Elektroneja ammutaan kohti kahta kapeaa **rakoa** yksi kerrallaan. **Millaisen kuvan tuhannet pisteet muodostavat?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Kaksi kirkasta raitaa, yksi kummankin raon taakse."
+      },
+      {
+       "text": "Monta vaaleaa ja tummaa raitaa, kuten aallolla.",
+       "right": true
+      },
+      {
+       "text": "Tasainen levitys ilman kuviota."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Raitoja, kuten **aallolla**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/setup",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "dots",
+   "title": "Hiukkanen vai aalto?",
+   "left": [
+    {
+     "fig": "kalvo/dots",
+     "f": false
+    },
+    {
+     "p": "**Mikä näyttää hiukkaselta, mikä aallolta? Minne seuraava elektroni osuu?**",
+     "f": false
+    },
+    {
+     "p": "Piste on hiukkanen, raidat aaltoa. Seuraavasta pisteestä tunnetaan vain **todennäköisyys**.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Simulaatio; todellisen kokeen tekivät Merli, Missiroli ja Pozzi (1974). Davisson ja Germer havaitsivat elektronien diffraktion kiteistä 1927."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "duality",
+   "title": "Aalto–hiukkasdualismi",
+   "left": [
+    {
+     "fig": "kalvo/duality",
+     "f": false
+    },
+    {
+     "p": "**Aalto–hiukkasdualismi**: havaitaan yhdessä pisteessä, mutta etenee aaltona.",
+     "f": "g1"
+    },
+    {
+     "p": "Born 1926: aallon amplitudin neliö kertoo **todennäköisyyden** löytää hiukkanen sieltä.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Se ei ole joskus aalto ja joskus hiukkanen: se on aina sama kvanttiolio."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "broglie",
+   "title": "De Broglien aallonpituus",
+   "left": [
+    {
+     "p": "Jokaisella liikkuvalla hiukkasella on **de Broglien aallonpituus**:",
+     "f": false
+    },
+    {
+     "math": "\\lambda = \\frac{h}{p} = \\frac{h}{mv}",
+     "f": false
+    },
+    {
+     "p": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": false
+    },
+    {
+     "p": "**Liike-energian** avulla **liikemäärä** on $p = \\sqrt{2mE_\\text{k}}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lam",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true,
+   "notes": "Louis de Broglie ehdotti sitä väitöskirjassaan 1924. Pallolla tai autolla aallonpituus on niin pieni, ettei sitä huomaa."
+  },
+  {
+   "type": "pohdi",
+   "id": "compare",
+   "title": "Elektroni vai protoni?",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "**Sama liike-energia: kummalla on pidempi de Broglien aallonpituus?**",
+     "f": false
+    },
+    {
+     "p": "**Elektronilla**: pienempi massa, pienempi liikemäärä, $\\lambda = h/p$ pidempi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "diffraction",
+   "title": "Diffraktoituvatko elektronit?",
+   "left": [
+    {
+     "p": "Elektroneja kiihdytetään levosta $100\\,\\text{V}$ jännitteellä. **Laske aallonpituus ja vertaa sitä atomien väliin.**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/gun",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "m = 9,109 · 10⁻³¹ kg, e = 1,602 · 10⁻¹⁹ C."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Jännitteestä aallonpituuteen",
+   "left": [
+    {
+     "p": "Kentän tekemä työ $eU$ muuttuu liike-energiaksi.",
+     "f": false
+    },
+    {
+     "math": "\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2meU}}",
+     "f": "g1"
+    },
+    {
+     "math": "p = \\sqrt{2meU} = 5{,}402 \\cdot 10^{-24}\\,\\text{kg}\\cdot\\text{m/s}",
+     "f": "g2"
+    },
+    {
+     "math": "\\lambda = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}}{5{,}402 \\cdot 10^{-24}\\,\\text{kg}\\cdot\\text{m/s}} = 1{,}227 \\cdot 10^{-10}\\,\\text{m}",
+     "f": "g3"
+    },
+    {
+     "answer": "$\\lambda \\approx 0{,}123\\,\\text{nm}$, atomien välin kokoinen: ne **diffraktoituvat**",
+     "f": "g4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/gun",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Nopeus p/m on noin 5,9 · 10⁶ m/s eli 2 % valon nopeudesta, joten klassinen liikemäärä riittää. Siksi elektronimikroskoopilla näkee paljon pienempiä yksityiskohtia kuin valomikroskoopilla."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Liian korkea seinä",
+   "left": [
+    {
+     "p": "Elektronilla on liian vähän energiaa päästäkseen yli. **Seinämä tehdään kaksi kertaa leveämmäksi. Mitä tapahtuu?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Se kimpoaa aina takaisin."
+      },
+      {
+       "text": "Se pääsee joskus läpi, paljon harvemmin.",
+       "right": true
+      },
+      {
+       "text": "Se pääsee läpi puolet harvemmin."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Todennäköisyys pienenee hyvin nopeasti leveyden kasvaessa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/walls",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "oivalla",
+   "id": "tunnel",
+   "title": "Kvanttitunneloituminen",
+   "left": [
+    {
+     "fig": "kalvo/barrier",
+     "f": false
+    },
+    {
+     "p": "**Energiavallissa** aalto vaimenee. Toiselle puolelle tulee pieni aalto: **kvanttitunneloituminen**.",
+     "f": "g1"
+    },
+    {
+     "p": "Energia on sama jälkeenpäin; useimmat hiukkaset kimpoavat takaisin.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Ei lainattua energiaa eikä reikää. Ilmenee alfahajoamisessa (Gamow; Gurney ja Condon, 1928), tunnelointimikroskoopissa (Binnig ja Rohrer, 1981) ja flash-muistissa."
+  },
+  {
+   "type": "tulkitse",
+   "id": "table",
+   "title": "Kuinka nopeasti se pienenee?",
+   "left": [
+    {
+     "p": "Mallin arvoja elektronille, jonka energia on $1\\,\\text{eV}$ valliharjan alapuolella.",
+     "f": false
+    },
+    {
+     "p": "**Millä kertoimella todennäköisyys pienenee, kun leveys kasvaa $0{,}25$:stä $0{,}50\\,\\text{nm}$:iin?**",
+     "f": false
+    },
+    {
+     "p": "Noin $13$: paljon enemmän kuin $2$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "Todellinen todennäköisyys riippuu myös elektronin energiasta ja voi olla muutaman kerran suurempi. Se pienenee suunnilleen eksponentiaalisesti leveyden ja korkeuden kasvaessa, ja nopeammin raskaammilla hiukkasilla."
+  },
+  {
+   "type": "tulkitse",
+   "id": "sunbarrier",
+   "title": "Kaksi protonia Auringossa",
+   "left": [
+    {
+     "fig": "kalvo/sunbarrier",
+     "f": false
+    },
+    {
+     "p": "Ydin: $15{,}7$ miljoonaa K, $k_\\text{B}T \\approx 1{,}35\\,\\text{keV}$. $2\\,\\text{fm}$:ssä valli on $720\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "p": "**Pääsevätkö klassiset protonit riittävän lähelle?**",
+     "f": false
+    },
+    {
+     "p": "Eivät: ne kääntyvät takaisin noin $1000\\,\\text{fm}$:n päässä.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Vahva vuorovaikutus toimii vain muutaman femtometrin etäisyydellä. Akselit ovat logaritmisia: jokainen askel on kymmenkertainen."
+  },
+  {
+   "type": "sovella",
+   "id": "protonwave",
+   "title": "Protonin aalto",
+   "left": [
+    {
+     "p": "**Protoni** Auringon ytimessä: $1{,}35\\,\\text{keV}$. **Laske sen de Broglien aallonpituus.**",
+     "f": false
+    },
+    {
+     "math": "\\lambda = \\frac{h}{\\sqrt{2mE_\\text{k}}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$\\lambda \\approx 779\\,\\text{fm}$: lähellä $1000\\,\\text{fm}$:ää, jossa se kääntyy",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sunbarrier",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "m = 1,673 · 10⁻²⁷ kg. Aalto ulottuu pitkälle valliin, joten on pieni mahdollisuus tunneloitua riittävän lähelle fuusioitumaan."
+  },
+  {
+   "type": "teoria",
+   "id": "slow",
+   "title": "Miksi Aurinko loistaa hitaasti",
+   "left": [
+    {
+     "fig": "kalvo/weak",
+     "f": false
+    },
+    {
+     "p": "Kaksi protonia ei pysy yhdessä: toisen täytyy muuttua neutroniksi **heikon vuorovaikutuksen** kautta.",
+     "f": "g1"
+    },
+    {
+     "p": "Siksi keskimääräinen **protoni** odottaa noin $9$ miljardia vuotta.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "d: deuteroni (protoni ja neutroni sidottuina), e⁺: positroni, ν: neutriino. Atkinson ja Houtermans tekivät ensimmäisen laskelman tähtien fuusiosta 1929."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "p": "**Miksi Aurinko voi loistaa?** Käytä sanoja valli, klassinen fysiikka, tunneloituminen, todennäköisyys.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/barrier",
+     "f": false
+    },
+    {
+     "p": "Protonit tunneloituvat vallin läpi hyvin pienellä todennäköisyydellä, ja ytimessä niitä on valtavasti.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}
