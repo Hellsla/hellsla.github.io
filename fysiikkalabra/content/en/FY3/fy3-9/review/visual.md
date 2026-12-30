@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 577fb609940b2344
+CONTENT-HASH: c22bd3c6309eac70
 
 ## Blocking
 
 ## Polish
-- None.
 
 ## Checked
-batch delta review: sim-390, figures 1–5, open-ennusta-1280, opened conclusion (390).
+- batch delta review: open-exit-1280 (new question and opened answer; layout, typography and calculation rows fine).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

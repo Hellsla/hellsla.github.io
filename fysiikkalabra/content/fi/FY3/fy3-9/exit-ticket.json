@@ -2,5 +2,9 @@
   {
     "q": "Ruiskussa on $40\\,\\text{ml}$ ilmaa $100\\,\\text{kPa}$:n paineessa. Mäntää painetaan, kunnes tilavuus on $25\\,\\text{ml}$, eikä lämpötila muutu. Mikä on paine?",
     "a": "Boylen lain mukaan $p_2 = p_1V_1/V_2 = 100\\,\\text{kPa} \\cdot 40\\,\\text{ml} / 25\\,\\text{ml} = 160\\,\\text{kPa}$."
+  },
+  {
+    "q": "Sylinteriin on suljettu ilmaa kevyen, vapaasti liikkuvan männän alle. Lämpötilassa $7\\,{}^\\circ\\text{C}$ ilman tilavuus on $2{,}00\\,\\textsf{l}$. Kuinka suuri tilavuus on, kun ilma on lämmitetty lämpötilaan $35\\,{}^\\circ\\text{C}$?",
+    "a": "Paine pysyy vakiona, joten $V_1 : T_1 = V_2 : T_2$ kelvinlämpötiloilla: $V_2 = 2{,}00\\,\\textsf{l} \\cdot \\dfrac{308{,}15\\,\\text{K}}{280{,}15\\,\\text{K}} \\approx 2{,}20\\,\\textsf{l}$. Celsiusasteilla laskettu $10\\,\\textsf{l}$ on väärin, koska tilavuus on verrannollinen kelvinlämpötilaan."
   }
 ]
