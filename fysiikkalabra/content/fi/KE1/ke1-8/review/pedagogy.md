@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 397e127ffc605052
+CONTENT-HASH: e3fe03e6c883b90b
 
 ## Blocking
 
@@ -9,7 +9,6 @@ CONTENT-HASH: 397e127ffc605052
 - shared experiment status line — "anna simulaation pyöriä" for a simulation with no motion. — Drop that phrase for static sims (shared component).
 
 ## Checked
-- delta: changes since round 2.
-- exp-2 and pred-2 now need three rows, matching the intro and the feedback.
-- Kotikoe no longer gives away the sugar mass; home and school breakage instructions are clear.
-- Luokkakoe opening reads clearly; model assumption and check-2 sanity check are clearer and correct.
+- delta: changes since your last review.
+- Luokkakoe safety wording (teacher-approved): clear and consistent; the student does not collect shards, the teacher handles them.
+- L1-08 figure: the leader line now ends at the red mark; legible at 360 px.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 397e127ffc605052
+CONTENT-HASH: e3fe03e6c883b90b
 
 ## Blocking
 
@@ -11,10 +11,8 @@ CONTENT-HASH: 397e127ffc605052
 - [Minor] shared experiment status text — "anna simulaation pyöriä" does not fit a still simulation; fix in the shared component.
 
 ## Checked
-- delta: changes since round 2; all three round 2 findings are fixed.
-- open-tarkista-1280-2 (check-2 Järkevyys), stage-tutki-390-2 (Koe 2).
-- Mallin oletukset, Esimerkki 3 and 4 prompts and the second prediction's reveal count: judged from source (closed in captures).
-- Figures, theory and simulation unchanged since the round 2 full look.
+- delta: changes since round 3: the safety wording of the Esimerkki 4 prompt (`vari`), teacher-approved.
+- The prompt is in a closed box, so it was judged from the packet diff; stage-sovella-390-2 shows the heading and layout intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
