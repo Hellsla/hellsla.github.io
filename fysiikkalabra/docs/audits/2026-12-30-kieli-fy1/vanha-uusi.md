@@ -1459,7 +1459,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Kolmella pisimmällä matkalla nopeus ei kasva lainkaan, joten ero ei näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta.
 - **fy1-8/7** inquiry.json, poytakirja-kysymys question.choices[2].feedback
   - VANHA: Puolet vaihteluvälistä $\Delta t$ kertoo, kuinka paljon tulos voi heittää, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
-  - UUSI: Puolet vaihteluvälistä $\Delta t$ kertoo, kuinka paljon tulos voi vaihdella, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
+  - UUSI: Puolet vaihteluvälistä $\Delta t$ kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta, ja sen perusteella voi arvioida, mitkä erot ovat todellisia.
 - **fy1-8/8** inquiry.json, graafi text
   - VANHA: Kuvaajassa ovat ryhmän B keskiajat ja matkat.
   - UUSI: Kuvaajassa ovat ryhmän B mittaamien aikojen keskiarvot ja matkat.
@@ -2059,7 +2059,7 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
   - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla, jotta suhteellinen epävarmuus on enintään $2{,}0\,\%$?
 - content/fi-easy/FY1/fy1-8/inquiry.json
   - VANHA: kertoo, kuinka paljon tulos voi heittää.
-  - UUSI: kertoo, kuinka paljon tulos voi vaihdella.
+  - UUSI: kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta.
 - content/fi-easy/FY1/sovella/solutions.md
   - VANHA: Pallon reunan paikka voi heittää kuvapisteen tai kaksi.
   - UUSI: Pallon reunan paikka voi poiketa todellisesta kuvapisteen tai kaksi.
@@ -2096,3 +2096,6 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - content/en/FY1/fy1-1/inquiry.json
   - VANHA: How many times larger is $\text{B}$, to the accuracy of an order of magnitude?
   - UUSI: How many times larger is $\text{B}$ than $\text{A}$, to the accuracy of an order of magnitude?
+- content/en/FY1/fy1-8/inquiry.json
+  - VANHA: tells how much the result can vary, and you can use it
+  - UUSI: tells roughly how far a result can be from the mean, and you can use it

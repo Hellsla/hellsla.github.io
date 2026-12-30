@@ -45,3 +45,24 @@ Range `git diff 499d09f4 HEAD -- content lessons`, HEAD d1f0595d. A script liste
 1. `content/fi/FY1/sovella/solutions.md:81` (sovella/3): "viimeinen desimaali (tarkkuus $0{,}1\,\text{mm}$)" calls the display step "tarkkuus" in the sentence that says the digit tells nothing about "mittauksen tarkkuudesta". Not false, since the task also says the app reports to 0.1 mm, but it blurs the point of part c). Replace "Sovelluksen näyttämän luvun viimeinen desimaali (tarkkuus $0{,}1\,\text{mm}$) syntyy laskennasta" with "Sovelluksen näyttämän luvun viimeinen desimaali, joka kertoo millimetrin kymmenesosat, syntyy laskennasta".
 
 The fy1-7 `checks.txt` remark of the first batch is resolved: build and inquiry are `ok` again.
+
+## Third batch
+VERDICT: FAIL (one class B wording, in two files; a two-line fix, no other change needed)
+
+Ranges `git diff b8f21bb1 HEAD -- content` (19 changed lines, HEAD 9f201546) and `git diff d1f0595d b8f21bb1 -- content` (48 changed strings or lines). All read. By script: no number, formula, id, answer, key, order or list length changed in either range.
+
+**Finding**
+1. **B**, fy1-8 inquiry.json:99, choice 3 feedback, Finnish and easy Finnish. VANHA "Puolet vaihteluvälistä $\Delta t$ kertoo, kuinka paljon tulos voi heittää"; UUSI "... kuinka paljon tulos voi vaihdella". "Heittää" meant how far a result can be off; "vaihdella" means the whole variation, which is the full range, 2Δt, not half of it (fy1-3 example: 4,2-4,6 s varies by 0,4 s, Δt = 0,2 s). The reference point, the mean, is missing.
+   - fi: replace "kertoo, kuinka paljon tulos voi vaihdella, ja sen perusteella" with "kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta, ja sen perusteella".
+   - fi-easy: replace "kertoo, kuinka paljon tulos voi vaihdella." with "kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta."
+
+**Asked about, no finding**
+- fy1-2 "kuinka moninkertaisella nopeudella aika kuluu": the subject is time, and the simulation's model text says *Nopeus* changes only the pace of the animation, not the elapsed time or the distance.
+- fy1-3 "Mihin keskiarvo asettuu oikeaan aikaan nähden": fits all four options; the same one is correct and nothing is revealed.
+- fy1-6 "jonka aikana muutos tapahtuu": correct definition; the new $v_\text{B}$ feedback says the same as before.
+- fy1-8 "mittaustulosten satunnaiselta vaihtelulta": consistent with 0,03 m/s being below ±0,05 m/s. "Mitattavan ajan pitää vähintään olla": still 0,2 s / 0,020 = 10 s.
+- Sovella "voi poiketa todellisesta kuvapisteen tai kaksi": 2,5-5 mm, consistent with the answer, about 3 mm.
+- fy1-1 "suuruusluokkien ero, joka on eksponenttien erotus": more exact than before.
+- Fixes after the second batch: all correct, including easy Finnish check-c2 (same correct option) and "näytön askel $0{,}1\,\text{mm}$", which settles my optional remark.
+
+**Outside this delta:** the English feedback of the same fy1-8 choice has always said "how much the result can vary". Same fix if wanted: "tells roughly how far a result can be from the mean, and you can use it".
