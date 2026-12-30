@@ -1144,5 +1144,13 @@
   "host-country": {"en": "host country", "fi": "isäntämaa"},
   "facility": {"en": "facility", "fi": "tutkimuslaite", "match": "facilit(y|ies)"},
   "declassification": {"en": "declassification", "fi": "salassapidon purkaminen", "match": "declassifi(ed|cation)"},
-  "collaboration": {"en": "collaboration", "fi": "yhteistyö"}
+  "collaboration": {"en": "collaboration", "fi": "yhteistyö"},
+ "motion": {"en": "motion", "fi": "väittelyn aihe"},
+ "reasoning": {"en": "reasoning", "fi": "perustelu"},
+ "rebuttal": {"en": "rebuttal", "fi": "vastaväitteen kumoaminen", "match": "rebut(s|tal|tals)?"},
+ "kink-instability": {"en": "kink instability", "fi": "mutkaepävakaus"},
+ "sausage-instability": {"en": "sausage instability", "fi": "makkaraepävakaus"},
+ "primary-source": {"en": "primary source", "fi": "alkuperäislähde"},
+ "paid-promotion": {"en": "paid promotion", "fi": "kaupallinen yhteistyö"},
+ "lab-report": {"en": "lab report", "fi": "työselostus"}
 }
