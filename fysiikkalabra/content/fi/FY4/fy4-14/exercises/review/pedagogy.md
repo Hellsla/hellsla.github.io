@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 9d8464e14264946e
+CONTENT-HASH: 903a5f396259ed4a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-14 [fi] exercises: rivi 20 (järkevyystarkistuksen korjattu lause) selkeä; termi opiskelija taipuu oikein.
+batch delta review, round 3: fy4-14 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.

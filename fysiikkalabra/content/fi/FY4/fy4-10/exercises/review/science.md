@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4d8a2056ba8375b3
+CONTENT-HASH: 83cf94611f1eb453
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: only the term oppilas → opiskelija changed (error tasks, measurement task and solutions); momenta, energies and the errors named are the same.
+- batch delta review, round 3: the two reworded sentences say kinetic energy cannot be assumed to be conserved in the inelastic collision (bullet and block; cars that stick together), which is right, and energy is still used only for the swing and the slide; two term changes (0.70 m/s task and the momentum measurement).

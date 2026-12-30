@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4d8a2056ba8375b3
+CONTENT-HASH: 83cf94611f1eb453
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-10 [fi] exercises: virheenetsintätehtävien ja ratkaisujen termi opiskelija taipuu oikein.
+batch delta review, round 3: fy4-10 [fi] exercises: muutokset 1–3: termi taipuu oikein, ja uudet lauseet "Liike-energian ei voi olettaa säilyvän" ovat selkeitä ja oikeita.

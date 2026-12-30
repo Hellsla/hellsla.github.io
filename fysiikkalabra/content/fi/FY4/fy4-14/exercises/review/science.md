@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 9d8464e14264946e
+CONTENT-HASH: 903a5f396259ed4a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: row 20: 8.0/9.81 = 0.82 s and a fall of 3.3 m in that time, now in the conditional because it is the case without drag; otherwise the term opiskelija.
+- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the parachutist, 2089 N); its numbers and the error to find are the same.

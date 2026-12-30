@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5bd17e3c8d1cee96
+CONTENT-HASH: 9e8c52aaefe92389
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-7 [fi] exercises: sukeltajatehtävän ja ratkaisun termi opiskelija taipuu oikein.
+batch delta review, round 3: fy4-7 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.

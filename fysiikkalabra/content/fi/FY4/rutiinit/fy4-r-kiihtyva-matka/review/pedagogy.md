@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 247ab2680f510af1
+CONTENT-HASH: a72698e6fb9117cb
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: routine fy4-r-kiihtyva-matka: rivit 542–548: uudet tehtävänannot kysyvät samaa matkaa kaikissa konteksteissa.
+batch delta review, round 3: routine fy4-r-kiihtyva-matka: muutokset 4–5 (km-puoli, kl-puoli): palaute perustelee nyt puolikkaan kolmion alalla ja nimeää virheen.

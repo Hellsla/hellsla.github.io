@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 93c6c606741a9115
+CONTENT-HASH: 5298fc55c52dd5d9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: rows 1-2: the feedback for 0.4 m/s now says average speed counts the whole distance with the return trip, which fits the key 2.0 m/s; 12.0 km/50 min = 4.0 m/s with two significant figures; otherwise the term opiskelija.
+- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the slope task with 13 m / 6.0 s); its numbers and the error to find are the same.

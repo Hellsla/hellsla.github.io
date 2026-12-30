@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8c246dff1ba1f0c5
+CONTENT-HASH: 2aafdfa6552a3731
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: only the term oppilas → opiskelija changed (error task, two measurement tasks and solutions); 39.2 N against 34.0 N is still the error.
+- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the sled on a 30.0 degree slope, N = mg); its numbers and the error to find are the same.

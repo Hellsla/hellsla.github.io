@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 13d0bbba1637dd0a
+CONTENT-HASH: 6087f392b2562b07
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-12 [fi] exercises: rivin 318 korjaus todettu tiedostossa (rikkinäinen "sekuntia" poissa, rivi 16); rivi 15 ja termi opiskelija taipuu oikein.
+batch delta review, round 3: fy4-12 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.

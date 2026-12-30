@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5bd17e3c8d1cee96
+CONTENT-HASH: 9e8c52aaefe92389
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: only the term oppilas → opiskelija changed (error tasks and solutions); the speed-unit error and the sign of the work are described as before.
+- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the diver's mechanical energy); its numbers and the error to find are the same.

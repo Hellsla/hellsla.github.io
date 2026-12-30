@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5823d1e718c24be1
+CONTENT-HASH: e9d762fe55bc8d62
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: only the term oppilas → opiskelija changed (pulling measurement, error tasks and solutions); friction and acceleration results are the same.
+- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the slope task that takes N = mg); its numbers and the error to find are the same.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e3121648c9e97d29
+CONTENT-HASH: 9abcb2161dab49c9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-13 [fi] exercises: L1-08 avattu: kysymys, vaihtoehdot, palautteet ja ratkaisu vastaavat toisiaan (rivin 335 korjaus, rivi 18); rivi 19 "jolloin"; termi opiskelija taipuu oikein.
+batch delta review, round 3: fy4-13 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.

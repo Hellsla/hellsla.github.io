@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 93c6c606741a9115
+CONTENT-HASH: 5298fc55c52dd5d9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-1 [fi] exercises: rivit 1–2 (keskivauhdin palaute, merkitsevät numerot) selkeät; termi opiskelija taipuu oikein.
+batch delta review, round 3: fy4-1 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.
