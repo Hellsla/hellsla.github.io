@@ -681,7 +681,7 @@ Kun etäisyys kaksinkertaistuu, annosnopeus pienenee neljäsosaan.
 
 - **Kirkkaampi valo, energisemmät fotonit.** Intensiteetti kertoo, kuinka monta fotonia on. Yhden fotonin energia riippuu taajuudesta.
 - **Fotoni kantaa tason energian.** Fotonin energia on tasojen erotus $E_\text{y} - E_\text{a}$, ei $|E_n|$.
-- **Elektronivoltit kaavaan, jossa $h$ on jouleina.** Muunna ensin: $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
+- **Elektronivoltit kaavaan, jossa $h$ on yksikössä $\text{J}\,\text{s}$.** Muunna ensin: $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 - **Kaksi puoliintumisaikaa hajottaa kaiken.** Kahden puoliintumisajan jälkeen jäljellä on neljäsosa. Jokainen puoliintumisaika puolittaa sen, mitä on jäljellä.
 - **Massaluku ja massa sekaisin.** Massaluku säilyy, mutta massa pienenee, kun energiaa vapautuu.
 - **Taustaa ei vähennetä.** Taustasäteily vähennetään pulssimäärästä ennen kuin lasketaan suhteita.

@@ -33,7 +33,7 @@
         "**Kuvaajan lukeminen:** suora kulkee pisteen $(4\\,\\text{s};\\,10\\,\\text{m})$ kautta ja alkaa origosta. Matka on siis $\\Delta s = 10\\,\\text{m}$ ja aika $\\Delta t = 4\\,\\text{s}$.",
         "**Periaate:** kun nopeus on vakio, kuvaajan suora on tasainen. Nopeus on suoran jyrkkyys: $v = \\dfrac{\\Delta s}{\\Delta t}$.",
         "**Sijoitus:** $v = \\dfrac{10\\,\\text{m}}{4\\,\\text{s}} = 2{,}5\\,\\text{m/s}$.",
-        "**Järkevyys:** $2{,}5\\,\\text{m/s}$ on $9\\,\\text{km/h}$. Se on reipas kävelyvauhti."
+        "**Järkevyys:** $2{,}5\\,\\text{m/s}$ on $9\\,\\text{km/h}$. Se on kävelijälle hyvin nopea vauhti."
       ]
     },
     {
@@ -360,8 +360,8 @@
       "review": [
         "fy4-2"
       ],
-      "nimi": "Jarruttava pyöräilijä",
-      "kysymys": "Pyöräilijän nopeus on $20\\,\\text{m/s}$. Hän jarruttaa $3{,}0\\,\\text{s}$ ajan kiihtyvyydellä $-4{,}0\\,\\text{m/s}^2$. Laske nopeus jarrutuksen jälkeen.",
+      "nimi": "Jarruttava moottoripyöräilijä",
+      "kysymys": "Moottoripyöräilijän nopeus on $20\\,\\text{m/s}$. Hän jarruttaa $3{,}0\\,\\text{s}$ ajan kiihtyvyydellä $-4{,}0\\,\\text{m/s}^2$. Laske nopeus jarrutuksen jälkeen.",
       "answer": 8.0,
       "unit": "m/s",
       "tolerance": 0.01,
@@ -379,7 +379,7 @@
         "**Annettu ja kysytty:** $v_0 = 20\\,\\text{m/s}$, $a = -4{,}0\\,\\text{m/s}^2$ ja $t = 3{,}0\\,\\text{s}$. Kysytään $v$.",
         "**Periaate:** kun kiihtyvyys on vakio, $v = v_0 + at$.",
         "**Sijoitus:** $v = 20\\,\\text{m/s} + (-4{,}0\\,\\text{m/s}^2)\\cdot 3{,}0\\,\\text{s} = 8{,}0\\,\\text{m/s}$.",
-        "**Järkevyys:** nopeus pienenee, koska kiihtyvyys on liikettä vastaan. Nopeus on yhä plus, joten pyöräilijä liikkuu vielä."
+        "**Järkevyys:** nopeus pienenee, koska kiihtyvyys on liikettä vastaan. Nopeus on yhä positiivinen, joten moottoripyöräilijä liikkuu vielä."
       ]
     },
     {
@@ -413,7 +413,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** auto liikkuu itään ja hidastuu. Kysytään kiihtyvyyden suunta.",
         "**Periaate:** $\\overline{a} = \\dfrac{\\Delta\\overline{v}}{\\Delta t}$. Kiihtyvyys osoittaa siis nopeuden muutoksen suuntaan.",
-        "**Päätelmä:** nopeus itään pienenee. Nopeuden muutos $\\Delta\\overline{v}$ ja kiihtyvyys $\\overline{a}$ osoittavat länteen."
+        "**Päätelmä:** itään suuntautuva nopeus pienenee. Nopeuden muutos $\\Delta\\overline{v}$ ja kiihtyvyys $\\overline{a}$ osoittavat länteen."
       ]
     },
     {
@@ -613,7 +613,7 @@
         },
         {
           "text": "Muovipallo, koska se on kevyempi.",
-          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Tyhjiössä molemmat kiihtyvät arvolla $g$."
+          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Tyhjiössä molempien kiihtyvyys on $g$."
         },
         {
           "text": "Ne osuvat yhtä aikaa, koska kiihtyvyys on molemmilla $g$.",
@@ -818,7 +818,7 @@
       ],
       "figure": "fy4-12/ei-kohtaa",
       "nimi": "Auto ja pyöräilijä",
-      "kysymys": "Kuvaajassa on auton A ja pyöräilijän B paikka ajan mukaan. Kohtaavatko ne jossakin hetkessä $t \\ge 0$?",
+      "kysymys": "Kuvaajassa on auton A ja pyöräilijän B paikka ajan mukaan. Kohtaavatko ne jollakin hetkellä $t \\ge 0$?",
       "choices": [
         {
           "text": "Eivät, koska B on edellä ja kulkee nopeammin. Etumatka vain kasvaa.",
@@ -961,7 +961,7 @@
       "choices": [
         {
           "text": "Nolla, koska nopeus on silloin nolla.",
-          "feedback": "Nopeus on nolla vain sillä hetkellä, mutta se muuttuu koko ajan. Kiihtyvyys kertoo nopeuden muutoksen, ja se on $g$."
+          "feedback": "Nopeus on nolla vain sillä hetkellä, mutta se muuttuu koko ajan. Kiihtyvyys kertoo, kuinka paljon nopeus muuttuu sekunnissa, ja se on $g$."
         },
         {
           "text": "$9{,}81\\,\\text{m/s}^2$ alaspäin, koska vain painovoima vaikuttaa.",
@@ -976,7 +976,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** pallo on huipulla ja $v = 0$. Kysytään kiihtyvyys.",
         "**Periaate:** vain painovoima vaikuttaa. Siksi $\\Sigma\\overline{F} = m\\overline{g}$ ja $\\overline{a} = \\overline{g}$ koko lennon ajan.",
-        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Nopeus kääntyy ylöspäin-suunnasta alaspäin, koska kiihtyvyys ei ole nolla."
+        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Ensin nopeus osoittaa ylöspäin ja sitten alaspäin, koska kiihtyvyys ei ole nolla."
       ]
     }
   ]

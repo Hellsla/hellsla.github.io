@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a8198f179090f88d
+CONTENT-HASH: e309272d016989ec
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä. Edellisen kierroksen kohta (jaykka, m₂ − m₁) on korjattu.
+None.
 
 ## Polish
-- Generaattorin `testit`: jousen yhdeksän testiriviä (keski, jaykka) käyttää vanhoja alueita. Laskut ovat oikein, mutta rivit eivät vastaa uusia alueita.
+None.
 
 ## Checked
-Kaikki 900 ilmentymää laskettu uudelleen, vastaukset oikein. Nopeus ja lampotila: tarkkuuden määräävässä erotuksessa on kaikissa ilmentymissä kaksi merkitsevää numeroa. Jousi: molemmissa erotuksissa on kaikissa 300 ilmentymässä kolme merkitsevää numeroa. Jousivakiot noin 16–31, 38–64 ja 75–118 N/m: järjestys pehmeä, keskijäykkä, jäykkä pitää. Lepopituudet vähintään 6 cm.
+- Slope from the differences of coordinates; the inverted ratio is the reciprocal of the slope: right.

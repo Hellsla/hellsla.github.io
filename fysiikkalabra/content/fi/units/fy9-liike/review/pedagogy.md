@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dcc28eed611a4438
+CONTENT-HASH: d993ab8f7d5eefb6
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-Part a: the units_precision point rewards unit, direction and sig. figs together; a student who gives 3,0 m/s without direction may lose the point unclear. Consider stating 'direction missing = no point' in the teacher note.
+None.
+
 ## Checked
-Task total 4+3+4+4=15. Part a weight 4 fits graph read, equation, calculation, units/precision; criteria distinct and observable. No new mandatory task.
+- 38 changed fi rows in the list read.
+- Feedbacks keskinopeus, rata, tangentti, koira match their options; hint tarkistus-2 and s6 d ask the same; criteria tickable.
+- Round 3 change: tarkistus-2 hint and s6 c, d rows read; hint asks the same without the answer.

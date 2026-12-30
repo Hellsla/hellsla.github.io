@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 7ea1aeb8384eccee
+CONTENT-HASH: f7bfd484bd0a5bf3
 
-Delta review, round 3: changes of claude/fy9-vastausrajat against #2039 (8255b78357), bank fy9-moderni (all three languages): x to d in the exponent of one solution. Other content was not re-assessed.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,6 @@ None.
 None.
 
 ## Checked
-- The exponent d/d_{1/2} now uses the same symbol for thickness as the d_{1/2} line and the substitution; no loose x remains in that solution.
+- 33 changed bank rows (all languages) read; choices, keys and values unchanged per brief.
+- p-4 question, p-6 and p-22 feedbacks, p-24, p-27 ratios read.
+- Round 2 change: p-13 cyan line (en, fi-easy) and p-25 'miljoona kertaa' wording read.

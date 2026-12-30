@@ -13,7 +13,7 @@ Kulma voi kasvaa niin suureksi, ettei mittaus onnistu. Silloin käytän vetomene
 
 *Toistot.* Mittaan kummallakin kengällä viisi kertaa vuorotellen. Jos pinta muuttuu, muutos vaikuttaa silloin molempiin kenkiin yhtä paljon. Kirjaan jokaisen lukeman taulukkoon.
 
-Valitsee välineen, jonka resoluutio riittää eron havaitsemiseen, ja mainitsee sen: kallistuksessa kaltevuusmittarin resoluutio $0{,}1^\circ$, vedossa jousivaa'an asteikkoväli $0{,}2\,\text{N}$ ja keittiövaa'an resoluutio $1\,\text{g}$.
+Valitsen välineen, jonka resoluutio riittää eron havaitsemiseen, ja mainitsen sen: kallistuksessa kaltevuusmittarin resoluutio $0{,}1^\circ$, vedossa jousivaa'an asteikkoväli $0{,}2\,\text{N}$ ja keittiövaa'an resoluutio $1\,\text{g}$.
 
 ### b)
 **Kysytty:** miten lepokitkakerroin lasketaan mittauksista ja miten kenkien ero osoitetaan
@@ -40,7 +40,7 @@ Arvioi virhelähteen suuruuden: jousivaa'an lukemavirhe $0{,}1\,\text{N}$ on $1\
 - Suunnitelmasta puuttuu, mitä pidetään vakiona, tai kenkiä mitataan eri laudoilla tai eri päivinä.
 - Jokainen kenkä mitataan kerran, jolloin vaihtelua ei näe eikä eroa voi osoittaa.
 - Virhelähteeksi kirjoitetaan ”inhimillinen virhe” tai ”mittausvirhe” kertomatta, mikä virhe se on ja miten sitä pienennetään.
-- Tulosta verrataan liukukitkaan: kenkää vedetään tasaisella nopeudella, vaikka pito tarkoittaa lepokitkaa juuri ennen liukumista.
+- Mitataan liukukitkaa: kenkää vedetään tasaisella nopeudella, vaikka pito tarkoittaa lepokitkaa juuri ennen liukumista.
 
 ### Hyväksytään myös
 - Kitkakertoimen sijasta voi verrata kenkiä, jos molempiin lisätään punnuksia niin, että kokonaismassa on sama, ja verrataan jousivaa'an lukemia. Massan on silloin oltava sama ja punnittu.
@@ -128,7 +128,7 @@ Tulos $9{,}7\,\text{m/s}^2$ on epävarmuuden $0{,}9\,\text{m/s}^2$ sisällä arv
 
 ### c)
 **Kysytty:** parannettu menetelmä ja se, miten tulos lasketaan
-**Periaate:** Suurin virhelähde on käsin ajoitus. Se poistuu, kun ajan mittaa laite. Useampi korkeus ja kuvaaja tekevät tuloksesta riippumattoman yksittäisestä mittauksesta.
+**Periaate:** Suurin virhelähde on käsin ajoitus. Se poistuu, kun ajan mittaa laite. Useampi korkeus ja kuvaaja vähentävät yksittäisen mittauksen vaikutusta tulokseen.
 **Mallivastaus:** Kuvaan pudotuksen puhelimella pystysuoran mittanauhan edestä. Kamera on pudotusmatkan puolivälin korkeudella. Silloin kuvakulma ei vääristä lukemia. Videolta luen pallon paikan kuva kerrallaan. Kun kuvanopeus on $60\,\text{kuvaa/s}$, kuvien väli on noin $0{,}017\,\text{s}$. Se on paljon vähemmän kuin reaktioaika. Vaihtoehtoisesti käytän kahta valoporttia.
 
 Pudotan pallon esimerkiksi viideltä korkeudelta $0{,}5\text{–}3{,}0\,\text{m}$ ja jokaiselta kolme kertaa. Piirrän $(t^2, h)$-kuvaajan. Mallin $h = \tfrac{1}{2}gt^2$ mukaan se on suora, joka kulkee origon kautta. Suoran kulmakerroin on $\tfrac{g}{2}$, joten $g$ on kaksi kertaa kulmakerroin. Videolta voi myös laskea nopeuden ja piirtää $(t, v)$-kuvaajan, jonka kulmakerroin on $g$. Tennispallon sijasta kannattaa käyttää pientä raskasta palloa, jolloin ilmanvastus on pienempi.
@@ -245,7 +245,7 @@ $$, ja mitattu $T$ on $1{,}000\,\text{m}$:n kohdalla $2{,}03\,\text{s}$, mikä s
 - Kuvaajaksi piirretään $(l, T)$, jonka pisteet ovat kaarevalla käyrällä, ja siihen sovitetaan suora.
 - $T^2$ lasketaan kymmenen heilahduksen ajasta jakamatta ensin kymmenellä.
 - Suora pakotetaan kulkemaan origon kautta, jolloin kulmakerroin muuttuu ja vakiotermin tieto katoaa.
-- Kulmakertoimeksi otetaan $g$ itse, tai $g = \tfrac{k}{4\pi^2}$.
+- Kulmakerrointa pidetään sellaisenaan kiihtyvyytenä $g$, tai $g = \tfrac{k}{4\pi^2}$.
 - c-kohdassa vakiotermiä pidetään mittausvirheenä, jota ei voi selittää, tai sen syyksi arvataan ilmanvastus, joka ei siirtäisi suoraa vakiomäärällä.
 
 ### Hyväksytään myös
@@ -290,7 +290,7 @@ Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$. Tulosvälin ylära
 ### d)
 **Kysytty:** kumpi mittaus rajoittaa tarkkuutta enemmän ja miten tulosta tarkennetaan
 **Periaate:** Suhteelliset epävarmuudet kertovat, mikä mittaus vaikuttaa tulokseen eniten. Tarkkuutta kannattaa parantaa siinä mittauksessa, jonka suhteellinen epävarmuus on suurin.
-**Mallivastaus:** Massan suhteellinen epävarmuus on $0{,}1\,\text{g} : 187{,}4\,\text{g} \approx 0{,}05\,\%$ ja tilavuuden $2\,\text{cm}^3 : 70\,\text{cm}^3 \approx 3\,\%$. Tilavuus rajoittaa siis tulosta noin 50 kertaa enemmän kuin massa, eikä tarkempi vaaka auttaisi.
+**Mallivastaus:** Massan suhteellinen epävarmuus on $0{,}1\,\text{g} : 187{,}4\,\text{g} \approx 0{,}05\,\%$ ja tilavuuden $2\,\text{cm}^3 : 70\,\text{cm}^3 \approx 3\,\%$. Tilavuuden suhteellinen epävarmuus on siis noin 50-kertainen massan epävarmuuteen verrattuna, eikä tarkempi vaaka auttaisi.
 
 Tilavuuden epävarmuutta pienennetään kapeammalla mittalasilla, jonka asteikkoväli on esimerkiksi $1\,\text{m}\textsf{l}$ tai pienempi, jos kivi mahtuu siihen.
 
@@ -383,7 +383,7 @@ Oletuksen voi testata piirtämällä $(v^2, s)$-kuvaajan. Jos oletus pitää, pi
   <foreignObject x="97.5" y="80.5" width="308" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k = \tfrac{7{,}2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0{,}12\,\tfrac{\text{s}^2}{\text{m}}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat lähellä origon kautta kulkevaa suoraa, joten vakiohidastuvuuden oletus saa tukea. Suora sovitetaan pisteisiin, ja se kulkee origon kautta mittaustarkkuuden rajoissa, kuten malli ennustaa. Suoralta luetaan kaukainen piste $(60\,\text{m}^2/\text{s}^2;\ 7{,}2\,\text{m})$, joten kulmakerroin on $k = \tfrac{7{,}2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0{,}12\,\text{s}^2/\text{m}$. Koska $s = \tfrac{1}{2a}\, v^2$, kulmakerroin on $k = \tfrac{1}{2a}$ ja hidastuvuus
+**Mallivastaus:** Pisteet ovat lähellä origon kautta kulkevaa suoraa, joten vakiohidastuvuuden oletus saa tukea. Suora sovitetaan pisteisiin, ja se kulkee origon kautta mittaustarkkuuden rajoissa, kuten malli ennustaa. Suoralta luetaan kaukana origosta oleva piste $(60\,\text{m}^2/\text{s}^2;\ 7{,}2\,\text{m})$, joten kulmakerroin on $k = \tfrac{7{,}2\,\text{m}}{60\,\text{m}^2/\text{s}^2} = 0{,}12\,\text{s}^2/\text{m}$. Koska $s = \tfrac{1}{2a}\, v^2$, kulmakerroin on $k = \tfrac{1}{2a}$ ja hidastuvuus
 
 $$
 \begin{aligned}
@@ -424,7 +424,7 @@ kaksi merkitsevää numeroa kuten jarrutusmatkoissa ja kulmakertoimessa.
 - d-kohdassa poikkeamaksi annetaan $5\,\%$, jolloin unohtuu, että nopeus on kaavassa toisessa potenssissa.
 
 ### Hyväksytään myös
-- b-kohdassa kulmakertoimen voi määrittää laskimen sovituksesta origon kautta ($k \approx 0{,}121\,\text{s}^2/\text{m}$, $a \approx 4{,}15\,\text{m/s}^2$) tai muusta kaukaisesta suoran pisteestä. Hidastuvuudet $4{,}0\text{–}4{,}4\,\text{m/s}^2$ hyväksytään, samoin c-kohdan kertoimet $0{,}41\text{–}0{,}45$.
+- b-kohdassa kulmakertoimen voi määrittää laskimen sovituksesta origon kautta ($k \approx 0{,}121\,\text{s}^2/\text{m}$, $a \approx 4{,}15\,\text{m/s}^2$) tai muusta kaukana origosta olevasta suoran pisteestä. Hidastuvuudet $4{,}0\text{–}4{,}4\,\text{m/s}^2$ hyväksytään, samoin c-kohdan kertoimet $0{,}41\text{–}0{,}45$.
 - d-kohdassa vastaus $10{,}25\,\%$ tai "noin $10\,\%$".
 
 ## fy9-kokeellisuus-s7
@@ -443,7 +443,7 @@ Pisteiden hajonta suoran molemmin puolin on satunnaista vaihtelua. Syynä voi ol
 **Annettu:** pisteet $(5\,\text{N};\ 1{,}1\,\text{N})$, $(10\,\text{N};\ 2{,}1\,\text{N})$, $(15\,\text{N};\ 3{,}3\,\text{N})$, $(20\,\text{N};\ 4{,}2\,\text{N})$ ja $(25\,\text{N};\ 5{,}4\,\text{N})$
 **Kysytty:** liukukitkakerroin $\mu$ ja sen virhearvio $\Delta\mu$
 **Periaate:** Liukukitkavoima $F_\mu = \mu N$. Pisteet ovat origon kautta kulkevalla suoralla, joten kerroin on kunkin pisteen suhde $F_\mu : N$ ja se on myös suoran kulmakerroin. Yksittäinen suhde vaihtelee mittausvirheen takia. Siksi tulos on suhteiden keskiarvo, ja virhearvio on vaihteluvälin puolikas.
-**Kuvaajan lukeminen:** Kunkin pisteen koordinaatit on luettu kuvaajalta, ja ne ovat annettuina yllä.
+**Kuvaajan lukeminen:** Kunkin pisteen koordinaatit on luettu kuvaajasta, ja ne ovat kohdassa Annettu.
 **Kaava:** $\mu = \dfrac{F_\mu}{N}$ ja $\Delta\mu = \dfrac{\mu_\text{max} - \mu_\text{min}}{2}$
 **Muunnokset:** Ei tarvita: voimat ovat newtoneina.
 **Sijoitus:** $$
@@ -466,7 +466,7 @@ $$ $$
 \end{aligned}
 $$
 **Vastaus:** $\mu = 0{,}215 \pm 0{,}005$. Tulos kirjoitetaan samalla desimaalilla kuin virhearvio. Virhearviossa on yksi merkitsevä numero.
-**Järkevyys:** Puun ja pöydän liukukitkakerroin on tyypillisesti $0{,}2\text{–}0{,}4$, joten tulos on järkevä. Virhearvio $0{,}005 : 0{,}215 \approx 2\,\%$ on pieni, koska kaikki viisi pisteen suhdetta ovat lähellä toisiaan.
+**Järkevyys:** Puun ja pöydän liukukitkakerroin on tyypillisesti $0{,}2\text{–}0{,}4$, joten tulos on järkevä. Virhearvio $0{,}005 : 0{,}215 \approx 2\,\%$ on pieni, koska viiden pisteen suhteet ovat kaikki lähellä toisiaan.
 
 ### c)
 **Annettu:** nollavirhe $F_0 = 0{,}3\,\text{N}$, vaa'an lukema $F_\text{lukema} = 2{,}4\,\text{N}$ ja tukivoima $N = 10\,\text{N}$
@@ -579,12 +579,12 @@ $$
 
 Systemaattinen virhe, nollalukema $0{,}04\,\text{mT}$, poistetaan mittaamalla lukema virran ollessa nolla ja vähentämällä se kaikista lukemista. Toinen keino on kääntää virran suunta ja laskea $B$ lukemien erotuksen puolikkaana. Silloin vakiokenttä kumoutuu.
 
-Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset toistetaan ja otetaan keskiarvo. Lisäksi lämpenevässä käämissä virta voi ajautua, jos virtalähde säätää jännitettä, tai anturin lukema voi ajautua lämpötilan mukana. Siksi virta luetaan jokaisella lukemalla ja pidetään päällä vain lyhyen aikaa.
+Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset toistetaan ja otetaan keskiarvo. Lisäksi lämpenevässä käämissä virta voi ajautua, jos virtalähde säätää jännitettä, tai anturin lukema voi ajautua lämpötilan mukana. Siksi virta luetaan jokaisen kenttälukeman yhteydessä ja pidetään päällä vain lyhyen aikaa.
 
 ### Yleisiä virheitä
 - a-kohdassa kulmakerroin luetaan mittauspisteistä, jotka ovat lähekkäin, tai suoran jyrkkyys lasketaan yksikössä $\text{mT/A}$ ilman muunnosta teslaksi, jolloin $n$ tulee $1000$ kertaa liian suureksi.
 - b-kohdassa kulmakerroin käännetään väärin päin ($I = kB$) tai tuloksen luotettavuutta ei arvioida, vaikka tulos on mittausalueen ulkopuolella.
-- c-kohdassa nollalukema pidetään satunnaisena virheenä, tai väitetään, että se muuttaa kulmakerrointa.
+- c-kohdassa nollalukemaa pidetään satunnaisena virheenä, tai väitetään, että se muuttaa kulmakerrointa.
 - d-kohdassa virhelähteen nimeämisestä puuttuu sen vaikutus tulokseen tai parannus.
 
 ### Hyväksytään myös
@@ -595,7 +595,7 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 
 ### a)
 **Kysytty:** kytkentäkaavio mittauksesta
-**Kuvaaja:** Piirrosmerkit ovat standardin mukaiset: paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa, mittarit ovat ympyröitä ja muuttuvassa vastuksessa on vino nuoli. Ampeerimittari mittaa virtaa, joten se kytketään sarjaan pariston ja muuttuvan vastuksen kanssa. Volttimittari mittaa jännitettä, joten se kytketään rinnalle muuttuvan vastuksen kanssa (luku *Mittaukset virtapiirissä*).
+**Kuvaaja:** Piirrosmerkit ovat standardin mukaiset: paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa, mittarit ovat ympyröitä ja muuttuvassa vastuksessa on vino nuoli. Ampeerimittari mittaa virtaa, joten se kytketään sarjaan pariston ja muuttuvan vastuksen kanssa. Volttimittari mittaa jännitettä, joten se kytketään muuttuvan vastuksen rinnalle (luku *Mittaukset virtapiirissä*).
 
 <svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis sarjassa pariston ja volttimittarin liitoskohdan välissä." style="max-width:100%;font-size:24px">
   <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
@@ -622,7 +622,7 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 
 ### b)
 **Annettu:** $(I, U)$-taulukko; malli $U = E - R I$; ensimmäinen rivi $(0{,}10\,\text{A};\ 4{,}29\,\text{V})$ ja viimeinen rivi $(0{,}50\,\text{A};\ 3{,}37\,\text{V})$
-**Kysytty:** lähdejännite $E$ ja vastus $R$, joka pienentää jännitettä
+**Kysytty:** lähdejännite $E$ ja resistanssi $R$, joka pienentää jännitettä
 **Periaate:** Malli $U = E - R I$ on suoran yhtälö: kun $U$ esitetään virran $I$ funktiona, kulmakerroin on $-R$ ja suoran arvo virralla nolla on $E$. Pisteisiin sovitetaan suora. Se kulkee tässä ensimmäisen ja viimeisen pisteen kautta, joten kulmakerroin luetaan niistä (luku *Lähdejännite ja sisäinen resistanssi*).
 **Kaava:** $R = -\dfrac{\Delta U}{\Delta I}$ ja $E = U + R I$
 **Muunnokset:** Ei tarvita: suureet ovat jo voltteina ja ampeereina.
@@ -660,7 +660,7 @@ $$ $$
 \end{aligned}
 $$
 **Vastaus:** Pariston sisäinen resistanssi on $1{,}8\,\Omega$ ja b-kohdan tulos on noin $28\,\%$ liian suuri. Erotus on yhdellä desimaalilla, koska $R$ on annettu vain kahdella merkitsevällä numerolla. Prosentti on kahdella merkitsevällä numerolla.
-**Järkevyys:** Ampeerimittarin osuus b-kohdan tuloksesta on $\tfrac{0{,}50}{2{,}3} \approx 22\,\%$, joten sen vaikutus on merkittävä: mittarin $0{,}50\,\Omega$ on yli neljännes pariston omasta resistanssista $1{,}8\,\Omega$. Vanhan pariston resistanssi $1{,}8\,\Omega$ on uutta suurempi, mikä sopii.
+**Järkevyys:** Ampeerimittarin osuus b-kohdan tuloksesta on $\tfrac{0{,}50}{2{,}3} \approx 22\,\%$, joten sen vaikutus on merkittävä: mittarin $0{,}50\,\Omega$ on yli neljännes pariston omasta resistanssista $1{,}8\,\Omega$. Vanhan pariston resistanssi $1{,}8\,\Omega$ on suurempi kuin uuden pariston, mikä on odotettavaa.
 
 ### d)
 **Kysytty:** riittääkö toistaminen, kytkennän muutos ja sen näkyminen aineistossa
@@ -696,7 +696,7 @@ n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
 &\approx 1{,}45
 \end{aligned}
 $$
-**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: kun jokaista lukemaa siirretään $\pm 0{,}5^\circ$ haitallisimmalla tavalla, $n$ vaihtelee välillä noin $1{,}37\text{–}1{,}54$, joten epävarmuus on noin $\pm 0{,}08$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten.
+**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: kun jokaista lukemaa siirretään $\pm 0{,}5^\circ$ haitallisimmalla tavalla, $n$ vaihtelee välillä noin $1{,}37\text{–}1{,}54$, joten epävarmuus on noin $\pm 0{,}08$. Välitulos $1{,}45$ pidetään mukana d-kohdan vertailua varten.
 **Järkevyys:** Taitekerroin on suurempi kuin $1$, koska valo kulkee levyssä ilmaa hitaammin, ja noin $1{,}5$ on tavallinen muovin arvo.
 
 ### b)
@@ -748,7 +748,7 @@ $$ $$
 &= 0{,}32\,\%
 \end{aligned}
 $$
-**Vastaus:** $\varepsilon(20^\circ) \approx 2{,}4\,\%$ ja $\varepsilon(70^\circ) \approx 0{,}32\,\%$. Kaksi merkitsevää numeroa, koska tulokulmat $20^\circ$ ja $70^\circ$ on annettu kahdella numerolla. Epävarmuuden $0{,}5^\circ$ arvio on karkea, joten kaksi numeroa kertovat lähinnä suhteen $7{,}5$. Suurella kulmalla epävarmuus on noin $7{,}5$ kertaa pienempi, joten mittaus on tarkempi.
+**Vastaus:** $\varepsilon(20^\circ) \approx 2{,}4\,\%$ ja $\varepsilon(70^\circ) \approx 0{,}32\,\%$. Kaksi merkitsevää numeroa, koska tulokulmat $20^\circ$ ja $70^\circ$ on annettu kahdella numerolla. Epävarmuuden $0{,}5^\circ$ arvio on karkea, joten kaksi numeroa kertovat lähinnä suhteen $7{,}5$. Pienellä kulmalla epävarmuus on noin $7{,}5$-kertainen suureen kulmaan verrattuna, joten mittaus on tarkempi suurella kulmalla.
 **Järkevyys:** Kulman sini kasvaa jyrkästi pienillä kulmilla ja hitaasti suurilla, joten sama lukemisvirhe on suhteessa suurempi, kun kulma on pieni. Mittausalue valitaan siis pääosin suurille tulokulmille. Aivan lähellä $90^\circ$ säde kulkee pinnan suuntaisesti ja sen suunta on vaikea lukea, joten ääripäätä ei käytetä.
 
 ### d)
@@ -766,13 +766,13 @@ n &= \dfrac{\sin 70^\circ - \sin 20^\circ}{\sin 39^\circ - \sin 13^\circ} \\
 \end{aligned}
 $$
 **Vastaus:** Korjattu taitekerroin on $n \approx 1{,}48$. Virhe oli systemaattinen ja vei tulosta alaspäin: korjaamaton $1{,}45$ oli noin $2{,}6\,\%$ liian pieni ja korjattu on enää noin $0{,}8\,\%$ alle valmistajan arvon $1{,}49$. Toistaminen ei poistaisi virhettä, koska se on joka kerta sama. Se estetään tarkistamalla nollakohta ennen mittausta lähettämällä säde pitkin normaalia ja vähentämällä lukema kaikista kulmista tai asettamalla kiekko uudelleen.
-**Järkevyys:** Korjattu tulos on lähempänä valmistajan arvoa, ja jäljelle jäävä ero $0{,}01$ on kulmien kokonaislukulukemien tarkkuuden luokkaa.
+**Järkevyys:** Korjattu tulos on lähempänä valmistajan arvoa, ja jäljelle jäävä ero $0{,}01$ on samaa luokkaa kuin epävarmuus, joka syntyy kulmien lukemisesta kokonaisina asteina.
 
 ### Yleisiä virheitä
 - a-kohdassa kulmat mitataan pinnasta eikä normaalista, tai $n$ lasketaan kulmien suhteena $\alpha_1 : \alpha_2$ eikä sinien suhteena.
 - b-kohdassa taittunut säde piirretään normaalista poispäin tai samalle puolelle kuin tuleva säde, ja normaali puuttuu.
-- c-kohdassa epävarmuus jätetään asteiksi laskematta radiaaneiksi, tai todetaan, että pienellä kulmalla mittaus on tarkempi.
-- d-kohdassa kulmakiekon virhe pidetään satunnaisena tai vähennetään vain toisesta kulmasta.
+- c-kohdassa epävarmuus jätetään asteiksi eikä muunneta radiaaneiksi, tai todetaan, että pienellä kulmalla mittaus on tarkempi.
+- d-kohdassa kulmakiekon virhettä pidetään satunnaisena tai se vähennetään vain toisesta kulmasta.
 
 ### Hyväksytään myös
 - a-kohdassa $n$ välillä $1{,}43\text{–}1{,}47$, kun sinit on pyöristetty eri tavalla.

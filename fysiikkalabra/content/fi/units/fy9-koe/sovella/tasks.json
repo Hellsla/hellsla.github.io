@@ -5,8 +5,8 @@
    "id": "fy9-koe-s1",
    "title": "Pyörällä vaaralle",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
-   "text": "Pyöräilijä nousee vaaran laelle vievää tietä. Pyöräilijän ja pyörän yhteinen massa on $82{,}0\\,\\text{kg}$. Tien pituus on $1{,}20\\,\\text{km}$, ja sen aikana korkeus kasvaa $45{,}0\\,\\text{m}$. Pyöräilijän urheilukello näyttää nousun kestoksi $4\\,\\text{min}\\ 30\\,\\text{s}$, ja nopeus pysyy koko nousun ajan suunnilleen samana. Ilmanvastus ja renkaiden vierimisvastus vastustavat liikettä yhteensä keskimäärin $18\\,\\text{N}$:n voimalla. Lihasten hyötysuhde on noin $22\\,\\%$: niin suuri osa ravinnosta saadusta energiasta muuttuu polkimia pyörittäväksi työksi.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
+   "text": "Pyöräilijä nousee vaaran laelle vievää tietä. Pyöräilijän ja pyörän yhteinen massa on $82{,}0\\,\\text{kg}$. Tien pituus on $1{,}20\\,\\text{km}$, ja sen matkalla korkeus kasvaa $45{,}0\\,\\text{m}$. Pyöräilijän urheilukello näyttää nousun kestoksi $4\\,\\text{min}\\ 30\\,\\text{s}$, ja nopeus pysyy koko nousun ajan suunnilleen samana. Ilmanvastus ja renkaiden vierimisvastus vastustavat liikettä yhteensä keskimäärin $18\\,\\text{N}$:n voimalla. Lihasten hyötysuhde on noin $22\\,\\%$: niin suuri osa ravinnosta saadusta energiasta muuttuu polkimia pyörittäväksi työksi.",
    "parts": [
     {
      "id": "a",
@@ -46,7 +46,7 @@
      "points": 2,
      "text": "Kuinka suuri keskimääräinen teho tarvitaan pelkästään nostamaan pyöräilijä ja pyörä vaaralle?",
      "hints": [
-      "Teho kertoo, kuinka nopeasti energiaa siirretään. Mikä energia ja mikä aika tässä verrataan toisiinsa?",
+      "Teho kertoo, kuinka nopeasti energiaa siirretään. Mikä energia jaetaan millä ajalla?",
       "Keskimääräinen teho on energia jaettuna ajalla: $P = \\dfrac{\\Delta E_\\text{p}}{t}$. Käytä a-kohdan energiaa.",
       "Muunna nousun kesto sekunneiksi ennen sijoittamista, koska teho lasketaan watteina."
      ],
@@ -139,7 +139,7 @@
      "points": 3,
      "text": "Pyöräilijän kaveri sanoo, että nousun jälkeen voi syödä suklaalevyn, jonka energiasisältö on pakkauksen mukaan $2200\\,\\text{kJ}$, koska nousu kuluttaa sen. Arvioi väitettä.",
      "hints": [
-      "Vertaa kahta energiaa: mitä nousu kuluttaa ja paljonko levy sisältää? Mikä tässä pitää laskea ennen kuin väitettä voi arvioida?",
+      "Vertaa kahta energiaa: mitä nousu kuluttaa ja paljonko levy sisältää? Mitä tässä pitää laskea, ennen kuin väitettä voi arvioida?",
       "Vertaa energioita suhteena: $\\dfrac{E_\\text{nousu}}{E_\\text{levy}}$. Mieti myös, mitkä mallin oletukset (vakionopeus, vastusvoima, hyötysuhde) vaikuttavat tulokseen.",
       "Muunna molemmat energiat samaan yksikköön ja laske, kuinka suuri osa levyn energiasta nousuun kuluu. Päätä sitten, tukeeko luku väitettä."
      ],
@@ -177,7 +177,7 @@
    "id": "fy9-koe-s2",
    "title": "Lanka ja sen resistanssi",
    "source": "example",
-   "source_note": "Aineistossa on mittauksen tapaista vaihtelua, mutta se ei ole mittaus.",
+   "source_note": "Aineistossa on samanlaista vaihtelua kuin oikeissa mittauksissa, mutta arvoja ei ole mitattu.",
    "text": "Opiskelijat selvittävät konstantaanilangan resistiivisyyden. Mikrometrillä mitattu langan halkaisija on $d = 0{,}50\\,\\text{mm}$. Lanka kiristetään mittanauhan viereen, ja sen resistanssi $R$ mitataan virtamittarilla ja jännitemittarilla kuudella pituudella $L$ langan päihin kiinnitettyjen pihtien välillä.\n\n| $L\\ (\\text{m})$ | $R\\ (\\Omega)$ |\n|---|---|\n| $0{,}200$ | $0{,}91$ |\n| $0{,}400$ | $1{,}38$ |\n| $0{,}600$ | $1{,}93$ |\n| $0{,}800$ | $2{,}39$ |\n| $1{,}000$ | $2{,}92$ |\n| $1{,}200$ | $3{,}38$ |",
    "parts": [
     {
@@ -194,7 +194,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Konstantaanin resistiivisyys on noin $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, noin 30 kertaa kuparin. Siksi $0{,}2$–$1{,}2\\,\\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\\,\\Omega$, joten se on suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarin erotuskyky; kuparilangalla se olisi vain noin $0{,}02$–$0{,}1\\,\\Omega$."
+       "detail": "Konstantaanin resistiivisyys on noin $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, noin 30-kertainen kuparin resistiivisyyteen verrattuna. Siksi $0{,}2$–$1{,}2\\,\\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\\,\\Omega$, joten se on suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarin erotuskyky; kuparilangalla se olisi vain noin $0{,}02$–$0{,}1\\,\\Omega$."
       },
       {
        "key": "assumptions",
@@ -243,7 +243,7 @@
      "hints": [
       "Mitä suuretta suoran kulmakerroin vastaa lausekkeessa $R = \\rho\\dfrac{L}{A}$?",
       "Suoralle $R = kL + b$ pätee $k = \\dfrac{\\rho}{A}$. Poikkipinta-ala on ympyrän ala $A = \\dfrac{\\pi d^2}{4}$; muunna halkaisija metreiksi.",
-      "Lue suoralta kaksi toisistaan kaukana olevaa pistettä ja laske $k = \\dfrac{\\Delta R}{\\Delta L}$. Käytä suoran pisteitä, älä välttämättä mittauspisteitä."
+      "Lue suoralta kaksi toisistaan kaukana olevaa pistettä ja laske $k = \\dfrac{\\Delta R}{\\Delta L}$. Käytä suoran pisteitä, älä yksittäisiä mittauspisteitä."
      ],
      "answer": {
       "value": 4.89e-07,
@@ -317,7 +317,7 @@
    "id": "fy9-koe-s3",
    "title": "Termospullo",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
    "text": "Termospullossa on kaksi sisäkkäistä lasiseinää. Seinien välistä on poistettu ilma, ja seinien toisiaan kohti olevat pinnat on hopeoitu peilin kaltaisiksi. Pullon suulla on korkki. Retkeilijä kaataa pulloon aamulla $0{,}50\\,\\text{kg}$ teetä, jonka lämpötila on $85{,}0\\,{}^\\circ\\text{C}$, ja sulkee korkin. Kuuden tunnin kuluttua, kello $13.00$, teen lämpötila on $70{,}0\\,{}^\\circ\\text{C}$. Ulkoilman lämpötila on koko ajan noin $20\\,{}^\\circ\\text{C}$. Teen ominaislämpökapasiteetti on sama kuin veden, $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
    "parts": [
     {
@@ -548,7 +548,7 @@
      "points": 3,
      "text": "Arvioi kokeen virhelähteitä ja kerro, miten niiden vaikutusta voi pienentää.",
      "hints": [
-      "Mihin kaikkeen energiamittarin lukemasta voi kulua muuhun kuin veden lämmittämiseen? Mitkä mittaukset ovat epätarkimpia?",
+      "Mihin muuhun kuin veden lämmittämiseen voi kulua mittarin näyttämää energiaa? Mitkä mittaukset ovat epätarkimpia?",
       "Käy läpi jokainen mittaus: massa, lämpötilat ja energia. Arvioi jokaisesta, kuinka suuri osa lukemasta on mittauksen epävarmuutta.",
       "Valitse kolme virhelähdettä ja ehdota jokaiselle toimenpide, jolla virhe pienenee. Mieti myös, vaikuttaako virhe samalla tavalla pieniin ja suuriin vesimääriin."
      ],

@@ -20,7 +20,7 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 Jos yli kolmannes ryhmästä vastaa väärin kysymyksiin 1 tai 3, piirrä ennen Sovella-osaa taululle liukuvan kappaleen ja hidastuvan hissin voimakuviot ja kysy jokaisen voiman aiheuttaja: ”liikkeen voimalla” ei ole aiheuttajaa. Kysymyksen 5 virheet korjautuvat yleensä Sovella-tehtävässä *Perusteltu väite: väkipyörä*.
 
 ## Voimakuviot ja arviointi
-Kokeessa voimakuvion pisteet menetetään puuttuvasta, ylimääräisestä tai väärään suuntaan piirretystä voimasta. Harjoitellessa palaute nimeää jokaisen virheen erikseen. Muistuta, että nopeutta ja kiihtyvyyttä ei piirretä voimiksi ja että komponentit piirretään katkoviivoin.
+Kokeessa voimakuviosta menettää pisteitä, jos voima puuttuu, on ylimääräinen tai osoittaa väärään suuntaan. Harjoitellessa palaute nimeää jokaisen virheen erikseen. Muistuta, että nopeutta ja kiihtyvyyttä ei piirretä voimiksi ja että komponentit piirretään katkoviivoin.
 
 ## Parityö
 - Tutki: toinen lukee kuvaajasta ja sanoo ääneen, toinen piirtää voimakuvion; vaihdetaan rooleja Sovella-osan monivalinnoissa.

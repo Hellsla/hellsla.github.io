@@ -1,10 +1,10 @@
 ## Tuntisuunnitelma (75 min)
 
-- **0–7 min, Pohdinta.** Lue tilanne ääneen. Parit miettivät minuutin, mitä hyvässä vastauksessa on numeron lisäksi, ja kirjaavat kolme asiaa. Kokoa taululle; älä vielä korjaa.
+- **0–7 min, Pohdinta.** Lue tilanne ääneen. Parit miettivät minuutin, mitä hyvässä vastauksessa on luvun lisäksi, ja kirjaavat kolme asiaa. Kokoa taululle; älä vielä korjaa.
 - **7–17 min, Ennusta.** Kuusi lähtötasotehtävää yksin. Katso nopeasti, mihin moni vastasi väärin (yleensä tarkkuus ja kulmakerroin), ja käy ne läpi yhdessä.
 - **17–30 min, Tutki.** Parit pisteyttävät vastaukset A ja B ohjeen mukaan ensin erikseen ja vertaavat sitten. Keskustelkaa, miksi B saa enemmän pisteitä vaikka sen luku on väärä, ja mikä vaihe olisi paljastanut virheen.
 - **30–42 min, Teoriatiivistelmä ja esimerkki.** Käy läpi seitsemän vaihetta ja se, miten mallivastausten otsikot vastaavat niitä, tehtäväsanat ja kuvaajan vaatimukset. Näytä kokeen ohjelmilla, miten kaava kirjoitetaan kaavaeditorilla ja miten kuvaajasta otetaan kuvakaappaus. Esimerkki avataan vaihe kerrallaan: kysy ennen jokaista avausta, mitä seuraavaksi pitää kirjoittaa.
-- **42–62 min, Kertaustesti tunnilla: monivalinnat.** Jokainen tekee kaikkien kahdeksan moduulin monivalintatehtävät (12 kpl, noin minuutti kukin) ja kirjaa väärin menneiden lukujen nimet. Jos aikaa jää, aloitetaan laskutehtävät moduulista FY1.
+- **42–62 min, Kertaustesti tunnilla: monivalinnat.** Jokainen tekee kaikkien kahdeksan moduulin monivalintatehtävät (12 kpl, noin minuutti kukin) ja kirjaa niiden lukujen nimet, joiden tehtävät menivät väärin. Jos aikaa jää, aloitetaan laskutehtävät moduulista FY1.
 - **62–75 min, Tarkista osaamisesi ja exit ticket.** Kolme tarkistusta yksin, exit ticket suullisesti tai paperilla.
 
 **Kotona.** Kertaustestin 12 laskutehtävää ratkaistaan vihkoon täydellisesti seitsemän vaiheen mukaan (noin 3–4 min kukin) ennen seuraavaa tuntia. Pitkät esimerkkitehtävät (Tehtävät) tehdään kurssin aikana, yksi kerrallaan, itsearviointi pisteytysohjeella.

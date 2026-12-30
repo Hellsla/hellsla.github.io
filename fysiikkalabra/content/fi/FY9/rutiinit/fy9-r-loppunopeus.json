@@ -57,7 +57,7 @@
  },
  "virheet": {
   "ln-ms-ilman-v0": "Alkunopeus puuttuu. Kiihtyvyys kertoo vain nopeuden muutoksen, joten se pitää yhdistää alkunopeuteen.",
-  "ln-ms-ilman-t": "Aika puuttuu kiihtyvyyden kertoimena. Nopeuden muutos on kiihtyvyys kertaa aika.",
+  "ln-ms-ilman-t": "Kiihtyvyyttä ei ole kerrottu ajalla. Nopeuden muutos on kiihtyvyys kertaa aika.",
   "ln-levosta-jako": "Kiihtyvyyttä ei jaeta ajalla. Nopeuden muutos on kiihtyvyys kertaa aika.",
   "ln-levosta-puolet": "Kerroin $\\tfrac12$ kuuluu kuljetun matkan kaavaan, ei nopeuden kaavaan.",
   "ln-jarrutus-etumerkki": "Jarrutuksessa nopeus pienenee. Nopeuden muutos vähennetään alkunopeudesta, ei lisätä siihen.",

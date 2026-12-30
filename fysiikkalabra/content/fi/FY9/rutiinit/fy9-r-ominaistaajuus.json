@@ -42,7 +42,7 @@
    "kysymys": "Laske putken perustaajuus.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
-    "**Periaate.** Suljetussa päässä on solmu ja avoimessa kupu. Perustaajuudella putkeen mahtuu neljännes aallonpituutta, joten $\\lambda=4L$.",
+    "**Periaate.** Suljetussa päässä on solmu ja avoimessa kupu. Perustaajuudella putkeen mahtuu neljännes aallonpituudesta, joten $\\lambda=4L$.",
     "**Kaava.** $f_1=\\dfrac{v}{4L}$",
     "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
     "**Sijoitus.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 4\\cdot{{l}}\\,\\text{m} }$",

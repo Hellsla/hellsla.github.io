@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 0dad9e3caf75a0d9
+CONTENT-HASH: 77bc36b7e521b397
 
-Delta review (23.12.2026) of the added accepted answer in s1 c, the s7 c detail, the slope-uncertainty icon of the recognition chart (error bars, two lines) and its description; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,8 @@ None.
 None.
 
 ## Checked
-- 360 px captures, theory card (recognition chart, labels in English), tasks s1 and s7 opened; new bullet and 1.22/30.0 read naturally and render.
+- Read all 3 changed en rows outside the task bank in the old/new list (inquiry 1, Sovella 1, unit.md 1): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No en capture of this unit opened: judged from the list only, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

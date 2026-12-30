@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5a9fadec88faa789
+CONTENT-HASH: 3ad5d9ee14f4e713
 
-Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta 0bdb018c: piiri-kuva (assets-kuva; sarjapiiri yhtenäinen, laput selviä) ja s2 b:n aikarivi 1,387 h; haku vanhasta 1,39 h:sta.
-- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+- Read all 2 changed en rows outside the task bank in the old/new list (Sovella 2): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- Opened the en sample capture(s) of this unit at 1280 px: rendering, wrapping and maths of the sampled sentences; the other rows from the list only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

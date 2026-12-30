@@ -483,10 +483,10 @@
       "title": "3. Selitä",
       "prompt": "Kaupungin yhteistuotantovoimala tuottaa sekä sähköä että kaukolämpöä. Kaukolämpö on kuumaa vettä, joka lämmittää taloja. Voimalan kokonaishyötysuhde on $88\\,\\%$ ja sähköhyötysuhde $30\\,\\%$. Valtuutettu sanoo: ”Lauhdevoimalan hyötysuhde on vain $40\\,\\%$, joten yhteistuotanto on yli kaksi kertaa parempi tapa tuottaa sähköä.” Arvioi väite. Selitä, mistä hyötysuhteiden ero johtuu. Selitä myös, miksi lukuja ei voi verrata suoraan.",
       "criteria": [
-        "Vastaus kertoo, että kokonaishyötysuhteessa hyödyksi lasketaan sekä sähkö että kaukolämpö. Lauhdevoimalassa hyödyksi lasketaan vain sähkö.",
-        "Vastaus kertoo, että lauhdevoimalassa lauhduttimen lämpö menee hukkaan. Yhteistuotannossa sillä lämmitetään kaukolämpövettä.",
-        "Vastaus vertaa sähköhyötysuhteita: yhteistuotannon $30\\,\\%$ on jopa pienempi kuin lauhdevoimalan $40\\,\\%$.",
-        "Vastaus perustelee, että sähkö on arvokkaampaa kuin kaukolämpö. Siksi väite ”kaksi kertaa parempi” ei pidä paikkaansa sähkön kohdalla."
+        "Kerroin, että kokonaishyötysuhteessa hyödyksi lasketaan sekä sähkö että kaukolämpö. Lauhdevoimalassa hyödyksi lasketaan vain sähkö.",
+        "Kerroin, että lauhdevoimalassa lauhduttimen lämpö menee hukkaan. Yhteistuotannossa sillä lämmitetään kaukolämpövettä.",
+        "Vertasin sähköhyötysuhteita: yhteistuotannon $30\\,\\%$ on jopa pienempi kuin lauhdevoimalan $40\\,\\%$.",
+        "Perustelin, että sähkö on arvokkaampaa kuin kaukolämpö. Siksi väite ”kaksi kertaa parempi” ei pidä paikkaansa sähkön kohdalla."
       ],
       "model": "Väite ei pidä paikkaansa. Yhteistuotannon $88\\,\\%$ on kokonaishyötysuhde. Siinä hyödyksi lasketaan sekä sähkö ($30\\,\\%$ polttoainetehosta) että kaukolämpö ($58\\,\\%$). Lauhdevoimalan $40\\,\\%$ on pelkkä sähköhyötysuhde. Ero johtuu lauhduttimen lämmöstä. Lauhdevoimalassa lämpö siirtyy mereen tai järveen hukkalämpönä. Yhteistuotannossa sillä lämmitetään kaukolämpövettä. Samasta polttoaineesta yhteistuotanto tuottaa sähköä jopa vähemmän, koska höyry lauhdutetaan eli muutetaan vedeksi korkeammassa lämpötilassa. Sähkö ja lämpö eivät myöskään ole yhtä arvokkaita. Sähköllä voi tehdä mitä tahansa, ja sitä voi siirtää kauas. Kaukolämpö sopii vain lämmitykseen lähellä voimalaa. Yhteistuotanto on siis tehokas tapa tuottaa sähköä *ja* lämpöä, kun lämpöä tarvitaan. Se ei kuitenkaan ole kaksi kertaa parempi sähkön tuottaja.",
       "practice": "Kertaa yhteistuotanto ja kokonaishyötysuhde luvussa [*Energiantuotanto ja voimalaitosten hyötysuhde*](fy3-15.html)."

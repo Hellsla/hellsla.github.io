@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c699eccb29fe1639
+CONTENT-HASH: db633ecdbce721e9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (Given, conversions); shared page generator, being fixed elsewhere.
+None.
 
 ## Checked
-- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy, both variants (6). J/(kg·K) and kJ/(kg·K) render black; no red macro, clipping or broken formula. "joulejen" and the basin context read correctly. Feedback strings checked in the diff only.
+- Read 4 changed rows (fi, fi-easy): variantit/lampomaara-kj/ratkaisu/6; variantit/lampomaara-vesi-g/ratkaisu/3; variantit/lampomaara-vesi-g/tilanne/keitto; virheet/lampomaara-kj-ei-kilo.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

@@ -522,7 +522,7 @@
         "**Reading the graph:** the bar of wind power shows $20.2\\,\\text{TWh}$.",
         "**Principle:** A share is the part divided by the whole: $\\dfrac{E_\\text{wind}}{E_\\text{total}}$.",
         "**Substitution:** $\\dfrac{20.2\\,\\text{TWh}}{79.9\\,\\text{TWh}} = 0.253 = 25.3\\,\\%$.",
-        "**Sanity check:** The bar of wind power is a little shorter than that of nuclear power and about a quarter of the whole."
+        "**Sanity check:** The bar of wind power is about two thirds of that of nuclear power and about a quarter of the whole."
       ]
     },
     {

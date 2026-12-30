@@ -1406,7 +1406,7 @@
           "text": "According to the press release, the heat of the bedrock comes from radioactive decay. Explain how decay heats the rock.",
           "criteria": [
             {
-              "text": "Decay releases energy, which is the kinetic energy of particles and radiation.",
+              "text": "Decay releases energy, which is the kinetic energy of particles and the energy of gamma radiation.",
               "tag": "concept",
               "points": 1
             },

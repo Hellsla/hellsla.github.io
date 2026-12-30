@@ -10,7 +10,7 @@
    "kysymys": "Laske kaasun paine männän alla yksikössä $\\text{kPa}$. Männän oma massa jätetään huomiotta.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $A={{A}}\\,\\text{cm}^{2}$, $p_0={{p0}}\\,\\text{kPa}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: kaasun paine $p$.",
-    "**Periaate.** Mäntä on levossa, joten kaasun paineen on kannettava sekä ilmanpaine että punnuksen paino.",
+    "**Periaate.** Mäntä on levossa, joten kaasun mäntään kohdistama voima on yhtä suuri kuin ilmanpaineen aiheuttama voima ja punnuksen paino yhteensä.",
     "**Kaava.** $p=p_0+\\dfrac{mg}{A}$",
     "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
     "**Sijoitus.** $p={{p0}}\\,\\text{kPa}+\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0{,}0001 }\\cdot0{,}001\\,\\text{kPa}$",

@@ -354,7 +354,7 @@
           "correct": true
         },
         {
-          "text": "Gravitaatiovoima kohti Maata ja liikkeen suuntainen voima, joka pitää vauhdin.",
+          "text": "Gravitaatiovoima kohti Maata ja liikkeen suuntainen voima, joka pitää vauhdin yllä.",
           "feedback": "Vauhti säilyy eli pysyy samana ilman voimaa. Ympyräradalla gravitaatio on kohtisuorassa nopeutta vastaan. Siksi se ei muuta vauhtia. Se kääntää nopeuden suuntaa. Kertaa luvussa *Satelliitit ja planeetat ympyräradalla*."
         },
         {
@@ -546,10 +546,10 @@
       "title": "3. Selitä",
       "prompt": "Kaksi satelliittia kiertää Maata ympyrärataa samalla korkeudella. Toisen massa on $100\\,\\text{kg}$ ja toisen $3000\\,\\text{kg}$. Raskaampaan satelliittiin vaikuttaa $30$-kertainen gravitaatiovoima. Selitä Newtonin toisen lain ja gravitaatiolain avulla, miksi satelliittien ratanopeudet ovat silti yhtä suuret. Kerro myös, miten ratanopeus muuttuu, jos satelliitti siirretään kauemmas Maasta.",
       "criteria": [
-        "Vastaus toteaa, että gravitaatiovoima on satelliitin ainoa voima. Siksi se on kokonaisvoima, joka osoittaa Maan keskipisteeseen.",
-        "Vastaus kirjoittaa liikeyhtälön $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$.",
-        "Vastaus perustelee, että satelliitin massa supistuu. Siksi $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ ei riipu massasta: suurempi massa tarvitsee suuremman voiman, jotta se kääntyy.",
-        "Vastaus toteaa, että kauempana ratanopeus on pienempi, koska $v$ on kääntäen verrannollinen säteen neliöjuureen."
+        "Totesin, että gravitaatiovoima on satelliitin ainoa voima. Siksi se on kokonaisvoima, joka osoittaa Maan keskipisteeseen.",
+        "Kirjoitin liikeyhtälön $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$.",
+        "Perustelin, että satelliitin massa supistuu. Siksi $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ ei riipu massasta: suurempi massa tarvitsee suuremman voiman, jotta se kääntyy.",
+        "Totesin, että kauempana ratanopeus on pienempi, koska $v$ on kääntäen verrannollinen säteen neliöjuureen."
       ],
       "model": "Valitaan kappaleeksi satelliitti. Siihen vaikuttaa vain Maan gravitaatiovoima $F = \\gamma\\tfrac{Mm}{r^2}$, joka osoittaa Maan keskipisteeseen. Gravitaatiovoima on siis kokonaisvoima. Tasaisessa ympyräliikkeessä Newtonin toisen lain mukaan $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$. Raskaampaan satelliittiin vaikuttaa $30$-kertainen voima. Sen kääntämiseen ympyräradalle tarvitaan kuitenkin myös $30$-kertainen voima. Tarvittava voima $m\\tfrac{v^2}{r}$ on nimittäin verrannollinen massaan.\n\nMassa $m$ supistuu yhtälöstä. Ratanopeudeksi jää $v = \\sqrt{\\tfrac{\\gamma M}{r}}$. Se riippuu vain Maan massasta ja radan säteestä. Jos satelliitti siirretään kauemmas, $r$ kasvaa ja ratanopeus pienenee. Esimerkiksi nelinkertaisella säteellä ratanopeus on puolet. Tulos pätee, kun satelliitti on paljon kevyempi kuin Maa ja rata on ympyrä.",
       "practice": "Kertaa ratanopeuden johtaminen ja massan supistuminen luvussa [*Satelliitit ja planeetat ympyräradalla*](fy5-6.html). Kertaa gravitaatiolaki luvussa [*Kappaleiden välinen gravitaatiovoima*](fy5-5.html)."

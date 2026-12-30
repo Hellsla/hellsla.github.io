@@ -30,7 +30,7 @@
     },
     {
      "text": "Rinteen pinnan materiaali",
-     "feedback": "Pinnan materiaali pidetään samana. Muutettavaa muuttujaa vaihdetaan vain yksi."
+     "feedback": "Pinnan materiaali pidetään samana. Kokeessa muutetaan vain yhtä muuttujaa."
     }
    ],
    "ratkaisu": [
@@ -507,7 +507,7 @@
    "ratkaisu": [
     "**Periaate:** Sähkövirta kulkee vain suljetussa piirissä pariston plusnavasta miinusnapaan.",
     "**Tarkastus:** Kaaviossa lampun kumpikin pää on yhdistetty pariston plusnapaan. Miinusnavan johto päättyy tyhjään.",
-    "**Päätelmä:** Lampun yli ei ole jännitettä eikä virtaa, joten se ei pala. Korjaus: yhdistä lampun toinen pää miinusnapaan."
+    "**Päätelmä:** Lampun yli ei ole jännitettä eikä sen läpi kulje virta, joten se ei pala. Korjaus: yhdistä lampun toinen pää miinusnapaan."
    ]
   },
   {
@@ -838,7 +838,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Suora syntyy, kun pystyakselin suure on vaaka-akselin suureen kerrannainen: $y = kx$.",
+    "**Periaate:** Suora syntyy, kun pystyakselin suure on suoraan verrannollinen vaaka-akselin suureeseen: $y = kx$.",
     "**Päätelmä:** Valitaan $y = s$ ja $x = t^2$. Silloin $s = \\tfrac{g}{2}\\,x$, kulmakerroin on $k = \\tfrac{g}{2}$ ja $g = 2k$."
    ]
   },
@@ -1022,7 +1022,7 @@
    ],
    "ratkaisu": [
     "**Lukeminen:** nopeus kasvaa tasaisesti arvosta $2{,}0\\,\\text{m/s}$ arvoon $7{,}0\\,\\text{m/s}$ ajassa $5{,}0\\,\\text{s}$.",
-    "**Periaate:** $(t, v)$-kuvaajan ja aika-akselin väliin jäävä pinta-ala on kuljettu matka. Kuvio on suorakulmainen trapetsi: $s = \\dfrac{v_1 + v_2}{2}\\,t$.",
+    "**Periaate:** $(t, v)$-kuvaajan ja aika-akselin väliin jäävä pinta-ala on kuljettu matka. Kuvio on suorakulmainen puolisuunnikas: $s = \\dfrac{v_1 + v_2}{2}\\,t$.",
     "**Sijoitus:** $s = \\dfrac{2{,}0\\,\\text{m/s} + 7{,}0\\,\\text{m/s}}{2} \\cdot 5{,}0\\,\\text{s} = 22{,}5\\,\\text{m}$.",
     "**Järkevyys:** Keskinopeus $4{,}5\\,\\text{m/s}$ ajassa $5{,}0\\,\\text{s}$ antaa saman matkan."
    ]

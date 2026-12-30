@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3b1ffff2fe18533c
+CONTENT-HASH: 5171d3df96a56405
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(ei ole)
+None.
 
 ## Polish
-- fi-easy: "vetopyörien kautta" on vaikea ilmaus kielenoppijalle; esim. "Tie työntää kuorma-autoa eteenpäin voimalla" riittäisi.
-- Aiemmat Polish-kohdat (palautteiden kaava, "vastustaa" fi-easyssä) ennallaan.
+None.
 
 ## Checked
-- Delta: "kuorma"-tilanteessa työntäjä on nyt tie vetopyörien kautta (fi, fi-easy, en): fysikaalisesti oikein, virke selkeä, $F_1$ ja $F_2$ sekä suunta ennallaan.
-- Delta (en): "The road pushes a lorry forwards through its driving wheels with a force of …" reads naturally; meaning unchanged.
+- 11 changed template rows read.
+- symbol-naming sentences and unknown-force feedback read.

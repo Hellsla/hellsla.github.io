@@ -20,7 +20,7 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 5, käy liikemäärän ja liike-energian ero läpi taululla ennen Tutki-tehtävää: kaksi samanlaista kärryä tarttuu yhteen, liikemäärä jakautuu kaksinkertaiselle massalle, ja liike-energia puolittuu. Tutki-tehtävä korjaa tämän virheen yleensä numeroilla. Kysymyksen 3 virheisiin (”kitka kuluttaa energiaa”) palataan Sovella-laskussa *Pyöräilijä alamäessä*.
 
 ## Parityö
-- Tutki: toinen laskee liikemäärät, toinen liike-energiat; vaihdetaan törmäyksen välein ja verrataan lopuksi.
+- Tutki: toinen laskee liikemäärät, toinen liike-energiat; tehtäviä vaihdetaan jokaisen törmäyksen jälkeen ja verrataan lopuksi.
 - Sovella-monivalinnat: kumpikin valitsee ensin itse ja perustelee vasta sitten parilleen. Vastataan vasta, kun pari on samaa mieltä.
 - Pitkässä tehtävässä *Katoaako liikemäärä?* (raportin arviointi) parit voivat kirjoittaa c-kohdan koesuunnitelman yhdessä ja arvioida sen toisen parin kanssa pisteytyksellä.
 

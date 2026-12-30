@@ -22,7 +22,7 @@
   "hp-vesi": {
    "tilanne": {
     "allas": "Uima-altaan veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$. Altaan pohja on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
-    "meri": "Sukeltaja on meressä. Merivedessä tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja sukeltaja on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "meri": "Sukeltaja on meressä. Meriveden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja sukeltaja on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "jarvi": "Mittalaite on laskettu järveen. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja laite on syvyydellä $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Laske veden hydrostaattinen paine kyseisellä syvyydellä yksikössä $\\text{kPa}$.",

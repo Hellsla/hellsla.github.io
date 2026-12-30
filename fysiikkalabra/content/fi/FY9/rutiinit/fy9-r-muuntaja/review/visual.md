@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: dd53c22c4603d813
+CONTENT-HASH: b4edfdff29d59f49
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
-- new situation and significant-figure wording; i2 and u1 at 390 px in all three languages.
+- Read 2 changed rows (fi, fi-easy): virheet/u1-kaanteinen; virheet/u2-kaanteinen.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

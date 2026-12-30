@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 91ebe7d3dff74f73
+CONTENT-HASH: f65dda39e429724e
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- Only the answer tolerance changed (diff, three languages); questions unchanged. The wider limits accept the reasonable rounded or graph-read answers the audit lists.
+- 16 changed bank rows (all languages) read; choices, keys and values unchanged per brief.
+- p-23 proportionality statement, p-3, p-25 feedbacks and p-28 trapezoid term read.
