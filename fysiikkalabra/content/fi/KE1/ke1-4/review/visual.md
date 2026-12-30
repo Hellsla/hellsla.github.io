@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d3e7a8520dd6fdb0
+CONTENT-HASH: ed95c2c36aaa3658
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-2 — three stacked photos cut the metals text into one-sentence paragraphs — two photos side by side, or the text in one paragraph followed by the photos.
-- [Minor] theory-1280-2 — two nearby paragraphs open with "Metallien ja epämetallien" — the second could read "Näiden välinen raja piirretään usein porrasviivana."
+- [Minor] hero (intro-1280, fig-1-390) — the upper zoom line now runs behind the grid and seems to start a few cells right of the highlighted Na cell — start the visible line above the grid or from the Na frame's corner without crossing cells.
+- [Minor] theory, metals section — stacked photos still cut the text into one-sentence paragraphs — group the photos.
 
 ## Checked
-- Delta: theory-1280-2 (rajalla sentence, "Alla olevassa kaaviossa"), theory-1280-5 (natrium sentence, layout intact), stage-tutki-390-4 (Koe 4 source line).
-- Koe 3 "käyttäkää" verified from the diff.
-- Round 2 polish on "Niiden" and "käytä" is fixed.
+- Delta: fig-1-390 and intro-1280 (opening illustration), open-tarkista-1280-2 (answer sentence, Cs explanation task), stage-tutki-390-3 (Koe 3 safety text, teacher-approved wording, renders cleanly; Koe 4 opening).
+- From the diff: "Kokeen 4 taulukossa on havaintoja reaktioista.", "jaksossa" wording.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,7 +1,7 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
-2026-12-30T14:47Z	ke1-4	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	2852230	56	23182	2391880	437112	164847	25	2266	42		1.8031	transcript	3177cf3055f4
-2026-12-30T14:47Z	ke1-4	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	4436965	54	72541	3917704	446666	238492	27	1568	38		2.6257	transcript	f70c34b11f80
-2026-12-30T14:47Z	ke1-4	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	3207509	44	27686	2607247	572532	224569	20	2278	82		2.2297	transcript	776834c0800d
-2026-12-30T14:47Z	ke1-4	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	3154072	40	28047	2520741	605244	223895	18	2266	31		4.0915	transcript	006730ef9f88
-2026-12-30T14:47Z	ke1-4	KE1	developer	develop	claude-sonnet-5-6	medium	fix	2	5075599	66	48616	4611332	415585	216057	32	1981	50		2.4475	transcript	d773a2c0b1d2
-2026-12-30T14:47Z	ke1-4	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	3	7226091	77	23755	7013478	188781	248393	40	4518	45		2.3955	transcript	a8c5b84d2c71
+2026-12-30T15:23Z	ke1-4	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	3708471	68	25565	3078438	604400	174014	30	4406	49		2.3825	transcript	3177cf3055f4
+2026-12-30T15:23Z	ke1-4	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	4436965	54	72541	3917704	446666	238492	27	1568	38		2.6257	transcript	f70c34b11f80
+2026-12-30T15:23Z	ke1-4	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	4145050	54	31118	3309079	804799	239850	24	4379	91		2.9851	transcript	776834c0800d
+2026-12-30T15:23Z	ke1-4	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	4098969	50	31488	3226631	840800	241546	22	4375	36		5.4793	transcript	006730ef9f88
+2026-12-30T15:23Z	ke1-4	KE1	developer	develop	claude-sonnet-5-6	medium	fix	2	7393584	88	57346	6687059	649091	244109	42	4067	64		3.5338	transcript	d773a2c0b1d2
+2026-12-30T15:23Z	ke1-4	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	4	17470368	153	41563	17178719	249933	310259	76	6649	81		4.8514	transcript	a8c5b84d2c71

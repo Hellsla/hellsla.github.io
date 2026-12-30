@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 43e2fc14dadbbeed
+CONTENT-HASH: ef3a31988d7d12b9
 
 ## Blocking
 
@@ -7,7 +7,7 @@ CONTENT-HASH: 43e2fc14dadbbeed
 
 ## Checked
 - Delta since the last PASS only.
-- Fixed: L3-01 solution says "porrasviivan oikealla puolella".
-- L3-03 reworded question, answer and solution read clearly and ask the same reasoning.
-- L2-05 principle and L3-04 solution (symbolic mean first) are easier to follow.
-- L3-02 source line is plain text.
+- "jaksossa" wording is consistent and reads well.
+- Answer lines now state what the number counts.
+- L3-04 solution defines m1 and m2.
+- L3-02 source moved into the chart, still visible and legible.

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 43e2fc14dadbbeed
+CONTENT-HASH: ef3a31988d7d12b9
 
 ## Blocking
 
 ## Polish
-- solutions.md:119 ja 122 (L3-04) — $m_1$ ja $m_2$ ovat nimeämättä — lisää "missä $m_1$ ja $m_2$ ovat naapurien atomimassat".
-- solutions.md:111 (L3-03) — "joten sen voisi … ennustaa": viittaus on epäselvä — "joten jodin voisi".
 
 ## Checked
-- L3-02: lähde nimetään nyt Python-kirjastoksi mendeleev; arvot vastaavat sitä (tarkistettu kierroksella 2).
-- L3-03: uusi sanamuoto, vastaus ja ratkaisu yhtäpitävät; ryhmä 16 ja I²⁻ seuraavat atomimassajärjestyksestä.
-- L3-04: symbolinen keskiarvo lisätty; 73,4 u ja 72,32 u oikein.
-- L2-05: periaate oikein ryhmän 2 metalleille.
-- L3-01: "porrasviivan oikealla puolella" oikein seleenille.
-- Muut tehtävät ja `answers.py` eivät ole muuttuneet kierroksen 2 jälkeen.
+- Muutokset luettu git diffistä; muut tehtävät, ratkaisut ja `answers.py` ovat samat kuin kierroksilla 1–3, joilla koko sarja tarkistettiin ja luvut laskettiin uudelleen.
+- L3-04: $m_1$ ja $m_2$ on nyt nimetty; 73,4 u ja 72,32 u oikein.
+- L3-02: lähde on siirretty tehtävätekstistä kuvaan `t-sulamis`; arvot 181, 98, 64 ja 39 °C vastaavat nimettyä lähdettä.
+- L1-01, L1-04 ja L1-07: vastauslauseet 35 protonia, 5 ulkoelektronia ja 29 elektronia oikein.
+- L1-02, L1-03, L1-05, L2-01 ja L2-07: "jaksossa"-muoto ei muuta sisältöä; yksi oikea vaihtoehto kussakin.

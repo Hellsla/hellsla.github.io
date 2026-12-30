@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d3e7a8520dd6fdb0
+CONTENT-HASH: ed95c2c36aaa3658
 
 ## Blocking
 
 ## Polish
-- inquiry.json:210 — turvallisuusohjeesta puuttuvat toiminta vahingossa ja näytteiden palautus tai jäte (guardrails §7); opettajan päätettävänä. **Valmis turvallisuusteksti vaatii opettajan hyväksynnän ennen julkaisua**; tämä PASS ei anna sitä.
+- inquiry.json:210 ja lesson.md:498 — uusien turvallisuussanojen hyväksyntä on tiedossani vain koordinaattorin välittämänä. `docs/hyvaksynnat.md` sisältää vain suunnitelman hyväksynnän (B 1168: "alkalimetallit veteen vain videolta"), ja lause "Se katsotaan vain videolta" on nyt poistettu — koordinaattori kirjaa opettajan sanat ennen julkaisua. Tämä PASS ei ole turvallisuustekstin hyväksyntä.
 
 ## Checked
-- Kierroksen 2 Blocking-kohta korjattu: Koe 4 nimeää artikkelit Alkali metal ja Potassium. Avasin kummankin kierroksella 2, ja yhdessä ne tukevat taulukkoa.
-- Lisätty lause "Myös natriumin reaktiossa vety voi syttyä" on oikein ja sanoo saman kuin Koe 4.
-- Porrasviivan uusi sanamuoto vastaa kuvaa `luokat`.
-- Muu teksti, simulaatio, kuvat ja luvut eivät ole muuttuneet kierroksen 2 jälkeen (git diff); kierrosten 1 ja 2 tarkistukset ovat voimassa.
-- Ei tarkistettu: atomimassat MAOL-taulukkoon; onko MAFY-taulukkokirjassa jaksollinen järjestelmä (Koe 3 viittaa siihen).
+- Koe 3, uudet lauseet (näytteiden palautus, mureneva näyte): sisällöltään oikein; ne täydentävät aiemmin puuttuneet jäte- ja vahinko-ohjeet. En ehdota muutoksia.
+- "Alkalimetallien ja veden reaktiota ei saa kokeilla itse" on ennallaan; uusi toinen lause viittaa oikein kokeen 4 taulukkoon. En ehdota muutoksia.
+- Selitystehtävä: cesium on ryhmässä 1 jaksossa 6; metalli, yksi ulkoelektroni, ioni +1, reaktiivisempi kuin natrium. Oikein.
+- Vastauslauseet: Ba²⁺ 54 elektronia, lyijy 4 ulkoelektronia. Oikein.
+- Avauskuva: ruudukon luokat ennallaan, korostettu ruutu on natrium ja kuorimalli 2, 8, 1.
+- Muu sisältö ei ole muuttunut (git diff); aiempien kierrosten tarkistukset ovat voimassa.
+- Ei tarkistettu: atomimassat MAOL-taulukkoon; onko MAFY-taulukkokirjassa jaksollinen järjestelmä.
