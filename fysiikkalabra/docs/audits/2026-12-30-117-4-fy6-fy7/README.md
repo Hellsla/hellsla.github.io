@@ -13,10 +13,8 @@ Hyväksyntä: B 1169. Kuvat sivuilta leveyksillä 390 ja 1280 px, kielet fi, en 
 ## Toteutuksen ratkaisut
 
 - Tehtävän 3 a ratkaisu pitää sivun vaiheet (Annettu … Järkevyys). Hyväksytyt virkkeet ovat sellaisinaan kohdissa
-  Periaate, Sijoitus ja Järkevyys; lisäksi virke "Nuolet eivät ole mittakaavassa."
+  Periaate, Sijoitus ja Järkevyys; kuvion alla (kuvion sisällä) lukee "Nuolet eivät ole mittakaavassa." Pisara on pyöreä,
+  sähköisen voiman tunnus on F kuten tekstissä.
 - Pisteytyksen neljä riviä ovat sellaisinaan rastien alla. Rastin teksti on sivun yhteinen minämuotoinen lause
   (kohdat 1–3) tai ennen julkaistu lause (kohta 4).
 - Pitkät laskurivit (1 b, 1 h, fy7-7) on jaettu riveille: sanat, luvut ja yksiköt ennallaan.
-
-Avoin huomio (tieteellinen katselmointi): ratkaisun tekstissä sähköinen voima on $F$, kuviossa $F_\text{s}$
-(englanniksi $F_\text{e}$).

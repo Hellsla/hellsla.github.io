@@ -8,7 +8,7 @@
   "suutinlevy": "nozzle plate",
   "työkappale": "workpiece",
   "k": "cable",
-  "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara suorakulmiona. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F s ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.": "Free-body diagram, arrows not to scale: the paint droplet as a rectangle. Two forces point downwards from the droplet: the long electric force F e and, from the centre, the clearly shorter weight G. Air resistance F d points upwards, and the tip of its arrow touches the droplet from below.",
-  "s": "e",
-  "v": "d"
+  "v": "d",
+  "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.": "Free-body diagram, arrows not to scale: the paint droplet as a small circle. Two forces point downwards from the droplet: the long electric force F and, from the centre, the clearly shorter weight G. Air resistance F d points upwards, and the tip of its arrow touches the droplet from below.",
+  "Nuolet eivät ole mittakaavassa.": "The arrows are not drawn to scale."
 }

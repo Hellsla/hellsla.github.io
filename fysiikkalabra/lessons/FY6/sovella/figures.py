@@ -3,7 +3,7 @@ solutions.md. Three are task figures (the measuring circuit of s1, the lamp circ
 no answer; fy6-s1-graph is the model graph of s1 a. Circuit diagrams with IEC symbols: resistor a rectangle, cell a long
 thin (+) and a short thick (-) plate, lamp a circle with a cross, meters circles with their letter, fuse a rectangle with
 a line through it; conventional current + -> - in violet (#7048e8) as in the other FY6 chapters; field lines green."""
-from fbd import FBD
+from fbd import FBD, BODY
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, HOT, HOT_LIGHT, COLD, GLASS, GOOD, n
 
 CUR = "#7048e8"     # conventional current
@@ -165,15 +165,16 @@ def field3():
 
 # --- fy6-s3 a, model free-body diagram: the droplet in flight; lengths show only which is longest and shortest -----
 def forces3():
-    f = Fig("fy6-s3-forces", 290, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara suorakulmiona. Pisarasta lähtee "
-            "alaspäin kaksi voimaa: pitkä sähköinen voima F s ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v "
-            "osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
-    cx, cy, w, h = 150, 60, 130, 48
-    d = FBD(f, 1, body=(cx, cy, w, h), a_dir=(0, -1))        # forces are drawn lengths, not newtons
-    d.force("F_s", (0, -180), (cx - 36, cy), "electric", tex=r"\overline{F}_\text{s}", lab=(-30, -8))
-    d.force("G", (0, -55), (cx, cy), "gravity", lab=(20, -6))
-    d.force("F_v", (0, 95), (cx + 42, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(30, -8), push=True)
+    f = Fig("fy6-s3-forces", 240, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
+    cx, cy, r, dx = 150, 36, 34, 28
+    f.circle(cx, cy, r, BODY, INK, 2.5)                      # a round droplet; FBD's rectangle is only its bounding box
+    d = FBD(f, 1, body=(cx, cy, 2 * r, 2 * r), a_dir=(0, -1), draw_body=False)        # drawn lengths, not newtons
+    d.force("F", (0, -170), (cx - 15, cy), "electric", lab=(-22, -8))
+    d.force("G", (0, -55), (cx, cy), "gravity", lab=(11, -6))
+    d.force("F_v", (0, 95), (cx + dx, cy + (r * r - dx * dx) ** 0.5), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}",
+            lab=(22, -8), push=True)
     d.draw()
+    f.tex(150, 227, r"\text{Nuolet eivät ole mittakaavassa.}", "middle", INK, size=18, w=300)
     return f.svg()
 
 

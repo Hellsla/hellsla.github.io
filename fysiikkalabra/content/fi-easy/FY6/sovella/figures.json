@@ -7,7 +7,7 @@
   "kV": "kV",
   "suutinlevy": "suutinlevy",
   "työkappale": "työkappale",
-  "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara suorakulmiona. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F s ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.": "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara suorakulmiona. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähkövoima F s ja paljon lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin. Sen nuolen kärki koskettaa pisaraa alhaalta.",
-  "s": "s",
-  "v": "v"
+  "v": "v",
+  "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.": "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähkövoima F ja paljon lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin. Sen nuolen kärki koskettaa pisaraa alhaalta.",
+  "Nuolet eivät ole mittakaavassa.": "Nuolet eivät ole mittakaavassa."
 }
