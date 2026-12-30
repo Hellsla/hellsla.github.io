@@ -39,7 +39,7 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä (23 termiä).
 | superconductor | suprajohde | uusi |
 | oil crisis | öljykriisi | uusi |
 | major radius | isosäde | uusi |
-| minor radius | putken säde | uusi |
+| minor radius | pikkusäde | uusi |
 | energy confinement time | energian koossapitoaika |  |
 | kinetic energy | liike-energia |  |
 | deuterium | deuterium |  |
@@ -73,7 +73,7 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä (23 termiä).
 
 | en | fi | uusi |
 |---|---|---|
-| Member | jäsenosapuoli | uusi |
+| Member | jäsen | uusi |
 | baseline | perussuunnitelma | uusi |
 | tokamak | tokamak |  |
 | coil | käämi |  |

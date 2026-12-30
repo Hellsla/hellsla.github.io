@@ -122,7 +122,7 @@ def plan():
                  [("2016 plan", "first plasma", "2025"), ("2024 plan", "experiments", "?")], w=620, bw=295, bh=250, size=46)()
 
 
-FIGURES = {"hero": hero, "tokamak": tokamak, "size": size, "share": share, "plan": plan, "schedule": own("schedule", (r"+4\ \text{years}",)),
+FIGURES = {"hero": hero, "tokamak": tokamak, "size": size, "share": share, "plan": plan, "schedule": lambda: own("schedule", (r"+4\ \text{years}",))().replace('x="315" y="246.5"', 'x="288" y="246.5"'),
            "offers": cards("fy14ip-kv-of", "Four places offered for ITER: Clarington in Canada, Vandellòs in Spain, Cadarache in France and Rokkasho in Japan.",
                            [("Clarington", "Canada"), ("Vandellòs", "Spain"), ("Cadarache", "France"), ("Rokkasho", "Japan")], w=1100, bw=250, bh=170, size=36),
            "story": cards("fy14ip-kv-st", "Three steps: 1985 Geneva summit, 1987 four partners agree to design together, 2006 ITER Agreement.",

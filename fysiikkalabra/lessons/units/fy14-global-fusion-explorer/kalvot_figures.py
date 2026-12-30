@@ -97,8 +97,8 @@ def panel():
 
 
 def pins():
-    f = Fig("fy14ge-kv-pi", 420, "Map markers with a question mark: in how many countries?", width=800)
-    for x, y in ((200, 200), (400, 130), (600, 230)):
+    f = Fig("fy14ge-kv-pi", 420, "A map marker with a question mark.", width=800)
+    for x, y in ((400, 180),):
         f.add(f'<path d="M{x},{y + 90} C{x - 80},{y - 10} {x - 45},{y - 80} {x},{y - 80} C{x + 45},{y - 80} {x + 80},{y - 10} {x},{y + 90} Z" fill="{BLUE}" stroke="{INK}" stroke-width="5"/>')
         f.circle(x, y - 25, 22, WHITE)
     tex(f, 400, 340, "?", 100, INK, 130, 130)
@@ -130,12 +130,12 @@ def network():
 
 def laser():
     f = Fig("fy14ge-kv-ls", 420, "A laser beam goes into the ring-shaped plasma of the Soviet T-3 tokamak to measure its temperature.", width=900)
-    ring(f, 600, 210, 230, 140, "#ffc9c9", 90)
-    box(f, 20, 170, 160, 90, "#495057", INK, 5)
-    word(f, 100, 215, "laser", 40, WHITE, 150, 60)
-    arrow(f, 180, 215, 385, 215, RED, 10, 34)
-    word(f, 600, 210, "T-3", 54, INK, 200, 80)
-    tex(f, 450, 405, r"\text{about } 10\ \text{million K}", 44, INK, 600, 40)
+    ring(f, 600, 185, 230, 120, "#ffc9c9", 90)
+    box(f, 20, 145, 160, 90, "#495057", INK, 5)
+    word(f, 100, 190, "laser", 40, WHITE, 150, 60)
+    arrow(f, 180, 190, 385, 190, RED, 10, 34)
+    word(f, 600, 185, "T-3", 54, INK, 200, 80)
+    tex(f, 450, 390, r"\text{about } 10\ \text{million K}", 44, INK, 600, 50)
     return f.svg()
 
 

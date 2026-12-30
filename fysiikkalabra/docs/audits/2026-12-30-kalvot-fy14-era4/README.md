@@ -23,4 +23,4 @@ Riippumatonta tiede- tai visuaalista arviota ei ole tehty. Tekijä on katsonut j
 - Sanasto: uudet termit on lisätty `sanasto.json`:n loppuun. Ristiriidassa pidetään molemmat lohkot.
 
 ## Epävarmat suomennokset
-isosäde, putken säde, säätövoima (dispatchable power), vahvistettu tulos, virallinen suunnitelma, jäsenosapuoli (ITER Member), luontoissuorituksena (in kind), tutkimuslaite (facility).
+isosäde, pikkusäde, säätövoima (dispatchable power), vahvistettu tulos, virallinen suunnitelma, jäsen (ITER Member), luontoissuorituksena (in kind), tutkimuslaite (facility).
