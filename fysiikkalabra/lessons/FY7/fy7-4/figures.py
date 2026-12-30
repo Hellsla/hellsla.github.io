@@ -63,7 +63,7 @@ def swing():
 def angle():
     f = Fig("fy74-angle", 340, "Periaatekuva ylhäältä, ei mittakaavassa. Vaakasuorat vihreät kenttäviivat osoittavat "
             "oikealle. Johdin on kulmassa alfa kenttään nähden, ja virta kulkee johdinta pitkin yläoikealle. Kentän "
-            "johdinta vastaan kohtisuora komponentti B sin alfa on piirretty katkoviivalla. Voima osoittaa paperiin päin, mitä "
+            "johtimeen kohtisuora komponentti B sin alfa on piirretty katkoviivalla. Voima osoittaa paperiin päin, mitä "
             "kuvaa risti ympyrän sisällä johtimen keskellä.")
     for y in (60, 120, 180, 240, 300):
         f.line(30, y, 570, y, FIELD, 2)
