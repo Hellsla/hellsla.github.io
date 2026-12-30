@@ -66,3 +66,8 @@ Ranges `git diff b8f21bb1 HEAD -- content` (19 changed lines, HEAD 9f201546) and
 - Fixes after the second batch: all correct, including easy Finnish check-c2 (same correct option) and "näytön askel $0{,}1\,\text{mm}$", which settles my optional remark.
 
 **Outside this delta:** the English feedback of the same fy1-8 choice has always said "how much the result can vary". Same fix if wanted: "tells roughly how far a result can be from the mean, and you can use it".
+
+### Re-check of the third batch
+VERDICT: PASS
+
+fy1-8 inquiry.json:99 is fixed as proposed in Finnish, easy Finnish and English (commit 863fd26d). These are the only changes under `content` and `lessons` since 9f201546, and all three files parse. No finding is open; line 1 (PASS) is the overall verdict for all three batches.
