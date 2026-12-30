@@ -1,0 +1,476 @@
+{
+ "level1": [
+  {
+   "id": "ke1-4-L1-01",
+   "level": 1,
+   "text": "Kuvassa on yhden alkuaineen ruutu. Kuinka monta protonia tämän alkuaineen atomin ytimessä on?",
+   "answer": 35,
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-4/t-ruutu",
+   "core": true,
+   "hints": [
+    "Mikä ruudun luvuista kertoo järjestysluvun?"
+   ]
+  },
+  {
+   "id": "ke1-4-L1-02",
+   "level": 1,
+   "text": "Minkä alkuaineen merkki on $\\ce{K}$?",
+   "answer": "kalium",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "kalium",
+     "feedback": "Oikein: kalium on ryhmän $1$ metalli jaksolla $4$.",
+     "correct": true
+    },
+    {
+     "text": "kalsium",
+     "feedback": "Kalsiumin merkki on $\\ce{Ca}$."
+    },
+    {
+     "text": "krypton",
+     "feedback": "Kryptonin merkki on $\\ce{Kr}$."
+    },
+    {
+     "text": "kupari",
+     "feedback": "Kuparin merkki on $\\ce{Cu}$."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-4-L1-03",
+   "level": 1,
+   "text": "Ruudukossa on pääryhmien jaksot $1$–$4$. Missä ryhmässä ja jaksossa kirjaimella X merkitty alkuaine on?",
+   "answer": "ryhmä $16$, jakso $3$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "ryhmä $16$, jakso $3$",
+     "feedback": "Oikein: sarake kertoo ryhmän ja rivi jakson.",
+     "correct": true
+    },
+    {
+     "text": "ryhmä $3$, jakso $16$",
+     "feedback": "Ryhmä ja jakso ovat vaihtaneet paikkaa. Jakso on vaakarivi."
+    },
+    {
+     "text": "ryhmä $14$, jakso $3$",
+     "feedback": "Laske sarakkeen numero ruudukon yläpuolelta."
+    },
+    {
+     "text": "ryhmä $16$, jakso $4$",
+     "feedback": "Rivinumero on X:n rivin vasemmalla puolella. Se ei ole $4$."
+    }
+   ],
+   "figure": "ke1-4/t-paikka",
+   "core": true,
+   "kind": [
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-4-L1-04",
+   "level": 1,
+   "text": "Strontium $\\ce{Sr}$ on ryhmässä $2$. Kuinka monta ulkoelektronia sen atomilla on?",
+   "answer": 2,
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true
+  },
+  {
+   "id": "ke1-4-L1-05",
+   "level": 1,
+   "text": "Ruudukkoon on merkitty paksu porrasviiva ja kirjaimet A, B ja C. Mikä kirjaimista on epämetallin paikalla?",
+   "answer": "B",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "B",
+     "feedback": "Oikein: B on ryhmässä $16$ porrasviivan oikealla puolella.",
+     "correct": true
+    },
+    {
+     "text": "A",
+     "feedback": "A on ryhmässä $2$. Siellä on metalleja."
+    },
+    {
+     "text": "C",
+     "feedback": "C on ryhmässä $13$ jaksolla $3$, porrasviivan vasemmalla puolella. Siellä on metalli."
+    }
+   ],
+   "figure": "ke1-4/t-portaat",
+   "core": true,
+   "kind": [
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-4-L1-06",
+   "level": 1,
+   "text": "Mikä on ryhmän $17$ alkuaineiden yhteinen nimi?",
+   "answer": "halogeenit",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "halogeenit",
+     "feedback": "Oikein: esimerkiksi kloori ja bromi ovat halogeeneja.",
+     "correct": true
+    },
+    {
+     "text": "jalokaasut",
+     "feedback": "Jalokaasut ovat ryhmässä $18$."
+    },
+    {
+     "text": "alkalimetallit",
+     "feedback": "Alkalimetallit ovat ryhmässä $1$."
+    },
+    {
+     "text": "maa-alkalimetallit",
+     "feedback": "Maa-alkalimetallit ovat ryhmässä $2$."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-4-L1-07",
+   "level": 1,
+   "text": "Kuparin $\\ce{Cu}$ järjestysluku on $29$. Kuinka monta elektronia neutraalissa kupariatomissa on?",
+   "answer": 29,
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true
+  },
+  {
+   "id": "ke1-4-L1-08",
+   "level": 1,
+   "text": "Kuvassa on neutraalin atomin kuorimalli. Missä kohdassa jaksollista järjestelmää alkuaine on?",
+   "answer": "ryhmä $14$, jakso $3$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "ryhmä $14$, jakso $3$",
+     "feedback": "Oikein: kolme kuorta ja neljä ulkoelektronia.",
+     "correct": true
+    },
+    {
+     "text": "ryhmä $4$, jakso $3$",
+     "feedback": "Kun ulkoelektroneja on neljä, ryhmä on $10 + 4$."
+    },
+    {
+     "text": "ryhmä $14$, jakso $4$",
+     "feedback": "Kuorilla on elektroneja vain kolmella kuorella."
+    },
+    {
+     "text": "ryhmä $13$, jakso $3$",
+     "feedback": "Ryhmässä $13$ ulkoelektroneja on kolme. Laske uloimman kuoren elektronit."
+    }
+   ],
+   "figure": "ke1-4/t-kuori-pii",
+   "core": true,
+   "kind": [
+    "reasoning"
+   ]
+  }
+ ],
+ "level2": [
+  {
+   "id": "ke1-4-L2-01",
+   "level": 2,
+   "text": "Kuvassa on neutraalin atomin kuorimalli. Mikä väite alkuaineesta pitää paikkansa?",
+   "answer": "Se on halogeeni jaksolla $2$.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Se on halogeeni jaksolla $2$.",
+     "feedback": "Oikein: kaksi kuorta ja seitsemän ulkoelektronia.",
+     "correct": true
+    },
+    {
+     "text": "Se on jalokaasu jaksolla $2$.",
+     "feedback": "Jalokaasun uloin kuori on täysi, eli siinä on kahdeksan elektronia."
+    },
+    {
+     "text": "Se on halogeeni jaksolla $3$.",
+     "feedback": "Kuoria on vain kaksi."
+    },
+    {
+     "text": "Se on maa-alkalimetalli jaksolla $7$.",
+     "feedback": "Seitsemän on ulkoelektronien lukumäärä, ei jakson numero."
+    }
+   ],
+   "figure": "ke1-4/t-kuori-fluori",
+   "core": true,
+   "hints": [
+    "Laske ensin kuoret ja sitten uloimman kuoren elektronit."
+   ],
+   "kind": [
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-4-L2-02",
+   "level": 2,
+   "text": "Fluori, kloori ja bromi ovat ryhmässä $17$. Missä järjestyksessä niiden reaktiivisuus pienenee?",
+   "answer": "$\\ce{F}$, $\\ce{Cl}$, $\\ce{Br}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$\\ce{F}$, $\\ce{Cl}$, $\\ce{Br}$",
+     "feedback": "Oikein: fluori on ylimpänä ja reaktiivisin.",
+     "correct": true
+    },
+    {
+     "text": "$\\ce{Br}$, $\\ce{Cl}$, $\\ce{F}$",
+     "feedback": "Tämä on alkalimetallien suunta. Halogeeneilla reaktiivisuus pienenee alaspäin."
+    },
+    {
+     "text": "$\\ce{Cl}$, $\\ce{F}$, $\\ce{Br}$",
+     "feedback": "Fluori on kloorin yläpuolella, joten se on reaktiivisempi."
+    },
+    {
+     "text": "Kaikki yhtä reaktiivisia.",
+     "feedback": "Saman ryhmän alkuaineet muistuttavat toisiaan, mutta reaktiivisuus muuttuu ryhmässä."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-4-L2-03",
+   "level": 2,
+   "text": "Seleeni $\\ce{Se}$ on ryhmässä $16$. Minkä ionin seleeniatomi tyypillisesti muodostaa?",
+   "answer": "$\\ce{Se^2-}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$\\ce{Se^2-}$",
+     "feedback": "Oikein: seleeni vastaanottaa kaksi elektronia.",
+     "correct": true
+    },
+    {
+     "text": "$\\ce{Se^2+}$",
+     "feedback": "Plusmerkkinen ioni syntyy, kun atomi luovuttaa elektroneja. Seleeniltä puuttuu kaksi elektronia täydestä kuoresta."
+    },
+    {
+     "text": "$\\ce{Se^-}$",
+     "feedback": "Yksi elektroni ei täytä uloimpaa kuorta."
+    },
+    {
+     "text": "$\\ce{Se^6+}$",
+     "feedback": "Kuuden elektronin luovuttaminen on paljon vaikeampaa kuin kahden vastaanottaminen."
+    }
+   ],
+   "core": true,
+   "hints": [
+    "Montako elektronia uloimmalta kuorelta puuttuu kahdeksasta?"
+   ],
+   "kind": [
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-4-L2-04",
+   "level": 2,
+   "text": "Neljän näytteen johtavuuskoe antoi kuvan tulokset. Opiskelija väittää, että kaikki näytteet, joiden kohdalla LED palaa, ovat metalleja. Mikä näyte antaa syyn epäillä väitettä?",
+   "answer": "näyte C",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "näyte C",
+     "feedback": "Oikein: musta ja hauras aine, joka johtaa, voi olla grafiittia.",
+     "correct": true
+    },
+    {
+     "text": "näyte A",
+     "feedback": "Näyte A on kiiltävä ja johtaa, kuten metalli yleensä."
+    },
+    {
+     "text": "näyte B",
+     "feedback": "Näytteessä B LED ei pala, joten se ei voi kumota väitettä."
+    },
+    {
+     "text": "näyte D",
+     "feedback": "Näyte D on kiiltävä ja johtaa, kuten metalli yleensä."
+    }
+   ],
+   "figure": "ke1-4/t-johtavuus",
+   "core": true,
+   "hints": [
+    "Väite koskee vain näytteitä, joiden kohdalla LED palaa."
+   ],
+   "kind": [
+    "data",
+    "experiment"
+   ]
+  },
+  {
+   "id": "ke1-4-L2-05",
+   "level": 2,
+   "text": "Rubidium $\\ce{Rb}$ on ryhmässä $1$ kaliumin alapuolella. Ennusta, miten rubidium reagoi veden kanssa, ja perustele ennusteesi paikan avulla.",
+   "answer": "Rubidium reagoi vielä rajummin kuin kalium, ja syntyy vetykaasua ja emäksinen liuos.",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "reasoning",
+    "model"
+   ]
+  },
+  {
+   "id": "ke1-4-L2-06",
+   "level": 2,
+   "text": "Neon $\\ce{Ne}$ ei juuri muodosta yhdisteitä. Selitä tämä neonin kuorimallin avulla.",
+   "answer": "Neonin uloin kuori on täysi, joten se ei luovuta eikä vastaanota elektroneja.",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "concept",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-4-L2-07",
+   "level": 2,
+   "text": "Opiskelija päättelee näin: ”Grafiitti johtaa sähköä, joten hiili on metalli.” Mikä päättelyssä on vialla?",
+   "answer": "Yksi ominaisuus ei riitä, ja hiili on epämetalli.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Yksi ominaisuus ei riitä, ja hiili on epämetalli.",
+     "feedback": "Oikein: grafiitti johtaa, mutta hiili ei silti ole metalli.",
+     "correct": true
+    },
+    {
+     "text": "Grafiitti ei johda sähköä, joten havainto on väärä.",
+     "feedback": "Grafiitti johtaa sähköä. Virhe on päätelmässä, ei havainnossa."
+    },
+    {
+     "text": "Hiili on metalli, mutta grafiitti ei ole hiiltä.",
+     "feedback": "Grafiitti on hiiltä, ja hiili on epämetalli."
+    },
+    {
+     "text": "Metallit eivät johda sähköä, joten päätelmä kääntyy.",
+     "feedback": "Metallit johtavat sähköä hyvin."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "error",
+    "reasoning"
+   ]
+  }
+ ],
+ "level3": [
+  {
+   "id": "ke1-4-L3-01",
+   "level": 3,
+   "text": "Ruudukosta on peitetty yhden alkuaineen ruutu. Päättele naapureiden avulla, mikä on peitetyn alkuaineen järjestysluku.",
+   "answer": 34,
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-4/t-naapurit",
+   "hints": [
+    "Vierekkäisten ruutujen järjestysluvut kasvavat yhdellä vasemmalta oikealle."
+   ]
+  },
+  {
+   "id": "ke1-4-L3-02",
+   "level": 3,
+   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä (lähde: [Royal Society of Chemistry](https://www.rsc.org/periodic-table)). Arvioi kaavion suunnan perusteella, mikä cesiumin sulamispiste on.",
+   "answer": "noin $30\\,{}^\\circ\\text{C}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "noin $30\\,{}^\\circ\\text{C}$",
+     "feedback": "Oikein: arvot pienenevät alaspäin ja erot kutistuvat.",
+     "correct": true
+    },
+    {
+     "text": "noin $100\\,{}^\\circ\\text{C}$",
+     "feedback": "Arvot pienenevät alaspäin, eivät kasva."
+    },
+    {
+     "text": "noin $180\\,{}^\\circ\\text{C}$",
+     "feedback": "Näin suuri arvo on litiumilla, joka on ryhmän yläpäässä."
+    },
+    {
+     "text": "noin $-100\\,{}^\\circ\\text{C}$",
+     "feedback": "Muutos alkalimetallista seuraavaan on pienentynyt, joten näin suuri hyppy on epätodennäköinen."
+    }
+   ],
+   "figure": "ke1-4/t-sulamis",
+   "hints": [
+    "Miten peräkkäisten pylväiden ero muuttuu?"
+   ],
+   "kind": [
+    "graph",
+    "data"
+   ]
+  },
+  {
+   "id": "ke1-4-L3-03",
+   "level": 3,
+   "text": "Telluurin $\\ce{Te}$ järjestysluku on $52$ ja atomimassa $127{,}6$. Jodin $\\ce{I}$ järjestysluku on $53$ ja atomimassa $126{,}9$. Miksi telluuri on järjestelmässä ennen jodia?",
+   "answer": "Alkuaineet järjestetään järjestysluvun mukaan, ei atomimassan mukaan.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mikä luku ratkaisee paikan järjestelmässä?"
+   ],
+   "kind": [
+    "reasoning",
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-4-L3-04",
+   "level": 3,
+   "text": "Mendelejevin aikaan germaniumia $\\ce{Ge}$ ei vielä tunnettu. Se on piin alapuolella ja tinan yläpuolella. Arvioi germaniumin atomimassa laskemalla piin ($28{,}09$) ja tinan ($118{,}7$) atomimassojen keskiarvo.",
+   "answer": 73.4,
+   "unit": "",
+   "tolerance": 0.01,
+   "hints": [
+    "Keskiarvo on lukujen summa jaettuna kahdella."
+   ],
+   "kind": [
+    "model",
+    "data"
+   ]
+  },
+  {
+   "id": "ke1-4-L3-05",
+   "level": 3,
+   "text": "Hiiltä esiintyy grafiittina ja timanttina. Grafiitti johtaa sähköä, mutta timantti ei. Miksi alkuaineen paikka järjestelmässä ei riitä ennustamaan tätä eroa?",
+   "answer": "Paikka kertoo atomista, mutta ei siitä, miten atomit ovat liittyneet toisiinsa.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning",
+    "model"
+   ]
+  }
+ ]
+}

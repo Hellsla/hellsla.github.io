@@ -5842,7 +5842,8 @@
     "definition": "Yhden atomin massa atomimassayksiköissä (u). Jaksollisen järjestelmän arvo on alkuaineen isotooppien painotettu keskiarvo; moolimassalla (g/mol) on sama lukuarvo, mutta se on eri suure.",
     "lessons": [
       "ke1-7",
-      "ke1-3"
+      "ke1-3",
+      "ke1-4"
     ],
     "see_also": [
       "moolimassa",
@@ -5865,7 +5866,8 @@
     "term": "järjestysluku",
     "definition": "Atomin ytimessä olevien protonien lukumäärä Z. Se määrää, mitä alkuainetta atomi on.",
     "lessons": [
-      "ke1-3"
+      "ke1-3",
+      "ke1-4"
     ],
     "see_also": [
       "massaluku",
@@ -5901,7 +5903,8 @@
     "term": "ulkoelektroni",
     "definition": "Atomin uloimman kuoren elektroni. Ulkoelektronien määrä vaikuttaa suuresti alkuaineen kemialliseen käyttäytymiseen.",
     "lessons": [
-      "ke1-3"
+      "ke1-3",
+      "ke1-4"
     ],
     "see_also": [
       "elektronikuori"
@@ -5930,6 +5933,78 @@
       "viivaspektri",
       "elektronikuori"
     ],
+    "locked": false
+  },
+  {
+    "term": "jaksollinen järjestelmä",
+    "definition": "Taulukko, jossa alkuaineet ovat järjestysluvun mukaisessa järjestyksessä niin, että samankaltaiset alkuaineet ovat samassa pystysarakkeessa.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "ryhmä",
+    "definition": "Jaksollisen järjestelmän pystysarake. Saman pääryhmän alkuaineilla on yhtä monta ulkoelektronia (poikkeus: helium).",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "jakso",
+    "definition": "Jaksollisen järjestelmän vaakarivi. Jakson numero kertoo, kuinka monella elektronikuorella atomilla on elektroneja.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "alkalimetalli",
+    "definition": "Ryhmän 1 metalli, esimerkiksi litium, natrium tai kalium. Reagoi veden kanssa muodostaen vetyä ja emäksisen liuoksen. Vety ei ole alkalimetalli.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "maa-alkalimetalli",
+    "definition": "Ryhmän 2 metalli, esimerkiksi magnesium tai kalsium. Atomilla on kaksi ulkoelektronia.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "halogeeni",
+    "definition": "Ryhmän 17 alkuaine, esimerkiksi fluori, kloori, bromi tai jodi. Atomilla on seitsemän ulkoelektronia.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "jalokaasu",
+    "definition": "Ryhmän 18 alkuaine, esimerkiksi helium, neon tai argon. Uloin elektronikuori on täysi, joten jalokaasu reagoi huonosti.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "puolimetalli",
+    "definition": "Alkuaine, jonka ominaisuudet ovat metallien ja epämetallien välissä, esimerkiksi pii tai boori.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
     "locked": false
   }
 ]
