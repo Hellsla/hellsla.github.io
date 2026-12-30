@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: d19e1e0875216a81
+VERDICT: FAIL
+CONTENT-HASH: 5823d1e718c24be1
 
 ## Blocking
-(none)
+- [Major] exercises.json, the task of row 206 — "Oppilas ratkaisi tehtävän näin:" still says oppilas although the same task and its solution now say opiskelija (B 1192) — two words for one person inside one question — replace with "Opiskelija ratkaisi tehtävän näin:".
 
 ## Polish
-- [Minor] solutions.md L1-10: italicise the chapter name in "ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet".
+(none)
 
 ## Checked
-- Own 390 px captures from preview/ (built after the edit), solutions opened: L1-10, L2-01, L2-04, L2-05, L2-06, L3-04, L3-05, whole cards.
-- Every solution's force diagrams and graphs at 390 px (contact sheet of element captures): colours, labels, arrows and axes legible, nothing clipped.
-- Packet contact-7 (1280 px) for layout. No KaTeX errors or overflow.
+- batch delta review: rows 195-213 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-6-fi-ex row 210 (mont1.png), fy4-6-fi-ex row 202 (mont2.png); the unchanged "Oppila…" line on the built page (oppm.png, fy4-6).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5

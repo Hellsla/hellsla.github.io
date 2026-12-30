@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4289cd3eb9a1f015
+CONTENT-HASH: e11817edc1cfc4a6
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta review: new exit-ticket item 3 only, with its answer opened, in fy4-8-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
+- batch delta review: rows 710-712 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-8-fi-easy row 711 (mont7.png), fy4-8-fi-easy row 710 (mont7.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

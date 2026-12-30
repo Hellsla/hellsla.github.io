@@ -211,7 +211,7 @@
     {
       "id": "fy4-12-L2-06",
       "level": 2,
-      "text": "Opiskelija ratkaisi seuraavan tehtävän. Tehtävä: pyöräilijä ajaa tasaisella nopeudella $4{,}0\\,\\text{m/s}$ ja on hetkellä $t = 0$ paikassa $12\\,\\text{m}$. Samalla hetkellä paikassa $0$ levossa oleva auto lähtee kiihtyen tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Milloin auto ohittaa pyöräilijän?\n\nOppilaan ratkaisu: ”Ohitushetkellä nopeudet ovat yhtä suuret, joten $a\\,t = v$ ja $t = 4{,}0 : 2{,}0 = 2{,}0\\,\\text{s}$.”\n\nSelitä, mikä opiskelijan ratkaisussa on väärin, ja laske oikea ohitushetki. Vastauslaatikkoon tulee oikea ohitushetki.",
+      "text": "Opiskelija ratkaisi seuraavan tehtävän. Tehtävä: pyöräilijä ajaa tasaisella nopeudella $4{,}0\\,\\text{m/s}$ ja on hetkellä $t = 0$ paikassa $12\\,\\text{m}$. Samalla hetkellä paikassa $0$ levossa oleva auto lähtee kiihtyen tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Milloin auto ohittaa pyöräilijän?\n\nOpiskelijan ratkaisu: ”Ohitushetkellä nopeudet ovat yhtä suuret, joten $a\\,t = v$ ja $t = 4{,}0 : 2{,}0 = 2{,}0\\,\\text{s}$.”\n\nSelitä, mikä opiskelijan ratkaisussa on väärin, ja laske oikea ohitushetki. Vastauslaatikkoon tulee oikea ohitushetki.",
       "kind": [
         "error"
       ],

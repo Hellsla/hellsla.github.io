@@ -56,10 +56,10 @@
   }
  },
  "virheet": {
-  "km-puoli": "Puolikas jäi pois. Kiihtyvän osan ala on kolmio, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
+  "km-puoli": "Puolikas jäi pois. Kiihtyvän osan matka on kolmion ala, ja kolmion ala on puolet kannan ja korkeuden tulosta: $\\dfrac{1}{2}at^2$.",
   "km-nelio": "Aika jäi neliöimättä. Kiihtyvän osan termi on $\\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kerrotaan vielä ajalla.",
   "km-v0": "Alkunopeus puuttuu. Kappaleella on jo alussa nopeus, joten matkaan kuuluu myös suorakulmio $v_0t$.",
-  "kl-puoli": "Puolikas jäi pois. Levosta lähtevän kappaleen matka on kolmion ala, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
+  "kl-puoli": "Puolikas jäi pois. Levosta lähtevän kappaleen matka on kolmion ala, ja kolmion ala on puolet kannan ja korkeuden tulosta: $\\dfrac{1}{2}at^2$.",
   "kl-nelio": "Aika jäi neliöimättä. Matka on $\\dfrac{1}{2}at^2$, jossa aika on toisessa potenssissa.",
   "ka-juuri": "Neliöjuuri puuttuu. Yhtälöstä saadaan $t^2$, ja aika on sen neliöjuuri.",
   "ka-kaksi": "Kerroin 2 puuttuu. Yhtälöstä $s=\\dfrac12at^2$ saadaan $t^2=\\dfrac{2s}{a}$."

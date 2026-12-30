@@ -1,18 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 7c228aac7c37402a
+VERDICT: FAIL
+CONTENT-HASH: 247ab2680f510af1
 
 ## Blocking
-(none)
+- [Major] fy4-r-kiihtyva-matka.json row 659 — "matka on kolmion ala, joten siitä otetaan puolet" reads as half of the triangle area — a student may halve twice — "Puolikas jäi pois. Levosta lähtevän kappaleen matka on $(t, v)$-kuvaajan kolmion ala eli puolet suorakulmion alasta: $\dfrac{1}{2}at^2$."
 
 ## Polish
-- [Minor] `nimi` (all languages) — "Kiihtyvän liikkeen matka" / "Distance…" but variant `aika` asks for time — e.g. "Kiihtyvän liikkeen matka ja aika".
-- [Minor] assets/pics/fy4/rutiini-matka.webp — `v`, `v_0`, `t` labels are small (about 9 px) at 360 px — enlarge if redrawn.
-- [Minor] `alkunopeus` Sijoitus — the row wraps leaving a dangling `\cdot` after `\dfrac12` — break at the `+` instead.
+(none)
 
 ## Checked
-- Hash run at start and end. Preview built (review gate patched) and captured at 360 px in fi, en, fi-easy: alkunopeus, levosta and the new aika; longest instance, one own-error feedback triggered, solution opened.
-- No page overflow (width 360), KaTeX errors or raw markup; the 2 px inline-span differences are rounding.
-- Picture: (t, v) graph (alkunopeus only): rectangle and triangle match the solution; alt describes it.
+- batch delta review: rows 653-659 read for language and typography; card rendered with solution open, no raw LaTeX, KaTeX error or overflow.
+- Opened: solutions-open card of fy4-r-kiihtyva-matka at 390 px, unpublished card rendered from its JSON (scratchpad/kv/rut-kiihtyva-matka.png).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4

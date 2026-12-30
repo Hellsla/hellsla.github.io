@@ -245,7 +245,7 @@
     {
       "id": "fy4-13-L2-07",
       "level": 2,
-      "text": "Kitkattomalla pöydällä on kärry, jonka massa on $2{,}0\\,\\text{kg}$. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa on $0{,}50\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja ilmanvastus jätetään huomiotta.\n\nOppilaan ratkaisu: ”Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Punnukselle $m_2 g - T = m_2 a$. Sijoitin ensimmäisen jälkimmäiseen: $m_2 g - m_1 a = m_2 a$. Siitä ratkaisin $a = \\dfrac{m_2 g}{m_1} = 2{,}5\\,\\text{m/s}^2$.”\n\nEtsi virhe opiskelijan ratkaisusta ja laske oikea kiihtyvyys. Piirrä myös kummankin kappaleen voimakuvio.\n\nVastauslaatikkoon tulee oikea kiihtyvyys.",
+      "text": "Kitkattomalla pöydällä on kärry, jonka massa on $2{,}0\\,\\text{kg}$. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa on $0{,}50\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja ilmanvastus jätetään huomiotta.\n\nOpiskelijan ratkaisu: ”Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Punnukselle $m_2 g - T = m_2 a$. Sijoitin ensimmäisen jälkimmäiseen: $m_2 g - m_1 a = m_2 a$. Siitä ratkaisin $a = \\dfrac{m_2 g}{m_1} = 2{,}5\\,\\text{m/s}^2$.”\n\nEtsi virhe opiskelijan ratkaisusta ja laske oikea kiihtyvyys. Piirrä myös kummankin kappaleen voimakuvio.\n\nVastauslaatikkoon tulee oikea kiihtyvyys.",
       "kind": [
         "error"
       ],

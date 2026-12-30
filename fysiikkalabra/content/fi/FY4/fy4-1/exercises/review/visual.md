@@ -1,15 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: bdcfe0c86a876e60
+VERDICT: FAIL
+CONTENT-HASH: 93c6c606741a9115
 
 ## Blocking
-(none)
+- [Major] exercises.json, the task of row 3 — "Oppilaan ratkaisu: $v = …$" still says oppilas although the same task and its solution now say opiskelija (B 1192) — two words for one person inside one question — replace with "Opiskelijan ratkaisu:".
 
 ## Polish
-- [Minor] for science: solutions.md, 1-14 (L2-05) Järkevyys — the check uses $0{,}605\,\text{m/s}$ although Sijoitus and Vastaus show only $0{,}61\,\text{m/s}$ — show $0{,}606$ or the unrounded slope in Sijoitus, so the reader sees where the value comes from.
+(none)
 
 ## Checked
-- Delta: own captures from preview/ of cards 1-20 (L3-02), 1-14 (L2-05), 1-17 (L2-08), solutions open, 390 px (all read); 1280 px measured only.
-- Changed Järkevyys, graph reading, Sijoitus and precision sentences render; 1-17 graph legible; no .katex-error, no horizontal overflow.
+- batch delta review: rows 1-28 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-1-fi-ex row 28 (mont0.png), fy4-1-fi-ex row 21 (mont0.png); the unchanged "Oppila…" line on the built page (oppm.png, fy4-1).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5

@@ -90,7 +90,7 @@
         {
           "text": "Jyrkältä puolelta laskeva, koska lyhyellä rinteellä kitka vie vähemmän energiaa.",
           "correct": true,
-          "feedback": "Oikein. Tutki-vaiheen taulukossa $30^\\circ$:n rinteeltä tuleva pulkka on juurella nopeudessa $9{,}87\\,\\text{m/s}$ ja $10^\\circ$:n rinteeltä tuleva vain $7{,}14\\,\\text{m/s}$. Jyrkässä rinteessä tukivoima ja kitka ovat pienempiä ja matka lyhyempi, joten kitkan työ on pienempi."
+          "feedback": "Oikein. Tutki-vaiheen taulukossa $30^\\circ$:n rinteeltä tulevan pulkan nopeus juurella on $9{,}87\\,\\text{m/s}$ ja $10^\\circ$:n rinteeltä tulevan vain $7{,}14\\,\\text{m/s}$. Jyrkässä rinteessä tukivoima ja kitka ovat pienempiä ja matka lyhyempi, joten kitkan työ on pienempi."
         },
         {
           "text": "Yhtä nopeita, koska korkeus on sama ja potentiaalienergia muuttuu samaksi liike-energiaksi.",

@@ -1,17 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 4dad9e4fa77f273f
+VERDICT: FAIL
+CONTENT-HASH: 1c63be895f5aa409
 
 ## Blocking
-(none)
+- [Major] exercises.json, the task of row 254 — "Oppilaan ratkaisu:" still says oppilas although the same task and its solution now say opiskelija (B 1192) — two words for one person inside one question — replace with "Opiskelijan ratkaisu:".
 
 ## Polish
-- [Minor] figure fy4-8/palkit-asteikko (12-19) at 390 px — tick numbers and bar labels are small — widen the figure or enlarge its type.
-- [Minor] 12-10 (L1-10) Tarkempi lasku — unmarked chapter name after "ks. FY1:n luku" — italicise it.
+(none)
 
 ## Checked
-- Content changed during the review (from ab283da8c118e479): 12-19 read "sininen palkki" beside an orange bar; now "oranssi palkki". preview/ rebuilt and recaptured.
-- Own captures: 12-19 (redrawn figure, solution; 390, and 1280 before the one-word fix), 12-22 (L3-02; 390 and 1280), 12-10 (L1-10; 390).
-- New values, answer chip $33{,}1\,\text{m}$ and sentences render; no .katex-error, no overflow. Figure matches the colour words.
+- batch delta review: rows 254-271 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-8-fi-ex row 263 (mont2.png), fy4-8-fi-ex row 268 (mont2.png); the unchanged "Oppila…" line on the built page (oppm.png, fy4-8).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 3 · accessibility 4

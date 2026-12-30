@@ -1,19 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: c1f032858ec71843
+VERDICT: FAIL
+CONTENT-HASH: e3121648c9e97d29
 
 ## Blocking
-(none)
+- [Major] exercises.json, the task of row 412 — "Oppilaan ratkaisu:" still says oppilas although the same task and its solution now say opiskelija (B 1192) — two words for one person inside one question — replace with "Opiskelijan ratkaisu:".
 
 ## Polish
-- [Minor] 7-18 Voimakuvio: the text lists the wheel's forces, but the diagram draws only the car and counterweight. Add the wheel or drop that sentence.
-- [Minor] 7-18 Sijoitus, 390 px: $T$ stands alone on the first line and $\cdot\,9{,}81\,\text{m/s}^2$ on its own line (fine at 1280 px). Keep $T =$ with the fraction.
-- [Minor] 7-17 Voimakuvio, 390 px: the caption "vaaka- ja pystyvoimat eri mittakaavassa" is very small (about 9 px). Enlarge it in the shared diagram generator.
-- [Minor] 7-21 and 7-22, 390 px: the data table caption wraps to one or two words per line (shared table style).
+(none)
 
 ## Checked
-- Delta: own 390 px element captures of the built preview, details open: 7-17, 7-18, 7-21, 7-22, 7-23; 7-18 also at 1280 px.
-- New 7-18 sentence and the "lähes suoralla" wording (7-17, 7-23) render and read well.
-- No .katex-error, no horizontal overflow. Packet's page-level captures and contact sheets not opened.
+- batch delta review: rows 408-431 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-13-fi-ex row 413 (mont4.png), fy4-13-fi-ex row 428 (mont4.png); the unchanged "Oppila…" line on the built page (oppm.png, fy4-13).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 3 · accessibility 4

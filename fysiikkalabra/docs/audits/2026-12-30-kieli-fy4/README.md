@@ -23,7 +23,7 @@ Kaikki muutokset sanatarkasti: [`muutokset.md`](muutokset.md) (tehty `git diff`i
 - **Murtolukua ei lisätty lauseisiin**, joissa sitä ei ole selkosuomessa ja englannissa (kaavojen on oltava samat kaikissa kielissä): "noin 1500 kertaa niin suuri" eikä "noin 1/1500".
 - **Luettelon ulkopuolelta** korjattiin samalla sanamuodolla: fy4-8 (raskas vaunu), fy4-9-L2-10 (painon vertailu), fy4-13 (voimakuviot) ja fy4-15 (ratkaisu).
 - **Jätetty:** kuvien tekstivastineissa luvuissa fy4-7 ja fy4-11 on yhä "kaksi kertaa pidempi". Ne eivät olleet luettelossa, ja muutos vaatisi kahden luvun täydet katselmoinnit kaikilla kielillä.
-- **"oppilas" → "opiskelija"** koko kurssissa (B 1192), 111 kohtaa (niistä yksi kuvan tekstivastine, fy4-13). Taivutusmuodot tarkistettiin.
+- **"oppilas" → "opiskelija"** koko kurssissa (B 1192), 123 kohtaa (niistä yksi kuvan tekstivastine, fy4-13). Taivutusmuodot tarkistettiin.
 
 ### Englanti ja selkosuomi
 

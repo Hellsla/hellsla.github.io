@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a3ff799e03e6c76d
+CONTENT-HASH: c965799870aa4762
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json, spring question feedback: "A compressed spring has the potential energy of a spring" is circular; write "has spring potential energy", the theory's term.
-- [Minor] fy4-7-sim-1280: the ground line half covers the "0" of the h axis; raise that tick label slightly.
+(none)
 
 ## Checked
-- Delta: the shortened "Think about it" paragraph (stage-herata-390): natural wording, speeds set as LaTeX quantities, no clipping; the question and retrieval task follow as before.
-- Layout around it: intro-1280, top-1280, contact-1 (captures #1-#12), sim-1280.
+- batch delta review: rows 687-690 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-7-en row 688 (mont6.png), fy4-7-en row 689 (mont6.png).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

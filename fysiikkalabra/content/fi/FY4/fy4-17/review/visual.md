@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c0a96dcc358ff4c1
+CONTENT-HASH: 28bc8bfacd1553ec
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim.js, pieni F_v (sim-t25-390, sim-t50-390, leveä näyttö: jää nousemassa) — näkyy vain pisteenä ja tunnuksena — piirrä lyhyt nuoli, jonka kärki erottuu, tai jätä tunnus pois.
+(none)
 
 ## Checked
-- Delta (vastusnuoli sivummalle, simulaation johdanto): contact-1 (#1–#12), sim-390, sim-t25-390, sim-t50-390, sim-1280, lab-1280.
-- Omat kaappaukset valmiista preview-sivusta 360, 390 ja 1280 px: alumiini, jää, teräs ja koivu vajoamassa tai nousemassa, teräs pohjassa, mänty ja teräs elohopeassa.
-- Vajotessa F_v- ja G-tunnukset eivät osu toisiinsa; N ja F_noste erottuvat; mikään ei leikkaannu.
-- "Näkyvillä ovat astia ja kuution voimakuvio." on sujuva ja pitää paikkansa molemmissa asetteluissa.
+- batch delta review: rows 605-623 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-17-fi row 622 (mont5.png), fy4-17-fi row 609 (mont6.png).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

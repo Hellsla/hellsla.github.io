@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 669e068422fb8e9c
+CONTENT-HASH: b2787c93fd864b90
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas (sim-390) — the ground line still strikes through the h-axis tick "0" — lift the label.
+(none)
 
 ## Checked
-- Delta: the changed Pohdinta hook in inquiry.json (diff; stage-herata-390): wraps cleanly, speeds in LaTeX with decimal comma, fluent Finnish, consistent with the question and the opening figure.
-- Also opened: top-1280, intro-1280, contact-1, sim-390.
+- batch delta review: rows 232-253 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-7-fi row 235 (mont2.png), fy4-7-fi row 253 (mont2.png), fy4-7-kalvot row 250 (mont8.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4
