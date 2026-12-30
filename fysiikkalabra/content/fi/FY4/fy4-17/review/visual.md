@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 28bc8bfacd1553ec
+CONTENT-HASH: cc1cbbbc3e0b2dfb
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 28bc8bfacd1553ec
 (none)
 
 ## Checked
-- batch delta review: rows 605-623 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
-- Opened: 390 px crops fy4-17-fi row 622 (mont5.png), fy4-17-fi row 609 (mont6.png).
+- delta review, B 1220: item 41-42 (inquiry.json pred-3 and siirto prompts): language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390a.png, m5-1280.png, m7.png): renders fully, no raw LaTeX, KaTeX error or overflow.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

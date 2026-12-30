@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8388afe20b4766c9
+CONTENT-HASH: 55d742a50765e825
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: row 10 (slide): option C now says both bumpers give an equally large impulse; it is still the one correct option when the cart stops from the same speed; otherwise the term opiskelija.
+- delta review, B 1220: item 37 (exp-3): in this experiment the cart always stops (locked setting), so "record when the cart has stopped" is possible at every mass; impulse equals m times 2.0 m/s, so it is proportional to the mass.

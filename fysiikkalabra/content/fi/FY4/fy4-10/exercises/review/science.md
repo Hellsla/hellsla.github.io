@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 83cf94611f1eb453
+CONTENT-HASH: f896f174c6b5d425
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 3: the two reworded sentences say kinetic energy cannot be assumed to be conserved in the inelastic collision (bullet and block; cars that stick together), which is right, and energy is still used only for the swing and the slide; two term changes (0.70 m/s task and the momentum measurement).
+- delta review, B 1220: items 38-39 (L3-04): the decrease in kinetic energy equals the absolute value of the work of friction, and W = F s in the formula is that magnitude; recomputed 9.70 m/s and 79.4 km/h; kinetic energy is not assumed conserved in the inelastic collision.

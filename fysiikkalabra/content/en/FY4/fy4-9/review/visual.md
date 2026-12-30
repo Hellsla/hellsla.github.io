@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 594b44c5fafcd719
+CONTENT-HASH: f4adaac6ffab98a7
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] theory heading "the impulse–momentum principle" (theory-1280-2) starts with a lowercase letter; capitalise it.
+(none)
 
 ## Checked
-batch delta review: contacts 1-2, sim-390, sim-t25-390, sim-t100-1280 (shorter arrows stay in the picture), fig-row-1280, theory-1280-2 (changed wording reads well).
+- delta review, B 1220: item 37 (inquiry.json exp-3 intro): language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

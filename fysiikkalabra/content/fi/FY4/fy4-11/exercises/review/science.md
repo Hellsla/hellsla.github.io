@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 101c7f369d031175
+CONTENT-HASH: 4ff7f1adfb678698
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: row 297: a stop in a few centimetres instead of 0.600 m gives a force roughly tens of times as large, the same estimate as before.
+- delta review, B 1220: item 40 (L3-02): the 0.600 m is measured relative to the road from the start of the collision to the stop, the frame in which 50.0 km/h goes to zero, so s = v0 t/2 holds; recomputed 11 253 N, that is 11.3 kN, and 0.0864 s.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c965799870aa4762
+CONTENT-HASH: bfe376e71b48a5e4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 575-578: values match `initial`, and in all four experiments "You cannot change these" lists only settings in `locked`; the varied setting (speed, ramp, friction, mass) is never listed as fixed.
+- delta review, B 1220: item 36 (check-1): the compressed spring now shoots the ball itself, which is the energy return that the correct option and its feedback describe; friction and the box are unchanged; exactly one option is right. The English says the same as the approved Finnish.

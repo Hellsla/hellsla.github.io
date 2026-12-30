@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 2b6f474159e97b49
+CONTENT-HASH: c0c32d67f61ec2b8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 586-589: water, 1.0 dm3 and rod; water, 1.0 dm3 and release at the surface; aluminium with rod; steel released at the surface: all as `initial`.
+- delta review, B 1220: items 41-42: the cube is first lowered until submerged and then pushed deeper, so the buoyant force stays 9.81 N and one option is right; the boat at the limit of floating just submerged gives 300 kg - 18.0 kg = 282 kg, as hints, mistakes and solution say. The English says the same as the approved Finnish.

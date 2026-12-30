@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 28bc8bfacd1553ec
+CONTENT-HASH: cc1cbbbc3e0b2dfb
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 496-514: liquid, volume, rod, release and material match `initial` in all four experiments; the submerged share is 450/1000 = 0.45; the rod pushes pine down and pulls steel up; 133 N against 76.5 N in mercury; forces fix the acceleration, not the momentary velocity.
+- delta review, B 1220: items 41-42: the cube is first lowered until submerged and then pushed deeper, so the buoyant force stays 9.81 N and one option is right; the boat at the limit of floating just submerged gives 300 kg - 18.0 kg = 282 kg, as hints, mistakes and solution say.

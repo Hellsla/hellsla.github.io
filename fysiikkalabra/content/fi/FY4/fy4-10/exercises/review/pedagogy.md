@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 83cf94611f1eb453
+CONTENT-HASH: f896f174c6b5d425
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 3: fy4-10 [fi] exercises: muutokset 1–3: termi taipuu oikein, ja uudet lauseet "Liike-energian ei voi olettaa säilyvän" ovat selkeitä ja oikeita.
+delta review, B 1220: fy4-10 [fi] exercises: törmäysratkaisut L3-01 ja L3-04: säilymisoletus ja kitkatyön itseisarvo ovat selkeitä ja sopivat yhtälöihin.

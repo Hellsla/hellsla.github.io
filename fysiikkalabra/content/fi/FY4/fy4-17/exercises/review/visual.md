@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34d147e132da0894
+CONTENT-HASH: ad12eb9a79b8afc9
 
 ## Blocking
 (none)
@@ -8,7 +8,8 @@ CONTENT-HASH: 34d147e132da0894
 (none)
 
 ## Checked
-- batch delta review, round 3: the Opiskelija/Opiskelijan line (crop fy4-17-0); opened at 390 px from the rebuilt page (scratchpad/kv/r3m.png): correct, no raw LaTeX or overflow.
+- delta review, B 1220: item 43 (exercises.json draught question): language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390a.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

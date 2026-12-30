@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8388afe20b4766c9
+CONTENT-HASH: 55d742a50765e825
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-9 [fi] lesson: rivi 10 (kalvon vaihtoehto C) sopii kysymykseen; termi opiskelija taipuu oikein.
+delta review, B 1220: fy4-9 [fi] lesson: exp-3: ohje nimeää Käynnistä-painikkeen ja kirjaamishetken; painikkeen nimi vastaa simulaatiota.

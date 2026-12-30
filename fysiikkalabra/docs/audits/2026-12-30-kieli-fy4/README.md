@@ -31,6 +31,7 @@ Kaikki muutokset sanatarkasti: [`muutokset.md`](muutokset.md) (tehty `git diff`i
 
 - **fy4-16, sisältö (pedagogiikan katselmoija):** esimerkin kohtaan "Kaava ratkaistuna" energiaperiaate ensimmäiseksi riviksi, ja check-1 ja check-3 uuteen tilanteeseen, koska ne toistavat Teorian kysymykset lähes sanasta sanaan.
 - **Englanti, 22 koeohjetta** luvuissa fy4-2, 4, 5, 6, 8, 9, 10 ja 11: "The starting state chooses/selects/sets …" on sama epäselvyys kuin "Alkutila valitsee". Ehdotus: "Press *Set up*: …". Jäi huomaamatta, koska haettiin muotoa "initial state". Vaatisi englannin oppituntien katselmoinnit.
+- **fy4-7 englanti, check-1:** "the spring shoots a ball into motion" → "the spring launches a ball" (ulkoasun katselmoija, vain tyyli).
 - **fy4-13 englanti, tiedoston `muutokset.md` rivi "has a mass of 0.50 kg and weight 4.9 N":** "and a weight of 4.9 N" olisi parempi. Vain kieliasu, ei epäselvyys.
 - **Selkosuomi:** tehtävissä on yhä "oppilas". Vaihto vaatisi selkosuomen tehtäväsarjojen katselmoinnit, joten se tehdään myöhemmin kaikille kursseille yhdessä (koordinaattori).
 - **Kalvot:** `oppituntikalvot_laatu.py` antaa samat 132 virhettä ennen ja jälkeen muutosten (lähinnä 390 px:n lukutila), joten ne eivät johdu tästä työstä.

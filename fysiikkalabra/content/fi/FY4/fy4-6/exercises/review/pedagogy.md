@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e9d762fe55bc8d62
+CONTENT-HASH: 22608b72b3d72d39
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 3: fy4-6 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.
+delta review, B 1220: fy4-6 [fi] exercises: L2-07: vastauksen perustelu (kulmat luettu asteen tarkkuudella) vastaa aineistoa ja on selkeä.

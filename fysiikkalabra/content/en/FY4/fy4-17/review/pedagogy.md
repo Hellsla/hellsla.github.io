@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 2b6f474159e97b49
+CONTENT-HASH: c0c32d67f61ec2b8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-17 [en] lesson: Press Set up -johdannot: painikkeen nimi vastaa käyttöliittymää, ja lause kertoo, mitä näkyviin tulee.
+delta review, B 1220: fy4-17 [en] lesson: pred-3 sopii vaihtoehtoihin ja palautteisiin; siirron rajatapaus on selvä ja vastaa vihjeitä ja ratkaisua. Luettu en-muutos; merkitys on sama kuin suomessa.

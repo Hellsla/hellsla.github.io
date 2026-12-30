@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 28bc8bfacd1553ec
+CONTENT-HASH: cc1cbbbc3e0b2dfb
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-17 [fi] lesson: Alkutila-johdannot, kriteerit, upoksissa olevan osuuden lauseet ja teoria.
+delta review, B 1220: fy4-17 [fi] lesson: pred-3 sopii vaihtoehtoihin ja palautteisiin; siirron rajatapaus on selvä ja vastaa vihjeitä ja ratkaisua.

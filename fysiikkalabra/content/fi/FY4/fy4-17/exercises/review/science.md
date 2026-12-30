@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 34d147e132da0894
+CONTENT-HASH: ad12eb9a79b8afc9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the half-submerged body, 19.6 N); its numbers and the error to find are the same.
+- delta review, B 1220: item 43 (L2-06): the draught is explained as the depth of the bottom of the hull below the surface; the displaced volume falls by 2.0 %, so the ship rises and the one correct option, feedback and solution answer the question.

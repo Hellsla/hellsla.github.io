@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 101c7f369d031175
+CONTENT-HASH: 4ff7f1adfb678698
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-11 [fi] exercises: yksi muuttunut ratkaisulause (rivi 297).
+delta review, B 1220: fy4-11 [fi] exercises: L3-02: matka tien suhteen törmäyksen alusta pysähtymiseen on yksiselitteinen ja sopii ratkaisuun.
