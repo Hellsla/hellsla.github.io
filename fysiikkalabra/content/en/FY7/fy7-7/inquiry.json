@@ -156,7 +156,7 @@
       "type": "experiment",
       "optional": true,
       "title": "Experiment 2: only the magnetic field changes",
-      "intro": "The coil has $500$ turns and the rotation frequency is $2.0\\,\\text{Hz}$; change only the magnetic flux density. Record the peak voltage at least at the fields $0.10\\,\\text{T}$, $0.20\\,\\text{T}$ and $0.30\\,\\text{T}$. Finally, work out from the formula what would happen to the peak voltage if the number of turns were doubled.",
+      "intro": "The coil has $500$ turns and the rotation frequency is $2.0\\,\\text{Hz}$; change only the magnetic flux density. Record the peak voltage at least at the fields $0.10\\,\\text{T}$, $0.20\\,\\text{T}$ and $0.30\\,\\text{T}$. Finally, work out from the law of induction $e = -N\\,\\dfrac{\\Delta\\Phi}{\\Delta t}$ what would happen to the peak voltage if the number of turns were doubled.",
       "initial": {
         "N": "500",
         "B": 0.1,

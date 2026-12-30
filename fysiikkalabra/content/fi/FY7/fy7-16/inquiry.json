@@ -486,7 +486,7 @@
       "type": "explain",
       "title": "3. Selitä: langaton laturi",
       "prompt": "Selitä, miten langaton laturi siirtää energiaa puhelimeen, vaikka niiden välillä ei ole johtoa. Selitä myös, miksi lataus heikkenee, kun puhelin nostetaan alustalta.",
-      "model": "Laturin lähetinkäämissä kulkee vaihtovirta, joka synnyttää vaihtuvan magneettikentän. Osa kentän vuosta kulkee puhelimen vastaanotinkäämin läpi. Koska vuo muuttuu jatkuvasti, vastaanotinkäämiin indusoituu induktiolain mukaan vaihtojännite, jolla puhelin lataa akkunsa. Laite on kuin muuntaja ilman rautasydäntä. Lähetinkäämin kenttäviivat kiertävät sen johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin nostetaan, yhä pienempi osa vuosta kulkee vastaanottimen läpi, joten jännite pienenee jyrkästi. Silloin osa energiasta muuttuu vain käämien sisäenergiaksi, ja lataus heikkenee tai katkeaa.",
+      "model": "Laturin lähetinkäämissä kulkee vaihtovirta, joka synnyttää vaihtuvan magneettikentän. Osa kentän vuosta kulkee puhelimen vastaanotinkäämin läpi. Koska vuo muuttuu jatkuvasti, vastaanotinkäämiin indusoituu induktiolain mukaan vaihtojännite, jolla puhelin lataa akkunsa. Laite on kuin muuntaja ilman rautasydäntä. Lähetinkäämin kenttäviivat kiertävät sen johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin nostetaan, yhä pienempi osa vuosta kulkee vastaanottimen läpi, joten jännite pienenee jyrkästi. Silloin suurempi osa energiasta muuttuu käämien sisäenergiaksi, ja lataus heikkenee tai katkeaa.",
       "criteria": [
         "Kerroin, että lähetinkäämin vaihtovirta synnyttää vaihtuvan magneettikentän ja vuon.",
         "Selitin, että muuttuva vuo vastaanotinkäämin läpi indusoi siihen jännitteen.",

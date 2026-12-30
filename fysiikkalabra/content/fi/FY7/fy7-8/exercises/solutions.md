@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita: kierrosten lukumäärien suhde on yksikötön, ja jännite saadaan voltteina.
 **Sijoitus:** $U_2 = \dfrac{230\,\text{V} \cdot 60}{1200} = 11{,}5\,\text{V}$
 **Vastaus:** $11{,}5\,\text{V}$, kolme merkitsevää numeroa kuten jännitteessä $230\,\text{V}$; kierrosten lukumäärät ovat tarkkoja lukuja.
-**Järkevyys:** Ensiökäämissä on $20$ kertaa niin monta kierrosta kuin toisiokäämissä, joten ensiöjännitteen on oltava $20$-kertainen toisiojännitteeseen verrattuna: $230\,\text{V} : 20 = 11{,}5\,\text{V}$. Ovikellolle sopiva pieni jännite on turvallinen koskea.
+**Järkevyys:** Ensiökäämissä on $20$ kertaa niin monta kierrosta kuin toisiokäämissä, joten ensiöjännitteen on oltava $20$-kertainen toisiojännitteeseen verrattuna: $230\,\text{V} : 20 = 11{,}5\,\text{V}$. Näin pieni jännite sopii ovikelloon, eikä se ole ihmiselle vaarallinen.
 
 ## fy7-8-L1-02
 **Annettu:** ensiöjännite $U_1 = 230\,\text{V}$, toisiojännite $U_2 = 8{,}00\,\text{V}$, toisiokäämin kierrosten lukumäärä $N_2 = 40$, ideaalinen muuntaja
