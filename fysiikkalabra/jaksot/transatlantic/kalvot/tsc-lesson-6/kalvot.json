@@ -1,0 +1,352 @@
+{
+ "title": "Mission Design",
+ "page": "../transatlantic-lesson-6.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 6",
+   "fig": "kalvo/title",
+   "keys": [
+    "Choose a **Mission Project**",
+    "Shrink it to one **question**",
+    "Write the **proposal**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How do we turn a real-world problem into a research project?",
+   "left": [
+    {
+     "fig": "kalvo/flow",
+     "f": false
+    },
+    {
+     "p": "Start with a person who has a problem, not with a gadget.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "problem",
+   "title": "From a problem to a question",
+   "left": [
+    {
+     "fig": "kalvo/user",
+     "f": false
+    },
+    {
+     "p": "The **user** has the problem; the **need** is what would help. Here: a Moon habitat crew needs warm rooms for little energy.",
+     "f": false
+    },
+    {
+     "p": "That is still too big to test. A **research question** makes it small.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "abc",
+   "title": "Which can a measurement answer?",
+   "left": [
+    {
+     "fig": "kalvo/letters",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "How can we make a good habitat?"
+      },
+      {
+       "text": "How does the wall material change how fast a cup of warm water cools in $10\\,\\text{min}$?",
+       "right": true
+      },
+      {
+       "text": "Does AI make mission control better?"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** One thing changes, one thing is measured. A: no measurement, no user. C: “better” has no number.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "variables",
+   "title": "Variables and a fair test",
+   "left": [
+    {
+     "fig": "kalvo/vars",
+     "f": false
+    },
+    {
+     "p": "Change one thing (**independent variable**), measure one (**dependent variable**) and keep the rest the same (**controlled variables**).",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hypothesis",
+   "title": "A hypothesis has a reason",
+   "left": [
+    {
+     "p": "“If I [change], then [measurement] will [rise, fall or stay the same], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "$$P=\\frac{kA\\,\\Delta T}{d}$$",
+     "f": "g1"
+    },
+    {
+     "p": "A smaller $k$ or a larger $d$ gives a smaller heat power $P$. A wrong hypothesis still teaches you something.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "scope",
+   "title": "Is it small enough?",
+   "left": [
+    {
+     "p": "Runs = settings × repeats",
+     "f": false
+    },
+    {
+     "p": "Rounds = runs ÷ runs at once",
+     "f": false
+    },
+    {
+     "p": "Time = rounds × minutes of one round",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/clock",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "count",
+   "title": "Count before you start",
+   "left": [
+    {
+     "fig": "kalvo/grid",
+     "f": false
+    },
+    {
+     "p": "Six materials, four thicknesses, five repeats. Three cups at once, $13\\,\\text{min}$ a round. How long?",
+     "f": false
+    },
+    {
+     "p": "$120$ runs, $40$ rounds, $520\\,\\text{min}$: it does not fit. Three materials and three repeats: $9$ runs, $39\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "big",
+   "title": "A proposal that is too big",
+   "left": [
+    {
+     "fig": "kalvo/base",
+     "f": false
+    },
+    {
+     "p": "“A model Mars base with heating, power, air recycling and plants.” What is wrong?",
+     "f": false
+    },
+    {
+     "p": "No measurable question and four systems at once. **Smaller:** one need, keeping heat in.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "shrink",
+   "title": "How to shrink a project",
+   "left": [
+    {
+     "list": [
+      "Keep one user and one need.",
+      "Change one thing and measure one thing.",
+      "Use a model or a simulation where you cannot make the real conditions.",
+      "Count the runs and minutes; cut until they fit in about $40\\,\\text{min}$."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/funnel",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "choose",
+   "title": "Choose a Mission Project",
+   "left": [
+    {
+     "fig": "kalvo/projects",
+     "f": false
+    },
+    {
+     "p": "Which project makes you most curious? Start from its smallest first version.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Plan it safely",
+   "left": [
+    {
+     "list": [
+      "Water is warm, never above $50\\,{}^\\circ\\text{C}$ and never boiling. No kettle at the table.",
+      "Electric parts: batteries or USB, at most $5\\,\\text{V}$. No mains, no soldering.",
+      "Tests stay on the table or floor. Nothing is thrown or dropped from a height.",
+      "Not sure? Change the plan or ask your teacher."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "proposal",
+   "title": "The Mission Proposal: eight parts",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "One page. Lesson 7 builds from your sketch and list; lesson 8 runs your test plan.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "review",
+   "title": "Be the review panel",
+   "left": [
+    {
+     "list": [
+      "Does the question name one thing to change and one to measure, with a unit?",
+      "Do the runs and minutes fit in about $40\\,\\text{min}$?",
+      "Does everybody have a task in lessons 7 and 8?"
+     ],
+     "f": false
+    },
+    {
+     "p": "“I like [part]. I do not understand [part]. Could you [change]?”",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/review",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "fig": "kalvo/pendulum",
+     "f": false
+    },
+    {
+     "list": [
+      "How does the length of a pendulum change its period? Name the independent, the dependent and one controlled variable.",
+      "$2$ settings, $3$ repeats, $5\\,\\text{min}$ a run, one at a time: how long?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Length; period; the mass of the bob or the release angle. $6\\cdot 5\\,\\text{min}=30\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "list": [
+      "Which project did you choose, and why?",
+      "Your research question, and what you cut to make it smaller.",
+      "The feedback you got and what you changed. Use “because”.",
+      "What must you bring for lesson 7?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  }
+ ]
+}

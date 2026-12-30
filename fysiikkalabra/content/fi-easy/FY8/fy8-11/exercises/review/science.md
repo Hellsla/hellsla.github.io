@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 77d64c7353b1e7d0
+CONTENT-HASH: a82ee93c21571dfa
 
 ## Blocking
 
-
 ## Polish
-- solutions.md:143 (L2-01) — "kolme merkitsevää numeroa, kuten ajassa 365 d" (carried over, not in this diff): a time span the task sets is exact — say that three figures are enough.
+- exercises/solutions.md:143 (L2-01) — carried over, not in this diff: 365 d is a time span the task sets, so it is exact and not the limiting datum — say that three figures are enough.
 
 ## Checked
-- Delta review; the one changed paragraph (the moderator's task) read in its context. Hash the same at start and end.
-- Moderator slows neutrons, control rods remove them, the same water is also the coolant in a light-water reactor: right, and it removes the earlier claim that a moderator transfers no heat.
-- The model answer below agrees with the new principle.
-- Every stored numeric answer agrees with answers.py within its tolerance.
+- Delta review: only the changed lines and what they touch were judged.
+- Activity task: "vain yhtä radionuklidia" states the condition for one half-life exactly; from the figure's 5,0 h, 5 h · log₂(1000) = 49,8 h, so 50 h agrees.
+- L2-09, reasonableness: hundreds of MeV is the scale of heavy-nucleus fission, not of all nuclear reactions (D–T fusion 17,6 MeV); the new wording is right. Recomputed 0,9 MeV · 236 = 212 MeV.
+- Hash the same at start and end.

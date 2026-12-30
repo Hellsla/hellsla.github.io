@@ -1,0 +1,346 @@
+{
+ "title": "Tieteisfiktio 2040",
+ "page": "../transatlantic-lesson-14.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Tieteisfiktio**kertomus: yksi tekniikka, yksi ihmisen ongelma",
+    "Nimeä jokainen idea rehellisesti",
+    "Tarkista yksi luku: $t=s/c$"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miltä maailma voisi näyttää vuonna 2040?",
+   "left": [
+    {
+     "fig": "kalvo/base",
+     "f": false
+    },
+    {
+     "p": "Tänään kirjoitat lyhyen **tieteisfiktiokertomuksen** vuodesta 2040 tiimin lehteen.",
+     "f": false
+    },
+    {
+     "p": "Mistä tekniikasta kertomuksesi kertoo, ja mistä tiedät, että se on **uskottava**?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "planner",
+   "title": "Kertomussuunnitelma",
+   "left": [
+    {
+     "fig": "kalvo/planner",
+     "f": false
+    },
+    {
+     "p": "Piirrä viisi ruutua vihkoon. Täytä ne tässä järjestyksessä lyhyin muistiinpanoin.",
+     "f": false
+    },
+    {
+     "p": "Kenellä ongelma on, ja mikä on esteenä?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "labels",
+   "title": "Viisi nimilappua idealle",
+   "left": [
+    {
+     "fig": "kalvo/labels",
+     "f": false
+    },
+    {
+     "p": "Kysy järjestyksessä: onko mitattu? onko testattu yksinkertaistus? tiedetäänkö, miten se rakennetaan?",
+     "f": false
+    },
+    {
+     "p": "Fysiikan lain vastainen: fiktiota. Keinoa ei tunneta, mutta laki ei estä: spekulaatiota.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "label",
+   "title": "Nimeä kolme ideaa",
+   "left": [
+    {
+     "list": [
+      "Kuu on keskimäärin $384\\,400\\,\\text{km}$:n päässä Maasta.",
+      "Suljettu maatila Kuussa ruokkii koko tukikohdan.",
+      "Lääke antaa ihmisten elää $150$-vuotiaiksi."
+     ],
+     "f": false
+    },
+    {
+     "p": "Vakiintunut tieto; tekninen mahdollisuus; spekulaatio.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cards",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "ftl",
+   "title": "Valoa nopeampi alus",
+   "left": [
+    {
+     "fig": "kalvo/ship",
+     "f": false
+    },
+    {
+     "p": "Kertomuksessasi on avaruusalus, joka lentää valoa nopeammin. Minkä nimilapun se saa?",
+     "f": false
+    },
+    {
+     "p": "Fiktio: fysiikan nykytiedon mukaan mikään massallinen ei saavuta valon nopeutta. Kertomuksen pitää kertoa, että se on keksittyä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "plausible",
+   "title": "Uskottava ei ole sama kuin tosi",
+   "left": [
+    {
+     "fig": "kalvo/rover",
+     "f": false
+    },
+    {
+     "p": "Uskottava idea ei riko sitä, mitä tiedämme. Kertomus ei ole ennuste.",
+     "f": false
+    },
+    {
+     "p": "Maailman rakentaminen: kuka asuu missä, ja mitkä ovat säännöt?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "guess",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/earthmoon",
+     "f": false
+    },
+    {
+     "p": "Hahmo Kuussa soittaa Maahan. Kestääkö viesti yhteen suuntaan selvästi alle sekunnin, noin sekunnin vai noin minuutin?",
+     "f": false
+    },
+    {
+     "p": "Kirjoita valintasi ja perustelu. Tarkista sitten kaavalla $t=s/c$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "delay",
+   "title": "Viestin viive",
+   "left": [
+    {
+     "list": [
+      "Radioaallot etenevät valon nopeudella: $t=s/c$.",
+      "$c=299\\,792\\,458\\,\\text{m/s}\\approx3{,}00\\cdot10^{8}\\,\\text{m/s}$",
+      "Kuu: $s=3{,}844\\cdot10^{8}\\,\\text{m}$, joten $t=1{,}28\\,\\text{s}$.",
+      "Kysymys ja vastaus: $2t=2{,}56\\,\\text{s}$."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wave",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "sun",
+   "title": "Silmänräpäyksessä?",
+   "left": [
+    {
+     "fig": "kalvo/sunline",
+     "f": false
+    },
+    {
+     "p": "Tukikohta on yhtä kaukana kuin Aurinko, $150\\cdot10^{6}\\,\\text{km}$. Kertomuksen mukaan se vastaa ”silmänräpäyksessä”. Pitääkö se paikkansa?",
+     "f": false
+    },
+    {
+     "p": "Ei. Yhteen suuntaan $5{,}00\\cdot10^{2}\\,\\text{s}$, edestakaisin noin $17\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "needs",
+   "title": "Mitä 2040-kertomus tarvitsee",
+   "left": [
+    {
+     "list": [
+      "Tieteellisesti uskottavan tekniikan.",
+      "Ihmisen ongelman tai ristiriidan.",
+      "Juonen, jossa on alku, käänne ja loppu.",
+      "Seurauksia: yhteiskunnallisia, taloudellisia tai eettisiä."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/arc",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "robot",
+   "title": "Kuka hyötyy ja kuka häviää?",
+   "left": [
+    {
+     "fig": "kalvo/robot",
+     "f": false
+    },
+    {
+     "p": "Keksityssä kertomuksessa halpa maatilarobotti kasvattaa kaupungin ruoan. Kerro yksi seuraus: kuka hyötyy ja kuka häviää?",
+     "f": false
+    },
+    {
+     "p": "Esimerkiksi: ruoka halpenee, ostajat hyötyvät ja maatilan työntekijät menettävät tuloja.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "write",
+   "title": "Kirjoita kertomus",
+   "left": [
+    {
+     "list": [
+      "Noin $150$–$250$ sanaa: alku, käänne ja loppu.",
+      "Ensin maailma, ongelma ajoissa, seuraukset näkyviin.",
+      "Alle: Today, Forecast ja Imagination, yksi rivi kuhunkin.",
+      "Vain keksittyjä nimiä. Ei oikeita ihmisiä. Omin sanoin."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pages",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "feedback",
+   "title": "Luonnos ja vaihto",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Piirrä yksi luonnos ja kuvateksti. Vaihda kertomus naapurin kanssa.",
+     "f": false
+    },
+    {
+     "p": "Kerro yksi toimiva kohta, yksi epäselvä ja yksi kysymys tekniikasta. Muuta sitten yksi asia.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "log",
+   "title": "Tehtäväpäiväkirja",
+   "left": [
+    {
+     "fig": "kalvo/log",
+     "f": false
+    },
+    {
+     "p": "Mikä oli tekniikkasi, ja minkä nimilapun annoit sille? Miksi?",
+     "f": false
+    },
+    {
+     "p": "Minkä luvun tarkistit? Kuka hyötyy ja kuka häviää?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Lääke $150$ vuoden elämään: keinoa ei tunneta, laki ei estä. Mikä nimilappu?",
+      "Tukikohta on $3{,}0\\cdot10^{11}\\,\\text{m}$:n päässä. Kauanko yhteen suuntaan?",
+      "Nimeä tekniikan lisäksi yksi asia, jonka hyvä kertomus näyttää."
+     ],
+     "f": false
+    },
+    {
+     "p": "Spekulaatio. $1{,}0\\cdot10^{3}\\,\\text{s}$. Ihmisen ongelma, käänne tai seuraus.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/qm",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["tritium"], ["claim"]],
+  "why": [["electricity-grid"]],
+  "mix": [["fossil-fuel"]],
+  "grid": [["primary-energy"], ["fossil-fuel"], ["dispatchable", "g1"], ["net-zero", "g2"]],
+  "p1": [["deuterium"], ["tritium"]],
+  "fuel": [["deuterium", "left3"], ["tritium", "left3"], ["blanket", "g1"], ["tritium-breeding", "g1"]],
+  "stock": [["half-life"], ["tritium"]],
+  "perkg": [["deuterium"], ["tritium"]],
+  "perkg-sol": [["deuterium"], ["tritium"]],
+  "year": [["tritium"]],
+  "fission": [["fission"], ["chain-reaction"]],
+  "p2": [["neutron"], ["neutron-activation", "left3"]],
+  "runaway": [["chain-reaction"], ["fission"]],
+  "claims": [["established-result"], ["institutional-plan"], ["claim"]],
+  "sort": [["claim"], ["independent-verification"]],
+  "nif-err": [["laser"]]
+}}

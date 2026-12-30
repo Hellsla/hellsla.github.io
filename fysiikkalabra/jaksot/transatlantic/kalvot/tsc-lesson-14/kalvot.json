@@ -1,0 +1,346 @@
+{
+ "title": "Science Fiction 2040",
+ "page": "../transatlantic-lesson-14.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "A **science fiction** story: one technology, one human problem",
+    "Label every idea honestly",
+    "Check one number: $t=s/c$"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "What could the world look like in 2040?",
+   "left": [
+    {
+     "fig": "kalvo/base",
+     "f": false
+    },
+    {
+     "p": "Today you write a short **science fiction** story set in 2040, for your team’s magazine.",
+     "f": false
+    },
+    {
+     "p": "Which technology will your story be about, and how can you tell that it is **plausible**?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "planner",
+   "title": "The Story Planner",
+   "left": [
+    {
+     "fig": "kalvo/planner",
+     "f": false
+    },
+    {
+     "p": "Copy the five boxes into your notebook. Fill them in this order, with short notes.",
+     "f": false
+    },
+    {
+     "p": "Who has the problem, and what is in the way?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "labels",
+   "title": "Five labels for an idea",
+   "left": [
+    {
+     "fig": "kalvo/labels",
+     "f": false
+    },
+    {
+     "p": "Ask in order: measured? a tested simplification? a known way to build it?",
+     "f": false
+    },
+    {
+     "p": "Against a law of physics: fiction. No known way, but no law forbids it: speculation.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "label",
+   "title": "Label three ideas",
+   "left": [
+    {
+     "list": [
+      "The Moon is on average $384\\,400\\,\\text{km}$ from Earth.",
+      "A sealed farm on the Moon feeds a whole base.",
+      "A medicine lets people live to $150$ years."
+     ],
+     "f": false
+    },
+    {
+     "p": "Established knowledge; technological possibility; speculation.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cards",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "ftl",
+   "title": "A ship faster than light",
+   "left": [
+    {
+     "fig": "kalvo/ship",
+     "f": false
+    },
+    {
+     "p": "Your story has a spaceship that flies faster than light. Which label does it get?",
+     "f": false
+    },
+    {
+     "p": "Fiction: as far as physics knows, nothing with mass reaches the speed of light. The story should say that it is invented.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "plausible",
+   "title": "Plausible is not the same as true",
+   "left": [
+    {
+     "fig": "kalvo/rover",
+     "f": false
+    },
+    {
+     "p": "A plausible idea does not break what we know. A story is not a prediction.",
+     "f": false
+    },
+    {
+     "p": "World-building: who lives where, and what are the rules?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "guess",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/earthmoon",
+     "f": false
+    },
+    {
+     "p": "A character on the Moon calls Earth. One way, does the message take much less than a second, about a second, or about a minute?",
+     "f": false
+    },
+    {
+     "p": "Write your choice and why. Then check it with $t=s/c$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "delay",
+   "title": "The delay of a message",
+   "left": [
+    {
+     "list": [
+      "Radio waves travel at the speed of light: $t=s/c$.",
+      "$c=299\\,792\\,458\\,\\text{m/s}\\approx3.00\\cdot10^{8}\\,\\text{m/s}$",
+      "Moon: $s=3.844\\cdot10^{8}\\,\\text{m}$, so $t=1.28\\,\\text{s}$.",
+      "Question and answer: $2t=2.56\\,\\text{s}$."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wave",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "sun",
+   "title": "In a blink?",
+   "left": [
+    {
+     "fig": "kalvo/sunline",
+     "f": false
+    },
+    {
+     "p": "A base is as far as the Sun, $150\\cdot10^{6}\\,\\text{km}$. The story says it answers “in a blink”. Is it right?",
+     "f": false
+    },
+    {
+     "p": "No. One way $5.00\\cdot10^{2}\\,\\text{s}$, both ways about $17\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "needs",
+   "title": "What a 2040 story needs",
+   "left": [
+    {
+     "list": [
+      "A scientifically plausible technology.",
+      "A human problem or conflict.",
+      "A plot with a start, a turn and an end.",
+      "Consequences: social, economic or ethical."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/arc",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "robot",
+   "title": "Who gains and who loses?",
+   "left": [
+    {
+     "fig": "kalvo/robot",
+     "f": false
+    },
+    {
+     "p": "In an invented story a cheap farm robot grows food for a town. Give one consequence: who gains and who loses?",
+     "f": false
+    },
+    {
+     "p": "For example: food gets cheaper, shoppers gain and farm workers lose income.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "write",
+   "title": "Write your story",
+   "left": [
+    {
+     "list": [
+      "About $150$–$250$ words, with a start, a turn and an end.",
+      "World first, problem early, consequences shown.",
+      "Under it: Today, Forecast and Imagination, one line each.",
+      "Invented names only. No real people. Your own words."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pages",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "feedback",
+   "title": "Sketch and swap",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Draw one sketch with a caption. Swap stories with a neighbour.",
+     "f": false
+    },
+    {
+     "p": "Say one thing that works, one that was not clear and one question about the technology. Then change one thing.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "log",
+   "title": "Mission Log",
+   "left": [
+    {
+     "fig": "kalvo/log",
+     "f": false
+    },
+    {
+     "p": "What was your technology, and which label did you give it? Why?",
+     "f": false
+    },
+    {
+     "p": "Which number did you check? Who gains and who loses?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "A medicine for a life of $150$ years: nobody knows how, no law forbids it. Which label?",
+      "A base is $3.0\\cdot10^{11}\\,\\text{m}$ away. One way, how long?",
+      "Name one thing a good story shows besides the technology."
+     ],
+     "f": false
+    },
+    {
+     "p": "Speculation. $1.0\\cdot10^{3}\\,\\text{s}$. A human problem, a turn or a consequence.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/qm",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

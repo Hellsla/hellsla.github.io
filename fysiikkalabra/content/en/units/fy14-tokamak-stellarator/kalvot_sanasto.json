@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["helical-field-line"], ["tokamak"], ["stellarator"], ["coil"]],
+  "why": [["coil"]],
+  "p1": [["toroidal-field"]],
+  "twist": [["poloidal-field", "g2"], ["helical-field-line", "g2"]],
+  "field": [["coil"]],
+  "tokamak": [["plasma-current", "g1"], ["central-solenoid", "g2"], ["disruption", "g3"]],
+  "stellarator": [["coil"]],
+  "ways": [["tokamak", "left3"], ["stellarator", "left3"]],
+  "p2": [["plasma-current"]],
+  "drive": [["current-drive", "g1"], ["bootstrap-current", "g1"], ["stellarator", "g2"]],
+  "records": [["tokamak"]],
+  "example": [["toroidal-field"]],
+  "solution": [["coil"]],
+  "inner": [["toroidal-field"]],
+  "error": [["poloidal-field", "left3"]],
+  "back": [["tokamak"], ["stellarator"]]
+}}
