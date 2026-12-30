@@ -31,5 +31,38 @@
     "checked": "2026-12-28",
     "width": 800,
     "height": 800
+  },
+  "ke1-3-fireworks.webp": {
+    "title": "Salute to America (NHQ202607050002)",
+    "creator": "NASA/Keegan Barber",
+    "source": "https://images.nasa.gov/details/NHQ202607050002",
+    "licence": "public domain",
+    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "edit": "Rajattu taivaaseen (ei ihmisiä), WebP",
+    "checked": "2026-12-30",
+    "width": 1056,
+    "height": 531
+  },
+  "ke1-3-flames.webp": {
+    "title": "Flammenfärbung Li, Na, K, Ca",
+    "creator": "Sky R",
+    "source": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Lithium_(Li).jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Neljä kuvaa rajattu ja yhdistetty vierekkäin, WebP",
+    "checked": "2026-12-30",
+    "width": 1576,
+    "height": 706
+  },
+  "ke1-3-spectrum.webp": {
+    "title": "Visible spectrum of helium",
+    "creator": "Jan Homann",
+    "source": "https://commons.wikimedia.org/wiki/File:Visible_spectrum_of_helium.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "edit": "Tyhjät reunat rajattu, kuvaa venytetty pystysuunnassa (viivat ovat pystysuoria), WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 360
   }
 }

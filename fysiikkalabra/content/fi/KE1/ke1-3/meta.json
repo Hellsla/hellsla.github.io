@@ -2,10 +2,27 @@
   "id": "ke1-3",
   "course": "KE1",
   "title": "Atomin rakenne ja elektronikuorimalli",
-  "goals": [],
+  "goals": [
+    "LOPS KE1: jaksollinen järjestelmä ja atomin rakenne elektronikuorimallin avulla",
+    "LOPS KE1: oppii käyttämään jaksollista järjestelmää kemiallisen päättelyn apuna",
+    "LOPS KE1 kokeellisuus: liekkikokeet (opettajan näytös tai video)"
+  ],
   "prerequisites": [],
-  "glossary": [],
-  "sim": false,
+  "glossary": [
+    "protoni",
+    "neutroni",
+    "elektroni",
+    "järjestysluku",
+    "massaluku",
+    "isotooppi",
+    "atomimassa",
+    "elektronikuori",
+    "ulkoelektroni",
+    "ioni",
+    "virittynyt tila",
+    "viivaspektri"
+  ],
+  "sim": true,
   "solutions": "all",
   "image": false
 }
