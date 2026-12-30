@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6521f1ddc688b5aa
+CONTENT-HASH: bec1b0762dc906e5
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the charger task, choices, feedback and solutions, including the charging safety instructions. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi): the efficiency definition in part b (row 59). Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

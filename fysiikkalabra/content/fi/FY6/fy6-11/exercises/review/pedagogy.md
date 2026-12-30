@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c6af776dcbdf9af8
+CONTENT-HASH: aad1bcf7e839f4e2
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-11/42: "vaikuttaa siihen" may point to voltage or field strength. Suggest "Miten levyjen etäisyys liittää ne toisiinsa?"
+None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the changed tasks, feedback and solutions in context; ratio 0,2 to 3,0 kV/mm is one fifteenth. The rest stands on the previous PASS.
+Batch delta review: the changed line read in context (palautteen termi läpilyöntilujuus); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.

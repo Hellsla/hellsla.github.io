@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fbee998d74477d50
+CONTENT-HASH: ff6a97e5480f9c94
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, second round: Part A row 20: the feedback asks to recompute the force, which is the asked quantity.
-- A script compared the text before and after this round: no number, id, choice order or check value changed.
-- The other rows of this item were judged in the first round of the batch; the rest stands on the previous PASS and was not read again.
+- Batch delta review of the FY6 language pass, content corrections B 1220: row 60: the note on the rounding of the constant is right; the answer is unchanged.
+- The rest stands on the previous PASS and was not read again.

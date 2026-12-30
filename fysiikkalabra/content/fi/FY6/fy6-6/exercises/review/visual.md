@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b558603d3b7f1b50
+CONTENT-HASH: 47a30d63e61a540d
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: fy6-6/47 and the Kysytty line of the solution; formulas intact. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi): feedback on the unit of time when the power is in watts (row 56). Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

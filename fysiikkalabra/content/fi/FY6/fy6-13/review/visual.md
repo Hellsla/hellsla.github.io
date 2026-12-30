@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 664940d220927bdf
+CONTENT-HASH: 2b68171e2e739239
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the lesson sentences and figcaption, the slide note, the inquiry texts and criteria. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi): the two "proportional to the product" sentences (rows 65, 66), formulas intact. Read in context. The rest stands on the previous PASS.

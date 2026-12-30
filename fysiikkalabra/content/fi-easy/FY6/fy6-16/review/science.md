@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1b116bf7cacc72df
+CONTENT-HASH: 76d1d3f5035ab342
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass: energy is converted, not power; four rows (hint solution, model answer, criterion, formula explanation): RI² = 0,34 Ω · 256 A² = 87 W stands, and a double current gives four times the power.
+- Batch delta review of the FY6 language pass, content corrections B 1220: row 67: the charger and control electronics use energy for the whole longer charging, which is why the efficiency is poorer at low power.
 - The rest stands on the previous PASS and was not read again.

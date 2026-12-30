@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5f4a39e4f598262b
+CONTENT-HASH: ce950d244a9d50c6
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: changed lines read in context (slide figure option labels); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.
+Batch delta review: the changed line read in context ("longer charging time" sentence); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.

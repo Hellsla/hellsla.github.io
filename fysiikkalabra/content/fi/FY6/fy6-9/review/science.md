@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 913f5401f5aebe99
+CONTENT-HASH: ccc0eb101da54080
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, second round: rows 19-23, 25, 26, 33, +23, criteria 9.0-9.4 and 18.0-18.2: charging reverses the cell reaction, the current follows from the difference of charger voltage and source voltage, charge circulates and is not stored.
-- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- Batch delta review of the FY6 language pass, content corrections B 1220: rows 57 and 58 with "58 seuraus": recomputed with E = 3.4 V + 0.8 V · s, 0.50 ohm, 2.0 Ah: 10 % to 52 % in 0.5 h, 90 % to full in 0.295 h, at 4.3 V 0.62 h and 0.74 h, as the model answer says; the criteria fit the new prompt. 25.9 Wh : 15.4 Wh = 1.68, so 1.7 is inside the tolerance; 1.75 and its rounding 1.8 are the ampere-hour ratio 0.70 · 2.5, and the feedback names that mistake.
 - The rest stands on the previous PASS and was not read again.

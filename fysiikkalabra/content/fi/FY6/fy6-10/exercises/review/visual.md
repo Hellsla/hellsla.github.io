@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fbee998d74477d50
+CONTENT-HASH: ff6a97e5480f9c94
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: feedback fy6-10/20 ("laske voima uudelleen"). The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi): the sentence on the rounded constant (row 60). Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

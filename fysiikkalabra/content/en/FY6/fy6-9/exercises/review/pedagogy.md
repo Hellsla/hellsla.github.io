@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f539ce32488d8144
+CONTENT-HASH: c3ce1bb7fedea9e0
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the internal-resistance explanation sentence. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (L3-04 b-kohdan hyötysuhteen määritelmä ja sen ratkaisu (rivi 59)); task, solution and criteria agree. The rest stands on the previous PASS.

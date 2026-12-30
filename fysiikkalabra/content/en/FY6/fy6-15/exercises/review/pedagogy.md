@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41f44340ec2af328
+CONTENT-HASH: 2fb705f78cea7bbc
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the fuse ratio sentence ("at most a few hundredths of it"): direction and size fit the data. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (kenkien ehto ratkaisussa (rivi 92)); task, solution and criteria agree. The rest stands on the previous PASS.

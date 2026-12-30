@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e99a4f8a96254fda
+CONTENT-HASH: 95342427fbdb4a24
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the step-voltage and shoe safety sentences in lesson, inquiry and slides. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (en): rows 91-93: breaker reset condition, step-voltage comma, shoe sentence in the inquiry. Read in context. The rest stands on the previous PASS.

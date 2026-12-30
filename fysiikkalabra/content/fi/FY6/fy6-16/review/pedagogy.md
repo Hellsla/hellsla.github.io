@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a48db515b930dbb4
+CONTENT-HASH: 358b2ffd6e146c2b
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: changed lines read in context (latauksen selitykset, ryhmäjohto, kriteerit, kalvot ja kalvokuvan nimet); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (latauksen hyötysuhteen perustelu (rivi 67)); task, solution and criteria agree. The rest stands on the previous PASS.

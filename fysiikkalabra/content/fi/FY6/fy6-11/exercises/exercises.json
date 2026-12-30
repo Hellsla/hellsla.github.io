@@ -141,7 +141,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{V}$",
-          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$, joka on vain viidestoistaosa läpilyöntikestävyydestä $3{,}0\\,\\text{kV/mm}$."
+          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$, joka on vain viidestoistaosa läpilyöntilujuudesta $3{,}0\\,\\text{kV/mm}$."
         },
         {
           "text": "$10^{4}\\,\\text{V}$",

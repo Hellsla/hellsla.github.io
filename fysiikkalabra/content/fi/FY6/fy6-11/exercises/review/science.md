@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c6af776dcbdf9af8
+CONTENT-HASH: aad1bcf7e839f4e2
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, second round: read all 11 changed rows of this item in their context. 0,2 : 3,0 = 1/15 of the breakdown strength; one more electron gives 337,5 V; closer plates 0,45 mN; the 1,35 mN hint names the inverse-square mistake; the E and U hint fits both of its tasks; an uncharged ball feels no force in a uniform field.
-- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.
+- Batch delta review of the FY6 language pass, content corrections B 1220: rows 62-64: the charges are multiples of the elementary charge, ratios 2, 3, 1, 4, 3 and mean 1.60e-19 C, scatter 1.3 %, so "within the precision of the measurement" is right; the field limit of air is named as in chapter 13, with the MAFY name given.
+- Delta after that review: one feedback now says "läpilyöntilujuudesta", the same quantity and term as in the task and solutions; right.
+- The rest stands on the previous PASS and was not read again.

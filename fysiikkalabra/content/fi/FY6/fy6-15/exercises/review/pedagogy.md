@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bc305c219f8d491e
+CONTENT-HASH: b283a65b444e7938
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-15/29 (L3-05 feedback): "virtatien resistanssia" twice for two different paths — "Kuinka suuri osa siitä on ihmisen oma resistanssi?"
+- L3-05 feedback: "virtatien resistanssi" names two different paths in consecutive sentences — "Kuinka suuri osa siitä on ihmisen oma resistanssi?"
 
 ## Checked
-Batch delta review of the FY6 language pass: changed lines read in context (vihjeet, virtojen suhteet ja turvallisuusperustelut); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (kenkien ehto ratkaisussa (rivi 92)); task, solution and criteria agree. The rest stands on the previous PASS.

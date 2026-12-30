@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5f4a39e4f598262b
+CONTENT-HASH: ce950d244a9d50c6
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: slide ennuste-vaiheet captured at 1920x1080; "charging is 1.7/3 times as fast" fits on two lines. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (en): the sentence on energy use of charger and electronics (row 67). Read in context. The rest stands on the previous PASS.

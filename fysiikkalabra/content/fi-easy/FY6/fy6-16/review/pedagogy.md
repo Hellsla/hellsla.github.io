@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1b116bf7cacc72df
+CONTENT-HASH: 76d1d3f5035ab342
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the energy-conversion sentences in inquiry.json and the meta.json explanation. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (latauksen hyötysuhteen perustelu (rivi 67)); task, solution and criteria agree. The rest stands on the previous PASS.

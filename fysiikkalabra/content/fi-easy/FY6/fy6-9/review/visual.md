@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6cdbef5c29358e7c
+CONTENT-HASH: 0389170622457e29
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-9-sim-390, fig-1–7-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.
+Batch delta review of the B 1220 content corrections (fi-easy): inquiry rows 57, 58 and the new feedback at value 1.8; prompt avoin-1 captured at 390 px (fi), wraps cleanly. Read in context. The rest stands on the previous PASS.

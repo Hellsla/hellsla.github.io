@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 913f5401f5aebe99
+CONTENT-HASH: ccc0eb101da54080
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: battery wording in the lesson, the inquiry texts and criteria, and the slide sentence about the last ten per cent. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi): inquiry rows 57, 58 and the new feedback at value 1.8; prompt avoin-1 captured at 390 px (fi), wraps cleanly. Read in context. The rest stands on the previous PASS.

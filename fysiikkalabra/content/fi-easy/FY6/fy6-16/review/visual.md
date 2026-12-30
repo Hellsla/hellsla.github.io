@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1b116bf7cacc72df
+CONTENT-HASH: 76d1d3f5035ab342
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] theory, before the cable/joint figure — 'kohdistuu eli osuu' (earlier finding) — 'Kuvassa näkyy, mihin kohtaan lämpenemisteho menee'.
+None.
 
 ## Checked
-Batch delta review of the FY6 language pass: three inquiry sentences and the meta explain sentence. No captures; judged from diff and text. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi-easy): the sentence on energy use of charger and electronics (row 67). Read in context. The rest stands on the previous PASS.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1b3845f7e324b610
+CONTENT-HASH: a00437dfcca8e240
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the fuse ratio sentence ("enintään muutama sadasosa siitä"): direction and size fit the data. The rest stands on the previous PASS.
+Batch delta review: the changed line read in context (kenkävaroituksen sanamuoto); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.

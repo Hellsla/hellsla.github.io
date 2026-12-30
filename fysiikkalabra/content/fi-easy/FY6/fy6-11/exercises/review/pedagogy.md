@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 67a42dd947e186b4
+CONTENT-HASH: 373c11433541bcc7
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: order-of-magnitude feedback and check agree with 15 kV; new field-line description is clear.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review: the changed line read in context (palautteen termi läpilyöntilujuus); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6bd4b79b7296c949
+CONTENT-HASH: f76bbf9e51e5647f
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the solution rows and the idealisation sentence in the tasks. The rest stands on the previous PASS.
+Batch delta review of the B 1220 content corrections (fi): row 61 in tasks and solutions: heat wording replaced by conversion into internal energy, formulas intact. Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

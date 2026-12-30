@@ -75,3 +75,7 @@ Opettaja hyväksyi suomenkieliset tekstit 2026-12-30 (`docs/audits/2026-12-30-si
 | 92 sama asia | selkosuomi | `fy6-15/inquiry.json` | laitteeseen. Muuten virta kulkee kenkien ohi, eikä kenkiä | laitteeseen. Jos hän koskee, virta kulkee kenkien ohi, eikä kenkiä |
 | 92 sama asia | englanti | `fy6-15/inquiry.json` | device at the same time; otherwise the current bypasses the shoes, and shoes | device at the same time. If they touch one, the current bypasses the shoes, and shoes |
 | 58 seuraus | kaikki | `fy6-9/inquiry.json` | (ei palautetta arvolle 1,8) | Virhearvon 1,75 palaute näkyy myös arvolla 1,8, koska tehtävä pyytää nyt yhden desimaalin |
+| 64 palaute | suomi | `fy6-11/exercises/exercises.json` | läpilyöntikestävyydestä | läpilyöntilujuudesta |
+| 67 | englanti | `fy6-16/inquiry.json` | during the whole of the longer charging. | during the whole of the longer charging time. |
+| 92 sama asia | selkosuomi | `fy6-15/exercises/solutions.md` | Kenkiä ei pidä pitää suojana | Kenkiä ei saa pitää suojana |
+| 64 palaute | selkosuomi | `fy6-11/exercises/exercises.json` | kuin läpilyöntikestävyys $3 | kuin läpilyöntilujuus $3 |
