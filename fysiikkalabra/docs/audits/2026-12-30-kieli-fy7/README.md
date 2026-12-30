@@ -1,6 +1,32 @@
-# FY7: suomen kielen läpiluku (työjono 121.8, vaihe 1)
+# FY7: suomen kielen läpiluku (työjono 121.8)
 
-Pelkkä luettelo: yhtään sisältötiedostoa ei ole muutettu. Luettu 30.12.2026 haaran `claude/117-5-fy5-fy6` versiosta `5fa8a71b`
+## Vaihe 2: korjaukset
+
+| | Rivejä |
+|---|---|
+| Tehty: vain kieli, luokka A | **738** |
+| Tehty: vain kieli, aiemmin hyväksytty teksti (luokka B; opettajan päätös B 1192) | **101** |
+| Tehty: fysiikan virhe, korjattu myös englanniksi ja selkosuomeksi (valtuutus B 910): fy7-4/33, fy7-12/27, sovella/28, fy7-15/1 | **4** |
+| Ei tehdä: makuasia, nykyinen virke on oikein ja luonnollinen | **14** |
+| Ei tehdä nyt: kuvan tekstivastine (ruudunlukijalle, ei näy kuvassa); muutos vaatisi luvun täydet katselmoinnit | **3** |
+| Opettajan päätettävänä, tiedostossa [`asia.md`](asia.md) | **8** |
+| Yhteensä | **868** |
+
+Lisäksi yhteiset sanamuodot kaikkialle ("Arvo löytyy MAFY-taulukosta *X*.", "Miten päättelit vastauksesi?", opiskelija) ja
+itsearvioinnin kriteerit menneeseen muotoon ("Kerroin", "Laskin"). `lang/fi.json`:iin ei tarvita muutoksia.
+
+Kaikki muutokset vanha → uusi: [`muutokset.md`](muutokset.md). Lopullinen sanamuoto on siellä: muutama ehdotus muotoiltiin
+uudelleen, koska kaavojen on oltava samat kaikilla kielillä. Vastaukset, lukuarvot, id:t, avaimet ja valintojen järjestys eivät muuttuneet.
+Kahden monivalinnan (fy7-1-L1-06, fy7-3-L1-06) oikean vaihtoehdon sanamuoto korjattiin sekä vaihtoehdossa että `answer`-kentässä.
+
+**Ei tehdä: makuasia:** fy7-1/1, fy7-1/3, fy7-1/19, fy7-2/14, fy7-3/1, fy7-4/39, fy7-5/44, fy7-8/41, fy7-10/27, fy7-10/43, fy7-11/9, fy7-14/16, fy7-14/17, fy7-16/49.
+**Ei tehdä nyt: kuvan tekstivastine:** fy7-2/8, fy7-3/4, fy7-4/2.
+
+---
+
+# Vaihe 1: luettelo
+
+Vaiheen 1 luettelo sellaisena kuin se oli ennen korjauksia. Luettu 30.12.2026 haaran `claude/117-5-fy5-fy6` versiosta `5fa8a71b`
 (sisältää `main`iin vielä yhdistämättömät FY7-muutokset, pull requestit #2223 ja #2238):
 `content/fi/FY7/` (luvut fy7-1…fy7-16, `koe/`, `sovella/`, `rutiinit/`) ja `lang/fi.json`:n `sims.fy7-*`.
 Simulaatioiden käyttöliittymäteksteistä (`lang/fi.json`) ei löytynyt korjattavaa.
