@@ -222,7 +222,7 @@ $$ ja elektronivoltteina $E = \dfrac{4{,}905 \cdot 10^{-19}\,\text{J}}{1{,}602 \
 **Kaava:** Osuus $= \dfrac{n_4}{N} \cdot 100\,\%$ ja suhde $= \dfrac{n_4}{n_3}$, missä $n_4$ ja $n_3$ ovat kaistojen 4 ja 3 osumamäärät.
 **Muunnokset:** Ei tarvita: osumamäärät ovat lukumääriä, ja osuus ilmoitetaan prosentteina kertomalla sadalla.
 **Sijoitus:** a) $\dfrac{22}{50} \cdot 100\,\% = 44\,\%$, $\dfrac{248}{500} \cdot 100\,\% = 49{,}6\,\%$ ja $\dfrac{2377}{5000} \cdot 100\,\% = 47{,}5\,\%$. b) $\dfrac{n_4}{n_3} = \dfrac{2377}{208} = 11{,}43$. c) Kun $N = 500$, kirkkailla kaistoilla on $88$, $248$ ja $87$ osumaa ja tummilla $22$, $18$, $23$ ja $14$. Kun $N = 50$, kirkkailla sivukaistoilla on $6$ ja $7$ osumaa ja tummilla $3$, $3$, $5$ ja $4$.
-**Vastaus:** b) osumamäärä on noin $11$-kertainen (laskettu $11{,}43$). Osumamäärä on satunnainen: $n$ osumalla vaihtelu on suuruusluokkaa $\sqrt{n}$, joten $208 \pm 14$ on noin $\pm 7\,\%$ ja suhde tunnetaan vain kahden merkitsevän numeron tarkkuudella.
+**Vastaus:** b) kaistan 4 osumamäärä on noin $11$-kertainen kaistaan 3 verrattuna (laskettu $11{,}43$). Osumamäärä on satunnainen: $n$ osumalla vaihtelu on suuruusluokkaa $\sqrt{n}$, joten $208 \pm 14$ on noin $\pm 7\,\%$ ja suhde tunnetaan vain kahden merkitsevän numeron tarkkuudella.
 
 c) Raidat erottuvat selvästi, kun $N = 500$: kirkkaiden kaistojen osumamäärät ($88$, $248$, $87$; vaihtelu noin $\pm 9$ ja $\pm 16$) ovat moninkertaisia tummiin ($14$–$23$; vaihtelu noin $\pm 4$) verrattuna.
 
@@ -367,7 +367,7 @@ $$ tunnetaan kolmen numeron tarkkuudella. Kaksi liike-energian arvoa, $850\,\tex
 **Annettu:** kuvasta luettu vihreän viivan aallonpituus $\lambda = 546\,\text{nm}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
 **Kysytty:** vihreän viivan fotonin liikemäärä $p$ yksikössä $10^{-27}\,\text{kg}\cdot\text{m/s}$
 **Periaate:** Fotonilla ei ole massaa, mutta sillä on liikemäärä, joka riippuu vain aallonpituudesta. Emissioviivan kaikilla fotoneilla on sama aallonpituus, joten yhden fotonin liikemäärä saadaan viivan aallonpituudesta.
-**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Vihreä viiva on luvun $550\,\text{nm}$ vasemmalla puolella, ja sen aallonpituus on noin $4\,\text{nm}$ lyhyempi, eli $\lambda = 546\,\text{nm}$. Muut viivat ovat violetti noin $405\,\text{nm}$, sininen noin $436\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$. Lukeman epävarmuus on muutama nanometri, joten liikemäärän epävarmuus on alle $1\,\%$.
+**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Vihreä viiva on luvun $550\,\text{nm}$ vasemmalla puolella, ja sen aallonpituus on noin $4\,\text{nm}$ tätä lyhyempi, eli $\lambda = 546\,\text{nm}$. Muut viivat ovat violetti noin $405\,\text{nm}$, sininen noin $436\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$. Lukeman epävarmuus on muutama nanometri, joten liikemäärän epävarmuus on alle $1\,\%$.
 **Kaava:** $p = \dfrac{h}{\lambda}$
 **Muunnokset:** $546\,\text{nm} = 546 \cdot 10^{-9}\,\text{m}$. Yksikkö: $\tfrac{\text{J}\,\text{s}}{\text{m}} = \text{kg}\cdot\text{m/s}$.
 **Sijoitus:** $$

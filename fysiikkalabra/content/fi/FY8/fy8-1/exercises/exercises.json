@@ -393,7 +393,7 @@
         },
         {
           "text": "$10^{17}\\,\\text{s}^{-1}$",
-          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on kymmenentuhatkertainen."
+          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on tähän verrattuna kymmenentuhatkertainen."
         },
         {
           "text": "$10^{21}\\,\\text{s}^{-1}$",

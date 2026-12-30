@@ -213,7 +213,7 @@ f_\text{valo} &= \dfrac{c}{\lambda} \\
 $$
 **Muunnokset:** $f_\text{q} = 5{,}0\,\text{GHz} = 5{,}0 \cdot 10^{9}\,\text{Hz}$ ja $\lambda = 650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $\dfrac{E_\text{valo}}{E_\text{q}} = \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{650 \cdot 10^{-9}\,\text{m} \cdot 5{,}0 \cdot 10^{9}\,\text{Hz}} = \dfrac{2{,}998 \cdot 10^{8}}{3{,}25 \cdot 10^{3}} = 9{,}2246 \cdot 10^{4}$
-**Vastaus:** noin $9{,}2 \cdot 10^{4}$ eli punaisen valon fotonin energia on noin $92\,000$-kertainen, kaksi merkitsevää numeroa kuten taajuudessa $5{,}0\,\text{GHz}$.
+**Vastaus:** noin $9{,}2 \cdot 10^{4}$ eli punaisen valon fotonin energia on noin $92\,000$-kertainen kubitin tilojen energiaeroon verrattuna, kaksi merkitsevää numeroa kuten taajuudessa $5{,}0\,\text{GHz}$.
 **Järkevyys:** Punaisen valon taajuus on noin $4{,}6 \cdot 10^{14}\,\text{Hz}$, ja $\tfrac{4{,}6 \cdot 10^{14}\,\text{Hz}}{5{,}0 \cdot 10^{9}\,\text{Hz}} \approx 9 \cdot 10^{4}$. Kubitin energiaero on vain noin $2 \cdot 10^{-5}\,\text{eV}$, joten pienikin lämpöliike tai häiriö voi muuttaa sen tilaa; siksi kubitit jäähdytetään lähelle absoluuttista nollapistettä. Yksikkö: $\tfrac{\text{m/s}}{\text{m} \cdot \text{Hz}} = 1$.
 
 ## fy8-7-L1-06

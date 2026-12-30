@@ -114,7 +114,7 @@ hf &= E_\text{y} - E_\text{a} \\
 \lambda &= \frac{hc}{E_\text{y} - E_\text{a}}
 \end{aligned}
 ```
-missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ valon nopeus ja $\lambda$ aallonpituus. Absorptiossa samoista kaavoista saadaan sen fotonin energia ja aallonpituus, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina, ja erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
+missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ valon nopeus ja $\lambda$ aallonpituus. Absorptiossa samoista kaavoista saadaan energia ja aallonpituus sille fotonille, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina, ja erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 
 Yhdistelmälle $hc$ saadaan elektronivoltteina:
 ```latex

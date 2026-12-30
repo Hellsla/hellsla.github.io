@@ -367,7 +367,7 @@ $$
 **Annettu:** kuvasta luettu sinisen viivan aallonpituus $\lambda = 436\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** sinisen viivan fotonin energia $E$ elektronivoltteina
 **Periaate:** Kaasun atomi lähettää fotonin siirtyessään ylemmästä energiatilasta alempaan, ja fotonin energia on tilojen energioiden erotus: $E = hf = \dfrac{hc}{\lambda}$, kun $f = \dfrac{c}{\lambda}$.
-**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Sininen viiva on viiva, joka on lähimpänä arvoa $436\,\text{nm}$: se on hieman luvun $450\,\text{nm}$ vasemmalla puolella, eli sen aallonpituus on $14\,\text{nm}$ lyhyempi. Muut viivat ovat violetti noin $405\,\text{nm}$, vihreä noin $546\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$.
+**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Sininen viiva on viiva, joka on lähimpänä arvoa $436\,\text{nm}$: se on hieman luvun $450\,\text{nm}$ vasemmalla puolella, eli sen aallonpituus on $14\,\text{nm}$ tätä lyhyempi. Muut viivat ovat violetti noin $405\,\text{nm}$, vihreä noin $546\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$.
 
 Luetun arvon epävarmuus on muutaman nanometrin luokkaa, joten energia tunnetaan noin $\pm 0{,}02\,\text{eV}$:n tarkkuudella.
 **Kaava:** $$\begin{aligned} E &= hf \\

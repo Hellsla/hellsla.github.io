@@ -202,7 +202,7 @@
         "hints": [
           "Kynnysjännite on jännite, jossa kuvaajan suoran osan jatke leikkaa jänniteakselin eli kohdan $I = 0$.",
           "Suoralla osalla virta kasvaa noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:n lisäystä kohti, eli kulmakerroin on noin $55\\,\\tfrac{\\text{mA}}{\\text{V}}$.",
-          "Jännitteellä $2{,}40\\,\\text{V}$ virta on $28{,}9\\,\\text{mA}$. Suoran mukaan virta laskee nollaan, kun jännitettä pienennetään määrällä $28{,}9\\,\\text{mA} : 55{,}5\\,\\tfrac{\\text{mA}}{\\text{V}}$."
+          "Jännitteellä $2{,}40\\,\\text{V}$ virta on $28{,}9\\,\\text{mA}$. Suoran mukaan virta laskee nollaan, kun jännitettä pienennetään osamäärän $28{,}9\\,\\text{mA} : 55{,}5\\,\\tfrac{\\text{mA}}{\\text{V}}$ verran."
         ],
         "mistakes": [
           {

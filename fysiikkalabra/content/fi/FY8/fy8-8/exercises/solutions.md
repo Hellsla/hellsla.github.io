@@ -144,7 +144,7 @@ $$. $E_\text{v} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 
 &= 293\,497
 \end{aligned}
 $$
-**Vastaus:** gammafotonin energia on noin $293\,000$-kertainen eli $2{,}93 \cdot 10^{5}$-kertainen, kolme merkitsevää numeroa kuten aallonpituudessa $550\,\text{nm}$.
+**Vastaus:** gammafotonin energia on noin $293\,000$-kertainen (eli $2{,}93 \cdot 10^{5}$-kertainen) vihreän valon fotonin energiaan verrattuna, kolme merkitsevää numeroa kuten aallonpituudessa $550\,\text{nm}$.
 **Järkevyys:** Arvio pyöreillä luvuilla: $$
 \begin{aligned}
 660\,000\,\text{eV} : 2\,\text{eV} &\approx 330\,000

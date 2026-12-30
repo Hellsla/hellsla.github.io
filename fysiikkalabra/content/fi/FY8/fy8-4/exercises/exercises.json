@@ -95,7 +95,7 @@
       "choices": [
         {
           "text": "Fotonilla on pieni nollasta poikkeava massa, ja juuri massa tekee siitä liikemäärän kantajan, joka työntää peiliä.",
-          "feedback": "Fotonilla ei ole massaa. Sen liikemäärä johtuu energiasta, ei massasta, joten opiskelijan päättelyä ei voi korjata antamalla fotonille massa."
+          "feedback": "Fotonilla ei ole massaa. Sen liikemäärä johtuu energiasta, ei massasta, joten opiskelijan päättelyä ei voi korjata antamalla fotonille massaa."
         },
         {
           "text": "Peiliä työntää valon lämpö eikä fotonien liikemäärä, joten liikemäärää ei tarvita työnnön selittämiseen.",
