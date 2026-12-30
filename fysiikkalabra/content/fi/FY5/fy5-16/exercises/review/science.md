@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 68cb76a6abceeabe
+CONTENT-HASH: f85c0d25a394f208
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: only the tolerance of L3-01 was judged, in the context of the whole task and solution.
-- Dose recomputed: 4,0/4,0 + 4,0/16 = 1,25 = 125 %.
-- Tolerance 0.05 accepts 118,75–131,25 %, so the two-figure answer 130 % (the solution's "noin 1,3-kertainen") is now accepted; the mistake value 100 stays outside.
-- Hash 68cb76a6abceeabe at the start and the end.
+- Batch delta review: all changed segments and the hero-figure description. No condition was lost: 'ei kuulonsuojaimia', 8 h and 85 dB all remain. Recomputed 2.0 h at 91 dB, 4.0 h at 88 dB, 76 min at 8 dB over; festival task 92 dB, 1.6 h, 189 % and 47 % at 16 m.

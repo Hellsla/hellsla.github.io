@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 70fd6f03b6c0a55f
+CONTENT-HASH: fa61eb28e6a64ca8
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: L3-01 tolerance 5 % accepts 130 % (the answer's own two-figure estimate, about 1.3) and still rejects the 100 % averaging mistake.
-- Task stem, mistake feedback and solution of L3-01 read; no captures opened.
+- Batch delta review: reworded reverberation-time explanation; same method, readable.

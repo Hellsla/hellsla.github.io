@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5c3befa4c3c6aaf2
+CONTENT-HASH: 02cd3dbccf2fd4f3
 
 ## Blocking
+- none
 
 ## Polish
-- content/fi/FY5/fy5-16/lesson.md:66 — entiseen tapaan Työmelu laissa -kappale on pitkä ja siinä on kolme rinnakkaista rajaa — kokoa 80, 85 ja 87 dB(A) seurauksineen pieneen taulukkoon ja jätä leipätekstiin, miksi ne eivät ole turvarajoja.
+- inquiry.json:295 — "vain $16$. osa" reads badly — "vain kuudestoistaosa".
 
 ## Checked
-- Delta: alemman toiminta-arvon velvoitteet on jaettu selvästi (saavutetaan: tieto ja koulutus; ylittyy: myös suojaimet saataville), samassa rakenteessa kuin ylemmän arvon velvoitteet.
-- "Jos ylempi arvo ylittyy" nimeää arvon yksiselitteisesti.
-- Suomi ja sijamuodot ovat oikein.
-- Grep luvusta: rivin 140 maininta alemmasta toiminta-arvosta ei ole ristiriidassa muutoksen kanssa.
+- Batch delta review: every changed segment of fy5-16: the dose and factor wording, measurement-data description, feedback, solutions, the hearing-protection paragraphs and the changed figure description.

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cf4ea53b56a67802
+CONTENT-HASH: 6208ddd751986f0f
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review: added cosine form for timing from an extreme position, and 'unless stated otherwise' for the sine-timing rule; figure approvals.
-- The cosine sentence follows the sine model directly, names the starting condition and is followable from 'starts from its peak'.
-- The amended rule is consistent with that sentence and with tasks that start from an extreme position.
-- Nothing is disclosed before the student acts: the change is in the theory section.
+- Batch delta review: model-fitting intro names N, d and the two periods; clear.

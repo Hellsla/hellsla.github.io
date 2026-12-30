@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3910ebc7bc7fab05
+CONTENT-HASH: 2371e4718c0e8431
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta review: only the added exit-ticket question (trampoline jumper and the Earth) was judged.
-- Recomputed: F = 70 kg · 9,81 m/s² = 686,7 N ≈ 0,69 kN; a = 686,7 N / 5,97 · 10²⁴ kg = 1,150 · 10⁻²² m/s² ≈ 1,2 · 10⁻²² m/s².
-- Newton's third law: equal and opposite forces on two bodies; the accelerations differ because the masses do. Right mechanism.
-- The jumper is in the air and air resistance is left out, so the acceleration 9,81 m/s² holds on the way up and down.
-- Agrees with the gravitation law's definition (equal, opposite forces); scope within FY5.
-- Hash the same at start and end.
+- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json: acceleration ratio 5, inverse-square quarter, altitude for half the force (2640 km), 9.0 N against 12 N, 0.28 µN and 687 N, Earth–Moon accelerations, satellite slide questions.

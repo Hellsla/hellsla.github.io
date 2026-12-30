@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 35d97df422f0a77f
+CONTENT-HASH: 86067cc16699bfa0
 
 ## Blocking
+- none
 
 ## Polish
-- content/fi/FY5/fy5-10/exercises/solutions.md:301 — the reasonableness check now only shows that the result is robust, not that it is plausible — add: "Tulos on järkevä: matalimman kuultavan äänen aallonpituus on noin viisikerroksisen talon korkeuden luokkaa."
+- exercises.json:338 — "aallonpituus on suuri, ja matalan äänen aallonpituus on suuri" repeats itself — "..., joten matalan äänen aallonpituus on suuri".
 
 ## Checked
-- Delta only: L2-02 quotation mark, L2-07 rename to t and (t, d) slope, solution edits.
-- L2-07: text, table heading, Annettu, reading points and check use the same symbol t; slope direction is stated, and the steps can be followed.
-- Shortened justification and graph-reading sentences leave no gap in the solutions.
+- Batch delta review: wave speed, wavelength and string tasks, rope question, solutions' ratio wording.

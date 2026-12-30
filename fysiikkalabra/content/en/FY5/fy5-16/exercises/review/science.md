@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d499830091e2707a
+CONTENT-HASH: fa61eb28e6a64ca8
 
 ## Blocking
-None.
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: wording only; no answer, unit, tolerance or formula changed in the diff.
-- Action values: hearing protectors must be used when the upper action value is reached or exceeded; the noise-control programme and the marking of areas are required when it is exceeded. The task and its solution say the same.
-- "Reference dose" is the energy dose of the upper action value over eight hours; the wording matches the 3 dB halving used in the solutions.
-- I did not open the source page or the regulation in this round.
-- Hash the same at the end.
+- Batch delta review: the reworded principle of the reverberation task. Measured time multiplied by (60 dB / measured fall) is right for a steady fall and is the calculation the solution makes.

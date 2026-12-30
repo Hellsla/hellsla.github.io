@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 04d5866029b23fa1
+CONTENT-HASH: 2a1f4ca091201212
 
 ## Blocking
+- none
 
 ## Polish
+- solutions.md:49 (also :216) — ordinals "$80$. osa", "$15$. osa", "$9$. osa" are hard to read — use fractions, e.g. "noin $\tfrac{1}{80}$ syvän meren syvyydestä".
 
 ## Checked
-- Delta only: maapallo capitalisation, "20 ms:n kuluttua", more digits in the intermediate speeds, pienimmän.
-- Intermediate values add up to the stated sum and mean; the steps can be followed.
-- No answer or figure changed.
+- Batch delta review: pulse-rate, echo-profile, earthquake and tsunami instructions against solutions.

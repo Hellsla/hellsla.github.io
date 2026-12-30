@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5c3babf0a13762b2
+CONTENT-HASH: 814222303461bf53
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: the reworded correct option (strong echo from the bone surface, then quick attenuation in bone) explains both the bright line and the shadow and agrees with its own and the distractors' feedback.
+- Batch delta review: every changed segment of fy5-17: the depth-of-interface wording, the P/S wave instruction, the first-person criteria, the shadow-zone paragraph and the ultrasound and slide sentences.

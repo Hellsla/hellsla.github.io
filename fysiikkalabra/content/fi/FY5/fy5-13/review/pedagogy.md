@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ed886b7674323be8
+CONTENT-HASH: 6b2a34f794f9151e
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- content/fi/FY5/fy5-13/inquiry.json:294 (oikea-koe) — the data hold the open string and four frets, but the task asks for at least five frets. — "Mittaa vapaan kielen lisäksi ainakin neljällä eri nauhalla."
-- content/fi/FY5/fy5-13/inquiry.json:293 — the wave speed is found from the slope before the theory, with no pointer to the relation. — Add to step 6: "Perustaajuudella $\lambda = 2L$, ja $v = f\lambda$."
-- content/fi/FY5/fy5-13/inquiry.json:294 — "Esimerkkiaineisto" does not say whether the values are measured or calculated. — State it.
+- inquiry.json:98 — "joka on kaksinkertainen kuten kielellä" leaves unsaid what is doubled — "$200\,\text{Hz}$ eli kaksinkertainen perustaajuus, kuten kielellä."
 
 ## Checked
-- batch delta review: two-column data table has the same values and reads better on a phone; "yläsäveltä" is the right term and clear.
+- Batch delta review: every changed segment of fy5-13: the resonance feedback and instructions, node and antinode question, the tube solution's reasonableness check and the changed figure description.

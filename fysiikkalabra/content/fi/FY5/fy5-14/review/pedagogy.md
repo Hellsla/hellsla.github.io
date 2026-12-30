@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ee6c52d4f514bccc
+CONTENT-HASH: 022e80cbd6aabea8
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- content/fi/FY5/fy5-14/inquiry.json (koe-2) — puhelimella koe 2 ja sen johtopäätös ovat suljetussa Lisää tutkittavaa -laatikossa, vaikka ennuste 2 tarvitsee ne — lisää "core": true.
-- content/fi/FY5/fy5-14/exit-ticket.json:7 — kumpikaan lopetuskysymys ei koske Dopplerin ilmiötä — vaihda lämpötilakysymys ohiajavaa sireeniä koskevaan.
+- none
 
 ## Checked
-- Delta: "Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia" on yksiselitteinen ja oikeaa suomea.
-- Virke sopii kappaleeseen: harmoninen sarja on määritelty juuri ennen sitä.
+- Batch delta review: every changed segment of fy5-14: the Doppler scenario, the required-rows instructions, the microphone task, beat prompts and solutions, and the lesson and slide sentences.

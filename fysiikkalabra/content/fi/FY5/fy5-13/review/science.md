@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ed886b7674323be8
+CONTENT-HASH: 6b2a34f794f9151e
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: the example table of `oikea-koe` is now upright with the same five (L, f) pairs; f·2L recomputed gives 254.8–256.1 m/s, slope about 128 m/s, v = 256 m/s, 196 to 394 Hz for half the length. The overtone is now called yläsävel, as in the lesson.
+- Batch delta review: all changed segments of inquiry.json, lesson.md and kalvot.json, and the guitar figure's aria-label: odd multiples in a closed tube (300 Hz the one correct option), node and antinode ends, 0.40 m + 0.20 m = 0.60 m, λ = 0.80 m and 2.4 m, 500 Hz slide.

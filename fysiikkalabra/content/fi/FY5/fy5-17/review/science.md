@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5c3babf0a13762b2
+CONTENT-HASH: 814222303461bf53
 
 ## Blocking
+- none
 
 ## Polish
-- inquiry.json `rajapinnat`: the question asks "Mikä taulukon tieto", but the attenuation in the right option is not in the table (it is in the theory) — "Mikä selittää tämän parhaiten?" would fit.
+- none
 
 ## Checked
-- batch delta review: the new option is more exact than the old one, since about 60 % of the energy passes into the bone and the shadow also needs its strong attenuation. Reflection recomputed from typical impedances: 43 % bone, 1,1 % fat–muscle. Option, feedback and theory now say the same; still exactly one correct option, and both distractors are wrong for the reasons given.
+- Batch delta review: all changed segments of inquiry.json, lesson.md, exit-ticket.json and kalvot.json: echo depth as half the path (5.0 cm; 2.0 cm), perpendicular-incidence condition kept, 8.4 km/s, 168 km in 28 s and 48 s, eye length, S-wave shadow from about 103°, 34 cm at 1 kHz.

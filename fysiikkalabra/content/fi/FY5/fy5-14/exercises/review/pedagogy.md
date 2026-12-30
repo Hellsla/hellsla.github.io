@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 80c08b2ad674983a
+CONTENT-HASH: 58cbb50585aa926b
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only: L2-06 task, table caption, solution Annettu and Vastaus.
-- "suhteelliset voimakkuudet" matches the lesson's term and the wording of the spectrum figures; no "korkeus" for peak size remains there.
-- "kolmannen piikin voimakkuus on 0,80": grammatical and clear.
+- Batch delta review: Doppler options now grammatical answers to 'Millaisena', talla and näpätä terms consistent in the exercise files.

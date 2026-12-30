@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 44857a99301f6990
+CONTENT-HASH: 20ebc355503daabf
 
 ## Blocking
+- none
 
 ## Polish
+- exercises.json:379 — "$4\pi \approx 12{,}6$-kertainen" has no object of comparison — "Pallon ala on $4\pi \approx 12{,}6$-kertainen lukuun $r^2$ verrattuna".
 
 ## Checked
-- Delta only: sentence splits, one reworded model-answer criterion, the attenuation sentence and the order-of-magnitude note.
-- Criterion on hearing the fan remains observable.
-- The cited chapter name matches the FY1 chapter.
-- No value, task or figure data changed.
+- Batch delta review: decibel feedback, measurement and distance tasks, model limitation paragraph, ratio wording.

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9ccf4df9c6df9bf4
+CONTENT-HASH: cdd5230d528022fe
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- inquiry.json:63 — "kuin pisteiden" is a hard ellipsis — "... kaksi kertaa niin kaukana tasapainoasemasta kuin mittauspisteiden huiput ja pohjat".
 
 ## Checked
-- Delta review: added cosine form for timing from an extreme position, and 'unless stated otherwise' for the sine-timing rule; figure approvals.
-- The cosine sentence follows the sine model directly, names the starting condition and is followable from 'starts from its peak'.
-- The amended rule is consistent with that sentence and with tasks that start from an extreme position.
-- Nothing is disclosed before the student acts: the change is in the theory section.
+- Batch delta review: every changed segment of fy5-7: the fitting instructions (N and d are both measured columns), the graph-reading hint, amplitude and period feedback, the criteria and slide titles.

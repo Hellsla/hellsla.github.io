@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 68cb76a6abceeabe
+CONTENT-HASH: f85c0d25a394f208
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- exercises.json:189 — "kummallakin kerralla yhtä pitkän ajan kuluttua" suggests a single instant, the table has several — "kummallakin kerralla samoina hetkinä taputuksen jälkeen".
 
 ## Checked
-- Delta: the daily-dose task's tolerance 0,05 accepts the two-figure 130 % that the solution's "noin 1,3-kertainen" suggests.
-- The listed wrong answer 100 % stays outside the accepted range.
-- The changed tolerance, its task entry and solution read; other tasks not re-read, no captures.
+- Batch delta review: dose-time questions with the no-hearing-protection condition stated first, reverberation task and solution.
