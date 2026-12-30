@@ -63,5 +63,12 @@ results = [
     check("eq-chain" in ml.display_chains(r"Laski: ”$(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}$.” Mikä on väärin?", quoted=True)
           and "eq-chain" not in ml.display_chains(r"Laski: ”$(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}$.” Mikä on väärin?"), True,
           "a quoted calculation in a choice prompt is rows only with quoted=True (2026-11-28, fy9-minikoe-m30-aihe-3)"),
+    check(ml.chain_rows(r"\Sigma F = 0 \;\Leftrightarrow\; v = \text{vakio}"),
+          [("\\Sigma F", "= 0"), ("\\Leftrightarrow v", "= \\text{vakio}")], "117.3: an implication arrow starts a new statement, its right side stays with it"),
+    check(ml.chain_rows(r"P = \dfrac{E}{t} \Rightarrow t = \dfrac{E}{P}"),
+          [("P", "= \\dfrac{E}{t}"), ("\\Rightarrow t", "= \\dfrac{E}{P}")], "117.3: ⇒ keeps the solved quantity with its expression"),
+    check(ml.chain_rows(r"v = 0 \Rightarrow F_1 > F_2 \Rightarrow \text{ei}"),
+          [("v", "= 0"), ("\\Rightarrow F_1", "> F_2"), ("", "\\Rightarrow \\text{ei}")], "117.3: a statement with no relation stands in the relation column"),
+    check(ml.chain_rows(r"\left(a \Rightarrow b\right) = c"), [("\\left(a \\Rightarrow b\\right)", "= c")], "117.3: an arrow inside brackets splits nothing"),
 ]
 sys.exit(0 if all(results) else 1)
