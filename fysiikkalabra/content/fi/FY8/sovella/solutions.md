@@ -23,7 +23,7 @@ Kolmas siirtymä: $$\begin{aligned} \lambda_3 &= 6{,}626 \cdot 10^{-34}\,\text{J
 **Muunnokset:** $E_\text{k} = 5\,\text{keV} = 5 \cdot 1000\,\text{eV} = 5000\,\text{eV}$. Joulemuunnosta ei tarvita, koska molemmat energiat ovat elektronivoltteina.
 **Sijoitus:** $n = \dfrac{5000\,\text{eV}}{4{,}19\,\text{eV}} = 1193$
 **Vastaus:** Yksi elektroni voi virittää enintään noin $1200$ happiatomia ylempään viritystilaan.
-**Järkevyys:** Oletuksena oli, että kaikki energia kuluu tähän viritykseen. Todellisuudessa elektroni myös ionisoi atomeja ja molekyylejä, virittää typpimolekyylejä ja muita tasoja ja siirtää energiaa hiukkasten liike-energiaksi, joten virityksiä on selvästi vähemmän. Joka tapauksessa yksi nopea elektroni synnyttää satoja fotoneja, mikä selittää, miksi revontulet ovat kirkkaita.
+**Järkevyys:** Oletuksena oli, että kaikki energia kuluu tähän viritykseen. Todellisuudessa elektroni myös ionisoi atomeja ja molekyylejä, virittää typpimolekyylejä ja happiatomin muita tasoja ja luovuttaa energiaa muiden hiukkasten liike-energiaksi, joten virityksiä on selvästi vähemmän. Joka tapauksessa yksi nopea elektroni synnyttää satoja fotoneja, mikä selittää, miksi revontulet ovat kirkkaita.
 
 ### c)
 **Kysytty:** miksi punaista valoa ei synny alempana ja miksi spektri koostuu viivoista
@@ -332,7 +332,7 @@ Kulmakertoimesta saadaan $K = \dfrac{1}{k^2} = 3{,}15 \cdot 10^{4}\,\tfrac{\text
 **Kaava:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{t} \\ \dfrac{K}{(r + d)^2} &= R_\text{t} \\ r &= \sqrt{\dfrac{K}{R_\text{t}}} - d \end{aligned}$$, ja annosnopeus $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $r = \sqrt{\dfrac{3{,}15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}}{22{,}4\,\tfrac{1}{\text{min}}}} - 1{,}3\,\text{cm} = 37{,}5\,\text{cm} - 1{,}3\,\text{cm} = 36{,}2\,\text{cm}$ ja $H = 3{,}0\,\mu\text{Sv/h} \cdot \left(\dfrac{10\,\text{cm}}{36{,}2\,\text{cm}}\right)^2 = 0{,}23\,\mu\text{Sv/h}$
-**Vastaus:** Nettopulssitaajuus on taustan suuruinen noin $r \approx 36\,\text{cm}$:n päässä, ja annosnopeus on siellä noin $0{,}2\,\mu\text{Sv/h}$. Päättely on väärä. Lähteen säteily ei lopu, vaan sen annosnopeus pienenee taustasäteilyn suuruusluokkaan, ja sen kauempana peittää pian taustan satunnainen vaihtelu tällä laskenta-ajalla. Kaukana lähteestä säteily on silti hyvin vähäistä, joten etäisyys on hyvä suojautumiskeino, kuten myös ajan rajoittaminen.
+**Vastaus:** Nettopulssitaajuus on taustan suuruinen noin $r \approx 36\,\text{cm}$:n päässä, ja annosnopeus on siellä noin $0{,}2\,\mu\text{Sv/h}$. Päättely on väärä. Lähteen säteily ei lopu, vaan sen annosnopeus pienenee taustasäteilyn suuruusluokkaan. Kauempana lähteen säteilyä ei tällä laskenta-ajalla enää erota taustan satunnaisesta vaihtelusta. Kaukana lähteestä säteily on silti hyvin vähäistä, joten etäisyys on hyvä suojautumiskeino, kuten myös ajan rajoittaminen.
 **Järkevyys:** Lähteen annosnopeus $0{,}2\,\mu\text{Sv/h}$ on samaa suuruusluokkaa kuin ulkoilman tausta $0{,}05$–$0{,}30\,\mu\text{Sv/h}$, joten pulssimittaus ja annosnopeus kertovat saman asian. Vertailuksi: $45\,\text{min}$:n työskentelystä $10\,\text{cm}$:n päässä lähteestä saa noin $3{,}0\,\mu\text{Sv/h} \cdot 0{,}75\,\text{h} \approx 2\,\mu\text{Sv}$, kun taas suomalainen saa keskimäärin $5{,}9\,\text{mSv} : 365 \approx 16\,\mu\text{Sv}$ päivässä.
 
 ### Hyväksytään myös

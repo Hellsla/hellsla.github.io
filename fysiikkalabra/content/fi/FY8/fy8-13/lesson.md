@@ -282,7 +282,7 @@ H_\text{E} = w_\text{T} w_\text{R} \frac{E}{m}
 Esimerkki käsitteli annoksen painotusta; seuraavassa tehtävässä annosta pienennetään ajalla, etäisyydellä ja suojalla.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että luonnon säteily on vaaratonta ja vain ihmisen tuottama säteily on vaarallista. Elimistö ei kuitenkaan erota, tuleeko alfahiukkanen kellarin radonista vai laboratorion lähteestä: säteilyn alkuperä ei sinänsä määrää sen vaarallisuutta. Efektiivisen annoksen avulla voidaan vertailla altistuksia ja arvioida säteilyhaittoja, mutta sama efektiivinen annos ei takaa täsmälleen samaa yksilöllistä riskiä. Suomalaisen suurin annos tulee luonnon radonista, ja siksi radonin mittaaminen ja korjaaminen on tehokkain tapa pienentää omaa säteilyannosta.
+Moni ajattelee, että luonnon säteily on vaaratonta ja vain ihmisen tuottama säteily on vaarallista. Elimistö ei kuitenkaan erota, tuleeko alfahiukkanen kellarin radonista vai laboratorion lähteestä: säteilyn alkuperä ei sinänsä määrää sen vaarallisuutta. Efektiivisen annoksen avulla voidaan vertailla altistuksia ja arvioida säteilyhaittoja, mutta sama efektiivinen annos ei takaa täsmälleen samaa yksilöllistä riskiä. Suomalaisen suurin annos tulee luonnon radonista, ja siksi tehokkain tapa pienentää omaa säteilyannosta on mitata kodin radonpitoisuus ja tarvittaessa pienentää sitä.
 
 Toinen yleinen virhe on ajatella, että etäisyyden kaksinkertaistaminen puolittaa annosnopeuden. Pistemäisen lähteen säteily leviää pinta-alalle, joka kasvaa etäisyyden neliönä, joten kaksinkertainen etäisyys pienentää annosnopeuden neljäsosaan. Samoin kaksi puoliintumispaksuutta ei pysäytä gammasäteilyä kokonaan, vaan päästää läpi neljäsosan.
 
