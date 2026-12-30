@@ -322,6 +322,12 @@ def _hits(box, pts):
     return sum(1 for x, y in pts if box[0] - 2 <= x <= box[2] + 2 and box[1] - 2 <= y <= box[3] + 2)
 
 
+def _past(a, b):
+    """The point 40 units past the head of the arrow a -> b: where that arrow's label goes."""
+    L = math.hypot(b[0] - a[0], b[1] - a[1]) or 1
+    return (b[0] + (b[0] - a[0]) * 40 / L, b[1] + (b[1] - a[1]) * 40 / L)
+
+
 def _place(arrows, solid, width, top, bottom):
     """A label offset for each arrow (tail, tip, tex, at_tail) that keeps the labels off each other, off the arrows,
     off the body and the surfaces (`solid`: points that a label must not cover) and inside the figure: the first
@@ -512,24 +518,38 @@ def draw(spec, fid, _frame=None):
                     kk = _keep_order(floor(vec[0] * ax[0] + vec[1] * ax[1]), next(x[1] for x in forces if x[0] == sym), ax, forces, sym, big)
                     v = (ax[0] * kk, ax[1] * kk)                                   # the forces' scale
                     LENGTHS[f"{sym}_{c}"] = abs(kk); comps.append((f"{sym}_{c}", sym, ax, kk)); arrows.append((at, (at[0] + v[0] * scale, at[1] - v[1] * scale), fbd._bold_comp(f"{sym}_{c}"), False))
-        motion = []                                                                # velocity and acceleration, beside the body
         v_dir = _unit(along(b["v"], surf)) if b["v"] not in (None, "0", "nolla", "none") else None
-        for sym_, dir_, R in ((r"\overline{v}", v_dir, 30), (r"\overline{a}", a_dir if a_dir != (0, 0) else None, 30 + 40 * (v_dir is not None))):
-            if dir_ is None: continue
-            nx, ny = -dir_[1], dir_[0]
-            if ny < 0 or (ny == 0 and nx < 0): nx, ny = -nx, -ny                  # on the body's upper side
-            R += math.hypot(W, H) / 2
-            def crosses(st):                                                       # over a force's shaft (visual audit 2026-11-01)
-                tip = (st[0] + dir_[0] * 56, st[1] - dir_[1] * 56)
-                return any(_meet(st, tip, a_, b_, 10) for a_, b_, *_ in arrows) or any(   # or beside a push's label at its tail
-                    _meet(st, tip, a_, a_, 40) for a_, b_, _, at_tail in arrows if at_tail) or (b["axes"] is not None and any(
-                    _meet(st, tip, (ax_, ay_), (ax_ + ex_, ay_ - ey_), 18) for ax_, ay_ in [(cx + (W * 0.75 if two else W * 1.5), cy - H * 1.5)]
-                    for ex_, ey_ in ((50, 0), (0, 50))))                           # or over the axes
-            cands = [(cx + nx * (R + dr) - dir_[0] * (28 - sh), cy - ny * (R + dr) + dir_[1] * (28 - sh))
-                     for dr in (0, 24) for sh in (0, 48, -48, 96, -96)]
-            st = next((c for c in cands if not crosses(c)), cands[0])
-            motion.append((sym_, dir_, st)); arrows.append((st, (st[0] + dir_[0] * 56, st[1] - dir_[1] * 56), sym_, False))
-        offs, boxes = _place(arrows, solid, 600, 2 - shift, 458 - shift)          # the same in both passes
+        pushed = len(arrows)                                                       # forces and components, before v and a
+        def beside(keep_heads):
+            """v and a beside the body, and every label's place. keep_heads also leaves the spot just past each head free."""
+            del arrows[pushed:]; motion = []
+            for sym_, dir_, R in ((r"\overline{v}", v_dir, 30), (r"\overline{a}", a_dir if a_dir != (0, 0) else None, 30 + 40 * (v_dir is not None))):
+                if dir_ is None: continue
+                nx, ny = -dir_[1], dir_[0]
+                if ny < 0 or (ny == 0 and nx < 0): nx, ny = -nx, -ny              # on the body's upper side
+                R += math.hypot(W, H) / 2
+                def crosses(st):                                                   # over a force's shaft (visual audit 2026-11-01)
+                    tip = (st[0] + dir_[0] * 56, st[1] - dir_[1] * 56)
+                    return any(_meet(st, tip, a_, b_, 10) for a_, b_, *_ in arrows) or any(   # or beside a push's label at its tail
+                        _meet(st, tip, a_, a_, 40) for a_, b_, _, at_tail in arrows if at_tail) or (keep_heads and any(
+                        _meet(st, tip, b_, _past(a_, b_), 16) for a_, b_, _, at_tail in arrows[:pushed] if not at_tail)) or (b["axes"] is not None and any(
+                        _meet(st, tip, (ax_, ay_), (ax_ + ex_, ay_ - ey_), 18) for ax_, ay_ in [(cx + (W * 0.75 if two else W * 1.5), cy - H * 1.5)]
+                        for ex_, ey_ in ((50, 0), (0, 50))))                       # or over the axes
+                cands = [(cx + nx * (R + dr) - dir_[0] * (28 - sh), cy - ny * (R + dr) + dir_[1] * (28 - sh))
+                         for dr in (0, 24) for sh in (0, 48, -48, 96, -96)]
+                st = next((c for c in cands if not crosses(c)), cands[0])
+                motion.append((sym_, dir_, st)); arrows.append((st, (st[0] + dir_[0] * 56, st[1] - dir_[1] * 56), sym_, False))
+            offs, boxes = _place(arrows, solid, 600, 2 - shift, 458 - shift)      # the same in both passes
+            # a force's label pushed past v or a reads as that arrow's (117.3): the arrow stands between the head and the label
+            cut = any(_meet(tip_, (tip_[0] + off[0], tip_[1] + off[1]), st_, end_, 14)
+                      for (_, tip_, _, at_tail), off in zip(arrows[:pushed], offs) if not at_tail
+                      for st_, end_, *_ in arrows[pushed:])
+            return motion, offs, boxes, cut
+        motion, offs, boxes, cut = beside(False)
+        if cut:
+            again = beside(True)
+            if again[3]: beside(False)                                             # no better place: as before
+            else: motion, offs, boxes = again[:3]
         ys += [y for bx in boxes for y in (bx[1], bx[3])] + [y for t, q, *_ in arrows for y in (t[1], q[1])] + [p[1] for p in solid]
         xs += [x for bx in boxes for x in (bx[0], bx[2])] + [x for t, q, *_ in arrows for x in (t[0], q[0])] + [p[0] for p in solid]
         d = fbd.FBD(f, scale, body=(cx, cy, W, H, ang), wrong="drawn lengths: tiny forces enlarged or own horizontal scale (checked above on the true sizes)")

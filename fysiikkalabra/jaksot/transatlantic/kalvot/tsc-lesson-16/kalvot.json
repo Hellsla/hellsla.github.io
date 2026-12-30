@@ -1,0 +1,355 @@
+{
+ "title": "Transatlantic Space Summit",
+ "page": "../transatlantic-lesson-16.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 16",
+   "fig": "kalvo/title",
+   "keys": [
+    "Give a **pitch** of about $4\\,\\text{min}$",
+    "Show **evidence** with units; say what is a guess",
+    "Give useful **feedback**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How can our ideas shape the future?",
+   "left": [
+    {
+     "fig": "kalvo/stage",
+     "f": false
+    },
+    {
+     "p": "Today the course ends with the Summit: prototype, data, article and story come together.",
+     "f": false
+    },
+    {
+     "p": "What is the one thing you want your **audience** to remember?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "parts",
+   "title": "A pitch has eight parts",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Problem, science, prototype, what we measured, what we improved, who needs it, costs and limits, next step.",
+     "f": false
+    },
+    {
+     "p": "Say your one sentence in part 1 and again in part 8.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "time",
+   "title": "Does it fit?",
+   "left": [
+    {
+     "fig": "kalvo/time",
+     "f": false
+    },
+    {
+     "p": "Eight parts of $30\\,\\text{s}$ each. How long is the pitch? Does it fit a room limit of $4\\,\\text{min}$?",
+     "f": false
+    },
+    {
+     "p": "$8\\cdot30\\,\\text{s}=240\\,\\text{s}$. It fits exactly, with no time to spare: practise with a timer.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "demo",
+   "title": "Demo and evidence",
+   "left": [
+    {
+     "fig": "kalvo/demo",
+     "f": false
+    },
+    {
+     "p": "Run the **demo** once before your turn. Take a backup: a picture or recording of one good run.",
+     "f": false
+    },
+    {
+     "p": "A failed demo that you explain is also **evidence**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "faster",
+   "title": "Is it 20 % faster?",
+   "left": [
+    {
+     "list": [
+      "Version 1: $9.6$, $9.9$, $9.4$, $9.8$, $9.7\\,\\text{s}$",
+      "Version 2: $8.8$, $8.6$, $9.0$, $8.7$, $8.9\\,\\text{s}$",
+      "A slide says “Version 2 is $20\\,\\%$ faster.” Check the means."
+     ],
+     "f": false
+    },
+    {
+     "p": "Means $9.68$ and $8.80\\,\\text{s}$: the time is about $9\\,\\%$ shorter. The slide is wrong.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dots",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "change",
+   "title": "The change in the mean",
+   "left": [
+    {
+     "list": [
+      "$p=(t_2-t_1)/t_1$, in per cent",
+      "$p=(8.80-9.68)/9.68=-9.1\\,\\%$",
+      "The change, $0.88\\,\\text{s}$, is larger than both ranges, so it is probably real."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "speed",
+   "title": "Time or speed?",
+   "left": [
+    {
+     "fig": "kalvo/ramp",
+     "f": false
+    },
+    {
+     "p": "On a $2.00\\,\\text{m}$ ramp the time falls $9.1\\,\\%$, but the speed rises $10.0\\,\\%$. Is one of them wrong?",
+     "f": false
+    },
+    {
+     "p": "No. Each per cent is taken from a different quantity: a time and a speed. Say which you mean.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "answer",
+   "title": "A question you cannot answer",
+   "left": [
+    {
+     "fig": "kalvo/ask",
+     "f": false
+    },
+    {
+     "p": "A listener asks something you have not tested. What do you say?",
+     "f": false
+    },
+    {
+     "p": "Repeat the question. Say “we do not know yet” and how you would find out. Never invent an answer.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "card",
+   "title": "Listener card",
+   "left": [
+    {
+     "list": [
+      "One thing that was clear.",
+      "One claim I would like to see evidence for.",
+      "One question that ends with a question mark.",
+      "At least two teams. Then: “We noticed … . Could you tell us …?”"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "kinds",
+   "title": "Which feedback first?",
+   "left": [
+    {
+     "list": [
+      "A: “Why did you test only three times?”",
+      "B: “The recording froze when the rover started.”",
+      "C: “Boring.”   D: “Use a bigger battery.”"
+     ],
+     "f": false
+    },
+    {
+     "p": "A question, an observation, an opinion, a suggestion. Act on A and B first.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/speech",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "safe",
+   "title": "Safety and respect",
+   "left": [
+    {
+     "list": [
+      "Only your own prototype, parts and low-voltage supply. Never the mains.",
+      "Warm water only. Wipe spills. A hot or smoking part: unplug and tell your teacher.",
+      "Film objects and screens only, no faces.",
+      "Talk about the work, not the people."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/warn",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "window",
+   "title": "A live window?",
+   "left": [
+    {
+     "fig": "kalvo/clocks",
+     "f": false
+    },
+    {
+     "p": "School A is $7\\,\\text{h}$ ahead of B. A’s lesson is 14:30–15:45, B’s day is 08:00–15:00. Is there $40\\,\\text{min}$ for a live call?",
+     "f": false
+    },
+    {
+     "p": "Yes, $45\\,\\text{min}$: 08:00–08:45 at B. Otherwise use the **recorded route**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "careers",
+   "title": "Careers: your next step",
+   "left": [
+    {
+     "list": [
+      "Which skill did you use most?",
+      "Where could someone use it in a study or job?",
+      "What do you want to know, and where can you find out?",
+      "One small next step this month, with a day."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signpost",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "thirty",
+   "title": "The 30-second answer",
+   "left": [
+    {
+     "fig": "kalvo/watch",
+     "f": false
+    },
+    {
+     "p": "“What happens if your solution fails when someone is using it?” Answer in about $60$ words.",
+     "f": false
+    },
+    {
+     "p": "Three parts: the claim, the evidence and what you do not know yet.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "A pitch lasts $4\\,\\text{min}\\,30\\,\\text{s}$ and the limit is $4\\,\\text{min}$. What do you do?",
+      "You cannot answer a question. What do you say?",
+      "Mean time $10.0\\to9.0\\,\\text{s}$. Is “$30\\,\\%$ faster” right?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Cut $30\\,\\text{s}$. “We do not know yet.” No: the time is $10\\,\\%$ shorter.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/qm",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

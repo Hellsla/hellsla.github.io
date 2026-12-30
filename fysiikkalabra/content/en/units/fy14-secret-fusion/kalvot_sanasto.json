@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["declassification"]],
+  "why": [["fusion"]],
+  "stars": [["hydrogen"], ["helium"], ["fusion", "g1"]],
+  "war": [["fission"], ["fusion", "g1"]],
+  "p-secret": [],
+  "reasons": [["neutron"], ["fusion", "g1"]],
+  "huemul": [["claim"], ["independent-verification", "left2"]],
+  "pinch": [["plasma"], ["magnetic-field"], ["z-pinch", "g1"], ["theta-pinch", "g1"]],
+  "squeeze": [["z-pinch"], ["magnetic-field", "left2"]],
+  "unstable": [["kink-instability"], ["sausage-instability"]],
+  "others": [["stellarator"], ["tokamak", "g1"]],
+  "zeta": [["neutron"]],
+  "p-zeta": [["neutron"], ["deuterium"]],
+  "rose": [],
+  "geneva": [["declassification"], ["instability"]],
+  "myth": [["neutron"]]
+}}

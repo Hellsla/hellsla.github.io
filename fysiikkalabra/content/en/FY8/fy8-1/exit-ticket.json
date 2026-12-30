@@ -6,5 +6,9 @@
   {
     "q": "A sodium plate ($W = 2.36\\,\\text{eV}$) is illuminated with yellow light, $\\lambda = 590\\,\\text{nm}$, and no electrons are released. Which helps: making the yellow light brighter or changing to blue light, $\\lambda = 470\\,\\text{nm}$? Why?",
     "a": "Blue light. One electron receives the energy of one photon, and the photon energy of yellow light, $2.10\\,\\text{eV}$, is smaller than the work function, so making it brighter only brings more photons that are too weak. The photon energy of blue light, $2.64\\,\\text{eV}$, is greater than $2.36\\,\\text{eV}$, so electrons are released. The frequency decides whether electrons are released; making light of the same colour brighter only increases the number released per second, once they are released."
+  },
+  {
+    "q": "The work function of calcium is $3.20\\,\\text{eV}$. A calcium plate is illuminated with light whose wavelength is $350\\,\\text{nm}$. What is the maximum kinetic energy of the emitted electrons, and what is the threshold wavelength of calcium?",
+    "a": "The photon energy is $hc : \\lambda \\approx 3.54\\,\\text{eV}$, so $E_\\text{k,max} = 3.54\\,\\text{eV} - 3.20\\,\\text{eV} = 0.34\\,\\text{eV}$. At the threshold wavelength the photon energy equals the work function: $\\lambda_0 = hc : W \\approx 387\\,\\text{nm}$."
   }
 ]

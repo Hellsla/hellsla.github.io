@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1466787760c87780
+CONTENT-HASH: d6ad8d4b80a077cf
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exit-ticket.json (third question, answer) — "Paine pysyy vakiona" gives no reason — the light, freely moving piston keeps the gas at the constant outside pressure; a few words would say so ("koska mäntä liikkuu vapaasti ja ulkoinen paine ei muutu"). The question gives the needed information, so not blocking.
 
 ## Checked
-- batch delta review: feedback openings and the question whether the values are model values or measurements; the model answer separates the simulation from the invented syringe data. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+- Delta review of the new exit question: closed amount of air under a light, freely moving piston is an isobaric change, so V/T is constant with kelvin temperatures; inside the FY3 central contents and the chapter's own law.
+- Recomputed: 2,00 l · 308,15 K / 280,15 K = 2,1999 l ≈ 2,20 l; the Celsius mistake 2,00 l · 35/7 = 10 l; lesson-answers.py computes the same from the task data.
+- Three significant figures fit 2,00 l and the kelvin temperatures; the explanation of the wrong 10 l is right.
+- Changed picture micro-boyle: a figure the teacher approved, not judged again.
+- Same physics and numbers as the Finnish question. Hash the same at start and end.

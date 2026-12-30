@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "contribution": "Kemian ensimmäinen atomimalli: protonit, neutronit ja elektronit lukumäärinä, kuorimalli, ionit ja liekin värin selitys energiatasoilla.",
+  "learn": [
+    "päättelemään atomin ja ionin protonien, neutronien ja elektronien lukumäärät.",
+    "piirtämään atomin elektronikuorimallin.",
+    "selittämään liekin värin elektronien energiatasojen avulla."
+  ],
+  "prior": [
+    "Atomissa on ydin ja elektroneja (yläkoulu)",
+    "Alkuaineilla on omat merkkinsä, esimerkiksi $\\ce{Na}$ (yläkoulu)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "Ilotulitteen punainen, vihreä ja keltainen väri syntyvät eri aineista. Sama väri näkyy, kun ainetta kuumennetaan liekissä.",
+      "question": "Miksi aineen atomit antavat juuri tietyn värisen valon?"
+    },
+    {
+      "id": "pr-ydin",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa yläkoulusta: ydin",
+      "prompt": "Ilotulitteen aineet koostuvat atomeista. Mitä atomin ytimessä on?",
+      "choices": [
+        {
+          "text": "Protoneja ja neutroneja.",
+          "feedback": "Juuri näin. Elektronit eivät ole ytimessä vaan sen ympärillä.",
+          "correct": true
+        },
+        {
+          "text": "Protoneja ja elektroneja.",
+          "feedback": "Elektronit ovat ytimen ympärillä. Ytimessä on protonien lisäksi neutroneja."
+        },
+        {
+          "text": "Elektroneja ja neutroneja.",
+          "feedback": "Ytimessä on positiivisia protoneja ja varauksettomia neutroneja. Elektronit ovat ytimen ulkopuolella."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: eri määrä neutroneja",
+      "prompt": "Kahdessa atomissa on kummassakin kuusi protonia. Toisessa on lisäksi kuusi neutronia ja toisessa kahdeksan. Ovatko atomit eri alkuaineita?",
+      "justify": true,
+      "reveal": {
+        "after": "exp-neutronit",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Eivät ole: kumpikin on hiiltä.",
+          "feedback": "Katso taulukkoasi: järjestysluku pysyy kuutena, vaikka neutronien määrä muuttuu. Alkuaineen määrää protonien lukumäärä.",
+          "correct": true
+        },
+        {
+          "text": "Ovat: neutronien määrä muuttaa alkuaineen.",
+          "feedback": "Katso taulukkoasi: kun neutroneja lisätään, massaluku kasvaa mutta järjestysluku ja alkuaineen merkki pysyvät samoina."
+        },
+        {
+          "text": "Ovat: raskaampi atomi on aina eri alkuainetta.",
+          "feedback": "Massa ei ratkaise alkuainetta. Taulukossa massaluku muuttuu, mutta alkuaine pysyy hiilenä."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Rakenna atomi protoneista, neutroneista ja elektroneista ja katso, miten atomin merkintä muuttuu.",
+      "howto": "Säädä protonien, neutronien ja elektronien lukumäärää liukusäätimillä. Lukemista näet alkuaineen merkin, järjestysluvun, massaluvun, varauksen ja kuorten elektronit.",
+      "model": "Kuva ei ole mittakaavassa. Kuoret ovat energiatasoja eivätkä elektronien ratoja. Osa rakennettavista yhdistelmistä ei ole luonnossa pysyviä ytimiä. Säätimillä voi koota myös ioneja, joita ei ole olemassa, esimerkiksi vedyn, jolla on $20$ elektronia. Malli kattaa järjestysluvut $1$–$20$ ja näyttää elektronit, jotka mahtuvat kuorille $2 + 8 + 8 + 2$.",
+      "calc": "Massaluku on $A = Z + N$ ja varaus alkeisvarauksina $q = Z - N_\\mathrm{e}$. Elektronit täyttävät kuoret järjestyksessä K, L, M, N."
+    },
+    {
+      "id": "exp-neutronit",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 1: neutronit ja alkuaine",
+      "intro": "Muuttaako neutronien määrä alkuaineen? Paina *Alkutila*: ytimessä on kuusi protonia ja kuusi neutronia, ympärillä kuusi elektronia. Kirjaa lukemat. Lisää sitten neutroni ja kirjaa uudelleen. Tee näin vähintään kahdella neutronimäärällä. Mitkä lukemat muuttuvat ja mitkä pysyvät samoina?",
+      "initial": {
+        "p": 6,
+        "n": 6,
+        "e": 6
+      },
+      "locked": [
+        "p",
+        "e"
+      ],
+      "vary": "n",
+      "vary_decimals": 0,
+      "names": {
+        "p": "protonit",
+        "n": "neutronit",
+        "e": "elektronit"
+      },
+      "measure": [
+        {
+          "key": "Z",
+          "label": "$Z$",
+          "decimals": 0
+        },
+        {
+          "key": "A",
+          "label": "$A$",
+          "decimals": 0
+        },
+        {
+          "key": "q",
+          "label": "varaus",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-elektronit",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 2: elektronit ja varaus",
+      "intro": "Mitä tapahtuu, kun natriumatomi menettää elektronin? Paina *Alkutila*: atomissa on $11$ protonia, $12$ neutronia ja $11$ elektronia. Kirjaa lukemat. Vähennä sitten yksi elektroni ja kirjaa uudelleen. Katso, miten kuorten elektronit ja varaus muuttuvat.",
+      "initial": {
+        "p": 11,
+        "n": 12,
+        "e": 11
+      },
+      "locked": [
+        "p",
+        "n"
+      ],
+      "vary": "e",
+      "vary_decimals": 0,
+      "names": {
+        "p": "protonit",
+        "n": "neutronit",
+        "e": "elektronit"
+      },
+      "measure": [
+        {
+          "key": "Z",
+          "label": "$Z$",
+          "decimals": 0
+        },
+        {
+          "key": "A",
+          "label": "$A$",
+          "decimals": 0
+        },
+        {
+          "key": "q",
+          "label": "varaus",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-protonit",
+      "stage": "tutki",
+      "type": "experiment",
+      "optional": true,
+      "title": "Lisää tutkittavaa: protonit",
+      "intro": "Miten protonien määrä vaikuttaa alkuaineeseen? Paina *Alkutila*. Lisää sitten protoni kerrallaan ja kirjaa vähintään kaksi lukemaa. Mikä muuttuu aina, kun protonien määrä muuttuu?",
+      "initial": {
+        "p": 6,
+        "n": 6,
+        "e": 6
+      },
+      "locked": [
+        "n",
+        "e"
+      ],
+      "vary": "p",
+      "vary_decimals": 0,
+      "names": {
+        "p": "protonit",
+        "n": "neutronit",
+        "e": "elektronit"
+      },
+      "measure": [
+        {
+          "key": "Z",
+          "label": "$Z$",
+          "decimals": 0
+        },
+        {
+          "key": "A",
+          "label": "$A$",
+          "decimals": 0
+        },
+        {
+          "key": "q",
+          "label": "varaus",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-neutronit",
+        "exp-elektronit"
+      ],
+      "title": "Johtopäätös",
+      "prompt": "Mikä määrää alkuaineen, mikä massaluvun ja mikä varauksen? Vastaa kahdella tai kolmella lauseella taulukoidesi perusteella.",
+      "model": "Järjestysluku eli protonien lukumäärä määrää alkuaineen. Massaluku on protonien ja neutronien summa, joten neutronit muuttavat massalukua mutta eivät alkuainetta. Varaus riippuu protonien ja elektronien erotuksesta: kun elektroni poistuu, atomista tulee positiivinen ioni. Lukemat ovat simulaation mallin arvoja.",
+      "criteria": [
+        "Kerroin, että protonien lukumäärä määrää alkuaineen.",
+        "Kerroin, että neutronit muuttavat vain massalukua.",
+        "Yhdistin varauksen elektronien lukumäärään."
+      ]
+    },
+    {
+      "id": "liekkikoe",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Koe 3: liekkikoe",
+      "prompt": "Minkä värin eri metallisuolat antavat liekille, ja voiko aineen tunnistaa väristä? Liekkikoe tehdään vain opettajan näytöksenä, tai se katsotaan videolta. Seuraa näytöstä. Älä käsittele aineita itse.\n\n1. Kirjaa jokaisesta suolasta nimi ja liekin väri.\n2. Kirjaa tuntemattoman näytteen väri ja se, mikä suola se voisi olla.\n3. Kirjoita lopuksi, millä perusteella tunnistit tuntemattoman näytteen.\n\nSilmällä näkee vain liekin värin, eikä väriarvio ole tarkka mittaus. Jos et nähnyt näytöstä, tee vain kohta 1: katso värit teorian liekkikoekuvasta.\n\n*Turvallisuus (opettajan näytös):* opettajalla ja katsojilla on suojalasit, hiukset ovat kiinni ja näytös tehdään vetokaapissa tai hyvin ilmastoidussa tilassa. Katsojat ovat riittävän kaukana ja sammutusväline on lähellä. Liekkiin ei kaadeta eikä suihkuteta alkoholia eikä muuta palavaa nestettä, eikä metanolia käytetä. Aineiden vaaratiedot ja pitoisuudet katsotaan käyttöturvallisuustiedotteista. Toimintaohjeet vahingon varalle tarkistetaan käyttöturvallisuustiedotteista ja koulun ohjeista. Kupari- ja litiumsuolat hävitetään koulun jäteohjeen mukaan. Liekkikoetta ei tehdä kotona.",
+      "model": "Liekkikokeessa litiumsuola värjää liekin yleensä karmiininpunaiseksi, natriumsuola keltaiseksi, kaliumsuola vaaleanvioletiksi, kalsiumsuola oranssinpunaiseksi ja kuparisuola vihreäksi tai sinivihreäksi. Tuntematon näyte tunnistetaan vertaamalla sen väriä tunnettujen suolojen väreihin. Natrium voi haitata: jo pieni natriumepäpuhtaus peittää muut värit keltaisella. Kaliumin väri näkyy paremmin kobolttilasin läpi, koska se suodattaa keltaisen valon pois.",
+      "criteria": [
+        "Kirjasin jokaisen suolan ja sen liekin värin.",
+        "Vertasin tuntematonta näytettä tunnettuihin väreihin.",
+        "Mainitsin, että natrium voi peittää muut värit."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Palaa ennusteeseesi",
+      "prompt": "Vertaa ennustettasi simulaation lukemiin ja teoriaan. Miten vastaisit nyt alun kysymykseen liekin väristä?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Etsi virhe",
+      "prompt": "Opiskelija päättelee näin: ”Ioni $\\ce{Mg^2+}$ on positiivinen, koska magnesiumatomi on saanut kaksi protonia lisää.” Mikä päättelyssä on vialla?",
+      "choices": [
+        {
+          "text": "Ioni syntyy, kun atomi luovuttaa kaksi elektronia. Protonit eivät muutu.",
+          "feedback": "Oikein. Protonit ovat ytimessä, eikä niiden määrä muutu ionin muodostuessa. Jos protoneja tulisi lisää, alkuaine vaihtuisi.",
+          "correct": true
+        },
+        {
+          "text": "Magnesium saa kaksi elektronia, ja siksi ioni on positiivinen.",
+          "feedback": "Lisäelektronit tekisivät ionista negatiivisen. Positiivinen ioni syntyy, kun elektroneja on vähemmän kuin protoneja."
+        },
+        {
+          "text": "Ionissa on kaksi neutronia vähemmän, ja siksi se on positiivinen.",
+          "feedback": "Neutroneilla ei ole varausta, joten niiden määrä ei muuta varausta."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Elektronit ionissa",
+      "prompt": "Ionin merkintä on $\\ce{^{35}_{17}Cl^-}$. Kuinka monta elektronia ionissa on?",
+      "answer": 18,
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä alaindeksi $17$ kertoo?",
+        "Varaus $-1$ tarkoittaa, että elektroneja on yksi enemmän kuin protoneja.",
+        "Ratkaise $N_\\mathrm{e} = Z - q$. Varaus $q = -1$."
+      ],
+      "mistakes": [
+        {
+          "value": 17,
+          "feedback": "Tämä on neutraalin klooriatomin elektronien määrä. Ionilla on varaus $-1$."
+        },
+        {
+          "value": 16,
+          "feedback": "Negatiivisessa ionissa elektroneja on enemmän, ei vähemmän kuin protoneja."
+        },
+        {
+          "value": 35,
+          "feedback": "$35$ on massaluku, joka kertoo protonit ja neutronit yhteensä."
+        }
+      ],
+      "solution": "**Annettu:** $\\ce{^{35}_{17}Cl^-}$: järjestysluku $Z = 17$ ja varaus $q = -1$\n\n**Kysytty:** elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Varaus on protonien ja elektronien lukumäärien erotus. Negatiivisessa ionissa elektroneja on enemmän kuin protoneja.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 17 - (-1) \\\\ &= 18 \\end{aligned}$$\n\n**Vastaus:** $18$ elektronia. Lukumäärä on tarkka, koska se lasketaan merkinnästä.\n\n**Järkevyys:** Elektroneja on yksi enemmän kuin protoneja, joten ionin varaus on $-1$. Kuoret $2$, $8$, $8$ sopivat tähän."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Käsite",
+      "prompt": "Mikä määrää, mitä alkuainetta atomi on?",
+      "choices": [
+        {
+          "text": "Ytimen protonien lukumäärä.",
+          "feedback": "Oikein. Protonien lukumäärä on järjestysluku.",
+          "correct": true
+        },
+        {
+          "text": "Ytimen neutronien lukumäärä.",
+          "feedback": "Neutronien määrä erottaa saman alkuaineen isotoopit toisistaan."
+        },
+        {
+          "text": "Atomin elektronien lukumäärä.",
+          "feedback": "Elektronien määrä muuttuu, kun atomista tulee ioni, mutta alkuaine ei muutu."
+        },
+        {
+          "text": "Protonien ja neutronien summa.",
+          "feedback": "Summa on massaluku. Eri alkuaineiden atomeilla voi olla sama massaluku."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Neutronit",
+      "prompt": "Kuinka monta neutronia on kloorin isotoopin $\\ce{^{37}_{17}Cl}$ ytimessä?",
+      "answer": 20,
+      "unit": "",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 37,
+          "feedback": "Massaluku $37$ kertoo protonit ja neutronit yhteensä."
+        },
+        {
+          "value": 17,
+          "feedback": "$17$ on protonien lukumäärä. Vähennä se massaluvusta."
+        }
+      ],
+      "solution": "**Annettu:** $\\ce{^{37}_{17}Cl}$: massaluku $A = 37$ ja järjestysluku $Z = 17$\n\n**Kysytty:** neutronien lukumäärä $N$\n\n**Periaate:** Massaluku on protonien ja neutronien yhteismäärä.\n\n**Kaava:** $$\\begin{aligned} A &= Z + N \\\\ N &= A - Z \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N &= A - Z \\\\ &= 37 - 17 \\\\ &= 20 \\end{aligned}$$\n\n**Vastaus:** $20$ neutronia. Lukumäärä on tarkka.\n\n**Järkevyys:** $17 + 20 = 37$, eli summa on massaluku."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Natriumioni",
+      "prompt": "Miksi natriumionin $\\ce{Na+}$ varaus on positiivinen, vaikka siihen ei ole lisätty protoneja?",
+      "model": "Natriumatomi luovuttaa yhden elektronin. Protoneja on edelleen $11$, mutta elektroneja enää $10$, joten positiivista varausta on yhden alkeisvarauksen verran enemmän kuin negatiivista. Alkuaine on edelleen natrium, koska protonien määrä ei muutu.",
+      "criteria": [
+        "Kerroin, että elektroni poistuu eikä protoni lisäänny.",
+        "Vertasin protonien ja elektronien lukumääriä.",
+        "Mainitsin, että alkuaine pysyy samana."
+      ]
+    }
+  ]
+}

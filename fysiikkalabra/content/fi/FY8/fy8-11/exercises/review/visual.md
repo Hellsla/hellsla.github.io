@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5f0f07bc1d5ae624
+CONTENT-HASH: 69656b95548c1985
 
 ## Blocking
 (none)
@@ -8,8 +8,9 @@ CONTENT-HASH: 5f0f07bc1d5ae624
 (none)
 
 ## Checked
-- Delta only, own 390 px element captures of the fi preview, open solution: the changed Järkevyys/Reasonableness sentence of 11-6 (fission of heavy nuclei) wraps cleanly.
-- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
+- Delta, round 2: own 390 px element captures of the rebuilt preview: exercise text "vain yhtä radionuklidia" and the opened "Kuvaajan lukeminen" step.
+- Earlier Major fixed: the solution reads "antaa suunnilleen saman suoran".
+- No KaTeX or page errors, page width 390 px; unchanged cards not opened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

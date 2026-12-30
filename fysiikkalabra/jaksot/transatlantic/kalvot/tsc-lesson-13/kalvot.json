@@ -1,0 +1,338 @@
+{
+ "title": "Writing Science",
+ "page": "../transatlantic-lesson-13.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "A **claim** needs evidence and a limit",
+    "Show data **honestly**",
+    "Give a **peer review**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How do we write science honestly?",
+   "left": [
+    {
+     "fig": "kalvo/page",
+     "f": false
+    },
+    {
+     "p": "Your team turns its results into one science **article**. Every student writes one labelled section.",
+     "f": false
+    },
+    {
+     "p": "Decide first: what is the one claim of your article?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "three",
+   "title": "Claim, evidence, limit",
+   "left": [
+    {
+     "fig": "kalvo/cel",
+     "f": false
+    },
+    {
+     "p": "A **claim** is what your **evidence** supports. A **limit** says what the test cannot show.",
+     "f": false
+    },
+    {
+     "p": "Example values: the drop in $20\\,\\text{min}$ was $13.5\\,\\text{K}$ and $7.8\\,\\text{K}$, one try each.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "opinion",
+   "title": "Can you check it?",
+   "left": [
+    {
+     "fig": "kalvo/clever",
+     "f": false
+    },
+    {
+     "p": "“Wrapping is a clever idea.” Can a thermometer check it?",
+     "f": false
+    },
+    {
+     "p": "No: it is an **opinion**. Say so in the discussion, never in the results. Can you point to a number or an observation?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "careful",
+   "title": "How strong may a claim be?",
+   "left": [
+    {
+     "fig": "kalvo/careful",
+     "f": false
+    },
+    {
+     "p": "One try of two cups: can it prove that wrapping always works?",
+     "f": false
+    },
+    {
+     "p": "No. Write “In our test, the wrapped cup cooled less,” and say you would repeat it.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "kinds",
+   "title": "Report or article?",
+   "left": [
+    {
+     "fig": "kalvo/kinds",
+     "f": false
+    },
+    {
+     "p": "Both have the same structure and the same honesty. Who is each written for?",
+     "f": false
+    },
+    {
+     "p": "Report: experts, every detail. Article: a general reader, main result first, method short.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "scaffold",
+   "title": "Eight parts, eight questions",
+   "left": [
+    {
+     "fig": "kalvo/scaffold",
+     "f": false
+    },
+    {
+     "p": "Every part answers one question, from the title to the references.",
+     "f": false
+    },
+    {
+     "p": "Methods: what did you do, so that others can repeat it?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "example",
+   "title": "Read the example",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "Practice values, not a real experiment: two cups from $45.0\\,{}^\\circ\\text{C}$, after $20\\,\\text{min}$ at $31.5\\,{}^\\circ\\text{C}$ and $37.2\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "Find the claim, the evidence and the limit.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Show the data honestly",
+   "left": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    },
+    {
+     "p": "Which four things must a bar graph have?",
+     "f": false
+    },
+    {
+     "p": "An axis with a name and unit, named bars, a caption and a start at $0$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "limits",
+   "title": "Source of error or limit?",
+   "left": [
+    {
+     "fig": "kalvo/window",
+     "f": false
+    },
+    {
+     "p": "“We tried each cup only once.” Is that a **source of error** or a **limit**?",
+     "f": false
+    },
+    {
+     "p": "A limit: it says what the test cannot show. A cup near a window is a source of error: it can change the number.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sources",
+   "title": "Sources and academic integrity",
+   "left": [
+    {
+     "list": [
+      "Give a source for every fact and picture that is not yours.",
+      "Write in your own words. A quote needs quotation marks.",
+      "Copying without a source is **plagiarism**.",
+      "**Reference**: organisation, title, year, link, date read."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "write",
+   "title": "Write your section",
+   "left": [
+    {
+     "list": [
+      "$80$–$120$ words with the scaffold. Short sentences.",
+      "Explain each technical word once.",
+      "Every number has its unit. Mark example or simulation values.",
+      "No family name or personal details in the article."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "“The most likely problem in my section is [problem], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "For example a number without a unit. Check your prediction after the peer review.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "review",
+   "title": "Peer review",
+   "left": [
+    {
+     "list": [
+      "Is every number written with its unit?",
+      "Is every claim backed by a number or observation?",
+      "No “proves”, no “always”?",
+      "“I like … because … .” “Could you add … so that the reader can … ?”"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/checklist",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "bookclub",
+   "title": "Book Club IV: the future",
+   "left": [
+    {
+     "fig": "kalvo/book",
+     "f": false
+    },
+    {
+     "p": "What does your book say about the future of technology?",
+     "f": false
+    },
+    {
+     "p": "Which of its statements are evidence, and which are imagination?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "“The wrapped cup is better.” What would you write instead?",
+      "Drops $12\\,\\text{K}$ and $9\\,\\text{K}$: how much larger is the first, in K and per cent of the first?",
+      "Name two things that need a source."
+     ],
+     "f": false
+    },
+    {
+     "p": "The numbers, $7.8$ and $13.5\\,\\text{K}$. $3\\,\\text{K}$, $25\\,\\%$. A fact and a picture.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two_bars",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

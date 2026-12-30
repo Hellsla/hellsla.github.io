@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f317eec26a90f662
+CONTENT-HASH: 69c52e03da91cb88
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:114 (L2-05) — "$12{,}5\,\text{g}$ on noin $0{,}05\,\text{mol}$ kuparisulfaattia ($M \approx 250\,\text{g/mol}$)": arvo on kidevedellisen aineen, kun taas ratkaisu antaa $\ce{CuSO4}$:lle $159{,}61\,\text{g/mol}$ — "kidevedellistä kuparisulfaattia $\ce{CuSO4.5H2O}$".
-- exercises.json:200 (L2-05) — (avoin edellisestä raportista) "kuparisulfaatti" ilman hapetuslukua — "kupari(II)sulfaatti".
 
 ## Checked
-- Delta edellisestä PASSista (04b800567df65e03): vain paketin diff arvioitu; muut tehtävät ovat edellisen katselmoinnin varassa.
-- Laskin itse diffissä näkyvien ratkaisujen luvut: täsmäävät.
-- L1-02: palautteet oikein; Avogadron vakio on nyt lukumäärä moolia kohti, ei pelkkä lukumäärä.
-- L2-05: 12,5 g / 249,69 g/mol = 0,0501 mol; viisinkertaisena 0,250 mol vettä.
-- L2-06: uusi kysymys kysyy samaa suuretta; 1,8 g / 58,44 g/mol = 0,031 mol.
-- L2-02 ja L3-03: tuhannesosamoolit 1,4 ja 2,5 oikein.
-- L3-01: 55,87 g/mol; tunnistus raudaksi oikein.
-- L3-04: 62,5 g/mol, lähinnä kuparia.
-- L3-05: A 36,8 mg ja B 32,9 mg; perustelu kolmelle numerolle oikein. "Ei annosteluohje" säilyy, ei turvallisuusohjeita.
-- Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon (ei repossa).
+- Vain muutokset (sanadiff mainiin) arvioitu; muut tehtävät ovat edellisten katselmointien varassa.
+- L1-04: n = m/M ja siitä m = n · M: oikein.
+- C-vitamiini: 0,250 g / 176,124 g/mol = 0,00142 mol ja 8,55 · 10^20 molekyyliä; järkevyysrivin 0,0014 mol ja noin 10^21 sopivat.
+- Vesi ja hiilidioksidi: molempien massa 18,0 g on annettu erikseen, sisältö ennallaan.
+- L2-05: CuSO4·5H2O on kidevedellinen kupari(II)sulfaatti; 249,69 g/mol, 0,0501 mol ja vettä 0,250 mol (laskettu itse).
+- L3-02: 1,5055 · 10^19 kg; "yleensä" korjaa aiemman ehdottoman väitteen.
+- Pisaratehtävä: 0,045 g on 0,00250 mol ja 1,504 · 10^21 molekyyliä; punnitusohje oikein.
+- Rautavalmisteet: M 151,91 ja 169,906 g/mol (ei pyöristetty), rautaa 36,8 mg ja 32,9 mg; kaavat ja otsikot A ja B oikein.
+- Ca(OH)2: sulkujen alaindeksi 2 koskee myös happea: oikein.

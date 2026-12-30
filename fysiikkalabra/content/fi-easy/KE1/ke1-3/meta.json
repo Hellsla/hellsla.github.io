@@ -1,0 +1,50 @@
+{
+  "id": "ke1-3",
+  "course": "KE1",
+  "title": "Atomin rakenne ja elektronikuorimalli",
+  "goals": [
+    "LOPS KE1: jaksollinen järjestelmä ja atomin rakenne elektronikuorimallin avulla",
+    "LOPS KE1: oppii käyttämään jaksollista järjestelmää kemiallisen päättelyn apuna",
+    "LOPS KE1 kokeellisuus: liekkikokeet (opettajan näytös tai video)"
+  ],
+  "prerequisites": [],
+  "glossary": [
+    "protoni",
+    "neutroni",
+    "elektroni",
+    "järjestysluku",
+    "massaluku",
+    "isotooppi",
+    "atomimassa",
+    "elektronikuori",
+    "ulkoelektroni",
+    "ioni",
+    "virittynyt tila",
+    "viivaspektri"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false,
+  "key_concepts": [
+    {
+      "term": "järjestysluku",
+      "explain": "Järjestysluku kertoo, kuinka monta protonia atomin ytimessä on. Se ratkaisee, mikä alkuaine on kyseessä."
+    },
+    {
+      "term": "isotooppi",
+      "explain": "Saman alkuaineen isotoopeissa on yhtä monta protonia mutta eri määrä neutroneja."
+    },
+    {
+      "term": "elektronikuori",
+      "explain": "Elektronikuori on energiataso, jolla elektroni on. Kuoret ovat K, L, M ja N."
+    },
+    {
+      "term": "ulkoelektroni",
+      "explain": "Ulkoelektroni on atomin uloimman kuoren elektroni."
+    },
+    {
+      "term": "ioni",
+      "explain": "Ionilla on sähkövaraus, koska siinä on eri määrä protoneja ja elektroneja."
+    }
+  ]
+}

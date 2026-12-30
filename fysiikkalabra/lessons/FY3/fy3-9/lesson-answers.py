@@ -13,4 +13,8 @@ a["inq-c2-28"] = (T2 - T1) / T1 * 100                     # mistake 28 % from 28
 a["kertaus-F"] = 101e3 * 0.020                       # 2020 N -> 2,0 kN (mistakes: 2,0 N, 5,1 MN = p / A)
 a["kertaus-jako"] = 101e3 / 0.020
 
+# exit question: gas at constant pressure, 7 °C -> 35 °C (B 1169)
+a["exit-V2"] = 2.00 * (35 + 273.15) / (7 + 273.15)     # 2,20 l
+a["exit-V2-celsius"] = 2.00 * 35 / 7                     # mistake: 10 l
+
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

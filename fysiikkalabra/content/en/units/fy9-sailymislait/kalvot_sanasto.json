@@ -3,7 +3,7 @@
   "ennuste": [["impulse"], ["mass"], ["speed-magnitude"]],
   "energia": [["work-energy-principle"], ["work", "left3"], ["friction", "left3"], ["mechanical-energy", "left4"]],
   "liikemaara": [["momentum"], ["impulse"]],
-  "tunnista": [],
+  "tunnista": [["collision"], ["reaction-time"], ["efficiency"]],
   "tyypit": [["momentum"], ["elastic-collision", "left2"], ["perfectly-inelastic", "left3"], ["internal-energy", "left3"]],
   "simulaatio": [],
   "pysahtyminen": [["reaction-distance"], ["braking-distance"], ["constant-velocity"]],
@@ -14,5 +14,5 @@
   "ratk": [["mechanical-energy", "left1"], ["momentum", "left4"]],
   "voimalat": [["potential-energy"], ["kinetic-energy", "left3"]],
   "raketti": [["momentum", "left3"]],
-  "kooste": []
+  "kooste": [["momentum", "left1.2"], ["internal-energy", "left1.4"], ["mechanical-energy", "left1.4"]]
 }}
