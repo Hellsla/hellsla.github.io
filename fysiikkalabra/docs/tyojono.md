@@ -178,4 +178,4 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
-- 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14 erät 1–2 B 1131 ja B 1149, TSC 1, 3 ja 4 B 1150). Jäljellä 16 englanninkielistä ja viisi ranskankielistä FY14-esitystä sekä TSC:n oppitunnit 5–16. Kunkin erän kalvot ja termit opettajalle ennen julkaisua. FY14-sivujen ero: sun-puzzle sanoo Auringon ytimen lämpötilaksi 15, muut sivut 15,7 miljoonaa K.
+- 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14 erät 1–2 B 1131 ja B 1149, TSC 1, 3 ja 4 B 1150). Jäljellä 16 englanninkielistä ja viisi ranskankielistä FY14-esitystä sekä TSC:n oppitunnit 5–16. Kunkin erän kalvot ja termit opettajalle ennen julkaisua. FY14-sivujen ero: sun-puzzle sanoo Auringon ytimen lämpötilaksi 15, muut sivut 15,7 miljoonaa K. Varattu: claude/kalvot-tsc-era2 (TSC:n oppitunnit 5–9).
