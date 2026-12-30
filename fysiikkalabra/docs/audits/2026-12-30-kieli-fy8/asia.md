@@ -1,6 +1,6 @@
 # FY8-kieliluku: opettajan päätettävät rivit (121.8, vaihe 2)
 
-Näitä yhdeksää riviä **ei ole muutettu**. Lisäksi 14 riviä odottaa riviä B 1192 (README, ”Odottaa”).
+Näitä yhdeksää riviä **ei ole muutettu**.
 
 ## 3.17 (fy8-3)
 

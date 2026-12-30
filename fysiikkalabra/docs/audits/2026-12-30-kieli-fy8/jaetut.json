@@ -4,6 +4,7 @@
   "avain": "sims.fy8-14.lukemat",
   "nyt": "kasvaimen kautta kulkevia viivoja",
   "ehdotus": "kasvaimen kautta kulkevia janoja",
-  "rivi": "14.43"
+  "rivi": "14.43",
+  "samalla": "content/fi/FY8/fy8-14/inquiry.json activities[5].calc lainaa tätä lukemaa: muuta \"*Kasvaimen kautta kulkevia viivoja*\" -> \"*Kasvaimen kautta kulkevia janoja*\" samassa PR:ssä (rivi 14.14)"
  }
 ]
