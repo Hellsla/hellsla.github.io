@@ -213,7 +213,7 @@ $Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{k
 
 $Q = 20{,}06\,\text{kJ} + 399{,}6\,\text{kJ} + 502{,}8\,\text{kJ} \approx 922\,\text{kJ}$
 **Vastaus:** Lumi ja vesi saavat energiaa $922\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
-**Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi, mikä sopii siihen, että kilogrammaa kohti sulamiseen tarvitaan $333\,\text{kJ}$ ja sadan asteen lämpenemiseen $419\,\text{kJ}$.
+**Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi: sulamiseen tarvitaan $333\,\tfrac{\text{kJ}}{\text{kg}}$ ja sadan asteen lämpenemiseen $419\,\tfrac{\text{kJ}}{\text{kg}}$.
 
 ### b)
 **Annettu:** $Q = 922\,\text{kJ}$, kaasusäiliön lukemat $352\,\text{g}$ ja $310\,\text{g}$, lämpöarvo $H = 46\,\tfrac{\text{MJ}}{\text{kg}}$
