@@ -122,7 +122,7 @@
 **Itsearviointi:** Vastauksessani
 
 - sanoin, että tulos on liian suuri
-- perustelin, että alumiinia on kaksi kertaa niin paljon tilavuutena, joten keskitiheyden täytyy olla lähempänä alumiinin kuin raudan tiheyttä
+- perustelin, että alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan, joten keskitiheyden täytyy olla lähempänä alumiinin kuin raudan tiheyttä
 - sanoin, että ilmakuplat kasvattavat tilavuutta mutta eivät massaa, joten keskitiheys pienenee
 
 ## fy1-7-L3-03
