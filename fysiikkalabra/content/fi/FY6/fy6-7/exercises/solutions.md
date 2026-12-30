@@ -97,7 +97,7 @@
 **Muunnokset:** Tehojen yksikkö W supistuu, joten aika saadaan minuutteina; lopuksi $1\,\text{h} = 60\,\text{min}$.
 **Sijoitus:** $t_2 = \dfrac{2200\,\text{W} \cdot 3{,}0\,\text{min}}{15\,\text{W}} = 440\,\text{min} = \tfrac{440}{60}\,\text{h} = 7{,}33\,\text{h}$
 **Vastaus:** $7{,}3\,\text{h}$, kaksi merkitsevää numeroa kuten ajassa $3{,}0\,\text{min}$ ja tehossa $15\,\text{W}$.
-**Järkevyys:** Keittimen teho on noin $150$-kertainen lampun tehoon verrattuna, joten lamppu palaa noin $150$ kertaa kauemmin: $150 \cdot 3\,\text{min} = 450\,\text{min} \approx 7{,}5\,\text{h}$. Molempien energia on $0{,}11\,\text{kWh}$.
+**Järkevyys:** Keittimen teho on noin $150$-kertainen lampun tehoon verrattuna, joten lamppu palaa noin $150$ kertaa niin kauan: $150 \cdot 3\,\text{min} = 450\,\text{min} \approx 7{,}5\,\text{h}$. Molempien energia on $0{,}11\,\text{kWh}$.
 
 ## fy6-7-L3-02
 **Annettu:** laskun summa $K = 64{,}20\,\text{€}$, perusmaksut $K_\text{perus} = 8{,}50\,\text{€}$, hinta $a = 15{,}0\,\text{snt/kWh}$
@@ -122,7 +122,7 @@
 ## fy6-7-L1-06
 **Kysytty:** mitä suuretta kilowattitunti mittaa.
 **Periaate:** Laitteen teho kertoo, kuinka nopeasti se käyttää energiaa, ja energia saadaan kertomalla teho ajalla, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, tulon yksikkö on kilowatti kertaa tunti eli kilowattitunti. Yksikkö kuuluu siis suureelle, joka on teho kertaa aika.
-**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus, koska teho kertoo, kuinka nopeasti energiaa käytetään, ja sen yksikkö on kilowatti, ei kilowattitunti. Virta ei ole oikea vastaus, koska sen yksikkö on ampeeri ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus, koska kilowattitunti on energian yksikkö, ja hinta saadaan vasta kertomalla energia hinnalla.
+**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus, koska teho kertoo, kuinka nopeasti energiaa käytetään, ja sen yksikkö on kilowatti, ei kilowattitunti. Virta ei ole oikea vastaus, koska sen yksikkö on ampeeri ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus, koska kilowattitunti on energian yksikkö, ja kustannus saadaan vasta kertomalla energia kilowattitunnin hinnalla.
 
 ## fy6-7-L1-07
 **Annettu:** teho $P = 0{,}90\,\text{kW}$, käyttöaika $15\,\text{min}$ vuorokaudessa, $30$ vuorokautta, hinta $a = 18\,\text{snt/kWh}$
@@ -176,7 +176,7 @@ c) $9{,}0\,\text{€}$.
 ## fy6-7-L2-07
 **Annettu:** energiamittarin lukemat $0{,}00$–$1{,}64\,\text{kWh}$ ajan $0$–$48\,\text{h}$ funktiona, $365$ vuorokautta
 **Kysytty:** jääkaapin energia vuodessa $E_\text{vuosi}$ kilowattitunteina ja kaksi mittausta vääristävää tekijää
-**Periaate:** Kun kulutus on keskimäärin tasaista, mittarin lukema kasvaa suoraan ajan mukana, joten pisteet asettuvat origon kautta kulkevalle suoralle. Suoran kulmakerroin on keskiteho. Vuoden energia saadaan kertomalla mittauksessa saatu keskiteho vuoden tuntimäärällä.
+**Periaate:** Kun kulutus on keskimäärin tasaista, mittarin lukema on suoraan verrannollinen aikaan, joten pisteet asettuvat origon kautta kulkevalle suoralle. Suoran kulmakerroin on keskiteho. Vuoden energia saadaan kertomalla mittauksessa saatu keskiteho vuoden tuntimäärällä.
 **Kuvaajan lukeminen:** Pisteet $(12\,\text{h}; 0{,}43\,\text{kWh})$, $(24\,\text{h}; 0{,}79\,\text{kWh})$, $(36\,\text{h}; 1{,}24\,\text{kWh})$ ja $(48\,\text{h}; 1{,}64\,\text{kWh})$ ovat pienen satunnaisvaihtelun verran suoran molemmin puolin. Suora kulkee origon kautta, koska lukema oli $0{,}00\,\text{kWh}$ hetkellä $t = 0$. Se kulkee pisteen $(48\,\text{h}; 1{,}64\,\text{kWh})$ kohdalle, joten suoralta luettu energia $48\,\text{h}$:n kohdalla on $1{,}64\,\text{kWh}$.
 **Kaava:** $P_\text{ka} = \dfrac{E}{t}$ ja $E_\text{vuosi} = P_\text{ka} t_\text{vuosi}$
 **Muunnokset:** $t_\text{vuosi} = 365 \cdot 24\,\text{h} = 8760\,\text{h}$
@@ -307,7 +307,7 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 
 **Arvio päässä.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli noin $3$ ($\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{8}\,\text{J}$.
+**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on suurempi kuin noin $3$ ($\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{8}\,\text{J}$.
 
 **Vastaus:** $10^{8}\,\text{J}$. Perustelu: $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
 

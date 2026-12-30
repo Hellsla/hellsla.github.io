@@ -141,7 +141,7 @@ Silloin sama virta kulkee pariston, mittarin ja lampun läpi, ja mittari näytt�
 
 Mittaria ei liitetä lampun napojen väliin, koska niin kytketään jännitemittari ja virtamittarin pieni resistanssi aiheuttaisi oikosulun.
 
-Sitä ei myöskään liitetä pariston napojen väliin eikä jätetä johdoitta lampun viereen, sillä mittari mittaa vain oman johtimensa läpi kulkevan virran.
+Sitä ei myöskään liitetä pariston napojen väliin eikä jätetä johdoitta lampun viereen, sillä mittari mittaa vain sen virran, joka kulkee mittarin läpi.
 
 ## fy6-2-L1-07
 **Kysytty:** miksi jännitemittarin resistanssin pitää olla hyvin suuri.
@@ -235,7 +235,7 @@ Opiskelijan päätelmä on väärä: ero nimellisarvoon on $2{,}3\,\Omega$, mik�
 
 Raportissa pitää antaa tulos virherajoineen ja pyöristää tulos virherajan mukaan, eikä kirjoittaa viittä merkitsevää numeroa ilman virherajaa.
 
-Jännitemittarin virta on $4{,}52\,\text{V} : 10\,\text{M}\Omega = 0{,}45\,\mu\text{A}$, mikä on vain $0{,}001\,\%$ virrasta $38{,}4\,\text{mA}$, joten sen voi jättää huomiotta (suuri mittarin resistanssi verrattuna vastukseen $118\,\Omega$).
+Jännitemittarin virta on $4{,}52\,\text{V} : 10\,\text{M}\Omega = 0{,}45\,\mu\text{A}$, mikä on vain $0{,}001\,\%$ virrasta $38{,}4\,\text{mA}$, joten sen voi jättää huomiotta (mittarin resistanssi on hyvin suuri vastuksen resistanssiin $118\,\Omega$ verrattuna).
 **Järkevyys:** Jännitteen ja virran suhteelliset virherajat ovat noin yksi ja puolitoista prosenttia, joten niiden summa on noin kaksi ja puoli prosenttia, ja $2{,}5\,\%$ luvusta $118\,\Omega$ on noin $3\,\Omega$. Nimellisarvo $120\,\Omega$ poikkeaa mittaustuloksesta noin $2\,\%$ ($2{,}29\,\Omega : 117{,}71\,\Omega = 1{,}95\,\%$), mikä on pienempi kuin $2{,}5\,\%$.
 
 ## fy6-2-L2-08
@@ -267,7 +267,7 @@ Oikea vastaus on rivi 3.
 **Annettu:** kuva: näytön lukema $U = 1{,}37\,\text{V}$ ja valitsin alueella $20\,\text{V}$; virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$
 **Kysytty:** lukeman virheraja $\Delta U$ voltteina
 **Periaate:** Valmistajan virheraja on osuus lukemasta lisättynä kahdella viimeisen numeron askeleella. Lukema ja alue luetaan kuvasta, koska resoluutio riippuu alueesta.
-**Kuvaajan lukeminen:** Näytössä on $1{,}37\,\text{V}$, eli lukema on $U = 1{,}37\,\text{V}$. Valitsimen osoitin on alueella $20\,\text{V}$, ja näytössä on kaksi desimaalia, joten viimeisen numeron askel eli resoluutio on $r = 0{,}01\,\text{V}$.
+**Kuvan lukeminen:** Näytössä on $1{,}37\,\text{V}$, eli lukema on $U = 1{,}37\,\text{V}$. Valitsimen osoitin on alueella $20\,\text{V}$, ja näytössä on kaksi desimaalia, joten viimeisen numeron askel eli resoluutio on $r = 0{,}01\,\text{V}$.
 **Kaava:** $\Delta U = p \cdot U + n \cdot r$
 **Muunnokset:** $p = 0{,}5\,\% = 0{,}005$. Kaikki jännitteet ovat voltteina.
 **Sijoitus:** $\Delta U = 0{,}005 \cdot 1{,}37\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}00685\,\text{V} + 0{,}02\,\text{V} = 0{,}02685\,\text{V}$
@@ -278,7 +278,7 @@ Oikea vastaus on rivi 3.
 **Annettu:** kuva: lukema $U = 1{,}37\,\text{V}$ alueella $20\,\text{V}$; valmistajan arvo $U_0 = 1{,}45\,\text{V}$; virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$
 **Kysytty:** suhde $\dfrac{U_0 - U}{\Delta U}$ puhtaana lukuna ja johtopäätös
 **Periaate:** Lukema on sopusoinnussa nimellisarvon kanssa, jos arvojen ero on enintään lukeman virheraja. Siksi eroa verrataan virherajaan.
-**Kuvaajan lukeminen:** Näytön lukema on $U = 1{,}37\,\text{V}$ ja valitsin on alueella $20\,\text{V}$, joten resoluutio on $r = 0{,}01\,\text{V}$ (kaksi desimaalia).
+**Kuvan lukeminen:** Näytön lukema on $U = 1{,}37\,\text{V}$ ja valitsin on alueella $20\,\text{V}$, joten resoluutio on $r = 0{,}01\,\text{V}$ (kaksi desimaalia).
 **Kaava:** $$\begin{aligned} \Delta U &= p \cdot U + n \cdot r \\ q &= \dfrac{U_0 - U}{\Delta U} \end{aligned}$$
 **Muunnokset:** $p = 0{,}5\,\% = 0{,}005$. Kaikki jännitteet ovat voltteina.
 **Sijoitus:** $\Delta U = 0{,}005 \cdot 1{,}37\,\text{V} + 2 \cdot 0{,}01\,\text{V} = 0{,}02685\,\text{V}$ ja ero $U_0 - U = 1{,}45\,\text{V} - 1{,}37\,\text{V} = 0{,}08\,\text{V}$, joten $\dfrac{0{,}08\,\text{V}}{0{,}02685\,\text{V}} = 2{,}98$

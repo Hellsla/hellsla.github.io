@@ -36,7 +36,7 @@
 Kaikki aine koostuu atomeista, joissa on positiivisesti varattuja protoneja ja negatiivisesti varattuja elektroneja. Varaukset vaikuttavat toisiinsa **sähköisellä vuorovaikutuksella**: samanmerkkiset varaukset hylkivät toisiaan ja erimerkkiset vetävät toisiaan puoleensa. Tavallisessa kappaleessa protoneja ja elektroneja on yhtä paljon, joten kappale on sähköisesti neutraali. Kun varauksia saadaan liikkumaan samaan suuntaan, syntyy **sähkövirta**. Sähkövirta on siis varauksen liikettä, ja sen avulla sähköinen vuorovaikutus siirtää energiaa paristosta lamppuun.
 
 ### Johteet ja eristeet
-Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yksittäiseen atomiin, vaan ne liikkuvat vapaasti metalli-ionien välissä. Näitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen, on **eriste**: muovi, kumi, lasi ja kuiva puu. Jokaisen molekyylin varaukset voivat kuitenkin siirtyä hieman: molekyyli polarisoituu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
+Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yksittäiseen atomiin, vaan ne liikkuvat vapaasti metalli-ionien välissä. Näitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen, on **eriste**. Eristeitä ovat esimerkiksi muovi, kumi, lasi ja kuiva puu. Jokaisen molekyylin varaukset voivat kuitenkin siirtyä hieman: molekyyli polarisoituu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
 
 ```pysahdy
 Sähkömies käyttää jännitetyöhön tehtyjä, ehjiä eristäviä käsineitä. Miksi niiden kumi suojaa sähkövirralta?
@@ -214,7 +214,7 @@ Q &= I t \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Joka sekunti lampun läpi kulkee neljäsosa coulombia, ja $720\,\text{s}$:ssa neljäsosa luvusta $720$ on $180$. Elektroneina varaus on $$180\,\text{C} : (1{,}602 \cdot 10^{-19}\,\text{C}) \approx 1{,}1 \cdot 10^{21}$$ elektronia, valtava määrä, mutta johdossa niitä on vielä paljon enemmän.
+**Järkevyys.** Joka sekunti lampun läpi kulkee neljäsosa coulombia, ja $720\,\text{s}$:ssa neljäsosa luvusta $720$ on $180$. Elektronien lukumäärä on $$180\,\text{C} : (1{,}602 \cdot 10^{-19}\,\text{C}) \approx 1{,}1 \cdot 10^{21}$$. Se on valtava määrä, mutta johdossa elektroneja on vielä paljon enemmän.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että lamppu kuluttaa sähkövirtaa, joten lampun jälkeen johdossa kulkisi vähemmän virtaa kuin ennen lamppua. Näin ei ole: sama varaus, joka tulee lamppuun, lähtee siitä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lamppu muuttaa varauksen kuljettamaa sähköistä energiaa valoksi ja hehkulangan sisäenergiaksi. Toinen virhekäsitys on, että elektronit lähtevät paristosta ja kulkevat lamppuun asti ennen kuin lamppu syttyy. Johto on kuitenkin valmiiksi täynnä vapaita elektroneja, ja ne alkavat liikkua kaikkialla piirissä lähes samanaikaisesti.

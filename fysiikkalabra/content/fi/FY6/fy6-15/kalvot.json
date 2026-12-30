@@ -32,7 +32,7 @@
      "p": "Monta laitetta on päällä yhtä aikaa."
     },
     {
-     "p": "Yhdessä ne **ylittävät sulakkeen nimellisvirran**."
+     "p": "Niiden yhteinen virta **ylittää sulakkeen nimellisvirran**."
     }
    ],
    "notes": "Anna parien keskustella ennen paljastusta. Kuvassa yksi katkaisija on lauennut."
@@ -404,7 +404,7 @@
      "p": "Ihmisen jalkojen välistä jännitettä kutsutaan **askeljännitteeksi**: se on sitä suurempi, mitä lähempänä kosketuskohtaa ollaan ja mitä pidempi askel on."
     },
     {
-     "p": "Pudonneen johtimen luota poistutaan lyhyin askelin jalat yhdessä tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$."
+     "p": "Pudonneen johtimen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$."
     }
    ],
    "notes": "Kysy: kumman ihmisen jalkojen välillä on suurempi jännite ja miksi?"

@@ -351,7 +351,7 @@ Kysytään etuvastuksen resistanssia $R$ ja vastuksen tehoa $P_R$.
 
 <!-- vaihe -->
 
-**Tulos.** Etuvastuksen resistanssi on $200\,\Omega$. Vastuksessa sisäenergiaksi muuttuva teho on $0{,}080\,\text{W}$. Vastauksissa on kaksi merkitsevää numeroa, koska jännitteissä ja virrassa on kaksi.
+**Tulos.** Etuvastuksen resistanssi on $200\,\Omega$. Sähköenergiaa muuttuu vastuksessa sisäenergiaksi teholla $0{,}080\,\text{W}$. Vastauksissa on kaksi merkitsevää numeroa, koska jännitteissä ja virrassa on kaksi.
 
 <!-- vaihe -->
 

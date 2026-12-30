@@ -56,7 +56,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Kun paristosta ei oteta virtaa, koska silloin sisäisessä resistanssissa ei synny jännitehäviötä.",
+      "answer": "Kun paristosta ei oteta virtaa, koska silloin sisäisen resistanssin jännite on nolla.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -69,7 +69,7 @@
           "feedback": "Silloin lähdejännite todella jakautuu tasan, mutta juuri siksi napajännite on vain puolet lähdejännitteestä. Napajännite on lähdejännitteen suuruinen vasta, kun virtaa ei kulje."
         },
         {
-          "text": "Kun paristosta ei oteta virtaa, koska silloin sisäisessä resistanssissa ei synny jännitehäviötä.",
+          "text": "Kun paristosta ei oteta virtaa, koska silloin sisäisen resistanssin jännite on nolla.",
           "feedback": "Oikein: napajännite on $U = E - R_\\text{s} I$, ja kun $I = 0$, sisäisessä resistanssissa ei jännite laske. Siksi vain ilman kuormaa jännitemittari näyttää lähdejännitteen.",
           "correct": true
         },
@@ -152,7 +152,7 @@
       "unit": "W",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.75, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"},
+        {"value": 6.75, "feedback": "Paristolla on sisäinen resistanssi. Miten se vaikuttaa virtaan?"},
         {"value": 4.5, "feedback": "Tämä on pariston kehittämä teho. Kaikki siitä ei päädy lamppuun."}
       ]
     },
@@ -165,7 +165,7 @@
       "unit": "A",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.25, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"},
+        {"value": 1.25, "feedback": "Paristolla on sisäinen resistanssi. Miten se vaikuttaa virtaan?"},
         {"value": 1.111, "feedback": "Sarjassa on kaksi paristoa. Kuinka monen sisäisen resistanssin läpi virta kulkee?"}
       ]
     },
@@ -398,7 +398,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.9474, "feedback": "Yksi paristo on väärin päin. Vaikuttaako sen lähdejännite samaan suuntaan kuin muiden?"},
-        {"value": 0.375, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"}
+        {"value": 0.375, "feedback": "Paristolla on sisäinen resistanssi. Miten se vaikuttaa virtaan?"}
       ]
     },
     {

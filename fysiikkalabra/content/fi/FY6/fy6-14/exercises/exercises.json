@@ -17,7 +17,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 250, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"}
+        {"value": 250, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on LEDin tai diodin yli?"}
       ]
     },
     {
@@ -28,7 +28,7 @@
       "unit": "mA",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 9, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"}
+        {"value": 9, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on LEDin tai diodin yli?"}
       ]
     },
     {
@@ -142,7 +142,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 350, "feedback": "Sarjassa on kaksi LEDiä. Kuinka suuri jännite vastukselle jää?"},
-        {"value": 450, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"}
+        {"value": 450, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on LEDin tai diodin yli?"}
       ]
     },
     {
@@ -268,7 +268,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 600, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+        {"value": 600, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske etuvastus uudelleen."}
       ]
     },
     {
@@ -290,15 +290,15 @@
         },
         {
           "text": "LED A ja lamppu C",
-          "feedback": "Tämä olettaa, että lamppu palaa kummin päin tahansa myös diodin kanssa. Lampun lanka johtaa kumpaankin suuntaan, mutta sarjassa oleva piidiodi on estosuunnassa ja katkaisee haaran 3 virran."
+          "feedback": "Tässä oletetaan, että lamppu palaa kummin päin tahansa myös diodin kanssa. Lampun lanka johtaa kumpaankin suuntaan, mutta sarjassa oleva piidiodi on estosuunnassa ja katkaisee haaran 3 virran."
         },
         {
           "text": "LED B ja lamppu C",
-          "feedback": "Tämä sekoittaa anodin ja katodin. Diodi johtaa, kun anodi on plusnavan puolella, joten LED B ja haaran 3 piidiodi ovat estosuunnassa ja vain LED A on päästösuunnassa."
+          "feedback": "Tässä anodi ja katodi ovat menneet sekaisin. Diodi johtaa, kun anodi on plusnavan puolella, joten LED B ja haaran 3 piidiodi ovat estosuunnassa ja vain LED A on päästösuunnassa."
         },
         {
           "text": "Ei mikään valo",
-          "feedback": "Tämä olettaa, että estosuuntainen diodi katkaisee koko piirin. Haarat ovat rinnan, ja jokaisen haaran yli on pariston koko jännite, joten haaran 1 virta kulkee muista haaroista riippumatta."
+          "feedback": "Tässä oletetaan, että estosuuntainen diodi katkaisee koko piirin. Haarat ovat rinnan, ja jokaisen haaran yli on pariston koko jännite, joten haaran 1 virta kulkee muista haaroista riippumatta."
         }
       ],
       "reason_prompt": "Miten päättelit vastauksesi?",
@@ -313,7 +313,7 @@
           "feedback": "Lanka kyllä johtaa kumpaankin suuntaan, mutta haarassa sama virta kulkee lampun ja diodin läpi. Estosuuntainen diodi pysäyttää virran, joten lamppu ei pala."
         },
         {
-          "text": "Yksi estosuuntainen diodi katkaisee virran koko piiristä, kuten avattu kytkin sarjapiirissä katkaisee.",
+          "text": "Yksi estosuuntainen diodi katkaisee virran koko piiristä, kuten avattu kytkin sarjapiirissä.",
           "feedback": "Tämä pätee sarjaankytkentään. Rinnakkaiset haarat ovat erillisiä virtateitä, joten estosuuntainen diodi katkaisee vain oman haaransa virran."
         },
         {
@@ -341,7 +341,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 20, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"},
+        {"value": 20, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on LEDin tai diodin yli?"},
         {"value": 56.25, "feedback": "Mistä arvosta prosentit lasketaan, kun jokin pienenee: alkuarvosta vai loppuarvosta?"}
       ]
     },

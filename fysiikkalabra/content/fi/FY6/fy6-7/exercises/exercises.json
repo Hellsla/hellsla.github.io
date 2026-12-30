@@ -186,7 +186,7 @@
       "id": "fy6-7-L2-05",
       "level": 2,
       "core": true,
-      "text": "Kotitalouden laitteiden käyttö on koottu taulukkoon (esimerkkiaineisto). Taulukon teho on laitteen teho käytön aikana, ja aika on laitteen käyttöaika vuorokaudessa.\n\na) Laske kunkin laitteen energia vuorokaudessa kilowattitunteina ja selvitä, mikä laite käyttää eniten energiaa.\n\nb) Laske laitteiden yhteinen energia vuodessa ($365$ vuorokautta) kilowattitunteina.\n\nc) Valitse yksi laite, jonka energiaa kannattaa pienentää, ja perustele valinta.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Kotitalouden laitteiden käyttö on koottu taulukkoon (esimerkkiaineisto). Taulukon teho on laitteen teho käytön aikana, ja aika on laitteen käyttöaika vuorokaudessa.\n\na) Laske kunkin laitteen energia vuorokaudessa kilowattitunteina ja selvitä, mikä laite käyttää eniten energiaa.\n\nb) Laske laitteiden yhteinen energia vuodessa ($365$ vuorokautta) kilowattitunteina.\n\nc) Valitse yksi laite, jonka energiankulutusta kannattaa pienentää, ja perustele valintasi.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -286,7 +286,7 @@
     {
       "id": "fy6-7-L2-07",
       "level": 2,
-      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta) olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi, kuinka paljon energiaa jääkaappi käyttää vuodessa ($365$ vuorokautta), olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",
@@ -392,7 +392,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli noin $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on suurempi kuin noin $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {

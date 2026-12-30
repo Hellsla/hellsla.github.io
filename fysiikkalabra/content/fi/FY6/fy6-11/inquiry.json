@@ -95,7 +95,7 @@
       "prompt": "Levyjen välinen jännite pidetään samana, mutta levyjen etäisyys kaksinkertaistetaan. Pallon varaus pysyy samana, ja pallo on edelleen levyjen välissä. Miten palloon kohdistuva sähköinen voima muuttuu?",
       "choices": [
         {
-          "text": "Voima puolittuu, koska sama jännite jakautuu kaksi kertaa pidemmälle matkalle.",
+          "text": "Voima puolittuu, koska sama jännite jakautuu kaksinkertaiselle matkalle.",
           "correct": true,
           "feedback": "Mallissa käy juuri näin: jännitteellä $2{,}0\\,\\text{kV}$ voima on $200\\,\\mu\\text{N}$, kun etäisyys on $2{,}0\\,\\text{cm}$, ja $100\\,\\mu\\text{N}$, kun etäisyys on $4{,}0\\,\\text{cm}$. Sähkökentän voimakkuus on $E = U : d$, joten kaksinkertainen etäisyys puolittaa kentän ja voiman."
         },
@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Säädä levyjen jännitettä ja etäisyyttä, pallon varausta ja paikkaa. Lue voima-anturin lukema. Missä kohdissa voima on sama, ja mikä sen suuruuden määrää?",
-      "howto": "Liukusäätimet asettavat levyjen välisen jännitteen $U$, levyjen etäisyyden $d$, pallon varauksen $q$ sekä pallon paikan: vaakasuoran paikan $x$ levyjen keskikohdasta ja korkeuden $h$ alalevystä. Levyt ovat $20\\,\\text{cm}$ pitkiä, joten niiden päät ovat kohdissa $x = -10\\,\\text{cm}$ ja $x = 10\\,\\text{cm}$. Ylempi levy on kytketty jännitelähteen plusnapaan. Pallo on kiinni voima-anturissa, joka näyttää palloon kohdistuvan sähköisen voiman $F$ ja sen suunnan. Punainen nuoli on sama voima, ja sen pituus kasvaa voiman mukana. *Kenttä* näyttää vihreät kenttäviivat, kenttävektorit tai ei kumpaakaan. Kenttäviivojen määrä kasvaa sähkökentän voimakkuuden mukana, ja kenttävektorin pituus kertoo sähkökentän voimakkuuden kyseisessä kohdassa. Levyjen merkit kuvaavat niiden varausta.",
+      "howto": "Liukusäätimet asettavat levyjen välisen jännitteen $U$, levyjen etäisyyden $d$, pallon varauksen $q$ sekä pallon paikan: vaakasuoran paikan $x$ levyjen keskikohdasta ja korkeuden $h$ alalevystä. Levyt ovat $20\\,\\text{cm}$ pitkiä, joten niiden päät ovat kohdissa $x = -10\\,\\text{cm}$ ja $x = 10\\,\\text{cm}$. Ylempi levy on kytketty jännitelähteen plusnapaan. Pallo on kiinni voima-anturissa, joka näyttää palloon kohdistuvan sähköisen voiman $F$ ja sen suunnan. Punainen nuoli kuvaa samaa voimaa, ja sen pituus kasvaa voiman mukana. *Kenttä* näyttää vihreät kenttäviivat, kenttävektorit tai ei kumpaakaan. Kenttäviivojen määrä kasvaa sähkökentän voimakkuuden mukana, ja kenttävektorin pituus kertoo sähkökentän voimakkuuden kyseisessä kohdassa. Levyjen merkit kuvaavat niiden varausta.",
       "model": "Levyt ovat ohuita johteita, joiden varaus asettuu niin, että kumpikin levy on kauttaaltaan samassa potentiaalissa. Levyjen ympärillä on tyhjiö tai ilma, eikä pallon oma varaus muuta levyjen varauksia. Malli on kaksiulotteinen: levyt jatkuvat kuvan tasoa vastaan kohtisuorassa suunnassa hyvin pitkälle. Voima-anturi mittaa vain sähköisen voiman, joten pallon painoa ei näytetä. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Kenttää ei aseteta yhtälöllä $E = U : d$. Kumpikin levy jaetaan $40$ kaistaleeseen, ja kaistaleiden varaukset ratkaistaan yhtälöryhmästä niin, että ylälevyn potentiaali on $+U : 2$ ja alalevyn $-U : 2$. Kenttä missä tahansa kohdassa on kaikkien kaistaleiden kenttien vektorisumma. Pallon kohdalla lasketusta sähkökentän voimakkuudesta $\\overline{E}$ saadaan anturin voima\n\n$$\\overline{F} = q\\overline{E}$$\n\nKenttäviivat piirretään kulkemalla pienin askelin aina kentän suuntaan positiivisen levyn pinnasta alkaen."
     },
@@ -325,7 +325,7 @@
       "id": "koe-4",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 4: levyjen pään yli",
+      "title": "Koe 4: levyjen pään ohi",
       "optional": true,
       "intro": "Jännite $2{,}0\\,\\text{kV}$, levyjen etäisyys $4{,}0\\,\\text{cm}$, pallon varaus $+2{,}0\\,\\text{nC}$ ja korkeus $h = 2{,}0\\,\\text{cm}$ pysyvät vakioina; siirrä palloa vaakasuoraan keskeltä levyjen pään ohi, joka on kohdassa $x = 10\\,\\text{cm}$. Kirjaa voima esimerkiksi kohdissa $0$, $4$, $8$, $10$, $11$ ja $12\\,\\text{cm}$. Kuinka kauas levyjen keskeltä kenttä on homogeeninen?",
       "initial": {
@@ -386,11 +386,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: riippuuko voima pallon paikasta levyjen välissä? Mitä osamäärä $F : q$ kertoo, ja miten se riippuu levyjen etäisyydestä, kun jännite pysyy samana? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Voima oli $100\\,\\mu\\text{N}$ jokaisella korkeudella $0{,}5\\,\\text{cm}$:stä $3{,}5\\,\\text{cm}$:iin ja osoitti aina alas, joten levyjen välinen kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä. Kun varaus kaksinkertaistui tai kolminkertaistui, voima kasvoi samassa suhteessa, ja negatiiviseen varaukseen voima osoitti ylös. Osamäärä $F : q = 5{,}0 \\cdot 10^{4}\\,\\text{N/C}$ oli sama kaikilla varauksilla: se on sähkökentän voimakkuus, joka ei riipu testivarauksesta. Kun etäisyys kaksinkertaistui $2{,}0\\,\\text{cm}$:stä $4{,}0\\,\\text{cm}$:iin, voima puolittui $200\\,\\mu\\text{N}$:sta $100\\,\\mu\\text{N}$:iin, ja tulo $Ed$ oli joka rivillä $2000\\,\\text{V}$ eli levyjen jännite. Siis $E = U : d$. Arvot ovat mallin laskemia, ja malli pätee levyjen välissä kaukana levyjen päistä.",
       "criteria": [
-        "Vastaus kertoo, että voima on sama kaikilla korkeuksilla levyjen välissä, ja perustelee sen taulukon luvuilla.",
-        "Vastaus kertoo, että voima on verrannollinen varaukseen ja että osamäärä $F : q$ eli sähkökentän voimakkuus on sama kaikilla varauksilla.",
-        "Vastaus kertoo, että negatiiviseen varaukseen voima osoittaa vastakkaiseen suuntaan kuin positiiviseen.",
-        "Vastaus kertoo, että sähkökentän voimakkuus on kääntäen verrannollinen levyjen etäisyyteen ja että $Ed$ on levyjen jännite.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin, että voima on sama kaikilla korkeuksilla levyjen välissä, ja perustelin sen taulukon luvuilla.",
+        "Kerroin, että voima on verrannollinen varaukseen ja että osamäärä $F : q$ eli sähkökentän voimakkuus on sama kaikilla varauksilla.",
+        "Kerroin, että negatiiviseen varaukseen voima osoittaa vastakkaiseen suuntaan kuin positiiviseen.",
+        "Kerroin, että sähkökentän voimakkuus on kääntäen verrannollinen levyjen etäisyyteen ja että $Ed$ on levyjen jännite.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -444,7 +444,7 @@
         },
         {
           "text": "Laskut ovat oikein, koska yhtälö $E = U : d$ antaa kentän suoraan.",
-          "feedback": "Yhtälö on oikea, mutta etäisyys on sijoitettu senttimetreinä ja ilman yksikköä. Metreinä $d = 0{,}030\\,\\text{m}$, ja kenttä on sata kertaa suurempi, $4{,}0 \\cdot 10^{4}\\,\\text{V/m}$."
+          "feedback": "Yhtälö on oikea, mutta etäisyys on sijoitettu senttimetreinä ja ilman yksikköä. Metreinä $d = 0{,}030\\,\\text{m}$, ja sähkökentän voimakkuus on satakertainen, $4{,}0 \\cdot 10^{4}\\,\\text{V/m}$."
         }
       ]
     },
@@ -465,7 +465,7 @@
       "mistakes": [
         {
           "value": 1.333333,
-          "feedback": "Sijoitit levyjen etäisyyden millimetreinä. Muunna se metreiksi: $2{,}0\\,\\text{mm} = 0{,}0020\\,\\text{m}$, jolloin kenttä on tuhat kertaa suurempi."
+          "feedback": "Sijoitit levyjen etäisyyden millimetreinä. Muunna se metreiksi: $2{,}0\\,\\text{mm} = 0{,}0020\\,\\text{m}$, jolloin kenttä on tuhatkertainen."
         },
         {
           "value": 2.666667,
@@ -547,10 +547,10 @@
       "prompt": "Selitä sähkökentän avulla, miksi ilmanpuhdistimen varatut pölyhiukkaset päätyvät levyjen pintaan, vaikka ilma virtaa levyjen ohi. Miksi puhdistimen levyt ovat lähellä toisiaan?",
       "model": "Levyjen välillä on jännite, joten toinen levy on positiivinen ja toinen negatiivinen, ja niiden välissä on homogeeninen sähkökenttä. Varattuun pölyhiukkaseen kohdistuu voima $\\overline{F} = q\\overline{E}$, joka on levyjä vastaan kohtisuora ja yhtä suuri kaikkialla levyjen välissä. Ilma kuljettaa hiukkasta levyjen suuntaisesti, mutta sähköinen voima työntää sitä koko matkan kohti toista levyä, positiivista hiukkasta negatiivista levyä kohti ja negatiivista positiivista kohti. Hiukkanen ehtii ajautua levyn pintaan, ennen kuin ilma kuljettaa sen levyjen välistä pois, ja se jää kiinni levyyn. Levyt ovat lähellä toisiaan, koska sähkökentän voimakkuus on $E = U : d$: pieni etäisyys antaa samalla jännitteellä voimakkaan kentän, ja hiukkasen matka levylle on lyhyt.",
       "criteria": [
-        "Vastaus kertoo, että levyjen välillä on jännitteen takia sähkökenttä, joka on homogeeninen.",
-        "Vastaus kertoo, että varattuun hiukkaseen kohdistuu levyjä kohti sähköinen voima $qE$, jonka suunta riippuu varauksen merkistä.",
-        "Vastaus selittää, että voima vaikuttaa koko levyjen välisen matkan, joten hiukkanen ajautuu levyyn, vaikka ilma liikkuu levyjen suuntaisesti.",
-        "Vastaus perustelee pienen levyvälin yhtälöllä $E = U : d$ tai lyhyellä matkalla levyyn."
+        "Kerroin, että levyjen välillä on jännitteen takia sähkökenttä, joka on homogeeninen.",
+        "Kerroin, että varattuun hiukkaseen kohdistuu levyjä kohti sähköinen voima $qE$, jonka suunta riippuu varauksen merkistä.",
+        "Selitin, että voima vaikuttaa koko levyjen välisen matkan, joten hiukkanen ajautuu levyyn, vaikka ilma liikkuu levyjen suuntaisesti.",
+        "Perustelin levyjen pienen etäisyyden yhtälöllä $E = U : d$ tai lyhyellä matkalla levyyn."
       ]
     },
     {

@@ -169,11 +169,11 @@ Väite, jonka mukaan elektronit liikkuvat kytkimen raon yli, on väärin, koska 
 ## fy6-1-L2-06
 **Kysytty:** a) palaako lamppu piirissä A ja mikä on opiskelijan päättelyn virhe; b) palaako lamppu piirissä B ja minne virta kulkee; c) kuinka piiri A korjataan
 **Periaate:** Sähkövirta kulkee vain suljetussa virtapiirissä, jossa varaus kiertää paristosta komponentin läpi takaisin paristoon. Virta ei kulu lampussa, vaan sama virta tulee lamppuun ja lähtee siitä. Paksu johto päästää virran kulkemaan paljon helpommin kuin lampun hehkulanka, joten lähes koko virta kulkee johdon kautta.
-**Mallivastaus:** a) Lamppu ei pala piirissä A. Silmukka ei ole suljettu, koska lampun toinen kanta ja pariston miinusnapa eivät ole yhteydessä, joten varaus ei pääse kiertämään eikä virta kulje missään. Opiskelijan virhe on ajatella, että virta kuluu lampussa loppuun: virta ei kulu, vaan varaus kiertää ja palaa paristoon, ja siksi paluujohto tarvitaan.
+**Mallivastaus:** a) Lamppu ei pala piirissä A. Silmukka ei ole suljettu, koska lampun toinen napa ja pariston miinusnapa eivät ole yhteydessä, joten varaus ei pääse kiertämään eikä virta kulje missään. Opiskelijan virhe on ajatella, että virta kuluu lampussa loppuun: virta ei kulu, vaan varaus kiertää ja palaa paristoon, ja siksi paluujohto tarvitaan.
 
 b) Lamppu ei pala piirissä B. Lamppu on ohitettu paksulla johdolla, ja varaus kulkee silmukan suljettuna pitävän johdon kautta lampun ohi. Lampun läpi ei kulje virtaa, joten siihen ei siirry energiaa. Johto yhdistää lampun kannat, joten se ohittaa lampun; tämä on oikosulku, jota ei saa tehdä todellisella paristolla, koska paristo ja johto voivat lämmetä.
 
-c) Piiri A korjataan yhdistämällä lampun toinen kanta johdolla pariston miinusnapaan, jolloin syntyy suljettu silmukka ja virta kulkee lampun läpi.
+c) Piiri A korjataan yhdistämällä lampun toinen napa johdolla pariston miinusnapaan, jolloin syntyy suljettu silmukka ja virta kulkee lampun läpi.
 
 ## fy6-1-L2-07
 **Kysytty:** a) miten virtamittari kytketään ja mittaus tehdään; b) virtojen keskiarvot ennen lamppua ja lampun jälkeen; c) tukevatko mittaukset sitä, että virta kuluu lampussa

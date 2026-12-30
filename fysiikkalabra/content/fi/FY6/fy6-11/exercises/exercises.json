@@ -141,7 +141,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{V}$",
-          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$, viisitoista kertaa heikommalla kuin läpilyöntikestävyys $3{,}0\\,\\text{kV/mm}$."
+          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$, joka on vain viidestoistaosa läpilyöntikestävyydestä $3{,}0\\,\\text{kV/mm}$."
         },
         {
           "text": "$10^{4}\\,\\text{V}$",
@@ -165,7 +165,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.018, "feedback": "Kentänvoimakkuus ei ole sama asia kuin jännite. Mikä merkitys levyjen etäisyydellä on?"}
+        {"value": 0.018, "feedback": "Sähkökentän voimakkuus ei ole sama asia kuin jännite. Miten levyjen etäisyys vaikuttaa siihen?"}
       ]
     },
     {
@@ -176,7 +176,7 @@
       "unit": "kV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 300, "feedback": "Kentänvoimakkuus ei ole sama asia kuin jännite. Mikä merkitys levyjen etäisyydellä on?"}
+        {"value": 300, "feedback": "Sähkökentän voimakkuus ei ole sama asia kuin jännite. Miten levyjen etäisyys vaikuttaa siihen?"}
       ]
     },
     {
@@ -198,8 +198,8 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.05, "feedback": "Levyt siirtyvät lähemmäs ja jännite pysyy. Mitä kentälle tapahtuu?"},
-        {"value": 1.35, "feedback": "Tämä on tasainen kenttä, ei pistevaraus. Miten E riippuu levyjen etäisyydestä?"}
+        {"value": 0.05, "feedback": "Levyt siirtyvät lähemmäs toisiaan, ja jännite pysyy samana. Mitä kentälle tapahtuu?"},
+        {"value": 1.35, "feedback": "Levyjen välissä on homogeeninen kenttä, ei pistevarauksen kenttä. Miten E riippuu levyjen etäisyydestä?"}
       ]
     },
     {
@@ -259,7 +259,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.48, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+        {"value": 0.48, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske voima uudelleen."}
       ]
     },
     {
@@ -349,12 +349,12 @@
     {
       "id": "fy6-11-L3-01",
       "level": 3,
-      "text": "Negatiivinen öljypisara leijuu paikallaan kahden vaakasuoran levyn välissä, kun levyjen välinen jännite on $450\\,\\text{V}$ ja positiivinen levy on ylempänä. Pisaran varaus on kolme alkeisvarausta.\n\nPisara saa yhden ylimääräisen elektronin lisää, jolloin sen varaus on neljä alkeisvarausta, mutta sen massa ei muutu.\n\nKuinka suuri jännite tarvitaan, jotta pisara leijuu taas paikallaan?",
+      "text": "Negatiivinen öljypisara leijuu paikallaan kahden vaakasuoran levyn välissä, kun levyjen välinen jännite on $450\\,\\text{V}$ ja positiivinen levy on ylempänä. Pisaran varaus on kolme alkeisvarausta.\n\nPisara saa yhden elektronin lisää, jolloin sen varaus on neljä alkeisvarausta, mutta sen massa ei muutu.\n\nKuinka suuri jännite tarvitaan, jotta pisara leijuu taas paikallaan?",
       "answer": 337.5,
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 600, "feedback": "Varaus kasvaa ja massa pysyy. Tarvitaanko leijumiseen suurempi vai pienempi jännite?"}
+        {"value": 600, "feedback": "Varaus kasvaa, ja massa pysyy samana. Tarvitaanko leijumiseen suurempi vai pienempi jännite?"}
       ]
     },
     {
@@ -365,7 +365,7 @@
       "unit": "km/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 2965, "feedback": "Liike-energian kaavassa on kerroin, joka näyttää puuttuvan tai tulevan väärin päin."}
+        {"value": 2965, "feedback": "Liike-energian kaavassa on kerroin, joka näyttää puuttuvan tai olevan väärin päin."}
       ]
     },
     {

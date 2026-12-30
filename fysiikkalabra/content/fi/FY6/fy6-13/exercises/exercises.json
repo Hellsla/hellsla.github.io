@@ -32,7 +32,7 @@
       "id": "fy6-13-L1-04",
       "level": 1,
       "core": true,
-      "text": "Levykondensaattorin levyjen pinta-ala on $0{,}025\\,\\text{m}^2$, ja levyjen välissä on ilmaa $1{,}0\\,\\text{mm}$:n paksuudelta. Mikä on kondensaattorin kapasitanssi? Vastaa pikofaradeina.",
+      "text": "Levykondensaattorin levyjen pinta-ala on $0{,}025\\,\\text{m}^2$, ja levyjen välissä on $1{,}0\\,\\text{mm}$ ilmaa. Mikä on kondensaattorin kapasitanssi? Vastaa pikofaradeina.",
       "answer": 221.35,
       "unit": "pF",
       "tolerance": 0.02
@@ -150,7 +150,7 @@
         {
           "text": "Jos kondensaattori ladattaisiin $24\\,\\text{V}$:n jännitteeseen, sen kapasitanssi olisi kaksinkertainen.",
           "true": false,
-          "feedback": "Väärin: tämä olettaa, että kapasitanssi kasvaa jännitteen mukana. Kaksinkertainen jännite tuo kaksinkertaisen varauksen, joten suhde $C = \\tfrac{Q}{U}$ pysyy arvossa $100\\,\\mu\\text{F}$."
+          "feedback": "Väärin: väitteessä oletetaan, että kapasitanssi kasvaa jännitteen mukana. Kaksinkertainen jännite tuo kaksinkertaisen varauksen, joten suhde $C = \\tfrac{Q}{U}$ pysyy arvossa $100\\,\\mu\\text{F}$."
         },
         {
           "text": "Kondensaattoriin on varastoitunut energiaa $14{,}4\\,\\text{mJ}$.",
@@ -190,7 +190,7 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{J}$",
-          "feedback": "Virhe: jännitettä ei ole korotettu toiseen potenssiin, $W = \\tfrac{1}{2} C U$, joten $W = 0{,}5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V}$ eli $0{,}015\\,\\text{J}$. Energia kasvaa jännitteen neliönä, joten oikea kaava on $W = \\tfrac{1}{2} C U^2$."
+          "feedback": "Virhe: jännitettä ei ole korotettu toiseen potenssiin, $W = \\tfrac{1}{2} C U$, joten $W = 0{,}5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V}$ eli $0{,}015\\,\\text{J}$. Energia on verrannollinen jännitteen neliöön, joten oikea kaava on $W = \\tfrac{1}{2} C U^2$."
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
@@ -392,13 +392,13 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 735, "feedback": "Kondensaattorin jännite kasvaa latauksen aikana nollasta loppuarvoon. Katso kuvaajan alle jäävän alueen muotoa."},
-        {"value": 420, "feedback": "Lue varaus siitä kohdasta, jossa jännite on kysytty, älä suoran päästä."}
+        {"value": 420, "feedback": "Lue varaus siitä kohdasta, jossa jännite on tehtävässä annetun suuruinen, älä suoran päästä."}
       ]
     },
     {
       "id": "fy6-13-L2-09",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/capacitor-lab-basics\" target=\"_blank\" rel=\"noopener\">PhET – Capacitor Lab: Basics (Kondensaattorilaboratorio: Perusteet)</a>\n\nMiten kondensaattori varastoi energiaa? Tutki kondensaattorin ominaisuuksia simulaatiolla. Simulaatio toimii selaimessa ilman asennusta. Siinä on levykondensaattori, joka on kytketty paristoon. Pariston jännitettä, levyjen välimatkaa ja levyjen pinta-alaa voi muuttaa, ja simulaatio voi näyttää kapasitanssin, levyn varauksen ja varastoituneen energian.\n\na) Tutki, miten kondensaattorin varaus riippuu jännitteestä, kun levyjen välimatka ja pinta-ala pysyvät samoina. Tutki sitten, miten levyjen välimatka vaikuttaa kapasitanssiin. Kirjaa kummastakin vähintään kolme arvoparia ja kuvaile riippuvuus.\n\nb) Elektroniikassa käytetyn kondensaattorin kapasitanssi on $1000\\,\\mu\\text{F}$ ja jännite $12\\,\\text{V}$. Laske kondensaattoriin varastoitunut energia.\n\nc) Kuinka varastoitunut energia muuttuu, jos jännite kaksinkertaistetaan kapasitanssin pysyessä vakiona? Perustele kaavalla ja tarkista päätelmäsi simulaatiolla.\n\nd) Vertaa kondensaattoria ja akkua energian varastointimenetelminä. Arvioi, millaisiin käyttötarkoituksiin kumpikin sopii.\n\nVastauslaatikkoon tulee kohdan b) energia millijouleina.",
+      "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/capacitor-lab-basics\" target=\"_blank\" rel=\"noopener\">PhET – Capacitor Lab: Basics (Kondensaattorilaboratorio: Perusteet)</a>\n\nMiten kondensaattori varastoi energiaa? Tutki kondensaattorin ominaisuuksia simulaatiolla. Simulaatio toimii selaimessa ilman asennusta. Siinä on levykondensaattori, joka on kytketty paristoon. Pariston jännitettä, levyjen välimatkaa ja levyjen pinta-alaa voi muuttaa, ja simulaatio voi näyttää kapasitanssin, levyn varauksen ja varastoituneen energian.\n\na) Tutki, miten kondensaattorin varaus riippuu jännitteestä, kun levyjen välimatka ja pinta-ala pysyvät samoina. Tutki sitten, miten levyjen välimatka vaikuttaa kapasitanssiin. Kirjaa kummastakin vähintään kolme arvoparia ja kuvaile riippuvuus.\n\nb) Elektroniikassa käytetyn kondensaattorin kapasitanssi on $1000\\,\\mu\\text{F}$ ja jännite $12\\,\\text{V}$. Laske kondensaattoriin varastoitunut energia.\n\nc) Kuinka varastoitunut energia muuttuu, jos jännite kaksinkertaistetaan kapasitanssin pysyessä vakiona? Perustele kaavalla ja tarkista päätelmäsi simulaatiolla.\n\nd) Vertaa kondensaattoria ja akkua energiavarastoina. Arvioi, millaisiin käyttötarkoituksiin kumpikin sopii.\n\nVastauslaatikkoon tulee kohdan b) energia millijouleina.",
       "kind": [
         "data",
         "model",

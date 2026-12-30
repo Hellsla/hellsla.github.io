@@ -154,7 +154,7 @@ Yhtälö pätee vain homogeenisessa kentässä eli levyjen välissä, kun levyt 
 </svg>
 
 ### Varattu hiukkanen homogeenisessa kentässä
-Homogeenisessa kentässä varattuun hiukkaseen kohdistuu vakiovoima $F = qE$, joten Newtonin toisen lain mukaan sen kiihtyvyys $a = qE : m$ on vakio tyhjiössä, kun muut voimat ovat pieniä. Levossa oleva hiukkanen kiihtyy tasaisesti kentän suuntaisesti, positiivinen kentän suuntaan ja negatiivinen kenttää vastaan. Jos hiukkanen tulee levyjen väliin sivulta, sen rata kaartuu kohti toista levyä samaan tapaan kuin vaakasuoraan heitetyn pallon rata kaartuu alaspäin. Elektroniin kohdistuu kentässä $5{,}0 \cdot 10^{4}\,\text{V/m}$ voima $8{,}0 \cdot 10^{-15}\,\text{N}$, mutta sen paino on vain $8{,}9 \cdot 10^{-30}\,\text{N}$. Elektronin painovoima voidaan siksi jättää huomiotta. Raskaammille kappaleille, kuten öljypisaroille ja pölyhiukkasille, painovoima voi olla yhtä tärkeä kuin sähköinen voima.
+Homogeenisessa kentässä varattuun hiukkaseen kohdistuu vakiovoima $F = qE$, joten Newtonin toisen lain mukaan sen kiihtyvyys $a = qE : m$ on vakio tyhjiössä, kun muut voimat ovat pieniä. Levossa oleva hiukkanen kiihtyy tasaisesti kentän suuntaisesti, positiivinen kentän suuntaan ja negatiivinen kenttää vastaan. Jos hiukkanen tulee levyjen väliin sivulta, sen rata kaartuu kohti toista levyä samaan tapaan kuin vaakasuoraan heitetyn pallon rata kaartuu alaspäin. Elektroniin kohdistuu kentässä $5{,}0 \cdot 10^{4}\,\text{V/m}$ voima $8{,}0 \cdot 10^{-15}\,\text{N}$, mutta sen paino on vain $8{,}9 \cdot 10^{-30}\,\text{N}$. Elektronin paino voidaan siksi jättää huomiotta. Raskaammille kappaleille, kuten öljypisaroille ja pölyhiukkasille, painovoima voi olla yhtä tärkeä kuin sähköinen voima.
 
 ```pysahdy
 Hiukkasen varaus kaksinkertaistuu, mutta massa ja kenttä pysyvät samoina. Miten kiihtyvyys muuttuu?
@@ -237,5 +237,5 @@ Toinen virhekäsitys on, että kenttäviiva on varauksen kulkema rata tai että 
 - Varaus muuttaa ympäröivää tilaa: sähkökenttä vaikuttaa jokaiseen siellä olevaan varaukseen sähköisellä voimalla.
 - Sähkökentän voimakkuus on testivaraukseen kohdistuva voima jaettuna varauksella, $\overline{E} = \overline{F} : q$, yksikkö $\text{N/C} = \text{V/m}$. Varaukseen kohdistuva voima on $\overline{F} = q\overline{E}$: positiiviseen kentän suuntaan, negatiiviseen kenttää vastaan.
 - Kenttäviivat lähtevät positiivisista ja päättyvät negatiivisiin varauksiin tai jatkuvat äärettömän kauas (tai tulevat sieltä), eivät leikkaa toisiaan, ja niiden tiheys kertoo kentän voimakkuuden.
-- Yhdensuuntaisten levyjen välissä kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä, kun levyjen päistä ollaan kaukana.
+- Yhdensuuntaisten levyjen välissä kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä kaukana levyjen päistä.
 - Homogeenisen kentän voimakkuus on $E = U : d$. Varattuun hiukkaseen kohdistuu siinä vakiovoima, joten sen kiihtyvyys on vakio tyhjiössä, kun muut voimat ovat pieniä.

@@ -36,7 +36,7 @@
         },
         {
           "text": "$0{,}40\\,\\text{C}$",
-          "feedback": "Jaoit virran ajalla. Virta on varaus jaettuna ajalla, $I = Q : t$, joten varaus on $Q = It$, joten $Q = 4{,}0\\,\\text{A} \\cdot 10\\,\\text{s} = 40\\,\\text{C}$."
+          "feedback": "Jaoit virran ajalla. Virta on varaus jaettuna ajalla, $I = Q : t$. Siksi varaus on $Q = It$, ja nyt $Q = 4{,}0\\,\\text{A} \\cdot 10\\,\\text{s} = 40\\,\\text{C}$."
         },
         {
           "text": "$14\\,\\text{C}$",
@@ -108,7 +108,7 @@
         },
         {
           "text": "Resistanssi nelinkertaistuu, koska sekä matka että törmäykset kaksinkertaistuvat.",
-          "feedback": "Mallissa käy toisin: resistanssi on $2{,}50\\,\\Omega$ ja $5{,}00\\,\\Omega$, siis kaksinkertainen. Törmäysten määrä kasvaa samassa suhteessa kuin matka; ne eivät ole kaksi erillistä tekijää."
+          "feedback": "Mallissa käy toisin: resistanssi kasvaa $2{,}50\\,\\Omega$:sta $5{,}00\\,\\Omega$:iin, siis kaksinkertaiseksi. Törmäysten määrä kasvaa samassa suhteessa kuin matka; ne eivät ole kaksi erillistä tekijää."
         }
       ]
     },
@@ -320,9 +320,9 @@
         "koe-3"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: millä komponentilla suhde $U : I$ pysyi samana jännitteestä riippumatta ja millä se muuttui? Miksi lampun suhde muuttui? Miten langan resistanssi riippui sen pituudesta? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
-      "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia; sen ominaiskäyrä on origon kautta kulkeva suora. Lampulla suhde kasvoi jännitteen mukana: $1{,}5\\,\\text{V}$:lla $8{,}2\\,\\Omega$ ja $3{,}0\\,\\text{V}$:lla $12{,}0\\,\\Omega$, ja ominaiskäyrä kaartuu. Mitä suurempi jännite, sitä kuumemmaksi lanka kuumenee, ja kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja: mallissa mittarit ovat ideaalisia ja vastuksen ja langan lämpötila pysyy samana.",
+      "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia; sen ominaiskäyrä on origon kautta kulkeva suora. Lampulla suhde kasvoi jännitteen mukana: se oli $8{,}2\\,\\Omega$ jännitteellä $1{,}5\\,\\text{V}$ ja $12{,}0\\,\\Omega$ jännitteellä $3{,}0\\,\\text{V}$, ja ominaiskäyrä kaartuu. Mitä suurempi jännite, sitä kuumemmaksi lanka kuumenee, ja kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja: mallissa mittarit ovat ideaalisia ja vastuksen ja langan lämpötila pysyy samana.",
       "criteria": [
-        "Laskin suhteen $U : I$ ja totesin sen vakioksi vastuksella.",
+        "Laskin suhteen $U : I$ ja totesin, että se on vastuksella vakio.",
         "Totesin lampun suhteen kasvavan jännitteen mukana ja selitin sen langan kuumenemisella.",
         "Totesin, että langan resistanssi kaksinkertaistuu, kun pituus kaksinkertaistuu, ja perustelin sen luvuilla.",
         "Sanoin, että luvut ovat mallin arvoja eivätkä mittauksia."
@@ -438,7 +438,7 @@
           "feedback": "Suurempi jännite saa aikaan suuremman virran, mutta se ei muuta vastuksen ominaisuuksia. Suhde $U : I$ pysyy samana, kun lämpötila ei muutu."
         },
         {
-          "text": "Resistanssi pysyy samana, mutta virta pysyy myös samana.",
+          "text": "Resistanssi pysyy samana, ja myös virta pysyy samana.",
           "feedback": "Jos resistanssi pysyy samana, kaksinkertainen jännite saa aikaan kaksinkertaisen virran, koska $I = U : R$. Virta ei siis pysy samana."
         }
       ],
@@ -471,13 +471,13 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "Pitkässä jatkojohdossa käytetään paksumpia kuparijohtimia kuin lyhyessä, vaikka laitteet olisivat samat. Selitä syy käyttämällä käsitteitä resistanssi ja resistiivisyys.",
       "criteria": [
-        "Totean, että johtimen resistanssi on $R = \\rho l : A$ ja kasvaa pituuden mukana.",
-        "Totean, että suurempi poikkipinta-ala pienentää resistanssia ja korvaa pituuden vaikutuksen.",
-        "Perustelen, miksi pitkän johtimen resistanssin pitää pysyä pienenä: muuten johtoon jää suurempi osa jännitteestä ja laitteelle vähemmän.",
-        "Mainitsen, että kuparin resistiivisyys on pieni, joten se on hyvä johdinaine."
+        "Totesin, että johtimen resistanssi on $R = \\rho l : A$ ja kasvaa pituuden mukana.",
+        "Totesin, että suurempi poikkipinta-ala pienentää resistanssia ja korvaa pituuden vaikutuksen.",
+        "Perustelin, miksi pitkän johtimen resistanssin pitää pysyä pienenä: muuten johtoon jää suurempi osa jännitteestä ja laitteelle vähemmän.",
+        "Mainitsin, että kuparin resistiivisyys on pieni, joten se on hyvä johdinaine."
       ],
       "model": "Johtimen resistanssi on $R = \\rho l : A$. Pitkässä jatkojohdossa johdinta on enemmän, joten samanpaksuisen johtimen resistanssi olisi suurempi: kaksi kertaa niin pitkällä johtimella on kaksinkertainen resistanssi. Johtimen resistanssin pitää pysyä pienenä, jotta jännitettä jää laitteelle eikä johtoon: samalla virralla jännitehäviö $U = RI$ johdossa on sitä suurempi, mitä suurempi johdon resistanssi on. Kun poikkipinta-alaa kasvatetaan samassa suhteessa kuin pituutta, resistanssi pysyy ennallaan. Johtimet tehdään kuparista, koska sen resistiivisyys $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ on metallien pienimpiä.",
       "optional": true

@@ -1,7 +1,7 @@
 ## fy6-11-L1-01
 **Annettu:** pallon varaus $q = 3{,}0 \cdot 10^{-9}\,\text{C}$, sähköinen voima $F = 1{,}2 \cdot 10^{-4}\,\text{N}$
 **Kysytty:** sähkökentän voimakkuus $E$ yksikössä $\text{N/C}$
-**Periaate:** Sähkökentän voimakkuus on voima, joka kohdistuu kohtaan tuotuun varaukseen, jaettuna tällä varauksella. Pallo on pieni, joten sen oletetaan mittaavan kenttää muuttamatta sitä.
+**Periaate:** Sähkökentän voimakkuus on voima, joka kohdistuu kohtaan tuotuun varaukseen, jaettuna tällä varauksella. Pallo on pieni, joten oletetaan, ettei se muuta mitattavaa kenttää.
 **Kaava:** $F = qE$, josta $E = \dfrac{F}{q}$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja varaus coulombeina.
 **Sijoitus:** $E = \dfrac{1{,}2 \cdot 10^{-4}\,\text{N}}{3{,}0 \cdot 10^{-9}\,\text{C}} = 4{,}0 \cdot 10^{4}\,\text{N/C}$
@@ -47,7 +47,7 @@
 **Muunnokset:** $120\,\mu\text{N} = 120 \cdot 10^{-6}\,\text{N}$ ja $4{,}0\,\text{nC} = 4{,}0 \cdot 10^{-9}\,\text{C}$.
 **Sijoitus:** $E = \dfrac{120 \cdot 10^{-6}\,\text{N}}{4{,}0 \cdot 10^{-9}\,\text{C}} = 3{,}0 \cdot 10^{4}\,\text{N/C}$
 **Vastaus:** $3{,}0 \cdot 10^{4}\,\text{N/C}$, kaksi merkitsevää numeroa, koska kuvaajasta luetaan ruudukon risteys, jossa voima on $120\,\mu\text{N}$ kahden merkitsevän numeron tarkkuudella.
-**Järkevyys:** Mittauspiste $(3{,}0\,\text{nC};\ 91\,\mu\text{N})$ antaa lähes saman arvon: $$\begin{aligned} &91\,\mu\text{N} : 3{,}0\,\text{nC} \\ &\approx 3{,}0 \cdot 10^{4}\,\text{N/C} \end{aligned}$$. Suora sovitettiin origon kautta, koska mallin $F = qE$ mukaan varaukseton pallo ei tunne homogeenisessa kentässä sähköistä voimaa, vaikka kenttä on olemassa.
+**Järkevyys:** Mittauspiste $(3{,}0\,\text{nC};\ 91\,\mu\text{N})$ antaa lähes saman arvon: $$\begin{aligned} &91\,\mu\text{N} : 3{,}0\,\text{nC} \\ &\approx 3{,}0 \cdot 10^{4}\,\text{N/C} \end{aligned}$$. Suora sovitettiin origon kautta, koska mallin $F = qE$ mukaan varauksettomaan palloon ei kohdistu homogeenisessa kentässä sähköistä voimaa, vaikka kenttä on olemassa.
 
 ## fy6-11-L1-09
 **Annettu:** levyjen etäisyys $d = 2{,}5\,\text{mm}$; ilman läpilyöntikestävyys MAFY-taulukosta (Eristeiden läpilyöntikestävyyksiä, ilma) $E = 3{,}0\,\text{kV/mm}$
@@ -175,7 +175,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 ## fy6-11-L2-05
 **Annettu:** Esimerkkiaineisto: testivaraus $q = 5{,}0\,\text{nC}$ ja voimat $F$ etäisyyksillä $d = 2{,}0\,\text{cm}$, $3{,}0\,\text{cm}$, $4{,}0\,\text{cm}$, $5{,}0\,\text{cm}$, $6{,}0\,\text{cm}$ ja $8{,}0\,\text{cm}$; jännite pidetään vakiona
 **Kysytty:** a) $E$ jokaisella etäisyydellä, b) tulo $E \cdot d$ ja sen keskiarvo, c) mitä tulos osoittaa; vastauslaatikkoon keskiarvo voltteina
-**Periaate:** Testivarauksen mittaama kenttä on $E = F : q$. Jos $E = U : d$ ja $U$ on vakio, tulon $E \cdot d$ pitää olla kaikilla etäisyyksillä sama ja yhtä suuri kuin jännite. Mittauksessa tulot vaihtelevat hieman satunnaisvaihtelun takia.
+**Periaate:** Testivarauksella mitattu sähkökentän voimakkuus on $E = F : q$. Jos $E = U : d$ ja $U$ on vakio, tulon $E \cdot d$ pitää olla kaikilla etäisyyksillä sama ja yhtä suuri kuin jännite. Mittauksessa tulot vaihtelevat hieman satunnaisvaihtelun takia.
 **Kaava:** $E = \dfrac{F}{q}$ ja $U = E \cdot d$
 **Muunnokset:** $q = 5{,}0 \cdot 10^{-9}\,\text{C}$, $F = 102\,\mu\text{N} = 102 \cdot 10^{-6}\,\text{N}$ ja niin edelleen; $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ ja niin edelleen.
 **Sijoitus:** a) $E = F : q$ antaa etäisyyksillä $2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$ kentät $2{,}04 \cdot 10^{4}$; $1{,}31 \cdot 10^{4}$; $1{,}02 \cdot 10^{4}$; $7{,}8 \cdot 10^{3}$; $6{,}8 \cdot 10^{3}$ ja $4{,}92 \cdot 10^{3}\,\text{N/C}$. b) Tulot $E \cdot d$ ovat samassa järjestyksessä $408\,\text{V}$, $393\,\text{V}$, $408\,\text{V}$, $390\,\text{V}$, $408\,\text{V}$ ja $394\,\text{V}$. Tulojen summa on $2401\,\text{V}$, joten keskiarvo on $2401\,\text{V} : 6 = 400\,\text{V}$.

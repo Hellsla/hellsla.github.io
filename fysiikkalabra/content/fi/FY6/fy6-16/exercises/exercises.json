@@ -154,7 +154,7 @@
       "id": "fy6-16-L2-05",
       "level": 2,
       "core": true,
-      "text": "Taulukossa on omakotitalon sähköteho tunneittain illalla ennen latausasemaa (esimerkkiaineisto).\n\nTalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$, ja talon kuormat jakautuvat tasan kolmelle vaiheelle. Perhe suunnittelee kolmivaiheista latausasemaa, joka ottaa jokaisesta vaihejohtimesta yhtä suuren virran. Vaihejännite on $230\\,\\text{V}$. Oletetaan, että talon teho pysyy kunkin tunnin ajan taulukon arvossa.\n\na) Mikä on talon huipputeho ja mihin aikaan se esiintyy?\n\nb) Kuinka suuri latausteho asemalla saa olla huipputehon aikana, jotta pääsulakkeiden virta ei ylity?\n\nc) Perustele taulukon avulla, milloin asema voi käyttää $11\\,\\text{kW}$:n tehoa ilman kuormanhallintaa.\n\nVastauskenttään tulee kohdan b) tulos kilowatteina.",
+      "text": "Taulukossa on omakotitalon sähköteho tunneittain illalla ennen latausasemaa (esimerkkiaineisto).\n\nTalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$, ja talon kuormat jakautuvat tasan kolmelle vaiheelle. Perhe suunnittelee kolmivaiheista latausasemaa, joka ottaa jokaisesta vaihejohtimesta yhtä suuren virran. Vaihejännite on $230\\,\\text{V}$. Oletetaan, että talon teho pysyy kunkin tunnin ajan taulukon arvossa.\n\na) Mikä on talon huipputeho ja mihin aikaan se esiintyy?\n\nb) Kuinka suuri latausteho asemalla saa olla huipputehon aikana, jotta pääsulakkeiden virta ei ylity?\n\nc) Perustele taulukon avulla, milloin asema voi käyttää $11\\,\\text{kW}$:n tehoa ilman kuormanhallintaa.\n\nKirjoita vastauslaatikkoon kohdan b) tulos kilowatteina.",
       "kind": [
         "data",
         "reasoning"
@@ -195,7 +195,7 @@
     {
       "id": "fy6-16-L2-06",
       "level": 2,
-      "text": "Opiskelija laskee, kuinka kauan akun lataus kestää.\n\nTehtävä: auton akun energia on $60\\,\\text{kWh}$, ja se ladataan varaustasosta $20\\,\\%$ tasoon $80\\,\\%$. Yksivaiheinen asema ottaa verkosta tehon $7{,}4\\,\\text{kW}$, ja latauksen hyötysuhde on $92\\,\\%$.\n\nOpiskelijan ratkaisu: ”$t = \\dfrac{W}{P} = \\dfrac{60\\,\\text{kWh}}{7{,}4\\,\\text{kW}} \\approx 8{,}1\\,\\text{h}$”.\n\na) Nimeä kaksi virhettä opiskelijan ratkaisussa.\n\nb) Laske oikea latausaika tunteina.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Opiskelija laskee, kuinka kauan akun lataus kestää.\n\nTehtävä: auton akun energia on $60\\,\\text{kWh}$, ja se ladataan varaustasosta $20\\,\\%$ tasoon $80\\,\\%$. Yksivaiheinen asema ottaa verkosta tehon $7{,}4\\,\\text{kW}$, ja latauksen hyötysuhde on $92\\,\\%$.\n\nOpiskelijan ratkaisu: ”$t = \\dfrac{W}{P} = \\dfrac{60\\,\\text{kWh}}{7{,}4\\,\\text{kW}} \\approx 8{,}1\\,\\text{h}$”.\n\na) Nimeä kaksi virhettä opiskelijan ratkaisussa.\n\nb) Laske oikea latausaika tunteina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "error"
       ],
@@ -203,14 +203,14 @@
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 8.108, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."},
+        {"value": 8.108, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske latausaika uudelleen."},
         {"value": 4.865, "feedback": "Hyötysuhde ei ole mukana. Ottaako asema verkosta enemmän vai vähemmän energiaa kuin akkuun varastoituu?"}
       ]
     },
     {
       "id": "fy6-16-L2-07",
       "level": 2,
-      "text": "Latausaseman verkosta ottama teho mitattiin yhden latauksen aikana puolen tunnin välein. Mittaus on taulukossa (esimerkkiaineisto). Teho pysyy aluksi lähes vakiona ja pienenee, kun akku täyttyy.\n\na) Piirrä $(t, P)$-kuvaaja ja laske verkosta otettu energia mittausjakson $0\\text{–}3{,}0\\,\\text{h}$ aikana kuvaajan alle jäävänä pinta-alana. Käytä pisteitä yhdistäviä suoria, jolloin pinta-ala jakautuu puolen tunnin mittaisiin puolisuunnikkaisiin.\n\nb) Laske keskiteho tämän mittausjakson ajalta.\n\nVastauskenttään tulee kohdan a) tulos kilowattitunteina.",
+      "text": "Latausaseman verkosta ottama teho mitattiin yhden latauksen aikana puolen tunnin välein. Mittaus on taulukossa (esimerkkiaineisto). Teho pysyy aluksi lähes vakiona ja pienenee, kun akku täyttyy.\n\na) Piirrä $(t, P)$-kuvaaja ja laske verkosta otettu energia mittausjakson $0\\text{–}3{,}0\\,\\text{h}$ aikana kuvaajan alle jäävänä pinta-alana. Käytä pisteitä yhdistäviä suoria, jolloin pinta-ala jakautuu puolen tunnin mittaisiin puolisuunnikkaisiin.\n\nb) Laske keskiteho tämän mittausjakson ajalta.\n\nKirjoita vastauslaatikkoon kohdan a) tulos kilowattitunteina.",
       "kind": [
         "data",
         "graph"
@@ -339,7 +339,7 @@
     {
       "id": "fy6-16-L3-04",
       "level": 3,
-      "text": "Perhe harkitsee bensiiniauton vaihtamista sähköautoon. Taulukossa on perheen ajamat kuukausimatkat viime vuonna (esimerkkiaineisto).\n\nSähköauto kuluttaa akusta $16{,}0\\,\\text{kWh}$ sadalla kilometrillä, ja latauksen hyötysuhde on $90{,}0\\,\\%$. Kotilatauksen hinta on siirtoineen $15\\,\\text{snt/kWh}$. Bensiiniauto kuluttaa $6{,}50\\,\\textsf{l}$ sadalla kilometrillä, ja bensiinin hinta on $1{,}85\\,\\text{€/}\\textsf{l}$ (esimerkkihinta).\n\na) Laske perheen vuosittainen ajomatka taulukosta.\n\nb) Kuinka paljon suuremmat bensiiniauton käyttökustannukset ovat vuodessa kuin kotona ladattavan sähköauton?\n\nc) Olisiko sähköauto edelleen edullisempi, jos kaikki lataus tehtäisiin julkisella pikalatauksella hintaan $0{,}45\\,\\text{€/kWh}$? Perustele laskemalla.\n\nVastauskenttään tulee kohdan b) tulos euroina.",
+      "text": "Perhe harkitsee bensiiniauton vaihtamista sähköautoon. Taulukossa on perheen ajamat kuukausimatkat viime vuonna (esimerkkiaineisto).\n\nSähköauto kuluttaa akusta $16{,}0\\,\\text{kWh}$ sadalla kilometrillä, ja latauksen hyötysuhde on $90{,}0\\,\\%$. Kotilatauksen hinta on siirtoineen $15\\,\\text{snt/kWh}$. Bensiiniauto kuluttaa $6{,}50\\,\\textsf{l}$ sadalla kilometrillä, ja bensiinin hinta on $1{,}85\\,\\text{€/}\\textsf{l}$ (esimerkkihinta).\n\na) Laske perheen vuosittainen ajomatka taulukosta.\n\nb) Kuinka paljon suuremmat bensiiniauton käyttökustannukset ovat vuodessa kuin kotona ladattavan sähköauton?\n\nc) Olisiko sähköauto edelleen edullisempi, jos kaikki lataus tehtäisiin julkisella pikalatauksella hintaan $0{,}45\\,\\text{€/kWh}$? Perustele laskemalla.\n\nKirjoita vastauslaatikkoon kohdan b) tulos euroina.",
       "kind": [
         "data",
         "model"
@@ -398,7 +398,7 @@
     {
       "id": "fy6-16-L3-05",
       "level": 3,
-      "text": "Omakotitalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$. Illan ruuhka-aikaan päällä ovat kiuas $6{,}0\\,\\text{kW}$, uuni ja liesi yhteensä $3{,}3\\,\\text{kW}$, astianpesukone $1{,}8\\,\\text{kW}$ sekä valaistus ja viihde-elektroniikka $0{,}90\\,\\text{kW}$ (esimerkkiaineisto). Oletetaan, että nämä kuormat jakautuvat tasan kolmelle vaiheelle. Vaihejännite on $230\\,\\text{V}$.\n\nPerhe asentaa yksivaiheisen latausaseman yhteen vaiheeseen. Asema on $30\\,\\text{m}$ pitkän kaapelin päässä, ja kaapelin kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Virta kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$.\n\na) Laske talon kuormien yhteinen virta yhdessä vaihejohtimessa.\n\nb) Kuinka suuren virran asema saa enintään ottaa ruuhka-aikaan siitä vaiheesta, johon se on kytketty?\n\nc) Laske kaapelin lämpenemisteho tällä virralla ja virralla $16\\,\\text{A}$. Perustele laskun avulla, miksi latausvirtaa kannattaa rajoittaa illalla.\n\nVastauskenttään tulee kohdan b) tulos ampeereina.",
+      "text": "Omakotitalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$. Illan ruuhka-aikaan päällä ovat kiuas $6{,}0\\,\\text{kW}$, uuni ja liesi yhteensä $3{,}3\\,\\text{kW}$, astianpesukone $1{,}8\\,\\text{kW}$ sekä valaistus ja viihde-elektroniikka $0{,}90\\,\\text{kW}$ (esimerkkiaineisto). Oletetaan, että nämä kuormat jakautuvat tasan kolmelle vaiheelle. Vaihejännite on $230\\,\\text{V}$.\n\nPerhe asentaa yksivaiheisen latausaseman yhteen vaiheeseen. Asema on $30\\,\\text{m}$ pitkän kaapelin päässä, ja kaapelin kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Virta kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$.\n\na) Laske talon kuormien yhteinen virta yhdessä vaihejohtimessa.\n\nb) Kuinka suuren virran asema saa enintään ottaa ruuhka-aikaan siitä vaiheesta, johon se on kytketty?\n\nc) Laske kaapelin lämpenemisteho tällä virralla ja virralla $16\\,\\text{A}$. Perustele laskun avulla, miksi latausvirtaa kannattaa rajoittaa illalla.\n\nKirjoita vastauslaatikkoon kohdan b) tulos ampeereina.",
       "kind": [
         "model",
         "reasoning"

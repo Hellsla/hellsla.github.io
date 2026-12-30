@@ -139,7 +139,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Katso, kumman vastuksen yli johdon potentiaali nollakohdasta mitataan."}
+        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumpi vastus on nollakohdan ja kysytyn johtimen välissä?"}
       ]
     },
     {
@@ -363,7 +363,7 @@
       "unit": "Ω",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 71.43, "feedback": "Tämä on rinnankytkennän yhteinen resistanssi. Mikä on kuorman resistanssi, jos R₂ on sen rinnalla?"}
+        {"value": 71.43, "feedback": "Tämä on rinnankytkennän kokonaisresistanssi. Mikä on kuorman resistanssi, jos R₂ on sen rinnalla?"}
       ],
       "data": {
         "caption": "Pisteen $P$ potentiaali eri kuormilla",

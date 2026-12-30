@@ -5,6 +5,6 @@
   },
   {
     "q": "Kuparilangan pituus puolitetaan ja sen poikkipinta-ala kaksinkertaistetaan. Miten langan resistanssi muuttuu?",
-    "a": "Resistanssi pienenee neljäsosaan, koska $R = \\rho l : A$: puolet pienempi pituus puolittaa resistanssin ja kaksinkertainen poikkipinta-ala puolittaa sen uudelleen."
+    "a": "Resistanssi pienenee neljäsosaan, koska $R = \\rho l : A$: pituuden puolittuminen puolittaa resistanssin, ja poikkipinta-alan kaksinkertaistuminen puolittaa sen uudelleen."
   }
 ]

@@ -415,7 +415,7 @@
   {
    "type": "pohdi",
    "id": "kolme",
-   "title": "Mikä on kokonaisvoima keskimmäiseen?",
+   "title": "Mikä on keskimmäiseen varaukseen vaikuttava kokonaisvoima?",
    "cols": "c46",
    "left": [
     {

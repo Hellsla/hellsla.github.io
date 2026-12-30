@@ -162,7 +162,7 @@
           },
           {
             "value": 95.826087,
-            "feedback": "Laskit kaikkien laitteiden tehon yhden $230\\,\\text{V}$:n vaiheen kautta. Kolmivaiheiset laitteet jakavat tehonsa kolmeen vaihejohtimeen, joten niiden virta yhdessä vaiheessa on $P : (3U)$."
+            "feedback": "Laskit virran niin kuin kaikkien laitteiden teho tulisi yhdestä $230\\,\\text{V}$:n vaiheesta. Kolmivaiheiset laitteet jakavat tehonsa kolmeen vaihejohtimeen, joten niiden virta yhdessä vaiheessa on $P : (3U)$."
           }
         ],
         "solution": "**Annettu:** kiuas $P_\\text{k} = 9{,}0\\,\\text{kW}$ ja latausasema $P_\\text{a} = 11\\,\\text{kW}$ kolmessa vaiheessa, vedenkeitin $P_\\text{v} = 2{,}0\\,\\text{kW}$ vaiheessa $\\text{L}_1$, $U = 230\\,\\text{V}$\n\n**Kysytty:** vaihejohtimen $\\text{L}_1$ virta $I_1$ ampeereina\n\n**Periaate:** Kolmivaiheinen laite ottaa jokaisesta vaiheesta saman virran, joten sen teho on $P = 3UI$; yksivaiheisen laitteen teho on $P = UI$. Kaikki laitteet saavat virtansa saman vaihejohtimen kautta, joten virrat lasketaan yhteen (luku *Kirchhoffin lait ja potentiaali virtapiirissä*).\n\n**Kaava:** $I_1 = \\dfrac{P_\\text{k}}{3U} + \\dfrac{P_\\text{a}}{3U} + \\dfrac{P_\\text{v}}{U}$\n\n**Muunnokset:** $P_\\text{k} = 9000\\,\\text{W}$, $P_\\text{a} = 11\\,000\\,\\text{W}$ ja $P_\\text{v} = 2000\\,\\text{W}$; $3U = 690\\,\\text{V}$\n\n**Sijoitus:** $$\\begin{aligned} I_1 &= \\dfrac{9000\\,\\text{W}}{690\\,\\text{V}} + \\dfrac{11\\,000\\,\\text{W}}{690\\,\\text{V}} \\\\ &+ \\dfrac{2000\\,\\text{W}}{230\\,\\text{V}} \\\\ &= 13{,}04\\,\\text{A} + 15{,}94\\,\\text{A} + 8{,}70\\,\\text{A} \\\\ &= 37{,}7\\,\\text{A} \\end{aligned}$$\n\n**Vastaus:** $38\\,\\text{A}$, kaksi merkitsevää numeroa kuten tehoissa $9{,}0\\,\\text{kW}$ ja $11\\,\\text{kW}$.\n\n**Järkevyys:** Kiuas ja asema ottavat yhdessä $20\\,\\text{kW}$ kolmesta vaiheesta, noin $6{,}7\\,\\text{kW}$ vaihetta kohti eli noin $29\\,\\text{A}$, ja keitin lisää noin $9\\,\\text{A}$. Virta on noin puolitoistakertainen pääsulakkeen nimellisvirtaan $25\\,\\text{A}$ verrattuna, joten ilman kuormanhallintaa sulake voisi palaa."
@@ -176,10 +176,10 @@
       "prompt": "Kirjoita laskujesi perusteella: millä tavalla auto kannattaa ladata kotona, jotta lataus mahtuu yöhön? Mitä pääsulakkeille tapahtuu, jos auto latautuu täydellä teholla saunan lämmetessä, ja miten ongelma ratkaistaan?",
       "model": "Pistorasiasta virralla $8\\,\\text{A}$ teho on vain noin $1{,}8\\,\\text{kW}$, ja $40\\,\\text{kWh}$ vie häviöineen noin $26\\,\\text{h}$, joten se ei mahdu yöhön. Yksivaiheinen $16\\,\\text{A}$:n asema lataa noin $3{,}7\\,\\text{kW}$:n teholla noin $12\\,\\text{h}$, kolmivaiheinen kolminkertaisella teholla noin $4\\,\\text{h}$. Kun kiuas ($13{,}0\\,\\text{A}$ vaihetta kohti) ja asema ($16\\,\\text{A}$ vaihetta kohti) ovat päällä yhtä aikaa, jokaisessa vaiheessa kulkee $29{,}0\\,\\text{A}$ ja keittimen vaiheessa $37{,}7\\,\\text{A}$, yli pääsulakkeen $25\\,\\text{A}$:n. Pitkään jatkuessa pääsulake voi palaa. Kuormanhallinta pienentää latausvirran $11\\,\\text{A}$:iin saunan ajaksi. Jos vedenkeitin on samaan aikaan päällä, lataus keskeytyy hetkeksi. Luvut ovat keksityn esimerkkiaineiston laskettuja arvoja.",
       "criteria": [
-        "Vastaus vertaa latausaikoja ja perustelee niillä, miksi pistorasialataus ei mahdu yöhön.",
-        "Vastaus selittää, että kolmivaiheinen asema lataa kolminkertaisella teholla, koska jokainen vaihe siirtää tehon $UI$.",
-        "Vastauksessa on laskettu tai arvioitu saman vaiheen virtojen summa ja verrattu sitä pääsulakkeen kokoon.",
-        "Vastaus nimeää ratkaisuksi latausvirran pienentämisen tai latauksen ajoittamisen, kuten kuormanhallinnan."
+        "Vertasin latausaikoja ja perustelin niillä, miksi pistorasialataus ei mahdu yöhön.",
+        "Selitin, että kolmivaiheinen asema lataa kolminkertaisella teholla, koska jokainen vaihe siirtää tehon $UI$.",
+        "Laskin tai arvioin saman vaiheen virtojen summan ja vertasin sitä pääsulakkeen kokoon.",
+        "Nimesin ratkaisuksi latausvirran pienentämisen tai latauksen ajoittamisen, kuten kuormanhallinnan."
       ]
     },
     {
@@ -279,7 +279,7 @@
         },
         {
           "text": "Oma ryhmä nopeuttaa latausta, koska virta ei jakaudu muiden pistorasioiden kanssa samaan johtoon.",
-          "feedback": "Ryhmä ei sinänsä nosta latausvirtaa: latausteho määräytyy aseman asetuksista ja vaiheiden määrästä. Oma ryhmä on turvallisuusratkaisu: johto ja sulake mitoitetaan pitkälle suurelle kuormalle, eikä samaan johtoon tule muita kuormia."
+          "feedback": "Ryhmä ei sinänsä nosta latausvirtaa: latausteho määräytyy aseman asetuksista ja vaiheiden määrästä. Oma ryhmä on turvallisuusratkaisu: johto ja sulake mitoitetaan pitkäkestoiselle suurelle kuormalle, eikä samaan johtoon tule muita kuormia."
         },
         {
           "text": "Vikavirtasuoja estää pääsulakkeen palamisen, kun kiuas ja auto ovat päällä samaan aikaan.",
@@ -322,9 +322,9 @@
       "prompt": "Naapuri lataa autoaan $10\\,\\text{A}$:n virralla kelalla olevan jatkojohdon kautta vanhasta pistorasiasta koko yön. Selitä Joulen lain avulla, mitkä kohdat kuumenevat ja miksi, ja miten lataus kannattaisi järjestää turvallisesti.",
       "model": "Joulen lain mukaan johtoon ja liitokseen tulee teho $RI^2$, ja sähköenergia muuttuu niiden sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Kelalla olevan $25\\,\\text{m}$:n jatkojohdon resistanssi on noin $0{,}57\\,\\Omega$, joten virralla $10\\,\\text{A}$ siihen tulee noin $57\\,\\text{W}$. Kelalta siirtyy energiaa lämpönä ympäristöön huonosti, joten johto kuumenee ja eriste vanhenee. Vanhan pistorasian löystyneen liitoksen kosketusresistanssi voi olla esimerkiksi $0{,}10\\,\\Omega$, jolloin pieneen kohtaan keskittyy $10\\,\\text{W}$ koko yön. Lämpenemisteho kasvaa virran neliössä. Turvallisinta on asentaa latausasema, jolla on oma ryhmä ja vikavirtasuoja; jos on pakko käyttää pistorasiaa, latausvirta pidetään pienenä eikä jatkojohtoa käytetä.",
       "criteria": [
-        "Vastauksessa käytetään Joulen lakia $P = RI^2$ ja kerrotaan, että sähköenergia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
-        "Vastaus selittää, miksi kelattu johto kuumenee: kelalta siirtyy huonosti lämpöä ympäristöön.",
-        "Vastaus selittää, miksi löystynyt liitos on vaarallinen: teho keskittyy pieneen kohtaan pitkäksi aikaa.",
+        "Käytin Joulen lakia $P = RI^2$ ja kerroin, että sähköenergia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+        "Selitin, miksi kelattu johto kuumenee: kelalta siirtyy huonosti lämpöä ympäristöön.",
+        "Selitin, miksi löystynyt liitos on vaarallinen: teho keskittyy pieneen kohtaan pitkäksi aikaa.",
         "Vastaus ehdottaa turvallisen ratkaisun, kuten latausaseman omalla ryhmällä ja vikavirtasuojalla."
       ]
     },

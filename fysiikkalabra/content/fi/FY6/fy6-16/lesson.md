@@ -24,7 +24,7 @@ Vain $85\,\%$ verkosta otetusta energiasta varastoituu akkuun. Loput $15\,\%$ mu
 ### Yksi vaihe vai kolme
 Suomalaiseen omakotitaloon tulee yleensä **kolmivaihesähkö**: kolme vaihejohdinta $\text{L}_1$, $\text{L}_2$ ja $\text{L}_3$ sekä nollajohdin $\text{N}$. Jokaisen vaihejohtimen ja nollajohtimen välillä on jännite $230\,\text{V}$. Tavallinen pistorasia ja vedenkeitin käyttävät yhtä vaihetta, kiuas ja latausasema yleensä kaikkia kolmea. Kun laite ottaa jokaisesta vaihejohtimesta saman virran $I$, jokainen vaihe siirtää tehon $UI$, ja kokonaisteho on kolminkertainen. Vaihejohtimien välinen jännite on $400\,\text{V}$, mutta sitä ei tässä tarvita.
 
-Laitteen virta saadaan tehosta kuten luvussa *Sähköenergia kotona*: yhdessä vaiheessa $I = P : U$. Tavallisesta pistorasiasta ladattaessa latauskaapeli rajoittaa virran yleensä noin $8\,\text{A}$:iin, jolloin teho on $230\,\text{V} \cdot 8\,\text{A} \approx 1{,}8\,\text{kW}$. Yksivaiheinen latausasema, jonka virta on $16\,\text{A}$, lataa teholla noin $3{,}7\,\text{kW}$, ja kolmivaiheinen samalla virralla kolminkertaisella teholla, noin $11\,\text{kW}$. Tämä edellyttää, että auton oma laturi osaa ottaa virran kaikista kolmesta vaiheesta. Sama $40\,\text{kWh}$:n lataus kestää pistorasiasta yli vuorokauden, kun latauksen häviöt otetaan huomioon, kolmivaiheisella asemalla noin neljä tuntia.
+Laitteen virta saadaan tehosta kuten luvussa *Sähköenergia kotona*: yhdessä vaiheessa $I = P : U$. Tavallisesta pistorasiasta ladattaessa latauskaapeli rajoittaa virran yleensä noin $8\,\text{A}$:iin, jolloin teho on $230\,\text{V} \cdot 8\,\text{A} \approx 1{,}8\,\text{kW}$. Yksivaiheinen latausasema, jonka virta on $16\,\text{A}$, lataa noin $3{,}7\,\text{kW}$:n teholla, ja kolmivaiheinen samalla virralla kolminkertaisella teholla, noin $11\,\text{kW}$. Tämä edellyttää, että auton oma laturi osaa ottaa virran kaikista kolmesta vaiheesta. Sama $40\,\text{kWh}$:n lataus kestää pistorasiasta yli vuorokauden, kun latauksen häviöt otetaan huomioon, kolmivaiheisella asemalla noin neljä tuntia.
 
 ```pysahdy
 Kolmivaiheisen latausaseman teho on $6{,}9\,\text{kW}$ ja vaihejännite $230\,\text{V}$. Kuinka suuri on virta jokaisessa vaihejohtimessa?
@@ -289,7 +289,7 @@ Kysytään latausaikaa $t$ ja kustannusta $K$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Arvio: noin $40\,\text{kWh}$ noin $10\,\text{kW}$:n teholla kestää noin $4\,\text{h}$. Ilman häviöitä lataus kestäisi $38{,}4\,\text{kWh} : 11{,}04\,\text{kW} \approx 3{,}5\,\text{h}$, joten häviöt pidentävät sitä, kuten pitääkin. Hinta vastaa noin $210\,\text{km}$:n ajoa, noin $3\,\text{€}$ sadalta kilometriltä, ja lataus mahtuu hyvin yhteen yöhön.
+**Järkevyys.** Arvio: noin $40\,\text{kWh}$:n lataus noin $10\,\text{kW}$:n teholla kestää noin $4\,\text{h}$. Ilman häviöitä lataus kestäisi $38{,}4\,\text{kWh} : 11{,}04\,\text{kW} \approx 3{,}5\,\text{h}$, joten häviöt pidentävät sitä, kuten pitääkin. Hinta vastaa noin $210\,\text{km}$:n ajoa, noin $3\,\text{€}$ sadalta kilometriltä, ja lataus mahtuu hyvin yhteen yöhön.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että kun sulake palaa toistuvasti, sen tilalle voi vaihtaa suuremman. Sulake ei kuitenkaan suojaa laitetta vaan johtoa: sen koko on valittu niin, että johto ei kuumene vaarallisesti. Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä. Oikea ratkaisu on oma ryhmä, kuten latausasemalle, tai kuormien vuorottelu.

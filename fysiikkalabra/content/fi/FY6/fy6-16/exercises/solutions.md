@@ -62,7 +62,7 @@
 ## fy6-16-L2-02
 **Annettu:** $U = 230\,\text{V}$, $I = 16\,\text{A}$, yksi vaihe, akun energia $60\,\text{kWh}$, varaustaso $20\,\% \to 80\,\%$, $\eta = 90\,\%$
 **Kysytty:** latausaika $t$ tunteina
-**Periaate:** Akkuun pitää siirtää $60\,\%$ sen energiasta. Teho on vakio, joten verkosta otettu energia on teho kertaa aika, ja akkuun siitä varastoituu hyötysuhteen osuus. Yksivaiheisen aseman teho on jännite kertaa virta.
+**Periaate:** Akkuun pitää siirtää $60\,\%$ sen energiasta. Teho on vakio, joten verkosta otettu energia on teho kertaa aika, ja akkuun siitä varastoituu hyötysuhteen mukainen osuus. Yksivaiheisen aseman teho on jännite kertaa virta.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{W_\text{akku}}{W_\text{verkko}} \\ W_\text{verkko} &= Pt \\ P &= UI \\ W_\text{akku} &= \eta U I t \\ t &= \dfrac{W_\text{akku}}{\eta U I} \end{aligned}$$
 **Muunnokset:** $W_\text{akku} = (0{,}80 - 0{,}20) \cdot 60\,\text{kWh} = 36\,\text{kWh}$; $UI = 230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W} = 3{,}68\,\text{kW}$; $\eta = 0{,}90$
 **Sijoitus:** $t = \dfrac{36\,\text{kWh}}{0{,}90 \cdot 3{,}68\,\text{kW}} = \dfrac{36\,\text{kWh}}{3{,}312\,\text{kW}} = 10{,}87\,\text{h}$
@@ -107,7 +107,7 @@
 **Muunnokset:** Ei tarvita: ampeerit supistuvat. Kasvu muunnetaan prosenteiksi kertomalla sadalla.
 **Sijoitus:** $\dfrac{P_2}{P_1} = \left(\dfrac{16\,\text{A}}{10\,\text{A}}\right)^2 = 1{,}6^2 = 2{,}56$, joten kasvu on $2{,}56 - 1 = 1{,}56 = 156\,\%$
 **Vastaus:** $1{,}6 \cdot 10^{2}\,\%$ (laskettu $156\,\%$), kaksi merkitsevää numeroa kuten virroissa $10\,\text{A}$ ja $16\,\text{A}$.
-**Järkevyys:** Virta kasvaa $60\,\%$, mutta teho yli kaksinkertaistuu, koska virta on neliössä. Jos virta kaksinkertaistuisi, teho nelinkertaistuisi eli kasvaisi $300\,\%$; $156\,\%$ on sopivasti $60\,\%$:n ja $300\,\%$:n välissä.
+**Järkevyys:** Virta kasvaa $60\,\%$, mutta teho yli kaksinkertaistuu, koska teho on verrannollinen virran neliöön. Jos virta kaksinkertaistuisi, teho nelinkertaistuisi eli kasvaisi $300\,\%$; $156\,\%$ on sopivasti $60\,\%$:n ja $300\,\%$:n välissä.
 
 ## fy6-16-L3-03
 **Annettu:** akkuun varastoitava energia $W_\text{akku} = 40\,\text{kWh}$, aika kello $22.00\text{–}7.00$, $\eta = 90\,\%$, kolme vaihetta, $U = 230\,\text{V}$

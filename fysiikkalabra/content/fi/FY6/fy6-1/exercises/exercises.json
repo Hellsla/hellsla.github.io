@@ -55,7 +55,7 @@
    "choices": [
     {
      "text": "Sovittu virran suunta on plusnavasta miinusnapaan, ja elektronit liikkuvat piirissä vastakkaiseen suuntaan.",
-     "feedback": "Oikein: virran suunta on sovittu ennen elektronin löytymistä niin, että virta kulkee ulkoisessa piirissä plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat vastakkaiseen suuntaan, miinusnavasta plusnapaan.",
+     "feedback": "Oikein: virran suunta sovittiin ennen elektronin löytämistä niin, että virta kulkee ulkoisessa piirissä plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat vastakkaiseen suuntaan, miinusnavasta plusnapaan.",
      "correct": true
     },
     {
@@ -64,7 +64,7 @@
     },
     {
      "text": "Virta kulkee lampulle asti ja kuluu siinä loppuun, joten lampun jälkeen johdossa ei kulje virtaa.",
-     "feedback": "Virta ei kulu lampussa. Varaus kiertää suljetussa piirissä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lampussa muuttuu energia valoksi ja sisäenergiaksi, ei varaus."
+     "feedback": "Virta ei kulu lampussa. Varaus kiertää suljetussa piirissä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lampussa energia muuttuu valoksi ja sisäenergiaksi, mutta varaus ei muutu."
     },
     {
      "text": "Elektronit kulkevat miinusnavasta valon nopeudella lamppuun, joten lamppu syttyy vasta niiden saavuttua.",
@@ -227,7 +227,7 @@
   {
    "id": "fy6-1-L2-05",
    "level": 2,
-   "text": "Taulukossa on esimerkkiaineisto. Lamppu on kytketty lähes tyhjään paristoon, ja lampun läpi kulkeva virta pienenee ajan kuluessa. Virta on mitattu $10\\,\\text{s}$:n välein.\n\na) Arvioi lampun läpi kulkenut varaus $60\\,\\text{s}$:n aikana olettamalla, että virta muuttuu kullakin $10\\,\\text{s}$:n välillä tasaisesti. Välin keskivirta on silloin välin päiden virtojen keskiarvo.\n\nb) Laske virran keskiarvo koko $60\\,\\text{s}$:n ajalta.\n\nc) Lampun jälkeiseen johtoon kytketään toinen virtamittari. Mitä se näyttää hetkellä $30\\,\\text{s}$, ja miksi?\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+   "text": "Taulukossa on esimerkkiaineisto. Lamppu on kytketty lähes tyhjään paristoon, ja lampun läpi kulkeva virta pienenee ajan kuluessa. Virta on mitattu $10\\,\\text{s}$:n välein.\n\na) Arvioi, kuinka suuri varaus kulkee lampun läpi $60\\,\\text{s}$:n aikana. Oleta, että virta muuttuu kullakin $10\\,\\text{s}$:n välillä tasaisesti. Välin keskivirta on silloin välin päiden virtojen keskiarvo.\n\nb) Laske virran keskiarvo koko $60\\,\\text{s}$:n ajalta.\n\nc) Lampun jälkeiseen johtoon kytketään toinen virtamittari. Mitä se näyttää hetkellä $30\\,\\text{s}$, ja miksi?\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
    "kind": [
     "data",
     "reasoning"
@@ -276,12 +276,12 @@
   {
    "id": "fy6-1-L2-06",
    "level": 2,
-   "text": "Opiskelija kokoaa kaksi piiriä, joissa kummassakin on $1{,}5\\,\\text{V}$:n paristo ja lamppu.\n\nPiirissä A pariston plusnapa on yhdistetty johdolla lampun toiseen kantaan. Lampun toinen kanta ja pariston miinusnapa eivät ole yhteydessä mihinkään. Opiskelija sanoo: ”Virta kulkee plusnavasta lamppuun ja kuluu siinä loppuun, joten toista johtoa ei tarvita.”\n\nPiirissä B paristo, kytkin ja lamppu ovat yhdessä suljetussa silmukassa, ja kytkin on suljettu. Lisäksi lampun molempiin kantoihin on liitetty paksu johto, joka ohittaa lampun.\n\na) Palaako lamppu piirissä A? Selitä opiskelijan päättelyn virhe.\n\nb) Palaako lamppu piirissä B? Perustele, minne virta kulkee.\n\nc) Kuinka piiri A korjataan niin, että lamppu palaa?",
+   "text": "Opiskelija kokoaa kaksi piiriä, joissa kummassakin on $1{,}5\\,\\text{V}$:n paristo ja lamppu.\n\nPiirissä A pariston plusnapa on yhdistetty johdolla lampun toiseen napaan. Lampun toinen napa ja pariston miinusnapa eivät ole yhteydessä mihinkään. Opiskelija sanoo: ”Virta kulkee plusnavasta lamppuun ja kuluu siinä loppuun, joten toista johtoa ei tarvita.”\n\nPiirissä B paristo, kytkin ja lamppu ovat yhdessä suljetussa silmukassa, ja kytkin on suljettu. Lisäksi lampun navat on yhdistetty toisiinsa paksulla johdolla, joka ohittaa lampun.\n\na) Palaako lamppu piirissä A? Selitä opiskelijan päättelyn virhe.\n\nb) Palaako lamppu piirissä B? Perustele, minne virta kulkee.\n\nc) Kuinka piiri A korjataan niin, että lamppu palaa?",
    "kind": [
     "error",
     "concept"
    ],
-   "answer": "A: lamppu ei pala, koska silmukka ei ole suljettu eikä varaus pääse kiertämään; virta ei kulu lampussa, vaan se vaatii suljetun silmukan. B: lamppu ei pala, koska virta kulkee lampun ohittavan johdon kautta. A korjataan yhdistämällä lampun toinen kanta pariston miinusnapaan.",
+   "answer": "A: lamppu ei pala, koska silmukka ei ole suljettu eikä varaus pääse kiertämään; virta ei kulu lampussa, vaan se vaatii suljetun silmukan. B: lamppu ei pala, koska virta kulkee lampun ohittavan johdon kautta. A korjataan yhdistämällä lampun toinen napa pariston miinusnapaan.",
    "unit": "",
    "tolerance": 0.02
   },
@@ -294,7 +294,7 @@
     "data",
     "experiment"
    ],
-   "answer": "Virtamittari kytketään virtapiiriin sarjaan, ensin ennen lamppua ja sitten lampun jälkeen. Keskiarvot ovat $0{,}310\\,\\text{A}$ ennen lamppua ja $0{,}306\\,\\text{A}$ lampun jälkeen, ja ero on pienempi kuin mittarin resoluutio eli pienin näyttöaskel $0{,}01\\,\\text{A}$. Mittaukset eivät osoita virran kuluvan lampussa: virta on molemmin puolin lampun yhtä suuri.",
+   "answer": "Virtamittari kytketään virtapiiriin sarjaan, ensin ennen lamppua ja sitten lampun jälkeen. Keskiarvot ovat $0{,}310\\,\\text{A}$ ennen lamppua ja $0{,}306\\,\\text{A}$ lampun jälkeen, ja ero on pienempi kuin mittarin resoluutio eli pienin näyttöaskel $0{,}01\\,\\text{A}$. Mittaukset eivät osoita virran kuluvan lampussa: virta on lampun molemmin puolin yhtä suuri.",
    "unit": "",
    "tolerance": 0.02,
    "data": {
@@ -381,7 +381,7 @@
   {
    "id": "fy6-1-L3-04",
    "level": 3,
-   "text": "Taulukossa on esimerkkiaineisto: puhelimen akun jännite $U$ ja akusta otettu virta $I$ viiden peräkkäisen tunnin aikana, kun täysi akku purkautuu tyhjäksi. Arvot ovat kunkin tunnin keskiarvoja, ja ne oletetaan vakioiksi tunnin ajan. Energia, joka siirtyy akusta laitteelle, on $E = UQ = UIt$.\n\na) Laske jokaisen tunnin aikana siirtynyt energia wattitunteina ja summaa ne koko purkautumisen energiaksi. Wattitunti on energia, joka siirtyy, kun jännite on $1\\,\\text{V}$ ja virta $1\\,\\text{A}$ kestää tunnin.\n\nb) Laske akusta kulkenut kokonaisvaraus ampeeritunteina ja akun keskijännite koko purkautumisen ajalta. Ilmoita lisäksi energia kilojouleina.\n\nc) Ystävä arvioi energian kertomalla kokonaisvarauksen alkujännitteellä $4{,}0\\,\\text{V}$. Laske, kuinka monta prosenttia liian suuri arvio on, ja selitä miksi.\n\nKirjoita vastauslaatikkoon kohdan a) kokonaisenergia wattitunteina.",
+   "text": "Taulukossa on esimerkkiaineisto: puhelimen akun jännite $U$ ja akusta otettu virta $I$ viiden peräkkäisen tunnin aikana, kun täysi akku purkautuu tyhjäksi. Arvot ovat kunkin tunnin keskiarvoja, ja ne oletetaan vakioiksi tunnin ajan. Energia, joka siirtyy akusta laitteelle, on $E = UQ = UIt$.\n\na) Laske jokaisen tunnin aikana siirtynyt energia wattitunteina ja laske energiat yhteen, niin saat koko purkautumisen energian. Wattitunti on energia, joka siirtyy, kun jännite on $1\\,\\text{V}$ ja virta $1\\,\\text{A}$ kestää tunnin.\n\nb) Laske akusta kulkenut kokonaisvaraus ampeeritunteina ja akun keskijännite koko purkautumisen ajalta. Ilmoita lisäksi energia kilojouleina.\n\nc) Ystävä arvioi energian kertomalla kokonaisvarauksen alkujännitteellä $4{,}0\\,\\text{V}$. Laske, kuinka monta prosenttia liian suuri arvio on, ja selitä miksi.\n\nKirjoita vastauslaatikkoon kohdan a) kokonaisenergia wattitunteina.",
    "kind": [
     "data",
     "model",

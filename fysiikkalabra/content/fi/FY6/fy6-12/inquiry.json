@@ -55,17 +55,17 @@
       "prompt": "Protoni lähtee levosta positiiviselta levyltä ja kulkee negatiiviselle levylle. Levyjen välinen jännite pidetään samana, $500\\,\\text{V}$, mutta levyjen väli kaksinkertaistetaan. Miten käy protonin liike-energialle sen saapuessa negatiiviselle levylle?",
       "choices": [
         {
-          "text": "Liike-energia kaksinkertaistuu, koska protoni kiihtyy kaksi kertaa pidemmän matkan.",
+          "text": "Liike-energia kaksinkertaistuu, koska protoni kiihtyy kaksinkertaisen matkan.",
           "feedback": "Mallissa käy toisin: liike-energia on $500\\,\\text{eV}$ kaikilla levyjen väleillä. Kun jännite pysyy samana, suurempi väli tekee kentästä heikomman, $E = U : d$. Voima puolittuu ja matka kaksinkertaistuu, joten työ $qEd = qU$ pysyy samana."
         },
         {
           "text": "Liike-energia puolittuu, koska kenttä heikkenee puoleen.",
-          "feedback": "Kenttä heikkenee puoleen, mutta mallin arvot näyttävät, että liike-energia on silti $500\\,\\text{eV}$. Heikompi voima vaikuttaa kaksi kertaa pidemmän matkan, joten työ $qEd$ on sama. Ratkaisevaa on potentiaaliero $U$, ei pelkkä kenttä."
+          "feedback": "Kenttä heikkenee puoleen, mutta mallin arvot näyttävät, että liike-energia on silti $500\\,\\text{eV}$. Heikompi voima vaikuttaa kaksinkertaisen matkan, joten työ $qEd$ on sama. Ratkaisevaa on potentiaaliero $U$, ei pelkkä kenttä."
         },
         {
           "text": "Liike-energia pysyy samana, koska energia riippuu vain potentiaalierosta.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: liike-energia on $500\\,\\text{eV}$ levyjen välistä riippumatta, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
+          "feedback": "Mallissa käy juuri näin: liike-energia on $500\\,\\text{eV}$, olipa levyjen väli mikä tahansa, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
         }
       ]
     },
@@ -92,7 +92,7 @@
         {
           "text": "Liike-energiat ovat yhtä suuret, koska varausten suuruudet ovat samat ja potentiaaliero on sama.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektroni on perillä noin $43$ kertaa nopeampi, koska sen massa on paljon pienempi."
+          "feedback": "Mallissa käy juuri näin: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektronin nopeus on perillä noin $43$-kertainen protonin nopeuteen verrattuna, koska sen massa on paljon pienempi."
         },
         {
           "text": "Elektroni ei saa liike-energiaa, koska negatiivinen varaus liikkuisi vain kohti pienempää potentiaalia.",
@@ -218,11 +218,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten levyjen väli vaikuttaa kenttään, kiihdytysaikaan ja liike-energiaan, kun jännite pysyy samana? Miten protonin, elektronin ja alfahiukkasen liike-energiat ja nopeudet eroavat, ja mistä erot johtuvat? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun levyjen väli kasvaa jännitteen pysyessä $500\\,\\text{V}$:ssa, kenttä heikkenee, esimerkiksi $20\\,000\\,\\text{V/m}$:stä $5000\\,\\text{V/m}$:iin, ja kiihdytys kestää kauemmin, mutta protonin liike-energia on perillä aina $500\\,\\text{eV}$. Heikompi voima vaikuttaa pidemmän matkan, joten työ $qEd = qU$ pysyy samana. Protoni ja elektroni saavat saman $500\\,\\text{eV}$, koska varausten suuruus on sama, mutta elektroni on perillä noin $13\\,000\\,\\text{km/s}$:n ja protoni noin $310\\,\\text{km/s}$:n nopeudella, koska elektronin massa on paljon pienempi. Alfahiukkanen saa $1000\\,\\text{eV}$, koska sen varaus on kaksinkertainen. Energian ratkaisevat varaus ja potentiaaliero, nopeuden lisäksi massa. Arvot ovat mallin laskemia.",
       "criteria": [
-        "Vastaus kertoo, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelee sen taulukon luvuilla.",
-        "Vastaus kertoo, että suurempi väli heikentää kenttää ja pidentää kiihdytysaikaa.",
-        "Vastaus kertoo, että protoni ja elektroni saavat saman energian mutta elektronin nopeus on paljon suurempi pienemmän massan vuoksi.",
-        "Vastaus kertoo, että kaksinkertainen varaus antaa kaksinkertaisen energian.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelin sen taulukon luvuilla.",
+        "Kerroin, että suurempi väli heikentää kenttää ja pidentää kiihdytysaikaa.",
+        "Kerroin, että protoni ja elektroni saavat saman energian mutta elektronin nopeus on paljon suurempi pienemmän massan vuoksi.",
+        "Kerroin, että kaksinkertainen varaus antaa kaksinkertaisen energian.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -293,7 +293,7 @@
       "mistakes": [
         {
           "value": 1.33,
-          "feedback": "Käytit jännitteenä $1{,}2\\,\\text{V}$. Jännite on $1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$, joten nopeus on $\\sqrt{1000} \\approx 32$ kertaa suurempi."
+          "feedback": "Käytit jännitteenä $1{,}2\\,\\text{V}$. Jännite on $1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$, joten oikea nopeus on $\\sqrt{1000} \\approx 32$-kertainen."
         },
         {
           "value": 29.7,
@@ -369,10 +369,10 @@
       "prompt": "Selitä, mikä ero on potentiaalilla ja potentiaalienergialla. Miksi kohdan potentiaali ei riipu siitä, mikä varaus kohtaan tuodaan, vaikka potentiaalienergia riippuu?",
       "model": "Potentiaalienergia on varauksen energiaa, joka riippuu sen paikasta kentässä: kenttä tekee työtä, kun varaus siirtyy, ja työ on potentiaalienergian väheneminen. Kaksinkertaiseen varaukseen vaikuttaa kaksinkertainen voima, joten samassa kohdassa sen potentiaalienergia on kaksinkertainen, ja negatiivisen varauksen potentiaalienergialla on vastakkainen etumerkki. Kun potentiaalienergia jaetaan varauksella, saadaan suure, joka on sama kaikille varauksille: kohdan potentiaali $V = E_\\text{p} : q$. Se on kentän ominaisuus, ja sen yksikkö on $1\\,\\text{J/C} = 1\\,\\text{V}$. Esimerkiksi $150\\,\\text{V}$:n kohdassa protonin potentiaalienergia on $+150\\,\\text{eV}$ ja elektronin $-150\\,\\text{eV}$.",
       "criteria": [
-        "Vastaus kertoo, että potentiaalienergia on varauksen energiaa ja riippuu varauksen suuruudesta ja etumerkistä.",
-        "Vastaus kertoo, että potentiaali on potentiaalienergia varausyksikköä kohti ja siksi kentän kohdan ominaisuus.",
-        "Vastaus perustelee riippumattomuuden sillä, että voima ja potentiaalienergia ovat verrannollisia varaukseen.",
-        "Vastaus antaa esimerkin, jossa samassa kohdassa eri varauksilla on eri potentiaalienergia."
+        "Kerroin, että potentiaalienergia on varauksen energiaa ja riippuu varauksen suuruudesta ja etumerkistä.",
+        "Kerroin, että potentiaali on potentiaalienergia varausyksikköä kohti ja siksi kentän kohdan ominaisuus.",
+        "Kerroin, että potentiaali ei riipu varauksesta, koska voima ja potentiaalienergia ovat verrannollisia varaukseen.",
+        "Annoin esimerkin, jossa eri varauksilla on samassa kohdassa eri potentiaalienergia."
       ]
     },
     {

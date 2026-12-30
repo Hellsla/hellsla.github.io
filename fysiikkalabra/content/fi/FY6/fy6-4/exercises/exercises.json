@@ -71,7 +71,7 @@
         },
         {
           "text": "Kaksi rinnan ja kolmas niiden kanssa sarjaan, koska kytkennässä on kumpaakin tapaa.",
-          "feedback": "Rinnakkaisosan resistanssi on $50\\,\\Omega$, ja kolmas vastus sarjassa nostaa kokonaisresistanssin arvoon $150\\,\\Omega$. Sekakytkentä on suurempi kuin kolmen vastuksen rinnankytkentä."
+          "feedback": "Rinnakkaisosan resistanssi on $50\\,\\Omega$, ja kolmas vastus sarjassa nostaa kokonaisresistanssin arvoon $150\\,\\Omega$. Kokonaisresistanssi on siis suurempi kuin kolmen vastuksen rinnankytkennässä."
         },
         {
           "text": "Kaksi sarjaan ja kolmas niiden kanssa rinnan, koska rinnalle lisätty vastus pienentää tulosta.",
@@ -146,7 +146,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 60, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"},
+        {"value": 60, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on lampun yli?"},
         {"value": 25, "feedback": "Tämä on toisen komponentin resistanssi. Kysyttiin sarjaan lisättävää vastusta. Mikä jännite on sen yli?"}
       ]
     },
@@ -255,7 +255,7 @@
         "data",
         "experiment"
       ],
-      "text": "Opiskelija määrittää tuntemattoman vastuksen $R_x$ resistanssin kytkemällä sen rinnan $60\\,\\Omega$:n vastuksen kanssa säädettävään jännitelähteeseen. Hän mittaa lähteen jännitteen $U$ ja lähteestä lähtevän virran $I$. Taulukon lukemat ovat esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta suhde $U : I$ ja niiden keskiarvo. Se on rinnankytkennän kokonaisresistanssi.\n\nb) Laske kokonaisresistanssin avulla tuntemattoman vastuksen resistanssi $R_x$.\n\nVastauslaatikkoon tulee b-kohdan resistanssi $R_x$.",
+      "text": "Opiskelija määrittää tuntemattoman vastuksen $R_x$ resistanssin kytkemällä sen rinnan $60\\,\\Omega$:n vastuksen kanssa säädettävään jännitelähteeseen. Hän mittaa lähteen jännitteen $U$ ja lähteestä lähtevän virran $I$. Taulukon lukemat ovat esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta suhde $U : I$. Laske sitten suhteiden keskiarvo, joka on rinnankytkennän kokonaisresistanssi.\n\nb) Laske kokonaisresistanssin avulla tuntemattoman vastuksen resistanssi $R_x$.\n\nVastauslaatikkoon tulee b-kohdan resistanssi $R_x$.",
       "answer": 40.4,
       "unit": "Ω",
       "tolerance": 0.03,

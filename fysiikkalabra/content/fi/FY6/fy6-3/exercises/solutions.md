@@ -182,7 +182,7 @@ Pidempi lanka ei myöskään tarjoa virralle enemmän tilaa: virran kulkutilaa k
 **Kysytty:** komponenttien tunnistus resistanssin muutoksen perusteella ja diodin resistanssi $R$ toimintapisteessä $U = 1{,}5\,\text{V}$ ohmeina
 **Periaate:** Resistanssi on joka pisteessä $R = U : I$.
 
-Vastuksella se pysyy lämpötilan ollessa vakio samana, eli ominaiskäyrä on suora.
+Vastuksella se pysyy samana, kun lämpötila on vakio, eli ominaiskäyrä on suora.
 
 Hehkulampun resistanssi kasvaa jännitteen mukana, koska suurempi virta kuumentaa lankaa ja kuuman metallin resistanssi on suurempi.
 
@@ -276,7 +276,7 @@ Ideaalisen vastuksen mallissa resistanssi on vakio, joten malli ei kuvaa lamppua
 
 Jokaisessa pisteessä lampun resistanssi on silti suhde $U : I$.
 **Vastaus:** $40{,}0\,\Omega$. Arvo on taulukon vastuksen resistanssi; kolme merkitsevää numeroa kuten luetuissa arvoissa $15{,}0\,\text{V}$ ja $0{,}375\,\text{A}$. Vastus noudattaa Ohmin lakia. Tehot ovat $0{,}90\,\text{W}$ jännitteellä $6{,}0\,\text{V}$ ja $3{,}60\,\text{W}$ jännitteellä $12{,}0\,\text{V}$.
-**Järkevyys:** Suhde $U : I$ on sama myös muissa pisteissä: $3{,}0\,\text{V} : 0{,}075\,\text{A} = 40\,\Omega$ ja $9{,}0\,\text{V} : 0{,}225\,\text{A} = 40\,\Omega$. Kun jännite kaksinkertaistuu arvosta $6{,}0\,\text{V}$ arvoon $12{,}0\,\text{V}$, myös virta kaksinkertaistuu, joten teho nelinkertaistuu: $3{,}60\,\text{W} : 0{,}90\,\text{W} = 4{,}0$. Yksiköt menevät oikein: $\text{V} : \text{A} = \Omega$.
+**Järkevyys:** Suhde $U : I$ on sama myös muissa pisteissä: $3{,}0\,\text{V} : 0{,}075\,\text{A} = 40\,\Omega$ ja $9{,}0\,\text{V} : 0{,}225\,\text{A} = 40\,\Omega$. Kun jännite kaksinkertaistuu arvosta $6{,}0\,\text{V}$ arvoon $12{,}0\,\text{V}$, myös virta kaksinkertaistuu, joten teho nelinkertaistuu: $3{,}60\,\text{W} : 0{,}90\,\text{W} = 4{,}0$. Yksikkö on oikein: $\text{V} : \text{A} = \Omega$.
 
 ## fy6-3-L2-09
 **Kysytty:** kuparisen jatkojohdon johtimen resistanssin $R$ suuruusluokka.

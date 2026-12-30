@@ -20,7 +20,7 @@
    "kuva_alt": "Piirros: kaksi vastakkaisesti varattua levyä, niiden välissä kenttäviivat ja positiivinen hiukkanen."
   },
   "pallo": {
-   "tilanne": "Pieni pallo, jonka varaus on $+{{Q}}\\,\\text{nC}$, siirtyy levyltä toiselle, kun levyjen jännite on ${{U}}\\,\\text{kV}$.",
+   "tilanne": "Pieni pallo, jonka varaus on $+{{Q}}\\,\\text{nC}$, siirtyy levyltä toiselle, kun levyjen välinen jännite on ${{U}}\\,\\text{kV}$.",
    "kysymys": "Kuinka suuren työn sähkökenttä tekee palloon? Vastaa mikrojouleina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $q={{Q}}\\,\\text{nC}$ ja $U={{U}}\\,\\text{kV}$. Kysytty: työ $W$.",

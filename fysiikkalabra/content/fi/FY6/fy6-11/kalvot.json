@@ -51,7 +51,7 @@
      "f": false
     }
    ],
-   "notes": "Kerää arvaukset, älä vastaa vielä. Vastaus palaa kalvolla Ilmanpuhdistin."
+   "notes": "Kerää arvaukset, älä vastaa vielä. Kysymykseen palataan kalvolla Ilmanpuhdistin."
   },
   {
    "type": "ennusta",
@@ -373,7 +373,7 @@
      "f": "r"
     }
    ],
-   "notes": "Vertaa vaakasuoraan heitettyyn palloon. Elektronin painovoima voidaan jättää huomiotta."
+   "notes": "Vertaa vaakasuoraan heitettyyn palloon. Elektronin paino voidaan jättää huomiotta."
   },
   {
    "type": "tilanne",

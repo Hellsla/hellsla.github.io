@@ -107,7 +107,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaation johto on täynnä vapaita elektroneja. Sulje ja avaa kytkin, vaihda paristojen ja lamppujen määrää ja mittaa, kuinka paljon varausta kulkee kohtien $A$ ja $B$ läpi.",
-      "howto": "Valitse paristojen määrä (jokainen $1{,}5\\,\\text{V}$), lamppujen määrä ja onko kytkin suljettu vai auki. Paina *Mittaa*: simulaatio laskee $10{,}0\\,\\text{s}$:n ajan ne siniset pisteet, jotka kulkevat poikkileikkausten $A$ ja $B$ läpi, ja näyttää varaukset $Q_A$ ja $Q_B$ kuvan alla. Poikkileikkaus $A$ on yläjohdossa ennen lamppuja ja $B$ oikean reunan paluujohdossa lamppujen jälkeen. Asetuksen muuttaminen ja *Nollaa* tyhjentävät mittauksen. *Nopeus* muuttaa vain kuvan tahtia; mittaus kestää aina $10{,}0\\,\\text{s}$ simulaation aikaa.",
+      "howto": "Valitse paristojen määrä (jokainen $1{,}5\\,\\text{V}$), lamppujen määrä ja kytkimen asento (suljettu tai auki). Paina *Mittaa*: simulaatio laskee $10{,}0\\,\\text{s}$:n ajan ne siniset pisteet, jotka kulkevat poikkileikkausten $A$ ja $B$ läpi, ja näyttää varaukset $Q_A$ ja $Q_B$ kuvan alla. Poikkileikkaus $A$ on yläjohdossa ennen lamppuja ja $B$ oikean reunan paluujohdossa lamppujen jälkeen. Asetuksen muuttaminen ja *Nollaa* tyhjentävät mittauksen. *Nopeus* muuttaa vain kuvan tahtia; mittaus kestää aina $10{,}0\\,\\text{s}$ simulaation aikaa.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Yksi sininen piste esittää elektronijoukkoa, jonka varaus on yhteensä $0{,}05\\,\\text{C}$, eli noin $3 \\cdot 10^{17}$ elektronia. Elektronit liikkuvat kuvassa paljon nopeammin kuin oikeassa johdossa: todellisuudessa ne etenevät alle millimetrin sekunnissa. Mallissa jokainen lamppu vastustaa virtaa samalla tavalla jännitteestä riippumatta; todellisen hehkulampun virta kasvaa jännitteen mukana selvästi hitaammin. Johtojen ja paristojen oma vastus jätetään huomiotta. Mallissa varaus ei synny eikä katoa missään piirin kohdassa, joten $Q_A = Q_B$ on mallin ominaisuus eikä erillinen mittaus; todellisilla virtamittareilla mitattuna tulos on sama.",
       "calc": "Mittari laskee pisteet, jotka kulkevat poikkileikkauksen läpi, ja kertoo niiden lukumäärän pisteen varauksella $0{,}05\\,\\text{C}$. Virran saa itse laskemalla $I = Q/t$, kun $t = 10{,}0\\,\\text{s}$. Lampun kirkkaus kasvaa lampun tehon mukana."
     },
@@ -116,7 +116,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: varaus ennen lamppua ja lampun jälkeen",
-      "intro": "Alkutila valitsee yhden lampun ja suljetun kytkimen. Valitse paristojen määrä, paina *Mittaa* ja odota, kunnes mittaus on valmis. Kirjaa mittaus vasta silloin. Toista yhdellä, kahdella ja kolmella paristolla.",
+      "intro": "Paina *Alkutila*: piirissä on yksi lamppu, ja kytkin on suljettu. Valitse paristojen määrä, paina *Mittaa* ja odota, kunnes mittaus on valmis. Kirjaa mittaus vasta silloin. Toista yhdellä, kahdella ja kolmella paristolla.",
       "initial": {
         "paristot": 1,
         "lamput": 1,
@@ -177,7 +177,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: toinen lamppu",
-      "intro": "Alkutila valitsee kaksi paristoa ja suljetun kytkimen. Mittaa ensin yhdellä lampulla ja sitten kahdella lampulla: paina joka kerta *Mittaa*, odota, että mittaus on valmis, ja kirjaa mittaus. Katso myös, kuinka kirkkaasti lamput palavat.",
+      "intro": "Paina *Alkutila*: piirissä on kaksi paristoa, ja kytkin on suljettu. Mittaa ensin yhdellä lampulla ja sitten kahdella lampulla: paina joka kerta *Mittaa*, odota, että mittaus on valmis, ja kirjaa mittaus. Katso myös, kuinka kirkkaasti lamput palavat.",
       "initial": {
         "paristot": 2,
         "lamput": 1,
@@ -240,11 +240,11 @@
       ],
       "prompt": "Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
-        "Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus, joten virta on sama lampun molemmin puolin.",
-        "Vastaus kertoo, että lamppu ei kuluta varausta vaan muuttaa sähköisen energian valoksi ja hehkulangan sisäenergiaksi.",
-        "Vastaus laskee tai mainitsee virran $I = \\tfrac{Q}{t}$ jostakin simulaation lukemasta.",
-        "Vastaus kertoo, että paristojen lisääminen suurensi virtaa ja toinen lamppu pienensi sitä koko silmukassa.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus, joten virta on sama lampun molemmin puolin.",
+        "Kerroin, että lamppu ei kuluta varausta vaan muuttaa sähköisen energian valoksi ja hehkulangan sisäenergiaksi.",
+        "Laskin tai mainitsin virran $I = \\tfrac{Q}{t}$ jostakin simulaation lukemasta.",
+        "Kerroin, että paristojen lisääminen suurensi virtaa ja toinen lamppu pienensi sitä koko silmukassa.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ],
       "model": "Kokeessa 1 kohtien $A$ ja $B$ läpi kulki mallin arvoissa joka rivillä sama varaus: yhdellä paristolla $1{,}00\\,\\text{C}$, kahdella $2{,}00\\,\\text{C}$ ja kolmella $3{,}00\\,\\text{C}$ ajassa $10{,}0\\,\\text{s}$. Virta $I = \\tfrac{Q}{t}$ oli siis esimerkiksi kahdella paristolla $0{,}200\\,\\text{A}$ lampun molemmin puolin. Sähkövirta ei kulu lampussa: jokainen lamppuun tuleva elektroni lähtee siitä ja palaa paristoon. Lampussa muuttuu energian muoto, kun varauksen tuoma sähköinen energia muuttuu valoksi ja hehkulangan sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Suurempi jännite antoi suuremman virran. Kokeessa 2 toinen lamppu samassa silmukassa pienensi varauksen $1{,}00\\,\\text{C}$:iin sekä kohdassa $A$ että kohdassa $B$, joten virta pieneni koko silmukassa yhtä paljon."
     },

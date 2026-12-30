@@ -228,7 +228,7 @@
   {
    "type": "kokeile",
    "id": "koe2", "start": {"Kytkentä": "rinnan"},
-   "title": "Rinnan: valitse kytkennäksi rinnan",
+   "title": "Rinnan: seuraa tehoja ja lämpötiloja",
    "poster": "kalvo/parallel",
    "notes": "Vaihda kytkentä rinnan ja käynnistä. Vertaa tehopalkkeja ja lämpötiloja sarjaankytkentään. Vastusten tehot ovat yhteensä lähteen teho."
   },

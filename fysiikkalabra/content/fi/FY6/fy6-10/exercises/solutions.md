@@ -6,7 +6,7 @@
 **Muunnokset:** $Q = 6{,}4\,\text{nC} = 6{,}4 \cdot 10^{-9}\,\text{C}$
 **Sijoitus:** $n = \dfrac{6{,}4 \cdot 10^{-9}\,\text{C}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 3{,}995 \cdot 10^{10}$
 **Vastaus:** $4{,}0 \cdot 10^{10}$ elektronia, kaksi merkitsevää numeroa kuten varauksessa $6{,}4\,\text{nC}$.
-**Järkevyys:** Yhteen coulombiin tarvitaan noin $6 \cdot 10^{18}$ alkeisvarausta, joten nanocoulombiin noin $6 \cdot 10^{9}$, ja $6{,}4\,\text{nC}$:iin noin kuusi kertaa enemmän, $4 \cdot 10^{10}$. Luku on valtava, mutta se on vain pieni osa kamman kaikista elektroneista.
+**Järkevyys:** Yhteen coulombiin tarvitaan noin $6 \cdot 10^{18}$ alkeisvarausta, joten nanocoulombiin noin $6 \cdot 10^{9}$, ja $6{,}4\,\text{nC}$:iin noin kuusinkertainen määrä, $4 \cdot 10^{10}$. Luku on valtava, mutta se on vain pieni osa kamman kaikista elektroneista.
 
 ## fy6-10-L1-02
 **Annettu:** varaukset $q_1 = +15\,\text{nC}$ ja $q_2 = +25\,\text{nC}$, etäisyys $r = 4{,}0\,\text{cm}$; Coulombin lain vakio $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
@@ -46,7 +46,7 @@
 **Muunnokset:** $\lvert q_1 \rvert = 2{,}0\,\mu\text{C} = 2{,}0 \cdot 10^{-6}\,\text{C}$ ja $\lvert q_2 \rvert = 4{,}0 \cdot 10^{-6}\,\text{C}$; etäisyys on jo metreinä.
 **Sijoitus:** $$\begin{aligned} F &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{2{,}0 \cdot 10^{-6}\,\text{C} \cdot 4{,}0 \cdot 10^{-6}\,\text{C}}{(0{,}50\,\text{m})^2} \\ &= 0{,}2876\,\text{N} \end{aligned}$$
 **Vastaus:** $0{,}29\,\text{N}$, kaksi merkitsevää numeroa kuten varauksissa ja etäisyydessä; varaukset vetävät toisiaan puoleensa.
-**Järkevyys:** Arvio: $$\begin{aligned} &10^{10} \cdot 8 \cdot 10^{-12} : 0{,}25 \\ &\approx 0{,}3\,\text{N} \end{aligned}$$. Mikrocoulombit ovat tuhat kertaa suurempia kuin nanocoulombit, joten voima on paljon suurempi kuin kokeiden millinewtonit, vaikka etäisyys on pidempi.
+**Järkevyys:** Arvio: $$\begin{aligned} &10^{10} \cdot 8 \cdot 10^{-12} : 0{,}25 \\ &\approx 0{,}3\,\text{N} \end{aligned}$$. Mikrocoulombi on tuhat nanocoulombia, joten voima on paljon suurempi kuin kokeiden millinewtonit, vaikka etäisyys on pidempi.
 
 ## fy6-10-L2-01
 **Annettu:** varaukset $q_1 = q_2 = +30\,\text{nC}$, voima $F = 2{,}0\,\text{mN}$; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
@@ -146,7 +146,7 @@ Väite, jonka mukaan myös villa olisi negatiivinen, on väärä, koska molemmat
 
 ## fy6-10-L2-05
 **Annettu:** taulukon mittaukset $F$ etäisyyksillä $r = 2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$; pallojen varaukset ovat yhtä suuret; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
-**Kysytty:** a) kuvaajan avulla osoitus, että $F \propto r^{-2}$; b) kummankin pallon varaus $q$ nanocoulombeina
+**Kysytty:** a) kuvaajaan perustuva osoitus siitä, että $F \propto r^{-2}$; b) kummankin pallon varaus $q$ nanocoulombeina
 **Periaate:** Jos Coulombin laki pätee, $F = k\,\dfrac{q^2}{r^2} = k q^2 \cdot \dfrac{1}{r^2}$, joten voima on suoraan verrannollinen suureeseen $1 : r^2$. Silloin pisteet $(1 : r^2,\, F)$ ovat suoralla, joka kulkee origon kautta, ja suoran kulmakerroin on $k q^2$.
 **Kuvaajan lukeminen:** Suureen $1 : r^2$ arvot ovat $2500$; $1111$; $625$; $400$; $278$ ja $156\,\text{m}^{-2}$.
 
@@ -230,7 +230,7 @@ Jakamalla yhtälöt saadaan $F = mg\tan\theta$.
 
 Langat ja pallot muodostavat tasakylkisen kolmion, jonka huippukulman puolikas on $\theta$, joten etäisyys on $r = 2L\sin\theta$.
 
-Koska varaukset ovat yhtä suuret, Coulombin laista $F = k q^2 : r^2$.
+Koska varaukset ovat yhtä suuret, Coulombin laki antaa $F = k q^2 : r^2$.
 **Kaava:** $$\begin{aligned} T\cos\theta &= mg \\ T\sin\theta &= F \\ F &= mg\tan\theta \\ r &= 2L\sin\theta \\ F &= k\,\dfrac{q^2}{r^2} \\ q &= r\sqrt{\dfrac{F}{k}} \end{aligned}$$
 **Muunnokset:** $m = 0{,}80\,\text{g} = 0{,}80 \cdot 0{,}001\,\text{kg} = 8{,}0 \cdot 10^{-4}\,\text{kg}$; lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Sijoitus:** $$\begin{aligned} F &= 8{,}0 \cdot 10^{-4}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\cdot \tan 10\,{}^\circ \\ &= 1{,}384 \cdot 10^{-3}\,\text{N} \end{aligned}$$ ja $r = 2 \cdot 0{,}30\,\text{m} \cdot \sin 10\,{}^\circ = 0{,}1042\,\text{m}$, joten $q = 0{,}1042\,\text{m} \cdot \sqrt{\dfrac{1{,}384 \cdot 10^{-3}\,\text{N}}{8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = 0{,}1042\,\text{m} \cdot 3{,}924 \cdot 10^{-7}\,\tfrac{\text{C}}{\text{m}} = 4{,}088 \cdot 10^{-8}\,\text{C} = 40{,}9\,\text{nC}$
@@ -253,7 +253,7 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Annettu:** kuvaaja kahden samanlaisen, yhtä suuresti varatun pallon välisestä voimasta $F$ etäisyyden $r$ funktiona, $r = 4{,}0\,\text{cm}$; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** kummankin pallon varaus $q$ nanocoulombeina
 **Periaate:** Pallojen varaukset ovat yhtä suuret, joten Coulombin laissa $q_1 = q_2 = q$ ja $F = k\,\dfrac{q^2}{r^2}$. Kun voima luetaan kuvaajasta annetulla etäisyydellä, tuntematon varaus saadaan laskettua.
-**Kuvaajan lukeminen:** Kuljetaan vaaka-akselin kohdasta $4{,}0\,\text{cm}$ ylös käyrälle ja siitä vaakasuoraan pystyakselille. Käyrä on hieman viidennen millinewtonin ruudukkoviivan yläpuolella, joten $F \approx 5{,}1\,\text{mN}$ (lukema on tarkka noin $\pm 0{,}1\,\text{mN}$).
+**Kuvaajan lukeminen:** Kuljetaan vaaka-akselin kohdasta $4{,}0\,\text{cm}$ ylös käyrälle ja siitä vaakasuoraan pystyakselille. Käyrä on hieman viidennen millinewtonin ruudukkoviivan yläpuolella, joten $F \approx 5{,}1\,\text{mN}$ (lukeman tarkkuus on noin $\pm 0{,}1\,\text{mN}$).
 **Kaava:** $$\begin{aligned} F &= k\,\dfrac{q^2}{r^2} \\ q^2 &= \dfrac{F r^2}{k} \\ q &= r\sqrt{\dfrac{F}{k}} \end{aligned}$$
 **Muunnokset:** $F = 5{,}1\,\text{mN} = 5{,}1 \cdot 10^{-3}\,\text{N}$; $r = 4{,}0\,\text{cm} = 0{,}040\,\text{m}$; lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Sijoitus:** $$\begin{aligned} q &= 0{,}040\,\text{m} \\ &\cdot \sqrt{\dfrac{5{,}1 \cdot 10^{-3}\,\text{N}}{8{,}988 \cdot 10^{9}\,\text{N} \cdot \text{m}^2/\text{C}^2}} \\ &= 0{,}040\,\text{m} \cdot 7{,}53 \cdot 10^{-7}\,\tfrac{\text{C}}{\text{m}} \\ &= 3{,}01 \cdot 10^{-8}\,\text{C} \\ &\approx 30\,\text{nC} \end{aligned}$$

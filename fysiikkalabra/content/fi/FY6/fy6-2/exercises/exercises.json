@@ -170,7 +170,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0, "feedback": "Virta on hyvin pieni, koska mittarin resistanssi on suuri. Minne pariston jännite jakautuu?"}
+        {"value": 0, "feedback": "Virta on hyvin pieni, koska mittarin resistanssi on suuri. Miten pariston jännite jakautuu mittarin ja lampun kesken?"}
       ]
     },
     {
@@ -214,7 +214,7 @@
     {
       "id": "fy6-2-L2-06",
       "level": 2,
-      "text": "Opiskelija mittaa lampun virtaa yleismittarin virta-alueella $200\\,\\text{mA}$. Mittari on kytketty oikein sarjaan lampun kanssa, mutta näytössä lukee OL. Mikä on paras seuraava askel?",
+      "text": "Opiskelija mittaa lampun virtaa yleismittarin virta-alueella $200\\,\\text{mA}$. Mittari on kytketty oikein sarjaan lampun kanssa, mutta näytössä lukee OL. Mitä kannattaa tehdä seuraavaksi?",
       "kind": [
         "error",
         "concept"
@@ -233,7 +233,7 @@
         },
         {
           "text": "Todetaan virran olevan nolla, koska mittari ei voi näyttää muuta, ja lamppu jätetään pois piiristä.",
-          "feedback": "Nollavirta näkyisi lukemana nolla eikä lukemana OL. Lamppu kuuluu pitää piirissä, koska se on mitattava komponentti."
+          "feedback": "Nollavirta näkyisi lukemana nolla eikä lukemana OL. Lamppu on pidettävä piirissä, koska se on mitattava komponentti."
         },
         {
           "text": "Katkaistaan virta ja siirretään johto suuremman alueen liittimeen, koska virta ylittää alueen.",
@@ -290,7 +290,7 @@
         "error",
         "experiment"
       ],
-      "text": "Piirissä on $4{,}5\\,\\text{V}$:n paristo ja lamppu. Opiskelija mittaa lampun virran ja jännitteen kahdella yleismittarilla ja kirjoittaa mittaussuunnitelman. Lukemat ovat esimerkkiarvoja.\n\nVirta-alue $200\\,\\text{mA}$: resoluutio $0{,}1\\,\\text{mA}$, virheraja $\\pm(1{,}0\\,\\% + 2\\ \\text{numeroa})$.\n\nVirta-alue $10\\,\\text{A}$: resoluutio $0{,}01\\,\\text{A}$, virheraja $\\pm(2{,}0\\,\\% + 3\\ \\text{numeroa})$.\n\nRivi 1: virtamittari kytketään sarjaan lampun kanssa, koska mitattavan virran on kuljettava mittarin läpi.\n\nRivi 2: virran mittaus aloitetaan alueelta $10\\,\\text{A}$, koska virran suuruusluokkaa ei vielä tiedetä. Näyttö on $0{,}14\\,\\text{A}$.\n\nRivi 3: lopullinen virta luetaan alueelta $10\\,\\text{A}$, koska suurella alueella lukeman virheraja on pienempi.\n\nRivi 4: jännitemittari kytketään lampun rinnalle, ja lukema $4{,}38\\,\\text{V}$ luetaan alueelta $20\\,\\text{V}$, koska se ei mahdu alueelle $2\\,\\text{V}$.\n\nMikä rivi on väärin? Jos päättelyssä ei ole virhettä, valitse viimeinen vaihtoehto.",
+      "text": "Piirissä on $4{,}5\\,\\text{V}$:n paristo ja lamppu. Opiskelija mittaa lampun virran ja jännitteen kahdella yleismittarilla ja kirjoittaa mittaussuunnitelman. Lukemat ovat esimerkkiarvoja.\n\nVirta-alue $200\\,\\text{mA}$: resoluutio $0{,}1\\,\\text{mA}$, virheraja $\\pm(1{,}0\\,\\% + 2\\ \\text{numeroa})$.\n\nVirta-alue $10\\,\\text{A}$: resoluutio $0{,}01\\,\\text{A}$, virheraja $\\pm(2{,}0\\,\\% + 3\\ \\text{numeroa})$.\n\nRivi 1: virtamittari kytketään sarjaan lampun kanssa, koska mitattavan virran on kuljettava mittarin läpi.\n\nRivi 2: virran mittaus aloitetaan alueelta $10\\,\\text{A}$, koska virran suuruusluokkaa ei vielä tiedetä. Näytön lukema on $0{,}14\\,\\text{A}$.\n\nRivi 3: lopullinen virta luetaan alueelta $10\\,\\text{A}$, koska suurella alueella lukeman virheraja on pienempi.\n\nRivi 4: jännitemittari kytketään lampun rinnalle, ja lukema $4{,}38\\,\\text{V}$ luetaan alueelta $20\\,\\text{V}$, koska se ei mahdu alueelle $2\\,\\text{V}$.\n\nMikä rivi on väärin? Jos päättelyssä ei ole virhettä, valitse viimeinen vaihtoehto.",
       "answer": "Rivi 3: lopullisen virran mittausalue",
       "unit": "",
       "tolerance": 0.02,

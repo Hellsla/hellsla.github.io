@@ -34,7 +34,7 @@
         },
         {
           "text": "$4{,}0\\,\\text{kJ}$",
-          "feedback": "Unohdit muuttaa ajan sekunneiksi. $1{,}0\\,\\text{ms} = 0{,}0010\\,\\text{s}$, joten $W = Pt$, eli $W = 4{,}0\\,\\text{J}$."
+          "feedback": "Unohdit muuntaa ajan sekunneiksi. $1{,}0\\,\\text{ms} = 0{,}0010\\,\\text{s}$, joten $W = Pt$, eli $W = 4{,}0\\,\\text{J}$."
         },
         {
           "text": "$4{,}0\\,\\text{mJ}$",
@@ -355,7 +355,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 5: läpilyönti ilmassa",
-      "intro": "Levyjen välissä on ilmaa $1{,}0\\,\\text{mm}$:n matkalla, ja lähde on kytketty. Nosta lähteen jännitettä vähitellen ja kirjaa kentän voimakkuus. Millä jännitteellä läpilyönti tapahtuu, ja mikä on silloin kentän voimakkuus?",
+      "intro": "Levyjen välissä on $1{,}0\\,\\text{mm}$ ilmaa, ja lähde on kytketty. Nosta lähteen jännitettä vähitellen ja kirjaa kentän voimakkuus. Millä jännitteellä läpilyönti tapahtuu, ja mikä on silloin kentän voimakkuus?",
       "initial": {
         "A": 200,
         "d": 1,
@@ -419,11 +419,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten varaus ja energia riippuivat jännitteestä, ja miten kapasitanssi riippui levyjen etäisyydestä? Mitä tapahtui varaukselle, jännitteelle ja energialle, kun eriste lisättiin irrotettuun kondensaattoriin? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 varaus kasvoi samassa suhteessa kuin jännite: $Q : U$ oli joka rivillä noin $88{,}5\\,\\text{nC/kV}$ eli kapasitanssi $88{,}5\\,\\text{pF}$. Energia kasvoi jännitteen neliön mukaan: kaksinkertainen jännite antoi nelinkertaisen energian, koska $W = \\tfrac{1}{2} Q U$ ja sekä $Q$ että $U$ kaksinkertaistuivat. Kokeessa 2 kapasitanssi puolittui, kun etäisyys kaksinkertaistui, joten kapasitanssi on kääntäen verrannollinen etäisyyteen. Kokeessa 3 varaus pysyi $88{,}5\\,\\text{nC}$:ssa, koska irrotetun kondensaattorin varaus ei voi muuttua. Eriste kasvatti kapasitanssia, joten jännite ja energia pienenivät: lasin kanssa jännite oli noin $0{,}18\\,\\text{kV}$ ja energia noin $7{,}9\\,\\mu\\text{J}$. Arvot ovat mallin laskemia.",
       "criteria": [
-        "Vastaus kertoo taulukon luvuilla, että $Q : U$ pysyi vakiona eli varaus on verrannollinen jännitteeseen.",
-        "Vastaus kertoo, että energia nelinkertaistui jännitteen kaksinkertaistuessa, ja perustelee sen varauksen ja jännitteen tulolla.",
-        "Vastaus kertoo, että kapasitanssi pieneni levyjen etäisyyden kasvaessa.",
-        "Vastaus kertoo, että irrotetussa kondensaattorissa varaus pysyi samana mutta jännite ja energia pienenivät eristeen vuoksi.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin taulukon luvuilla, että $Q : U$ pysyi vakiona eli varaus on verrannollinen jännitteeseen.",
+        "Kerroin, että energia nelinkertaistui jännitteen kaksinkertaistuessa, ja perustelin sen varauksen ja jännitteen tulolla.",
+        "Kerroin, että kapasitanssi pieneni levyjen etäisyyden kasvaessa.",
+        "Kerroin, että irrotetussa kondensaattorissa varaus pysyi samana mutta jännite ja energia pienenivät eristeen vuoksi.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -463,9 +463,9 @@
       "prompt": "Kondensaattorin kapasitanssi on $470\\,\\mu\\text{F}$, ja se on ladattu $12\\,\\text{V}$:n jännitteeseen. Opiskelija laskee sen energian näin:\n\n$$W = \\tfrac{1}{2} \\cdot 470 \\cdot (12)^2\\,\\text{J} = 33\\,840\\,\\text{J}$$\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Kapasitanssia ei ole muutettu faradeiksi: $470\\,\\mu\\text{F} = 470 \\cdot 10^{-6}\\,\\text{F}$, joten energia on noin $0{,}034\\,\\text{J}$.",
+          "text": "Kapasitanssia ei ole muunnettu faradeiksi: $470\\,\\mu\\text{F} = 470 \\cdot 10^{-6}\\,\\text{F}$, joten energia on noin $0{,}034\\,\\text{J}$.",
           "correct": true,
-          "feedback": "Oikein. Kaavaan sijoitetaan kapasitanssi faradeina: $$\\begin{aligned} W &= \\tfrac{1}{2} \\cdot 470 \\cdot 10^{-6}\\,\\text{F} \\cdot (12\\,\\text{V})^2 \\\\ &\\approx 0{,}034\\,\\text{J} \\end{aligned}$$. Opiskelijan tulos on miljoona kertaa liian suuri, ja yli $30\\,\\text{kJ}$ pienessä kondensaattorissa olisi järjetön määrä."
+          "feedback": "Oikein. Kaavaan sijoitetaan kapasitanssi faradeina: $$\\begin{aligned} W &= \\tfrac{1}{2} \\cdot 470 \\cdot 10^{-6}\\,\\text{F} \\cdot (12\\,\\text{V})^2 \\\\ &\\approx 0{,}034\\,\\text{J} \\end{aligned}$$. Opiskelijan tulos on miljoonakertainen oikeaan nähden, ja yli $30\\,\\text{kJ}$ pienessä kondensaattorissa olisi järjetön määrä."
         },
         {
           "text": "Kerroin $\\tfrac{1}{2}$ on turha, koska lähde antaa energian $QU$, joten energia on $67\\,680\\,\\text{J}$.",
@@ -473,7 +473,7 @@
         },
         {
           "text": "Jännitettä ei pidä korottaa toiseen potenssiin, joten energia on $\\tfrac{1}{2} \\cdot 470 \\cdot 12\\,\\text{J} = 2820\\,\\text{J}$.",
-          "feedback": "Jännite korotetaan toiseen, koska $W = \\tfrac{1}{2} Q U$ ja $Q = CU$. Toisen potenssin poistaminen ei korjaa virhettä: kapasitanssi pitää muuttaa faradeiksi, $470\\,\\mu\\text{F} = 470 \\cdot 10^{-6}\\,\\text{F}$."
+          "feedback": "Jännite korotetaan toiseen, koska $W = \\tfrac{1}{2} Q U$ ja $Q = CU$. Toisen potenssin poistaminen ei korjaa virhettä: kapasitanssi pitää muuntaa faradeiksi, $470\\,\\mu\\text{F} = 470 \\cdot 10^{-6}\\,\\text{F}$."
         }
       ]
     },
@@ -579,9 +579,9 @@
       "prompt": "Vanhan television virtalähteessä on kondensaattori, jonka kapasitanssi on $220\\,\\mu\\text{F}$ ja jännite $330\\,\\text{V}$. Selitä, miksi kondensaattori voi olla vaarallinen vielä sen jälkeen, kun televisio on irrotettu sähköverkosta, ja kuinka suuri sen energia on.",
       "model": "Kun televisio irrotetaan verkosta, kondensaattorin levyjen välille ei synny reittiä, jota pitkin varaus pääsisi levystä toiseen, joten varaus ja jännite säilyvät pitkään. Kondensaattorissa on yhä $330\\,\\text{V}$:n jännite, ja sen energia on $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. Jos ihminen koskettaa molempia napoja, kondensaattori purkautuu hänen kehonsa kautta, ja virta on suurin heti alussa. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattori on purettu.",
       "criteria": [
-        "Vastaus kertoo, että irrotetun kondensaattorin varaus ja jännite säilyvät pitkään, koska varauksella ei ole reittiä levystä toiseen.",
-        "Vastauksessa on laskettu energia kaavalla $W = \\tfrac{1}{2} C U^2$, ja tulos on noin $12\\,\\text{J}$.",
-        "Vastaus kertoo, että koskettaessa kondensaattori purkautuu kehon kautta, ja päättelee, että kondensaattori on purettava ennen laitteen käsittelyä."
+        "Kerroin, että irrotetun kondensaattorin varaus ja jännite säilyvät pitkään, koska varauksella ei ole reittiä levystä toiseen.",
+        "Laskin energian kaavalla $W = \\tfrac{1}{2} C U^2$, ja tulos on noin $12\\,\\text{J}$.",
+        "Kerroin, että koskettaessa kondensaattori purkautuu kehon kautta, ja päättelin, että kondensaattori on purettava ennen laitteen käsittelyä."
       ]
     },
     {

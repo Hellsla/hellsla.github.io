@@ -9,9 +9,9 @@
 ## Ydinajatus
 
 ### Paristo ja akku
-Paristossa ja akussa kemiallinen reaktio pitää napojen välillä lähdejännitteen $E$ (luku *Lähdejännite ja sisäinen resistanssi*), ja kun piiri suljetaan, kemiallista energiaa muuttuu sähköenergiaksi. **Paristo** on kertakäyttöinen: kun sen aineet ovat reagoineet, reaktiota ei voi turvallisesti kääntää. **Akku** on ladattava: ulkoinen jännitelähde voi ajaa sen reaktion takaisin, jolloin akkuun varastoituu taas kemiallista energiaa. Puhelimissa, kannettavissa tietokoneissa ja sähköautoissa on yleensä litiumioniakku, auton käynnistysakkuna lyijyakku.
+Paristossa ja akussa kemiallinen reaktio pitää napojen välillä lähdejännitteen $E$ (luku *Lähdejännite ja sisäinen resistanssi*), ja kun piiri suljetaan, kemiallista energiaa muuttuu sähköenergiaksi. **Paristo** on kertakäyttöinen: kun sen aineet ovat reagoineet, reaktiota ei voi turvallisesti kääntää. **Akku** on ladattava: ulkoinen jännitelähde voi kääntää sen reaktion suunnan, jolloin akkuun varastoituu taas kemiallista energiaa. Puhelimissa, kannettavissa tietokoneissa ja sähköautoissa on yleensä litiumioniakku, auton käynnistysakkuna lyijyakku.
 
-Akku ei varastoi sähkövarausta. Se on sähköisesti neutraali sekä täynnä että tyhjänä: purkautuessaan se vain siirtää varauksia piirin ympäri, ja jokainen varaus, joka lähtee plusnavasta, palaa miinusnapaan. Ulkoisessa piirissä virta kulkee plusnavalta miinusnavalle ja akun sisällä miinusnavalta plusnavalle.
+Akku ei varastoi sähkövarausta. Se on sähköisesti neutraali sekä täynnä että tyhjänä: purkautuessaan se vain kierrättää varauksia piirissä, ja jokainen varaus, joka lähtee plusnavasta, palaa miinusnapaan. Ulkoisessa piirissä virta kulkee plusnavalta miinusnavalle ja akun sisällä miinusnavalta plusnavalle.
 
 ```pysahdy
 Mitä akussa muuttuu, kun se ladataan? Muuttuuko sen kokonaisvaraus?
@@ -91,7 +91,7 @@ Puhelimen akku, jonka kapasiteetti on $5000\,\text{mAh}$ ja nimellisjännite $3{
 ### Miksi lataus hidastuu lopussa
 Akun lähdejännite ei ole vakio: se kasvaa, kun akku latautuu. Latausvirtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus, joten kun lähdejännite kasvaa, virta pienenee. Tämä on luvun yksinkertaistettu virtapiirimalli. Todellisen litiumioniakun latausta ohjaa elektroniikka. Latauksen alkuvaiheessa virtaa voidaan pitää likimain vakiona. Kun akun jännite saavuttaa sallitun ylärajan, ohjaus pitää jännitteen vakiona ja latausvirta pienenee vähitellen. Siksi viimeisten prosenttien lataaminen vie enemmän aikaa, ja lopuksi ohjauspiiri katkaisee virran. Akku myös lämpenee latauksessa, koska virta kulkee sen sisäisen resistanssin läpi.
 
-Kuvassa on tämän piirimallin lataus ilman ohjauselektroniikkaa, kun $R + R_\text{s} = 0{,}50\,\Omega$ ja akun lähdejännite kasvaa tasaisesti siirtyneen varauksen mukana.
+Kuvassa on tällä piirimallilla laskettu lataus ilman ohjauselektroniikkaa, kun $R + R_\text{s} = 0{,}50\,\Omega$ ja akun lähdejännite kasvaa tasaisesti siirtyneen varauksen mukana.
 
 <svg data-fig="lataus" viewBox="0 0 600 620" role="img" aria-label="Kaksi kuvaajaa mittakaavassa, yhteinen aika-akseli tunteina; yksinkertaistettu piirimalli ilman ohjauselektroniikkaa. Ylempi: laturin jännite 4,5 volttia on vaakaviiva. Akun lähdejännite E kasvaa 3,40 voltista 4,20 volttiin yhä hitaammin noin 1,6 tunnin aikana. Viivojen väli eli virtaa ajava jännite pienenee 1,1 voltista 0,3 volttiin. Alempi: latausvirta I pienenee samalla 2,2 ampeerista 0,6 ampeeriin." style="max-width:100%;font-size:24px">
   <line x1="208" y1="270" x2="208" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -373,7 +373,7 @@ Kysytään latausvirtaa $I$ ja napajännitettä $U$.
 ## Yleinen virhekäsitys
 Moni ajattelee, että akkuun ladataan sähkövarausta ja että tyhjästä akusta varaus on loppunut. Akku on kuitenkin sähköisesti neutraali koko ajan. Ladattaessa siihen varastoituu kemiallista energiaa, ja kapasiteetti kertoo, kuinka suuri varaus akun läpi voi kulkea, kun se purkautuu.
 
-Toinen virhe on verrata akkuja pelkkien milliampeerituntien perusteella. Ampeeritunti on varauksen yksikkö, ei energian. Varavirtalähde, jossa on $10\,000\,\text{mAh}$ jännitteellä $3{,}7\,\text{V}$, sisältää vähemmän energiaa kuin kannettavan tietokoneen akku, jossa on $4000\,\text{mAh}$ jännitteellä $11{,}4\,\text{V}$: $37\,\text{Wh}$ ja $46\,\text{Wh}$. Kolmas virhe on laskea latausvirta laturin jännitteestä yksin. Virtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus.
+Toinen virhe on verrata akkuja pelkkien milliampeerituntien perusteella. Ampeeritunti on varauksen yksikkö, ei energian. Varavirtalähde, jossa on $10\,000\,\text{mAh}$ jännitteellä $3{,}7\,\text{V}$, sisältää vähemmän energiaa kuin kannettavan tietokoneen akku, jossa on $4000\,\text{mAh}$ jännitteellä $11{,}4\,\text{V}$: $37\,\text{Wh}$ ja $46\,\text{Wh}$. Kolmas virhe on laskea latausvirta pelkästä laturin jännitteestä. Virtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus.
 
 ## Tiivistelmä
 - Paristo on kertakäyttöinen ja akku ladattava. Kumpikin muuttaa kemiallista energiaa sähköenergiaksi; akku ei varastoi varausta vaan kemiallista energiaa.

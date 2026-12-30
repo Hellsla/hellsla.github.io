@@ -177,10 +177,10 @@
       "prompt": "Kirjoita taulukoiden laskujen perusteella: miksi laitteita ei pidä käyttää samaan aikaan, vaikka mikään niistä ei ole rikki, ja miksi sama sulake ei suojaa ihmistä? Miksi märkä iho tekee sähköiskusta vaarallisemman?",
       "model": "Ryhmän laitteet ovat rinnan, joten niiden virrat summautuvat sulakkeessa. Vedenkeitin ottaa $8{,}7\\,\\text{A}$ ja mikroaaltouuni $5{,}2\\,\\text{A}$; kumpikin mahtuu yksin $10\\,\\text{A}$:n ryhmään, mutta yhdessä virta on $13{,}9\\,\\text{A}$ eli yli sulakkeen nimellisvirran, joten laitteita ei pidä käyttää samaan aikaan. Johdon mukaan mitoitettu sulake suojaa johtoa ylikuumenemiselta: se katkaisee ylivirran sitä nopeammin, mitä suurempi ylivirta on, ja pieni ylivirta voi kestää pitkään. Sulake reagoi ampeerien virtoihin, mutta ihmiselle vaarallinen virta on kymmeniä milliampeereja, vain murto-osa sulakkeen nimellisvirrasta. Siksi ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja. Kehon läpi kulkeva virta on $I = U : R$. Kun iho ja lattia ovat märkiä, resistanssi pienenee noin $200\\,\\text{k}\\Omega$:sta noin $1\\,\\text{k}\\Omega$:iin, ja virta kasvaa noin $1\\,\\text{mA}$:sta noin $230\\,\\text{mA}$:iin, mikä on hengenvaarallinen. Luvut on laskettu keksitystä esimerkkiaineistosta.",
       "criteria": [
-        "Vastaus kertoo, että rinnankytkettyjen laitteiden virrat summautuvat sulakkeessa, ja perustelee sen keittiötaulukon luvuilla.",
-        "Vastaus selittää, että sulake suojaa johtoa ylikuumenemiselta eikä huomaa ihmiselle vaarallista milliampeerien virtaa.",
-        "Vastaus nimeää suojan, joka reagoi milliampeerien virtoihin, esimerkiksi vikavirtasuojan.",
-        "Vastaus kertoo, että märän ihon pienempi resistanssi antaa Ohmin lain mukaan suuremman virran, ja vertaa virtaa vaikutusrajoihin."
+        "Kerroin, että rinnankytkettyjen laitteiden virrat summautuvat sulakkeessa, ja perustelin sen keittiötaulukon luvuilla.",
+        "Selitin, että sulake suojaa johtoa ylikuumenemiselta eikä huomaa ihmiselle vaarallista milliampeerien virtaa.",
+        "Nimesin suojan, joka reagoi milliampeerien virtoihin, esimerkiksi vikavirtasuojan.",
+        "Kerroin, että märän ihon pienempi resistanssi antaa Ohmin lain mukaan suuremman virran, ja vertasin virtaa vaikutusrajoihin."
       ]
     },
     {
@@ -222,7 +222,7 @@
         {
           "text": "Sulakkeen läpi kulkee virtojen summa, noin $12{,}6\\,\\text{A}$, joka ylittää $10\\,\\text{A}$.",
           "correct": true,
-          "feedback": "Oikein. Laitteet ovat rinnan, ja sulake on ryhmäjohdon alussa, joten sen läpi kulkee molempien virta: $2900\\,\\text{W} : 230\\,\\text{V} \\approx 12{,}6\\,\\text{A}$. Virrat on laskettu oikein, mutta johtopäätös vertaa väärää virtaa sulakkeeseen."
+          "feedback": "Oikein. Laitteet ovat rinnan, ja sulake on ryhmäjohdon alussa, joten sen läpi kulkee molempien virta: $2900\\,\\text{W} : 230\\,\\text{V} \\approx 12{,}6\\,\\text{A}$. Virrat on laskettu oikein, mutta johtopäätöksessä väärää virtaa verrataan sulakkeen nimellisvirtaan."
         },
         {
           "text": "Virrat on laskettu väärin: virta on jännite jaettuna teholla.",
@@ -275,7 +275,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Askeljännite",
-      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan lyhyin askelin jalat yhdessä?",
+      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin?",
       "choices": [
         {
           "text": "Maan potentiaali pienenee etäisyyden kasvaessa, joten pitkän askeleen jalkojen välille tulee suuri jännite.",
@@ -328,9 +328,9 @@
       "model": "Pesukone on suojausluokan I laite, joten sen metallirunko on kytketty keltavihreään suojamaadoitusjohtimeen eli suojajohtimeen. Kun vaihejohdin koskettaa runkoa, vikavirta pääsee kulkemaan suojajohdinta pitkin takaisin sähkönsyöttöön, ja tämän reitin resistanssi on hyvin pieni. Silloin vikavirta on suuri, paljon suurempi kuin sulakkeen nimellisvirta, ja sulake katkaisee virran nopeasti. Ilman maadoitusta runko jäisi jännitteiseksi, ja virta kulkisi runkoon koskevan ihmisen kautta maahan. Suojausluokan II laitteessa ei ole kosketeltavia johtavia osia, joihin vika voisi tuoda jännitteen, koska kaksinkertainen tai vahvistettu eristys erottaa jännitteiset osat käyttäjästä.",
       "criteria": [
         "Vastaus kertoo, että suojamaadoitusjohdin yhdistää rungon suojajohtimeen ja vikavirta kulkee sitä pitkin takaisin sähkönsyöttöön.",
-        "Vastaus selittää, että vikavirta on suuri, joten sulake katkaisee virran.",
-        "Vastaus kertoo, mitä tapahtuisi ilman maadoitusta: virta kulkisi ihmisen kautta.",
-        "Vastaus perustelee luokan II laitteen turvallisuuden kaksinkertaisella tai vahvistetulla eristyksellä."
+        "Selitin, että vikavirta on suuri, joten sulake katkaisee virran.",
+        "Kerroin, mitä tapahtuisi ilman maadoitusta: virta kulkisi ihmisen kautta.",
+        "Perustelin luokan II laitteen turvallisuuden kaksinkertaisella tai vahvistetulla eristyksellä."
       ]
     },
     {

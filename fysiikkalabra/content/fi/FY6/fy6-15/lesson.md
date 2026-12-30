@@ -114,7 +114,7 @@ Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jop
 
 Lintu voi istua paljaalla johtimella, koska sen molemmat jalat ovat lähes samassa potentiaalissa: jalkojen välinen potentiaaliero on hyvin pieni, joten linnun kautta kulkee vain erittäin pieni virta. Vaara syntyy, kun keho yhdistää kaksi eri potentiaalissa olevaa kohtaa, esimerkiksi johtimen ja maan.
 
-Jos johdin putoaa maahan, virta leviää maaperään. Maan potentiaali on suurin kosketuskohdassa ja pienenee etäisyyden kasvaessa, joten eri kohtien välillä on jännite. Ihmisen jalkojen välistä jännitettä kutsutaan **askeljännitteeksi**: se on sitä suurempi, mitä lähempänä kosketuskohtaa ollaan ja mitä pidempi askel on. Pudonneen johtimen luota poistutaan lyhyin askelin jalat yhdessä tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$.
+Jos johdin putoaa maahan, virta leviää maaperään. Maan potentiaali on suurin kosketuskohdassa ja pienenee etäisyyden kasvaessa, joten eri kohtien välillä on jännite. Ihmisen jalkojen välistä jännitettä kutsutaan **askeljännitteeksi**: se on sitä suurempi, mitä lähempänä kosketuskohtaa ollaan ja mitä pidempi askel on. Pudonneen johtimen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$.
 
 <svg data-fig="askel" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: maahan pudonnut sähköjohto ja askeljännite. Vasemmalla puupylväs, jonka katkennut johdin on pudonnut maahan; putoamiskohdassa on kipinä. Maan sisällä putoamiskohdan ympärillä on sisäkkäisiä katkoviivakaaria, joilla potentiaali on sama; väri vaalenee punertavasta hiekanväriseksi kauemmas mentäessä, ja nuoli kertoo, että potentiaali pienenee. Keskellä ihminen ottaa pitkän askeleen: hänen jalkansa ovat eri kaarilla, ja jalkojen välillä on askeljännite U askel. Oikealla ihminen seisoo jalat yhdessä, ja hänen jalkojensa välinen jännite on lähes nolla." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-15-askel.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
@@ -135,7 +135,7 @@ Ryhmän laitteet ovat rinnan samassa jännitteessä, joten jokaisen laitteen vir
 ```latex
 I = \frac{P_1 + P_2 + P_3 + \dots}{U}
 ```
-missä $I$ on ryhmäjohdon kokonaisvirta ($\text{A}$), $P_1, P_2, \dots$ samaan aikaan päällä olevien laitteiden tehot ($\text{W}$) ja $U$ verkkojännite $230\,\text{V}$. Se on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tällä kurssilla niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Ryhmä ei ole ylikuormitettu, kun $I$ on enintään sulakkeen nimellisvirta $I_\text{s}$. Laitteiden yhteisteho saa siis olla $10\,\text{A}$:n ryhmässä enintään $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ ja $16\,\text{A}$:n ryhmässä $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$.
+missä $I$ on ryhmäjohdon kokonaisvirta ($\text{A}$), $P_1, P_2, \dots$ samaan aikaan päällä olevien laitteiden tehot ($\text{W}$) ja $U$ verkkojännite $230\,\text{V}$. Verkkojännite on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tällä kurssilla niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Ryhmä ei ole ylikuormitettu, kun $I$ on enintään sulakkeen nimellisvirta $I_\text{s}$. Laitteiden yhteisteho saa siis olla $10\,\text{A}$:n ryhmässä enintään $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ ja $16\,\text{A}$:n ryhmässä $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$.
 
 ```pysahdy
 Samassa ryhmässä ovat päällä silitysrauta ($1{,}1\,\text{kW}$) ja kahvinkeitin ($0{,}70\,\text{kW}$). Kuinka suuri on ryhmäjohdon virta?
@@ -152,7 +152,7 @@ missä $I$ on kehon läpi kulkeva virta ($\text{A}$), $U$ kosketusjännite eli j
 
 Kehon resistanssi ei ole vakio. Suurin osa siitä on ihossa, ja se riippuu ihon kosteudesta, kosketuspinnan koosta, virran reitistä ja jännitteestä. Kuivalla iholla ja eristävillä kengillä virtatien resistanssi voi olla satoja kilo-ohmeja. Märkä tai hikinen iho, suuri kosketuspinta ja paljaat jalat märällä lattialla pienentävät sen noin kilo-ohmiin, jolloin $230\,\text{V}$:n kosketusjännite antaa virran $230\,\text{V} : 1\,\text{k}\Omega \approx 230\,\text{mA}$. Kehon sisäosien resistanssi on vain satojen ohmien luokkaa.
 
-Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla mihinkään muuhun maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen: silloin virta kulkee kenkien ohi. Kenkiä ei saa pitää sähköiskulta suojaavana varusteena.
+Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla mihinkään maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen. Jos hän koskee, virta kulkee kenkien ohi. Kenkiä ei saa pitää sähköiskulta suojaavana varusteena.
 
 | $I$ (noin) | vaikutus |
 | --- | --- |

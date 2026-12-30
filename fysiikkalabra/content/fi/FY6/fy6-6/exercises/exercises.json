@@ -96,7 +96,7 @@
     {
       "id": "fy6-6-L1-08",
       "level": 1,
-      "text": "Vastuksen yli on jännite $2{,}0\\,\\text{V}$, ja vastuksen teho on $0{,}80\\,\\text{W}$. Jännite nostetaan kolminkertaiseksi, arvoon $6{,}0\\,\\text{V}$, ja vastuksen resistanssi pysyy samana. Kuinka suuri teho vastuksessa on nyt?",
+      "text": "Vastuksen yli on jännite $2{,}0\\,\\text{V}$, ja vastuksen teho on $0{,}80\\,\\text{W}$. Jännite nostetaan kolminkertaiseksi, arvoon $6{,}0\\,\\text{V}$, ja vastuksen resistanssi pysyy samana. Kuinka suuri vastuksen teho on nyt?",
       "kind": [
         "model"
       ],
@@ -126,7 +126,7 @@
       "unit": "W",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7.2, "feedback": "Käytit koko lähteen jännitettä yhdelle osalle. Kuinka suuri osa jännitteestä on juuri sen yli?"},
+        {"value": 7.2, "feedback": "Käytit yhden vastuksen jännitteenä koko lähteen jännitettä. Kuinka suuri osa jännitteestä on juuri tämän vastuksen yli?"},
         {"value": 1.6, "feedback": "Tämä on toisen komponentin teho. Kumpaa kysyttiin?"},
         {"value": 4.8, "feedback": "Tämä on koko kytkennän teho. Kysyttiin yhden osan tehoa."}
       ]
@@ -157,7 +157,7 @@
       "id": "fy6-6-L2-05",
       "level": 2,
       "core": true,
-      "text": "Vastus oli ilmassa, jonka lämpötila oli $22{,}0\\,{}^\\circ\\text{C}$. Vastukseen kytkettiin eri jännitteitä, ja kullakin jännitteellä odotettiin, kunnes vastuksen pinnan lämpötila $T$ ei enää muuttunut. Taulukossa on jännite $U$, virta $I$ ja vakiintunut lämpötila $T$.\n\na) Laske teho $P = UI$ jokaiselle mittaukselle ja piirrä kuvaaja, jossa lämpötilan nousu $\\Delta T = T - 22{,}0\\,{}^\\circ\\text{C}$ on tehon $P$ funktio. Sovita pisteisiin suora.\n\nb) Kuinka monta kelviniä vastuksen pinta lämpenee yhtä wattia kohti?\n\nc) Selitä, miksi lämpötila vakiintuu eikä nouse loputtomiin.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Vastus oli ilmassa, jonka lämpötila oli $22{,}0\\,{}^\\circ\\text{C}$. Vastukseen kytkettiin eri jännitteitä, ja kullakin jännitteellä odotettiin, kunnes vastuksen pinnan lämpötila $T$ ei enää muuttunut. Taulukossa on jännite $U$, virta $I$ ja vakiintunut lämpötila $T$.\n\na) Laske teho $P = UI$ jokaiselle mittaukselle ja piirrä lämpötilan nousu $\\Delta T = T - 22{,}0\\,{}^\\circ\\text{C}$ tehon $P$ funktiona. Sovita pisteisiin suora.\n\nb) Kuinka monta kelviniä vastuksen pinta lämpenee yhtä wattia kohti?\n\nc) Selitä, miksi lämpötila vakiintuu eikä nouse loputtomiin.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph",
@@ -205,7 +205,7 @@
     {
       "id": "fy6-6-L2-06",
       "level": 2,
-      "text": "Taulukossa on pienen hehkulampun jännite $U$ ja virta $I$ mitattuna eri jännitteillä.\n\na) Laske lampun teho $P = UI$ jokaiselle mittaukselle.\n\nb) Kuinka monta prosenttia lampun teho kasvaa, kun jännite kasvaa arvosta $3{,}0\\,\\text{V}$ arvoon $6{,}0\\,\\text{V}$?\n\nc) Jos lampun resistanssi pysyisi vakiona, teho kasvaisi tässä $300\\,\\%$. Selitä, miksi teho kasvaa vähemmän.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Taulukossa on pienen hehkulampun virta $I$ eri jännitteillä $U$.\n\na) Laske lampun teho $P = UI$ jokaiselle mittaukselle.\n\nb) Kuinka monta prosenttia lampun teho kasvaa, kun jännite kasvaa arvosta $3{,}0\\,\\text{V}$ arvoon $6{,}0\\,\\text{V}$?\n\nc) Jos lampun resistanssi pysyisi vakiona, teho kasvaisi tässä $300\\,\\%$. Selitä, miksi teho kasvaa vähemmän.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"

@@ -16,8 +16,8 @@
       "unit": "C",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3000, "feedback": "Akun merkintä on varaus muussa yksikössä. Kuinka monta coulombia on yksi ampeeritunti?"},
-        {"value": 3, "feedback": "Akun merkintä on varaus muussa yksikössä. Kuinka monta coulombia on yksi ampeeritunti?"}
+        {"value": 3000, "feedback": "Akkuun merkitty kapasiteetti on varaus, mutta eri yksikössä. Kuinka monta coulombia on yksi ampeeritunti?"},
+        {"value": 3, "feedback": "Akkuun merkitty kapasiteetti on varaus, mutta eri yksikössä. Kuinka monta coulombia on yksi ampeeritunti?"}
       ]
     },
     {
@@ -88,7 +88,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Plusnavalta miinusnavalle, koska laturi ajaa virran akun läpi purkautumiselle vastakkaiseen suuntaan.",
+      "answer": "Plusnavalta miinusnavalle, koska laturi ajaa virran akun läpi päinvastaiseen suuntaan kuin purkautuessa.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -105,7 +105,7 @@
           "feedback": "Akkua ladataan tasajännitteellä, joten virran suunta pysyy samana koko latauksen ajan."
         },
         {
-          "text": "Plusnavalta miinusnavalle, koska laturi ajaa virran akun läpi purkautumiselle vastakkaiseen suuntaan.",
+          "text": "Plusnavalta miinusnavalle, koska laturi ajaa virran akun läpi päinvastaiseen suuntaan kuin purkautuessa.",
           "correct": true,
           "feedback": "Oikein: latauksessa laturin jännite on suurempi kuin akun lähdejännite ja se ajaa virran akun läpi plusnavalta miinusnavalle. Purkautuessa suunta on akun sisällä päinvastainen."
         }
@@ -173,7 +173,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1, "feedback": "Tämä on koko virtatien resistanssi. Mikä osa siitä kuuluu muille osille?"},
+        {"value": 1, "feedback": "Tämä on koko silmukan resistanssi. Mikä osa siitä on laturin ja johdon resistanssia?"},
         {"value": 3.367, "feedback": "Akulla on oma lähdejännite, joka vastustaa laturia. Mikä jännite jää resistanssien yli?"}
       ]
     },
@@ -256,7 +256,7 @@
       "unit": "Wh",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12.6, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."},
+        {"value": 12.6, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske se uudelleen."},
         {"value": 11.1, "feedback": "Tämä on akun lähdejännitettä vastaava energia. Kysyttiin resistanssien sisäenergiaksi muuttuvaa osaa."}
       ]
     },
@@ -268,7 +268,7 @@
         "experiment",
         "graph"
       ],
-      "text": "Kokeessa $12\\,\\text{V}$:n lyijyakkua ladattiin säädettävällä laturilla. Laturin jännite $U_\\text{lat}$ ja latausvirta $I$ mitattiin viidellä jännitteen arvolla (esimerkkiaineisto). Laturin, johtojen ja akun resistanssit ovat yhteensä $R_\\text{kok}$, ja ne ja akun lähdejännite pysyvät vakioina.\n\nPiirrä pisteet $(U_\\text{lat}, I)$-koordinaatistoon ja sovita niihin suora. Jännitelain mukaan $I = \\dfrac{U_\\text{lat} - E}{R_\\text{kok}}$, joten suoran kulmakerroin on $\\dfrac{1}{R_\\text{kok}}$. Lue kulmakerroin kahdesta sovitetun suoran pisteestä ja määritä resistanssi $R_\\text{kok}$.",
+      "text": "Kokeessa $12\\,\\text{V}$:n lyijyakkua ladattiin säädettävällä laturilla. Laturin jännite $U_\\text{lat}$ ja latausvirta $I$ mitattiin viidellä jännitteen arvolla (esimerkkiaineisto). Laturin, johtojen ja akun resistanssit ovat yhteensä $R_\\text{kok}$. Resistanssit ja akun lähdejännite pysyvät vakioina.\n\nPiirrä pisteet $(U_\\text{lat}, I)$-koordinaatistoon ja sovita niihin suora. Jännitelain mukaan $I = \\dfrac{U_\\text{lat} - E}{R_\\text{kok}}$, joten suoran kulmakerroin on $\\dfrac{1}{R_\\text{kok}}$. Lue kulmakerroin kahdesta sovitetun suoran pisteestä ja määritä resistanssi $R_\\text{kok}$.",
       "answer": 0.4,
       "unit": "Ω",
       "tolerance": 0.05,

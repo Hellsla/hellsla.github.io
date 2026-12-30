@@ -20,7 +20,7 @@ missä $Q$ on kappaleen varauksen suuruus ($\text{C}$), $n$ ylimääräisten tai
 ```pysahdy
 Voiko kappaleen varaus olla $0{,}5e$ eli puolet alkeisvarauksesta?
 ---
-Ei voi. Varaus on aina kokonaisluku kertaa alkeisvaraus, $Q = ne$, koska siirtyvät vain kokonaiset elektronit.
+Ei voi. Varaus on aina kokonaisluku kertaa alkeisvaraus, $Q = ne$, koska vain kokonaisia elektroneja voi siirtyä.
 ```
 
 ### Varauksen säilyminen
@@ -71,7 +71,7 @@ Kun varausta siirtyy paikasta toiseen, kulkee sähkövirta. Johtimessa virta on 
 ### Varauksen ympärillä on sähkökenttä
 Varattu kappale vaikuttaa toiseen varattuun kappaleeseen koskematta siihen. Tätä kuvataan sähkökentän avulla: varaus muuttaa ympäröivää tilaa niin, että toiseen varaukseen kohdistuu siinä sähköinen voima. Kenttää havainnollistetaan kenttäviivoilla. Kenttäviivan suunta on suunta, johon pieneen positiiviseen testivaraukseen kohdistuva voima osoittaa; negatiiviseen varaukseen voima osoittaa kenttäviivaa vastaan.
 
-**Pistevaraus** on varattu kappale, jonka koko on pieni verrattuna tarkasteltaviin etäisyyksiin. Positiivisesta pistevarauksesta kenttäviivat lähtevät säteittäin ulospäin, ja negatiiviseen pistevaraukseen ne tulevat säteittäin sisäänpäin. Lähellä varausta viivat ovat tiheässä ja kenttä on voimakas; kauempana viivat harvenevat ja kenttä heikkenee. Kentän voimakkuutta käsitellään laskemalla luvussa *Homogeeninen sähkökenttä*.
+**Pistevaraus** on varattu kappale, jonka koko on pieni verrattuna tarkasteltaviin etäisyyksiin. Positiivisesta pistevarauksesta kenttäviivat lähtevät säteittäin ulospäin, ja negatiiviseen pistevaraukseen ne tulevat säteittäin sisäänpäin. Lähellä varausta viivat ovat tiheässä ja kenttä on voimakas; kauempana viivat harvenevat ja kenttä heikkenee. Kentän voimakkuuden laskemista käsitellään luvussa *Homogeeninen sähkökenttä*.
 
 <svg data-fig="kentta" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa, kaksi paneelia. Vasemmalla positiivinen pistevaraus, jonka ympärillä on kahdeksan säteittäistä kenttäviivaa, nuolet varauksesta poispäin. Oikealla negatiivinen pistevaraus, jonka kenttäviivojen nuolet osoittavat varausta kohti. Kummankin oikealla puolella on pieni positiivinen testivaraus, ja punainen voimanuoli osoittaa kenttäviivan suuntaan: positiivisesta varauksesta poispäin ja negatiivista varausta kohti. Kenttäviivat ovat vihreitä, voimanuoli punainen. Viivat ovat lähellä varausta tiheässä ja harvenevat kauempana." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-kentta.webp" x="-1.3" y="-1.3" width="603" height="353" preserveAspectRatio="none"/>
@@ -289,4 +289,4 @@ Toinen virhe on ajatella, että neutraaliin kappaleeseen ei vaikuta sähköinen 
 - Influenssissa varattu kappale siirtää johteen varauksia ja eristeessä polarisoi molekyylit, joten varattu kappale vetää neutraalia kappaletta puoleensa.
 - Sähkövirta on varauksen siirtymistä, $I = Q : t$.
 - Pistevarauksen kenttäviivat ovat säteittäisiä: positiivisesta ulospäin ja negatiiviseen sisäänpäin, ja kenttä heikkenee etäisyyden kasvaessa.
-- Coulombin laki $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$: kaksinkertainen etäisyys antaa neljäsosan voimasta. Voima ja vastavoima ovat yhtä suuret, ja usean varauksen voimat lasketaan yhteen vektoreina.
+- Coulombin laki $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$: kaksinkertaisella etäisyydellä voima on neljäsosa. Voima ja vastavoima ovat yhtä suuret, ja usean varauksen voimat lasketaan yhteen vektoreina.

@@ -206,7 +206,7 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 ## fy6-13-L3-04
 **Annettu:** latausvirta $I = 15\,\text{mA}$, taulukon pisteet $(t;\ U)$: $(0\,\text{s};\ 0\,\text{V})$, $(2\,\text{s};\ 203\,\text{V})$, $(4\,\text{s};\ 396\,\text{V})$, $(6\,\text{s};\ 607\,\text{V})$, $(8\,\text{s};\ 805\,\text{V})$, $(10\,\text{s};\ 992\,\text{V})$ ja $(12\,\text{s};\ 1201\,\text{V})$, iskun jännite $1{,}8\,\text{kV}$, purkautumisaika $5{,}0\,\text{ms}$
 **Kysytty:** iskun keskimääräinen teho $P$ kilowatteina, lisäksi latausaika ja perustelu kondensaattorin koskemattomuudelle
-**Periaate:** Vakiovirralla varaus on $Q = It$ ja kondensaattorille $Q = CU$, joten $U = \tfrac{I}{C} t$: jännite kasvaa suoraan ajan mukana, ja suoran kulmakerroin on $\tfrac{I}{C}$. Kun kapasitanssi tunnetaan, iskussa vapautuva energia on kondensaattorin energia $\tfrac{1}{2} C U^2$, ja keskimääräinen teho saadaan jakamalla se purkautumisajalla.
+**Periaate:** Vakiovirralla varaus on $Q = It$ ja kondensaattorille $Q = CU$, joten $U = \tfrac{I}{C} t$: jännite on suoraan verrannollinen aikaan, ja suoran kulmakerroin on $\tfrac{I}{C}$. Kun kapasitanssi tunnetaan, iskussa vapautuva energia on kondensaattorin energia $\tfrac{1}{2} C U^2$, ja keskimääräinen teho saadaan jakamalla se purkautumisajalla.
 **Kuvaajan lukeminen:** Pisteet asettuvat origon kautta kulkevalle suoralle, ja jännite kasvaa noin $100\,\text{V}$ sekunnissa. Kulmakerroin luetaan sovitetun suoran kahdesta kaukana toisistaan olevasta pisteestä, origosta ja pisteestä $(12\,\text{s};\ 1200\,\text{V})$: $\tfrac{1200\,\text{V}}{12\,\text{s}} = 100\,\tfrac{\text{V}}{\text{s}}$.
 **Kaava:** $$\begin{aligned} Q &= I t \\ Q &= C U \\ U &= \dfrac{I}{C}\,t = k t \\ C &= \dfrac{I}{k} \\ W &= \tfrac{1}{2} Q U \\ Q &= C U \\ W &= \tfrac{1}{2} C U^2 \\ P &= \dfrac{W}{t} \end{aligned}$$
 **Muunnokset:** $I = 15\,\text{mA} = 15 \cdot 10^{-3}\,\text{A}$, $U = 1{,}8\,\text{kV} = 1800\,\text{V}$ ja $t = 5{,}0\,\text{ms} = 5{,}0 \cdot 10^{-3}\,\text{s}$
@@ -229,7 +229,7 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 ## fy6-13-L1-10
 **Annettu:** levyn pinta-ala $A = 250\,\text{cm}^2$, eristeen paksuus $d = 0{,}10\,\text{mm}$, $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\,\text{F/m}$ ja taulukosta (MAFY-taulukko, *Eristeiden suhteellisia permittiivisyyksiä*) polyeteenin $\varepsilon_\text{r} = 2{,}3$
 **Kysytty:** kapasitanssi $C$ nanofaradeina
-**Periaate:** Levykondensaattorin kapasitanssi riippuu vain sen rakenteesta: levyjen pinta-alasta, etäisyydestä ja eristeaineesta. Eriste kasvattaa kapasitanssia kertoimella $\varepsilon_\text{r}$ ilmaan verrattuna.
+**Periaate:** Levykondensaattorin kapasitanssi riippuu vain sen rakenteesta: levyjen pinta-alasta, etäisyydestä ja eristeaineesta. Eriste kasvattaa kapasitanssin $\varepsilon_\text{r}$-kertaiseksi ilmaan verrattuna.
 **Kaava:** $C = \dfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$
 **Muunnokset:** $A = 250\,\text{cm}^2 = 250 \cdot 10^{-4}\,\text{m}^2 = 0{,}025\,\text{m}^2$, $d = 0{,}10\,\text{mm} = 1{,}0 \cdot 10^{-4}\,\text{m}$ ja lopuksi $1\,\text{nF} = 10^{-9}\,\text{F}$
 **Sijoitus:** $C = \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 2{,}3 \cdot 0{,}025\,\text{m}^2}{1{,}0 \cdot 10^{-4}\,\text{m}} = 5{,}09 \cdot 10^{-9}\,\text{F} = 5{,}09\,\text{nF}$
@@ -240,7 +240,7 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 **Annettu:** kuvaaja: suora origosta pisteeseen $(120\,\mu\text{C};\ 8\,\text{V})$, latausjännite $U = 7{,}0\,\text{V}$
 **Kysytty:** varastoitunut energia $W$ mikrojouleina
 **Periaate:** Kondensaattorin kapasitanssi on varauksen ja jännitteen suhde, joka on vakio, ja siksi $(Q, U)$-kuvaaja on origon kautta kulkeva suora. Kapasitanssi saadaan siis mistä tahansa suoran pisteestä. Energia lasketaan kapasitanssista ja jännitteestä.
-**Kuvaajan lukeminen:** Suoran päätepiste on ruudukon kohdalla $Q = 120\,\mu\text{C}$ ja $U = 8\,\text{V}$. Kapasitanssi lasketaan tästä pisteestä, ja jännite $7{,}0\,\text{V}$ on tehtävän tieto.
+**Kuvaajan lukeminen:** Suora päättyy ruudukkoviivojen risteykseen, jossa $Q = 120\,\mu\text{C}$ ja $U = 8\,\text{V}$. Kapasitanssi lasketaan tästä pisteestä, ja jännite $7{,}0\,\text{V}$ on tehtävän tieto.
 **Kaava:** $$\begin{aligned} C &= \dfrac{Q}{U} \\ W &= \tfrac{1}{2} Q U \\ Q &= C U \\ W &= \tfrac{1}{2} C U^2 \end{aligned}$$
 **Muunnokset:** $Q = 120\,\mu\text{C} = 120 \cdot 10^{-6}\,\text{C}$ ja lopuksi $1\,\mu\text{J} = 10^{-6}\,\text{J}$
 **Sijoitus:** $C = \dfrac{120 \cdot 10^{-6}\,\text{C}}{8\,\text{V}} = 15 \cdot 10^{-6}\,\text{F}$ ja $W = \tfrac{1}{2} \cdot 15 \cdot 10^{-6}\,\text{F} \cdot (7{,}0\,\text{V})^2 = 3{,}675 \cdot 10^{-4}\,\text{J} = 367{,}5\,\mu\text{J}$

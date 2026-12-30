@@ -89,7 +89,7 @@ sarjaan kytkettyjen vastusten kokonaisresistanssi :: R = R_1 + R_2 + R_3 + \dots
 ```
 missä $R$ on kokonaisresistanssi ($\Omega$) ja $R_1$, $R_2$, $R_3$, … ovat vastusten resistanssit ($\Omega$).
 
-Kun $20\,\Omega$:n vastus ja lamppu kytketään sarjaan $5{,}0\,\text{V}$:n lähteeseen, niiden läpi kulkee sama virta, ja ominaiskäyriltä sillä virralla luetut jännitteet ovat yhteensä $5{,}0\,\text{V}$.
+Kun $20\,\Omega$:n vastus ja lamppu kytketään sarjaan $5{,}0\,\text{V}$:n lähteeseen, niiden läpi kulkee sama virta. Kun kummankin jännite luetaan ominaiskäyrältä tämän virran kohdalta, jännitteiden summa on $5{,}0\,\text{V}$.
 
 <svg data-fig="ominaiskayrat" viewBox="0 0 600 520" role="img" aria-label="Kuvaaja mittakaavassa: jännite U voltteina virran I funktiona ampeereina. Vastuksen (20 ohmia) ominaiskäyrä on origon kautta kulkeva suora ja hehkulampun ominaiskäyrä kaareva. Sarjaan kytkettyjen vastuksen ja lampun läpi kulkee sama virta, noin 0,18 ampeeria, joka on merkitty pystysuoralla katkoviivalla. Sen kohdalta luetaan lampun jännite noin 1,4 volttia ja vastuksen jännite noin 3,6 volttia. Oikealla nämä kaksi jännitettä on pinottu päällekkäin: yhteensä 5,0 volttia eli lähteen jännite." style="max-width:100%;font-size:24px">
   <line x1="176.5" y1="450" x2="176.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -153,7 +153,7 @@ Rinnankytkennässä virrat summautuvat, $I = I_1 + I_2$, ja jokaisen vastuksen y
 ```kaavat
 rinnan kytkettyjen vastusten kokonaisresistanssi :: \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \dots
 ```
-missä $R$ on kokonaisresistanssi ja $R_1$, $R_2$, $R_3$, … ovat haarojen resistanssit. Yhtälöstä saadaan ensin luku $\tfrac{1}{R}$, jonka yksikkö on $\tfrac{1}{\Omega}$. Kokonaisresistanssi on sen käänteisluku, joten laskun lopuksi on muistettava kääntää. Kahdelle rinnakkaiselle vastukselle yhtälön voi ratkaista valmiiksi:
+missä $R$ on kokonaisresistanssi ja $R_1$, $R_2$, $R_3$, … ovat haarojen resistanssit. Yhtälöstä saadaan ensin luku $\tfrac{1}{R}$, jonka yksikkö on $\tfrac{1}{\Omega}$. Kokonaisresistanssi on sen käänteisluku, joten laskun lopuksi on muistettava ottaa käänteisluku. Kahdelle rinnakkaiselle vastukselle yhtälön voi ratkaista valmiiksi:
 ```latex
 R = \frac{R_1 R_2}{R_1 + R_2}
 ```

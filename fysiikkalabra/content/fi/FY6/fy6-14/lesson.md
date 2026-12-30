@@ -217,7 +217,7 @@ missä $R$ on etuvastuksen resistanssi ($\Omega$), $U$ lähteen jännite ($\text
 Komponentin teho on sen jännite kertaa virta (luku *Sähköteho ja vastuksen lämpeneminen*): LEDin teho on $P_\text{D} = U_\text{D} I$ ja vastuksen teho $P_R = U_R I$. Vastuksessa sähköenergia muuttuu vastuksen sisäenergiaksi, joten vastus valitaan niin, että se kestää tämän tehon. Estosuunnassa $I = 0$, joten $U_R = RI = 0$ ja diodin jännite on koko lähteen jännite $U$.
 
 ```pysahdy
-LED vaatii virran $10\,\text{mA}$, ja sen jännite on $1{,}8\,\text{V}$. Lähde on $3{,}3\,\text{V}$. Kuinka suuri etuvastus tarvitaan?
+LEDin virraksi halutaan $10\,\text{mA}$, ja sen jännite on $1{,}8\,\text{V}$. Lähteen jännite on $3{,}3\,\text{V}$. Kuinka suuri etuvastus tarvitaan?
 ---
 $R = \tfrac{U - U_\text{D}}{I}$. Sijoitus: $\tfrac{3{,}3\,\text{V} - 1{,}8\,\text{V}}{0{,}010\,\text{A}} = 150\,\Omega$.
 ```

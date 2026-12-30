@@ -326,7 +326,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $v = \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19} \cdot 1100}{2{,}18 \cdot 10^{-25}}}\,\text{m/s} \approx 4{,}0 \cdot 10^{4}\,\text{m/s}$
 **Vastaus:** Ionit lähtevät moottorista noin $4{,}0 \cdot 10^{4}\,\text{m/s}$:n eli $40\,\text{km/s}$:n nopeudella. Hilojen etäisyys ei vaikuta tulokseen: jos etäisyys kasvaa, kenttä $E = \tfrac{U}{d}$ ja voima pienenevät samassa suhteessa kuin kiihdytysmatka kasvaa, joten työ $Fd = eEd = eU$ pysyy samana.
-**Järkevyys:** Ionin liike-energia on $eU = 1100\,\text{eV} \approx 1{,}8 \cdot 10^{-16}\,\text{J}$. Nopeus on monta kertaa suurempi kuin kemiallisen rakettimoottorin suihkun nopeus, muutama kilometri sekunnissa, mutta paljon pienempi kuin valon nopeus.
+**Järkevyys:** Ionin liike-energia on $eU = 1100\,\text{eV} \approx 1{,}8 \cdot 10^{-16}\,\text{J}$. Nopeus on moninkertainen kemiallisen rakettimoottorin suihkun nopeuteen (muutama kilometri sekunnissa) verrattuna, mutta paljon pienempi kuin valon nopeus.
 
 ### c)
 **Annettu:** $I = 1{,}76\,\text{A}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, $m = 2{,}18 \cdot 10^{-25}\,\text{kg}$
@@ -340,7 +340,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 
 ### d)
 **Annettu:** $U = 1100\,\text{V}$, $I = 1{,}76\,\text{A}$, $N \approx 1{,}10 \cdot 10^{19}\,\text{1/s}$ (c-kohta), ionin liike-energia $1{,}76 \cdot 10^{-16}\,\text{J}$ (b-kohta)
-**Kysytty:** kiihdyttämiseen tarvittava teho $P$ ja vertailu ionien liike-energiaan sekunnissa
+**Kysytty:** kiihdyttämiseen tarvittava teho $P$ ja sen vertailu ionien sekunnissa saamaan liike-energiaan
 **Periaate:** Sähköteho on jännite kertaa virta. Jokainen ioni saa liike-energian $eU$, joten sekunnissa ionit saavat energian $N \cdot eU$, ja koska $N = \tfrac{I}{e}$, tämä on $UI$.
 **Kaava:** $$\begin{aligned} P &= UI \\ \dfrac{E_\text{k}}{t} &= N \cdot \tfrac{1}{2}mv^2 \\ \tfrac{1}{2}mv^2 &= eU \\ \dfrac{E_\text{k}}{t} &= NeU = UI \end{aligned}$$
 **Muunnokset:** Ei tarvita.
@@ -362,7 +362,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 ### a)
 **Annettu:** $C = 0{,}47\,\text{F}$, $U = 4{,}5\,\text{V}$
 **Kysytty:** kondensaattorin varaus $Q$ ja energia $W$
-**Periaate:** Varaus on kapasitanssi kertaa jännite. Kondensaattorin energia on puolet varauksen ja jännitteen tulosta, koska latauksessa varaukset siirtyivät keskimäärin puolen loppujännitteen yli.
+**Periaate:** Varaus on kapasitanssi kertaa jännite. Kondensaattorin energia on puolet varauksen ja jännitteen tulosta, koska latauksessa varaukset siirtyivät keskimäärin sellaisen jännitteen yli, joka on puolet loppujännitteestä.
 **Kaava:** $Q = CU$ ja $W = \tfrac{1}{2}CU^2$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $Q = 0{,}47\,\text{F} \cdot 4{,}5\,\text{V} \approx 2{,}1\,\text{C}$ ja $W = \tfrac{1}{2} \cdot 0{,}47\,\text{F} \cdot (4{,}5\,\text{V})^2 \approx 4{,}8\,\text{J}$
@@ -539,7 +539,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 
 ### Yleisiä virheitä
 - Vaa'an lukema grammoina tulkitaan suoraan voimaksi ilman kerrointa $g$ ja muuntamista kilogrammoiksi.
-- Senttimetrejä ei muunneta metreiksi, jolloin varaus on sata kertaa liian suuri.
+- Senttimetrejä ei muunneta metreiksi, jolloin varaukseksi saadaan satakertainen arvo.
 - Pisteisiin $(r, F)$ sovitetaan suora, tai lyhimmän etäisyyden pisteet pakotetaan samalle suoralle.
 - Kulmakertoimesta lasketaan $q$ unohtamalla neliöjuuri.
 
@@ -574,8 +574,8 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 
 ### c)
 **Annettu:** $P = 5{,}0\,\text{kW}$, $U = 51{,}2\,\text{V}$, $16$ kennoa, joiden kunkin sisäinen resistanssi on $0{,}50\,\text{m}\Omega$, kaapelin resistanssi $4{,}0\,\text{m}\Omega$
-**Kysytty:** akuston virta $I$ ja sisäenergiaksi muuttuva teho $P_\text{h}$
-**Periaate:** Teho on jännite kertaa virta. Kennojen sisäiset resistanssit ovat sarjassa keskenään ja kaapelin kanssa, joten resistanssit lasketaan yhteen. Joulen lain mukaan resistanssissa sisäenergiaksi muuttuva teho on $RI^2$, ja tämä energia siirtyy lämpönä ympäristöön.
+**Kysytty:** akuston virta $I$ ja teho $P_\text{h}$, jolla sähköenergiaa muuttuu sisäenergiaksi
+**Periaate:** Teho on jännite kertaa virta. Kennojen sisäiset resistanssit ovat sarjassa keskenään ja kaapelin kanssa, joten resistanssit lasketaan yhteen. Joulen lain mukaan teho, jolla sähköenergiaa muuttuu resistanssissa sisäenergiaksi, on $RI^2$, ja tämä energia siirtyy lämpönä ympäristöön.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Muunnokset:** $5{,}0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0{,}50\,\text{m}\Omega = 8{,}0\,\text{m}\Omega$, joten $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0{,}012\,\Omega$
 **Sijoitus:** $I = \dfrac{5000\,\text{W}}{51{,}2\,\text{V}} \approx 97{,}7\,\text{A}$ ja $P_\text{h} = 0{,}012\,\Omega \cdot (97{,}7\,\text{A})^2 \approx 114\,\text{W}$
@@ -611,7 +611,7 @@ Siksi akuston paljaita johtavia osia ei käsitellä ilman asianmukaisia suojauks
 ### e)
 **Annettu:** $12{,}8\,\text{V}$:n akusto: neljä rinnakkaista ryhmää, kussakin neljä kennoa sarjassa; $P = 5{,}0\,\text{kW}$, $R_\text{k} = 4{,}0\,\text{m}\Omega$, $R_1 = 0{,}50\,\text{m}\Omega$
 **Kysytty:** virta $I$, kaapelin lämpöteho $P_\text{k}$ ja akuston lämpöteho $P_\text{s}$ sekä kytkentöjen vertailu
-**Periaate:** Ryhmässä on neljä kennoa sarjassa, joten ryhmän resistanssi on $4R_1$. Neljä samanlaista ryhmää rinnan jakaa virran tasan, joten akuston resistanssi on ryhmän resistanssi jaettuna neljällä. Lämpöteho on $RI^2$.
+**Periaate:** Ryhmässä on neljä kennoa sarjassa, joten ryhmän resistanssi on $4R_1$. Virta jakautuu tasan neljän samanlaisen rinnakkaisen ryhmän kesken, joten akuston resistanssi on ryhmän resistanssi jaettuna neljällä. Lämpöteho on $RI^2$.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{ryhmä} &= 4R_1 \\ \dfrac{1}{R_\text{s}} &= 4 \cdot \dfrac{1}{R_\text{ryhmä}} \\ R_\text{s} &= \dfrac{4R_1}{4} = R_1 \\ P_\text{k} &= R_\text{k} I^2 \\ P_\text{s} &= R_\text{s} I^2 \end{aligned}$$
 **Muunnokset:** $4{,}0\,\text{m}\Omega = 0{,}0040\,\Omega$ ja $0{,}50\,\text{m}\Omega = 0{,}00050\,\Omega$
 **Sijoitus:** $I = \dfrac{5000\,\text{W}}{12{,}8\,\text{V}} \approx 391\,\text{A}$, $P_\text{k} = 0{,}0040\,\Omega \cdot (391\,\text{A})^2 \approx 610\,\text{W}$ ja $P_\text{s} = 0{,}00050\,\Omega \cdot (391\,\text{A})^2 \approx 76\,\text{W}$
@@ -635,7 +635,7 @@ Jos kaapelin häviöt haluttaisiin pitää ennallaan, sen resistanssin pitäisi 
 Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 
 ### Yleisiä virheitä
-- Sarjaan kytkettyjen kennojen kapasiteetit lasketaan yhteen, jolloin energia on $16$ kertaa liian suuri.
+- Sarjaan kytkettyjen kennojen kapasiteetit lasketaan yhteen, jolloin energiaksi saadaan $16$-kertainen arvo.
 - Vaihtosuuntaajan hyötysuhteella kerrotaan eikä jaeta.
 - Sisäisiksi resistansseiksi otetaan vain yhden kennon resistanssi.
 - Milliohmeja ei muunneta ohmeiksi.

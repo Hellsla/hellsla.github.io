@@ -26,7 +26,7 @@
 **Muunnokset:** $R = 2{,}3\,\text{k}\Omega = 2{,}3 \cdot 1000\,\Omega = 2300\,\Omega$; tulos ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{2300\,\Omega} = 0{,}100\,\text{A} = 100\,\text{mA}$
 **Vastaus:** $100\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}3\,\text{k}\Omega$.
-**Järkevyys:** Resistanssin $2300\,\Omega$ lukuarvo on kymmenkertainen jännitteen $230\,\text{V}$ lukuarvoon verrattuna, joten virran lukuarvo on kymmenesosa ampeereina eli noin $0{,}1\,\text{A}$. Virta on kaksinkertainen kammiovärinän vaaran rajaan noin $50\,\text{mA}$ verrattuna, joten märin käsin kosketus on hengenvaarallinen.
+**Järkevyys:** Resistanssin $2300\,\Omega$ lukuarvo on kymmenkertainen jännitteen $230\,\text{V}$ lukuarvoon verrattuna, joten virta on kymmenesosa ampeerista eli noin $0{,}1\,\text{A}$. Virta on kaksinkertainen kammiovärinän vaaran rajaan noin $50\,\text{mA}$ verrattuna, joten märin käsin kosketus on hengenvaarallinen.
 
 ## fy6-15-L1-04
 **Annettu:** kosketusjännite $U = 230\,\text{V}$, virtatien resistanssi $R = 50\,\text{k}\Omega$
@@ -46,7 +46,7 @@
 **Muunnokset:** Ei tarvita: $1\,\Omega \cdot (1\,\text{A})^2 = 1\,\text{V} \cdot 1\,\text{A} = 1\,\text{W}$.
 **Sijoitus:** $P = 0{,}20\,\Omega \cdot (16\,\text{A})^2 = 0{,}20\,\Omega \cdot 256\,\text{A}^2 = 51{,}2\,\text{W}$
 **Vastaus:** $51\,\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa ja virrassa.
-**Järkevyys:** Teho on kuin pienen hehkulampun, mutta se jakautuu koko johdon pituudelle, joten ehjä johto lämpenee vain vähän. Jos johto on kelalla tiukasti rullattuna, siitä siirtyy energiaa lämpönä ympäristöön huonosti, ja johto voi kuumeta vaarallisesti.
+**Järkevyys:** Teho on yhtä suuri kuin pienen hehkulampun teho, mutta se jakautuu koko johdon pituudelle, joten ehjä johto lämpenee vain vähän. Jos johto on kelalla tiukasti rullattuna, siitä siirtyy energiaa lämpönä ympäristöön huonosti, ja johto voi kuumeta vaarallisesti.
 
 ## fy6-15-L1-06
 **Kysytty:** mikä väite suojamaadoituksen tehtävästä on oikein
@@ -105,7 +105,7 @@ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näill�
 **Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
 **Sijoitus:** $I = \dfrac{2000\,\text{W}}{230\,\text{V}} = 8{,}696\,\text{A}$ ja $P_\text{j} = 0{,}30\,\Omega \cdot (8{,}696\,\text{A})^2 = 22{,}68\,\text{W}$
 **Vastaus:** $23\,\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}30\,\Omega$.
-**Järkevyys:** Johdon jännite on $RI = 0{,}30\,\Omega \cdot 8{,}7\,\text{A} \approx 2{,}6\,\text{V}$, hyvin pieni verrattuna $230\,\text{V}$:iin, joten oletus pitää. Johdossa kuluu noin $1\,\%$ patterin tehosta, mikä on vähän mutta riittää lämmittämään kelalle rullattua johtoa.
+**Järkevyys:** Johdon jännite on $RI = 0{,}30\,\Omega \cdot 8{,}7\,\text{A} \approx 2{,}6\,\text{V}$, hyvin pieni verrattuna $230\,\text{V}$:iin, joten oletus pitää. Johdon lämpöteho on noin $1\,\%$ patterin tehosta, mikä on vähän mutta riittää lämmittämään kelalle rullattua johtoa.
 
 ## fy6-15-L2-03
 **Annettu:** jännite $U = 90\,\text{kV}$, ilman läpilyöntilujuus $E_\text{max} = 3{,}0\,\text{MV/m}$, tasainen kenttä
@@ -129,7 +129,7 @@ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näill�
 
 ## fy6-15-L2-05
 **Annettu:** kosketusjännite $U = 230\,\text{V}$; resistanssit taulukosta: $R_1 = 55\,\text{k}\Omega$ (kuiva iho, kumikengät), $R_2 = 12\,\text{k}\Omega$ (kuiva iho, paljaat jalat), $R_3 = 2{,}4\,\text{k}\Omega$ (märät kädet), $R_4 = 0{,}90\,\text{k}\Omega$ (kylpyammeessa)
-**Kysytty:** a) virta $I$ jokaisessa tilanteessa ja sen vaikutus; b) kylpyammeen ja kumikenkien virtojen suhde $I_4 : I_1$
+**Kysytty:** a) virta $I$ jokaisessa tilanteessa ja sen vaikutus; b) kylpyammeessa ja kumikengät jalassa kulkevien virtojen suhde $I_4 : I_1$
 **Periaate:** Keho on osa virtapiiriä kosketuskohdan ja maan välillä, joten kehon läpi kulkeva virta saadaan Ohmin laista virtatien resistanssin avulla. Virran vaikutus luetaan sen suuruudesta kynnysarvojen mukaan. Jännite on joka tilanteessa sama, joten virrat ovat kääntäen verrannollisia resistansseihin.
 **Kaava:** $I = \dfrac{U}{R}$ ja $\dfrac{I_4}{I_1} = \dfrac{U / R_4}{U / R_1} = \dfrac{R_1}{R_4}$
 **Muunnokset:** $R_1 = 55\,\text{k}\Omega = 55 \cdot 1000\,\Omega = 55\,000\,\Omega$, vastaavasti $R_2 = 12\,000\,\Omega$, $R_3 = 2400\,\Omega$ ja $R_4 = 900\,\Omega$; virrat ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$. Suhteessa kilo-ohmit supistuvat.
@@ -186,7 +186,7 @@ Ryhmällä on silloin kaksi syöttöä: sähkökeskus ja paneeli.
 **Sijoitus:** $I = \dfrac{800\,\text{W}}{230\,\text{V}} = 3{,}478\,\text{A} \approx 3{,}48\,\text{A}$
 **Kohta c):** Seuraava selitys perustuu luvun fysiikkaan ja tehtävän kahteen vaaraan.
 
-Tulipalon vaara: sulake on ryhmän alussa sähkökeskuksessa, joten se mittaa vain keskukselta tulevan virran.
+Tulipalon vaara: sulake on ryhmän alussa sähkökeskuksessa, joten sen läpi kulkee vain keskukselta tuleva virta.
 
 Oletetaan, että paneelin pistorasia on keskuksen ja ryhmän muiden laitteiden välissä.
 
@@ -262,7 +262,7 @@ Kauempana käyrä loivenee: kohtien $4{,}0\,\text{m}$ ja $6{,}0\,\text{m}$ väli
 **Annettu:** johtimien resistanssi $R = 0{,}40\,\Omega$; taulukosta virrat $I = 4{,}0$; $8{,}0$; $12{,}0$; $16{,}0\,\text{A}$ ja lämpötilan nousut $\Delta T = 2{,}1$; $7{,}6$; $17{,}2$; $30{,}4\,\text{K}$; eristeen raja $\Delta T_\text{max} = 50\,\text{K}$
 **Kysytty:** a) kulmakerroin $k$ yksikössä $\text{K/W}$; b) virta $I_\text{max}$, jolla lämpötilan nousu on $50\,\text{K}$, ampeereina; c) riittävätkö $16\,\text{A}$:n ja $25\,\text{A}$:n sulakkeet
 **Periaate:** Johtimen resistanssissa kehittyy lämpöteho $P = RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*). Kun lämpötila on vakiintunut, johto luovuttaa ympäristöön saman tehon, jonka siinä kehittyy, ja mittaus osoittaa lämpötilan nousun kasvavan tehon mukana. Jos pisteet $(P, \Delta T)$ ovat suoralla origon kautta, $\Delta T = kP$ eli lämpötilan nousu on suoraan verrannollinen tehoon. Kun tehoa ei kehity, johto on ympäristön lämpötilassa, joten suora kulkee origon kautta.
-**Kuvaajan lukeminen:** Pisteet $(P, \Delta T)$ ovat $(6{,}4\,\text{W};\ 2{,}1\,\text{K})$, $(25{,}6\,\text{W};\ 7{,}6\,\text{K})$, $(57{,}6\,\text{W};\ 17{,}2\,\text{K})$ ja $(102{,}4\,\text{W};\ 30{,}4\,\text{K})$. Ne asettuvat lähes suoralle, joka kulkee origon kautta: suhteet $\Delta T : P$ ovat $0{,}33$; $0{,}30$; $0{,}30$ ja $0{,}30\,\text{K/W}$ (ensimmäinen poikkeaa, koska pienen lämpötilan nousun lukemistarkkuus on huonompi). Kulmakerroin luetaan sovitetulta suoralta, esimerkiksi pisteestä $(100\,\text{W};\ 29{,}7\,\text{K})$: $k = 29{,}7\,\text{K} : 100\,\text{W} \approx 0{,}30\,\text{K/W}$. Laskimen sovitus antaa $0{,}2974\,\text{K/W}$.
+**Kuvaajan lukeminen:** Pisteet $(P, \Delta T)$ ovat $(6{,}4\,\text{W};\ 2{,}1\,\text{K})$, $(25{,}6\,\text{W};\ 7{,}6\,\text{K})$, $(57{,}6\,\text{W};\ 17{,}2\,\text{K})$ ja $(102{,}4\,\text{W};\ 30{,}4\,\text{K})$. Ne asettuvat lähes suoralle, joka kulkee origon kautta: suhteet $\Delta T : P$ ovat $0{,}33$; $0{,}30$; $0{,}30$ ja $0{,}30\,\text{K/W}$ (ensimmäinen poikkeaa, koska pienen lämpötilan nousun lukematarkkuus on huonompi). Kulmakerroin luetaan sovitetulta suoralta, esimerkiksi pisteestä $(100\,\text{W};\ 29{,}7\,\text{K})$: $k = 29{,}7\,\text{K} : 100\,\text{W} \approx 0{,}30\,\text{K/W}$. Laskimen sovitus antaa $0{,}2974\,\text{K/W}$.
 **Kaava:** $$\begin{aligned} P &= RI^2 \\ \Delta T &= kP \\ &= kRI^2 \\ I_\text{max}^2 &= \dfrac{\Delta T_\text{max}}{kR} \\ I_\text{max} &= \sqrt{\dfrac{\Delta T_\text{max}}{kR}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lämpötilan nousu on sama kelvineinä ja celsiusasteina, ja tuloksen yksikkö $1\,\text{K/W}$ saadaan suoraan taulukon yksiköistä.
 **Sijoitus:** Virta on $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0{,}2974\,\text{K/W} \cdot 0{,}40\,\Omega}} = \sqrt{420{,}3\,\text{A}^2} = 20{,}50\,\text{A}$

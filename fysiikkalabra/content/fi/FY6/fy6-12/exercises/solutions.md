@@ -106,7 +106,7 @@
 **Kaava:** $$\begin{aligned} E_{\text{k},\text{e}} &= W = eU \\ E_{\text{k},\text{p}} &= W = eU \\ \tfrac{1}{2}m_\text{e}v_\text{e}^2 &= \tfrac{1}{2}m_\text{p}v_\text{p}^2 \\ \dfrac{v_\text{e}^2}{v_\text{p}^2} &= \dfrac{m_\text{p}}{m_\text{e}} \\ \dfrac{v_\text{e}}{v_\text{p}} &= \sqrt{\dfrac{m_\text{p}}{m_\text{e}}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massojen yksiköt supistuvat, eikä jännitettä tarvita.
 **Sijoitus:** $\dfrac{v_\text{e}}{v_\text{p}} = \sqrt{\dfrac{1{,}673 \cdot 10^{-27}\,\text{kg}}{9{,}109 \cdot 10^{-31}\,\text{kg}}} = \sqrt{1837} = 42{,}86$
-**Vastaus:** Elektronin nopeus on noin $43$-kertainen, kaksi merkitsevää numeroa riittää suhteelle; massat on annettu neljän numeron tarkkuudella.
+**Vastaus:** Elektronin nopeus on noin $43$-kertainen protonin nopeuteen verrattuna. Suhteelle riittää kaksi merkitsevää numeroa, vaikka massat on annettu neljän numeron tarkkuudella.
 **Järkevyys:** Protonin massa on noin $1800$-kertainen, ja $\sqrt{1800} \approx 42$. Tulos ei riipu jännitteestä, kunhan nopeudet jäävät paljon valon nopeutta pienemmiksi. Sama energia antaa siis nopeuden, joka on kääntäen verrannollinen massan neliöjuureen.
 
 ## fy6-12-L3-03
@@ -128,9 +128,9 @@ Positiivisella $q$ pienempi $V$ tarkoittaa pienempää tuloa $qV$, ja negatiivis
 
 Kenttä tekee positiiviseen varaukseen positiivisen työn ja negatiiviseen negatiivisen työn, ja työ on potentiaalienergian vähenemä.
 
-Väite, jonka mukaan kummankin energia pienenee, unohtaa varauksen etumerkin.
+Väitteessä, jonka mukaan kummankin varauksen energia pienenee, ei ole otettu huomioon varauksen etumerkkiä.
 
-Väite, jonka mukaan energia pysyy samana, unohtaa, että potentiaali muuttuu tasaisesti matkan funktiona.
+Väitteessä, jonka mukaan energia pysyy samana, ei ole otettu huomioon, että potentiaali muuttuu tasaisesti matkan funktiona.
 
 Väitteessä, jonka mukaan positiivisen varauksen energia kasvaa, potentiaalin muutoksen suunta on väärin päin.
 **Järkevyys:** Esimerkiksi potentiaalin laskiessa $100\,\text{V}$ varauksen $+e$ energia muuttuu $-100\,\text{eV}$ ja varauksen $-e$ energia $+100\,\text{eV}$, yhtä paljon vastakkaisiin suuntiin.
@@ -222,11 +222,11 @@ Liike-energia on $90\,\text{eV}$ eli $1{,}4 \cdot 10^{-17}\,\text{J}$ kahden mer
 ## fy6-12-L3-04
 **Annettu:** kiihdytysjännite $U_\text{k} = 1{,}8\,\text{kV}$, levyjen pituus $L = 5{,}0\,\text{cm}$, levyjen väli $d = 1{,}5\,\text{cm}$, poikkeutusjännite $U_\text{p} = 120\,\text{V}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$; alkunopeus nolla ja saapuminen levyjen väliin keskeltä levyjen suuntaisesti
 **Kysytty:** a) nopeus $v$ ennen levyjä, b) poikkeama $y$ millimetreinä levyjen lopussa ja osuuko elektroni levyyn, c) onko painovoima merkityksetön
-**Periaate:** Kiihdytyksessä vain sähköinen voima tekee työtä, joten potentiaalienergia muuttuu liike-energiaksi. Levyjen välissä kenttä on homogeeninen ja sen voima on levyihin nähden kohtisuora, joten kiihtyvyys on vakio. Levyjen suunnassa ei ole voimaa, joten nopeus $v$ säilyy ja läpikulkuaika on $t = L : v$.
+**Periaate:** Kiihdytyksessä vain sähköinen voima tekee työtä, joten potentiaalienergia muuttuu liike-energiaksi. Levyjen välissä kenttä on homogeeninen ja elektroniin kohdistuva sähköinen voima on kohtisuorassa levyjä vastaan, joten kiihtyvyys on vakio. Levyjen suunnassa ei ole voimaa, joten nopeus $v$ säilyy ja läpikulkuaika on $t = L : v$.
 **Kaava:** $$\begin{aligned} \tfrac{1}{2}mv^2 &= eU_\text{k} \\ v &= \sqrt{\dfrac{2eU_\text{k}}{m}} \\ E &= \dfrac{U_\text{p}}{d} \\ F &= eE \\ a &= \dfrac{F}{m} = \dfrac{eU_\text{p}}{md} \\ t &= \dfrac{L}{v} \\ y &= \tfrac{1}{2}at^2 = \tfrac{1}{2}\,\dfrac{eU_\text{p}}{md}\,\dfrac{mL^2}{2eU_\text{k}} \\ y &= \dfrac{U_\text{p}L^2}{4dU_\text{k}} \end{aligned}$$
 **Muunnokset:** $U_\text{k} = 1{,}8\,\text{kV} = 1800\,\text{V}$, $L = 5{,}0\,\text{cm} = 0{,}050\,\text{m}$, $d = 1{,}5\,\text{cm} = 0{,}015\,\text{m}$ ja lopuksi $1\,\text{m} = 1000\,\text{mm}$.
-**Sijoitus:** a) $v = \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1800\,\text{V}}{9{,}109 \cdot 10^{-31}\,\text{kg}}} = 2{,}516 \cdot 10^{7}\,\text{m/s}$. b) Aika on $t = 0{,}050\,\text{m} : 2{,}516 \cdot 10^{7}\,\text{m/s} = 1{,}987 \cdot 10^{-9}\,\text{s}$, voima $$\begin{aligned} F &= 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 120\,\text{V} \\ &: 0{,}015\,\text{m} \\ &= 1{,}282 \cdot 10^{-15}\,\text{N} \end{aligned}$$ ja kiihtyvyys $$\begin{aligned} a &= 1{,}282 \cdot 10^{-15}\,\text{N} \\ &: 9{,}109 \cdot 10^{-31}\,\text{kg} \\ &= 1{,}407 \cdot 10^{15}\,\text{m/s}^2 \end{aligned}$$. Poikkeama on $$\begin{aligned} y &= \tfrac{1}{2} \cdot 1{,}407 \cdot 10^{15}\,\text{m/s}^2 \\ &\cdot (1{,}987 \cdot 10^{-9}\,\text{s})^2 \\ &= 2{,}78 \cdot 10^{-3}\,\text{m} \\ &= 2{,}78\,\text{mm} \end{aligned}$$. Puolet levyjen välistä on $d : 2 = 7{,}5\,\text{mm}$, joten elektroni ei osu levyyn. c) Painovoima on $mg = 9{,}109 \cdot 10^{-31}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 8{,}94 \cdot 10^{-30}\,\text{N}$, ja sähköinen voima on $1{,}282 \cdot 10^{-15}\,\text{N}$, eli noin $1{,}4 \cdot 10^{14}$ kertaa suurempi.
-**Vastaus:** a) $2{,}5 \cdot 10^{7}\,\text{m/s}$; b) $2{,}8\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtötiedoissa, eikä elektroni osu levyyn; c) sähköinen voima on noin $1{,}4 \cdot 10^{14}$ kertaa suurempi kuin painovoima, joten painovoima voidaan jättää huomiotta.
+**Sijoitus:** a) $v = \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1800\,\text{V}}{9{,}109 \cdot 10^{-31}\,\text{kg}}} = 2{,}516 \cdot 10^{7}\,\text{m/s}$. b) Aika on $t = 0{,}050\,\text{m} : 2{,}516 \cdot 10^{7}\,\text{m/s} = 1{,}987 \cdot 10^{-9}\,\text{s}$, voima $$\begin{aligned} F &= 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 120\,\text{V} \\ &: 0{,}015\,\text{m} \\ &= 1{,}282 \cdot 10^{-15}\,\text{N} \end{aligned}$$ ja kiihtyvyys $$\begin{aligned} a &= 1{,}282 \cdot 10^{-15}\,\text{N} \\ &: 9{,}109 \cdot 10^{-31}\,\text{kg} \\ &= 1{,}407 \cdot 10^{15}\,\text{m/s}^2 \end{aligned}$$. Poikkeama on $$\begin{aligned} y &= \tfrac{1}{2} \cdot 1{,}407 \cdot 10^{15}\,\text{m/s}^2 \\ &\cdot (1{,}987 \cdot 10^{-9}\,\text{s})^2 \\ &= 2{,}78 \cdot 10^{-3}\,\text{m} \\ &= 2{,}78\,\text{mm} \end{aligned}$$. Puolet levyjen välistä on $d : 2 = 7{,}5\,\text{mm}$, joten elektroni ei osu levyyn. c) Painovoima on $mg = 9{,}109 \cdot 10^{-31}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 8{,}94 \cdot 10^{-30}\,\text{N}$, ja sähköinen voima on $1{,}282 \cdot 10^{-15}\,\text{N}$, eli noin $1{,}4 \cdot 10^{14}$-kertainen painovoimaan verrattuna.
+**Vastaus:** a) $2{,}5 \cdot 10^{7}\,\text{m/s}$; b) $2{,}8\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtötiedoissa, eikä elektroni osu levyyn; c) sähköinen voima on noin $1{,}4 \cdot 10^{14}$-kertainen painovoimaan verrattuna, joten painovoima voidaan jättää huomiotta.
 **Järkevyys:** Suoraan symbolikaavalla $y = \dfrac{120\,\text{V} \cdot (0{,}050\,\text{m})^2}{4 \cdot 0{,}015\,\text{m} \cdot 1800\,\text{V}} = 2{,}78\,\text{mm}$, sama tulos. Nopeus on noin $8\,\%$ valon nopeudesta, joten klassinen kaava $\tfrac{1}{2}mv^2$ sopii.
 
 ## fy6-12-L3-05

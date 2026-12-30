@@ -270,7 +270,7 @@
   {
    "id": "fy6-3-L2-06",
    "level": 2,
-   "text": "Polkupyörän etulampun hehkulampun jännite ja virta mitattiin viidellä jännitteellä (esimerkkiaineisto).\n\na) Laske lampun resistanssi $R = U : I$ jokaisella jännitteellä.\n\nb) Päättele laskemiesi arvojen perusteella, noudattaako lamppu Ohmin lakia, ja selitä, miksi resistanssi muuttuu.\n\nTehtävän vastauskenttään kirjoitetaan, kuinka moninkertainen lampun resistanssi on jännitteellä $5{,}0\\,\\text{V}$ verrattuna resistanssiin jännitteellä $1{,}0\\,\\text{V}$.",
+   "text": "Polkupyörän etuvalon hehkulampun jännite ja virta mitattiin viidellä jännitteellä (esimerkkiaineisto).\n\na) Laske lampun resistanssi $R = U : I$ jokaisella jännitteellä.\n\nb) Päättele laskemiesi arvojen perusteella, noudattaako lamppu Ohmin lakia, ja selitä, miksi resistanssi muuttuu.\n\nTehtävän vastauskenttään kirjoitetaan, kuinka moninkertainen lampun resistanssi on jännitteellä $5{,}0\\,\\text{V}$ verrattuna resistanssiin jännitteellä $1{,}0\\,\\text{V}$.",
    "kind": [
     "data",
     "reasoning"
@@ -394,7 +394,7 @@
   {
    "id": "fy6-3-L2-09",
    "level": 2,
-   "text": "Kuparisen jatkojohdon johdin on poikkipinta-alaltaan noin $1{,}5\\,\\text{mm}^2$ ja pituudeltaan noin $100\\,\\text{m}$ (yksi johdin, yhteen suuntaan). Arvioi ensin päässä, minkä suuruusluokan resistanssi tällä johtimella on.",
+   "text": "Kuparisen jatkojohdon johtimen poikkipinta-ala on noin $1{,}5\\,\\text{mm}^2$ ja pituus noin $100\\,\\text{m}$ (yksi johdin, yhteen suuntaan). Arvioi ensin päässä, minkä suuruusluokan resistanssi tällä johtimella on.",
    "kind": [
     "model",
     "reasoning"
@@ -437,7 +437,7 @@
      "feedback": "Pidempi johdin on kuin monta lyhyttä peräkkäin, joten resistanssi on suoraan verrannollinen pituuteen: $R = \\rho l : A$. Sadan metrin johtimen resistanssi on satakertainen metrin johtimeen verrattuna."
     },
     {
-     "text": "Resistanssi lasketaan kaavalla $R = \\rho l : A$, kun $1\\,\\text{mm}^2$ otetaan arvona $10^{-3}\\,\\text{m}^2$.",
+     "text": "Resistanssi lasketaan kaavalla $R = \\rho l : A$, kun $1\\,\\text{mm}^2$ muunnetaan arvoksi $10^{-3}\\,\\text{m}^2$.",
      "feedback": "Kaava on oikea, mutta muunnos ei: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2$, eli $10^{-6}\\,\\text{m}^2$. Väärällä muunnoksella tulos olisi $10^{-3}\\,\\Omega$."
     }
    ]
@@ -474,7 +474,7 @@
   {
    "id": "fy6-3-L3-04",
    "level": 3,
-   "text": "Kolmen komponentin jännite ja virta mitattiin samoilla jännitteillä (esimerkkiaineisto). Komponentit ovat vastus, hehkulamppu ja teholedi (LED-diodi), mutta ne on merkitty sekaisin kirjaimilla A, B ja C.\n\na) Laske kunkin komponentin resistanssi $R = U : I$ jännitteillä, joilla virta ei ole nolla, ja tunnista komponentit. Perustele tunnistus resistanssin muutoksella jännitteen kasvaessa.\n\nb) Selitä, miksi vastuksen resistanssi pysyy vakiona mutta hehkulampun ei.\n\nc) Laske diodin resistanssi toimintapisteessä $U = 1{,}5\\,\\text{V}$ ja vertaa sitä hehkulampun resistanssiin samassa pisteessä.\n\nTehtävän vastauskenttään kirjoitetaan c-kohdan diodin resistanssi ohmeina.",
+   "text": "Kolmen komponentin jännite ja virta mitattiin samoilla jännitteillä (esimerkkiaineisto). Komponentit ovat vastus, hehkulamppu ja teholedi (LED-diodi), mutta ne on merkitty sekaisin kirjaimilla A, B ja C.\n\na) Laske kunkin komponentin resistanssi $R = U : I$ jännitteillä, joilla virta ei ole nolla, ja tunnista komponentit. Perustele tunnistus sillä, miten resistanssi muuttuu, kun jännite kasvaa.\n\nb) Selitä, miksi vastuksen resistanssi pysyy vakiona mutta hehkulampun ei.\n\nc) Laske diodin resistanssi toimintapisteessä $U = 1{,}5\\,\\text{V}$ ja vertaa sitä hehkulampun resistanssiin samassa pisteessä.\n\nTehtävän vastauskenttään kirjoitetaan c-kohdan diodin resistanssi ohmeina.",
    "kind": [
     "data",
     "reasoning",
@@ -528,7 +528,7 @@
   {
    "id": "fy6-3-L3-05",
    "level": 3,
-   "text": "Opiskelija haluaa tutkia kokeellisesti, riippuuko metallilangan resistanssi lämpötilasta. Hän asettaa kelalle käämityn lakatun rautalangan vesihauteeseen, jonka lämpötilaa voidaan säätää. Jokaisessa lämpötilassa langan jännite pidetään arvossa $1{,}00\\,\\text{V}$ ja virta luetaan virtamittarilta (esimerkkiaineisto).\n\na) Nimeä kokeen riippumaton, riippuva ja vakioitavat muuttujat ja kuvaile mittausjärjestely: miten virtamittari ja jännitemittari kytketään.\n\nb) Laske langan resistanssi $R = U : I$ jokaisessa lämpötilassa ja kerro, kuinka monta prosenttia resistanssi on kasvanut lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $80\\,{}^\\circ\\text{C}$.\n\nc) Nimeä kaksi virhelähdettä, jotka voivat vääristää tulosta, ja kerro, miten kumpaakin voi pienentää.\n\nTehtävän vastauskenttään kirjoitetaan b-kohdan resistanssin kasvu prosentteina.",
+   "text": "Opiskelija haluaa tutkia kokeellisesti, riippuuko metallilangan resistanssi lämpötilasta. Hän asettaa kelalle käämityn lakatun rautalangan vesihauteeseen, jonka lämpötilaa voidaan säätää. Jokaisessa lämpötilassa langan jännite pidetään arvossa $1{,}00\\,\\text{V}$ ja virta luetaan virtamittarilta (esimerkkiaineisto).\n\na) Nimeä kokeen riippumaton, riippuva ja vakioitavat muuttujat ja kuvaile mittausjärjestely: miten virtamittari ja jännitemittari kytketään.\n\nb) Laske langan resistanssi $R = U : I$ jokaisessa lämpötilassa ja kerro, kuinka monta prosenttia resistanssi on kasvanut lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $80\\,{}^\\circ\\text{C}$.\n\nc) Nimeä kaksi virhelähdettä, jotka voivat vääristää tulosta, ja kerro, miten kummankin vaikutusta voi pienentää.\n\nTehtävän vastauskenttään kirjoitetaan b-kohdan resistanssin kasvu prosentteina.",
    "kind": [
     "experiment",
     "data",

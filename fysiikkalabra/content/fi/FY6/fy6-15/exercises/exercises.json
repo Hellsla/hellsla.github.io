@@ -314,7 +314,7 @@
       "unit": "mA",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 153.3, "feedback": "Virta kulkee muunkin kuin kehon läpi. Mitä virtatiellä on sen kanssa sarjassa?"}
+        {"value": 153.3, "feedback": "Virta kulkee muunkin kuin kehon läpi. Mitkä muut resistanssit ovat kehon kanssa sarjassa?"}
       ]
     },
     {
@@ -329,7 +329,7 @@
     {
       "id": "fy6-15-L3-04",
       "level": 3,
-      "text": "Jatkojohto lämpenee, kun siinä kulkee virta. Johdon johtimien yhteenlaskettu resistanssi on $0{,}40\\,\\Omega$. Johdon kuoren lämpötilan nousu $\\Delta T$ ympäristöön nähden mitattiin eri virroilla sen jälkeen, kun lämpötila oli vakiintunut (esimerkkiaineisto). Oleta, että lämpötilan nousu riippuu johdossa kehittyvästä lämpötehosta samalla tavalla kaikilla virroilla.\n\na) Laske lämpöteho $P = RI^2$ jokaiselle virralle ja piirrä pisteet $(P,\\, \\Delta T)$. Perustele kuvaajasta, että lämpötilan nousu on suoraan verrannollinen lämpötehoon, ja sovita pisteisiin origon kautta kulkeva suora. Määritä sen kulmakerroin $k$ yksikössä $\\text{K/W}$.\n\nb) Johdon eriste kestää enintään $50\\,\\text{K}$:n lämpötilan nousun. Laske virta, jolla tämä raja tulee vastaan. Vastaa ampeereina.\n\nc) Päättele laskemalla, riittääkö $16\\,\\text{A}$:n sulake suojaamaan johtoa ylikuumenemiselta. Entä $25\\,\\text{A}$:n sulake?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Jatkojohto lämpenee, kun siinä kulkee virta. Johdon johtimien yhteenlaskettu resistanssi on $0{,}40\\,\\Omega$. Johdon kuoren lämpötilan nousu $\\Delta T$ ympäristöön nähden mitattiin eri virroilla sen jälkeen, kun lämpötila oli vakiintunut (esimerkkiaineisto). Oleta, että lämpötilan nousu riippuu johdossa kehittyvästä lämpötehosta samalla tavalla kaikilla virroilla.\n\na) Laske lämpöteho $P = RI^2$ jokaiselle virralle ja piirrä pisteet $(P,\\, \\Delta T)$. Perustele kuvaajasta, että lämpötilan nousu on suoraan verrannollinen lämpötehoon, ja sovita pisteisiin origon kautta kulkeva suora. Määritä sen kulmakerroin $k$ yksikössä $\\text{K/W}$.\n\nb) Johdon eriste kestää enintään $50\\,\\text{K}$:n lämpötilan nousun. Laske virta, jolla tämä raja saavutetaan. Vastaa ampeereina.\n\nc) Päättele laskemalla, riittääkö $16\\,\\text{A}$:n sulake suojaamaan johtoa ylikuumenemiselta. Entä $25\\,\\text{A}$:n sulake?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph",
@@ -377,7 +377,7 @@
       "unit": "kΩ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7.667, "feedback": "Tämä on koko virtatien resistanssi. Mikä osa siitä kuuluu muille osille?"}
+        {"value": 7.667, "feedback": "Tämä on koko virtatien resistanssi. Kuinka suuri osa siitä on ihmisen virtatien resistanssia?"}
       ],
       "data": {
         "caption": "Lämmitysvastuksen eristysresistanssi $R_\\text{e}$",

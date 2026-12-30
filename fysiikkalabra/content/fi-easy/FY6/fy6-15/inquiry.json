@@ -275,7 +275,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Askeljännite",
-      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan lyhyin askelin jalat yhdessä?",
+      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin?",
       "choices": [
         {
           "text": "Maan potentiaali pienenee etäisyyden kasvaessa, joten pitkän askeleen jalkojen välille tulee suuri jännite.",

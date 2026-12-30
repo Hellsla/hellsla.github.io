@@ -35,7 +35,7 @@
  "virheet": {
   "varaus-min": "Aika on vielä minuutteina. Muunna se sekunneiksi ennen kertomista.",
   "varaus-jako": "Aika on jaettu virralla. Ratkaise yhtälöstä $I=Q:t$ varaus kertomalla $t$:llä.",
-  "aika-s": "Tulos on sekunteina. Kysymys pyytää ajan minuutteina.",
+  "aika-s": "Tulos on sekunteina. Aika kysytään minuutteina.",
   "aika-kerto": "Varaus on kerrottu virralla. Aika saadaan, kun varaus jaetaan virralla."
  }
 }

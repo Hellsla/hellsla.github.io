@@ -47,7 +47,7 @@
 **Muunnokset:** $I = 10\,\text{mA} = 0{,}010\,\text{A}$
 **Sijoitus:** $P_\text{D} = 2{,}2\,\text{V} \cdot 0{,}010\,\text{A} = 0{,}022\,\text{W} = 22\,\text{mW}$
 **Vastaus:** $22\,\text{mW}$, kaksi merkitsevää numeroa, koska jännite luetaan $0{,}2\,\text{V}$:n ruudukosta ja virta $5\,\text{mA}$:n ruudukosta.
-**Järkevyys:** Vihreän LEDin jännite $2{,}2\,\text{V}$ on punaisen ($1{,}8$–$2{,}0\,\text{V}$) ja sinisen (noin $3\,\text{V}$) välissä, kuten luvun tekstissä. Teho on muutamia kymmeniä milliwatteja, tavallinen merkkivalolle.
+**Järkevyys:** Vihreän LEDin jännite $2{,}2\,\text{V}$ on punaisen ($1{,}8$–$2{,}0\,\text{V}$) ja sinisen (noin $3\,\text{V}$) välissä, kuten luvun tekstissä. Teho on muutamia kymmeniä milliwatteja, mikä on merkkivalolle tavallista.
 
 ## fy6-14-L2-01
 **Annettu:** pariston jännite $U = 9{,}0\,\text{V}$, etuvastus $R = 470\,\Omega$, LED estosuunnassa; oletus: estosuunnassa virtaa ei kulje
@@ -87,7 +87,7 @@
 **Muunnokset:** $t = 6{,}0\,\text{h} = 6{,}0 \cdot 3600\,\text{s} = 21\,600\,\text{s}$
 **Sijoitus:** $E = 0{,}35\,\text{W} \cdot 21\,600\,\text{s} = 7560\,\text{J} = 7{,}56\,\text{kJ}$
 **Vastaus:** $7{,}6\,\text{kJ}$, kaksi merkitsevää numeroa kuten tehossa ja ajassa.
-**Järkevyys:** Wattitunteina energia on $0{,}35\,\text{W} \cdot 6{,}0\,\text{h} = 2{,}1\,\text{Wh}$, ja $2{,}1 \cdot 3600\,\text{J} = 7560\,\text{J}$, sama tulos. Määrä on pienen akun luokkaa, mikä riittää yhdelle LEDille koko yöksi.
+**Järkevyys:** Wattitunteina energia on $0{,}35\,\text{W} \cdot 6{,}0\,\text{h} = 2{,}1\,\text{Wh}$, ja $2{,}1 \cdot 3600\,\text{J} = 7560\,\text{J}$, sama tulos. Energiaa on suunnilleen yhtä paljon kuin pienessä akussa, ja se riittää yhdelle LEDille koko yöksi.
 
 ## fy6-14-L3-01
 **Annettu:** LEDin jännite $U_\text{D} = 2{,}0\,\text{V}$, etuvastus $R = 120\,\Omega$, paristojen jännite aluksi $U_1 = 4{,}5\,\text{V}$ ja lopuksi $U_2 = 3{,}6\,\text{V}$
@@ -126,7 +126,7 @@
 
 ## fy6-14-L1-07
 **Kysytty:** miksi LEDin kanssa sarjaan tarvitaan etuvastus
-**Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräiselle jännitteelle ei ole paikkaa muualla, ja virta kasvaa niin suureksi, että LED palaa loppuun. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$), ja Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
+**Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräinen jännite ei voi jäädä minkään muun komponentin yli, ja virta kasvaa niin suureksi, että LED palaa loppuun. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$), ja Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
 **Mallivastaus:** Etuvastus tarvitaan, koska LEDin virta kasvaa jyrkästi, kun LEDin jännite kasvaa vähänkin. Vastus ottaa pariston ylimääräisen jännitteen itselleen ja pitää virran sopivana. Muut vaihtoehdot ovat vääriä: vastus ei lisää virtaa, ei muuta jännitteen lajia eikä estä virtaa väärään suuntaan.
 
 ## fy6-14-L1-08
@@ -171,7 +171,7 @@
 
 ## fy6-14-L2-08
 **Kysytty:** mitkä kolmesta valosta palavat ja miksi.
-**Periaate:** Diodi ja LED johtavat vain päästösuunnassa, kun anodi on pariston plusnavan puolella. Estosuunnassa virtaa ei kulje. Rinnan kytketyt haarat ovat kukin pariston koko jännitteessä, joten jokainen haara on oma virtapiirinsä: yhden haaran estosuuntainen diodi katkaisee vain sen haaran virran. Sarjassa olevien komponenttien läpi kulkee sama virta.
+**Periaate:** Diodi ja LED johtavat vain päästösuunnassa, kun anodi on pariston plusnavan puolella. Estosuunnassa virtaa ei kulje. Jokaisen rinnan kytketyn haaran yli on pariston koko jännite, joten jokainen haara on oma virtapiirinsä: yhden haaran estosuuntainen diodi katkaisee vain sen haaran virran. Sarjassa olevien komponenttien läpi kulkee sama virta.
 **Mallivastaus:** Vain LED A palaa.
 
 Haara 1: LEDin anodi on plusnavan puolella, joten LED on päästösuunnassa. Haaran jännite $4{,}5\,\text{V}$ on suurempi kuin LEDin jännite $2{,}0\,\text{V}$, ja etuvastuksen yli jää $4{,}5\,\text{V} - 2{,}0\,\text{V} = 2{,}5\,\text{V}$. Virta kulkee, ja LED A palaa.

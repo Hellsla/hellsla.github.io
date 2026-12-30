@@ -318,7 +318,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Lampun jännite mitataan kahdesti: alueella $20\\,\\text{V}$ näyttö näyttää $1{,}50\\,\\text{V}$ ja alueella $2\\,\\text{V}$ $1{,}500\\,\\text{V}$. Virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$.",
+     "p": "Lampun jännite mitataan kahdesti: alueella $20\\,\\text{V}$ näyttö näyttää $1{,}50\\,\\text{V}$ ja alueella $2\\,\\text{V}$ lukeman $1{,}500\\,\\text{V}$. Virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$.",
      "f": false
     },
     {

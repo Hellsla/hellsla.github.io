@@ -33,7 +33,7 @@
         },
         {
           "text": "$600\\,\\text{mA}$",
-          "feedback": "Jännite jaetaan resistanssilla: $6{,}0\\,\\text{V} : 100\\,\\Omega = 0{,}060\\,\\text{A}$. Ampeereista milliampeereihin kerrotaan tuhannella, joten virta on $60\\,\\text{mA}$, ei $600\\,\\text{mA}$."
+          "feedback": "Jännite jaetaan resistanssilla: $6{,}0\\,\\text{V} : 100\\,\\Omega = 0{,}060\\,\\text{A}$. Kun ampeerit muutetaan milliampeereiksi, kerrotaan tuhannella, joten virta on $60\\,\\text{mA}$, ei $600\\,\\text{mA}$."
         },
         {
           "text": "$17\\,\\text{A}$",
@@ -283,12 +283,12 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: mikä suure oli sarjaankytkennässä sama kummassakin vastuksessa ja mikä jakautui niiden kesken? Mikä suure oli rinnankytkennässä sama kummassakin haarassa, ja miten paristosta lähtevä virta riippui haaravirroista? Miten kokonaisresistanssi muuttui, kun toinen vastus kytkettiin rinnan? Mainitse lopuksi, että luvut ovat mallin arvoja, ja kerro, mihin oletuksiin ne perustuvat.",
-      "model": "Sarjaankytkennässä virta oli sama kummassakin vastuksessa, esimerkiksi $40{,}0\\,\\text{mA}$, kun $R_2 = 50\\,\\Omega$, ja $20{,}0\\,\\text{mA}$, kun $R_2 = 200\\,\\Omega$. Pariston jännite jakautui vastusten kesken resistanssien suhteessa: $4{,}00\\,\\text{V} + 2{,}00\\,\\text{V} = 6{,}0\\,\\text{V}$. Rinnankytkennässä kummankin haaran yli oli pariston jännite, joten haaravirta $I_1$ pysyi $60{,}0\\,\\text{mA}$:ssa, vaikka $R_2$ muuttui. Paristosta lähtevä virta oli haaravirtojen summa, esimerkiksi $$\\begin{aligned} &60{,}0\\,\\text{mA} + 30{,}0\\,\\text{mA} \\\\ &= 90{,}0\\,\\text{mA} \\end{aligned}$$. Kokonaisresistanssi oli aina pienempi kuin pienempi vastuksista, esimerkiksi $50{,}0\\,\\Omega$ kahdella $100\\,\\Omega$:n vastuksella. Arvot ovat mallin laskemia: paristo on ideaalinen eikä johtimissa ole resistanssia.",
+      "model": "Sarjaankytkennässä virta oli sama kummassakin vastuksessa, esimerkiksi $40{,}0\\,\\text{mA}$, kun $R_2 = 50\\,\\Omega$, ja $20{,}0\\,\\text{mA}$, kun $R_2 = 200\\,\\Omega$. Pariston jännite jakautui vastusten kesken resistanssien suhteessa: $4{,}00\\,\\text{V} + 2{,}00\\,\\text{V} = 6{,}0\\,\\text{V}$. Rinnankytkennässä kummankin haaran yli oli pariston jännite, joten haaravirta $I_1$ pysyi arvossa $60{,}0\\,\\text{mA}$, vaikka $R_2$ muuttui. Paristosta lähtevä virta oli haaravirtojen summa, esimerkiksi $$\\begin{aligned} &60{,}0\\,\\text{mA} + 30{,}0\\,\\text{mA} \\\\ &= 90{,}0\\,\\text{mA} \\end{aligned}$$. Kokonaisresistanssi oli aina pienempi kuin pienempi vastuksista, esimerkiksi $50{,}0\\,\\Omega$ kahdella $100\\,\\Omega$:n vastuksella. Arvot ovat mallin laskemia: paristo on ideaalinen eikä johtimissa ole resistanssia.",
       "criteria": [
         "Sanoin, että sarjaankytkennässä virta on sama ja jännite jakautuu, ja perustelin sen lukuarvoilla.",
         "Sanoin, että rinnankytkennässä jännite on sama ja paristosta lähtevä virta on haaravirtojen summa.",
         "Totesin, että rinnan kytketty vastus pienensi kokonaisresistanssia, ja annoin esimerkin taulukosta.",
-        "Mainitsin, että arvot ovat mallin arvoja ideaalisella paristolla."
+        "Mainitsin, että arvot ovat mallin arvoja ja että mallin paristo on ideaalinen."
       ]
     },
     {
@@ -297,12 +297,12 @@
       "type": "explain",
       "title": "Rakenna piiri ja mittaa",
       "optional": true,
-      "prompt": "**Turvallisuus:** Käytä vain $4{,}5\\,\\text{V}$:n paristoa, älä koskaan pistorasiaa. Älä yhdistä pariston napoja suoraan johtimella. Kytke virtamittari aina sarjaan. Jos jokin kuumenee, irrota paristo heti. Irrota paristo aina ennen kuin muutat kytkentää tai siirrät virtamittaria.\n\n**Välineet:** $4{,}5\\,\\text{V}$:n paristo, vastukset $150\\,\\Omega$ ja $330\\,\\Omega$ (vähintään $0{,}25\\,\\text{W}$), kytkentäalusta, johtimet ja yleismittari (tasajännite $20\\,\\text{V}$:n alue, tasavirta $200\\,\\text{mA}$:n alue).\n\n**Tehtävä:** Pitävätkö sarja- ja rinnankytkennän lait paikkansa oikeassa piirissä?\n\n1. Laske ensin vastusten nimellisarvoista virrat ja jännitteet kummassakin kytkennässä, kun paristo on $4{,}5\\,\\text{V}$.\n2. Kytke vastukset sarjaan. Näytä kytkentä opettajalle ennen pariston liittämistä.\n3. Mittaa pariston napajännite, kummankin vastuksen jännite ja piirin virta.\n4. Irrota paristo ja kytke vastukset rinnan.\n5. Mittaa jännite kummankin vastuksen yli, kummankin haaran virta ja pariston virta.\n6. Vertaa mittauksia laskuihin. Mikä suure on sama kummassakin vastuksessa ja mikä jakautuu?\n\n**Kirjaa:** kytkentä, $U_1$, $U_2$, $I_1$, $I_2$, $I$ ja pariston napajännite $U$.",
+      "prompt": "**Turvallisuus:** Käytä vain $4{,}5\\,\\text{V}$:n paristoa, älä koskaan pistorasiaa. Älä yhdistä pariston napoja suoraan johtimella. Kytke virtamittari aina sarjaan. Jos jokin kuumenee, irrota paristo heti. Irrota paristo aina ennen kuin muutat kytkentää tai siirrät virtamittaria.\n\n**Välineet:** $4{,}5\\,\\text{V}$:n paristo, vastukset $150\\,\\Omega$ ja $330\\,\\Omega$ (vähintään $0{,}25\\,\\text{W}$), kytkentäalusta, johtimet ja yleismittari (tasajännite $20\\,\\text{V}$:n alue, tasavirta $200\\,\\text{mA}$:n alue).\n\n**Tehtävä:** Pitävätkö sarja- ja rinnankytkennän lait paikkansa oikeassa piirissä?\n\n1. Laske ensin vastusten nimellisarvoista virrat ja jännitteet kummassakin kytkennässä, kun pariston jännite on $4{,}5\\,\\text{V}$.\n2. Kytke vastukset sarjaan. Näytä kytkentä opettajalle ennen pariston liittämistä.\n3. Mittaa pariston napajännite, kummankin vastuksen jännite ja piirin virta.\n4. Irrota paristo ja kytke vastukset rinnan.\n5. Mittaa jännite kummankin vastuksen yli, kummankin haaran virta ja pariston virta.\n6. Vertaa mittauksia laskuihin. Mikä suure on sama kummassakin vastuksessa ja mikä jakautuu?\n\n**Kirjaa:** kytkentä, $U_1$, $U_2$, $I_1$, $I_2$, $I$ ja pariston napajännite $U$.",
       "model": "**Esimerkkiaineisto:**\n\n| kytkentä | sarja | rinnan |\n|---|---|---|\n| $U$ (V) | $4{,}47$ | $4{,}40$ |\n| $U_1$ (V) | $1{,}40$ | $4{,}40$ |\n| $U_2$ (V) | $3{,}07$ | $4{,}40$ |\n| $I_1$ (mA) | $9{,}3$ | $29{,}1$ |\n| $I_2$ (mA) | $9{,}3$ | $13{,}2$ |\n| $I$ (mA) | $9{,}3$ | $42{,}4$ |\n\nSarjassa virta on sama ja jännitteet lasketaan yhteen: $1{,}40\\,\\text{V} + 3{,}07\\,\\text{V} = 4{,}47\\,\\text{V}$. Rinnan jännite on sama ja virrat lasketaan yhteen: $$\\begin{aligned} &29{,}1\\,\\text{mA} + 13{,}2\\,\\text{mA} \\\\ &= 42{,}3\\,\\text{mA} \\end{aligned}$$, mikä vastaa mitattua virtaa $42{,}4\\,\\text{mA}$. Nimellisarvoista laskettuna sarjavirta on $9{,}4\\,\\text{mA}$ ja rinnankytkennän virta $43{,}6\\,\\text{mA}$.\n\n**Jos tulos on väärä**\n\n- Virtamittari on kytketty vastuksen rinnalle. Silloin se oikosulkee vastuksen, ja sulake voi palaa.\n- Mittarin alue tai liitin on väärä (virta mitataan mA-liittimestä).\n- Pariston jännite pienenee hieman, kun virta kasvaa: oikea paristo ei ole ideaalinen. Siksi napajännite on rinnankytkennässä pienempi. Heikossa paristossa jännite pienenee enemmän.\n- Vastuksen todellinen arvo poikkeaa nimellisarvosta muutaman prosentin.",
       "criteria": [
         "Vertasin mitattuja virtoja ja jännitteitä nimellisarvoista laskettuihin.",
-        "Totesin mittaustuloksilla, että sarjassa virta on sama ja jännitteet lasketaan yhteen.",
-        "Totesin mittaustuloksilla, että rinnan jännite on sama ja virrat lasketaan yhteen."
+        "Osoitin mittaustuloksilla, että sarjassa virta on sama ja jännitteet lasketaan yhteen.",
+        "Osoitin mittaustuloksilla, että rinnan jännite on sama ja virrat lasketaan yhteen."
       ]
     },
     {
@@ -456,9 +456,9 @@
       "title": "3. Selitä",
       "prompt": "Selitä, miksi kahden rinnan kytketyn vastuksen kokonaisresistanssi on aina pienempi kuin kummankaan vastuksen resistanssi. Käytä selityksessäsi jännitettä ja virtaa.",
       "criteria": [
-        "Sanon, että rinnankytkennässä kummankin vastuksen yli on sama pariston jännite.",
-        "Sanon, että paristosta lähtevä virta on haaravirtojen summa, joten se on suurempi kuin kummankaan haaran virta yksinään.",
-        "Päättelen yhtälöstä $R = U : I$, että suurempi virta samalla jännitteellä tarkoittaa pienempää kokonaisresistanssia."
+        "Sanoin, että rinnankytkennässä kummankin vastuksen yli on sama pariston jännite.",
+        "Sanoin, että paristosta lähtevä virta on haaravirtojen summa, joten se on suurempi kuin kummankaan haaran virta yksinään.",
+        "Päättelin yhtälöstä $R = U : I$, että suurempi virta samalla jännitteellä tarkoittaa pienempää kokonaisresistanssia."
       ],
       "model": "Rinnankytkennässä kummankin vastuksen yli on sama pariston jännite $U$. Kumpikin haara saa siksi saman virran, jonka se saisi yksinään, esimerkiksi $I_1 = U : R_1$. Paristosta lähtevä virta on haaravirtojen summa $I = I_1 + I_2$, joten se on suurempi kuin $I_1$ tai $I_2$. Kokonaisresistanssi on $R = U : I$. Kun sama jännite antaa suuremman virran kuin kumpikaan vastus yksinään, kokonaisresistanssi on pienempi kuin $R_1$ ja pienempi kuin $R_2$. Jokainen uusi haara on lisäreitti varauksille.",
       "optional": true

@@ -17,7 +17,7 @@
    "kuva_alt": "Kytkentäkaavio: vaihtojännitelähde, sulake ja kolme rinnankytkettyä laitetta, joiden tehot ovat P1, P2 ja P3."
   },
   "ylikuorma-ei": {
-   "tilanne": "Saman sulakkeen takana ovat laitteet, joiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Verkkojännite on $230\\,\\text{V}$. Sulake on $16\\,\\text{A}$.",
+   "tilanne": "Saman sulakkeen takana ovat laitteet, joiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Verkkojännite on $230\\,\\text{V}$. Sulakkeen nimellisvirta on $16\\,\\text{A}$.",
    "kysymys": "Ylikuormittuuko ryhmäjohto, eli onko virta suurempi kuin sulakkeen $16\\,\\text{A}$?",
    "vaihtoehdot": {
     "ei": "Ei: virta on alle $16\\,\\text{A}$.",
@@ -35,7 +35,7 @@
    ]
   },
   "ylikuorma-kylla": {
-   "tilanne": "Saman sulakkeen takana ovat laitteet, joiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Verkkojännite on $230\\,\\text{V}$. Sulake on $16\\,\\text{A}$.",
+   "tilanne": "Saman sulakkeen takana ovat laitteet, joiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Verkkojännite on $230\\,\\text{V}$. Sulakkeen nimellisvirta on $16\\,\\text{A}$.",
    "kysymys": "Ylikuormittuuko ryhmäjohto, eli onko virta suurempi kuin sulakkeen $16\\,\\text{A}$?",
    "vaihtoehdot": {
     "ei": "Ei: virta on alle $16\\,\\text{A}$.",

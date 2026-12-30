@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita: $1\,\Omega \cdot 1\,\text{A} = 1\,\text{V}$.
 **Sijoitus:** $U = 1{,}58\,\text{V} - 0{,}25\,\Omega \cdot 0{,}80\,\text{A} = 1{,}58\,\text{V} - 0{,}20\,\text{V} = 1{,}38\,\text{V}$
 **Vastaus:** $1{,}38\,\text{V}$, sadasosavoltin tarkkuudella kuten lähdejännite $1{,}58\,\text{V}$.
-**Järkevyys:** Napajännite on lähdejännitettä pienempi, kuten virtaa antavalla paristolla kuuluu. Sisäisen resistanssin jännite $0{,}20\,\text{V}$ on noin kahdeksasosa lähdejännitteestä, mikä sopii melko suureen virtaan $0{,}80\,\text{A}$.
+**Järkevyys:** Napajännite on lähdejännitettä pienempi, kuten kuuluukin, kun paristosta otetaan virtaa. Sisäisen resistanssin jännite $0{,}20\,\text{V}$ on noin kahdeksasosa lähdejännitteestä, mikä sopii melko suureen virtaan $0{,}80\,\text{A}$.
 
 ## fy6-8-L1-02
 **Annettu:** lähdejännite $E = 1{,}30\,\text{V}$, sisäinen resistanssi $R_\text{s} = 0{,}040\,\Omega$; oikosulkujohtimen resistanssi jätetään huomiotta
@@ -122,7 +122,7 @@
 ## fy6-8-L1-06
 **Kysytty:** milloin pariston napajännite on yhtä suuri kuin sen lähdejännite.
 **Periaate:** Napajännite on $U = E - R_\text{s} I$, missä $R_\text{s} I$ on jännitehäviö pariston sisäisessä resistanssissa. Napajännite on lähdejännite vain, kun tämä jännitehäviö on nolla, eli kun paristosta ei oteta virtaa.
-**Mallivastaus:** Napajännite on yhtä suuri kuin lähdejännite, kun paristosta ei oteta virtaa, koska silloin sisäisessä resistanssissa ei synny jännitehäviötä.
+**Mallivastaus:** Napajännite on yhtä suuri kuin lähdejännite, kun paristosta ei oteta virtaa, koska silloin sisäisen resistanssin jännite on nolla.
 
 Jos virta on suuri, jännitehäviö on suuri ja navoille jää lähdejännitettä pienempi jännite; suurimmillaan virta on oikosulussa, jolloin napajännite on nolla.
 
@@ -149,7 +149,7 @@ Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä paikkaansa: l�
 **Annettu:** taulukon mittauspisteet $(I;\ U)$: $(0{,}20\,\text{A};\ 1{,}43\,\text{V})$, $(0{,}40\,\text{A};\ 1{,}31\,\text{V})$, $(0{,}60\,\text{A};\ 1{,}20\,\text{V})$, $(0{,}80\,\text{A};\ 1{,}10\,\text{V})$, $(1{,}00\,\text{A};\ 0{,}99\,\text{V})$ ja $(1{,}20\,\text{A};\ 0{,}86\,\text{V})$ (esimerkkiaineisto)
 **Kysytty:** a) lähdejännite $E$ suoralta luettuna, b) sisäinen resistanssi $R_\text{s}$ ohmeina
 **Periaate:** Pariston napajännite on $U = E - R_\text{s} I$, joten $(I, U)$-pisteet asettuvat laskevalle suoralle. Suora leikkaa pystyakselin kohdassa $U = E$, ja sen kulmakerroin on $-R_\text{s}$. Mittauspisteissä on pientä hajontaa, joten suora piirretään pisteiden joukon keskeltä eikä sitä sidota yksittäisiin pisteisiin.
-**Kuvaajan lukeminen:** Sovitettu suora leikkaa pystyakselin kohdassa $1{,}54\,\text{V}$ ja kulkee likimain pisteen $(1{,}20\,\text{A};\ 0{,}87\,\text{V})$ kautta. Pisteet jäävät suoran molemmille puolille; jos suora käännetään pisteiden rajoissa toisenlaiseksi, kulmakerroin muuttuu noin $\pm 0{,}03\,\Omega$. Kaksi suoralta luettua pistettä ovat kaukana toisistaan: $(0\,\text{A};\ 1{,}54\,\text{V})$ ja $(1{,}20\,\text{A};\ 0{,}87\,\text{V})$.
+**Kuvaajan lukeminen:** Sovitettu suora leikkaa pystyakselin kohdassa $1{,}54\,\text{V}$ ja kulkee likimain pisteen $(1{,}20\,\text{A};\ 0{,}87\,\text{V})$ kautta. Pisteet jäävät suoran molemmille puolille; jos suoran kaltevuutta muutetaan niin, että suora yhä sopii pisteisiin, kulmakerroin muuttuu noin $\pm 0{,}03\,\Omega$. Kaksi suoralta luettua pistettä ovat kaukana toisistaan: $(0\,\text{A};\ 1{,}54\,\text{V})$ ja $(1{,}20\,\text{A};\ 0{,}87\,\text{V})$.
 **Kaava:** $$\begin{aligned} U &= E - R_\text{s} I \\ \Delta U &= -R_\text{s} \Delta I \\ R_\text{s} &= -\dfrac{\Delta U}{\Delta I} \\ &= \dfrac{U_1 - U_2}{I_2 - I_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = \dfrac{1{,}54\,\text{V} - 0{,}87\,\text{V}}{1{,}20\,\text{A} - 0\,\text{A}} = \dfrac{0{,}67\,\text{V}}{1{,}20\,\text{A}} = 0{,}558\,\Omega$
@@ -205,7 +205,7 @@ c) Ikääntyneelle ($E = 1{,}52\,\text{V}$, $R_\text{s} = 1{,}10\,\Omega$): $R =
 a) Uusi paristo: $E = 1{,}58\,\text{V}$, $R_\text{s} = 0{,}25\,\Omega$; ikääntynyt paristo: $E = 1{,}52\,\text{V}$, $R_\text{s} = 1{,}1\,\Omega$.
 b) Vastauslaatikkoon: noin $35\,\%$ ikääntyneen pariston kehittämästä sähköenergiasta muuttuu pariston sisäenergiaksi, kaksi merkitsevää numeroa kuten kuorman $2{,}0\,\Omega$ tarkkuus. Uudella paristolla osuus on vain noin $11\,\%$, koska sen sisäinen resistanssi $0{,}25\,\Omega$ on paljon pienempi.
 c) Teho on suurin, noin $0{,}53\,\text{W}$, kuormalla $1{,}1\,\Omega$, joka on yhtä suuri kuin sisäinen resistanssi. Silloin puolet pariston kehittämästä sähköenergiasta muuttuu pariston sisäenergiaksi.
-**Järkevyys:** Tehot täsmäävät: $0{,}264\,\text{W} + 2{,}0\,\Omega \cdot (0{,}490\,\text{A})^2 = 0{,}264\,\text{W} + 0{,}481\,\text{W} = 0{,}745\,\text{W}$, kuten kehitetty teho.
+**Järkevyys:** Tehot täsmäävät: $0{,}264\,\text{W} + 2{,}0\,\Omega \cdot (0{,}490\,\text{A})^2 = 0{,}264\,\text{W} + 0{,}481\,\text{W} = 0{,}745\,\text{W}$, mikä on sama kuin pariston kehittämä teho.
 
 Ikääntyneen pariston lähdejännite on vain hieman pienempi kuin uuden, mutta sisäinen resistanssi on yli nelinkertainen, ja siksi se lämpenee paljon enemmän ja antaa kuormalle vähemmän tehoa.
 
@@ -252,7 +252,7 @@ $$\begin{aligned}
 
 Johtopäätös: lähdejännite on noin $1{,}55\,\text{V}$ ja sisäinen resistanssi noin $0{,}40\,\Omega$. Pienimmän virran lukema $1{,}51\,\text{V}$ on napajännite, ei lähdejännite. Yhden mittauksen osamäärä, esimerkiksi $1{,}19\,\text{V} : 0{,}90\,\text{A} \approx 1{,}3\,\Omega$, on kuorman resistanssi eikä sisäinen resistanssi. Jos molemmat virheet tehdään, saadaan $1{,}51\,\text{V}$ ja $1{,}3\,\Omega$.
 
-Epävarmuus vaikuttaa myös tulokseen: jos ääripisteiden lukemat ovat $0{,}01\,\text{V}$ vinossa vastakkaisiin suuntiin, kulmakertoimesta tulee $0{,}30\,\text{V} : 0{,}80\,\text{A} \approx 0{,}38\,\Omega$ tai $0{,}34\,\text{V} : 0{,}80\,\text{A} \approx 0{,}43\,\Omega$, joten sisäinen resistanssi on noin $0{,}4\,\Omega$.
+Epävarmuus vaikuttaa myös tulokseen: jos ääripisteiden lukemat poikkeavat $0{,}01\,\text{V}$ vastakkaisiin suuntiin, kulmakertoimesta tulee $0{,}30\,\text{V} : 0{,}80\,\text{A} \approx 0{,}38\,\Omega$ tai $0{,}34\,\text{V} : 0{,}80\,\text{A} \approx 0{,}43\,\Omega$, joten sisäinen resistanssi on noin $0{,}4\,\Omega$.
 
 ## fy6-8-L2-09
 **Annettu:** kuvaajan mallista lasketut pisteet, joista ääripisteet ovat $(50\,\text{A};\ 11\,\text{V})$ ja $(250\,\text{A};\ 7\,\text{V})$. Pisteiden kautta on piirretty suora.

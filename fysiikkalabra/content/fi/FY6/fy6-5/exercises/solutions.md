@@ -36,7 +36,7 @@
 **Muunnokset:** Ei tarvita: $1\,\Omega \cdot 1\,\text{A} = 1\,\text{V}$.
 **Sijoitus:** $U = 40\,\Omega \cdot 0{,}15\,\text{A} = 6{,}0\,\text{V}$
 **Vastaus:** $6{,}0\,\text{V}$, kaksi merkitsevää numeroa kuten resistanssissa ja virrassa.
-**Järkevyys:** Arvio $40\,\Omega \cdot 0{,}1\,\text{A} = 4\,\text{V}$ ja $40\,\Omega \cdot 0{,}2\,\text{A} = 8\,\text{V}$, joten $6\,\text{V}$ on niiden välissä. Jännite $6\,\text{V}$ on pienempi kuin tyypillisen paristo- tai verkkolaitelähteen jännite ($9\,\text{V}$ tai $12\,\text{V}$), joten vastus voi olla tällaisessa piirissä, ja $\Omega \cdot \text{A} = \text{V}$ antaa oikean yksikön.
+**Järkevyys:** Arvio $40\,\Omega \cdot 0{,}1\,\text{A} = 4\,\text{V}$ ja $40\,\Omega \cdot 0{,}2\,\text{A} = 8\,\text{V}$, joten $6\,\text{V}$ on niiden välissä. Jännite $6\,\text{V}$ on pienempi kuin tyypillisen pariston tai verkkolaitteen jännite ($9\,\text{V}$ tai $12\,\text{V}$), joten vastus voi olla tällaisessa piirissä, ja $\Omega \cdot \text{A} = \text{V}$ antaa oikean yksikön.
 
 ## fy6-5-L1-05
 **Annettu:** kuvaajan potentiaalit silmukan kohdissa; nollakohta on lähteen miinusnapa
@@ -162,7 +162,7 @@
 ## fy6-5-L2-07
 **Annettu:** $U = 9{,}0\,\text{V}$, $R_1 = 100\,\Omega$, $R_2 = 200\,\Omega$; nollakohta on lähteen plusnapa; opiskelijan virta $0{,}030\,\text{A}$
 **Kysytty:** opiskelijan virhe ja vastusten välisen johtimen oikea potentiaali $V$ voltteina etumerkkeineen
-**Periaate:** Opiskelijan virta on oikein, mutta merkki on väärin. Vastuksessa potentiaali laskee virran suuntaan, ja virta kulkee plusnavasta vastuksen $R_1$ kautta. Kun nollakohta on plusnapa, välijohtimen potentiaali on siis nollan alapuolella: $V = 0 - R_1 I$.
+**Periaate:** Opiskelijan virta on oikein, mutta potentiaalin etumerkki on väärin. Vastuksessa potentiaali laskee virran suuntaan, ja virta kulkee plusnavasta vastuksen $R_1$ kautta. Kun nollakohta on plusnapa, välijohtimen potentiaali on siis nollan alapuolella: $V = 0 - R_1 I$.
 **Kaava:** $$\begin{aligned} U &= R_1 I + R_2 I \\ I &= \dfrac{U}{R_1 + R_2} \\ V &= 0 - R_1 I \\ V &= -\dfrac{R_1 U}{R_1 + R_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
 **Sijoitus:** $V = -\dfrac{100\,\Omega \cdot 9{,}0\,\text{V}}{100\,\Omega + 200\,\Omega} = -\dfrac{900\,\Omega\,\text{V}}{300\,\Omega} = -3{,}0\,\text{V}$. Virta on $I = \dfrac{9{,}0\,\text{V}}{300\,\Omega} = 0{,}030\,\text{A}$.
@@ -209,7 +209,7 @@ Ratkaistaan: $$\begin{aligned} V_P (R_1 + R_\text{p}) &= R_\text{p} U \\ R_\text
 **Muunnokset:** Ei tarvita: kaikki suureet ovat jo SI-yksiköissä ilman etuliitteitä.
 **Sijoitus:** a) Ilman kuormaa vastukset $R_1$ ja $R_2$ ovat sarjassa, joten virta on kaikkialla sama ja jännitelain mukaan lähteen jännite jakautuu niiden kesken. Koska $R_1 = R_2$, pisteen $P$ potentiaali on puolet lähteen jännitteestä: $V_P = \dfrac{100\,\Omega}{200\,\Omega} \cdot 12\,\text{V} = 6{,}00\,\text{V}$. Kuormitettaessa virtalain mukaan vastuksen $R_1$ virta jakautuu vastuksen $R_2$ ja kuorman kesken, joten virta kasvaa, vastuksen $R_1$ jännite kasvaa ja $V_P = U - R_1 I$ pienenee.
 
-b) Kuormalla $100\,\Omega$ on $R_\text{p} = 50\,\Omega$ ja $V_P = \dfrac{50\,\Omega}{150\,\Omega} \cdot 12\,\text{V} = 4{,}0\,\text{V}$. Tulos vastaa taulukon arvoa $4{,}01\,\text{V}$ mittaustarkkuuden rajoissa.
+b) Kun kuorma on $100\,\Omega$, haaran resistanssi on $R_\text{p} = 50\,\Omega$ ja $V_P = \dfrac{50\,\Omega}{150\,\Omega} \cdot 12\,\text{V} = 4{,}0\,\text{V}$. Tulos vastaa taulukon arvoa $4{,}01\,\text{V}$ mittaustarkkuuden rajoissa.
 
 c) $R_\text{p} = \dfrac{100\,\Omega \cdot 5{,}0\,\text{V}}{12\,\text{V} - 5{,}0\,\text{V}} = 71{,}4\,\Omega$ ja $R_\text{k} = \dfrac{71{,}4\,\Omega \cdot 100\,\Omega}{100\,\Omega - 71{,}4\,\Omega} = 250\,\Omega$.
 

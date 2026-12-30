@@ -80,7 +80,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Kuvan piirissä lamput ovat samanlaisia, ja niiden resistanssi oletetaan vakioksi. Pariston sisäinen resistanssi on merkityksetön. Kytkin K on aluksi auki. Miten lamppujen $L_1$ ja $L_2$ kirkkaus muuttuu, kun kytkin suljetaan?",
+     "text": "Kuvan piirissä lamput ovat samanlaisia, ja niiden resistanssi oletetaan vakioksi. Pariston oma resistanssi jätetään huomiotta. Kytkin K on aluksi auki. Miten lamppujen $L_1$ ja $L_2$ kirkkaus muuttuu, kun kytkin suljetaan?",
      "options": [
       "$L_1$ ei muutu, ja $L_2$ himmenee.",
       "Kumpikaan lamppu ei muutu.",

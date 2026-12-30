@@ -275,7 +275,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Step voltage",
-      "prompt": "A high-voltage conductor has fallen to the ground in a storm. Why do you move away from it with short steps, feet together?",
+      "prompt": "A high-voltage conductor has fallen to the ground in a storm. Why do you move away from it with very short steps, keeping your feet side by side?",
       "choices": [
         {
           "text": "The potential of the ground decreases with distance, so a long step puts a large voltage between the feet.",

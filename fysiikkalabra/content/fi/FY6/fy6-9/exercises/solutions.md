@@ -97,7 +97,7 @@
 **Kaava:** $$\begin{aligned} W &= UQ \\ W_1 &= 0{,}5\,U_1 Q_1 \\ W_2 &= U_2 Q_2 \\ \dfrac{W_1}{W_2} &= \dfrac{0{,}5\,U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh}$, ja suhteessa yksiköt supistuvat.
 **Sijoitus:** $\dfrac{W_1}{W_2} = \dfrac{0{,}5 \cdot 12\,\text{V} \cdot 60\,\text{Ah}}{36\,\text{V} \cdot 7{,}8\,\text{Ah}} = \dfrac{360\,\text{Wh}}{280{,}8\,\text{Wh}} \approx 1{,}28$
-**Vastaus:** $1{,}3$ kertaa, kaksi merkitsevää numeroa kuten jännitteissä ja kapasiteeteissa.
+**Vastaus:** $1{,}3$ kertaa niin paljon, kaksi merkitsevää numeroa kuten jännitteissä ja kapasiteeteissa.
 **Järkevyys:** Ampeerituntien suhde on lähes kahdeksan, mutta potkulaudan akun jännite on kolminkertainen ja auton akusta saa käyttää vain puolet: $7{,}7 : 3 : 2 \approx 1{,}3$. Käytettävät energiat ovat siis lähes samaa suuruusluokkaa.
 
 ## fy6-9-L3-02
@@ -118,7 +118,7 @@
 **Muunnokset:** $t = 1{,}5\,\text{h} = 1{,}5 \cdot 3600\,\text{s} = 5400\,\text{s}$ ja lopuksi $1\,\text{kJ} = 1000\,\text{J}$
 **Sijoitus:** $W = 0{,}15\,\Omega \cdot (2{,}0\,\text{A})^2 \cdot 5400\,\text{s} = 0{,}60\,\text{W} \cdot 5400\,\text{s} = 3240\,\text{J} = 3{,}24\,\text{kJ}$
 **Vastaus:** $3{,}2\,\text{kJ}$, kaksi merkitsevää numeroa kuten virrassa, ajassa ja resistanssissa.
-**Järkevyys:** Teho $0{,}60\,\text{W}$ on pieni, mutta riittää lämmittämään puhelinta tuntuvasti puolentoista tunnin aikana. Akkuun kulkee latauksessa noin $4\,\text{V} \cdot 3{,}0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$, joten häviö on alle kymmenesosa siitä.
+**Järkevyys:** Teho $0{,}60\,\text{W}$ on pieni, mutta riittää lämmittämään puhelinta tuntuvasti puolentoista tunnin aikana. Akkuun siirtyy latauksessa energiaa noin $4\,\text{V} \cdot 3{,}0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$, joten häviö on alle kymmenesosa siitä.
 
 ## fy6-9-L1-06
 **Kysytty:** miksi akkujen energioita ei voi vertailla pelkkien ampeerituntien perusteella

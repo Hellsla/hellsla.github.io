@@ -10,7 +10,7 @@
    "right": [
      {"p": "Puhelimen akussa on jäljellä $10\\,\\%$.", "f": false},
      {"p": "Puolessa tunnissa varaustaso nousee noin puoleen."},
-     {"p": "Viimeiset kymmenen prosenttia vievät lähes yhtä kauan kuin koko alkuosa."},
+     {"p": "Viimeisten kymmenen prosentin lataaminen kestää lähes yhtä kauan kuin koko alkuosan."},
      {"p": "Laturi on koko ajan sama. **Mikä muuttuu?**"}
    ],
    "notes": "Kerää selitykset ja kirjaa ne taululle. Niihin palataan kalvolla 14."},

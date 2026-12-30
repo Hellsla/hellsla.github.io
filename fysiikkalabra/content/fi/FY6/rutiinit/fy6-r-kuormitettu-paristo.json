@@ -15,7 +15,7 @@
     "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
     "**Sijoitus.** $I=\\dfrac{ {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
     "**Vastaus.** $I={{a}}\\,\\text{A}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** Virta on pienempi kuin $E:R$, koska myös sisäinen resistanssi vastustaa."
+    "**Järkevyys.** Virta on pienempi kuin $E:R$, koska myös sisäinen resistanssi rajoittaa virtaa."
    ],
    "kuva_alt": "Kytkentäkaavio: katkoviivalla rajattu paristo, jossa on lähdejännite E ja sisäinen resistanssi Rs sarjassa, sekä pariston napoihin kytketty kuormavastus R."
   },

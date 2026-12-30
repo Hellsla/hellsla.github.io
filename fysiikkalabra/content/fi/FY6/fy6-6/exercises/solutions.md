@@ -10,8 +10,8 @@
 
 ## fy6-6-L1-02
 **Annettu:** resistanssi $R = 47\,\Omega$, virta $I = 0{,}20\,\text{A}$
-**Kysytty:** vastuksessa sisäenergiaksi muuttuva teho $P$ watteina
-**Periaate:** Joulen laki: vastuksessa sisäenergiaksi muuttuva teho on resistanssi kertaa virran neliö. Virta tunnetaan, joten tämä muoto sopii suoraan.
+**Kysytty:** teho $P$ watteina, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi
+**Periaate:** Joulen laki: teho, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, on resistanssi kertaa virran neliö. Virta tunnetaan, joten tämä muoto sopii suoraan.
 **Kaava:** $P = RI^2$
 **Muunnokset:** Ei tarvita: $\Omega \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$.
 **Sijoitus:** $P = 47\,\Omega \cdot (0{,}20\,\text{A})^2 = 47\,\Omega \cdot 0{,}040\,\text{A}^2 = 1{,}88\,\text{W}$
@@ -26,7 +26,7 @@
 **Muunnokset:** Tulos watteina muunnetaan: $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** $P = \dfrac{(230\,\text{V})^2}{26{,}5\,\Omega} = \dfrac{52\,900\,\text{V}^2}{26{,}5\,\Omega} = 1996\,\text{W} = 1{,}996\,\text{kW}$
 **Vastaus:** $2{,}00\,\text{kW}$, kolme merkitsevää numeroa kuten resistanssissa ja verkkojännitteessä $230\,\text{V}$ (sen oletetaan olevan kolmen numeron tarkkuudella).
-**Järkevyys:** Kodin vedenkeittimen teho on tyypillisesti $2\,\text{kW}$:n luokkaa. Virta on $230\,\text{V} : 26{,}5\,\Omega \approx 8{,}7\,\text{A}$, mikä mahtuu tavallisen pistorasian virtarajaan.
+**Järkevyys:** Kodin vedenkeittimen teho on tyypillisesti $2\,\text{kW}$:n luokkaa. Virta on $230\,\text{V} : 26{,}5\,\Omega \approx 8{,}7\,\text{A}$, mikä on pienempi kuin tavallisen pistorasian virtaraja.
 
 ## fy6-6-L1-04
 **Annettu:** teho $P = 9{,}0\,\text{W}$, aika $t = 2{,}0\,\text{h}$
@@ -196,12 +196,12 @@ Ylikuormittuva vastus on siis $R_2$.
 
 Pyöristetyssä tuloksessa on kaksi merkitsevää numeroa kuten sarjaankytkennän tehossa $420\,\text{W}$. Laskettu teho ylittää sallitun tehon $750\,\text{W}$, kun taas vastuksen $R_1$ teho $1331\,\text{W}$ jää alle rajan $1400\,\text{W}$.
 
-Vastuksessa $R_1$ muuttuu enemmän energiaa, mutta teho kasvaa kummassakin yhtä paljon ($1{,}10^2 = 1{,}21$-kertaiseksi), ja vastus $R_2$ on rajallaan jo valmiiksi: sen teho on $679\,\text{W} : 750\,\text{W} = 91\,\%$ sallitusta, vastuksen $R_1$ vain $79\,\%$.
+Vastuksessa $R_1$ muuttuu enemmän energiaa, mutta teho kasvaa kummassakin yhtä paljon ($1{,}10^2 = 1{,}21$-kertaiseksi), ja vastuksen $R_2$ teho on jo valmiiksi lähellä sallittua: sen teho on $679\,\text{W} : 750\,\text{W} = 91\,\%$ sallitusta, vastuksen $R_1$ vain $79\,\%$.
 **Järkevyys:** Rinnankytkennän mittaus täsmää: $R_2$:n teho jännitteellä $230\,\text{V}$ on $$(230\,\text{V})^2 : 77{,}86\,\Omega = 679\,\text{W}$$, joten $1100\,\text{W} + 679\,\text{W} = 1779\,\text{W} \approx 1780\,\text{W}$. Tehon kasvukerroin tarkistuu: $679\,\text{W} \cdot 1{,}21 = 822\,\text{W}$ ja $1100\,\text{W} \cdot 1{,}21 = 1331\,\text{W}$.
 
 ## fy6-6-L3-05
 **Annettu:** lämmittimen nimellisarvot $P_\text{n} = 2{,}0\,\text{kW}$ ja $U_\text{n} = 230\,\text{V}$; pistorasian jännite $U = 230\,\text{V}$; jatkojohdon resistanssi: ohut $R_\text{o} = 2{,}4\,\Omega$, paksu $R_\text{p} = 0{,}71\,\Omega$; lämmitin ja johto sarjassa
-**Kysytty:** ohuessa johdossa sisäenergiaksi muuttuva teho $P_\text{o}$ sekä paksussa johdossa muuttuva teho $P_\text{p}$ watteina
+**Kysytty:** tehot watteina, joilla sähköenergiaa muuttuu sisäenergiaksi: ohuen johdon teho $P_\text{o}$ ja paksun johdon teho $P_\text{p}$
 **Periaate:** Lämmittimen resistanssi saadaan nimellisarvoista kaavasta $P = U^2 : R$. Jatkojohdon resistanssi on sarjassa lämmittimen kanssa, joten kokonaisresistanssi on lämmittimen ja johdon resistanssien summa ja virta on sama molemmissa. Johdon teho on Joulen lain mukaan $P = RI^2$.
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{L} &= \dfrac{U_\text{n}^2}{P_\text{n}} \\ U &= U_\text{L} + U_\text{j} \\ U &= (R_\text{L} + R_\text{j})I \\ I &= \dfrac{U}{R_\text{L} + R_\text{j}} \\ P_\text{j} &= R_\text{j} I^2 \end{aligned}$$
 **Muunnokset:** $P_\text{n} = 2{,}0\,\text{kW} = 2000\,\text{W}$

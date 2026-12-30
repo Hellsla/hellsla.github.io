@@ -57,7 +57,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Villa on positiivinen ja itseisarvoltaan yhtä suuri, koska elektroneja siirtyi sauvaan.",
+      "answer": "Villan varaus on positiivinen ja itseisarvoltaan yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -72,7 +72,7 @@
           "figure": "fy6-10/pick-wool-negative"
         },
         {
-          "text": "Villa on positiivinen ja itseisarvoltaan yhtä suuri, koska elektroneja siirtyi sauvaan.",
+          "text": "Villan varaus on positiivinen ja itseisarvoltaan yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
           "correct": true,
           "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja ja villa menetti saman verran, joten kappaleiden varaukset ovat itseisarvoltaan yhtä suuret mutta vastakkaismerkkiset, ja kokonaisvaraus säilyy.",
           "figure": "fy6-10/pick-wool-equal-positive"
@@ -290,7 +290,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske se uudelleen."}
       ]
     },
     {
@@ -371,7 +371,7 @@
         },
         {
           "text": "$10^{-9}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, jos etäisyyden eksponentti lipsahtaa yhdellä, $r = 5{,}3 \\cdot 10^{-10}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-10}\\,\\text{N}$. Oikea etäisyys on kymmenesosa tästä, joten oikea voima on $10^{2}$-kertainen."
+          "feedback": "Tämä syntyy, jos etäisyyden eksponentti on yhden liian suuri, $r = 5{,}3 \\cdot 10^{-10}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-10}\\,\\text{N}$. Oikea etäisyys on kymmenesosa tästä, joten oikea voima on $10^{2}$-kertainen."
         },
         {
           "text": "$10^{-7}\\,\\text{N}$",
@@ -386,11 +386,11 @@
       "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
-          "text": "Voima on $F = k e^2 : r$, koska etäisyyttä ei korotettu toiseen potenssiin.",
+          "text": "Voima on $F = k e^2 : r$, koska etäisyyttä ei koroteta toiseen potenssiin.",
           "feedback": "Coulombin laissa etäisyys on toisessa potenssissa, $F = k e^2 : r^2$. Ilman neliötä voima olisi $4{,}4 \\cdot 10^{-18}\\,\\text{N}$, aivan liian pieni, eikä se vastaa mitään vaihtoehtoa."
         },
         {
-          "text": "Voima on $F = k e \\cdot e : r^2$: kumpikin varaus on $e$ ja etäisyys metreinä neliöitynä.",
+          "text": "Voima on $F = k e \\cdot e : r^2$: kumpikin varaus on $e$, ja metreinä ilmoitettu etäisyys korotetaan toiseen.",
           "feedback": "Oikein: tästä tulee $F \\approx 8{,}2 \\cdot 10^{-8}\\,\\text{N}$, suuruusluokkaa $10^{-7}\\,\\text{N}$.",
           "correct": true
         },
@@ -429,7 +429,7 @@
     {
       "id": "fy6-10-L3-03",
       "level": 3,
-      "text": "Pistevaraus $+4{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja pistevaraus $+1{,}0\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Niiden välissä olevalle $x$-akselin kohdalle tuodaan kolmas pistevaraus. Missä kohdassa kolmanteen varaukseen vaikuttava kokonaisvoima on nolla? Ilmoita etäisyys kohdasta $x = 0$ senttimetreinä.",
+      "text": "Pistevaraus $+4{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja pistevaraus $+1{,}0\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Niiden väliin $x$-akselille tuodaan kolmas pistevaraus. Missä kohdassa kolmanteen varaukseen vaikuttava kokonaisvoima on nolla? Ilmoita etäisyys kohdasta $x = 0$ senttimetreinä.",
       "answer": 8.0,
       "unit": "cm",
       "tolerance": 0.02,
@@ -464,7 +464,7 @@
       "unit": "nC",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 20.44, "feedback": "Piirrä kuva ja tarkista pallojen välinen etäisyys: kumpikin lanka on poikkeutettu."}
+        {"value": 20.44, "feedback": "Piirrä kuva ja tarkista pallojen välinen etäisyys: kumpikin lanka on vinossa."}
       ]
     }
   ]

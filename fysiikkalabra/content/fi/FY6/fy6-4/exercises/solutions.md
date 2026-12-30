@@ -216,7 +216,7 @@ Kytkennässä C on kolme yhtä suurta haaraa:
 
 $\dfrac{1}{R_\text{C}} = \dfrac{3}{330\,\Omega}$, eli $R_\text{C} = 110\,\Omega$
 
-Kytkennässä D kaksi $330\,\Omega$:n vastusta rinnan on puolet yhdestä, $165\,\Omega$, ja sen kanssa sarjassa on $100\,\Omega$:
+Kytkennässä D kahden rinnan kytketyn $330\,\Omega$:n vastuksen kokonaisresistanssi on puolet yhden vastuksen resistanssista eli $165\,\Omega$, ja niiden kanssa sarjassa on $100\,\Omega$:n vastus:
 
 $R_\text{D} = 100\,\Omega + 165\,\Omega = 265\,\Omega$
 

@@ -90,7 +90,7 @@
         },
         {
           "text": "Vedenkeitintä, jonka teho on $2000\\,\\text{W}$, käytetään joka päivä kymmenen minuuttia vähemmän.",
-          "feedback": "Ajan lyhennys ei ole pieni: vuodessa keitin on päällä $365 \\cdot 10\\,\\text{min} \\approx 61\\,\\text{h}$ vähemmän, lähes yhtä paljon kuin saunomisen vähentäminen, $52 \\cdot 1{,}5\\,\\text{h} = 78\\,\\text{h}$. Energiaero ($\\approx 120\\,\\text{kWh}$ ja $470\\,\\text{kWh}$) johtuu pääosin tehosta: kiukaan teho $6{,}0\\,\\text{kW}$ on kolme kertaa keittimen teho $2{,}0\\,\\text{kW}$."
+          "feedback": "Käyttöaika lyhenee paljon: vuodessa keitin on päällä $365 \\cdot 10\\,\\text{min} \\approx 61\\,\\text{h}$ vähemmän, lähes yhtä paljon kuin saunomisen vähentäminen, $52 \\cdot 1{,}5\\,\\text{h} = 78\\,\\text{h}$. Energiaero ($\\approx 120\\,\\text{kWh}$ ja $470\\,\\text{kWh}$) johtuu pääosin tehosta: kiukaan teho $6{,}0\\,\\text{kW}$ on kolminkertainen keittimen tehoon $2{,}0\\,\\text{kW}$ verrattuna."
         },
         {
           "text": "Viisi $40\\,\\text{W}$:n halogeenilamppua vaihdetaan $5\\,\\text{W}$:n LED-lamppuihin.",
@@ -110,7 +110,7 @@
       "title": "Kodin laitteiden vuorokausi",
       "source": "example",
       "source_note": "Keksitty esimerkkiaineisto: laitteiden tyypillisiä nimellistehoja ja arvioituja käyttöaikoja, ei mittaus.",
-      "text": "Taulukossa on viiden kodin laitteen teho ja yhteenlaskettu käyttöaika yhden vuorokauden aikana. Jääkaapin kompressori käy ja sammuu vuorotellen, joten sen aika on käyntijaksojen summa.\n\n| laite | $P$ | käyttöaika |\n| --- | --- | --- |\n| vedenkeitin | $2000\\,\\text{W}$ | $12\\,\\text{min}$ |\n| jääkaappi | $100\\,\\text{W}$ | $8{,}0\\,\\text{h}$ |\n| televisio | $100\\,\\text{W}$ | $3{,}0\\,\\text{h}$ |\n| LED-valaistus | $40\\,\\text{W}$ | $5{,}0\\,\\text{h}$ |\n| puhelimen laturi | $5{,}0\\,\\text{W}$ | $2{,}0\\,\\text{h}$ |\n\nLaske jokaiselle laitteelle vuorokauden energia kilowattitunteina: muunna teho kilowateiksi ja aika tunneiksi ja kerro ne. Vertaa sitten tuloksia laitteiden tehoihin.",
+      "text": "Taulukossa on viiden kodin laitteen teho ja yhteenlaskettu käyttöaika yhden vuorokauden aikana. Jääkaapin kompressori käy ja sammuu vuorotellen, joten sen aika on käyntijaksojen summa.\n\n| laite | $P$ | käyttöaika |\n| --- | --- | --- |\n| vedenkeitin | $2000\\,\\text{W}$ | $12\\,\\text{min}$ |\n| jääkaappi | $100\\,\\text{W}$ | $8{,}0\\,\\text{h}$ |\n| televisio | $100\\,\\text{W}$ | $3{,}0\\,\\text{h}$ |\n| LED-valaistus | $40\\,\\text{W}$ | $5{,}0\\,\\text{h}$ |\n| puhelimen laturi | $5{,}0\\,\\text{W}$ | $2{,}0\\,\\text{h}$ |\n\nLaske jokaiselle laitteelle vuorokauden energia kilowattitunteina: muunna teho kilowateiksi ja aika tunneiksi ja kerro ne keskenään. Vertaa sitten tuloksia laitteiden tehoihin.",
       "question": {
         "type": "numeric",
         "prompt": "Kuinka paljon sähköenergiaa vedenkeitin käyttää vuorokaudessa? Vastaa kilowattitunteina.",
@@ -173,12 +173,12 @@
       "type": "explain",
       "title": "Johtopäätös: mikä ratkaisee kulutuksen?",
       "prompt": "Kirjoita laskujesi perusteella: mikä ratkaisee, kuinka paljon sähköenergiaa laite käyttää? Miksi pienitehoinen laite voi käyttää enemmän energiaa kuin suuritehoinen, ja mistä säästökeinoista kannattaa aloittaa?",
-      "model": "Laitteen käyttämä energia on teho kertaa käyttöaika, joten kumpikin ratkaisee yhtä paljon. Jääkaappi käyttää vuorokaudessa $0{,}80\\,\\text{kWh}$ ja vedenkeitin vain $0{,}40\\,\\text{kWh}$, vaikka keittimen teho on kaksikymmenkertainen, koska jääkaappi käy $8\\,\\text{h}$ ja keitin $12\\,\\text{min}$. Säästökeinoista suurin vaikutus on sillä, että saunotaan kerran viikossa harvemmin, $470\\,\\text{kWh}$ vuodessa, ja seuraavaksi suurin lamppujen vaihdolla, noin $190\\,\\text{kWh}$, koska niissä säästyvä teho ja aika ovat suuria. Keittimen käytön lyhentäminen säästää noin $120\\,\\text{kWh}$ ja valmiustilan katkaisu vain noin $23\\,\\text{kWh}$. Kannattaa aloittaa niistä laitteista, joiden energia on suurin. Luvut ovat keksityn esimerkkiaineiston laskettuja arvoja.",
+      "model": "Laitteen käyttämä energia on teho kertaa käyttöaika, joten kumpikin ratkaisee yhtä paljon. Jääkaappi käyttää vuorokaudessa $0{,}80\\,\\text{kWh}$ ja vedenkeitin vain $0{,}40\\,\\text{kWh}$, vaikka keittimen teho on kaksikymmenkertainen, koska jääkaappi käy $8\\,\\text{h}$ ja keitin $12\\,\\text{min}$. Säästökeinoista suurin vaikutus on sillä, että saunotaan kerran viikossa harvemmin, $470\\,\\text{kWh}$ vuodessa, ja seuraavaksi suurin lamppujen vaihdolla, noin $190\\,\\text{kWh}$, koska niissä säästyvä teho ja aika ovat suuria. Keittimen käytön lyhentäminen säästää noin $120\\,\\text{kWh}$ ja valmiustilan katkaisu vain noin $23\\,\\text{kWh}$. Kannattaa aloittaa niistä laitteista, joiden energia on suurin. Luvut on laskettu keksitystä esimerkkiaineistosta.",
       "criteria": [
-        "Vastaus kertoo, että energia on teho kertaa aika, ja perustelee sen taulukon luvuilla.",
-        "Vastaus selittää jääkaapin ja keittimen vertailulla, että pitkä käyttöaika voi korvata pienen tehon.",
-        "Vastaus järjestää säästökeinot laskettujen säästöjen mukaan ja nimeää suurimman.",
-        "Vastaus päättelee, että säästäminen kannattaa aloittaa suurimman energian laitteista."
+        "Kerroin, että energia on teho kertaa aika, ja perustelin sen taulukon luvuilla.",
+        "Selitin jääkaapin ja keittimen vertailulla, että pitkä käyttöaika voi korvata pienen tehon.",
+        "Järjestin säästökeinot laskettujen säästöjen mukaan ja nimesin suurimman.",
+        "Päättelin, että säästäminen kannattaa aloittaa suurimman energian laitteista."
       ]
     },
     {
@@ -242,7 +242,7 @@
       "unit": "€",
       "tolerance": 0.02,
       "hints": [
-        "Kuinka paljon energiaa kuukauden aikana käytettiin? Mittari näyttää kaikkien aikojen yhteenlasketun kulutuksen.",
+        "Kuinka paljon energiaa kuukauden aikana käytettiin? Mittarin lukema kertoo kaiken sähköenergian, joka on käytetty mittarin asentamisesta lähtien.",
         "Kilowattitunnin hinta on energian ja siirron hinta yhteensä. Perusmaksut lisätään kerran, ei kilowattituntia kohti.",
         "$E = 15\\,589\\,\\text{kWh} - 15\\,362\\,\\text{kWh} = 227\\,\\text{kWh}$ ja $a = 0{,}180\\,\\text{€/kWh}$, joten $K = aE + 9{,}00\\,\\text{€}$."
       ],
@@ -303,7 +303,7 @@
       "mistakes": [
         {
           "value": 5.4,
-          "feedback": "Käytit $10\\,\\text{min}$ arvona $0{,}10\\,\\text{h}$. Tunnissa on $60$ minuuttia, joten $10\\,\\text{min} = \\tfrac{10}{60}\\,\\text{h} \\approx 0{,}17\\,\\text{h}$."
+          "feedback": "Muunsit ajan väärin: $10\\,\\text{min}$ ei ole $0{,}10\\,\\text{h}$. Tunnissa on $60$ minuuttia, joten $10\\,\\text{min} = \\tfrac{10}{60}\\,\\text{h} \\approx 0{,}17\\,\\text{h}$."
         },
         {
           "value": 9000,
@@ -321,10 +321,10 @@
       "prompt": "Omakotitalossa on sähkölämmitys, lämminvesivaraaja ja sähkökiuas. Selitä, miksi juuri nämä laitteet ratkaisevat talon sähkölaskun suuruuden, vaikka talossa on kymmeniä muitakin sähkölaitteita. Kerro myös, mihin sähköenergia lämmittävissä laitteissa päätyy.",
       "model": "Laitteen energia on teho kertaa käyttöaika. Lämmityksen, lämminvesivaraajan ja kiukaan teho on kilowatteja, ja lämmitys ja varaaja toimivat tuntikausia joka päivä, joten niiden energia on suuri. Esimerkiksi $2\\,\\text{kW}$:n varaaja käyttää kolmessa tunnissa $6\\,\\text{kWh}$, kun taas $100\\,\\text{W}$:n televisio kolmessa tunnissa vain $0{,}3\\,\\text{kWh}$. Muiden laitteiden teho on pieni tai käyttöaika lyhyt, joten niiden yhteenlaskettu energia jää pienemmäksi. Lämmittävissä laitteissa sähköenergia muuttuu vastuksen sisäenergiaksi, joka siirtyy lämpönä huoneilmaan, veteen tai kiviin. Siksi säästökeinot kannattaa kohdistaa näihin laitteisiin.",
       "criteria": [
-        "Vastaus perustelee energian suuruuden sekä teholla että käyttöajalla.",
-        "Vastaus vertaa lämmittäviä laitteita johonkin pienitehoiseen laitteeseen lukujen tai suuruusluokan avulla.",
-        "Vastaus kertoo, että lämmittävissä laitteissa sähköenergia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
-        "Vastaus päättelee, että säästökeinot kannattaa kohdistaa näihin laitteisiin."
+        "Perustelin energian suuruuden sekä teholla että käyttöajalla.",
+        "Vertasin lämmittäviä laitteita johonkin pienitehoiseen laitteeseen lukujen tai suuruusluokan avulla.",
+        "Kerroin, että lämmittävissä laitteissa sähköenergia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+        "Päättelin, että säästökeinot kannattaa kohdistaa näihin laitteisiin."
       ]
     },
     {
