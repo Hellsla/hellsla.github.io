@@ -2936,7 +2936,7 @@
       "konsentraatio": "$c({{f}}) = {{c}}\\,\\text{mol/}\\textsf{l}$",
       "palkki": "$\\text{share of substance in mass}$",
       "viiva": "$\\text{mark}$",
-      "ympyra": "$\\text{1 circle} = 0.01\\,\\text{mol substance (model)}$",
+      "ympyra": "$\\text{1 circle} = 0.01\\,\\text{mol of substance (model)}$",
       "ympyra_ionit": "$\\text{1 }\\ce{Na+}\\text{ and 1 }\\ce{Cl-} = 0.01\\,\\text{mol }\\ce{NaCl}\\text{ (model)}$",
       "lukemat_massa": "<strong>{{aine}}</strong>: $m({{f}}) = {{m}}\\,\\text{g}$, $m(\\ce{H2O}) = {{mv}}\\,\\text{g}$, $m(\\text{solution}) = {{ml}}\\,\\text{g}$, mass percentage ${{mp}}\\,\\%$",
       "lukemat_tilavuus": "<strong>{{aine}}</strong>: $m({{f}}) = {{m}}\\,\\text{g}$, $M({{f}}) = {{M}}\\,\\text{g/mol}$, $n({{f}}) = {{n}}\\,\\text{mol}$, solution $V = {{V}}\\,\\textsf{ml}$, $c({{f}}) = {{c}}\\,\\text{mol/}\\textsf{l}$"

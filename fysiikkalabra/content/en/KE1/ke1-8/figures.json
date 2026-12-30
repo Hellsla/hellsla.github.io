@@ -30,7 +30,7 @@
  "viiva = liuoksen tilavuus": "mark = volume of solution",
  "Muuntokartta: massa m jaetaan moolimassalla M, jolloin saadaan ainemäärä n. Ainemäärä jaetaan liuoksen tilavuudella V, jolloin saadaan konsentraatio c. Takaisin päin kerrotaan.": "Conversion map: divide mass m by molar mass M to get the amount of substance n. Divide the amount of substance by the volume V of the solution to get the molar concentration c. Multiply to go back.",
  "massa (g)": "mass (g)",
- "ainemäärä (mol)": "amount of substance (mol)",
+ "ainemäärä (mol)": "amount (mol)",
  "konsentraatio": "concentration",
  " = moolimassa, ": " = molar mass, ",
  " = liuoksen tilavuus": " = volume of solution",

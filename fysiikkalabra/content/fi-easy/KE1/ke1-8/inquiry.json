@@ -73,7 +73,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste: suurempi mittapullo",
-      "prompt": "Liuotat $12\\,\\text{g}$ ruokasuolaa. Ensin liuosta on $100\\,\\textsf{ml}$, ja sitten liuosta on $500\\,\\textsf{ml}$. Miten konsentraatio muuttuu?",
+      "prompt": "Liuotat $12\\,\\text{g}$ ruokasuolaa niin, että liuosta tulee $100\\,\\textsf{ml}$. Toisella kerralla liuotat saman määrän suolaa niin, että liuosta tulee $500\\,\\textsf{ml}$. Miten konsentraatio muuttuu?",
       "reveal": {
         "after": "exp-2",
         "min": 3
@@ -350,7 +350,7 @@
       "type": "explain",
       "optional": true,
       "title": "Luokkakoe: arvio väristä",
-      "prompt": "Tässä kokeessa selvität, mihin kahden tunnetun liuoksen väliin tuntematon näyte kuuluu. Vertaat värejä elintarvikevärin laimennossarjaan. Laimennossarja on sarja liuoksia, joissa on eri määrä väriä.\n\n**Välineet:** viisi samanlaista lasiastiaa, neljä elintarvikeväriliuosta, joiden pitoisuudet tunnetaan, tuntematon näyte ja valkoinen paperi taustaksi. Kaada jokaiseen astiaan yhtä paljon liuosta, noin $50\\,\\textsf{ml}$.\n\nVertaa näytteen väriä sarjaan. Kirjaa tunnettujen liuosten pitoisuudet ja se, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro.\n\n**Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia. Liuoksia ei maisteta.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, kerro heti opettajalle äläkä kerää siruja.\n\n**Jätteet:** liuokset voi kaataa viemäriin. Opettaja huolehtii lasinsiruista.",
+      "prompt": "Tässä kokeessa selvität, mihin kahden tunnetun liuoksen väliin tuntematon näyte kuuluu. Vertaat värejä elintarvikevärin laimennossarjaan. Laimennossarja on sarja saman aineen liuoksia, joilla on eri pitoisuus.\n\n**Välineet:** viisi samanlaista lasiastiaa, neljä elintarvikeväriliuosta, joiden pitoisuudet tunnetaan, tuntematon näyte ja valkoinen paperi taustaksi. Kaada jokaiseen astiaan yhtä paljon liuosta, noin $50\\,\\textsf{ml}$.\n\nVertaa näytteen väriä sarjaan. Kirjaa tunnettujen liuosten pitoisuudet ja se, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro.\n\n**Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia. Liuoksia ei maisteta.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, kerro heti opettajalle äläkä kerää siruja.\n\n**Jätteet:** liuokset voi kaataa viemäriin. Opettaja huolehtii lasinsiruista.",
       "model": "Näyte kuuluu niiden kahden liuoksen väliin, joista toinen on sitä vaaleampi ja toinen voimakkaamman värinen. Silmä vertaa vain värin voimakkuutta samanlaisissa astioissa, kun väriaine on sama. Silmä ei anna pitoisuudelle lukuarvoa.",
       "criteria": [
         "Kirjasin, mihin kahden tunnetun liuoksen väliin näyte kuuluu.",

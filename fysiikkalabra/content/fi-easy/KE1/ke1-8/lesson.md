@@ -69,7 +69,7 @@
 
 ### Liuoksessa on liuotin ja liuennut aine
 
-Sokerivesi on **liuos**. Vesi on **liuotin**, ja sokeri on siihen **liuennut aine**. Liuos on tasakoosteinen eli samanlainen joka kohdasta: jokaisesta kohdasta otettu näyte on samanlainen.
+Sokerivesi on **liuos**. Vesi on **liuotin**, ja sokeri on siihen **liuennut aine**. Liuos on tasakoosteinen: mistä tahansa kohdasta otettu näyte on samanlainen.
 
 <svg data-fig="liuos-osat" viewBox="0 0 600 340" role="img" aria-label="Vesilasi ja sokerikasa yhdistyvät liuokseksi: vesi on liuotin, sokeri liuennut aine ja sokerivesi liuos. Liuoksessa sokerin hiukkaset ovat tasaisesti veden seassa. Malli, ei mittakaavassa." style="max-width:100%;font-size:24px">
   <path d="M40,90 V228 Q40,240 52,240 H138 Q150,240 150,228 V90 Z" fill="#eef5f9" stroke-linejoin="round"/>
