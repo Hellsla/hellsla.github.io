@@ -1,22 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 78539b6ba113f04a
+CONTENT-HASH: a8879cf47bc00b07
 
 ## Blocking
-- [Critical] ke1-4-L3-02 (open-exercises-1280-2) — the page shows raw markdown "[Royal Society of Chemistry](https://www.rsc.org/periodic-table)" — unreadable source in the task — write plain "(lähde: Royal Society of Chemistry)" or use a link form that exercise text renders.
-- [Major] ke1-4-L2-04 — "Neljän näytteen johtavuuskoe antoi kuvan tulokset." is translation-like — "Kuvassa on neljän näytteen johtavuuskokeen tulokset."
-- [Major] ke1-4-L2-07, fourth option — "joten päätelmä kääntyy" means nothing — "Metallit eivät johda sähköä, joten päätelmä on päinvastainen."
-- [Major] ke1-4-L1-03, last feedback — "Rivinumero on X:n rivin vasemmalla puolella. Se ei ole 4." is unclear — "Katso jakson numero X:n rivin vasemmasta reunasta. Se ei ole $4$."
+- [Major] ke1-4-L3-01 solution (open-exercises-1280-2) — "Ruutu on oikealla puolella, rikin alapuolella, joten alkuaine on epämetalli." does not say which side of what — the justification of the class is unreadable — "Ruutu on porrasviivan oikealla puolella, rikin alapuolella, joten alkuaine on epämetalli."
+- [Major] ke1-4-L3-03 question and answer (open-exercises-1280-3) — "minkä ionin paikka ennustaisi sille?" and "ryhmään $16$, jonka paikka ennustaisi ionin" are translation-like; a student has to decode who predicts what — "Mihin ryhmään jodi silloin joutuisi, ja minkä ionin sen voisi tämän paikan perusteella ennustaa muodostavan?"; "Jodi joutuisi ryhmään $16$, jolloin sen voisi ennustaa muodostavan ionin $\ce{I^2-}$."
 
 ## Polish
-- [Minor] ke1-4-L1-03 — "Ruudukossa on pääryhmien jaksot 1–4." → "Ruudukossa ovat pääryhmät jaksoilta $1$–$4$."
-- [Minor] ke1-4-L3-02 — "kaavion suunnan perusteella" → "sen perusteella, miten pylväät muuttuvat".
-- [Minor] ke1-4-L3-02 solution — "Pylväät ovat noin …" → "Pylväiden arvot ovat noin …".
-- [Minor] t-johtavuus — letters p/e mean "palaa/ei pala" here but puolimetalli/epämetalli in the lesson figure; write the words.
+- [Minor] ke1-4-L3-02 — "(lähde: alkuainetietokanta mendeleev)" reads like a misspelled Mendelejev — "(lähde: Python-kirjaston mendeleev alkuainetiedot)".
+- [Minor] ke1-4-L2-05 solution (from source) — "Sama päättely pätee metalleihin, jotka luovuttavat elektroneja." has no clear referent — "Siksi ryhmän metallit luovuttavat elektroneja sitä helpommin, mitä alempana ne ovat."
 
 ## Checked
-- Figures fig-10…15 (contact sheets; fig-12, fig-15 at full size).
-- stage-exercises-390-1…7 (contact), 5 and 6 at full size.
-- open-exercises-1280-1…5 (level 3 solutions open). Level 1–2 solutions were not captured open; judged from source.
+- Round 1 findings, all fixed: raw markdown link gone (L3-02), L2-04, L2-07 options, L1-03 text and feedback, "Pylväiden arvot", t-johtavuus now says "palaa / ei pala".
+- Changes judged: L1-04 (Sb), L2-03 (S), L2-05 (Mg/Ca), L3-01, L3-03, L3-04, staircase figure.
+- contact-2…4 (task figures, stage-exercises-390); fig-15; open-exercises-1280-1…5 (level 3 solutions). Level 1–2 solutions are not captured open; judged from source.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 3
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4

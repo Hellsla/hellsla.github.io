@@ -235,11 +235,11 @@ Metallit ovat järjestelmän vasemmalla puolella ja keskellä, **epämetallit** 
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-4-rikki.webp" alt="Keltaisia rikkikiteitä kivialustalla."><figcaption>Rikki on keltainen epämetalli.</figcaption></figure>
 
-Niiden rajalla on **puolimetalleja**, kuten boori ja pii.
+Metallien ja epämetallien rajalla on **puolimetalleja**, kuten boori ja pii.
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-4-pii.webp" alt="Tumma, metallin tavoin kiiltävä ja särmikäs piikappale vaalealla pohjalla."><figcaption>Pii kiiltää kuin metalli, mutta se on puolimetalli.</figcaption></figure>
 
-Metallien ja epämetallien raja piirretään usein **porrasviivana**. Tässä kuvassa viiva kulkee boorin ja piin vasemmalta puolelta ja alta. Metallit ovat viivan vasemmalla puolella (vetyä lukuun ottamatta), ja heti viivan oikealla puolella ovat puolimetallit boori ja pii.
+Metallien ja epämetallien raja piirretään usein **porrasviivana**. Alla olevassa kaaviossa viiva kulkee boorin ja piin vasemmalta puolelta ja alta. Metallit ovat viivan vasemmalla puolella (vetyä lukuun ottamatta), ja heti viivan oikealla puolella ovat puolimetallit boori ja pii.
 
 <svg data-fig="luokat" viewBox="0 0 600 452" role="img" aria-label="Alkuaineet 1–20 luokiteltuina. Kunkin ruudun alarivillä m tarkoittaa metallia, e epämetallia ja p puolimetallia: metalleja ovat Li, Be, Na, Mg, Al, K ja Ca, puolimetalleja B ja Si ja epämetalleja muut. Paksu porrasviiva kulkee boorin vasemmalta puolelta ja alta sekä piin vasemmalta puolelta ja alta." style="max-width:100%;font-size:24px">
   <foreignObject x="70" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$1$</div></foreignObject>
@@ -493,7 +493,7 @@ Ryhmän $1$ atomi luovuttaa tyypillisesti yhden elektronin ($\ce{Na+}$) ja ryhm�
 
 ### Reaktiivisuus muuttuu ryhmässä
 
-**Alkalimetallit** reagoivat veden kanssa, jolloin syntyy vetykaasua ja emäksinen liuos. Kun litium pannaan veteen, se kuplii rauhallisesti. Natrium sulaa palloksi ja liikkuu vilkkaasti veden pinnalla. Kalium reagoi niin rajusti, että vety syttyy ja liekki on violetti. Reaktiivisuus kasvaa ryhmässä alaspäin.
+**Alkalimetallit** reagoivat veden kanssa, jolloin syntyy vetykaasua ja emäksinen liuos. Kun litium pannaan veteen, se kuplii rauhallisesti. Natrium sulaa palloksi ja liikkuu vilkkaasti veden pinnalla. Myös natriumin reaktiossa vety voi syttyä. Kalium reagoi niin rajusti, että vety syttyy ja liekki on violetti. Reaktiivisuus kasvaa ryhmässä alaspäin.
 
 Alkalimetallien ja veden reaktiota ei saa kokeilla itse. Se katsotaan vain videolta.
 

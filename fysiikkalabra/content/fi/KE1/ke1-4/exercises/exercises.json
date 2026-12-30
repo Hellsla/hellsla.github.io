@@ -403,7 +403,7 @@
   {
    "id": "ke1-4-L3-02",
    "level": 3,
-   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä (lähde: alkuainetietokanta mendeleev). Arvioi cesiumin sulamispiste sen perusteella, miten sulamispiste muuttuu ryhmässä alaspäin.",
+   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä (lähde: Python-kirjaston mendeleev alkuainetiedot). Arvioi cesiumin sulamispiste sen perusteella, miten sulamispiste muuttuu ryhmässä alaspäin.",
    "answer": "noin $30\\,{}^\\circ\\text{C}$",
    "unit": "",
    "tolerance": 0.02,
@@ -438,8 +438,8 @@
   {
    "id": "ke1-4-L3-03",
    "level": 3,
-   "text": "Telluurin $\\ce{Te}$ järjestysluku on $52$ ja atomimassa $127{,}6\\,\\text{u}$. Jodin $\\ce{I}$ järjestysluku on $53$ ja atomimassa $126{,}9\\,\\text{u}$. Järjestysluvun mukaan telluuri on ryhmässä $16$ ja jodi ryhmässä $17$. Jodi muodostaa tyypillisesti ionin $\\ce{I-}$. Opiskelija järjestää alkuaineet atomimassan mukaan. Mihin ryhmään jodi silloin joutuisi, ja minkä ionin paikka ennustaisi sille? Selitä, mitä tämä kertoo järjestämisperusteesta.",
-   "answer": "Jodi joutuisi ryhmään $16$, jonka paikka ennustaisi ionin $\\ce{I^2-}$. Se on ristiriidassa havaitun ionin $\\ce{I-}$ kanssa, joten järjestys perustuu järjestyslukuun.",
+   "text": "Telluurin $\\ce{Te}$ järjestysluku on $52$ ja atomimassa $127{,}6\\,\\text{u}$. Jodin $\\ce{I}$ järjestysluku on $53$ ja atomimassa $126{,}9\\,\\text{u}$. Järjestysluvun mukaan telluuri on ryhmässä $16$ ja jodi ryhmässä $17$. Jodi muodostaa tyypillisesti ionin $\\ce{I-}$. Opiskelija järjestää alkuaineet atomimassan mukaan. Mihin ryhmään jodi silloin joutuisi, ja minkä ionin sen voisi tämän paikan perusteella ennustaa muodostavan? Selitä, mitä tämä kertoo järjestämisperusteesta.",
+   "answer": "Jodi joutuisi ryhmään $16$, jolloin sen voisi ennustaa muodostavan ionin $\\ce{I^2-}$. Se on ristiriidassa havaitun ionin $\\ce{I-}$ kanssa, joten järjestys perustuu järjestyslukuun.",
    "unit": "",
    "tolerance": 0.02,
    "hints": [

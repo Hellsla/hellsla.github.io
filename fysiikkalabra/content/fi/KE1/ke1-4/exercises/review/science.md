@@ -1,22 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 78539b6ba113f04a
+VERDICT: PASS
+CONTENT-HASH: a8879cf47bc00b07
 
 ## Blocking
-- exercises.json:451 (L3-04) — **A**: "Mendelejevin aikaan germaniumia ei vielä tunnettu." Germanium löydettiin 1886, Mendelejevin elinaikana (hän kuoli 1907). — "Kun Mendelejev julkaisi järjestelmänsä vuonna 1869, germaniumia ei vielä tunnettu."
-- exercises.json:271 (L2-03, palaute) — **A**: "Seleeniltä puuttuu kaksi elektronia täydestä kuoresta." Seleenin uloin kuori on N, jolle mahtuu ke1-3:n mukaan 32 elektronia. — "Seleeniltä puuttuu kaksi elektronia kahdeksasta." Korjaa samalla vaihtoehdon Se⁻ palaute "ei täytä uloimpaa kuorta" → "ei riitä kahdeksaan ulkoelektroniin".
-- solutions.md:33–34 (L1-05) — **B**: "metallit porrasviivan vasemmalla puolella" ja "vasemmalla puolella, joten ne ovat metalleja". Kuvan viiva jättää myös puolimetallit boorin ja piin vasemmalle, joten päättely antaisi niistä väärän luokan. — Piirrä viiva boorin ja piin vasemmalta ja alta (B–Al, Al–Si), jolloin alumiini jää metallien puolelle, ja kirjoita "viivan vieressä oikealla ovat puolimetallit boori ja pii"; tai pidä viiva ja sano, että sen vasemmalla puolella vieressä ovat puolimetallit. A ja C pysyvät metalleina, B epämetallina.
 
 ## Polish
-- solutions.md:119 (L3-04) — "73,40": tinan arvossa on yksi desimaali, ja syöttöarvojen pyöristys sallii välin 73,37–73,42; vastauskentässä on 73,4 — "73,4".
-- exercises.json L3-03 ja L3-04, solutions.md — atomimassat ja vastaus ilman yksikköä — lisää u luvun korjauksen mukaan.
-- solutions.md:104 ja kuva `t-sulamis` — kaliumin sulamispiste on 63,5 °C, joten kokonaislukuna 64 eikä 63 — vaihda molempiin 64.
-- solutions.md:110 (L3-03) — "paljon neutroneja" — "keskimäärin enemmän neutroneja kuin jodissa".
+- exercises.json:406 (L3-02) — lähde "alkuainetietokanta mendeleev" on ilman linkkiä ja versiota — lisää linkki paketin sivulle ja versio.
+- solutions.md:118 (L3-04) — keskiarvot sijoitetaan suoraan luvuilla — kirjoita ensin $m = \dfrac{m_1 + m_2}{2}$ ja nimeä suureet (talon sääntö: ensin symbolein).
 
 ## Checked
-- Laskettu uudelleen: 35, 2, 29, 34 ja 73,395; vastaavat tiedostoa `answers.py`.
-- Atomimassat Br, Te, I, Si, Sn ja Ge: oikein (`mendeleev`-paketin tietokanta).
-- Sulamispisteet samasta tietokannasta: Li 180,5; Na 97,8; K 63,5; Rb 39,3; Cs 28,5 °C. Vastaus "noin 30 °C" on oikein.
-- Tehtävän nimeämää RSC-lähdettä ei voitu avata (verkko estetty): viite on vahvistamatta, ja kirjoittaja avaa sivun ennen julkaisua.
-- Kuvat t-ruutu, t-paikka, t-kuori-pii, t-kuori-fluori ja t-johtavuus vastaavat tehtäviä; t-naapurit ja t-sulamis luettu koodista.
-- Monivalinnoissa yksi oikea vaihtoehto; harhauttajat vääriä.
-- Halogeenien järjestys, Se²⁻, rubidiumin ennuste ja neonin selitys oikein.
+- Kierroksen 1 kolme Blocking-kohtaa korjattu: germanium ja vuosi 1869, puuttuvat elektronit "kahdeksasta", porrasviiva ja puolimetallit (L1-05).
+- Kierroksen 1 Polish-kohdat korjattu: 73,4; yksikkö u; kalium 64 °C; telluurin neutronit.
+- L1-04: antimoni on ryhmässä 15, 5 ulkoelektronia.
+- L2-03: rikki, S²⁻; harhauttajat vääriä.
+- L2-05: kalsium luovuttaa elektronit helpommin ja reagoi veden kanssa rajummin kuin magnesium; perustelu tasoon sopiva.
+- L2-07: uudet harhauttajat vääriä, yksi oikea vaihtoehto.
+- L3-01: Z = 34, 6 ulkoelektronia, X²⁻, epämetalli; raja-alueen varaus sanottu.
+- L3-02: 181, 98, 64 ja 39 °C sekä Cs noin 29 °C vastaavat nimettyä `mendeleev`-tietokantaa (180,5; 97,8; 63,5; 39,3; 28,5).
+- L3-03: Te 127,6 u ja I 126,9 u; atomimassan mukaan jodi joutuisi ryhmään 16.
+- L3-04: Ga 69,72 u ja As 74,92 u oikein; keskiarvot 73,395 ja 72,32 u, poikkeamat 0,8 ja 0,3 u (laskettu uudelleen).

@@ -1,22 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 00d17f1403f84469
+VERDICT: PASS
+CONTENT-HASH: be8e02615b267e14
 
 ## Blocking
-- content/fi/KE1/ke1-4/inquiry.json (activity `alkali`, "Koe 4") — A core task says "Katsokaa reaktiot videolta", but the page has no video, link or observation data. Alone, the student can only copy the theory paragraph, and the kalium prediction (`pred-1`, revealed after theory) is settled by assertion, never tested against evidence. — Link or embed a sourced video of Li, Na and K in water, or give sourced observation data in the task for the student to compare; reveal `pred-1` after it.
 
 ## Polish
-- inquiry.json `alkali`, `check-3`; exercises.json L2-05 — The same "rubidium/period 5 reacts more violently" reasoning is asked three times, so L2-05 is recall. — Change check-3 or L2-05 (for example to halogens).
-- lesson.md "Metallit..." — "joten sen näytös voi jäädä heikoksi" uses the wrong word. — "joten LED voi palaa vain heikosti".
-- lesson.md "Esimerkki", Järkevyys — Clumsy sentence. — "Kalsiumin kuorimalli on 2, 8, 8, 2, joten uloimmalla eli neljännellä kuorella on kaksi elektronia."
-- inquiry.json `johtavuus`; exercises L1-05 — The task asks for the table position of Fe, Cu and Zn, which no table on the page shows, and the exercise uses "porrasviiva", which the lesson never introduces. — Point to the MAFY table; add one sentence and the line to the metal/nonmetal figure.
-- lesson.md photos (1280 px) — Bromine and noble-gas photos stand beside the metals text, silicon and copper beside the outer-electron formula. — Move each to the paragraph it illustrates.
+- content/fi/KE1/ke1-4/lesson.md "Metallit..." — "Tässä kuvassa viiva kulkee..." follows the silicon photo, so it seems to mean the photo. — "Alla olevassa kaaviossa viiva kulkee boorin ja piin vasemmalta puolelta ja alta."
+- lesson.md "Metallit..." — "Niiden rajalla" now follows the sulphur photo, so its referent is unclear. — "Metallien ja epämetallien rajalla on puolimetalleja, kuten boori ja pii."
+- inquiry.json `alkali`, `check-3` — Rubidium's reaction is predicted in Koe 4 and nearly again in check-3 (period 5, group 1). — Ask check-3 about another group.
+- inquiry.json `virhe` — The distractor about 17 outer electrons does not name what is wrong. — Use a real misconception.
 
 ## Checked
-- Opening question is answered; slot goals covered, nothing clearly beyond.
-- Predictions come before evidence; experiments lock highlighting and vary only Z.
-- Simulation reads sensibly; class colouring also has letters.
-- Worked example has seven stages.
-- Theory figures legible at 390 px; no wall of text.
-- Exit ticket tests placing an element from its properties.
-- Workload is heavy (four experiments plus transfer task); consider making `siirto` optional.
-- Exercise findings: exercises/review/pedagogy.md.
+- Fixed: Koe 4 has sourced observations in a table, so pred-1 can be refuted; its feedback cites them.
+- Fixed: wording of the LED sentence and the example's Järkevyys.
+- Fixed: porrasviiva is introduced and drawn, legible at 390 px; Koe 3 says where to find Fe, Cu and Zn.
+- Fixed: bromine and noble-gas photos sit by their topics.
+- check-2 (lead) and the siirto solution are followable.
+- Workload is still on the heavy side for one lesson.

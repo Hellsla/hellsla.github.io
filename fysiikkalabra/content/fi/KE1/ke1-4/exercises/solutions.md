@@ -75,7 +75,7 @@
 
 ## ke1-4-L2-05
 **Kysytty:** kumpi luovuttaa ulkoelektroninsa helpommin ja kumpi reagoi veden kanssa rajummin
-**Periaate:** Ryhmässä alaspäin atomilla on enemmän kuoria, joten ulkoelektronit ovat kauempana ytimestä ja irtoavat helpommin. Sama päättely pätee metalleihin, jotka luovuttavat elektroneja.
+**Periaate:** Ryhmässä alaspäin atomilla on enemmän kuoria, joten ulkoelektronit ovat kauempana ytimestä ja irtoavat helpommin. Siksi ryhmän metallit luovuttavat elektroneja sitä helpommin, mitä alempana ne ovat.
 **Mallivastaus:** Kalsium on magnesiumin alapuolella, joten sen ulkoelektronit ovat kauempana ytimestä ja se luovuttaa ne helpommin. Siksi kalsium reagoi veden kanssa rajummin kuin magnesium.
 
 ## ke1-4-L2-06
@@ -95,7 +95,7 @@
 
 Se on ryhmässä $16$ rikin alapuolella, joten ulkoelektroneja on $16 - 10 = 6$. Kahdeksasta puuttuu kaksi, joten atomi vastaanottaa kaksi elektronia ja muodostaa ionin $\ce{X^2-}$.
 
-Ruutu on oikealla puolella, rikin alapuolella, joten alkuaine on epämetalli. Alkuaine on seleeni. Raja-alueella paikka yksin ei aina riitä, ja luokka kannattaa varmistaa taulukosta.
+Ruutu on porrasviivan oikealla puolella, rikin alapuolella, joten alkuaine on epämetalli. Alkuaine on seleeni. Raja-alueella paikka yksin ei aina riitä, ja luokka kannattaa varmistaa taulukosta.
 
 ## ke1-4-L3-02
 **Kysytty:** arvio cesiumin sulamispisteestä
@@ -108,7 +108,7 @@ Ruutu on oikealla puolella, rikin alapuolella, joten alkuaine on epämetalli. Al
 **Periaate:** Alkuaineet järjestetään järjestysluvun eli protonien lukumäärän mukaan. Ryhmästä saadaan ulkoelektronit ja niistä tyypillinen ioni.
 **Mallivastaus:** Jodin atomimassa on pienempi kuin telluurin, joten atomimassan mukaan jodi tulisi ensin, ryhmään $16$, ja telluuri ryhmään $17$.
 
-Ryhmässä $16$ olisi kuusi ulkoelektronia, joten paikka ennustaisi ionin $\ce{I^2-}$. Jodi muodostaa kuitenkin ionin $\ce{I-}$ kuten halogeenit, joilla on seitsemän ulkoelektronia.
+Ryhmässä $16$ olisi kuusi ulkoelektronia, joten sen voisi tämän paikan perusteella ennustaa muodostavan ionin $\ce{I^2-}$. Jodi muodostaa kuitenkin ionin $\ce{I-}$ kuten halogeenit, joilla on seitsemän ulkoelektronia.
 
 Atomimassan mukainen järjestys veisi siis alkuaineet väärään ryhmään, joten järjestys perustuu järjestyslukuun. Telluurin atomimassa on suurempi, koska sen luonnon isotoopeissa on keskimäärin enemmän neutroneja kuin jodissa.
 
@@ -116,10 +116,10 @@ Atomimassan mukainen järjestys veisi siis alkuaineet väärään ryhmään, jot
 **Kysytty:** germaniumin atomimassan arvio, arvion vertailu mitattuun ja päätelmä ennusteiden luotettavuudesta
 **Periaate:** Ominaisuudet muuttuvat järjestelmässä usein säännöllisesti, joten puuttuvaa arvoa voi arvioida naapureiden keskiarvolla.
 **Mallivastaus:** Piin ja tinan keskiarvo on
-$$\begin{aligned} m &= \dfrac{28{,}09\,\text{u} + 118{,}7\,\text{u}}{2} \\ &\approx 73{,}4\,\text{u} \end{aligned}$$
+$$\begin{aligned} m &= \dfrac{m_1 + m_2}{2} \\ &= \dfrac{28{,}09\,\text{u} + 118{,}7\,\text{u}}{2} \\ &\approx 73{,}4\,\text{u} \end{aligned}$$
 
 Galliumin ja arseenin keskiarvo on
-$$\begin{aligned} m &= \dfrac{69{,}72\,\text{u} + 74{,}92\,\text{u}}{2} \\ &= 72{,}32\,\text{u} \end{aligned}$$
+$$\begin{aligned} m &= \dfrac{m_1 + m_2}{2} \\ &= \dfrac{69{,}72\,\text{u} + 74{,}92\,\text{u}}{2} \\ &= 72{,}32\,\text{u} \end{aligned}$$
 
 Mitattu arvo on $72{,}63\,\text{u}$. Ensimmäinen arvio on noin $0{,}8\,\text{u}$ liian suuri ja toinen noin $0{,}3\,\text{u}$ liian pieni. Kumpikin valinta kelpaa, kun sen perustelee. Saman rivin naapurit osuivat tässä lähemmäs, mutta yksi tapaus ei riitä säännöksi. Paikka antaa hyvän arvion, ei mittaustulosta.
 
