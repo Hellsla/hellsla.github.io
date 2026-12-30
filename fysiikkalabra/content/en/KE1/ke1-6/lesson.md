@@ -595,7 +595,7 @@ If you get a burn, cool it immediately with cool running water. Tell the teacher
 
 Distillation is done only as a demonstration by the teacher. Boiling chips are used in the distillation, and the apparatus must not be closed.
 
-Follow the school's instructions: the sand goes into mixed waste, and the small amount of table salt solution is poured down the drain. The used filter paper goes into mixed waste with the sand.
+Follow the school's instructions: the sand goes into mixed waste, and a small amount of table salt solution is poured down the drain. The used filter paper goes into mixed waste with the sand.
 
 ### Chromatography
 

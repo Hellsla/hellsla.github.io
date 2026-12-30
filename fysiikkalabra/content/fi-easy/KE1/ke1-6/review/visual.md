@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 81c3ba7ca3492503
+CONTENT-HASH: 02b4b38fe850a4c2
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Magneettisuus — "Rautajauhetta ei puhalleta." — for S2 readers a direct instruction is clearer: "Älä puhalla rautajauhetta."
-- [Minor] lesson.md, Turvallisuus — "Tislaus tehdään vain opettajan näytöksenä eli opettaja näyttää sen." — "Vain opettaja tekee tislauksen ja näyttää sen muille."
-- [Minor] lesson.md, Tiivistelmä — "Aineet eivät muutu toisiksi." — "Aineet eivät muutu toisiksi aineiksi."
+- [Minor] inquiry.json check-3 model — "koska toiset kulkevat liuottimen mukana paremmin, ja toiset tarttuvat ..." — poista pilkku ennen "ja toiset" (yhteinen koska).
 
 ## Checked
-- Contact sheets 1–7: figures at 390 px, stages, simulation and both experiments, theory and opened states at 1280 px.
-- Lesson, inquiry and exit-ticket texts in the packet; figure labels in Finnish, decimal commas, no clipping seen.
+- Delta by the same reviewer: diff of lesson, inquiry and exit ticket against my round 1 report; contact sheet 3 (Magneettisuus, Kalvo, Turvallisuus, Kromatografia at 390 px).
+- Round 1 polish items fixed; new sentences are clear; no layout change seen.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
