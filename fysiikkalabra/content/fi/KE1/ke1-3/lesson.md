@@ -353,7 +353,7 @@ Jaksollisen järjestelmän atomimassa on alkuaineen luonnollisten isotooppien pa
 
 ### Elektronit ovat kuorilla
 
-Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso**, ei kova pallo eikä ympyränmuotoinen rata. K-kuori on lähinnä ydintä, ja sen elektroneilla on pienin energia. Uloimman kuoren elektroneja sanotaan **ulkoelektroneiksi**. Ne ratkaisevat suurelta osin, miten alkuaine reagoi. Uloimman kuoren elektronit ovat kuvissa oransseja.
+Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso**, ei kova pallo eikä ympyränmuotoinen rata. K-kuori on lähinnä ydintä, ja sen elektroneilla on pienin energia. Uloimman kuoren elektroneja sanotaan **ulkoelektroneiksi**. Ne ratkaisevat suurelta osin, miten alkuaine reagoi. Uloimman kuoren elektronit ovat tässä kuvassa oransseja.
 
 <svg data-fig="kuorimallit" viewBox="0 0 600 560" role="img" aria-label="Viiden atomin kuorimallit, ei mittakaavassa: vety 1, hiili 2 ja 4, natrium 2, 8 ja 1, kloori 2, 8 ja 7 sekä kalsium 2, 8, 8 ja 2. Uloimman kuoren elektronit ovat oransseja." style="max-width:100%;font-size:24px">
   <circle cx="90" cy="130" r="44" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
@@ -573,7 +573,7 @@ Kuorimalli kertoo energiatasoista vain pääpiirteet: todellisuudessa energiatas
 
 Ilotulitteiden punainen, vihreä ja keltainen väri syntyvät samalla periaatteella: metallisuoloista syntyvät atomit ja molekyylit virittyvät ja lähettävät valoa.
 
-Natriumin kirkas keltainen voi peittää muiden aineiden värit. Silloin liekkiä voi katsoa sinisen kobolttilasin läpi, joka suodattaa keltaisen valon pois.
+Natriumin kirkas keltainen voi peittää muiden aineiden värit. Silloin liekkiä voi katsoa sinisen kobolttilasin läpi. Lasi suodattaa keltaisen valon pois.
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-3-fireworks.webp" alt="Valkoisia ja kullanvärisiä ilotulituspurkauksia yötaivaalla."><figcaption>Ilotulitus Washingtonissa heinäkuussa 2026. Valkoinen ja kullanvärinen valo on pääosin kuumien hiukkasten hehkua.</figcaption></figure>
 
