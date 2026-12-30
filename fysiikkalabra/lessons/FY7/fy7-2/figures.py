@@ -100,7 +100,7 @@ def circle_path():
 def r_graph():
     f = Fig("fy72-rv", 340, "Kuvaaja mittakaavassa: ympyräradan säde r senttimetreinä hiukkasen vauhdin v funktiona, kun magneettikenttä "
             "on 0,20 teslaa. Protonin suora nousee origosta arvoon 10,4 cm vauhdilla 2,0 miljoonaa metriä sekunnissa, deuteronin "
-            "suora kaksi kertaa jyrkemmin arvoon 20,9 cm. Säde on suoraan verrannollinen vauhtiin ja massaan. Kuvaaja näyttää säteen r, ei halkaisijaa 2r.")
+            "suora kaksi kertaa niin jyrkästi arvoon 20,9 cm. Säde on suoraan verrannollinen vauhtiin ja massaan. Kuvaaja näyttää säteen r, ei halkaisijaa 2r.")
     ax = Axes(f, (96, 286), (424, 52), x=(0, 2.0), y=(0, 22), xticks=[0.5, 1.0, 1.5, 2.0], yticks=[5, 10, 15, 20],
               xlabel=r"v\ (10^6\,\text{m/s})", ylabel=r"r\ (\text{cm})", xfmt=lambda v: fi(v, 1))
     rp = lambda v: mp * v * 1e6 / (e * 0.20) * 100

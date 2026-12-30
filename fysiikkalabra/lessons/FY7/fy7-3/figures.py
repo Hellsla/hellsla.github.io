@@ -93,7 +93,7 @@ def coil_field():
             "on piste (virta kohti katsojaa) ja alarivin poikkileikkauksissa risti (virta poispäin katsojasta). Käämin "
             "sisällä vihreät kenttäviivat ovat suoria, tasavälisiä ja oikealle osoittavia, eli kenttä on lähes homogeeninen. "
             "Ulkona kenttäviivat kaartuvat oikeasta päästä takaisin vasempaan. Oikea pää on pohjoisnapa N ja vasen "
-            "eteläpää S, kuten sauvamagneetissa.")
+            "etelänapa S, kuten sauvamagneetissa.")
     x0, x1, yt, yb = 150, 450, 116, 236
     # every off-axis line continues outside as a closed loop; the line nearer the winding turns back sooner (nested, no crossing)
     for s in (-1, 1):

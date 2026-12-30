@@ -130,7 +130,7 @@ def reverse():
 
 
 def angle():
-    f = Fig("k74-angle", 500, "Periaatekuva ylhäältä: kenttä oikealle, johdin kulmassa alfa kenttään nähden. Kentän johtimeen kohtisuora komponentti on B sin alfa, ja voima osoittaa paperiin päin.", size=40)
+    f = Fig("k74-angle", 500, "Periaatekuva ylhäältä: kenttä oikealle, johdin kulmassa alfa kenttään nähden. Kentän johdinta vastaan kohtisuora komponentti on B sin alfa, ja voima osoittaa paperiin päin.", size=40)
     for y in (70, 190, 310, 430):
         f.line(20, y, 580, y, FIELD, 3)
         f.path(f"M520,{y} l-22,-11 v22 Z", FIELD)
