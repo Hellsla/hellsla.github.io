@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 91347743050fd5ab
+CONTENT-HASH: 6a5e34b27547a707
 
 ## Blocking
 - None.
@@ -10,6 +10,7 @@ CONTENT-HASH: 91347743050fd5ab
 - ke1-3-L3-01 — Still close to the exit ticket and the theory's model caveats. — Start from a concrete observation and ask what the model can and cannot explain.
 
 ## Checked
+- Delta: the reworded L1-03 sentence is clearer; answer and level unchanged.
 - Round-1 Blocking fixed: L3-03 now uses boron, which the lesson does not treat; the theory's chlorine example teaches the principle without giving the answer.
 - L2-05 figure now names each flame colour under it (Polish fixed); "vaaleanvioletin" fixed.
 - L1-03 with the atomic numbers given is answerable without a periodic table and stays level 1.

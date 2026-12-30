@@ -1,6 +1,10 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
-2026-12-30T09:38Z	ke1-3	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	1124835	20	15472	969495	139848	140569	10	746	48		0.6983	transcript	e936279e4014
-2026-12-30T09:38Z	ke1-3	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	15729498	140	84837	13245723	2398798	304518	70	7659	96		9.4948	transcript	a9e9f303bb2a
-2026-12-30T09:38Z	ke1-3	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	617057	14	10640	448439	157964	158762	6	717	15		1.0924	transcript	cc8f4ace8d3e
-2026-12-30T09:38Z	ke1-3	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	623879	16	10172	519814	93877	94558	8	710	14		0.4404	transcript	29d1e01bcef2
-2026-12-30T09:38Z	ke1-3	KE1	orchestrator	orchestrate	claude-sonnet-5-6		lesson-run	1	2959079	45	9923	2759812	189299	162431	21	8485	23		1.4085	transcript	95755e0914ef
+2026-12-30T10:05Z	ke1-3	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	1124835	20	15472	969495	139848	140569	10	746	48		0.6983	transcript	e936279e4014
+2026-12-30T10:05Z	ke1-3	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	15729498	140	84837	13245723	2398798	304518	70	7659	96		9.4948	transcript	a9e9f303bb2a
+2026-12-30T10:05Z	ke1-3	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	617057	14	10640	448439	157964	158762	6	717	15		1.0924	transcript	cc8f4ace8d3e
+2026-12-30T10:05Z	ke1-3	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	623879	16	10172	519814	93877	94558	8	710	14		0.4404	transcript	29d1e01bcef2
+2026-12-30T10:05Z	ke1-3	KE1	orchestrator	orchestrate	claude-sonnet-5-6		lesson-run	3	7218509	93	21975	6964254	232187	204777	44	10070	48		2.5415	transcript	95755e0914ef
+2026-12-30T10:05Z	ke1-3	KE1	developer	develop	claude-sonnet-5-6	medium	fix	2	1637013	30	20535	1470690	145758	147012	15	628	23		0.8639	transcript	3fa9a991ce17
+2026-12-30T10:05Z	ke1-3	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	delta	2	697465	24	8325	505829	183287	96875	10	1497	15		1.1842	transcript	cdfe105d0a1b
+2026-12-30T10:05Z	ke1-3	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	delta	2	950913	28	10279	729942	210664	109691	12	1492	29		0.7755	transcript	a9f9337bb074
+2026-12-30T10:05Z	ke1-3	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	delta	2	621517	26	6206	454093	161192	83450	11	1480	16		0.5559	transcript	ce41d9ec5479
