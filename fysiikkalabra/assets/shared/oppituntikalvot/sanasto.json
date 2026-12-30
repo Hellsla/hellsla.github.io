@@ -1062,5 +1062,9 @@
   "cost": {"en": "cost", "fi": "kustannus", "match": "costs?"},
   "resource": {"en": "resource", "fi": "resurssi"},
   "pitch-talk": {"en": "60-second pitch", "fi": "esittelypuhe", "match": "(?:60-second )?pitch"},
-  "limitation": {"en": "limitation", "fi": "rajoite"}
+  "limitation": {"en": "limitation", "fi": "rajoite"},
+  "iteration": {"en": "iteration", "fi": "iteraatio", "match": "iterations?"},
+  "design-version": {"en": "version", "fi": "versio"},
+  "feedback": {"en": "feedback", "fi": "palaute"},
+  "weakness": {"en": "weakness", "fi": "heikkous", "match": "weakness(?:es)?"}
 }

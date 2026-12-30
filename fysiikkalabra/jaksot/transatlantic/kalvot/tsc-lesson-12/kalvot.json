@@ -1,0 +1,357 @@
+{
+ "title": "Engineering Lab III: Improve",
+ "page": "../transatlantic-lesson-12.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 12",
+   "fig": "kalvo/title",
+   "keys": [
+    "Test, read the **evidence**, change, test again",
+    "Change **one** thing",
+    "Show it **before and after**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How can we improve our solution?",
+   "left": [
+    {
+     "fig": "kalvo/versions",
+     "f": false
+    },
+    {
+     "p": "Today your team makes **version** 2 from the prototype of Lessons 7 and 8.",
+     "f": false
+    },
+    {
+     "p": "How will you know that it is better? With **evidence** and feedback.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "loop",
+   "title": "The improvement loop",
+   "left": [
+    {
+     "fig": "kalvo/loop",
+     "f": false
+    },
+    {
+     "p": "One turn of the loop is an **iteration**. Each stage of the prototype is a version.",
+     "f": false
+    },
+    {
+     "p": "Version 1 is the one you built in Lesson 7. Today you make version 2.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "feedback",
+   "title": "Which feedback can you use?",
+   "left": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    },
+    {
+     "p": "What do you do with each of these four pieces of **feedback**?",
+     "f": false
+    },
+    {
+     "p": "Water: check the plan. Lid: add a **weakness**. “Looks bad”: ask what they saw. Battery: test it as your one change.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "list",
+   "title": "List the weaknesses",
+   "left": [
+    {
+     "p": "Write two to five weaknesses, each with its evidence: a reading, a failure or a question.",
+     "f": false
+    },
+    {
+     "p": "Choose the one that has evidence, matters most to the **user** and can be changed today.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "two",
+   "title": "Two changes at once?",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "You add a thicker wrap and also a new lid. The cup stays warm longer. Which change did it?",
+     "f": false
+    },
+    {
+     "p": "You cannot tell. Change one thing at a time.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Choose one change and predict",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "“I predict that version 2 will [result], because [reason]. The mean [quantity] will be about [value with unit].”",
+     "f": false
+    },
+    {
+     "p": "Name the **trade-off** too: a thicker wall keeps a cup warm longer, but it is heavier.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Safety first",
+   "left": [
+    {
+     "list": [
+      "USB or batteries, at most $5\\,\\text{V}$. Never the mains.",
+      "Disconnect the power before you change a wire or part.",
+      "Cut, drill or glue only where and how your teacher says. No soldering or heat guns.",
+      "Warm water only, never boiling. Hot, smell or smoke: unplug and tell."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "same",
+   "title": "Test version 2 the same way",
+   "left": [
+    {
+     "fig": "kalvo/same",
+     "f": false
+    },
+    {
+     "p": "Same plan, same tool, same things kept the same, at least five tries.",
+     "f": false
+    },
+    {
+     "p": "Conditions changed since Lesson 8? Test version 1 again too.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "change",
+   "title": "The change in the mean",
+   "left": [
+    {
+     "p": "$$\\Delta x=x_\\text{after}-x_\\text{before}$$",
+     "f": false
+    },
+    {
+     "p": "Relative change:",
+     "f": false
+    },
+    {
+     "p": "$$\\frac{\\Delta x}{x_\\text{before}}\\cdot100\\,\\%$$",
+     "f": false
+    },
+    {
+     "p": "Means $15.0\\,\\text{s}$ and $13.0\\,\\text{s}$. What is $\\Delta x$?",
+     "f": false
+    },
+    {
+     "p": "$\\Delta x=-2.0\\,\\text{s}$, which is $-13\\,\\%$. A shorter time means faster.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Did the change help?",
+   "left": [
+    {
+     "fig": "kalvo/ba",
+     "f": false
+    },
+    {
+     "p": "Five readings before and after. In which panel can you say the change helped?",
+     "f": false
+    },
+    {
+     "p": "A: the change is larger than both **ranges**. B: smaller, so the test cannot tell.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "decide",
+   "title": "How to decide",
+   "left": [
+    {
+     "list": [
+      "Change larger than both ranges, in the direction you want: it probably helped.",
+      "Smaller than one or both ranges: you cannot say.",
+      "Then make the change bigger, or find out why the readings spread.",
+      "A change that did not help is a result too. Write it down."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": false
+  },
+  {
+   "type": "sovella",
+   "id": "table",
+   "title": "Before and after table",
+   "left": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    },
+    {
+     "p": "Fill the same rows for version 1 and version 2. Write the units.",
+     "f": false
+    },
+    {
+     "p": "Add who benefits and what got worse. Then decide: did it help?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "share",
+   "title": "Share and ask",
+   "left": [
+    {
+     "fig": "kalvo/camera",
+     "f": false
+    },
+    {
+     "p": "Show version 2 and your table. “We noticed … . Could you tell us … ?”",
+     "f": false
+    },
+    {
+     "p": "Pictures of objects only, with no people. Your teacher shares them.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "Why change only one thing?",
+      "Means $20.1\\,\\text{s}$ and $19.3\\,\\text{s}$, ranges $0.6$ and $0.5\\,\\text{s}$. Shorter is better. Did it help?",
+      "A partner writes “Your design is bad.” What now?"
+     ],
+     "f": false
+    },
+    {
+     "p": "One cause. $-0.8\\,\\text{s}$: probably yes. Ask what they saw.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch2",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "list": [
+      "The weakness, the change and the evidence, with “because”.",
+      "Mean and range of both versions, and the change, with units.",
+      "Did it help the user, what did it cost, and what next?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}
