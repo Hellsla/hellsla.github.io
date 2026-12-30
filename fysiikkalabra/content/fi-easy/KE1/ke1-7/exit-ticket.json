@@ -1,6 +1,6 @@
 [
   {
     "q": "Reseptissä lukee: yksi mooli sokeria ja yksi mooli vettä. Se ei tarkoita yhtä grammaa kumpaakin eikä edes yhtä suuria massoja. Miksi?",
-    "a": "Mooli on ainemäärän yksikkö. Yhdessä moolissa on aina yhtä monta hiukkasta: kumpaakin on $6{,}022 \\cdot 10^{23}$ molekyyliä. Molekyylit painavat eri verran. Siksi yhden moolin massa on eri: vettä noin $18\\,\\text{g}$ ja sakkaroosia noin $342\\,\\text{g}$. Yhdessä grammassa olisi vain pieni osa moolista. Sokerissa ja vedessä olisi silloin eri määrä molekyylejä."
+    "a": "Mooli on ainemäärän yksikkö. Yhdessä moolissa on aina yhtä monta hiukkasta: kumpaakin on $6{,}022 \\cdot 10^{23}$ molekyyliä. Molekyylit painavat eri verran. Siksi yhden moolin massa on eri: vettä noin $18\\,\\text{g}$ ja sakkaroosia noin $342\\,\\text{g}$. Yhdessä grammassa olisi vain pieni osa moolista. Grammassa sokeria olisi silloin eri määrä molekyylejä kuin grammassa vettä."
   }
 ]

@@ -144,7 +144,29 @@ in a logical order; no needless repetition, ambiguity or over-long sentences; no
 huomata, että …", stacked "Tämä tarkoittaa, että …", every paragraph ending in a summary); headings consistent in
 form; exercise instructions that say exactly what to do; observations, conclusions and assumptions kept apart;
 correct case after a number and unit ("$80\,\text{N}$:n voimalla", the quantity in LaTeX: NOTES §1). A complete explanation is better than a shorter
-incomplete one: never shorten for brevity, never rewrite a correct sentence because another phrasing is possible.
+incomplete one: never shorten for brevity, never rewrite a sentence that is correct **and natural** because another
+phrasing is possible.
+
+**Clumsy Finnish is a finding, not a matter of taste** (teacher 2026-12-29, after ke1-7 was published with the first
+three sentences below; the old wording of this section let them through). Read every student-facing sentence aloud: the goals,
+the opening, the questions, the answer options, the feedback and the solutions, not only the theory. If a Finnish teacher
+would not say it that way to a class, report it as Important with the corrected sentence. Typical cases:
+
+| Clumsy | Natural | Why |
+| --- | --- | --- |
+| muuntamaan massan ainemääräksi ja takaisin | muuntamaan massan ainemääräksi ja ainemäärän massaksi | "ja takaisin" is a calque of "and back"; it is fine only for a route (kauppaan ja takaisin) |
+| molekyylejä on vielä aivan toista suuruusluokkaa enemmän | molekyylejä on valtavasti enemmän | stacked intensifiers, a mixed idiom |
+| Noin montako jyvää pussissa on? | Kuinka monta jyvää pussissa on suunnilleen? | *noin* belongs to a number, not to a question word |
+| kaksinkertainen määrä atomeja rautaan verrattuna | kaksi kertaa niin paljon atomeja kuin raudassa | noun style; say it with *kuin* |
+| kuinka monta kertaa enemmän | kuinka moninkertainen, kuinka monta kertaa niin paljon | "2 kertaa enemmän" is ambiguous |
+| Kummassa yhdessä tabletissa | Kumman valmisteen tabletissa | the words are piled up in an order nobody says |
+
+The cause is usually an English sentence pattern or a sentence squeezed to a word limit. Fix the sentence, not only the word.
+
+**An instruction says what is asked** (teacher 2026-12-29 on ke1-7 experiments 1 and 2: "En ymmärrä mitä tässä edes kysytään",
+"ainemäärää ei voi mitata vaa'alla"). The text of an experiment answers three things in this order: which question the student
+answers, what to do step by step, what to record. Nothing in it is left unexplained (why is there water on the other scale?).
+An instrument is said to show only what it really measures: a balance shows mass, and the amount of substance is calculated.
 English and Selkeä suomi versions are judged in their own language by the same standard. Selkeä suomi is also judged
 for S2 students (NOTES.md §12): a difficult word or physics term explained where it first appears, abstract ideas made
 concrete with a correct example, instructions that say what to do in order, *Luvun tärkeät käsitteet* that name the
