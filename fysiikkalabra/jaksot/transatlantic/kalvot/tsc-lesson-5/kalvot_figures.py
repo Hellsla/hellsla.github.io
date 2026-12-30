@@ -143,9 +143,14 @@ def log():
     for i, (hour, value, *_) in enumerate(rows):
         time, n = hour.strip("$").replace("{:}", ":"), int(value.strip("$"))
         x = x0 + 30 + i * 82
-        out += [box(x, y0 - n * k, 56, n * k, "#8fbbe0", r=4, width=2), t(x + 28, y0 - n * k + (62 if n == 350 else -22), str(n), 27, 80), t(x + 28, y0 + 32, time[:2], 28, 80)]
+        out += [box(x, y0 - n * k, 56, n * k, "#8fbbe0", r=4, width=2), t(x + 28, y0 - n * k - 22, str(n), 27, 80), t(x + 28, y0 + 32, time[:2], 28, 80)]
     for v, col, dash in ((400, "#7a5200", "18 10"), (300, "#5c9a5c", "6 8")):
         out += [line(x0, y0 - v * k, 1100, y0 - v * k, col, 5, f' stroke-dasharray="{dash}"'), t(1150, y0 - v * k, str(v), 34, 90, True, col)]
+    for i, (hour, value, *_) in enumerate(rows):
+        n = int(value.strip("$"))
+        if 300 < n < 420:   # these numbers lie on the limit lines: their own paper behind them
+            x = x0 + 30 + i * 82
+            out += [f'<rect x="{x}" y="{y0 - n * k - 38}" width="56" height="32" rx="4" fill="{PAPER}"/>', t(x + 28, y0 - n * k - 22, str(n), 27, 80)]
     out.append(t(600, y0 + 80, "time of day (h)", 30, 320))
     return svg(1200, 580, "Bar chart of twelve light readings from 14:00 to 01:00: 820, 390, 760, 520, 410, 350, 120, 80, 70, 75, 70, 65, with the two limits 400 and 300.", *out)
 

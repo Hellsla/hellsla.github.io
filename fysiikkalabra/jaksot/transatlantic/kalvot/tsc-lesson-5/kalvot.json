@@ -76,18 +76,18 @@
    "title": "Safety first",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Use only the supply your teacher gives: USB or batteries, at most $5\\,\\text{V}$. Never the mains.",
       "Disconnect the power before you change a wire. Your partner checks the wiring.",
       "Check the pin order. A part that feels warm: unplug and tell your teacher.",
       "An LED always has a resistor in series."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -116,12 +116,6 @@
    "title": "The voltage divider",
    "left": [
     {
-     "fig": "kalvo/divider",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "$$U_\\text{out}=U\\,\\frac{R_2}{R_1+R_2}$$",
      "f": false
     },
@@ -132,6 +126,12 @@
     {
      "p": "$R_2$ much larger than $R_1$: output close to $U$. Much smaller: close to $0\\,\\text{V}$.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/divider",
+     "f": false
     }
    ],
    "layout": "side",
@@ -164,15 +164,9 @@
    "title": "Light and dark",
    "left": [
     {
-     "fig": "kalvo/light",
-     "f": false
-    },
-    {
      "p": "$U=5.0\\,\\text{V}$, $R_2=10\\,\\text{k}\\Omega$, LED on below $2.5\\,\\text{V}$. Find the voltage at A0 in light and in the dark. When does the LED light?",
      "f": false
-    }
-   ],
-   "right": [
+    },
     {
      "p": "$$U_\\text{light}=U\\,\\frac{R_2}{R_1+R_2}=4.2\\,\\text{V}$$",
      "f": "g1"
@@ -186,6 +180,12 @@
      "f": "g2"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/light",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55"
   },
@@ -194,16 +194,6 @@
    "id": "wiring",
    "title": "Wire it",
    "left": [
-    {
-     "fig": "kalvo/wirea",
-     "f": false
-    },
-    {
-     "fig": "kalvo/wireb",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "**A:** sensor to $5\\,\\text{V}$, A0 and GND.",
      "f": false
@@ -215,6 +205,16 @@
     {
      "p": "Schematics: check the pin order of your own sensor.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wirea",
+     "f": false
+    },
+    {
+     "fig": "kalvo/wireb",
+     "f": false
     }
    ],
    "layout": "side",
@@ -333,17 +333,17 @@
    "title": "Mission Log entry",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "What did you build, and did it pass? Two sentences with numbers and units.",
       "The hardest fault: how did you find it? Use “because”.",
       "What would you change, and where could your Mission Project use this system?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

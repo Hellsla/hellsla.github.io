@@ -158,10 +158,19 @@ def groups():
 
 def errors():
     out = []
-    for x, name, dots in ((20, "random", ((-60, -40), (50, -55), (-30, 45), (65, 35), (5, -5))), (620, "systematic", ((60, -60), (85, -45), (70, -30), (95, -68), (78, -52)))):
+    for x, name, dots in ((20, "random", ((-60, -40), (50, -55), (-30, 45), (65, 35), (22, -20))), (620, "systematic", ((60, -60), (85, -45), (70, -30), (95, -68), (78, -52)))):
         out += [box(x, 20, 560, 380, PAPER), circle(x + 280, 200, 140, "none", GREY), circle(x + 280, 200, 70, "none", GREY), circle(x + 280, 200, 10, INK),
                 "".join(circle(x + 280 + a, 200 + b, 14, PINK, NAVY, 4) for a, b in dots), t(x + 280, 375, name, 40, 400, True, NAVY)]
     return svg(1200, 420, "Two targets: random error scatters the dots around the centre, systematic error moves all dots away from the centre in the same direction.", *out)
+
+
+def expect():
+    X = lambda v: 140 + v
+    out = [line(140, 40, 140, 340, INK, 7), line(140, 340, 660, 340, INK, 7)]
+    for x, lo, hi, col in ((X(130), 90, 210, BLUE), (X(300), 160, 280, ORANGE)):
+        out.append(path(f"M{x - 30},{lo} h60 M{x},{lo} V{hi} M{x - 30},{hi} h60", stroke=col, width=10))
+    out.append(t(X(440), 130, "?", 110, 140, True, NAVY))
+    return svg(720, 360, "An empty graph with two ranges and a question mark.", *out)
 
 
 def offset():
@@ -182,4 +191,4 @@ def para():
                "".join(line(100, y, 500, y, GREY, 9) for y in (270, 315, 360, 405, 450)))
 
 
-FIGURES = {"title": title_fig, "cooling": cooling, "table": table, "groups": groups, "spread": spread, "intervals": intervals, "errors": errors, "offset": offset, "glass": think, "claim": claimfig, "paragraph": para, "swap": swap, "stopwatch": stopwatch, "logbook": logbook}
+FIGURES = {"title": title_fig, "cooling": cooling, "table": table, "groups": groups, "spread": spread, "intervals": intervals, "errors": errors, "offset": offset, "expect": expect, "claim": claimfig, "paragraph": para, "swap": swap, "stopwatch": stopwatch, "logbook": logbook}

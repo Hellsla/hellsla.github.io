@@ -1022,7 +1022,7 @@
  "output-part": {"en": "output", "fi": "ulostulo"},
  "program": {"en": "program", "fi": "ohjelma"},
  "board": {"en": "board", "fi": "mikrokontrollerikortti"},
- "voltage-divider": {"en": "voltage divider", "fi": "jännitteenjako"},
+ "voltage-divider": {"en": "voltage divider", "fi": "jännitteenjakaja"},
  "fault": {"en": "fault", "fi": "vika"},
  "threshold": {"en": "threshold", "fi": "kynnysarvo"},
  "test-log": {"en": "test log", "fi": "testiloki"},
@@ -1030,8 +1030,8 @@
  "mission-project": {"en": "Mission Project", "fi": "tehtäväprojekti"},
  "user-need": {"en": "need", "fi": "tarve", "match": "needs?"},
  "user-person": {"en": "user", "fi": "käyttäjä"},
- "proposal": {"en": "proposal", "fi": "suunnitelma"},
- "run-test": {"en": "run", "fi": "ajo", "match": "runs"},
+ "proposal": {"en": "proposal", "fi": "projektisuunnitelma"},
+ "run-test": {"en": "run", "fi": "mittauskerta", "match": "runs"},
  "repeat-run": {"en": "repeat", "fi": "toisto", "match": "repeats"},
  "setting": {"en": "setting", "fi": "asetus", "match": "settings"},
  "mvp": {"en": "minimum viable prototype", "fi": "pienin toimiva prototyyppi", "match": "minimum viable prototypes?|MVP"},
@@ -1043,6 +1043,6 @@
  "failure": {"en": "failure", "fi": "epäonnistuminen", "match": "failures?"},
  "pass-criterion": {"en": "pass criterion", "fi": "hyväksymisraja"},
  "margin": {"en": "margin", "fi": "turvamarginaali"},
- "claim": {"en": "claim", "fi": "väite"},
+ "claim": {"en": "claim", "fi": "väite", "match": "claims?"},
  "outlier": {"en": "outlier", "fi": "poikkeava tulos"}
 }

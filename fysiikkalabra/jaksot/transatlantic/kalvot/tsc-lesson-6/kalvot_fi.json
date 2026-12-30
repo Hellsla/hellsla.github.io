@@ -10,7 +10,7 @@
    "keys": [
     "Valitse **tehtäväprojekti**",
     "Rajaa se yhteen **kysymykseen**",
-    "Kirjoita **suunnitelma**"
+    "Kirjoita **projektisuunnitelma**"
    ]
   },
   {
@@ -103,12 +103,6 @@
    "title": "Hypoteesilla on perustelu",
    "left": [
     {
-     "fig": "kalvo/cups",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "”If I [change], then [measurement] will [rise, fall or stay the same], because [reason].”",
      "f": false
     },
@@ -121,6 +115,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55",
    "pen": true
@@ -131,11 +131,11 @@
    "title": "Onko se riittävän pieni?",
    "left": [
     {
-     "p": "Ajot = asetukset × toistot",
+     "p": "Mittauskerrat = asetukset × toistot",
      "f": false
     },
     {
-     "p": "Kierrokset = ajot ÷ yhtäaikaiset ajot",
+     "p": "Kierrokset = mittauskerrat ÷ yhtäaikaiset mittauskerrat",
      "f": false
     },
     {
@@ -166,7 +166,7 @@
      "f": false
     },
     {
-     "p": "$120$ ajoa, $40$ kierrosta, $520\\,\\text{min}$: ei mahdu. Kolme materiaalia ja kolme toistoa: $9$ ajoa, $39\\,\\text{min}$.",
+     "p": "$120$ mittauskertaa, $40$ kierrosta, $520\\,\\text{min}$: ei mahdu. Kolme materiaalia ja kolme toistoa: $9$ mittauskertaa, $39\\,\\text{min}$.",
      "f": "g1"
     }
    ],
@@ -175,7 +175,7 @@
   {
    "type": "vertaa",
    "id": "big",
-   "title": "Liian laaja suunnitelma",
+   "title": "Liian laaja projektisuunnitelma",
    "left": [
     {
      "fig": "kalvo/base",
@@ -198,18 +198,18 @@
    "title": "Näin rajaat projektin",
    "left": [
     {
-     "fig": "kalvo/funnel",
+     "list": [
+      "Pidä yksi käyttäjä ja yksi tarve.",
+      "Muuta yhtä asiaa ja mittaa yhtä.",
+      "Käytä mallia tai simulaatiota, jos oikeita olosuhteita ei voi järjestää.",
+      "Laske mittauskerrat ja minuutit ja karsi, kunnes ne mahtuvat noin $40\\,\\text{min}$:iin."
+     ],
      "f": false
     }
    ],
    "right": [
     {
-     "list": [
-      "Pidä yksi käyttäjä ja yksi tarve.",
-      "Muuta yhtä asiaa ja mittaa yhtä.",
-      "Käytä mallia tai simulaatiota, jos oikeita olosuhteita ei voi järjestää.",
-      "Laske ajot ja minuutit ja karsi, kunnes ne mahtuvat noin $40\\,\\text{min}$:iin."
-     ],
+     "fig": "kalvo/funnel",
      "f": false
     }
    ],
@@ -238,12 +238,6 @@
    "title": "Suunnittele turvallisesti",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Vesi on lämmintä, ei koskaan yli $50\\,{}^\\circ\\text{C}$ eikä kiehuvaa. Pöydälle ei tuoda vedenkeitintä.",
       "Sähköosat toimivat paristoilla tai USB:llä, enintään $5\\,\\text{V}$. Ei verkkovirtaa eikä juottamista.",
@@ -253,13 +247,19 @@
      "f": false
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55"
   },
   {
    "type": "muistiinpano",
    "id": "proposal",
-   "title": "Tehtäväsuunnitelma: kahdeksan osaa",
+   "title": "Projektisuunnitelma: kahdeksan osaa",
    "left": [
     {
      "fig": "kalvo/parts",
@@ -276,18 +276,12 @@
   {
    "type": "sovella",
    "id": "review",
-   "title": "Arvioi toisen ryhmän suunnitelma",
+   "title": "Arvioi toisen ryhmän projektisuunnitelma",
    "left": [
-    {
-     "fig": "kalvo/review",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "list": [
       "Nimeääkö kysymys yhden muutettavan ja yhden mitattavan asian yksikköineen?",
-      "Mahtuvatko ajot ja minuutit noin $40\\,\\text{min}$:iin?",
+      "Mahtuvatko mittauskerrat ja minuutit noin $40\\,\\text{min}$:iin?",
       "Onko jokaisella tehtävä oppitunneilla 7 ja 8?"
      ],
      "f": false
@@ -295,6 +289,12 @@
     {
      "p": "”I like [part]. I do not understand [part]. Could you [change]?”",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/review",
+     "f": false
     }
    ],
    "layout": "side",
@@ -312,7 +312,7 @@
     {
      "list": [
       "Miten heilurin pituus vaikuttaa jaksonaikaan? Nimeä muutettava, mitattava ja yksi vakioitava muuttuja.",
-      "$2$ asetusta, $3$ toistoa, $5\\,\\text{min}$ ajoa kohti, yksi kerrallaan: kauanko?"
+      "$2$ asetusta, $3$ toistoa, $5\\,\\text{min}$ mittauskertaa kohti, yksi kerrallaan: kauanko?"
      ],
      "f": false
     },
@@ -329,18 +329,18 @@
    "title": "Tehtäväpäiväkirjan merkintä",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Minkä projektin valitsit, ja miksi?",
       "Tutkimuskysymyksesi ja mitä karsit sen rajaamiseksi.",
       "Saamasi palaute ja mitä muutit. Käytä sanaa ”because”.",
       "Mitä sinun pitää tuoda oppitunnille 7?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

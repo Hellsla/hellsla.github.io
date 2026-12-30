@@ -76,18 +76,18 @@
    "title": "Turvallisuus ensin",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Käytä vain opettajan antamaa virtalähdettä: USB tai paristot, enintään $5\\,\\text{V}$. Ei koskaan verkkovirtaa.",
       "Irrota virta ennen kuin vaihdat johtoa. Pari tarkistaa kytkennän.",
       "Tarkista nastojen järjestys. Jos osa tuntuu lämpimältä, irrota virta ja kerro opettajalle.",
       "LEDin kanssa sarjassa on aina vastus."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -113,14 +113,8 @@
   {
    "type": "muistiinpano",
    "id": "formula",
-   "title": "Jännitteenjako",
+   "title": "Jännitteenjakaja",
    "left": [
-    {
-     "fig": "kalvo/divider",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "$$U_\\text{out}=U\\,\\frac{R_2}{R_1+R_2}$$",
      "f": false
@@ -132,6 +126,12 @@
     {
      "p": "Jos $R_2$ on paljon suurempi kuin $R_1$, ulostulo on lähellä jännitettä $U$. Jos paljon pienempi, lähellä $0\\,\\text{V}$.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/divider",
+     "f": false
     }
    ],
    "layout": "side",
@@ -164,15 +164,9 @@
    "title": "Valossa ja pimeässä",
    "left": [
     {
-     "fig": "kalvo/light",
-     "f": false
-    },
-    {
      "p": "$U=5{,}0\\,\\text{V}$, $R_2=10\\,\\text{k}\\Omega$, LED syttyy alle $2{,}5\\,\\text{V}$:n jännitteellä. Määritä jännite nastassa A0 valossa ja pimeässä. Milloin LED palaa?",
      "f": false
-    }
-   ],
-   "right": [
+    },
     {
      "p": "$$U_\\text{valo}=U\\,\\frac{R_2}{R_1+R_2}=4{,}2\\,\\text{V}$$",
      "f": "g1"
@@ -186,6 +180,12 @@
      "f": "g2"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/light",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55"
   },
@@ -194,16 +194,6 @@
    "id": "wiring",
    "title": "Kytke",
    "left": [
-    {
-     "fig": "kalvo/wirea",
-     "f": false
-    },
-    {
-     "fig": "kalvo/wireb",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "**A:** anturi nastoihin $5\\,\\text{V}$, A0 ja GND.",
      "f": false
@@ -215,6 +205,16 @@
     {
      "p": "Kaaviot ovat periaatteellisia: tarkista oman anturisi nastojen järjestys.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wirea",
+     "f": false
+    },
+    {
+     "fig": "kalvo/wireb",
+     "f": false
     }
    ],
    "layout": "side",
@@ -333,17 +333,17 @@
    "title": "Tehtäväpäiväkirjan merkintä",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Mitä rakensit, ja läpäisikö se testin? Kaksi virkettä lukuineen ja yksiköineen.",
       "Vaikein vika: miten löysit sen? Käytä sanaa ”because”.",
       "Mitä muuttaisit, ja missä tehtäväprojektisi voisi käyttää tällaista järjestelmää?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

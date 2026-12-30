@@ -55,12 +55,6 @@
    "title": "Miksi toistaa ja mitä ilmoittaa",
    "left": [
     {
-     "fig": "kalvo/spread",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "Toista vähintään viisi kertaa. Ilmoita **keskiarvo** ja **vaihteluväli**.",
      "f": false
     },
@@ -75,6 +69,12 @@
     {
      "p": "Viisi lukemaa: keskiarvo $21{,}7\\,{}^\\circ\\text{C}$, vaihteluväli $1{,}5\\,\\text{K}$.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
     }
    ],
    "layout": "side",
@@ -148,18 +148,18 @@
    "title": "Turvallisuus ensin",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Vain opettajan antamat osat ja virtalähde: enintään $5\\,\\text{V}$. Ei verkkovirtaa.",
       "Vesi: vain lämmintä, ei kiehuvaa. Pyyhi roiskeet.",
       "Liikkuvat, putoavat ja laukaistavat testit opettajan osoittamassa paikassa, muut syrjässä.",
       "Kuuma osa, haju tai savu: irrota virta ja kerro opettajalle."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -171,12 +171,6 @@
    "id": "plan",
    "title": "Vaihe 1: kirjoita suunnitelma",
    "left": [
-    {
-     "fig": "kalvo/plan",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "list": [
       "Kysymys",
@@ -190,6 +184,12 @@
     {
      "p": "Täytä ennen aloittamista kaikki kohdat paitsi tulos.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
     }
    ],
    "layout": "side",
@@ -241,17 +241,17 @@
    "title": "Tilannekatsaus kumppaniryhmälle",
    "left": [
     {
-     "fig": "kalvo/letter",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Kuudesta kahdeksaan lyhyttä virkettä ja yksi kuva prototyypistä.",
       "Mitä rakensitte, testasitte ja huomasitte ja mikä epäonnistui.",
       "Esittäkää yksi kysymys ja lisäksi: ”What did you notice about our test?”"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/letter",
      "f": false
     }
    ],
@@ -304,12 +304,6 @@
    "title": "Testaa itsesi",
    "left": [
     {
-     "fig": "kalvo/stopwatch",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Nimeä kaksi asiaa, jotka pidetään samoina.",
       "Lukemat $5{,}0$, $5{,}4$, $5{,}2$, $5{,}4\\,\\text{s}$: keskiarvo ja vaihteluväli?",
@@ -322,6 +316,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55"
   },
@@ -331,17 +331,17 @@
    "title": "Tehtäväpäiväkirjan merkintä",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Mitä testasitte, ja menikö se läpi? Keskiarvo, vaihteluväli ja yksiköt.",
       "Suurin epäonnistuminen, mitä muutitte ja mikä oli osuutesi. Käytä sanaa ”because”.",
       "Mitä kysyitte kumppaneilta, ja mitä testaatte seuraavaksi?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

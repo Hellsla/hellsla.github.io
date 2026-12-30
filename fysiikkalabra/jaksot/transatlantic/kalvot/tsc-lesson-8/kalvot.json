@@ -55,12 +55,6 @@
    "title": "Why repeat, and what to report",
    "left": [
     {
-     "fig": "kalvo/spread",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "Repeat at least five times. Give the **mean** and the **range**.",
      "f": false
     },
@@ -75,6 +69,12 @@
     {
      "p": "Five readings: mean $21.7\\,{}^\\circ\\text{C}$, range $1.5\\,\\text{K}$.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
     }
    ],
    "layout": "side",
@@ -148,18 +148,18 @@
    "title": "Safety first",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Only the parts and supply your teacher gave: at most $5\\,\\text{V}$. Never the mains.",
       "Water: warm only, never boiling. Wipe up spills.",
       "Moving, dropping or launching tests where your teacher says, others standing clear.",
       "Hot part, smell or smoke: unplug and tell your teacher."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -171,12 +171,6 @@
    "id": "plan",
    "title": "Step 1: write the plan",
    "left": [
-    {
-     "fig": "kalvo/plan",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "list": [
       "Question",
@@ -190,6 +184,12 @@
     {
      "p": "Fill in every row except the result before you start.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
     }
    ],
    "layout": "side",
@@ -241,17 +241,17 @@
    "title": "Update for your partner team",
    "left": [
     {
-     "fig": "kalvo/letter",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Six to eight short sentences and one picture of the prototype.",
       "What you built, tested, found and what failed.",
       "Ask one question, and: “What did you notice about our test?”"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/letter",
      "f": false
     }
    ],
@@ -304,12 +304,6 @@
    "title": "Check yourself",
    "left": [
     {
-     "fig": "kalvo/stopwatch",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Name two things to keep the same in a fair test.",
       "Readings $5.0$, $5.4$, $5.2$, $5.4\\,\\text{s}$: mean and range?",
@@ -322,6 +316,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55"
   },
@@ -331,17 +331,17 @@
    "title": "Mission Log entry",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "What did you test, and did it pass? Mean, range and units.",
       "The biggest failure, what you changed and your part. Use “because”.",
       "What did you ask your partners, and what do you test next?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

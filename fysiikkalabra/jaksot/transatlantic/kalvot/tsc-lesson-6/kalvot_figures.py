@@ -127,7 +127,7 @@ def grid():
         for j in range(4):
             x, y = 40 + i * 130, 20 + j * 75
             out.append(box(x, y, 110, 60, "#cfe3f5", r=8) + t(x + 55, y + 30, "× 5", 34, 100, True, NAVY))
-    out += [t(430, 345, "6 materials, 4 thicknesses", 38, 700, True, NAVY), box(880, 100, 300, 120, "#fff3bf"), t(1030, 160, "= 120 runs?", 50, 280, True, NAVY)]
+    out += [t(430, 345, "6 materials, 4 thicknesses", 38, 700, True, NAVY), box(880, 100, 300, 120, "#fff3bf"), t(1030, 160, "= ? runs", 50, 280, True, NAVY)]
     return svg(1200, 380, "A grid of six materials and four thicknesses, each run five times.", *out)
 
 

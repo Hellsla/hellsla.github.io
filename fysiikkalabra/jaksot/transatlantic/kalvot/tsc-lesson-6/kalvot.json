@@ -103,12 +103,6 @@
    "title": "A hypothesis has a reason",
    "left": [
     {
-     "fig": "kalvo/cups",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "“If I [change], then [measurement] will [rise, fall or stay the same], because [reason].”",
      "f": false
     },
@@ -119,6 +113,12 @@
     {
      "p": "A smaller $k$ or a larger $d$ gives a smaller heat power $P$. A wrong hypothesis still teaches you something.",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
     }
    ],
    "layout": "side",
@@ -198,18 +198,18 @@
    "title": "How to shrink a project",
    "left": [
     {
-     "fig": "kalvo/funnel",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Keep one user and one need.",
       "Change one thing and measure one thing.",
       "Use a model or a simulation where you cannot make the real conditions.",
       "Count the runs and minutes; cut until they fit in about $40\\,\\text{min}$."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/funnel",
      "f": false
     }
    ],
@@ -238,18 +238,18 @@
    "title": "Plan it safely",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Water is warm, never above $50\\,{}^\\circ\\text{C}$ and never boiling. No kettle at the table.",
       "Electric parts: batteries or USB, at most $5\\,\\text{V}$. No mains, no soldering.",
       "Tests stay on the table or floor. Nothing is thrown or dropped from a height.",
       "Not sure? Change the plan or ask your teacher."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -279,12 +279,6 @@
    "title": "Be the review panel",
    "left": [
     {
-     "fig": "kalvo/review",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Does the question name one thing to change and one to measure, with a unit?",
       "Do the runs and minutes fit in about $40\\,\\text{min}$?",
@@ -295,6 +289,12 @@
     {
      "p": "“I like [part]. I do not understand [part]. Could you [change]?”",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/review",
+     "f": false
     }
    ],
    "layout": "side",
@@ -329,18 +329,18 @@
    "title": "Mission Log entry",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Which project did you choose, and why?",
       "Your research question, and what you cut to make it smaller.",
       "The feedback you got and what you changed. Use “because”.",
       "What must you bring for lesson 7?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

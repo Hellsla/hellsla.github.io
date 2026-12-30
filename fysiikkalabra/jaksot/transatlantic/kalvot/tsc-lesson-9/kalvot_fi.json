@@ -91,12 +91,6 @@
    "title": "Keskiarvo, vaihteluväli ja epävarmuus",
    "left": [
     {
-     "fig": "kalvo/spread",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "Puolet vaihteluvälistä on yksinkertainen **epävarmuus**.",
      "f": false
     },
@@ -113,6 +107,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55",
    "pen": true
@@ -122,12 +122,6 @@
    "id": "foil",
    "title": "Folioon kääritty kuppi",
    "left": [
-    {
-     "fig": "kalvo/table",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "Lukemat $9{,}5$, $10{,}0$, $9{,}0$, $10{,}5$, $9{,}5\\,\\text{K}$. Ilmoita tulos.",
      "f": false
@@ -143,6 +137,12 @@
     {
      "p": "Tulos: $9{,}7\\pm0{,}8\\,\\text{K}$. Epävarmuus yhdellä merkitsevällä numerolla.",
      "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/table",
+     "f": false
     }
    ],
    "layout": "side",
@@ -214,7 +214,7 @@
    "title": "Ennusta ennen laskemista",
    "left": [
     {
-     "fig": "kalvo/glass",
+     "fig": "kalvo/expect",
      "f": false
     },
     {
@@ -255,12 +255,6 @@
    "title": "Tuloskappaleesi",
    "left": [
     {
-     "fig": "kalvo/paragraph",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Kysymys: mitä testasitte ja miksi?",
       "Aineisto: keskiarvo, vaihteluväli tai epävarmuus, yksikkö ja kuva.",
@@ -268,6 +262,12 @@
       "Yksi virhelähde ja mihin suuntaan se vaikuttaa.",
       "Mitä emme voi päätellä, miksi ja mitä testataan seuraavaksi."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paragraph",
      "f": false
     }
    ],
@@ -301,12 +301,6 @@
    "title": "Testaa itsesi",
    "left": [
     {
-     "fig": "kalvo/stopwatch",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Lukemat $3{,}1$, $3{,}3$, $3{,}2$, $3{,}2\\,\\text{s}$: mikä on tulos?",
       "$12{,}1\\pm0{,}5\\,\\text{s}$ ja $12{,}4\\pm0{,}5\\,\\text{s}$: eroavatko ne?",
@@ -319,6 +313,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55"
   },
@@ -328,17 +328,17 @@
    "title": "Tehtäväpäiväkirjan merkintä",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Mitä aineistonne näyttää? Keskiarvo $\\pm$ epävarmuus yksiköineen ja sitten ”What we cannot conclude”.",
       "Suurin virhelähde ja mihin suuntaan se vaikuttaa tulokseen.",
       "Mitä testaatte seuraavaksi, ja mitä kysytte kumppaneilta?"
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

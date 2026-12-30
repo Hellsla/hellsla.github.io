@@ -157,18 +157,18 @@
    "title": "Turvallisuus ensin",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "USB tai paristot, enintään $5\\,\\text{V}$. Ei verkkovirtaa. Irrota virta ennen johtojen vaihtamista.",
       "Jos osa tuntuu lämpimältä, irrota virta ja kerro opettajalle.",
       "Ei juottamista eikä kuumentamista. Koevesi on lämmintä, ei kuumaa.",
       "Teräviä tai kuumia työkaluja vain, jos opettaja on näyttänyt käytön ja antaa luvan."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -221,18 +221,18 @@
    "title": "Dokumentoi rakennelma",
    "left": [
     {
-     "fig": "kalvo/docs",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "**Valokuva** kokonaisuudesta ja tärkeimmästä osasta: rakennelmasta, ei ihmisistä.",
       "**Luonnos**, jossa on nimet ja mitat yksiköineen.",
       "Toimiva **koodi tai laskelma** ja rivi, joka kertoo, mitä se tekee.",
       "**Muistiinpanot:** mikä toimii, mikä ei ja mitä seuraavaksi."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/docs",
      "f": false
     }
    ],
@@ -265,12 +265,6 @@
    "title": "Prototyypin 1 kortti",
    "left": [
     {
-     "fig": "kalvo/card",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Alkuperäinen suunnitelma: luonnos tai valokuva ja käyttötarkoitus.",
       "Ennuste: mitä odotit, ja miksi.",
@@ -284,6 +278,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55",
    "pen": true
@@ -294,18 +294,18 @@
    "title": "Testaa itsesi",
    "left": [
     {
-     "fig": "kalvo/battery",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "Tallennin ottaa $30\\,\\text{mA}$:n virran. Kauanko se toimii $1{,}5\\,\\text{Ah}$:n akulla?",
      "f": false
     },
     {
      "p": "$$t=\\frac{Q}{I}=\\frac{1{,}5\\,\\text{Ah}}{0{,}030\\,\\text{A}}=50\\,\\text{h}$$",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
     }
    ],
    "layout": "side",
@@ -317,18 +317,18 @@
    "title": "Tehtäväpäiväkirjan merkintä",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Projektisi ja MVP:si yksi tehtävä.",
       "Mikä toimii ja mikä ei: tulos yksikköineen.",
       "Mikä rajoitus vaikutti rakennelmaasi eniten? Käytä sanaa ”because”.",
       "Ensimmäinen testi, jonka teet seuraavaksi."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

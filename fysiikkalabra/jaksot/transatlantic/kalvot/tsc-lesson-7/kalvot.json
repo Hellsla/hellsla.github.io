@@ -157,18 +157,18 @@
    "title": "Safety first",
    "left": [
     {
-     "fig": "kalvo/safety",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "USB or batteries, at most $5\\,\\text{V}$. Never the mains. Disconnect before you change a wire.",
       "A part feels warm: unplug it and tell your teacher.",
       "No soldering or heating. Water for a test is warm, not hot.",
       "Sharp or hot tools only if your teacher has shown you and allows them."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
      "f": false
     }
    ],
@@ -221,18 +221,18 @@
    "title": "Document your build",
    "left": [
     {
-     "fig": "kalvo/docs",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "**Photo** of the whole and the key part: the build, not people.",
       "**Sketch** with labels and sizes with units.",
       "**Code or calculation** that works, with a line saying what it does.",
       "**Notes:** what works, what fails, what is next."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/docs",
      "f": false
     }
    ],
@@ -265,12 +265,6 @@
    "title": "Your Prototype 1 card",
    "left": [
     {
-     "fig": "kalvo/card",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Original design: a sketch or photo and what it is for.",
       "Prediction: what you expected, and why.",
@@ -284,6 +278,12 @@
      "f": "g1"
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
    "layout": "side",
    "cols": "c55",
    "pen": true
@@ -294,18 +294,18 @@
    "title": "Check yourself",
    "left": [
     {
-     "fig": "kalvo/battery",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "p": "A logger takes $30\\,\\text{mA}$. How long does a $1.5\\,\\text{Ah}$ battery pack run it?",
      "f": false
     },
     {
      "p": "$$t=\\frac{Q}{I}=\\frac{1.5\\,\\text{Ah}}{0.030\\,\\text{A}}=50\\,\\text{h}$$",
      "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
     }
    ],
    "layout": "side",
@@ -317,18 +317,18 @@
    "title": "Mission Log entry",
    "left": [
     {
-     "fig": "kalvo/logbook",
-     "f": false
-    }
-   ],
-   "right": [
-    {
      "list": [
       "Your project and the one job of your MVP.",
       "What works and what does not, with a result and its unit.",
       "Which limit shaped your build most? Use “because”.",
       "The first test you will run next."
      ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
      "f": false
     }
    ],

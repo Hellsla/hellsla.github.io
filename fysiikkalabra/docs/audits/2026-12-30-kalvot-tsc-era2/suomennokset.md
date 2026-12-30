@@ -24,7 +24,7 @@
 | 5 | An LED always has a resistor in series. | LEDin kanssa sarjassa on aina vastus. |
 | 6 | From a sensor to a voltage | Anturista jännitteeksi |
 | 6 | Your board cannot measure resistance, only **voltage**. A sensor and a fixed resistor in series divide the supply. | Kortti ei voi mitata resistanssia, vain **jännitettä**. Sarjaan kytketyt anturi ja kiinteä vastus jakavat syöttöjännitteen. |
-| 7 | The voltage divider | Jännitteenjako |
+| 7 | The voltage divider | Jännitteenjakaja |
 | 7 | $R_1$ is connected to the supply, $R_2$ to ground. | $R_1$ on kytketty syöttöön, $R_2$ maahan. |
 | 7 | $R_2$ much larger than $R_1$: output close to $U$. Much smaller: close to $0\,\text{V}$. | Jos $R_2$ on paljon suurempi kuin $R_1$, ulostulo on lähellä jännitettä $U$. Jos paljon pienempi, lähellä $0\,\text{V}$. |
 | 8 | From a voltage to a number | Jännitteestä luvuksi |
@@ -68,7 +68,7 @@
 | 1 | TSC · Lesson 6 | TSC · oppitunti 6 |
 | 1 | Choose a **Mission Project** | Valitse **tehtäväprojekti** |
 | 1 | Shrink it to one **question** | Rajaa se yhteen **kysymykseen** |
-| 1 | Write the **proposal** | Kirjoita **suunnitelma** |
+| 1 | Write the **proposal** | Kirjoita **projektisuunnitelma** |
 | 2 | How do we turn a real-world problem into a research project? | Miten todellisesta ongelmasta tehdään tutkimusprojekti? |
 | 2 | Start with a person who has a problem, not with a gadget. | Aloita ihmisestä, jolla on ongelma, älä laitteesta. |
 | 3 | From a problem to a question | Ongelmasta kysymykseen |
@@ -86,20 +86,20 @@
 | 6 | $$P=\frac{kA\,\Delta T}{d}$$ | $$P=\frac{kA\,\Delta T}{d}$$ |
 | 6 | A smaller $k$ or a larger $d$ gives a smaller heat power $P$. A wrong hypothesis still teaches you something. | Pienempi $k$ tai suurempi $d$ antaa pienemmän lämpötehon $P$. Väärästäkin hypoteesista oppii jotain. |
 | 7 | Is it small enough? | Onko se riittävän pieni? |
-| 7 | Runs = settings × repeats | Ajot = asetukset × toistot |
-| 7 | Rounds = runs ÷ runs at once | Kierrokset = ajot ÷ yhtäaikaiset ajot |
+| 7 | Runs = settings × repeats | Mittauskerrat = asetukset × toistot |
+| 7 | Rounds = runs ÷ runs at once | Kierrokset = mittauskerrat ÷ yhtäaikaiset mittauskerrat |
 | 7 | Time = rounds × minutes of one round | Aika = kierrokset × yhden kierroksen minuutit |
 | 8 | Count before you start | Laske ennen kuin aloitat |
 | 8 | Six materials, four thicknesses, five repeats. Three cups at once, $13\,\text{min}$ a round. How long? | Kuusi materiaalia, neljä paksuutta, viisi toistoa. Kolme kuppia yhtä aikaa, $13\,\text{min}$ kierrosta kohti. Kauanko kestää? |
-| 8 | $120$ runs, $40$ rounds, $520\,\text{min}$: it does not fit. Three materials and three repeats: $9$ runs, $39\,\text{min}$. | $120$ ajoa, $40$ kierrosta, $520\,\text{min}$: ei mahdu. Kolme materiaalia ja kolme toistoa: $9$ ajoa, $39\,\text{min}$. |
-| 9 | A proposal that is too big | Liian laaja suunnitelma |
+| 8 | $120$ runs, $40$ rounds, $520\,\text{min}$: it does not fit. Three materials and three repeats: $9$ runs, $39\,\text{min}$. | $120$ mittauskertaa, $40$ kierrosta, $520\,\text{min}$: ei mahdu. Kolme materiaalia ja kolme toistoa: $9$ mittauskertaa, $39\,\text{min}$. |
+| 9 | A proposal that is too big | Liian laaja projektisuunnitelma |
 | 9 | “A model Mars base with heating, power, air recycling and plants.” What is wrong? | ”Mars-tukikohdan malli, jossa on lämmitys, sähkö, ilmankierto ja kasvit.” Mikä siinä on vikana? |
 | 9 | No measurable question and four systems at once. **Smaller:** one need, keeping heat in. | Siinä ei ole mitattavaa kysymystä, ja neljä järjestelmää muuttuu yhtä aikaa. **Pienempi:** yksi tarve, lämmön säilyttäminen. |
 | 10 | How to shrink a project | Näin rajaat projektin |
 | 10 | Keep one user and one need. | Pidä yksi käyttäjä ja yksi tarve. |
 | 10 | Change one thing and measure one thing. | Muuta yhtä asiaa ja mittaa yhtä. |
 | 10 | Use a model or a simulation where you cannot make the real conditions. | Käytä mallia tai simulaatiota, jos oikeita olosuhteita ei voi järjestää. |
-| 10 | Count the runs and minutes; cut until they fit in about $40\,\text{min}$. | Laske ajot ja minuutit ja karsi, kunnes ne mahtuvat noin $40\,\text{min}$:iin. |
+| 10 | Count the runs and minutes; cut until they fit in about $40\,\text{min}$. | Laske mittauskerrat ja minuutit ja karsi, kunnes ne mahtuvat noin $40\,\text{min}$:iin. |
 | 11 | Choose a Mission Project | Valitse tehtäväprojekti |
 | 11 | Which project makes you most curious? Start from its smallest first version. | Mikä projekti herättää eniten uteliaisuutta? Aloita sen pienimmästä ensimmäisestä versiosta. |
 | 12 | Plan it safely | Suunnittele turvallisesti |
@@ -107,16 +107,16 @@
 | 12 | Electric parts: batteries or USB, at most $5\,\text{V}$. No mains, no soldering. | Sähköosat toimivat paristoilla tai USB:llä, enintään $5\,\text{V}$. Ei verkkovirtaa eikä juottamista. |
 | 12 | Tests stay on the table or floor. Nothing is thrown or dropped from a height. | Kokeet tehdään pöydällä tai lattialla. Mitään ei heitetä eikä pudoteta korkealta. |
 | 12 | Not sure? Change the plan or ask your teacher. | Epävarma? Muuta suunnitelmaa tai kysy opettajalta. |
-| 13 | The Mission Proposal: eight parts | Tehtäväsuunnitelma: kahdeksan osaa |
+| 13 | The Mission Proposal: eight parts | Projektisuunnitelma: kahdeksan osaa |
 | 13 | One page. Lesson 7 builds from your sketch and list; lesson 8 runs your test plan. | Yksi sivu. Oppitunnilla 7 rakennetaan luonnoksen ja luettelon mukaan, oppitunnilla 8 tehdään testaussuunnitelman koe. |
-| 14 | Be the review panel | Arvioi toisen ryhmän suunnitelma |
+| 14 | Be the review panel | Arvioi toisen ryhmän projektisuunnitelma |
 | 14 | Does the question name one thing to change and one to measure, with a unit? | Nimeääkö kysymys yhden muutettavan ja yhden mitattavan asian yksikköineen? |
-| 14 | Do the runs and minutes fit in about $40\,\text{min}$? | Mahtuvatko ajot ja minuutit noin $40\,\text{min}$:iin? |
+| 14 | Do the runs and minutes fit in about $40\,\text{min}$? | Mahtuvatko mittauskerrat ja minuutit noin $40\,\text{min}$:iin? |
 | 14 | Does everybody have a task in lessons 7 and 8? | Onko jokaisella tehtävä oppitunneilla 7 ja 8? |
 | 14 | “I like [part]. I do not understand [part]. Could you [change]?” | ”I like [part]. I do not understand [part]. Could you [change]?” |
 | 15 | Check yourself | Testaa itsesi |
 | 15 | How does the length of a pendulum change its period? Name the independent, the dependent and one controlled variable. | Miten heilurin pituus vaikuttaa jaksonaikaan? Nimeä muutettava, mitattava ja yksi vakioitava muuttuja. |
-| 15 | $2$ settings, $3$ repeats, $5\,\text{min}$ a run, one at a time: how long? | $2$ asetusta, $3$ toistoa, $5\,\text{min}$ ajoa kohti, yksi kerrallaan: kauanko? |
+| 15 | $2$ settings, $3$ repeats, $5\,\text{min}$ a run, one at a time: how long? | $2$ asetusta, $3$ toistoa, $5\,\text{min}$ mittauskertaa kohti, yksi kerrallaan: kauanko? |
 | 15 | Length; period; the mass of the bob or the release angle. $6\cdot 5\,\text{min}=30\,\text{min}$. | Pituus; jaksonaika; punnuksen massa tai lähtökulma. $6\cdot 5\,\text{min}=30\,\text{min}$. |
 | 16 | Mission Log entry | Tehtäväpäiväkirjan merkintä |
 | 16 | Which project did you choose, and why? | Minkä projektin valitsit, ja miksi? |

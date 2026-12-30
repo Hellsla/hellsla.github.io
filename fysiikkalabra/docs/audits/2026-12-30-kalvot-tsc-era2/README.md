@@ -19,14 +19,14 @@ suomennokset `suomennokset.md`.
 
 Piirrokset ovat uusia, paitsi oppitunnin 9 pieni osa sivun omista kuvista. Sivun kuvien suurennetut tekstit
 menivät kalvolla päällekkäin, joten kytkentä-, vuokaavio- ja pistekuvaajat on piirretty esityksille uudestaan.
-Kaikkia sivun tehtäviä ei ole kalvoilla; ne jäävät sivulle.
+Sivujen välillä on ero: oppitunnin 6 turvaohje sanoo ”vesi enintään 50 °C”, mutta oppitunnin 9 esimerkkiaineisto alkaa 60 °C:sta. Kalvot noudattavat sivuja; ratkaisu on sinun. Kaikkia sivun tehtäviä ei ole kalvoilla; ne jäävät sivulle.
 
 ## Testit
-`test_oppituntikalvot.py --deck`: oppitunnit 5–9 kukin 323/0. `--shard common`: 949/0. Yksi varoitus: oppitunnin 5
+`test_oppituntikalvot.py --deck`: oppitunnit 5–9 kukin 323/0. `--shard common`: 949/0. Kalvojen testit ajettu uudelleen korjausten jälkeen. Yksi varoitus: oppitunnin 5
 kalvosta 10 on 46 % tyhjää. Olen katsonut kaikkien kalvojen kuvat englanniksi ja suomeksi.
 
 ## Avoimet asiat
-1. **Epävarmat suomennokset:** ulostulo (output), ajo (run), suunnitelma (proposal), turvamarginaali (margin);
+1. **Epävarmat suomennokset:** ulostulo (output), turvamarginaali (margin);
    ks. `termit.md`.
 2. **T-näkymä:** kuvien tekstit ja puhekehykset (”I predict that …”) jäävät englanniksi kuten erässä 1.
 3. Arvioijia (tiede, visuaalinen) ei ajettu.
