@@ -1,0 +1,339 @@
+{
+ "title": "Engineering Lab I: Build",
+ "page": "../transatlantic-lesson-7.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "Find your **MVP**",
+    "Build one piece, **test** it",
+    "**Document** the build"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How can we turn our design into reality?",
+   "left": [
+    {
+     "fig": "kalvo/loop",
+     "f": false
+    },
+    {
+     "p": "One small thing that works is worth more than a big plan that does not.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mvp",
+   "title": "The minimum viable prototype",
+   "left": [
+    {
+     "fig": "kalvo/seed",
+     "f": false
+    },
+    {
+     "p": "A **minimum viable prototype** (MVP) is the smallest version that does the one main job, so that you can test it.",
+     "f": false
+    },
+    {
+     "p": "Build one piece, test it, then add the next.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "three",
+   "title": "Three questions to find your MVP",
+   "left": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    },
+    {
+     "p": "One job (one verb). What can you leave for later? How will you know it works: a result with its unit?",
+     "f": false
+    },
+    {
+     "p": "Write one sentence for each, before you build.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "examples",
+   "title": "First version, later version",
+   "left": [
+    {
+     "fig": "kalvo/examples",
+     "f": false
+    },
+    {
+     "p": "**A1:** two wrapped containers, one thermometer. **C1:** one distance threshold, one course. **D1:** one fixed threshold on a data set.",
+     "f": false
+    },
+    {
+     "p": "A simulation or a spreadsheet model counts if it answers your research question.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "book",
+   "title": "Book Club II: engineering under constraints",
+   "left": [
+    {
+     "fig": "kalvo/limits",
+     "f": false
+    },
+    {
+     "p": "Which limit makes the problem in your book section hard: resources, time, energy or knowledge?",
+     "f": false
+    },
+    {
+     "p": "Find one trade-off: “X gives …, but it costs …”.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "budget",
+   "title": "Plan the work time",
+   "left": [
+    {
+     "fig": "kalvo/budget",
+     "f": false
+    },
+    {
+     "p": "$55\\,\\text{min}$ in all. Which part is the longest, and why?",
+     "f": false
+    },
+    {
+     "p": "Building, $30\\,\\text{min}$: you build one piece at a time and test each.",
+     "f": "g1"
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict first",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "“I predict that when [I do this], my prototype will [do that], because [reason]. The part most likely to fail is [part].”",
+     "f": false
+    },
+    {
+     "p": "A wrong prediction that you can explain is good engineering.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Safety first",
+   "left": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "USB or batteries, at most $5\\,\\text{V}$. Never the mains. Disconnect before you change a wire.",
+      "A part feels warm: unplug it and tell your teacher.",
+      "No soldering or heating. Water for a test is warm, not hot.",
+      "Sharp or hot tools only if your teacher has shown you and allows them."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "build",
+   "title": "Build the MVP, step by step",
+   "left": [
+    {
+     "fig": "kalvo/blocks",
+     "f": false
+    },
+    {
+     "p": "Gather only the parts for the MVP. Build a piece, test it, take a photo. Change one thing at a time.",
+     "f": false
+    },
+    {
+     "p": "First check: write the expected result before you build, run it once and record what happened. Then stop adding.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "trouble",
+   "title": "When it does not work",
+   "left": [
+    {
+     "fig": "kalvo/trouble",
+     "f": false
+    },
+    {
+     "p": "Nothing happens. It works, then stops. The numbers are wrong. What do you check first?",
+     "f": false
+    },
+    {
+     "p": "Power and joints; a fresh battery; one result by hand. Change one thing and test again.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "document",
+   "title": "Document your build",
+   "left": [
+    {
+     "fig": "kalvo/docs",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "**Photo** of the whole and the key part: the build, not people.",
+      "**Sketch** with labels and sizes with units.",
+      "**Code or calculation** that works, with a line saying what it does.",
+      "**Notes:** what works, what fails, what is next."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "show",
+   "title": "Show it, don’t tell it",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Your partner reads your photo, sketch and notes for $3\\,\\text{min}$. Do not explain.",
+     "f": false
+    },
+    {
+     "p": "They say what the prototype does, what does not work yet and what to test next.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "card",
+   "title": "Your Prototype 1 card",
+   "left": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Original design: a sketch or photo and what it is for.",
+      "Prediction: what you expected, and why.",
+      "Test result with its unit.",
+      "Main problem: what most needs to change."
+     ],
+     "f": false
+    },
+    {
+     "p": "A failed test that you write down well can teach you more than a lucky pass.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "A logger takes $30\\,\\text{mA}$. How long does a $1.5\\,\\text{Ah}$ battery pack run it?",
+     "f": false
+    },
+    {
+     "p": "$$t=\\frac{Q}{I}=\\frac{1.5\\,\\text{Ah}}{0.030\\,\\text{A}}=50\\,\\text{h}$$",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Mission Log entry",
+   "left": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Your project and the one job of your MVP.",
+      "What works and what does not, with a result and its unit.",
+      "Which limit shaped your build most? Use “because”.",
+      "The first test you will run next."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

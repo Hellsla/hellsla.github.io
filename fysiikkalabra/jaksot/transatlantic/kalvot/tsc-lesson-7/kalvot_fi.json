@@ -1,0 +1,339 @@
+{
+ "title": "Insinöörilabra I: rakentaminen",
+ "page": "../transatlantic-lesson-7.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "Löydä **MVP**",
+    "Rakenna osa ja **testaa** se",
+    "**Dokumentoi** rakennelma"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten teemme suunnitelmasta totta?",
+   "left": [
+    {
+     "fig": "kalvo/loop",
+     "f": false
+    },
+    {
+     "p": "Yksi pieni toimiva asia on arvokkaampi kuin suuri suunnitelma, joka ei toimi.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mvp",
+   "title": "Pienin toimiva prototyyppi",
+   "left": [
+    {
+     "fig": "kalvo/seed",
+     "f": false
+    },
+    {
+     "p": "**Pienin toimiva prototyyppi** (MVP) on pienin versio, joka tekee yhden päätehtävänsä, jotta sitä voi testata.",
+     "f": false
+    },
+    {
+     "p": "Rakenna yksi osa, testaa se ja lisää vasta sitten seuraava.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "three",
+   "title": "Kolme kysymystä MVP:n löytämiseen",
+   "left": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    },
+    {
+     "p": "Yksi tehtävä (yksi verbi). Minkä voit jättää myöhemmäksi? Mistä tiedät, että se toimii: tulos yksikköineen?",
+     "f": false
+    },
+    {
+     "p": "Kirjoita jokaiseen yksi virke ennen rakentamista.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "examples",
+   "title": "Ensimmäinen versio ja myöhempi",
+   "left": [
+    {
+     "fig": "kalvo/examples",
+     "f": false
+    },
+    {
+     "p": "**A1:** kaksi käärittyä astiaa ja yksi lämpömittari. **C1:** yksi etäisyysraja ja yksi rata. **D1:** yksi kiinteä kynnysarvo yhdelle aineistolle.",
+     "f": false
+    },
+    {
+     "p": "Myös simulaatio tai taulukkolaskentamalli käy, jos se vastaa tutkimuskysymykseen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "book",
+   "title": "Kirjapiiri II: insinöörityö rajoitusten alla",
+   "left": [
+    {
+     "fig": "kalvo/limits",
+     "f": false
+    },
+    {
+     "p": "Mikä rajoitus tekee kirjasi osion ongelmasta vaikean: resurssit, aika, energia vai tieto?",
+     "f": false
+    },
+    {
+     "p": "Etsi yksi kompromissi: ”X gives …, but it costs …”.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "budget",
+   "title": "Suunnittele työaika",
+   "left": [
+    {
+     "fig": "kalvo/budget",
+     "f": false
+    },
+    {
+     "p": "Yhteensä $55\\,\\text{min}$. Mikä osa on pisin, ja miksi?",
+     "f": false
+    },
+    {
+     "p": "Rakentaminen, $30\\,\\text{min}$: rakennat osa kerrallaan ja testaat jokaisen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "”I predict that when [I do this], my prototype will [do that], because [reason]. The part most likely to fail is [part].”",
+     "f": false
+    },
+    {
+     "p": "Väärä ennuste, jonka osaat selittää, on hyvää insinöörityötä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Turvallisuus ensin",
+   "left": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "USB tai paristot, enintään $5\\,\\text{V}$. Ei verkkovirtaa. Irrota virta ennen johtojen vaihtamista.",
+      "Jos osa tuntuu lämpimältä, irrota virta ja kerro opettajalle.",
+      "Ei juottamista eikä kuumentamista. Koevesi on lämmintä, ei kuumaa.",
+      "Teräviä tai kuumia työkaluja vain, jos opettaja on näyttänyt käytön ja antaa luvan."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "build",
+   "title": "Rakenna MVP vaihe vaiheelta",
+   "left": [
+    {
+     "fig": "kalvo/blocks",
+     "f": false
+    },
+    {
+     "p": "Kerää vain MVP:n osat. Rakenna osa, testaa se ja ota valokuva. Muuta yhtä asiaa kerrallaan.",
+     "f": false
+    },
+    {
+     "p": "Ensimmäinen tarkistus: kirjoita odotettu tulos ennen rakentamista, aja se kerran ja kirjaa, mitä tapahtui. Älä sitten lisää enää mitään.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "trouble",
+   "title": "Kun se ei toimi",
+   "left": [
+    {
+     "fig": "kalvo/trouble",
+     "f": false
+    },
+    {
+     "p": "Mitään ei tapahdu. Se toimii ja sitten lakkaa. Luvut ovat väärin. Mitä tarkistat ensin?",
+     "f": false
+    },
+    {
+     "p": "Virta ja liitokset; uusi paristo; yksi tulos käsin laskettuna. Muuta yhtä asiaa ja testaa uudelleen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "document",
+   "title": "Dokumentoi rakennelma",
+   "left": [
+    {
+     "fig": "kalvo/docs",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "**Valokuva** kokonaisuudesta ja tärkeimmästä osasta: rakennelmasta, ei ihmisistä.",
+      "**Luonnos**, jossa on nimet ja mitat yksiköineen.",
+      "Toimiva **koodi tai laskelma** ja rivi, joka kertoo, mitä se tekee.",
+      "**Muistiinpanot:** mikä toimii, mikä ei ja mitä seuraavaksi."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "show",
+   "title": "Näytä, älä selitä",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Pari tutkii valokuvaasi, luonnostasi ja muistiinpanojasi $3\\,\\text{min}$. Älä selitä.",
+     "f": false
+    },
+    {
+     "p": "Hän kertoo, mitä prototyyppi tekee, mikä ei vielä toimi ja mitä seuraavaksi testataan.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "card",
+   "title": "Prototyypin 1 kortti",
+   "left": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Alkuperäinen suunnitelma: luonnos tai valokuva ja käyttötarkoitus.",
+      "Ennuste: mitä odotit, ja miksi.",
+      "Testin tulos yksikköineen.",
+      "Suurin ongelma: mikä kaipaa eniten muutosta."
+     ],
+     "f": false
+    },
+    {
+     "p": "Hyvin kirjattu epäonnistunut testi voi opettaa enemmän kuin onnekas läpimeno.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Tallennin ottaa $30\\,\\text{mA}$:n virran. Kauanko se toimii $1{,}5\\,\\text{Ah}$:n akulla?",
+     "f": false
+    },
+    {
+     "p": "$$t=\\frac{Q}{I}=\\frac{1{,}5\\,\\text{Ah}}{0{,}030\\,\\text{A}}=50\\,\\text{h}$$",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Projektisi ja MVP:si yksi tehtävä.",
+      "Mikä toimii ja mikä ei: tulos yksikköineen.",
+      "Mikä rajoitus vaikutti rakennelmaasi eniten? Käytä sanaa ”because”.",
+      "Ensimmäinen testi, jonka teet seuraavaksi."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

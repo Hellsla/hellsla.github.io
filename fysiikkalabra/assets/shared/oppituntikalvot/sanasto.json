@@ -1033,5 +1033,11 @@
  "proposal": {"en": "proposal", "fi": "suunnitelma"},
  "run-test": {"en": "run", "fi": "ajo", "match": "runs"},
  "repeat-run": {"en": "repeat", "fi": "toisto", "match": "repeats"},
- "setting": {"en": "setting", "fi": "asetus", "match": "settings"}
+ "setting": {"en": "setting", "fi": "asetus", "match": "settings"},
+ "mvp": {"en": "minimum viable prototype", "fi": "pienin toimiva prototyyppi", "match": "minimum viable prototypes?|MVP"},
+ "constraint": {"en": "constraint", "fi": "rajoitus", "match": "constraints?|limits?"},
+ "trade-off": {"en": "trade-off", "fi": "kompromissi"},
+ "sketch": {"en": "sketch", "fi": "luonnos", "match": "sketch(?:es)?"},
+ "simulation": {"en": "simulation", "fi": "simulaatio"},
+ "documentation": {"en": "document", "fi": "dokumentoida", "match": "document"}
 }
