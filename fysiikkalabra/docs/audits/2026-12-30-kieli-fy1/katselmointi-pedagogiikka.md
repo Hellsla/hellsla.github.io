@@ -73,3 +73,23 @@ No change misleads or blocks a learner. The 15 first-batch findings are fixed; t
    - fy1-7: sanon -> sanoin (106, 108, 124, 126); päättelen -> päättelin (107); perustelen -> perustelin (125).
 
 Note: `content/fi/FY1/fy1-7/review/checks.txt` is in the diff and now says the lesson's reviews are stale; check that the change is intended.
+
+## Fourth batch (B 1220)
+
+VERDICT: PASS
+
+### Read
+`git show --word-diff 0cab0fa468 -- content lessons` (fi, fi-easy, en, fy1-2 figures.py), rows 1–8 of the approved list, and the source around rows 5, 6 and 8. No preview pages.
+
+### Result
+All eight corrections work, the approved Finnish sentences included, and the three languages say the same thing (en fy1-1 lesson.md already said "released").
+
+- Row 5 (fy1-4): the question is clearer than before, and the model answer (k about 0.5 m/s in experiment 1, b about 61 g in experiment 2) and the first criterion answer it directly.
+- Row 6 (fy1-5): followable for a student with their own line: "esimerkiksi" marks the two points as one reading, they are read from the line, and 2.5 m / 5.0 s = 0.5 m/s.
+- Row 7: the unit s²/m is right, and the two fi-easy sentences are clear.
+- Row 4: the fi-easy sentences are clear.
+- Row 8: no "pöytä" or "table" (furniture) is left in the exercise or its solution.
+
+### Finding (Minor, optional; fi-easy only)
+`content/fi-easy/FY1/fy1-1/exercises/solutions.md:238` (row 2): "Sen paksuus on silti noin $7\cdot10^{5}$ kertaa atomin halkaisija." is heavier for an S2 reader than the "kertaa niin … kuin" form used elsewhere in Selkeä suomi.
+Replace with: "Silti se on noin $7\cdot10^{5}$ kertaa niin paksu kuin atomi on leveä."

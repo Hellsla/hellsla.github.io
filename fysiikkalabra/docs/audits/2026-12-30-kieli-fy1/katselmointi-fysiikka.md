@@ -71,3 +71,19 @@ Ranges `git diff b8f21bb1 HEAD -- content` (19 changed lines, HEAD 9f201546) and
 VERDICT: PASS
 
 fy1-8 inquiry.json:99 is fixed as proposed in Finnish, easy Finnish and English (commit 863fd26d). These are the only changes under `content` and `lessons` since 9f201546, and all three files parse. No finding is open; line 1 (PASS) is the overall verdict for all three batches.
+
+## Fourth batch (B 1220)
+VERDICT: PASS (no class A or B finding)
+
+Range: commit 0cab0fa468 under `content` and `lessons` (26 files), read in full in Finnish, easy Finnish and English. By script: all eight Finnish texts equal the approved wording in the B 1220 list character for character, no old text is left, and all FY1 JSON files parse.
+
+1. **fy1-1, fusion energy.** "Vapautuu" is right: energy is conserved. English already said "is released", so it needed no change.
+2. **fy1-1, hair and atom.** 7·10⁻⁵ m / 1·10⁻¹⁰ m = 7·10⁵, which rounds to 10⁶, six powers of ten (10⁻⁴ to 10⁻¹⁰). A hair of 0.05-0.1 mm is near the limit of the naked eye.
+3. **fy1-2, figure text.** Only the drawing unit was removed. The figure code, the translation keys and the lesson texts still match.
+4. **fy1-3-L2-07.** "About equally large in a short and a long measurement" is right and answers the task's "explain why"; the task states 0.2 s whatever the measured time.
+5. **fy1-4, explain.** The model answer gives both asked values (k about 0.5 m/s, d about 0.12 m; b about 61 g, d about 1 g), and criterion 1 asks for exactly these. Experiment 1 varies only k and experiment 2 only b, so the question can be answered from the tables. The model's numbers are unchanged and were not recomputed.
+6. **fy1-5, data.** My least-squares fit: s = 0.491 t + 0.438, so 0.44 m at 0 s and 2.90 m at 5.0 s. The readings 0.4 m and 2.9 m are reasonable, and the line through them is within 0.1 m of every point. 2.5 m / 5.0 s = 0.50 m/s. The table has 2.8 m at 5.0 s, so the reading is clearly from the line. The choices still fit: only the first is correct.
+7. **fy1-8, unit.** s / (m/s) = s²/m, not a unit of distance.
+8. **fy1-8-L1-04.** A 24 cm book is realistic; half-range (24.4 - 24.0)/2 = 0.2 cm. The solutions never name the object.
+
+The three languages say the same in all eight rows. Not covered: rendered pages, and the review reports of the changed chapters.

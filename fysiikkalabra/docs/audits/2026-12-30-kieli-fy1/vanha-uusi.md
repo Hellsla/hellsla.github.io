@@ -2102,3 +2102,23 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - content/en/FY1/fy1-8/inquiry.json
   - VANHA: tells how much the result can vary, and you can use it
   - UUSI: tells roughly how far a result can be from the mean, and you can use it
+
+## Kohdat B 1220 selkosuomeksi ja englanniksi
+
+| Kohta | Kieli | Paikka | Vanha | Uusi |
+| --- | --- | --- | --- | --- |
+| 1 | fi-easy | content/fi-easy/FY1/fy1-1/lesson.md | `energia syntyy sen ytimessä fuusioreaktioissa` | `energia vapautuu sen ytimessä fuusioreaktioissa` |
+| 2 | fi-easy | content/fi-easy/FY1/fy1-1/exercises/solutions.md | `Tulos sopii: atomi on noin $7\cdot10^{5}$ kertaa hiusta pienempi. Pyöristettynä kymmenpotenssien välillä on kuusi askelta (` | `Tulos on järkevä. Hius on niin ohut, että sen juuri ja juuri erottaa silmin. Sen paksuus on silti noin $7\cdot10^{5}$ kertaa atomin halkaisija. Pyöristettynä eroa on kuusi kymmenpotenssin askelta (` |
+| 2 | en | content/en/FY1/fy1-1/exercises/solutions.md | `The result fits: a hair is barely thick enough to see and an atom is about $7\cdot10^{5}$ times smaller than a hair, which rounds to six steps of powers of ten (` | `The result is reasonable: a hair is so thin that the eye can only just see it, and yet its thickness is about $7\cdot10^{5}$ times the diameter of an atom, which rounds to a difference of six steps of powers of ten (` |
+| 3 | fi-easy | content/fi-easy/FY1/fy1-2/lesson.md | `Viivain ja kynä on piirretty mittakaavassa. Vaakasuunnassa 1 cm on noin 39 yksikköä.` | `Viivain ja kynä on piirretty mittakaavassa.` |
+| 3 | en | content/en/FY1/fy1-2/lesson.md | `The ruler and the pencil are drawn to scale, horizontally 1 cm is about 39 units.` | `The ruler and the pencil are drawn to scale.` |
+| 4 | fi-easy | content/fi-easy/FY1/fy1-3/exercises/solutions.md | `Reaktioajan virhe ei kasva ajan pituuden mukana. Se on suunnilleen sama alussa ja lopussa.` | `Reaktioajan aiheuttama virhe ei kasva mitattavan ajan mukana. Se on suunnilleen yhtä suuri lyhyessä ja pitkässä mittauksessa.` |
+| 4 | en | content/en/FY1/fy1-3/exercises/solutions.md | `The error from reaction time does not grow with the length of the time; it is about the same at the start and at the end.` | `The error caused by reaction time does not grow with the time being measured; it is about the same in a short and in a long measurement.` |
+| 5 | fi-easy | content/fi-easy/FY1/fy1-4/inquiry.json | `Mitä kulmakertoimelle ja vakiotermille tapahtui?` | `Millä kulmakertoimen ja vakiotermin arvoilla poikkeama $d$ oli pienin?` |
+| 5 | en | content/en/FY1/fy1-4/inquiry.json | `What happened to the slope and the constant term?` | `At what values of the slope and the constant term was the deviation $d$ smallest?` |
+| 6 | fi-easy | content/fi-easy/FY1/fy1-5/inquiry.json | `Hetkistä $1{,}0\,\text{s}$ ja $5{,}0\,\text{s}$ saadaan $\Delta s = 1{,}9\,\text{m}$ ja $\Delta t = 4{,}0\,\text{s}$, joten` | `Suoralta luetaan esimerkiksi pisteet $(0\,\text{s};\ 0{,}4\,\text{m})$ ja $(5{,}0\,\text{s};\ 2{,}9\,\text{m})$. Niistä saadaan $\Delta s = 2{,}5\,\text{m}$ ja $\Delta t = 5{,}0\,\text{s}$, joten` |
+| 6 | en | content/en/FY1/fy1-5/inquiry.json | `From the times $1.0\,\text{s}$ and $5.0\,\text{s}$, $\Delta s = 1.9\,\text{m}$ and $\Delta t = 4.0\,\text{s}$, so` | `For example, the points $(0\,\text{s};\ 0.4\,\text{m})$ and $(5.0\,\text{s};\ 2.9\,\text{m})$ are read from the line. They give $\Delta s = 2.5\,\text{m}$ and $\Delta t = 5.0\,\text{s}$, so` |
+| 7 | fi-easy | content/fi-easy/FY1/fy1-8/inquiry.json | `Jos epävarmuus jaettaisiin nopeudella, tuloksella ei olisi matkan yksikköä.` | `Jos epävarmuus jaettaisiin nopeudella, tuloksen yksikkö olisi $\text{s}^2/\text{m}$. Se ei ole matkan yksikkö.` |
+| 7 | en | content/en/FY1/fy1-8/inquiry.json | `Dividing the uncertainty by the speed would give a combination of seconds and speed that has no unit of distance.` | `If the uncertainty were divided by the speed, the unit of the result would be $\text{s}^2/\text{m}$, which is not a unit of distance.` |
+| 8 | fi-easy | content/fi-easy/FY1/fy1-8/exercises/exercises.json | `Pöydän pituus mitataan viisi` | `Kirjan pituus mitataan viisi` |
+| 8 | en | content/en/FY1/fy1-8/exercises/exercises.json | `The length of a table is measured five times` | `The length of a book is measured five times` |

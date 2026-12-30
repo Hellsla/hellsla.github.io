@@ -1,6 +1,6 @@
 # FY1: rivit, joissa muuttuu asia tai sisältö
 
-Näitä ei ole tehty. Opettaja päättää jokaisesta erikseen.
+Opettaja hyväksyi kaikki 2026-12-30 (B 1220, kohdat 1–8 tiedostossa `docs/audits/2026-12-30-sisaltokorjaukset/README.md`; fy1-2/23 ja fy1-2/53 ovat siellä yksi kohta). Ne on tehty suomeksi sanasta sanaan, ja sama asia on korjattu selkosuomeen ja englantiin. Poikkeukset: englannin fy1-1-teoria oli jo oikein ("released"), eikä fy1-8:n ratkaisussa mainittu pöytää.
 
 | Nro | Paikka | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |
