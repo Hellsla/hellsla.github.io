@@ -166,8 +166,7 @@ Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raport
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
 - 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
-- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n, FY7:n ja FY14:n iso alaindeksi F_B.
-  Varattu: claude/fy14-pienet-2 (Auringon ytimen lämpötila 15,7 milj. K ja magneettisen voiman tunnus F_m FY14:ssä).
+- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n ja FY7:n iso alaindeksi F_B (FY14 korjattu #2233:ssa).
 - 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; 15 ehdotusta valmiina, **odottavat opettajan päätöstä kohta kohdalta** (`docs/audits/2026-12-30-117-4-ehdotukset/README.md`).
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.

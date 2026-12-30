@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e2a4d8a70739a3af
+CONTENT-HASH: 83d18009b5762787
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - (carried over) Check question 3 repeats three statements of the sorting task, which students can see. It still works as retrieval practice.
 
 ## Checked
-Delta review of this change only: the answer field's unit label '· 10⁶ K', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (the coefficient only; the prompt gives a typed example). The rest of the unit was not re-judged.
+Delta review only: the reasonableness check of one solution in inquiry.json, now $15.7$ million kelvin. The comparison with T-3 ($11.6$ million kelvin, "nearly as hot") still holds. It sits behind the solution button, so nothing is disclosed early. The rest was not re-reviewed.
