@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+# Ehdotusten lukuarvot
+
+Skripti, jolla README.md:n luvut on laskettu (Python 3).
+
+```python
 """Ehdotusten (README.md) lukuarvot. Aja: python3 laskut.py"""
 from math import sin, cos, asin, pi, sqrt, degrees as deg, radians as rad
 
@@ -83,3 +87,4 @@ p("vertailu: 5,0 W vuodessa kWh", 5.0e-3 * 8760)
 
 print("15 FY1 mittasuhde")
 p("suhde", 4.0e16 / 1.50e11)
+```

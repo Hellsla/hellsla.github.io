@@ -2,7 +2,7 @@
 
 Lähteet: `../2026-12-25-korjauslista/` (KOE-01, PED-08, YO-05, FY5-10). Jokainen kohta on tarkistettu mainin nykyistä
 sisältöä vasten. **Sivuille ei ole muutettu mitään.** Hyväksy tai hylkää kukin numero erikseen.
-Lukuarvot: `python3 laskut.py`. Fysiikan vakiot ja aineiden arvot: MAOL-taulukot (veden tiheys $1000\,\text{kg/m}^3$,
+Lukuarvot on laskettu skriptillä (`laskut.md`). Fysiikan vakiot ja aineiden arvot: MAOL-taulukot (veden tiheys $1000\,\text{kg/m}^3$,
 alumiinin $2700\,\text{kg/m}^3$, veden taitekerroin $1{,}333$), kalsiumin irrotustyö $2{,}87\,\text{eV}$ (CRC Handbook of
 Chemistry and Physics; MAOL-taulukon arvo tarkistetaan toteutuksessa).
 Muut luvut ovat tehtävien itse valittuja esimerkkiarvoja. Ylioppilaskokeiden tekstejä ei ole käytetty.
