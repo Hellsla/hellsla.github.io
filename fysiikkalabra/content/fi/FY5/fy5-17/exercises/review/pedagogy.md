@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a5966ab7f11b9929
+CONTENT-HASH: d9acd1b0d24e6e2c
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: a5966ab7f11b9929
 - none
 
 ## Checked
-- Batch delta review: solutions.md L49 (depth ratio 80 and speed ratio 9 now have a named comparison) and L216 (length and speed ratios of sections 1 and 3 lead to the time ratio 0,60).
+- Batch delta review: solutions.md L216, "Osuuden 3 kulkuaika" now names which travel time the 903 s ratio refers to; the reasoning follows.

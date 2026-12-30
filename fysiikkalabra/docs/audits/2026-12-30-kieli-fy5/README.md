@@ -215,6 +215,7 @@ Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). L
 | fi/FY5/koe/solutions.md | ja puolittuminen pätee jatkuvasti, joten askelten määrä $n$ voi olla myös murtoluku. | ja sääntöä voi käyttää myös silloin, kun nousu ei ole $3\,\text{dB}$:n monikerta, joten askelten määrä $n$ voi olla myös murtoluku. |
 | fi-easy/FY5/fy5-6/lesson.md | jonka ympyrärata tällä etäisyydellä vaatii, jolloin etäisyys keskipisteestä pysyy vakiona. | jonka ympyrärata tällä etäisyydellä vaatii. Silloin etäisyys keskipisteestä pysyy vakiona. |
 | en/FY5/fy5-5/exercises/solutions.md | acts on a body about $81$ times lighter (the mass | acts on a much lighter body (the mass |
+| fi/FY5/fy5-17/exercises/solutions.md | Kulkuaika $903\,\text{s}$ on siksi | Osuuden 3 kulkuaika $903\,\text{s}$ on siksi |
 
 ## Kymmenen tärkeintä
 

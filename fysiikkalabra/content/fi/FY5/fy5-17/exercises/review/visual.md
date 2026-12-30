@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a5966ab7f11b9929
+CONTENT-HASH: d9acd1b0d24e6e2c
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: a5966ab7f11b9929
 - none
 
 ## Checked
-- Batch delta review: solutions.md L49 ("tämän kohdan syvyyteen verrattuna" now has a clear referent) and L216 (length and speed ratios now compare like with like); both round 3 findings resolved.
+- Batch delta review: solutions.md L216, "Osuuden 3 kulkuaika" now names which travel time is meant; the sentence is clear and natural.

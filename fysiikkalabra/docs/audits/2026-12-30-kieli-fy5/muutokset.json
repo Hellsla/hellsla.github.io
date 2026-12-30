@@ -6250,6 +6250,13 @@
   "uusi": "acts on a much lighter body (the mass"
  },
  {
+  "id": "katselmointi/r4-1",
+  "tiedosto": "content/fi/FY5/fy5-17/exercises/solutions.md",
+  "kohta": "katselmoijan parannus, kierros 4",
+  "vanha": "Kulkuaika $903\\,\\text{s}$ on siksi",
+  "uusi": "Osuuden 3 kulkuaika $903\\,\\text{s}$ on siksi"
+ },
+ {
   "id": "oppilas",
   "tiedosto": "content/fi ja content/fi-easy, FY5",
   "kohta": "tehtävät, ratkaisut, kalvojen opettajan muistiinpanot",
