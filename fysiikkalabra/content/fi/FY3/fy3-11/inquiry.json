@@ -1,11 +1,11 @@
 {
   "version": 1,
   "contribution": "Kaasu tekee laajetessaan työn $W_\\text{k} = p\\,\\Delta V$, joka näkyy $(V, p)$-kuvaajan pinta-alana, ja mäntäkone, joka toistaa liikettään, voi muuttaa lämpöä työksi vain luovuttamalla osan lämmöstä kylmempään. Tämä rajaa hyötysuhdetta $\\eta = W/Q_1$ ja tekee yhteistuotannosta ja lämpöpumpuista kannattavia.",
-  "learn": ["laskemaan laajenevan kaasun tekemän työn ja tulkitsemaan sen paineen ja tilavuuden kuvaajan pinta-alana.", "selittämään, miksi lämpövoimakone voi muuttaa lämpöä työksi vain luovuttamalla osan lämmöstä kylmempään.", "laskemaan lämpövoimakoneen hyötysuhteen."],
+  "learn": ["laskemaan laajenevan kaasun tekemän työn ja tulkitsemaan työn pinta-alana paineen ja tilavuuden kuvaajassa.", "selittämään, miksi lämpövoimakone voi muuttaa lämpöä työksi vain luovuttamalla osan lämmöstä kylmempään.", "laskemaan lämpövoimakoneen hyötysuhteen."],
   "prior": [
     "Ensimmäinen pääsääntö $\\Delta U = Q + W$, jossa $W$ on ympäristön systeemiin tekemä työ, ja energian säilyminen (luku *Sisäenergia, lämpömäärä ja energian säilyminen*)",
     "Isobaarinen tilanmuutos: vakiopaineessa kaasun tilavuus kasvaa, kun sen lämpötila nousee (luku *Kaasujen tilanmuutokset ja Boylen laki*)",
-    "Työ voima kertaa matka ja $(s, F)$-kuvaajan pinta-ala (luku *Työ ja energia*)"
+    "Työ on voima kertaa matka, ja se näkyy $(s, F)$-kuvaajan pinta-alana (luku *Työ ja energia*)"
   ],
   "activities": [
     {
@@ -24,7 +24,7 @@
       "choices": [
         {
           "text": "$\\Delta U = 550\\,\\text{J}$",
-          "feedback": "Tämä tulee, kun työn etumerkki jätetään huomiotta ja työ lasketaan sisäenergiaan lisäykseksi. Laajeneva kaasu luovuttaa energiaa työntäessään mäntää, joten $W$ on negatiivinen: $$\\begin{aligned} \\Delta U &= 400\\,\\text{J} + (-150\\,\\text{J}) \\\\ &= 250\\,\\text{J} \\end{aligned}$$."
+          "feedback": "Tähän tulokseen päädytään, kun työn etumerkki jätetään huomiotta ja työ lisätään lämpöön. Laajeneva kaasu luovuttaa energiaa työntäessään mäntää, joten $W$ on negatiivinen: $$\\begin{aligned} \\Delta U &= 400\\,\\text{J} + (-150\\,\\text{J}) \\\\ &= 250\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "$\\Delta U = 250\\,\\text{J}$",
@@ -61,7 +61,7 @@
         {
           "text": "$W_\\text{k} = 300\\,\\text{J}$",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: kun lämpö $Q = 750\\,\\text{J}$ vie tilavuuden $1{,}0\\,\\textsf{l}$:stä $2{,}5\\,\\textsf{l}$:ään, malli antaa $W_\\text{k} = 300\\,\\text{J}$. $(V, p)$-kuvaajan oranssi suorakulmio on $200\\,\\text{kPa}$ korkea ja $1{,}5\\,\\textsf{l}$ leveä: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0{,}0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
+          "feedback": "Mallissa käy juuri näin: kun lämpö $Q = 750\\,\\text{J}$ kasvattaa tilavuuden $1{,}0\\,\\textsf{l}$:sta $2{,}5\\,\\textsf{l}$:aan, malli antaa $W_\\text{k} = 300\\,\\text{J}$. $(V, p)$-kuvaajan oranssi suorakulmio on $200\\,\\text{kPa}$ korkea ja $1{,}5\\,\\textsf{l}$ leveä: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0{,}0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "$W_\\text{k} = 500\\,\\text{J}$",
@@ -77,7 +77,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Simulaatiossa kaasua lämmitetään sylinterissä, jonka mäntää kaksi punnusta painaa; kaasun paine on $200\\,\\text{kPa}$.",
+      "text": "Simulaatiossa lämmitetään kaasua sylinterissä, jonka mäntää painaa kaksi punnusta. Kaasun paine on $200\\,\\text{kPa}$.",
       "howto": "Valitse lämpö $Q$ ja paina *Lämmitä*: mäntä nousee, ja $(V, p)$-kuvaajaan täyttyy kaasun tekemä työ. Paina sitten *Palauta mäntä*. Valinnalla *samassa paineessa* punnukset työntävät männän takaisin; valinnalla *jäähdytä ensin* kaasu jäähtyy ensin paineeseen $p_2$ (liukusäädin). *Nopeus* muuttaa vain tahtia, ei tuloksia. Oranssi pinta-ala on kaasun tekemä työ $p\\,\\Delta V$, sininen kaasuun tehty työ; palkeissa sama väri tarkoittaa samaa energiaa.",
       "model": "Lukemat ovat mallin arvoja: sylinterissä on yksiatomista ideaalikaasua. Mäntä on kitkaton ja painoton, eikä sen yläpuolella ole ilmaa, joten paineen aiheuttavat punnukset: $200\\,\\text{kPa}$ kahdella punnuksella ja alempi punnus yksin antaa paineen $p_2$. Kuuma levy on aina kaasua kuumempi ja kylmä vesi kylmempi. Lämpöä ei karkaa muualle. Alkutilavuus on $V_1 = 1{,}00\\,\\text{l}$.",
       "calc": "Sisäenergian muutos on $\\Delta U = \\tfrac{3}{2}nR\\Delta T = \\tfrac{3}{2}\\Delta(pV)$. Vakiopaineessa $p_1$ kaasun tekemä työ on $W_\\text{k} = p_1\\Delta V$, joten kaasuun tehty työ on $W = -W_\\text{k}$ ja ensimmäisestä pääsäännöstä $$\\begin{aligned} Q &= \\Delta U - W \\\\ &= \\Delta U + p_1\\Delta V \\\\ &= \\tfrac{5}{2}p_1\\Delta V \\end{aligned}$$, joten $\\Delta V = \\dfrac{2Q}{5p_1}$. Vaihtoehdossa *jäähdytä ensin* ylempi punnus siirretään ylös hyllylle ja alhaalta otetaan uusi; kun mäntä on lukittu, tilavuus ei muutu. Kierroksen nettotyö $W = (p_1 - p_2)\\Delta V$ on punnuksen nostamiseen kulunut energia, ja $Q_1 - Q_2 = W$. Hyötysuhde on $\\eta = \\dfrac{W}{Q_1}$."
@@ -163,7 +163,7 @@
           "feedback": "Mallissa käy toisin: paluutavassa A nettotyö on $W = 0$. Punnukset painavat männän alas samassa paineessa, joten palautukseen kuluu sama $200\\,\\text{J}$:n työ, jonka kaasu teki noustessaan, ja kaasu luovuttaa kylmään veteen koko lämmön $Q_2 = 500\\,\\text{J}$."
         },
         {
-          "text": "Bea: Ei. Jotta mäntä saadaan alas pienemmällä työllä kuin se nousi, kaasu on ensin jäähdytettävä, ja jäähdytyksessä osa lämmöstä siirtyy kylmempään.",
+          "text": "Bea: Ei. Jotta mäntä saadaan alas pienemmällä työllä kuin kaasu teki männän noustessa, kaasu on ensin jäähdytettävä, ja jäähdytyksessä osa lämmöstä siirtyy kylmempään.",
           "correct": true,
           "feedback": "Mallissa käy juuri näin: paluutapa B antaa nettotyön $W = 100\\,\\text{J}$, mutta kuumalta levyltä tulleesta lämmöstä $Q_1 = 650\\,\\text{J}$ siirtyy kylmään veteen $Q_2 = 550\\,\\text{J}$. Kummassakaan paluutavassa $Q_2$ ei ole nolla."
         },
@@ -248,9 +248,9 @@
       "optional": true,
       "title": "Miten hyötysuhdetta voi parantaa?",
       "prompt": "Valitse *jäähdytä ensin* ja $Q = 500\\,\\text{J}$. Aja kierros, kun $p_2$ on $160\\,\\text{kPa}$, $100\\,\\text{kPa}$ ja $40\\,\\text{kPa}$, ja kirjaa $Q_1$, $Q_2$, $W$ ja $\\eta$. Miten hyötysuhde riippuu paineesta $p_2$? Kuinka kylmää kaasu on alhaalla ($V = 1{,}0\\,\\textsf{l}$) paineessa $40\\,\\text{kPa}$, jos sen lämpötila on alkutilassa $300\\,\\text{K}$? Mikä mallissa on epärealistista?",
-      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ ja $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ ja $22\\,\\%$. Mitä pienempi $p_2$ on, sitä pienemmällä työllä mäntä palaa ja sitä suurempi hyötysuhde on. Kylmään veteen siirtyy silti aina lämpöä. Samassa tilavuudessa paine on verrannollinen kelvinlämpötilaan, joten $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Vesi ei ole nestettä näin kylmänä, joten hyötysuhdetta $22\\,\\%$ ei tällä kierroksella saa vedellä jäähdyttäen. Hyötysuhdetta rajoittaa se, kuinka kylmää jäähdytystä on tarjolla.",
+      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ ja $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ ja $22\\,\\%$. Mitä pienempi $p_2$ on, sitä pienemmällä työllä mäntä palaa ja sitä suurempi hyötysuhde on. Kylmään veteen siirtyy silti aina lämpöä. Samassa tilavuudessa paine on verrannollinen kelvinlämpötilaan, joten $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Vesi ei ole nestettä näin kylmänä, joten tällä kierroksella hyötysuhteeseen $22\\,\\%$ ei päästä, kun kaasua jäähdytetään vedellä. Hyötysuhdetta rajoittaa se, kuinka kylmää jäähdytystä on tarjolla.",
       "criteria": [
-        "Kirjasin kolmen paineen $Q_1$, $Q_2$, $W$ ja $\\eta$.",
+        "Kirjasin suureet $Q_1$, $Q_2$, $W$ ja $\\eta$ kolmella eri paineella.",
         "Perustelin lukemilla, että hyötysuhde kasvaa, kun $p_2$ pienenee.",
         "Laskin kaasun lämpötilan alhaalla ja nimesin epärealistisen kohdan."
       ]
@@ -268,7 +268,7 @@
       "model": "Kokeessa 1 vain osa lämmöstä muuttui työksi: esimerkiksi rivillä $Q = 1000\\,\\text{J}$ tilavuus kasvoi $2{,}0\\,\\text{l}$, joten kaasu teki työn $W_\\text{k} = p\\,\\Delta V = 400\\,\\text{J}$, ja loput $600\\,\\text{J}$ jäi sisäenergiaksi ($\\Delta U$). Kokeessa 2 tapa A palautti männän samassa paineessa: nettotyö oli $W = 0$, ja kaikki lämpö meni kylmään veteen. Tapa B jäähdytti kaasun ensin, jolloin mäntä laskeutui pienemmässä paineessa ja nettotyö oli $100\\,\\text{J}$; silloinkin kylmään veteen siirtyi $Q_2 = 550\\,\\text{J}$ lämmöstä $Q_1 = 650\\,\\text{J}$, joten $\\eta = 100/650 \\approx 15\\,\\%$. Toistuvasti toimiva kone ei siis voi muuttaa kaikkea lämpöä työksi, vaikka energia säilyy: $Q_1 = W + Q_2$. Luvut ovat simulaation mallin arvoja. Malli on kitkaton, joten samanlaisen todellisen kierroksen hyötysuhde olisi pienempi. Toisenlaisella kierroksella hyötysuhde voi olla suurempi: lauhdevoimalaitoksessa se on noin $40\\,\\%$.",
       "criteria": [
         "Käytin omia lukemiani (esim. $\\Delta V$, $Q_1$, $Q_2$, $W$).",
-        "Kerroin, että vain osa lämmöstä muuttuu työksi ja loput on sisäenergiaa tai siirtyy kylmään.",
+        "Kerroin, että vain osa lämmöstä muuttuu työksi ja loput jää sisäenergiaksi tai siirtyy kylmään veteen.",
         "Selitin, miksi tapa B antaa nettotyötä mutta tapa A ei.",
         "Totesin, että $Q_2$ ei ole nolla, vaikka energia säilyy."
       ]
@@ -287,7 +287,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavoihin $W_\\text{k} = p\\,\\Delta V$, $W = Q_1 - Q_2$ ja $\\eta = W/Q_1$. Palaa sitten alun kysymykseen: minne polttoaineen energiasta se osa menee, joka ei muutu sähköksi, miksi parempikaan tekniikka ei saa sitä kokonaan sähköksi, ja miten sen voi silti käyttää hyödyksi?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavoihin $W_\\text{k} = p\\,\\Delta V$, $W = Q_1 - Q_2$ ja $\\eta = W/Q_1$. Palaa sitten alun kysymykseen: minne menee se osa polttoaineen energiasta, joka ei muutu sähköksi, miksi parempikaan tekniikka ei saa sitä kokonaan sähköksi, ja miten sen voi silti käyttää hyödyksi?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -338,7 +338,7 @@
         "unit": "MW",
         "tolerance": 0.02,
         "hints": [
-          "Merkitse yhteistuotantolaitoksen polttoainetehoa $P$ ja lämpöpumpun sähkötehoa $P_\\text{pumppu}$. Mitkä kaksi ehtoa kaupungin sähkön ja lämmön on täytettävä?",
+          "Merkitse yhteistuotantolaitoksen polttoainetehoa symbolilla $P$ ja lämpöpumpun sähkötehoa symbolilla $P_\\text{pumppu}$. Mitkä kaksi ehtoa kaupungin sähkön ja lämmön on täytettävä?",
           "Kaupungille jää sähköä $$\\begin{aligned} &0{,}45P - P_\\text{pumppu} \\\\ &= 300\\,\\text{MW} \\end{aligned}$$, ja lämpöä tulee laitokselta ja pumpulta $$\\begin{aligned} &0{,}40P + 3P_\\text{pumppu} \\\\ &= 500\\,\\text{MW} \\end{aligned}$$.",
           "Ensimmäisestä ehdosta $$P_\\text{pumppu} = 0{,}45P - 300\\,\\text{MW}$$. Sijoita se toiseen ehtoon: $$\\begin{aligned} &0{,}40P + 1{,}35P - 900\\,\\text{MW} \\\\ &= 500\\,\\text{MW} \\end{aligned}$$."
         ],
@@ -360,7 +360,7 @@
             "feedback": "Mitoitit laitoksen pelkän sähkön mukaan ilman lämpöpumppua: $300\\,\\text{MW}/0{,}45$. Silloin lämpöä tulisi vain $0{,}40 \\cdot 667\\,\\text{MW} \\approx 267\\,\\text{MW}$, ja pumppukin tarvitsee sähköä."
           }
         ],
-        "solution": "**Annettu:** kaupungin sähkön tarve $P_\\text{e} = 300\\,\\text{MW}$ ja kaukolämmön tarve $P_\\text{l} = 500\\,\\text{MW}$; lauhdevoimalan hyötysuhde $0{,}40$, yhteistuotantolaitoksen sähköä $0{,}45P$ ja lämpöä $0{,}40P$ polttoainetehosta $P$, lämpöpumpun lämpökerroin $3{,}0$; vaihtoehto 3 tarkasteltavana\n\n**Kysytty:** vaihtoehdon 3 polttoaineteho $P$ megawatteina (vertailuksi vaihtoehtojen 1 ja 2 polttoaineteho)\n\n**Periaate:** Vaihtoehdoissa 1 ja 2 yksi laitos ratkaisee tehon, ja polttoaineteho on hyötyteho jaettuna hyötysuhteella. Vaihtoehdossa 3 laitoksen sähköstä osa menee lämpöpumpulle, joten sähkön ja lämmön tase on kirjoitettava erikseen. Energia säilyy: pumppu luovuttaa lämpöä kolme kertaa sähkötehonsa verran, ja erotus tulee jätevedestä.\n\n**Kaava:** Vaihtoehto 1: $P = \\dfrac{P_\\text{e} + P_\\text{l}}{0{,}40}$. Vaihtoehto 2: $P = \\dfrac{P_\\text{l}}{0{,}40}$. Vaihtoehdossa 3 ehdot ovat $0{,}45P - P_\\text{pumppu} = P_\\text{e}$ ja $0{,}40P + 3P_\\text{pumppu} = P_\\text{l}$. Eliminoimalla $P_\\text{pumppu}$:\n\n$$P = \\frac{P_\\text{l} + 3P_\\text{e}}{0{,}40 + 3 \\cdot 0{,}45}$$\n\n**Muunnokset:** Kaikki tehot ovat megawatteina ja hyötysuhteet desimaalilukuina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Vaihtoehto 1: $P = \\dfrac{300\\,\\text{MW} + 500\\,\\text{MW}}{0{,}40} = 2000\\,\\text{MW}$. Vaihtoehto 2: $P = \\dfrac{500\\,\\text{MW}}{0{,}40} = 1250\\,\\text{MW}$, ja sähköä syntyy $0{,}45 \\cdot 1250\\,\\text{MW} = 562{,}5\\,\\text{MW}$, eli $262{,}5\\,\\text{MW}$ yli tarpeen. Vaihtoehto 3: $P = \\dfrac{500\\,\\text{MW} + 3 \\cdot 300\\,\\text{MW}}{0{,}40 + 3 \\cdot 0{,}45} = \\dfrac{1400\\,\\text{MW}}{1{,}75} = 800\\,\\text{MW}$.\n\n**Vastaus:** $800\\,\\text{MW}$, kaksi merkitsevää numeroa. Rajoittavia tietoja ovat hyötysuhteet $0{,}40$ ja $0{,}45$ (kaksi numeroa); kaupungin tarpeet $300\\,\\text{MW}$ ja $500\\,\\text{MW}$ sekä lämpökerroin $3{,}0$ ovat tehtävän mitoitusarvoja, jotka luetaan vähintään kaksinumeroisiksi ($3{,}0 \\cdot 10^2$, $5{,}0 \\cdot 10^2$), joten tulos on $8{,}0 \\cdot 10^2\\,\\text{MW}$.\n\n**Järkevyys:** Tase uudelleen: pumpun sähköteho on $$\\begin{aligned} &0{,}45 \\cdot 800\\,\\text{MW} - 300\\,\\text{MW} \\\\ &= 60\\,\\text{MW} \\end{aligned}$$ ja se luovuttaa lämpöä $3 \\cdot 60\\,\\text{MW} = 180\\,\\text{MW}$, josta $120\\,\\text{MW}$ tulee jätevedestä. Laitos antaa lämpöä $0{,}40 \\cdot 800\\,\\text{MW} = 320\\,\\text{MW}$, ja yhteensä $$\\begin{aligned} &320\\,\\text{MW} + 180\\,\\text{MW} \\\\ &= 500\\,\\text{MW} \\end{aligned}$$ kuten tarve. Laitoksen häviöt $0{,}15 \\cdot 800\\,\\text{MW} = 120\\,\\text{MW}$ korvautuvat jätevedestä otetulla $120\\,\\text{MW}$:lla. Vaihtoehto 3 tarvitsee vain $40\\,\\%$ vaihtoehdon 1 polttoaineesta."
+        "solution": "**Annettu:** kaupungin sähkön tarve $P_\\text{e} = 300\\,\\text{MW}$ ja kaukolämmön tarve $P_\\text{l} = 500\\,\\text{MW}$; lauhdevoimalan hyötysuhde $0{,}40$, yhteistuotantolaitoksen sähköä $0{,}45P$ ja lämpöä $0{,}40P$ polttoainetehosta $P$, lämpöpumpun lämpökerroin $3{,}0$; vaihtoehto 3 tarkasteltavana\n\n**Kysytty:** vaihtoehdon 3 polttoaineteho $P$ megawatteina (vertailuksi vaihtoehtojen 1 ja 2 polttoaineteho)\n\n**Periaate:** Vaihtoehdoissa 1 ja 2 polttoaineteho lasketaan yhdestä laitoksesta, ja polttoaineteho on hyötyteho jaettuna hyötysuhteella. Vaihtoehdossa 3 laitoksen sähköstä osa menee lämpöpumpulle, joten sähkön ja lämmön tase on kirjoitettava erikseen. Energia säilyy: pumppu luovuttaa lämpöä kolme kertaa sähkötehonsa verran, ja erotus tulee jätevedestä.\n\n**Kaava:** Vaihtoehto 1: $P = \\dfrac{P_\\text{e} + P_\\text{l}}{0{,}40}$. Vaihtoehto 2: $P = \\dfrac{P_\\text{l}}{0{,}40}$. Vaihtoehdossa 3 ehdot ovat $0{,}45P - P_\\text{pumppu} = P_\\text{e}$ ja $0{,}40P + 3P_\\text{pumppu} = P_\\text{l}$. Eliminoimalla $P_\\text{pumppu}$:\n\n$$P = \\frac{P_\\text{l} + 3P_\\text{e}}{0{,}40 + 3 \\cdot 0{,}45}$$\n\n**Muunnokset:** Kaikki tehot ovat megawatteina ja hyötysuhteet desimaalilukuina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Vaihtoehto 1: $P = \\dfrac{300\\,\\text{MW} + 500\\,\\text{MW}}{0{,}40} = 2000\\,\\text{MW}$. Vaihtoehto 2: $P = \\dfrac{500\\,\\text{MW}}{0{,}40} = 1250\\,\\text{MW}$, ja sähköä syntyy $0{,}45 \\cdot 1250\\,\\text{MW} = 562{,}5\\,\\text{MW}$, eli $262{,}5\\,\\text{MW}$ yli tarpeen. Vaihtoehto 3: $P = \\dfrac{500\\,\\text{MW} + 3 \\cdot 300\\,\\text{MW}}{0{,}40 + 3 \\cdot 0{,}45} = \\dfrac{1400\\,\\text{MW}}{1{,}75} = 800\\,\\text{MW}$.\n\n**Vastaus:** $800\\,\\text{MW}$, kaksi merkitsevää numeroa. Rajoittavia tietoja ovat hyötysuhteet $0{,}40$ ja $0{,}45$ (kaksi numeroa); kaupungin tarpeet $300\\,\\text{MW}$ ja $500\\,\\text{MW}$ sekä lämpökerroin $3{,}0$ ovat tehtävän mitoitusarvoja, jotka luetaan vähintään kaksinumeroisiksi ($3{,}0 \\cdot 10^2$, $5{,}0 \\cdot 10^2$), joten tulos on $8{,}0 \\cdot 10^2\\,\\text{MW}$.\n\n**Järkevyys:** Tase uudelleen: pumpun sähköteho on $$\\begin{aligned} &0{,}45 \\cdot 800\\,\\text{MW} - 300\\,\\text{MW} \\\\ &= 60\\,\\text{MW} \\end{aligned}$$ ja se luovuttaa lämpöä $3 \\cdot 60\\,\\text{MW} = 180\\,\\text{MW}$, josta $120\\,\\text{MW}$ tulee jätevedestä. Laitos antaa lämpöä $0{,}40 \\cdot 800\\,\\text{MW} = 320\\,\\text{MW}$, ja yhteensä $$\\begin{aligned} &320\\,\\text{MW} + 180\\,\\text{MW} \\\\ &= 500\\,\\text{MW} \\end{aligned}$$ kuten tarve. Laitoksen häviöt $0{,}15 \\cdot 800\\,\\text{MW} = 120\\,\\text{MW}$ korvautuvat jätevedestä otetulla $120\\,\\text{MW}$:lla. Vaihtoehto 3 tarvitsee vain $40\\,\\%$ vaihtoehdon 1 polttoaineesta."
       }
     },
     {
@@ -394,7 +394,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 vaatii päättelyä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 3 tehtävissä tarvitaan päättelyä."
     },
     {
       "id": "check-1",
@@ -436,7 +436,7 @@
         },
         {
           "text": "Sähkö muuttuu lämmöksi pumpussa kolminkertaisella hyötysuhteella.",
-          "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$, koska sähköstä ei saa enempää energiaa kuin sitä tuli. Sähkövastuksessa $1{,}0\\,\\text{kWh}$ sähköä kasvattaisi vastuksen sisäenergiaa täsmälleen $1{,}0\\,\\text{kWh}$, ja tämä energia siirtyisi lämpönä huoneeseen. Lämpöpumpun lämpökerroin $3{,}0$ on eri asia kuin hyötysuhde, koska suurin osa luovutetusta lämmöstä on siirretty ulkoa."
+          "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$, koska laite ei voi luovuttaa enemmän energiaa kuin siihen tuodaan. Sähkövastuksessa $1{,}0\\,\\text{kWh}$ sähköä kasvattaisi vastuksen sisäenergiaa täsmälleen $1{,}0\\,\\text{kWh}$, ja tämä energia siirtyisi lämpönä huoneeseen. Lämpöpumpun lämpökerroin $3{,}0$ on eri asia kuin hyötysuhde, koska suurin osa luovutetusta lämmöstä on siirretty ulkoa."
         },
         {
           "text": "Ylimääräinen lämpö syntyy pumpun kitkasta ja muista häviöistä.",
@@ -465,7 +465,7 @@
         },
         {
           "value": 750,
-          "feedback": "Käytit lopputilavuutta $5{,}0\\,\\text{l}$. Työ on pinta-ala vain laajenemisen aikana, eli leveys on tilavuuden muutos $\\Delta V = 3{,}0\\,\\text{l}$."
+          "feedback": "Käytit lopputilavuutta $5{,}0\\,\\text{l}$. Työ on vain laajenemista vastaava pinta-ala, joten suorakulmion leveys on tilavuuden muutos $\\Delta V = 3{,}0\\,\\text{l}$."
         }
       ],
       "solution": "**Annettu:** $(V, p)$-kuvaaja on vaakasuora jana, jolla $p = 150\\,\\text{kPa}$, alkutilavuus $V_1 = 2{,}0\\,\\textsf{l}$ ja lopputilavuus $V_2 = 5{,}0\\,\\textsf{l}$\n\n**Kysytty:** kaasun tekemä työ $W_\\text{k}$ jouleina\n\n**Periaate:** Kaasun tekemä työ on $(V, p)$-kuvaajan ja $V$-akselin väliin jäävä pinta-ala. Paine pysyy vakiona, koska jana on vaakasuora, joten alue on suorakulmio ja työ on paine kertaa tilavuuden muutos.\n\n**Kuvaajan lukeminen:** Suorakulmion korkeus on janan korkeus $p = 150\\,\\text{kPa}$ ja leveys on janan alku- ja loppupisteen väli $V_2 - V_1 = 5{,}0\\,\\textsf{l} - 2{,}0\\,\\textsf{l} = 3{,}0\\,\\textsf{l}$. Alku- ja loppupisteen arvoja ei kerrota keskenään vaan niiden erotus on leveys.\n\n**Kaava:** $W_\\text{k} = p\\,\\Delta V$, missä $\\Delta V = V_2 - V_1$\n\n**Muunnokset:** $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$ ja $\\Delta V = 3{,}0\\,\\textsf{l} = 3{,}0 \\cdot 10^{-3}\\,\\text{m}^3 = 0{,}0030\\,\\text{m}^3$. Silloin $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Sijoitus:** $W_\\text{k} = 150\\,000\\,\\text{Pa} \\cdot 0{,}0030\\,\\text{m}^3 = 450\\,\\text{J}$\n\n**Vastaus:** $450\\,\\text{J}$, kaksi merkitsevää numeroa. Rajoittava tieto on tilavuuden muutos $\\Delta V = 5{,}0\\,\\textsf{l} - 2{,}0\\,\\textsf{l} = 3{,}0\\,\\textsf{l}$ (lukemien erotuksella on yksi desimaali ja kaksi numeroa); paine $150\\,\\text{kPa}$ on vähintään kahden numeron arvo.\n\n**Järkevyys:** Työ on positiivinen, koska tilavuus kasvaa. Arvio: $1{,}5 \\cdot 10^5\\,\\text{Pa} \\cdot 3 \\cdot 10^{-3}\\,\\text{m}^3 \\approx 450\\,\\text{J}$. Jos olisi käytetty lopputilavuutta $5{,}0\\,\\textsf{l}$, tulos olisi $750\\,\\text{J}$, mikä vastaisi koko suorakulmiota nollatilavuudesta asti. Laajenemisen aikana työtä tehdään vain välillä $2{,}0$–$5{,}0\\,\\textsf{l}$."
@@ -482,7 +482,7 @@
         "Erotan häviöiden vähentämisen (kitka) siitä, että lämpöä on luovutettava periaatteessakin.",
         "Kerron, että yhteistuotannossa luovutettu lämpö johdetaan kaukolämpöverkkoon, jolloin kokonaishyötysuhde nousee 85–$90\\,\\%$:iin."
       ],
-      "model": "Lämpövoimakone muuttaa lämpöä työksi vain, kun osa lämmöstä luovutetaan kylmempään ympäristöön; tämä on termodynamiikan toinen pääsääntö. Simulaation mäntä näytti syyn: jotta mäntä saadaan takaisin pienemmällä työllä kuin se nousi, kaasua on jäähdytettävä. Voimalaitoksessa lauhdutin tekee saman: ilman sitä höyry ei tiivistyisi takaisin vedeksi, eikä kierto jatkuisi. Energia säilyy, $Q_1 = W + Q_2$, joten sähköksi muuttuva osa $W$ on aina pienempi kuin polttoaineesta saatu lämpö $Q_1$. Kitkan vähentäminen nostaa hyötysuhdetta jonkin verran, mutta luovutettavaa lämpöä $Q_2$ ei voi poistaa. Lauhduttimen lämpö voidaan kuitenkin johtaa mereen laskemisen sijaan kaukolämpöverkkoon. Tällainen yhteistuotantolaitos saa polttoaineen energiasta hyödyksi sähkönä ja lämpönä yhteensä 85–$90\\,\\%$. Tämä on kokonaishyötysuhde: lämpöä $Q_2$ luovutetaan yhä, mutta se käytetään hyödyksi, eikä sähköä saada enempää."
+      "model": "Lämpövoimakone muuttaa lämpöä työksi vain, kun osa lämmöstä luovutetaan kylmempään ympäristöön; tämä on termodynamiikan toinen pääsääntö. Simulaation mäntä näytti syyn: jotta mäntä saadaan takaisin pienemmällä työllä kuin kaasu teki männän noustessa, kaasua on jäähdytettävä. Voimalaitoksessa lauhdutin tekee saman: ilman sitä höyry ei tiivistyisi takaisin vedeksi, eikä kierto jatkuisi. Energia säilyy, $Q_1 = W + Q_2$, joten sähköksi muuttuva osa $W$ on aina pienempi kuin polttoaineesta saatu lämpö $Q_1$. Kitkan vähentäminen nostaa hyötysuhdetta jonkin verran, mutta luovutettavaa lämpöä $Q_2$ ei voi poistaa. Lauhduttimen lämpöä ei kuitenkaan tarvitse laskea mereen, vaan sen voi johtaa kaukolämpöverkkoon. Tällainen yhteistuotantolaitos saa polttoaineen energiasta hyödyksi sähkönä ja lämpönä yhteensä 85–$90\\,\\%$. Tämä on kokonaishyötysuhde: lämpöä $Q_2$ luovutetaan yhä, mutta se käytetään hyödyksi, eikä sähköä saada enempää."
     },
     {
       "id": "lahtolippu",

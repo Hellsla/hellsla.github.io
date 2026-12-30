@@ -116,13 +116,13 @@
     {
       "id": "fy3-8-L1-09",
       "level": 1,
-      "text": "Teräksinen rautatiekisko on $25\\,\\text{m}$ pitkä. Kiskon lämpötila vaihtelee talven ja kesän välillä $50\\,\\text{K}$. Hae teräksen pituuden lämpölaajenemiskerroin MAFY-taulukosta (mafytaulukot.fi). Kuinka paljon kiskon pituus muuttuu? Anna vastaus millimetreinä.",
+      "text": "Teräksinen rautatiekisko on $25\\,\\text{m}$ pitkä. Kiskon lämpötila vaihtelee talven ja kesän välillä $50\\,\\text{K}$. Hae teräksen pituuden lämpötilakerroin MAFY-taulukosta (mafytaulukot.fi). Kuinka paljon kiskon pituus muuttuu? Anna vastaus millimetreinä.",
       "lookup": "MAFY",
       "answer": 15,
       "unit": "mm",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Pituuden lämpölaajenemiskertoimia*."
+        "Arvo löytyy MAFY-taulukosta *Pituuden lämpölaajenemiskertoimia*."
       ]
     }
   ],
@@ -168,7 +168,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Taulukossa on $1{,}000\\,\\text{kg}$:n vesimäärän tilavuus eri lämpötiloissa. Tiheystaulukosta laskettu tilavuus on annettu kuudella merkitsevällä numerolla, koska muutokset ovat pieniä.\n\na) Missä taulukon lämpötilassa vesi vie vähiten tilaa ja mitä se kertoo veden tiheydestä siinä lämpötilassa?\n\nb) Laske veden tilavuuden lämpötilakerroin $\\gamma$ lämpötilavälillä $4\\,{}^\\circ\\text{C} \\ldots 10\\,{}^\\circ\\text{C}$ yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$. Käytä alkutilavuutena tilavuutta lämpötilassa $4\\,{}^\\circ\\text{C}$.\n\nc) Vertaa tulosta lämpötilassa $20\\,{}^\\circ\\text{C}$ pätevään arvoon $\\gamma = 210 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja selitä, miten vesi poikkeaa muista nesteistä lämpötilavälillä $0\\,{}^\\circ\\text{C} \\ldots 4\\,{}^\\circ\\text{C}$ ja miksi syvän järven pohjalla veden lämpötila on talvella noin $4\\,{}^\\circ\\text{C}$.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Taulukossa on $1{,}000\\,\\text{kg}$:n vesimäärän tilavuus eri lämpötiloissa. Tiheystaulukosta laskettu tilavuus on annettu kuudella merkitsevällä numerolla, koska muutokset ovat pieniä.\n\na) Missä taulukon lämpötilassa vesi vie vähiten tilaa ja mitä se kertoo veden tiheydestä siinä lämpötilassa?\n\nb) Laske veden tilavuuden lämpötilakerroin $\\gamma$ lämpötilavälillä $4\\,{}^\\circ\\text{C} \\ldots 10\\,{}^\\circ\\text{C}$ yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$. Käytä alkutilavuutena tilavuutta lämpötilassa $4\\,{}^\\circ\\text{C}$.\n\nc) Vertaa tulosta arvoon $\\gamma = 210 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$, joka pätee lämpötilassa $20\\,{}^\\circ\\text{C}$. Selitä sitten, miten vesi poikkeaa muista nesteistä lämpötilavälillä $0\\,{}^\\circ\\text{C} \\ldots 4\\,{}^\\circ\\text{C}$. Selitä myös, miksi syvän järven pohjalla veden lämpötila on talvella noin $4\\,{}^\\circ\\text{C}$.\n\nVastauskenttään tulee kohdan b) tulos.",
       "answer": 45,
       "unit": "10⁻⁶ 1/K",
       "tolerance": 0.04,
@@ -316,7 +316,7 @@
         "graph",
         "model"
       ],
-      "text": "Aineisto: <a href=\"https://science.nasa.gov/earth/explore/earth-indicators/sea-leve/\" target=\"_blank\" rel=\"noopener\">NASA – Sea Level (Earth Indicator)</a> (luettu 16. marraskuuta 2026)\n\nSivun kuvaaja esittää satelliiteilla mitatun maailman merenpinnan keskimääräisen korkeuden muutoksen vuodesta 1993 alkaen. Sivu päivittyy jatkuvasti, joten kirjaa vastaukseesi päivä, jona luit kuvaajan, ja kuvaajasta lukemasi arvot.\n\na) Kuvaile merenpinnan keskimääräisen korkeuden muutosta mittausjakson aikana. Lue kuvaajasta ensimmäinen ja viimeisin mittauspiste (ajankohta ja korkeuden muutos) ja määritä niiden avulla keskimääräinen nousunopeus millimetreinä vuodessa.\n\nb) Selitä lämpölaajenemisen avulla, miksi meriveden lämpeneminen voi nostaa merenpintaa.\n\nc) Tarkastellaan yksinkertaistettua mallia, jossa $1000\\,\\text{m}$ korkea vesipatsas lämpenee tasaisesti $0{,}30\\,{}^\\circ\\text{C}$. Tilavuuden lämpötilakerroin on $\\gamma = 2{,}0 \\cdot 10^{-4}\\,\\tfrac{1}{\\text{K}}$, ja vesipatsaan poikkipinta-ala oletetaan vakioksi. Laske vesipatsaan korkeuden muutos.\n\nd) Arvioi, miksi tämän mallin avulla ei voida yksin selittää tai ennustaa koko maailman merenpinnan nousua. Käytä perusteluissa myös sitä, mitä lähde kertoo nousun syistä.\n\nVastauskenttään tulee kohdan c) tulos millimetreinä.",
+      "text": "Aineisto: <a href=\"https://science.nasa.gov/earth/explore/earth-indicators/sea-leve/\" target=\"_blank\" rel=\"noopener\">NASA – Sea Level (Earth Indicator)</a> (luettu 16. marraskuuta 2026)\n\nSivun kuvaaja esittää satelliiteilla mitatun maailman merenpinnan keskimääräisen korkeuden muutoksen vuodesta 1993 alkaen. Sivu päivittyy jatkuvasti, joten kirjaa vastaukseesi päivä, jona luit kuvaajan, ja kuvaajasta lukemasi arvot.\n\na) Kuvaile merenpinnan keskimääräisen korkeuden muutosta mittausjakson aikana. Lue kuvaajasta ensimmäinen ja viimeisin mittauspiste (ajankohta ja korkeuden muutos) ja määritä niiden avulla keskimääräinen nousunopeus millimetreinä vuodessa.\n\nb) Selitä lämpölaajenemisen avulla, miksi meriveden lämpeneminen voi nostaa merenpintaa.\n\nc) Tarkastellaan yksinkertaistettua mallia, jossa $1000\\,\\text{m}$ korkea vesipatsas lämpenee tasaisesti $0{,}30\\,{}^\\circ\\text{C}$. Tilavuuden lämpötilakerroin on $\\gamma = 2{,}0 \\cdot 10^{-4}\\,\\tfrac{1}{\\text{K}}$, ja vesipatsaan poikkipinta-ala oletetaan vakioksi. Laske vesipatsaan korkeuden muutos.\n\nd) Arvioi, miksi tämä malli ei yksin riitä selittämään tai ennustamaan koko maailman merenpinnan nousua. Käytä perusteluissa myös sitä, mitä lähde kertoo nousun syistä.\n\nVastauskenttään tulee kohdan c) tulos millimetreinä.",
       "answer": 60,
       "unit": "mm",
       "tolerance": 0.03
@@ -328,7 +328,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Teräksinen rautatiekisko on yhteensä $1\\,\\text{km}$ pitkä. Talven pakkasen ja kesän helteen lämpötilaero on noin $40\\,\\text{K}$. Pituuden muutos on $\\Delta l = \\alpha l_0 \\Delta T$, ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Arvioi ensin päässä, minkä suuruusluokan verran kisko pitenee talvesta kesään. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Teräksinen rautatiekisko on yhteensä $1\\,\\text{km}$ pitkä. Talven pakkasen ja kesän helteen lämpötilaero on noin $40\\,\\text{K}$. Pituuden muutos on $\\Delta l = \\alpha l_0 \\Delta T$, ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Arvioi päässäsi, mitä suuruusluokkaa kiskon piteneminen talvesta kesään on. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "answer": "$10^{0}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,
@@ -348,14 +348,14 @@
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
-          "feedback": "Virhe: $\\alpha$ luetaan potenssilla $10^{-5}$. Silloin $\\Delta l = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
+          "feedback": "Virhe: kertoimen $\\alpha$ kymmenpotenssiksi on luettu $10^{-5}$. Silloin $\\Delta l = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan muutokseen, $\\Delta l = \\alpha l_0 \\Delta T$. Pituus on SI-yksikössä $1000\\,\\text{m}$.",
-          "feedback": "Oikein: $\\alpha$ kertoo pituuden osuuden kelvinillä, joten $\\Delta l$ on kolmen tekijän tulo.",
+          "feedback": "Oikein: $\\alpha$ kertoo, kuinka suuren osan pituudestaan kisko pitenee yhtä kelviniä kohti, joten $\\Delta l$ on kolmen tekijän tulo.",
           "correct": true
         },
         {
@@ -406,7 +406,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Radalle asennetaan teräskiskot ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$), jotka ovat $25{,}0\\,\\text{m}$ pitkiä. Taulukossa on kiskon lämpötila asennushetkellä sekä vuoden pienin ja suurin lämpötila (aurinko lämmittää kiskon ilmaa kuumemmaksi). Oletetaan kuten rautatiekiskoissa yleensä, että raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos. Rako ei saa sulkeutua kesällä, eikä se saa ylittää talvella $30\\,\\text{mm}$:ä.\n\na) Laske pienin asennusrako, jolla rako ei sulkeudu.\n\nb) Laske suurin asennusrako, jolla rako ei talvella ylitä $30\\,\\text{mm}$:ä.\n\nc) Perustele laskulla, miksi asennusrako $15\\,\\text{mm}$ kelpaa asennettaessa taulukon lämpötilassa mutta ei asennettaessa talvipakkasella.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä yhden desimaalin tarkkuudella.",
+      "text": "Radalle asennetaan teräskiskot ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$), jotka ovat $25{,}0\\,\\text{m}$ pitkiä. Taulukossa on kiskon lämpötila asennushetkellä sekä vuoden pienin ja suurin lämpötila (aurinko lämmittää kiskon ilmaa kuumemmaksi). Oletetaan kuten rautatiekiskoissa yleensä, että raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos. Rako ei saa sulkeutua kesällä, eikä se saa ylittää talvella $30\\,\\text{mm}$:ä.\n\na) Laske pienin asennusrako, jolla rako ei sulkeudu.\n\nb) Laske suurin asennusrako, jolla rako ei talvella ylitä $30\\,\\text{mm}$:ä.\n\nc) Perustele laskulla, miksi asennusrako $15\\,\\text{mm}$ kelpaa, kun kiskot asennetaan taulukon asennuslämpötilassa, mutta ei kelpaa, kun ne asennetaan talven alimmassa lämpötilassa.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä yhden desimaalin tarkkuudella.",
       "answer": 13.2,
       "unit": "mm",
       "tolerance": 0.03,

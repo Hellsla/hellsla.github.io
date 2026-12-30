@@ -16,7 +16,7 @@
 **Muunnokset:** Tulos saadaan ensin kilojouleina: $r m = 904\,\text{kJ}$. Lopuksi $1\,\text{MJ} = 1000\,\text{kJ}$, joten $904\,\text{kJ} = 0{,}904\,\text{MJ}$.
 **Sijoitus:** $Q = 2260\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}40\,\text{kg} = 904\,\text{kJ} = 0{,}904\,\text{MJ}$
 **Vastaus:** $0{,}90\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}40\,\text{kg}$.
-**Järkevyys:** Arvio: $2300\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}4\,\text{kg} \approx 920\,\text{kJ}$. Höyrystäminen vaatii paljon energiaa: sama $0{,}90\,\text{MJ}$ lämmittäisi vettä $\dfrac{904\,\text{kJ}}{4{,}19\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 80\,\text{K}} \approx 2{,}7\,\text{kg}$ verran $20\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen. Siksi kannellinen kattila säästää energiaa.
+**Järkevyys:** Arvio: $2300\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}4\,\text{kg} \approx 920\,\text{kJ}$. Höyrystäminen vaatii paljon energiaa: samalla $0{,}90\,\text{MJ}$:n energialla voisi lämmittää $\dfrac{904\,\text{kJ}}{4{,}19\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 80\,\text{K}} \approx 2{,}7\,\text{kg}$ vettä $20\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen. Siksi kannellinen kattila säästää energiaa.
 
 ## fy3-7-L1-03
 **Annettu:** järven pintaan jäätyvä vesi, $m = 45\,\text{kg}$ jokaista neliömetriä kohti, lämpötila $0\,{}^\circ\text{C}$; taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -95,7 +95,7 @@ $$
 **Muunnokset:** Megajoulet ja kilojoulet on saatava samaan yksikköön ennen jakamista: $12\,\text{MJ} = 12\,000\,000\,\text{J}$ ja $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $m = \dfrac{12\,000\,000\,\text{J}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = 35{,}93\,\text{kg}$
 **Vastaus:** $36\,\text{kg}$, kaksi merkitsevää numeroa kuten energiassa $12\,\text{MJ}$.
-**Järkevyys:** Arvio: $\dfrac{12\,000}{330} \approx 36$. Kerroksen paksuus on $\dfrac{35{,}93\,\text{kg}}{920\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1\,\text{m}^2} \approx 3{,}9\,\text{cm}$, joten aurinkoinen päivä ohentaa jäätä muutaman sentin, mikä sopii kevään havaintoihin. Jos käyttäisi $\text{MJ}$ ja $\text{kJ}$ sekaisin, tulos olisi tuhat kertaa väärin.
+**Järkevyys:** Arvio: $\dfrac{12\,000}{330} \approx 36$. Kerroksen paksuus on $\dfrac{35{,}93\,\text{kg}}{920\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1\,\text{m}^2} \approx 3{,}9\,\text{cm}$, joten aurinkoinen päivä ohentaa jäätä muutaman sentin, mikä sopii kevään havaintoihin. Jos yksiköt $\text{MJ}$ ja $\text{kJ}$ menisivät sekaisin, tulos olisi tuhatkertainen tai tuhannesosa oikeasta.
 
 ## fy3-7-L2-04
 **Annettu:** vesi $m = 2{,}0\,\text{kg}$, $T_1 = 15\,{}^\circ\text{C}$, $T_2 = 100\,{}^\circ\text{C}$, höyrystyvä osa $m_\text{h} = 0{,}10\,\text{kg}$; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -115,7 +115,7 @@ $$
 
 ## fy3-7-L2-08
 **Kysytty:** erien järjestys tarvittavan lämpömäärän $Q$ mukaan pienimmästä suurimpaan
-**Periaate:** Lämpenemiseen tarvitaan $Q = cm\Delta T$, sulamiseen $Q = sm$ ja höyrystymiseen $Q = rm$. Olomuodon muutoksessa lämpötila ei muutu, mutta energiaa kuluu silti paljon. Järjestys ei ole sama kuin massan järjestys eikä sen mukaan, onko olomuoto muuttunut, koska tulokseen vaikuttavat massa, lämpötilan muutos sekä ominaislämpökapasiteetti $c$, ominaissulamislämpö $s$ tai ominaishöyrystymislämpö $r$.
+**Periaate:** Lämpenemiseen tarvitaan $Q = cm\Delta T$, sulamiseen $Q = sm$ ja höyrystymiseen $Q = rm$. Olomuodon muutoksessa lämpötila ei muutu, mutta energiaa kuluu silti paljon. Järjestystä ei voi päätellä pelkästä massasta eikä siitä, muuttuuko olomuoto, koska tulokseen vaikuttavat massa, lämpötilan muutos sekä ominaislämpökapasiteetti $c$, ominaissulamislämpö $s$ tai ominaishöyrystymislämpö $r$.
 **Mallivastaus:** Lasketaan jokaisen erän lämpömäärä:
 
 Teekannu: $Q = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 1{,}0\,\text{kg} \cdot 20\,\text{K}$,
@@ -130,14 +130,14 @@ Kiehuva vesi: $Q = 2260\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}10\,\text{kg} = 
 
 Pienimmästä suurimpaan: teekannu, jääpussi, kattila, kiehuva vesi. Massan mukaan pienimmästä suurimpaan järjestys olisi kiehuva vesi $0{,}10\,\text{kg}$, jääpussi $0{,}50\,\text{kg}$, kattila $0{,}60\,\text{kg}$ ja teekannu $1{,}0\,\text{kg}$.
 
-Lämmön järjestys on lähes päinvastainen, joten massa ei ratkaise. Jään sulaminen vaatii vähemmän kuin kattilallisen lämmittäminen kiehumispisteeseen, joten olomuodon muutos ei aina ole suurin menoerä.
+Lämpömäärien järjestys on lähes päinvastainen, joten massa ei ratkaise. Jään sulaminen vaatii vähemmän energiaa kuin kattilallisen lämmittäminen kiehumispisteeseen, joten olomuodon muutos ei aina vaadi eniten energiaa.
 
-Arvio: höyrystämiseen tarvitaan pienelläkin massalla paljon, koska $r$ on suuri, ja siksi vain $0{,}10\,\text{kg}$ riittää ohittamaan kaikki muut erät.
+Arvio: pienenkin massan höyrystämiseen tarvitaan paljon energiaa, koska $r$ on suuri. Siksi jo $0{,}10\,\text{kg}$:n höyrystäminen vaatii enemmän energiaa kuin mikään muu erä.
 
 ## fy3-7-L3-01
 **Annettu:** mehu (veden $c$) $m_1 = 0{,}35\,\text{kg}$, $T_1 = 25\,{}^\circ\text{C}$; jää $m_2 = 60\,\text{g}$, $T_0 = 0\,{}^\circ\text{C}$; ei lämpöhäviöitä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** loppulämpötila $T$, kun kaikki jää on sulanut
-**Periaate:** Lämpöä ei siirry lasiin eikä ilmaan, joten mehun luovuttama lämpömäärä on yhtä suuri kuin jään sulamiseen ja sulamisveden lämmittämiseen kuluva. Jää sulaa kokonaan, jos mehu riittää: se luovuttaisi jäähtyessään $0\,{}^\circ\text{C}$:seen $36\,662{,}5\,\text{J}$, mutta sulaminen vaatii vain $20\,040\,\text{J}$.
+**Periaate:** Lämpöä ei siirry lasiin eikä ilmaan, joten mehun luovuttama lämpömäärä on yhtä suuri kuin jään sulamiseen ja sulamisveden lämmittämiseen kuluva. Jää sulaa kokonaan, jos mehun luovuttama energia riittää siihen: mehu luovuttaisi jäähtyessään $0\,{}^\circ\text{C}$:seen $36\,662{,}5\,\text{J}$, mutta sulaminen vaatii vain $20\,040\,\text{J}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= cm_1(T_1 - T) \\
 Q_\text{vastaanotettu} &= sm_2 + cm_2(T - T_0) \\
@@ -170,7 +170,7 @@ $$
 **Muunnokset:** $T_2 - T_1 = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä. $r = 2\,260\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $Q_1 = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}25\,\text{kg} \cdot 80\,\text{K} = 83\,800\,\text{J}$ ja $Q_2 = 2\,260\,000\,\tfrac{\text{J}}{\text{kg}} \cdot 0{,}25\,\text{kg} = 565\,000\,\text{J}$, joten $\Delta T = \dfrac{648\,800\,\text{J}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 30\,\text{kg}} = \dfrac{648\,800\,\text{J}}{24\,000\,\tfrac{\text{J}}{\text{K}}} = 27{,}03\,\text{K}$
 **Vastaus:** $27\,\text{K}$, kaksi merkitsevää numeroa kuten massassa $0{,}25\,\text{kg}$.
-**Järkevyys:** Höyrystyminen vie $\dfrac{565}{648{,}8} \approx 87\,\%$ energiasta ja lämpeneminen vain $13\,\%$, vaikka lämpötila nousee $80\,\text{K}$: yhden kilogramman höyrystäminen vaatii saman energian kuin sen lämmittäminen noin $\dfrac{2260}{4{,}19} \approx 540\,\text{K}$. Kivien lämpökapasiteetti on $24\,000\,\tfrac{\text{J}}{\text{K}}$, joten yksi kauhallinen jäähdyttää kiviä muutaman kymmenen kelviniä, mikä sopii löylyn kokemukseen.
+**Järkevyys:** Höyrystyminen vie $\dfrac{565}{648{,}8} \approx 87\,\%$ energiasta ja lämpeneminen vain $13\,\%$, vaikka lämpötila nousee $80\,\text{K}$: yhden kilogramman höyrystäminen vaatii saman energian kuin sen lämmittäminen noin $\dfrac{2260}{4{,}19} \approx 540\,\text{K}$. Kivien lämpökapasiteetti on $24\,000\,\tfrac{\text{J}}{\text{K}}$, joten yksi kauhallinen jäähdyttää kiviä muutaman kymmenen kelviniä, mikä vastaa kokemusta löylyn heittämisestä.
 
 ## fy3-7-L3-03
 **Annettu:** $P_1 = 800\,\text{W}$, $\Delta m_1 = 196\,\text{g}$; $P_2 = 400\,\text{W}$, $\Delta m_2 = 90{,}0\,\text{g}$; kummassakin $t = 10{,}0\,\text{min}$; vesi $100\,{}^\circ\text{C}$:ssa, joten ilmaan siirtyvä teho $P_\text{h}$ on sama
@@ -226,7 +226,7 @@ $$
 
 Alku: rivit $0\,\text{s}$ ja $10\,\text{s}$ antavat nousun $1{,}14\,\tfrac{\text{K}}{\text{s}}$, joten $0\,{}^\circ\text{C}$ saavutetaan noin $18\,\text{s}$:ssa.
 
-Loppu: rivillä $160\,\text{s}$ lämpötila on $1{,}9\,{}^\circ\text{C}$ ja rivien $160\,\text{s}$ ja $180\,\text{s}$ nousu on $0{,}575\,\tfrac{\text{K}}{\text{s}}$, joten nousu alkoi noin $3{,}3\,\text{s}$ aiemmin eli noin $157\,\text{s}$:ssa.
+Loppu: rivillä $160\,\text{s}$ lämpötila on $1{,}9\,{}^\circ\text{C}$ ja rivien $160\,\text{s}$ ja $180\,\text{s}$ nousu on $0{,}575\,\tfrac{\text{K}}{\text{s}}$, joten nousu alkoi noin $3{,}3\,\text{s}$ aiemmin eli suunnilleen hetkellä $157\,\text{s}$.
 
 Sulamisen kesto on $\Delta t = 157\,\text{s} - 18\,\text{s} = 139\,\text{s}$.
 **Kaava:** $$\begin{aligned} E &= P\,\Delta t \\
@@ -247,13 +247,13 @@ s &= \dfrac{600\,\text{W} \cdot 139\,\text{s}}{0{,}250\,\text{kg}} \\
 
 **Vastaus:** $334\,\tfrac{\text{kJ}}{\text{kg}}$. Aika luetaan vain noin sekunnin tarkkuudella, joten hyväksytään $\pm 5\,\%$, ja kolme merkitsevää numeroa annetaan massan ja tehon mukaan. Jos tasanteeksi lukee suoraan rivit $20\,\text{s}$ ja $150\,\text{s}$, aika on $130\,\text{s}$ ja tulos $312\,\tfrac{\text{kJ}}{\text{kg}}$, liian pieni, koska sulaminen alkoi jo ennen riviä $20\,\text{s}$ ja päättyi vasta rivin $150\,\text{s}$ jälkeen.
 
-**Järkevyys:** Tulos vastaa jään tunnettua ominaissulamislämpöä $334\,\tfrac{\text{kJ}}{\text{kg}}$. Jään lämmitys $-20\,{}^\circ\text{C}$:sta vei noin $18\,\text{s}$ eli $600\,\text{W} \cdot 18\,\text{s} = 10\,800\,\text{J}$. Tarkistus: $$\begin{aligned} c m \Delta T &= 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\ &\cdot 0{,}250\,\text{kg} \cdot 20\,\text{K} \\ &= 10\,500\,\text{J} \end{aligned}$$, joten mittaus ja laskenta sopivat yhteen. Sulaminen vei noin $83\,\text{kJ}$, noin kahdeksan kertaa enemmän energiaa kuin jään lämmittäminen.
+**Järkevyys:** Tulos vastaa jään tunnettua ominaissulamislämpöä $334\,\tfrac{\text{kJ}}{\text{kg}}$. Jään lämmitys $-20\,{}^\circ\text{C}$:sta vei noin $18\,\text{s}$ eli $600\,\text{W} \cdot 18\,\text{s} = 10\,800\,\text{J}$. Tarkistus: $$\begin{aligned} c m \Delta T &= 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\ &\cdot 0{,}250\,\text{kg} \cdot 20\,\text{K} \\ &= 10\,500\,\text{J} \end{aligned}$$, joten mittaus ja laskenta sopivat yhteen. Sulaminen vei noin $83\,\text{kJ}$ eli noin kahdeksan kertaa niin paljon energiaa kuin jään lämmittäminen.
 
 ## fy3-7-L2-06
 **Annettu:** teho $P = 3{,}0\,\text{kW}$, aika $t = 5{,}0\,\text{min}$, kaikki hellan energia siirtyy veteen; taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** a) virhe oppilaan päättelyssä; b) pois kiehuvan veden massa $m$ kilogrammoina
-**Periaate:** Avoimessa kattilassa paine on vakio ilmanpaine, ja kiehuvan veden lämpötila pysyy kiehumispisteessä, normaalipaineessa noin $100\,{}^\circ\text{C}$:ssa. Koko hellan antama energia $Pt$ kuluu höyrystämiseen, $Q = rm$, joten $Pt = rm$.
-**Mallivastaus a):** Oppilas olettaa, että lisätty energia nostaa kiehuvan veden lämpötilaa. Vakiopaineessa lämpötila ei nouse olomuodon muutoksen aikana: lisäenergia kuluu veden höyrystämiseen. Teho vaikuttaa siihen, kuinka nopeasti vesi höyrystyy, mutta ei veden lämpötilaan. Kaksinkertainen teho höyrystää vettä kaksi kertaa niin monta kilogrammaa samassa ajassa, ja vesi pysyy koko ajan $100\,{}^\circ\text{C}$:ssa.
+**Periaate:** Avoimessa kattilassa paine on vakio ilmanpaine, ja kiehuvan veden lämpötila pysyy kiehumispisteessä, normaalipaineessa noin $100\,{}^\circ\text{C}$:ssa. Kaikki hellan antama energia $Pt$ kuluu höyrystämiseen, $Q = rm$, joten $Pt = rm$.
+**Mallivastaus a):** Oppilas olettaa, että lisätty energia nostaa kiehuvan veden lämpötilaa. Vakiopaineessa lämpötila ei nouse olomuodon muutoksen aikana: lisäenergia kuluu veden höyrystämiseen. Teho vaikuttaa siihen, kuinka nopeasti vesi höyrystyy, mutta ei veden lämpötilaan. Kaksinkertaisella teholla vettä höyrystyy samassa ajassa kaksi kertaa niin paljon, ja vesi pysyy koko ajan $100\,{}^\circ\text{C}$:ssa.
 **Kaava:** $$\begin{aligned} E &= Pt \\
 Q &= rm \\
 E &= Q \\
@@ -293,7 +293,7 @@ $$\begin{aligned}
 
 **Vastaus:** $14{,}4\,\text{K}$, kolme merkitsevää numeroa kuten taulukon lämpötiloissa. Interpolointi on arvio, joten hyväksytään $\pm 4\,\%$.
 
-**Mallivastaus b):** Kiehuva vesi pysyy lämpötilassa $T_\text{k}$, vaikka hella antaa lisää energiaa: lisäenergia höyrystää vettä eikä nosta lämpötilaa. Vuoristossa $T_\text{k}$ on vain noin $85{,}7\,{}^\circ\text{C}$, joten ruoka ympäröivässä vedessä on noin $14\,\text{K}$ viileämpää kuin merenpinnan tasolla. Ruoan kypsyminen riippuu lämpötilasta, joten se kestää kauemmin.
+**Mallivastaus b):** Kiehuva vesi pysyy lämpötilassa $T_\text{k}$, vaikka hella antaa lisää energiaa: lisäenergia höyrystää vettä eikä nosta lämpötilaa. Vuoristossa $T_\text{k}$ on vain noin $85{,}7\,{}^\circ\text{C}$, joten ruokaa ympäröivä vesi on noin $14\,\text{K}$ viileämpää kuin merenpinnan tasolla. Ruoan kypsyminen riippuu lämpötilasta, joten se kestää kauemmin.
 
 **Järkevyys:** Arvio $85{,}7\,{}^\circ\text{C}$ on rivien $81{,}3\,{}^\circ\text{C}$ ja $90{,}0\,{}^\circ\text{C}$ välissä, kuten paine $60{,}0\,\text{kPa}$ on rivien $50{,}0\,\text{kPa}$ ja $70{,}0\,\text{kPa}$ välissä. Ero $14{,}4\,\text{K}$ on pienempi kuin paineessa $50{,}0\,\text{kPa}$ ($18{,}7\,\text{K}$) ja suurempi kuin paineessa $70{,}0\,\text{kPa}$ ($10{,}0\,\text{K}$), kuten pitääkin.
 
@@ -303,9 +303,9 @@ $$\begin{aligned}
 **Periaate:** Nesteen jäähtyessä luovutettu energia on $Q = cm\Delta T$, joten teho on $P = \dfrac{cm\Delta T}{\Delta t}$. Jähmettymisen aikana lämpötila pysyy vakiona, mutta ympäristöön menee sama teho $P$: jähmettyvä aine luovuttaa energiaa $Q = sm$ ja pitää lämpötilan vakiona.
 **Taulukon lukeminen:** Taulukossa lämpötila pysyy välillä $4\ldots 30\,\text{min}$ arvossa $69{,}2\ldots 69{,}4\,{}^\circ\text{C}$ eli noin $69\,{}^\circ\text{C}$. Nestevaiheen rivit $0\,\text{min}$ ja $3\,\text{min}$ antavat jäähtymisen $80{,}0\,{}^\circ\text{C} - 70{,}2\,{}^\circ\text{C} = 9{,}8\,\text{K}$ ajassa $3\,\text{min}$. 
 
-Jähmettyminen alkaa noin $3{,}2\,\text{min}$:ssa: tasanteelle päästään nesteen jäähtymislinjaa pitkin, noin $0{,}8\,\text{K} : 3{,}27\,\tfrac{\text{K}}{\text{min}} = 0{,}24\,\text{min}$ rivin $3\,\text{min}$ jälkeen.
+Jähmettyminen alkaa suunnilleen hetkellä $3{,}2\,\text{min}$: tasanteelle päästään nesteen jäähtymislinjaa pitkin, noin $0{,}8\,\text{K} : 3{,}27\,\tfrac{\text{K}}{\text{min}} = 0{,}24\,\text{min}$ rivin $3\,\text{min}$ jälkeen.
 
-Jähmettyminen päättyy noin $30{,}9\,\text{min}$:ssa: kiinteän aineen rivit $32\,\text{min}$ ja $34\,\text{min}$ antavat jäähtymisnopeuden $$\begin{aligned} &(65{,}0\,{}^\circ\text{C} - 57{,}4\,{}^\circ\text{C}) : 2\,\text{min} \\ &= 3{,}8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, joten tasanteen lämpötilasta $69{,}2\,{}^\circ\text{C}$ rivin $32\,\text{min}$ lämpötilaan $65{,}0\,{}^\circ\text{C}$ kuluu aikaa $4{,}2\,\text{K} : 3{,}8\,\tfrac{\text{K}}{\text{min}} = 1{,}1\,\text{min}$.
+Jähmettyminen päättyy suunnilleen hetkellä $30{,}9\,\text{min}$: kiinteän aineen rivit $32\,\text{min}$ ja $34\,\text{min}$ antavat jäähtymisnopeuden $$\begin{aligned} &(65{,}0\,{}^\circ\text{C} - 57{,}4\,{}^\circ\text{C}) : 2\,\text{min} \\ &= 3{,}8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, joten tasanteen lämpötilasta $69{,}2\,{}^\circ\text{C}$ rivin $32\,\text{min}$ lämpötilaan $65{,}0\,{}^\circ\text{C}$ kuluu aikaa $4{,}2\,\text{K} : 3{,}8\,\tfrac{\text{K}}{\text{min}} = 1{,}1\,\text{min}$.
 
 Jähmettymisen kesto on noin $$\begin{aligned} &30{,}9\,\text{min} - 3{,}2\,\text{min} \\ &= 27{,}7\,\text{min} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} Q_\text{neste} &= cm\Delta T \\
@@ -337,7 +337,7 @@ s &= \dfrac{19\,910\,\text{J}}{0{,}100\,\text{kg}} \\
 
 **Vastaus:** a) $69\,{}^\circ\text{C}$; b) $12\,\text{W}$; c) $Q = 20\,\text{kJ}$ ja $s \approx 200\,\tfrac{\text{kJ}}{\text{kg}}$. Aika luetaan karkeasti, joten hyväksytään $\pm 8\,\%$ ja tulos annetaan kahdella merkitsevällä numerolla.
 
-**Järkevyys:** Jähmettyminen kestää $27{,}7\,\text{min}$, selvästi kauemmin kuin nesteen $9{,}8\,\text{K}$:n jäähtyminen $3\,\text{min}$:ssa. Vertailu: jos sama energia $19{,}9\,\text{kJ}$ poistuisi nesteestä, sen lämpötila laskisi $\dfrac{19\,910\,\text{J}}{2200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}100\,\text{kg}} \approx 90\,\text{K}$, joten jähmettymisessä vapautuu paljon energiaa. Tasanteella lämpötila ei laske, koska jähmettyminen vapauttaa juuri sen energian, jonka aine luovuttaa ympäristöön: koko vapautuva energia kuluu ympäristön häviöihin.
+**Järkevyys:** Jähmettyminen kestää $27{,}7\,\text{min}$, selvästi kauemmin kuin nesteen $9{,}8\,\text{K}$:n jäähtyminen $3\,\text{min}$:ssa. Vertailu: jos sama energia $19{,}9\,\text{kJ}$ poistuisi nesteestä, sen lämpötila laskisi $\dfrac{19\,910\,\text{J}}{2200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}100\,\text{kg}} \approx 90\,\text{K}$, joten jähmettymisessä vapautuu paljon energiaa. Tasanteella lämpötila ei laske, koska jähmettyminen vapauttaa juuri sen energian, jonka aine luovuttaa ympäristöön: kaikki vapautuva energia siirtyy ympäristöön.
 
 ## fy3-7-L3-05
 **Annettu:** maito $M = 0{,}300\,\text{kg}$, $T_0 = 20{,}0\,{}^\circ\text{C}$, loppulämpötila $T = 65{,}0\,{}^\circ\text{C}$; höyry $100\,{}^\circ\text{C}$:ssa; ei lämpöhäviöitä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -384,7 +384,7 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 **Kaava:** $Q = rm$
 **Muunnokset:** $m = 5{,}0\,\text{g} = 0{,}0050\,\text{kg}$, jotta yksiköt sopivat yhteen taulukon arvon $\text{kJ}/\text{kg}$ kanssa.
 **Sijoitus:** $Q = 840\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}0050\,\text{kg} = 4{,}2\,\text{kJ}$
-**Vastaus:** $4{,}2\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiedossa $5{,}0\,\text{g}$. Taulukon arvo on etanolin kiehumispisteessä $78{,}4\,{}^\circ\text{C}$, ja iholla haihtuessa todellinen arvo on hieman suurempi; tässä käytetään taulukon arvoa. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $4{,}2\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiedossa $5{,}0\,\text{g}$. Taulukon arvo on etanolin kiehumispisteessä $78{,}4\,{}^\circ\text{C}$, ja iholla haihtuessa todellinen arvo on hieman suurempi; tässä käytetään taulukon arvoa. Vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Saman vesimäärän höyrystämiseen tarvittaisiin $2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}0050\,\text{kg} \approx 11\,\text{kJ}$. Etanolin höyrystymislämpö on pienempi kuin veden, joten tulos $4{,}2\,\text{kJ} < 11\,\text{kJ}$ on järkevä.
 
 ## fy3-7-L1-10
@@ -422,7 +422,7 @@ $$
 **Annettu:** aineistosta (PhET-simulaatio) hiukkasten liike ja järjestys kiinteässä aineessa, nesteessä ja kaasussa sekä rakenteen muuttuminen lämmitettäessä; tehtävästä jään massa $m = 0{,}20\,\text{kg}$, jää sulamispisteessä $0\,{}^\circ\text{C}$ ja tehtävässä annettu ominaissulamislämpö $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** a) hiukkasten liikkeen ja järjestyksen vertailu kolmessa olomuodossa; b) miksi lämpötila ei nouse olomuodon muutoksen aikana; c) sulattamiseen tarvittava energia $Q$ kilojouleina; d) mitä yksinkertainen hiukkasmalli kuvaa hyvin ja mitä ei
 **Periaate:** Hiukkasmallissa lämpötila kuvaa hiukkasten lämpöliikkeen keskimääräistä liike-energiaa, ja hiukkasten välisiin vuorovaikutuksiin liittyy vuorovaikutusenergiaa. Kun puhdas aine sulaa vakiopaineessa, sen lämpötila pysyy sulamispisteessä, joten lämpötilan muutosta ei ole ja tarvittava lämpömäärä on $Q = sm$.
-**Mallivastaus a):** Kiinteässä aineessa hiukkaset ovat lähellä toisiaan säännöllisessä järjestyksessä ja värähtelevät paikoillaan. Nesteessä hiukkaset ovat yhä lähellä toisiaan, mutta ne liikkuvat toistensa ohi eikä pysyvää järjestystä ole. Kaasussa hiukkaset ovat kaukana toisistaan, liikkuvat nopeasti ja vapaasti ja täyttävät koko säiliön. Järjestys siis vähenee ja liike vapautuu järjestyksessä kiinteä, neste, kaasu.
+**Mallivastaus a):** Kiinteässä aineessa hiukkaset ovat lähellä toisiaan säännöllisessä järjestyksessä ja värähtelevät paikoillaan. Nesteessä hiukkaset ovat yhä lähellä toisiaan, mutta ne liikkuvat toistensa ohi eikä pysyvää järjestystä ole. Kaasussa hiukkaset ovat kaukana toisistaan, liikkuvat nopeasti ja vapaasti ja täyttävät koko säiliön. Järjestys siis vähenee ja liike vapautuu, kun kiinteä aine muuttuu nesteeksi ja neste kaasuksi.
 **Mallivastaus b):** Sulamisen ja höyrystymisen aikana aineeseen siirtyvä energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa.
 
 Simulaatiossa tämä näkyy niin, että lämmitettäessä kiinteän aineen säännöllinen rakenne hajoaa. Hiukkasten keskimääräinen liike-energia ei tänä aikana kasva, joten lämpötila pysyy sulamispisteessä, kunnes kaikki aine on sulanut. Molekyylien sisäiset kemialliset sidokset eivät katkea.
@@ -445,7 +445,7 @@ Malli jättää kuvaamatta määrät: siitä ei saa energiaa jouleina eikä omin
 Mallissa on vain pieni määrä hiukkasia tasokuvassa ja yksinkertainen vetovoima niiden välillä, kun oikeassa jääpalassa hiukkasia on valtavan paljon kolmessa ulottuvuudessa. Siksi malli ei myöskään selitä veden erityispiirteitä, kuten sitä, että jää on harvempaa kuin vesi.
 
 Malli sopii siis ilmiön selittämiseen, mutta ei lukuarvojen ennustamiseen.
-**Järkevyys:** Sama energia lämmittäisi sulaneen $0{,}20\,\text{kg}$:n vesimäärän lämpötilaa ($c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$) määrän
+**Järkevyys:** Sama energia nostaisi sulaneen $0{,}20\,\text{kg}$:n vesimäärän lämpötilaa ($c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$) näin paljon:
 
 $$\begin{aligned}
 \Delta T &= \dfrac{Q}{cm} \\

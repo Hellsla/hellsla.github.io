@@ -27,7 +27,7 @@ Se on lämpösäteilyä. Säteily ei tarvitse väliainetta, mutta johtuminen ja 
 ```
 
 ### Rakennuksen lämpöhäviöt
-Talon lämmitysenergiasta suuri osa kuluu siihen, että lämpö johtuu seinien, katon, ikkunoiden ja lattian läpi ulos. Rakennusosan lämmöneristävyyttä kuvaa U-arvo eli lämmönläpäisykerroin, joka kertoo, kuinka monta wattia lämpötehoa siirtyy yhden neliömetrin läpi, kun sisä- ja ulkolämpötilan ero on yksi kelvin. Mitä pienempi U-arvo, sitä paremmin rakenne eristää. Nykyaikaisen seinän U-arvo on noin $0{,}17\,\text{W/(m}^2\text{}\cdot\text{K)}$, mutta hyvänkin ikkunan noin $1{,}0\,\text{W/(m}^2\text{}\cdot\text{K)}$, joten pieni ikkuna päästää läpi yhtä paljon lämpöä kuin moninkertainen ala seinää. Hyvä eristys säästää energiaa ja vähentää lämmityksen päästöjä.
+Talon lämmitysenergiasta suuri osa kuluu siihen, että lämpö johtuu seinien, katon, ikkunoiden ja lattian läpi ulos. Rakennusosan lämmöneristävyyttä kuvaa U-arvo eli lämmönläpäisykerroin, joka kertoo, kuinka monta wattia lämpötehoa siirtyy yhden neliömetrin läpi, kun sisä- ja ulkolämpötilan ero on yksi kelvin. Mitä pienempi U-arvo, sitä paremmin rakenne eristää. Nykyaikaisen seinän U-arvo on noin $0{,}17\,\text{W/(m}^2\text{}\cdot\text{K)}$, mutta hyvänkin ikkunan noin $1{,}0\,\text{W/(m}^2\text{}\cdot\text{K)}$, joten pieni ikkuna päästää läpi yhtä paljon lämpöä kuin pinta-alaltaan moninkertainen seinä. Hyvä eristys säästää energiaa ja vähentää lämmityksen päästöjä.
 
 ```pysahdy
 Seinän U-arvo on $0{,}17\,\text{W/(m}^2\text{}\cdot\text{K)}$ ja ikkunan $1{,}0\,\text{W/(m}^2\text{}\cdot\text{K)}$. Kumpi eristää paremmin, ja miksi?
@@ -39,7 +39,7 @@ Seinä eristää paremmin, koska sen U-arvo on pienempi. Sen läpi siirtyy vähe
 Kappaleen lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee. Tätä sanotaan energiatasapainoksi. Maapallo saa energiaa Auringon säteilynä, josta noin $30\,\%$ heijastuu suoraan takaisin avaruuteen pilvistä, jäästä ja vaaleista pinnoista. Loppu imeytyy, ja maapallo säteilee saman tehon pois pitkäaaltoisena lämpösäteilynä. Ilman kasvihuoneilmiötä yksinkertainen säteilytasapainomalli antaa Maan efektiiviseksi säteilylämpötilaksi noin $-18\,{}^\circ\text{C}$; maanpinnan mitattu keskilämpötila on noin $+15\,{}^\circ\text{C}$.
 
 ### Kasvihuoneilmiö
-Ilmakehän vesihöyry, hiilidioksidi ja metaani päästävät auringonvalon pääosin läpi, vaikka noin viidesosa siitä imeytyy ilmakehään. Ne imevät maanpinnan lähettämää lämpösäteilyä ja säteilevät osan siitä takaisin alas. Maanpinta saa siksi enemmän energiaa kuin pelkästä Auringosta, ja tasapaino asettuu noin $+15\,{}^\circ\text{C}$:een. Tätä sanotaan kasvihuoneilmiöksi, ja se vastaa alun kysymykseen.
+Ilmakehän vesihöyry, hiilidioksidi ja metaani päästävät auringonvalon pääosin läpi, vaikka noin viidesosa siitä imeytyy ilmakehään. Ne imevät maanpinnan lähettämää lämpösäteilyä ja säteilevät osan siitä takaisin alas. Maanpinta saa siksi enemmän energiaa kuin pelkästä Auringosta, ja tasapaino asettuu noin $+15\,{}^\circ\text{C}$:seen. Tätä sanotaan kasvihuoneilmiöksi, ja se vastaa alun kysymykseen.
 
 <svg data-fig="energy-balance" viewBox="0 0 600 340" role="img" aria-label="Maapallon energiatasapaino, periaatekuva. Auringosta tuleva säteily kulkee ilmakehän läpi maanpintaan; osa siitä heijastuu takaisin avaruuteen. Maanpinta säteilee lämpösäteilyä ylöspäin, ja ilmakehän kasvihuonekaasut säteilevät osan siitä takaisin alas." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-12-energy-balance.webp" x="-2.5" y="-2.5" width="603" height="353" preserveAspectRatio="none"/>
@@ -81,7 +81,7 @@ missä $P$ on lämpöteho (W), $U$ rakennusosan U-arvo (W/(m²·K)), $A$ pinta-a
 
 
 ## Esimerkki
-Omakotitalon seinien pinta-ala on $120\,\text{m}^2$ ja U-arvo $0{,}17\,\text{W/(m}^2\text{}\cdot\text{K)}$, ja ikkunoiden pinta-ala on $20{,}0\,\text{m}^2$ ja U-arvo $1{,}0\,\text{W/(m}^2\text{}\cdot\text{K)}$. Sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$. Kuinka suuri lämpöteho johtuu seinien ja ikkunoiden läpi, ja kuinka paljon energiaa se siirtää vuorokaudessa?
+Omakotitalon seinien pinta-ala on $120\,\text{m}^2$ ja U-arvo $0{,}17\,\text{W/(m}^2\text{}\cdot\text{K)}$, ja ikkunoiden pinta-ala on $20{,}0\,\text{m}^2$ ja U-arvo $1{,}0\,\text{W/(m}^2\text{}\cdot\text{K)}$. Sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$. Kuinka suuri lämpöteho johtuu seinien ja ikkunoiden läpi, ja kuinka paljon energiaa niiden läpi siirtyy vuorokaudessa?
 
 <!-- vaihe -->
 

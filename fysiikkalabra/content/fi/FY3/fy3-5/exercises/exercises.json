@@ -45,7 +45,7 @@
       "id": "fy3-5-L1-06",
       "level": 1,
       "core": true,
-      "text": "Kahvikuppi ja iso kattila ovat täynnä vettä, jonka lämpötila on kummassakin $60\\,{}^\\circ\\text{C}$. Kattilassa vettä on kymmenen kertaa enemmän kuin kupissa. Mikä väite vesien sisäenergiasta on oikein?",
+      "text": "Kahvikuppi ja iso kattila ovat täynnä vettä, jonka lämpötila on kummassakin $60\\,{}^\\circ\\text{C}$. Kattilassa on kymmenen kertaa niin paljon vettä kuin kupissa. Mikä väite vesien sisäenergiasta on oikein?",
       "kind": [
         "concept"
       ],
@@ -158,7 +158,7 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     }
   ],
@@ -209,7 +209,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "data": {
-        "caption": "Kaasun lämpö ja työ kierron vaiheissa",
+        "caption": "Kaasuun siirtynyt lämpömäärä ja kaasuun tehty työ kierron vaiheissa",
         "columns": [
           "Vaihe",
           "$Q\\,(\\text{J})$",
@@ -295,7 +295,7 @@
     {
       "id": "fy3-5-L2-08",
       "level": 2,
-      "text": "Pumpun mäntä puristaa sylinterissä olevaa ilmaa. Kuvaajassa on männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona. Mäntää painetaan niin nopeasti, ettei lämpöä ehdi siirtyä ilmaan eikä pois.\n\nKuinka paljon ilman sisäenergia kasvaa puristuksessa? Lue tarvittavat arvot kuvaajasta.",
+      "text": "Pumpun mäntä puristaa sylinterissä olevaa ilmaa. Kuvaajassa on männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona. Mäntää painetaan niin nopeasti, ettei lämpöä ehdi siirtyä ilmaan eikä siitä pois.\n\nKuinka paljon ilman sisäenergia kasvaa puristuksessa? Lue tarvittavat arvot kuvaajasta.",
       "figure": "fy3-5/piston-force",
       "answer": 60,
       "unit": "J",
@@ -322,7 +322,7 @@
     {
       "id": "fy3-5-L3-03",
       "level": 3,
-      "text": "Sylinterissä oleva kaasu viedään kahdella eri tavalla samasta alkulämpötilasta samaan loppulämpötilaan; kaasun määrä ei muutu. Kaasua voi pitää ideaalikaasuna, jonka hiukkasten välisten vuorovaikutusten energia on merkityksettömän pieni.\n\nTavassa A kaasuun siirtyy lämpömäärä $400\\,\\text{J}$, ja kaasu tekee ympäristöön työn $150\\,\\text{J}$. Tavassa B kaasu tekee ympäristöön työn $60\\,\\text{J}$.\n\nKuinka suuri lämpömäärä kaasuun siirtyy tavassa B? Perustele, miksi kaasun sisäenergian muutos on molemmissa tavoissa sama.",
+      "text": "Sylinterissä oleva kaasu viedään kahdella eri tavalla samasta alkulämpötilasta samaan loppulämpötilaan; kaasun määrä ei muutu. Kaasua voi pitää ideaalikaasuna, jonka hiukkasten välisten vuorovaikutusten energia on merkityksettömän pieni.\n\nTavassa A kaasuun siirtyy lämpömäärä $400\\,\\text{J}$, ja kaasu tekee ympäristöön työn $150\\,\\text{J}$. Tavassa B kaasu tekee ympäristöön työn $60\\,\\text{J}$.\n\nKuinka suuri lämpömäärä kaasuun siirtyy tavassa B? Perustele, miksi kaasun sisäenergian muutos on molemmilla tavoilla sama.",
       "answer": 310,
       "unit": "J",
       "tolerance": 0.02
@@ -330,7 +330,7 @@
     {
       "id": "fy3-5-L3-04",
       "level": 3,
-      "text": "Pyöräpumpun sylinterin mäntää työnnetään nopeasti $0{,}20\\,\\text{m}$:n matka, ja pumpun ilma puristuu. Taulukossa on esimerkkiaineistona männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona; voima kasvaa, koska puristuva ilma vastustaa yhä enemmän. Nopeassa puristuksessa lämpöä ei ehdi siirtyä ympäristöön, joten $Q = 0$.\n\na) Laske männän ilmaan tekemä työ $W$ puolisuunnikassäännöllä: jakovälit ovat yhtä pitkät, ja työ on pinta-ala, joka jää voiman ja matkan koordinaatistossa pisteet yhdistävän murtoviivan alle.\n\nb) Kuinka paljon ilman sisäenergia kasvaa nopeassa puristuksessa?\n\nc) Sama mäntä työnnetään nyt hitaasti samaan loppuasentoon niin, että ilman lämpötila pysyy huoneen lämpötilassa; ilmaa voi pitää ideaalikaasuna. Hitaassa puristuksessa mäntä tekee ilmaan työn $14{,}0\\,\\text{J}$. Kuinka suuri lämpömäärä $Q$ ilmaan siirtyy, ja miksi ilman lämpötila nousee vain nopeassa puristuksessa?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Pyöräpumpun sylinterin mäntää työnnetään nopeasti $0{,}20\\,\\text{m}$:n matka, ja pumpun ilma puristuu. Taulukossa on esimerkkiaineistona männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona; voima kasvaa, koska puristuva ilma vastustaa yhä enemmän. Nopeassa puristuksessa lämpöä ei ehdi siirtyä ympäristöön, joten $Q = 0$.\n\na) Laske männän ilmaan tekemä työ $W$ puolisuunnikassäännöllä. Jakovälit ovat yhtä pitkät. Työ on se pinta-ala, joka jää voiman ja matkan koordinaatistossa pisteet yhdistävän murtoviivan alle.\n\nb) Kuinka paljon ilman sisäenergia kasvaa nopeassa puristuksessa?\n\nc) Sama mäntä työnnetään nyt hitaasti samaan loppuasentoon niin, että ilman lämpötila pysyy huoneen lämpötilassa; ilmaa voi pitää ideaalikaasuna. Hitaassa puristuksessa mäntä tekee ilmaan työn $14{,}0\\,\\text{J}$. Kuinka suuri lämpömäärä $Q$ ilmaan siirtyy, ja miksi ilman lämpötila nousee vain nopeassa puristuksessa?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "data",
         "model",
@@ -376,7 +376,7 @@
     {
       "id": "fy3-5-L3-05",
       "level": 3,
-      "text": "Vedenkeittimen vastukselle menevä sähköenergia $E_\\text{v}$ mitataan energiamittarilla, ja veden sisäenergian kasvu $\\Delta U$ on laskettu lämpötilan noususta. Taulukossa on esimerkkiaineistona mittaukset eri ajanhetkillä; vastus siirtää veteen energiaa lämpönä, ja vettä ei sekoiteta eikä siihen tehdä työtä. Oletetaan, että vastuksen ja keittimen rungon oma lämpeneminen on merkityksetön. Aineiston mukaan energia ei näytä säilyvän.\n\na) Laske vastuksen keskimääräinen teho $P$ koko mittauksen ajalta.\n\nb) Laske, kuinka suuri lämpömäärä $Q_\\text{ulos}$ on siirtynyt vedestä ympäristöön ajanhetkellä $120\\,\\text{s}$, ja kuinka monta prosenttia vastuksen energiasta se on.\n\nc) Selitä energian säilymisen avulla, mihin ”puuttuva” energia on mennyt ja miksi ensimmäinen pääsääntö $\\Delta U = Q + W$ on aineistossa silti voimassa. Perustele taulukon avulla, että kertynyt häviö kasvaa ajan mukana.\n\nVastauslaatikkoon tulee kohdan b) lämpömäärä $Q_\\text{ulos}$ kilojouleina.",
+      "text": "Vedenkeittimen vastukselle menevä sähköenergia $E_\\text{v}$ mitataan energiamittarilla, ja veden sisäenergian kasvu $\\Delta U$ on laskettu lämpötilan noususta. Taulukossa on esimerkkiaineistona mittaukset eri ajanhetkillä; vastus siirtää veteen energiaa lämpönä, ja vettä ei sekoiteta eikä siihen tehdä työtä. Oletetaan, että vastuksen ja keittimen rungon oma lämpeneminen on merkityksetön. Aineiston mukaan energia ei näytä säilyvän.\n\na) Laske vastuksen keskimääräinen teho $P$ koko mittauksen ajalta.\n\nb) Laske, kuinka suuri lämpömäärä $Q_\\text{ulos}$ on siirtynyt vedestä ympäristöön ajanhetkeen $120\\,\\text{s}$ mennessä, ja kuinka monta prosenttia vastuksen energiasta se on.\n\nc) Selitä energian säilymisen avulla, mihin ”puuttuva” energia on mennyt ja miksi ensimmäinen pääsääntö $\\Delta U = Q + W$ on aineistossa silti voimassa. Perustele taulukon avulla, että kertynyt häviö kasvaa ajan mukana.\n\nVastauslaatikkoon tulee kohdan b) lämpömäärä $Q_\\text{ulos}$ kilojouleina.",
       "kind": [
         "data",
         "model",

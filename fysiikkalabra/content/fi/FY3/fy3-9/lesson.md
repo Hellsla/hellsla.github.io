@@ -27,7 +27,7 @@ Kaasun tilavuus pienennetään kolmasosaan, ja lämpötila pysyy samana. Mitä p
 Paine kolminkertaistuu, koska tulo $pV$ pysyy vakiona.
 ```
 
-Boylen laki pätee hyvin ilmaan ja muihin kaasuihin tavallisissa paineissa ja lämpötiloissa. Kaasun määrän täytyy pysyä samana, eikä kaasua saa päästä vuotamaan pois tai tulemaan lisää. Paineena käytetään kaasun kokonaispainetta eikä mittarin näyttämää ylipainetta.
+Boylen laki pätee hyvin ilmaan ja muihin kaasuihin tavallisissa paineissa ja lämpötiloissa. Kaasun määrän täytyy pysyä samana: kaasua ei saa vuotaa pois eikä tulla lisää. Paineena käytetään kaasun kokonaispainetta eikä mittarin näyttämää ylipainetta.
 
 Boylen laki voidaan todentaa kokeellisesti. Ruiskuun suljetaan ilmaa, ja ruisku liitetään painemittariin. Mäntää painetaan vaiheittain, ja jokaisella tilavuudella luetaan paine. Mittaus tehdään hitaasti, jotta ilman lämpötila ehtii palata huoneenlämpöön. Kun tulokset piirretään $(V, p)$-koordinaatistoon, pisteet asettuvat laskevalle kaarelle, josta on vaikea nähdä, onko kyse juuri kääntäen verrannollisuudesta. Siksi taulukkoon lasketaan uusi sarake $1/V$ ja piirretään $p$ $1/V$:n funktiona. Jos laki pätee, pisteet asettuvat mittausepävarmuuden rajoissa origon kautta kulkevalle suoralle, jonka kulmakerroin on vakio $pV$. Kokeile simulaatiossa: tallenna mittauksia eri tilavuuksilla ja valitse ”Piirrä p 1/V:n funktiona”.
 
@@ -56,7 +56,7 @@ Paine kasvaa, koska tilavuus on vakio ja hiukkaset liikkuvat nopeammin.
 <figure class="unit-photo"><img src="pics/fy3/barrel-balloon.webp" alt="Tutkijat täyttävät suurta läpinäkyvää kaasupalloa lumisella tasangolla aurinkoisena päivänä."><figcaption>NASAn BARREL-tutkimuspallon täyttö Etelämantereella. Heliumia laitetaan vain pallon yläosaan, koska kaasu laajenee, kun ulkoilman paine pienenee pallon noustessa.</figcaption></figure>
 
 ## Kaava: Boylen laki ja kaasun tilanmuutokset
-Isotermisessä tilanmuutoksessa eli Boylen lain mukaan
+Boylen lain mukaan isotermisessä tilanmuutoksessa on
 ```latex
 p_1 V_1 = p_2 V_2
 ```
@@ -240,9 +240,9 @@ missä $T$ on kelvinlämpötila ja $\theta$ celsiuslämpötila; laskuissa riitt�
 </svg>
 
 ```pysahdy
-Kaasun lämpötila nousee vakiotilavuudessa $20\,{}^\circ\text{C}$:sta $40\,{}^\circ\text{C}$:een. Kaksinkertaistuuko paine?
+Kaasun lämpötila nousee vakiotilavuudessa $20\,{}^\circ\text{C}$:sta $40\,{}^\circ\text{C}$:seen. Kaksinkertaistuuko paine?
 ---
-Ei. Kelvineinä lämpötila nousee $293\,\text{K}$:sta $313\,\text{K}$:iin, joten paine kasvaa vain tekijällä $313/293 \approx 1{,}07$.
+Ei. Kelvineinä lämpötila nousee $293\,\text{K}$:stä $313\,\text{K}$:iin, joten paine kasvaa vain $313/293 \approx 1{,}07$-kertaiseksi.
 ```
 
 ## Esimerkki

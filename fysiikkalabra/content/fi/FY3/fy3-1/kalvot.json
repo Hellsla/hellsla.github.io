@@ -432,7 +432,7 @@
   {
    "type": "tilanne",
    "id": "yhteenveto",
-   "title": "Miksi Kuussa painaa vain kuudesosan?",
+   "title": "Miksi astronautti painaa Kuussa vain kuudesosan?",
    "box": "Yhteenveto",
    "cols": "c46",
    "left": [
@@ -444,7 +444,7 @@
      "p": "Massa pysyy samana."
     },
     {
-     "p": "Sama $m$, joten painojen suhde on sama kuin $g$:n suhde."
+     "p": "Massa $m$ on sama, joten painojen suhde on sama kuin $g$:n arvojen suhde."
     },
     {
      "p": "Kuun ja astronautin vuorovaikutus on heikompi: Kuun $g = 1{,}62\\,\\text{m/s}^2$."

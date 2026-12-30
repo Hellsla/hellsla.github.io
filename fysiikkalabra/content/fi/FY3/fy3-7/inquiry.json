@@ -19,7 +19,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: lämpömäärä ja teho",
-      "prompt": "Kattilassa on $0{,}40\\,\\text{kg}$ vettä. Levy antaa vedelle tehon $800\\,\\text{W}$, ja kaikki energia menee veteen. Kuinka kauan kestää, ennen kuin vesi on lämmennyt $10\\,\\text{K}$? Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+      "prompt": "Kattilassa on $0{,}40\\,\\text{kg}$ vettä. Levy lämmittää vettä $800\\,\\text{W}$:n teholla, ja kaikki energia siirtyy veteen. Kuinka kauan kestää, ennen kuin vesi on lämmennyt $10\\,\\text{K}$? Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.",
       "choices": [
         {
           "text": "$0{,}048\\,\\text{s}$",
@@ -32,7 +32,7 @@
         },
         {
           "text": "noin $17\\,\\text{kJ}$",
-          "feedback": "Laskit veden lämmittämiseen tarvittavan lämpömäärän, mutta kysyttiin aikaa. Levy antaa $800\\,\\text{J}$ joka sekunti, joten $16\\,760\\,\\text{J}$ kestää $t = Q/P \\approx 21\\,\\text{s}$."
+          "feedback": "Laskit veden lämmittämiseen tarvittavan lämpömäärän, mutta kysyttiin aikaa. Levy antaa $800\\,\\text{J}$ joka sekunti, joten $16\\,760\\,\\text{J}$:n siirtämiseen kuluu $t = Q/P \\approx 21\\,\\text{s}$."
         }
       ],
       "optional": true
@@ -67,7 +67,7 @@
           "feedback": "Lämpötila pysyy kyllä $100\\,{}^\\circ\\text{C}$:ssa, mutta kesto ei: taulukossa se putoaa $1130\\,\\text{s}$:sta $565\\,\\text{s}$:iin. Vesimäärän höyrystämiseen tarvitaan tietty energia, ja suurempi teho siirtää sen nopeammin, $t = Q/P$."
         },
         {
-          "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta kiehuminen kestää kaksi kertaa kauemmin, koska kaksinkertainen teho vaatii kaksinkertaisen energian.",
+          "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta kiehuminen kestää kaksi kertaa niin kauan, koska kaksinkertainen teho vaatii kaksinkertaisen energian.",
           "figure": "fy3-7/opt-double",
           "feedback": "Lämpötila pysyy kyllä $100\\,{}^\\circ\\text{C}$:ssa, mutta kesto ei kasva. Vesimäärän höyrystämiseen tarvittava energia $Q = rm$ ei riipu tehosta vaan vain vesimäärästä. Teho kertoo, kuinka nopeasti energia siirtyy, $t = Q/P$, joten suurempi teho lyhentää aikaa."
         }
@@ -78,7 +78,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: sulaminen ja kiehuminen",
-      "prompt": "Sama kuumennin ($1000\\,\\text{W}$) sulattaa jään ja myöhemmin kiehuttaa saman veden pois. Kuinka sulamisen ja kiehumisen kestot suhtautuvat toisiinsa, ja muuttuuko suhde, kun massa kaksinkertaistetaan $0{,}25\\,\\text{kg}$:sta $0{,}50\\,\\text{kg}$:aan?",
+      "prompt": "Sama kuumennin ($1000\\,\\text{W}$) sulattaa jään ja myöhemmin kiehuttaa saman veden pois. Vertaa sulamisen ja kiehumisen kestoja. Muuttuuko kestojen suhde, kun massa kaksinkertaistetaan $0{,}25\\,\\text{kg}$:sta $0{,}50\\,\\text{kg}$:aan?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -87,10 +87,10 @@
       "choices": [
         {
           "text": "Ne kestävät suunnilleen yhtä kauan, koska molemmat ovat olomuodon muutoksia.",
-          "feedback": "Mallin mukaan kiehuminen kestää noin seitsemän kertaa pidempään kuin sulaminen ($565\\,\\text{s}$ ja noin $84\\,\\text{s}$, kun $m = 0{,}25\\,\\text{kg}$). Sulamisessa hiukkaset pysyvät lähellä toisiaan ja vain niiden järjestys purkautuu, mutta höyrystymisessä ne etääntyvät kauas toisistaan, ja niiden välinen vuorovaikutusenergia kasvaa paljon enemmän kilogrammaa kohti."
+          "feedback": "Mallin mukaan kiehuminen kestää noin seitsemän kertaa niin kauan kuin sulaminen ($565\\,\\text{s}$ ja noin $84\\,\\text{s}$, kun $m = 0{,}25\\,\\text{kg}$). Sulamisessa hiukkaset pysyvät lähellä toisiaan ja vain niiden järjestys purkautuu, mutta höyrystymisessä ne etääntyvät kauas toisistaan, ja niiden välinen vuorovaikutusenergia kasvaa paljon enemmän kilogrammaa kohti."
         },
         {
-          "text": "Kiehuminen kestää noin seitsemän kertaa pidempään, ja suhde on sama kummallakin massalla.",
+          "text": "Kiehuminen kestää noin seitsemän kertaa niin kauan kuin sulaminen, ja suhde on sama kummallakin massalla.",
           "correct": true,
           "feedback": "Mallissa käy juuri näin: $0{,}25\\,\\text{kg}$:lla kestot ovat noin $84\\,\\text{s}$ ja $565\\,\\text{s}$, $0{,}50\\,\\text{kg}$:lla $167\\,\\text{s}$ ja $1130\\,\\text{s}$. Kumpikin kesto kaksinkertaistuu massan mukana, joten suhde pysyy noin 6,8:ssa. Jokainen kilogramma tarvitsee sulaakseen ja höyrystyäkseen aina saman energian."
         },
@@ -111,7 +111,7 @@
       "type": "choice",
       "layout": "models",
       "title": "Ennuste 3: miksi lämpötila ei nouse?",
-      "prompt": "Sulamisen aikana jään ja veden seoksen lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa, vaikka kuumennin toimii koko ajan. Kolme opiskelijaa selittää ilmiön. Kenen selitys sopii siihen, että vakio-osan kesto kasvaa massan mukana?",
+      "prompt": "Sulamisen aikana jään ja veden seoksen lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa, vaikka kuumennin toimii koko ajan. Kolme opiskelijaa selittää ilmiön. Kenen selitys sopii siihen, että vaakasuoran osan kesto kasvaa massan mukana?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -125,11 +125,11 @@
         {
           "text": "Bea: Energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa, joten hiukkasten keskimääräinen liike-energia ei kasva eikä lämpötila nouse.",
           "correct": true,
-          "feedback": "Tämä selitys sopii havaintoihin: lämpötila pysähtyy aina sulamispisteeseen, ja vakio-osan kesto on suoraan verrannollinen massaan, koska jokaisen kilogramman sulaminen kasvattaa hiukkasten välistä vuorovaikutusenergiaa yhtä paljon. Simulaation malli on rakennettu tämän selityksen varaan, joten se ei yksin todista sitä; ratkaisevaa on, että selitys ennustaa vakio-osan pituuden oikein. Vesimolekyylit pysyvät ehjinä: muuttuvat vain molekyylien väliset vuorovaikutukset, eivät molekyylien sisäiset kemialliset sidokset."
+          "feedback": "Tämä selitys sopii havaintoihin: lämpötila pysähtyy aina sulamispisteeseen, ja vaakasuoran osan kesto on suoraan verrannollinen massaan, koska jokaisen kilogramman sulaminen kasvattaa hiukkasten välistä vuorovaikutusenergiaa yhtä paljon. Simulaation malli on rakennettu tämän selityksen varaan, joten se ei yksin todista sitä; ratkaisevaa on, että selitys ennustaa vaakasuoran osan pituuden oikein. Vesimolekyylit pysyvät ehjinä: muuttuvat vain molekyylien väliset vuorovaikutukset, eivät molekyylien sisäiset kemialliset sidokset."
         },
         {
           "text": "Cem: Hiukkasten liike nopeutuu koko ajan, mutta lämpömittari ei ehdi reagoida ennen kuin jää on sulanut.",
-          "feedback": "Lämpömittarin viive on sekunteja, mutta sulaminen kestää minuutteja, ja vakio-osa on sitä pidempi, mitä enemmän jäätä on. Viive ei selitä kumpaakaan. Lisäksi lämpötila kuvaa hiukkasten liikettä: jos liike nopeutuisi, lämpötila nousisi. Vaakasuoran osan aikana siirtyvä energia kasvattaa hiukkasten välistä vuorovaikutusenergiaa."
+          "feedback": "Lämpömittarin viive on sekunteja, mutta sulaminen kestää minuutteja, ja vaakasuora osa on sitä pidempi, mitä enemmän jäätä on. Viive ei selitä kumpaakaan. Lisäksi lämpötila kuvaa hiukkasten liikettä: jos liike nopeutuisi, lämpötila nousisi. Vaakasuoran osan aikana siirtyvä energia kasvattaa hiukkasten välistä vuorovaikutusenergiaa."
         }
       ]
     },
@@ -139,14 +139,14 @@
       "type": "sim",
       "text": "Simulaatiossa jäätä lämmitetään $-20\\,{}^\\circ\\text{C}$:sta vakioteholla normaalissa ilmanpaineessa, kunnes se on 130-asteista höyryä.",
       "howto": "Paina *Lämmitä* ja seuraa $(t, T)$-kuvaajaa: missä kohdissa lämpötila nousee ja missä se pysyy paikallaan?",
-      "model": "Malli olettaa, että kaikki kuumentimen energia siirtyy aineeseen ja paine pysyy normaalissa ilmanpaineessa $p = 101\\,\\text{kPa}$. Astiaa sulkee kevyt, vapaasti liikkuva mäntä, eikä höyry poistu astiasta vaan laajenee männän alla. Kuvassa mäntä pysyy paikallaan, vaikka oikeasti se nousisi korkealle: höyryn tilavuus on noin 1700-kertainen veteen verrattuna. Normaalissa ilmanpaineessa vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa, ja höyryn lämpenemiseen käytetään vakiopaineen ominaislämpökapasiteettia $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Avoimessa kattilassa höyry karkaisi eikä lämpenisi $130\\,{}^\\circ\\text{C}$:seen. Suljetussa jäykässä astiassa paine kasvaisi höyryn muodostuessa, kiehumislämpötila nousisi, eikä käyrässä olisi vaakasuoraa osaa tasan $100\\,{}^\\circ\\text{C}$:ssa. Ruudun arvot ovat mallin laskemia, eivät mittauksia oikeasta astiasta."
+      "model": "Malli olettaa, että kaikki kuumentimen energia siirtyy aineeseen ja paine pysyy normaalissa ilmanpaineessa $p = 101\\,\\text{kPa}$. Astian sulkee kevyt, vapaasti liikkuva mäntä, eikä höyry poistu astiasta vaan laajenee männän alla. Kuvassa mäntä pysyy paikallaan, vaikka oikeasti se nousisi korkealle: höyryn tilavuus on noin 1700-kertainen veteen verrattuna. Normaalissa ilmanpaineessa vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa, ja höyryn lämpenemiseen käytetään vakiopaineen ominaislämpökapasiteettia $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Avoimessa kattilassa höyry karkaisi eikä lämpenisi $130\\,{}^\\circ\\text{C}$:seen. Suljetussa jäykässä astiassa paine kasvaisi höyryn muodostuessa, kiehumislämpötila nousisi, eikä käyrässä olisi vaakasuoraa osaa tasan $100\\,{}^\\circ\\text{C}$:ssa. Ruudun arvot ovat mallin laskemia, eivät mittauksia oikeasta astiasta."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain teho muuttuu",
-      "intro": "Testaa ennuste 1. Massa on lukittu $0{,}50\\,\\text{kg}$:aan; muuta vain tehoa. Kirjaa sulamisen ja kiehumisen kestot ainakin kahdella teholla, esimerkiksi $1000\\,\\text{W}$ ja $2000\\,\\text{W}$. Kestot ovat mallin laskemia ($t = Q/P$) ja näkyvät heti. Paina kummallakin teholla myös *Lämmitä* ja katso, millä lämpötilalla kuvaajan pitkä vaakasuora osa on.",
+      "intro": "Testaa ennuste 1. Massa on lukittu $0{,}50\\,\\text{kg}$:aan; muuta vain tehoa. Kirjaa sulamisen ja kiehumisen kestot ainakin kahdella teholla, esimerkiksi $1000\\,\\text{W}$ ja $2000\\,\\text{W}$. Kestot ovat mallin laskemia ($t = Q/P$) ja näkyvät heti. Paina kummallakin teholla myös *Lämmitä* ja katso, missä lämpötilassa kuvaajan pitkä vaakasuora osa on.",
       "initial": {
         "m": 0.5,
         "P": 1000
@@ -180,7 +180,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vain massa muuttuu",
-      "intro": "Testaa ennusteet 2 ja 3. Teho on lukittu $1000\\,\\text{W}$:iin; muuta vain massaa. Kirjaa kestot ainakin kahdella massalla, esimerkiksi $0{,}25\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$, ja vertaa kiehumisen kestoa sulamisen kestoon. Lämmitä kerran ja katso, missä vaiheessa astiassa on yhtä aikaa kahta olomuotoa.",
+      "intro": "Testaa ennusteet 2 ja 3. Teho on lukittu $1000\\,\\text{W}$:iin; muuta vain massaa. Kirjaa kestot ainakin kahdella massalla, esimerkiksi $0{,}25\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$, ja vertaa kiehumisen kestoa sulamisen kestoon. Paina kerran *Lämmitä* ja katso, missä vaiheissa astiassa on ainetta yhtä aikaa kahdessa olomuodossa.",
       "initial": {
         "m": 0.25,
         "P": 1000
@@ -218,8 +218,8 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Kirjoita kuvaajan ja taulukoidesi perusteella lyhyt johtopäätös. Millä lämpötilalla kiehumisen vaakasuora osa oli eri tehoilla? Miten sulamisen ja kiehumisen kestot riippuivat massasta ja tehosta, ja mitä se kertoo olomuodon muutokseen tarvittavasta energiasta? Kenen selitys ennusteessa 3 sopii tähän? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
-      "model": "Kiehumisen vaakasuora osa oli $100\\,{}^\\circ\\text{C}$:ssa kummallakin teholla; suurempi teho vain lyhensi sitä ($0{,}50\\,\\text{kg}$: $1130\\,\\text{s}$ teholla $1000\\,\\text{W}$ ja $565\\,\\text{s}$ teholla $2000\\,\\text{W}$). Kestot kaksinkertaistuivat massan mukana, joten tarvittava energia $Q = Pt$ on suoraan verrannollinen massaan: $Q = sm$ ja $Q = rm$. Kiehuminen kesti noin $6{,}8$ kertaa pidempään kuin sulaminen, koska $r/s \\approx 6{,}8$. Tasanteella lämpötila pysyy vakiona, joten hiukkasten keskimääräinen liike-energia ei kasva; siirtyvä energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa (Bean selitys). Höyrystyessä pieni osa energiasta kuluu myös työhön, kun höyry laajenee ja työntää mäntää. Simulaatio laskee kestot taulukkoarvoista $s$ ja $r$, joten se havainnollistaa mallia mutta ei mittaa niitä. Oikeassa kokeessa $r$ määritetään mittaamalla esimerkiksi kiehuvan veden massan pieneneminen vaa'alla.",
+      "prompt": "Kirjoita kuvaajan ja taulukoidesi perusteella lyhyt johtopäätös. Missä lämpötilassa kiehumisen vaakasuora osa oli eri tehoilla? Miten sulamisen ja kiehumisen kestot riippuivat massasta ja tehosta, ja mitä se kertoo olomuodon muutokseen tarvittavasta energiasta? Kenen selitys ennusteessa 3 sopii tähän? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "model": "Kiehumisen vaakasuora osa oli $100\\,{}^\\circ\\text{C}$:ssa kummallakin teholla; suurempi teho vain lyhensi sitä ($0{,}50\\,\\text{kg}$: $1130\\,\\text{s}$ teholla $1000\\,\\text{W}$ ja $565\\,\\text{s}$ teholla $2000\\,\\text{W}$). Kestot kaksinkertaistuivat massan mukana, joten tarvittava energia $Q = Pt$ on suoraan verrannollinen massaan: $Q = sm$ ja $Q = rm$. Kiehuminen kesti noin $6{,}8$ kertaa niin kauan kuin sulaminen, koska $r/s \\approx 6{,}8$. Tasanteella lämpötila pysyy vakiona, joten hiukkasten keskimääräinen liike-energia ei kasva; siirtyvä energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa (Bean selitys). Höyrystyessä pieni osa energiasta kuluu myös työhön, kun höyry laajenee ja työntää mäntää. Simulaatio laskee kestot taulukkoarvoista $s$ ja $r$, joten se havainnollistaa mallia mutta ei mittaa niitä. Oikeassa kokeessa $r$ määritetään mittaamalla esimerkiksi kiehuvan veden massan pieneneminen vaa'alla.",
       "criteria": [
         "Kerroin, että tasanne pysyi $100\\,{}^\\circ\\text{C}$:ssa tehosta riippumatta.",
         "Perustelin taulukon lukemilla, että energia on verrannollinen massaan.",
@@ -262,7 +262,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe",
-      "prompt": "Opiskelija laskee, kuinka suuri lämpömäärä tarvitaan sulattamaan $0{,}20\\,\\text{kg}$ 0-asteista jäätä 0-asteiseksi vedeksi: $$\\begin{aligned} Q &= cm\\Delta T \\\\ &= 2100\\,\\text{J/(kg}\\cdot\\text{K)} \\\\ &\\cdot 0{,}20\\,\\text{kg} \\cdot 0\\,\\text{K} \\\\ &= 0\\,\\text{J} \\end{aligned}$$. Hän päättelee, että jää sulaa ilman energiaa. Missä on virhe?",
+      "prompt": "Opiskelija laskee, kuinka suuri lämpömäärä tarvitaan, kun $0{,}20\\,\\text{kg}$ 0-asteista jäätä sulatetaan 0-asteiseksi vedeksi: $$\\begin{aligned} Q &= cm\\Delta T \\\\ &= 2100\\,\\text{J/(kg}\\cdot\\text{K)} \\\\ &\\cdot 0{,}20\\,\\text{kg} \\cdot 0\\,\\text{K} \\\\ &= 0\\,\\text{J} \\end{aligned}$$. Hän päättelee, että jää sulaa ilman energiaa. Missä on virhe?",
       "choices": [
         {
           "text": "Jään ominaislämpökapasiteetin tilalle pitäisi sijoittaa veden arvo $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.",
@@ -311,7 +311,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 yhdistää lämpenemisen ja olomuodon muutoksen. Käytä näitä arvoja, ellei tehtävä anna muuta: veden $c_\\text{v} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, jään ominaissulamislämpö $s = 334\\,\\text{kJ/kg}$ ja veden ominaishöyrystymislämpö $r = 2260\\,\\text{kJ/kg}$."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 3 tehtävissä yhdistetään lämpeneminen ja olomuodon muutos. Käytä näitä arvoja, ellei tehtävä anna muuta: veden $c_\\text{v} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, jään ominaissulamislämpö $s = 334\\,\\text{kJ/kg}$ ja veden ominaishöyrystymislämpö $r = 2260\\,\\text{kJ/kg}$."
     },
     {
       "id": "check-1",
@@ -358,7 +358,7 @@
         {
           "text": "Veden lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta vettä höyrystyy joka sekunti enemmän.",
           "correct": true,
-          "feedback": "Oikein. Höyrystymiseen kuluva energia on $Q = rm$, joten suurempi teho höyrystää saman ajassa suuremman massan. Lämpötila pysyy vakiona, kunnes vesi on kiehunut pois."
+          "feedback": "Oikein. Höyrystymiseen kuluva energia on $Q = rm$, joten suurempi teho höyrystää samassa ajassa suuremman massan. Lämpötila pysyy vakiona, kunnes vesi on kiehunut pois."
         },
         {
           "text": "Veden kiehuminen hidastuu, koska energiaa tulee enemmän kuin vesi ehtii ottaa vastaan.",
@@ -375,7 +375,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Lämpenemiskäyrä",
-      "prompt": "Kattilaa lämmitetään $1500\\,\\text{W}$:n kuumentimella, jonka energia siirtyy kokonaan veteen. Veden lämpenemiskäyrässä $(t, T)$ lämpötila on $100\\,{}^\\circ\\text{C}$:ssa vaakasuora hetkestä $t = 2{,}0\\,\\text{min}$ hetkeen $t = 17{,}0\\,\\text{min}$, jolloin kattila on tyhjä. Kuinka paljon vettä kiehui pois? Vastaa kilogrammoina.",
+      "prompt": "Kattilaa lämmitetään $1500\\,\\text{W}$:n kuumentimella, jonka energia siirtyy kokonaan veteen. Veden lämpenemiskäyrä $(t, T)$ on vaakasuora $100\\,{}^\\circ\\text{C}$:ssa hetkestä $t = 2{,}0\\,\\text{min}$ hetkeen $t = 17{,}0\\,\\text{min}$, jolloin kattila on tyhjä. Kuinka paljon vettä kiehui pois? Vastaa kilogrammoina.",
       "answer": 0.597,
       "unit": "kg",
       "tolerance": 0.02,
@@ -394,7 +394,7 @@
           "feedback": "Käytit ominaissulamislämpöä $334\\,\\text{kJ/kg}$. Vaakasuora osa $100\\,{}^\\circ\\text{C}$:ssa on kiehumista, joten tarvitaan $r = 2260\\,\\text{kJ/kg}$."
         }
       ],
-      "solution": "**Annettu:** kuumentimen teho $P = 1500\\,\\text{W}$, kaikki energia siirtyy veteen; lämpenemiskäyrän $(t, T)$ vaakasuora osa $100\\,{}^\\circ\\text{C}$:ssa on hetkestä $t_1 = 2{,}0\\,\\text{min}$ hetkeen $t_2 = 17{,}0\\,\\text{min}$; taulukosta $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** pois kiehuneen veden massa $m$ kilogrammoina\n\n**Periaate:** Vaakasuoralla osalla lämpötila ei muutu, vaikka energiaa siirtyy: vesi kiehuu ja muuttuu höyryksi. Silloin kaikki kuumentimen energia $Pt$ kuluu höyrystämiseen, $Q = rm$. Häviöitä ei ole, joten kaikki kuumentimen energia siirtyy veteen.\n\n**Kuvaajan lukeminen:** Vaakasuora osa alkaa kohdasta $t_1 = 2{,}0\\,\\text{min}$ ja päättyy kohtaan $t_2 = 17{,}0\\,\\text{min}$. Höyrystymisaika on näiden erotus $t = t_2 - t_1 = 15{,}0\\,\\text{min}$. Ensimmäiset $2{,}0\\,\\text{min}$ vesi vasta lämpenee, eikä niitä lasketa mukaan.\n\n**Kaava:** $Pt = rm$, josta\n\n$$m = \\frac{Pt}{r}$$\n\n**Muunnokset:** $t = 15{,}0\\,\\text{min} = 900\\,\\text{s}$ ja $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$, jolloin $\\text{W} \\cdot \\text{s} = \\text{J}$.\n\n**Sijoitus:** $m = \\dfrac{1500\\,\\text{W} \\cdot 900\\,\\text{s}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = \\dfrac{1\\,350\\,000\\,\\text{J}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = 0{,}597\\,\\text{kg}$\n\n**Vastaus:** $0{,}597\\,\\text{kg}$, kolme merkitsevää numeroa, koska aikojen erotus $15{,}0\\,\\text{min}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Arvio: $1{,}35\\,\\text{MJ}$ energiaa ja noin $2{,}3\\,\\text{MJ}$ yhtä kilogrammaa kohti antavat noin $0{,}6\\,\\text{kg}$. Vesi vei lämpenemiseen vain $2{,}0\\,\\text{min}$ eli $180\\,000\\,\\text{J}$, mikä riittäisi lämmittämään noin $\\dfrac{180\\,000\\,\\text{J}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{K}} \\approx 0{,}54\\,\\text{kg}$ vettä $20\\,{}^\\circ\\text{C}$:sta kiehumispisteeseen, eli samaa suuruusluokkaa kuin kattilan alkuperäinen vesimäärä. Höyrystäminen kesti yli seitsemän kertaa pidempään kuin lämmittäminen, koska $r$ on suuri."
+      "solution": "**Annettu:** kuumentimen teho $P = 1500\\,\\text{W}$, kaikki energia siirtyy veteen; lämpenemiskäyrän $(t, T)$ vaakasuora osa $100\\,{}^\\circ\\text{C}$:ssa on hetkestä $t_1 = 2{,}0\\,\\text{min}$ hetkeen $t_2 = 17{,}0\\,\\text{min}$; taulukosta $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** pois kiehuneen veden massa $m$ kilogrammoina\n\n**Periaate:** Vaakasuoralla osalla lämpötila ei muutu, vaikka energiaa siirtyy: vesi kiehuu ja muuttuu höyryksi. Silloin kaikki kuumentimen energia $Pt$ kuluu höyrystämiseen, $Q = rm$. Häviöitä ei ole, joten kaikki kuumentimen energia siirtyy veteen.\n\n**Kuvaajan lukeminen:** Vaakasuora osa alkaa kohdasta $t_1 = 2{,}0\\,\\text{min}$ ja päättyy kohtaan $t_2 = 17{,}0\\,\\text{min}$. Höyrystymisaika on näiden erotus $t = t_2 - t_1 = 15{,}0\\,\\text{min}$. Ensimmäiset $2{,}0\\,\\text{min}$ vesi vasta lämpenee, eikä niitä lasketa mukaan.\n\n**Kaava:** $Pt = rm$, josta\n\n$$m = \\frac{Pt}{r}$$\n\n**Muunnokset:** $t = 15{,}0\\,\\text{min} = 900\\,\\text{s}$ ja $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$, jolloin $\\text{W} \\cdot \\text{s} = \\text{J}$.\n\n**Sijoitus:** $m = \\dfrac{1500\\,\\text{W} \\cdot 900\\,\\text{s}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = \\dfrac{1\\,350\\,000\\,\\text{J}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = 0{,}597\\,\\text{kg}$\n\n**Vastaus:** $0{,}597\\,\\text{kg}$, kolme merkitsevää numeroa, koska aikojen erotus $15{,}0\\,\\text{min}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Arvio: $1{,}35\\,\\text{MJ}$ energiaa ja noin $2{,}3\\,\\text{MJ}$ yhtä kilogrammaa kohti antavat noin $0{,}6\\,\\text{kg}$. Veden lämpeneminen kesti vain $2{,}0\\,\\text{min}$. Siinä ajassa siirtyi $180\\,000\\,\\text{J}$, mikä riittäisi lämmittämään noin $\\dfrac{180\\,000\\,\\text{J}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{K}} \\approx 0{,}54\\,\\text{kg}$ vettä $20\\,{}^\\circ\\text{C}$:sta kiehumispisteeseen, eli samaa suuruusluokkaa kuin kattilan alkuperäinen vesimäärä. Höyrystäminen kesti yli seitsemän kertaa niin kauan kuin lämmittäminen, koska $r$ on suuri."
     },
     {
       "id": "check-3",
@@ -404,11 +404,11 @@
       "prompt": "Miksi 100-asteinen höyry polttaa ihoa pahemmin kuin sama massa 100-asteista vettä? Käytä selityksessä olomuodon muutosta ja energiaa.",
       "criteria": [
         "Sanon, että höyry tiivistyy iholla vedeksi ja luovuttaa silloin lämpömäärän $Q = rm$.",
-        "Sanon, että vesi luovuttaa vain jäähtyessään $Q = cm\\Delta T$, ja höyry luovuttaa tämän lisäksi tiivistymislämmön.",
+        "Sanon, että vesi luovuttaa energiaa vain jäähtyessään, $Q = cm\\Delta T$, mutta höyry luovuttaa lisäksi tiivistymislämmön.",
         "Vertaan suuruuksia: tiivistymislämpö on moninkertainen jäähtymisessä vapautuvaan lämpöön nähden.",
         "Käytän mikromallia: tiivistyessä molekyylit vetäytyvät lähelle toisiaan, niiden välinen vuorovaikutusenergia pienenee ja energia siirtyy iholle."
       ],
-      "model": "Kun höyry osuu iholle, se tiivistyy vedeksi. Tiivistyessä molekyylit sitoutuvat toisiinsa, ja höyrystämiseen sitoutunut energia vapautuu: $Q = rm$. Sen jälkeen syntynyt vesi jäähtyy ihon lämpötilaan kuten tavallinen kuuma vesi. Yksi gramma höyryä luovuttaa tiivistyessään $2260\\,\\text{J}$ ja jäähtyessään $100\\,{}^\\circ\\text{C}$:sta $37\\,{}^\\circ\\text{C}$:seen vielä noin $264\\,\\text{J}$, yhteensä noin $2{,}5\\,\\text{kJ}$. Sama gramma 100-asteista vettä luovuttaa vain jäähtymisen osuuden, noin $264\\,\\text{J}$, eli lähes kymmenen kertaa vähemmän.",
+      "model": "Kun höyry osuu iholle, se tiivistyy vedeksi. Tiivistyessä molekyylit sitoutuvat toisiinsa, ja höyrystymisessä sitoutunut energia vapautuu: $Q = rm$. Sen jälkeen syntynyt vesi jäähtyy ihon lämpötilaan kuten tavallinen kuuma vesi. Yksi gramma höyryä luovuttaa tiivistyessään $2260\\,\\text{J}$ ja jäähtyessään $100\\,{}^\\circ\\text{C}$:sta $37\\,{}^\\circ\\text{C}$:seen vielä noin $264\\,\\text{J}$, yhteensä noin $2{,}5\\,\\text{kJ}$. Sama gramma 100-asteista vettä luovuttaa vain jäähtymisen osuuden, noin $264\\,\\text{J}$, eli vain noin kymmenesosan höyryn luovuttamasta energiasta.",
       "optional": true
     },
     {

@@ -24,7 +24,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa aiemmalta tunnilta",
-      "prompt": "Kahdessa kylmälaukussa on sama eriste ja sama lämpötilaero sisä- ja ulkopuolen välillä, mutta toisen seinien yhteispinta-ala on kaksinkertainen. Kuinka paljon enemmän tehoa seinien läpi johtuu suuremmassa laukussa, kun $P = UA\\Delta T$?",
+      "prompt": "Kahdessa kylmälaukussa on sama eriste ja sama lämpötilaero sisä- ja ulkopuolen välillä, mutta toisen seinien yhteispinta-ala on kaksinkertainen. Kuinka suuri teho suuremman laukun seinien läpi johtuu pienempään laukkuun verrattuna, kun $P = UA\\Delta T$?",
       "choices": [
         {
           "text": "Saman verran, koska eriste ja lämpötilaero ovat samat.",
@@ -57,7 +57,7 @@
       "choices": [
         {
           "text": "Aino: Lämpötila nousee heti ja tasaisesti, koska ulkona on lämmintä. Jää vain hidastaa nousua.",
-          "feedback": "Jos jää vain hidastaisi nousua, jäillä täytetty laukku lämpenisi samaan tapaan kuin tyhjä. Mitä lämpötilalle tapahtuu, kun energia kuluu jään sulattamiseen? Tarkista Tutki-vaiheen kuvaajasta."
+          "feedback": "Jos jää vain hidastaisi nousua, jäällä täytetty laukku lämpenisi samaan tapaan kuin tyhjä. Mitä lämpötilalle tapahtuu, kun energia kuluu jään sulattamiseen? Tarkista Tutki-vaiheen kuvaajasta."
         },
         {
           "text": "Bea: Eriste on niin hyvä, ettei lämpöä pääse sisään lainkaan, joten lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa vaikka kuinka kauan.",
@@ -65,7 +65,7 @@
         },
         {
           "text": "Cem: Lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa niin kauan kuin jäätä on jäljellä, koska tuleva energia sulattaa jäätä. Kun jää on loppu, lämpötila alkaa nousta.",
-          "feedback": "Tutki-vaiheen kuvaaja ja taulukko testaavat tätä: katso, mitä lämpötilalle tapahtuu, kun energiaa tulee koko ajan, ja milloin se alkaa nousta.",
+          "feedback": "Testaa tätä Tutki-vaiheen kuvaajan ja taulukon avulla: katso, mitä lämpötilalle tapahtuu, kun energiaa tulee koko ajan, ja milloin se alkaa nousta.",
           "correct": true
         },
         {
@@ -79,11 +79,11 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: kuuma päivä",
-      "prompt": "Samassa laukussa $1{,}0\\,\\text{kg}$ jäätä kestää 4,3 tuntia, kun ulkona on $24\\,{}^\\circ\\text{C}$. Kuinka kauan jää kestää, kun ulkona on $36\\,{}^\\circ\\text{C}$ eli 1,5-kertaisesti niin suuri lämpötilaero?",
+      "prompt": "Samassa laukussa $1{,}0\\,\\text{kg}$ jäätä kestää 4,3 tuntia, kun ulkona on $24\\,{}^\\circ\\text{C}$. Kuinka kauan jää kestää, kun ulkona on $36\\,{}^\\circ\\text{C}$ eli lämpötilaero on 1,5-kertainen?",
       "choices": [
         {
           "text": "Yhtä kauan, koska jäätä on yhtä paljon ja sen sulamislämpö on sama.",
-          "feedback": "Jään sulattamiseen tarvittava energia on sama, mutta se tulee eri tehoilla. Mitä suuremmalla teholla energia siirtyy, sitä nopeammin se on kulunut. Taulukko Tutki-vaiheessa näyttää, miten kestoaika riippuu lämpötilaerosta."
+          "feedback": "Jään sulattamiseen tarvittava energia on sama, mutta se tulee laukkuun eri teholla. Mitä suurempi teho on, sitä nopeammin tarvittava energia siirtyy. Taulukko Tutki-vaiheessa näyttää, miten kestoaika riippuu lämpötilaerosta."
         },
         {
           "text": "Noin 2,9 tuntia, koska teho on 1,5-kertainen ja sama energia siirtyy 1,5 kertaa nopeammin.",
@@ -139,7 +139,7 @@
         "choices": [
           {
             "text": "Tulo $Pt$ on kaikilla riveillä noin $334\\,\\text{kJ}$, joten jään sulattamiseen tarvitaan aina sama energia, ja kestoaika on kääntäen verrannollinen tehoon.",
-            "feedback": "Oikein. Esimerkiksi $$\\begin{aligned} &10{,}8\\,\\text{W} \\cdot 8{,}59 \\cdot 3600\\,\\text{s} \\\\ &\\approx 334\\,\\text{kJ} \\end{aligned}$$ ja $$\\begin{aligned} &32{,}4\\,\\text{W} \\cdot 2{,}86 \\cdot 3600\\,\\text{s} \\\\ &\\approx 334\\,\\text{kJ} \\end{aligned}$$. Energia on $sm$ aina, ja ajan pituus riippuu siitä, millä teholla energia tulee.",
+            "feedback": "Oikein. Esimerkiksi $$\\begin{aligned} &10{,}8\\,\\text{W} \\cdot 8{,}59 \\cdot 3600\\,\\text{s} \\\\ &\\approx 334\\,\\text{kJ} \\end{aligned}$$ ja $$\\begin{aligned} &32{,}4\\,\\text{W} \\cdot 2{,}86 \\cdot 3600\\,\\text{s} \\\\ &\\approx 334\\,\\text{kJ} \\end{aligned}$$. Tarvittava energia on aina $sm$, ja aika riippuu siitä, millä teholla energia tulee.",
             "correct": true
           },
           {
@@ -279,7 +279,7 @@
           "feedback": "Laskit vain höyrystymisen. Vesi lämpenee ensin $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen, ja siihenkin kuluu energiaa: $cm\\Delta T$."
         }
       ],
-      "solution": "**Annettu:** kiukaan teho $P = 6{,}0\\,\\text{kW}$, kaikki teho siirtyy kiville; vesi $m = 0{,}15\\,\\text{kg}$, $T_\\text{alku} = 20\\,{}^\\circ\\text{C}$, lämpenee $100\\,{}^\\circ\\text{C}$:seen ja höyrystyy; $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** aika $t$ sekunteina, jonka kiukaan täytyy toimia\n\n**Periaate:** Energia säilyy: kivistä veteen siirtynyt energia on lämpeneminen $c\\,m\\,\\Delta T$ ja höyrystyminen $r\\,m$, koska vesi molemmat vaiheet käy läpi ja lämpötila ei höyrystyessä muutu. Kivet saavat takaisin saman energian, kun kiuas on tuottanut sen vakioteholla: $P\\,t$.\n\n**Kaava:** $P\\,t = m\\,(c\\,\\Delta T + r)$, joten\n\n$$t = \\frac{m\\,(c\\,\\Delta T + r)}{P}$$\n\n**Muunnokset:** $\\Delta T = 100\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C} = 80\\,\\text{K}$, sama kelvineinä. $r = 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ ja $P = 6{,}0\\,\\text{kW} = 6000\\,\\text{W}$, jolloin $t$ tulee sekunteina.\n\n**Sijoitus:** Sulkeiden lauseke on $$\\begin{aligned} &4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{K} + 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\\\ &= 335\\,200\\,\\tfrac{\\text{J}}{\\text{kg}} + 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\\\ &= 2\\,595\\,200\\,\\tfrac{\\text{J}}{\\text{kg}} \\end{aligned}$$, joten\n\n$$\\begin{aligned} t &= \\dfrac{0{,}15\\,\\text{kg} \\cdot 2\\,595\\,200\\,\\tfrac{\\text{J}}{\\text{kg}}}{6000\\,\\text{W}} \\\\ &= \\dfrac{389\\,280\\,\\text{J}}{6000\\,\\text{W}} \\\\ &= 64{,}88\\,\\text{s} \\end{aligned}$$\n\n**Vastaus:** $65\\,\\text{s}$, kaksi merkitsevää numeroa kuten massassa $0{,}15\\,\\text{kg}$ ja tehossa $6{,}0\\,\\text{kW}$.\n\n**Järkevyys:** Arvio: $0{,}15\\,\\text{kg}$ vaatii noin $0{,}15 \\cdot 2{,}6\\,\\text{MJ} \\approx 390\\,\\text{kJ}$, ja $\\tfrac{390\\,\\text{kJ}}{6\\,\\text{kW}} \\approx 65\\,\\text{s}$. Höyrystyminen vie $339\\,\\text{kJ}$ eli $87\\,\\%$ energiasta, ja ilman sitä aika olisi vain $8{,}4\\,\\text{s}$. Hyvin pienen vesimäärän höyrystäminen vie siis minuutin kiukaan koko tehon.",
+      "solution": "**Annettu:** kiukaan teho $P = 6{,}0\\,\\text{kW}$, kaikki teho siirtyy kiville; vesi $m = 0{,}15\\,\\text{kg}$, $T_\\text{alku} = 20\\,{}^\\circ\\text{C}$, lämpenee $100\\,{}^\\circ\\text{C}$:seen ja höyrystyy; $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** aika $t$ sekunteina, jonka kiukaan täytyy toimia\n\n**Periaate:** Energia säilyy: kivistä veteen siirtynyt energia on lämpeneminen $c\\,m\\,\\Delta T$ ja höyrystyminen $r\\,m$, koska vesi käy läpi molemmat vaiheet eikä lämpötila höyrystyessä muutu. Kivet saavat takaisin saman energian, kun kiuas on tuottanut sen vakioteholla: $P\\,t$.\n\n**Kaava:** $P\\,t = m\\,(c\\,\\Delta T + r)$, joten\n\n$$t = \\frac{m\\,(c\\,\\Delta T + r)}{P}$$\n\n**Muunnokset:** $\\Delta T = 100\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C} = 80\\,\\text{K}$, sama kelvineinä. $r = 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ ja $P = 6{,}0\\,\\text{kW} = 6000\\,\\text{W}$, jolloin $t$ tulee sekunteina.\n\n**Sijoitus:** Sulkeiden lauseke on $$\\begin{aligned} &4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{K} + 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\\\ &= 335\\,200\\,\\tfrac{\\text{J}}{\\text{kg}} + 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\\\ &= 2\\,595\\,200\\,\\tfrac{\\text{J}}{\\text{kg}} \\end{aligned}$$, joten\n\n$$\\begin{aligned} t &= \\dfrac{0{,}15\\,\\text{kg} \\cdot 2\\,595\\,200\\,\\tfrac{\\text{J}}{\\text{kg}}}{6000\\,\\text{W}} \\\\ &= \\dfrac{389\\,280\\,\\text{J}}{6000\\,\\text{W}} \\\\ &= 64{,}88\\,\\text{s} \\end{aligned}$$\n\n**Vastaus:** $65\\,\\text{s}$, kaksi merkitsevää numeroa kuten massassa $0{,}15\\,\\text{kg}$ ja tehossa $6{,}0\\,\\text{kW}$.\n\n**Järkevyys:** Arvio: $0{,}15\\,\\text{kg}$ vaatii noin $0{,}15 \\cdot 2{,}6\\,\\text{MJ} \\approx 390\\,\\text{kJ}$, ja $\\tfrac{390\\,\\text{kJ}}{6\\,\\text{kW}} \\approx 65\\,\\text{s}$. Höyrystyminen vie $339\\,\\text{kJ}$ eli $87\\,\\%$ energiasta, ja ilman sitä aika olisi vain $8{,}4\\,\\text{s}$. Hyvin pienenkin vesimäärän höyrystämiseen kuluu siis kiukaan koko teho noin minuutin ajan.",
       "optional": true
     },
     {
@@ -328,7 +328,7 @@
       "choices": [
         {
           "text": "Yhtä kauan, koska kumpikin on lämpötilassa $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Sama lämpötila ei tarkoita, että aine voi ottaa vastaan yhtä paljon energiaa. Jään on ensin sulattava, ja sulaminen sitoo $334\\,\\text{kJ}$ kilogrammaa kohti ennen kuin lämpötila voi nousta."
+          "feedback": "Sama lämpötila ei tarkoita, että aineet voivat ottaa vastaan yhtä paljon energiaa. Jään on ensin sulattava, ja sulaminen sitoo $334\\,\\text{kJ}$ kilogrammaa kohti ennen kuin lämpötila voi nousta."
         },
         {
           "text": "Jää, koska sen sulaminen sitoo noin $334\\,\\text{kJ}$ ennen kuin lämpötila alkaa nousta.",
@@ -376,11 +376,11 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä ja siirrä",
-      "prompt": "Löylyvettä heitetään $25\\,\\text{kg}$:n kiuaskiville. Selitä energian säilymisen ja olomuodon muutoksen avulla, miksi kivien lämpötila laskee heti ja miksi löyly tuntuu kuumalta iholla. Miksi tämä ei toimisi, jos veden höyrystyminen ei vaatisi energiaa?",
+      "prompt": "Löylyvettä heitetään kiuaskiville, joita on $25\\,\\text{kg}$. Selitä energian säilymisen ja olomuodon muutoksen avulla, miksi kivien lämpötila laskee heti ja miksi löyly tuntuu kuumalta iholla. Miksi tämä ei toimisi, jos veden höyrystyminen ei vaatisi energiaa?",
       "criteria": [
         "Sanon, että vesi saa energian kivistä, joten kivien sisäenergia ja lämpötila pienenevät.",
         "Selitän, että suurin osa energiasta kuluu höyrystymiseen, $Q = rm$, ja että höyrystymisen aikana lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa.",
-        "Selitän, että höyry tiivistyy iholle ja luovuttaa saman energian, jonka se otti höyrystyessään, joten ihon lämpeneminen on suurta.",
+        "Selitän, että höyry tiivistyy iholle ja luovuttaa saman energian, jonka se otti höyrystyessään, joten iho lämpenee voimakkaasti.",
         "Totean, että jos höyrystyminen ei vaatisi energiaa, kivet jäähtyisivät vain veden lämmittämiseen kuluvan pienen energian verran (esimerkiksi $0{,}20\\,\\text{kg}$:lla $20\\,{}^\\circ\\text{C}$:n vettä noin $13\\,\\%$)."
       ],
       "model": "Löylyvesi saa tarvitsemansa energian kuumista kivistä, joten kivien sisäenergia ja lämpötila pienenevät. Esimerkiksi $0{,}20\\,\\text{kg}$:n veden lämmittäminen $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii vain $67\\,\\text{kJ}$, mutta höyrystyminen vaatii $452\\,\\text{kJ}$, koska jokaisen kilogramman höyrystäminen vie $2260\\,\\text{kJ}$. Höyrystymisen aikana vesi pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta energia kuluu olomuodon muutokseen eikä nosta lämpötilaa, ja siksi kivet jäähtyvät. Kun höyry tiivistyy iholle, se luovuttaa takaisin saman energian, jonka se otti höyrystyessään, ja siksi iho lämpenee voimakkaasti. Jos höyrystyminen ei vaatisi energiaa, kivien lämpötila laskisi paljon vähemmän ja höyry ei toisi iholle juuri mitään lisäenergiaa.",

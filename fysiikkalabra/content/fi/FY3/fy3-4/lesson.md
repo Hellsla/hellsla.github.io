@@ -43,7 +43,7 @@ Kaasun paine syntyy mikromallin mukaan hiukkasten törmäyksistä astian seinäm
   <foreignObject x="392" y="168.5" width="124" height="67" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:28px">$\Delta p = \dfrac{G}{A} = \rho g h$</div></foreignObject>
 </svg>
 
-Paine ei ole voima vaan voiman ja alan suhde, ja levossa olevassa nesteessä paine vaikuttaa joka suuntaan yhtä suurena. Jos paine sivulle olisi pienempi kuin alaspäin, vesi valuisi sivuun eikä pysyisi levossa. Jos pullon kylkeen tekee reikiä usealle korkeudelle, alimmasta reiästä vesi suihkuaa voimakkaimmin, koska paine kasvaa syvyyden mukana. Paineen aiheuttama voima on aina kohtisuorassa pintaa vastaan: padon pystysuoraan seinään voima osoittaa vaakasuoraan, sukeltajan kehoon joka puolelta. Siksi voima voidaan tässä laskea pelkkänä suuruutena, suunta tulee pinnasta.
+Paine ei ole voima vaan voiman ja alan suhde, ja levossa olevassa nesteessä paine vaikuttaa joka suuntaan yhtä suurena. Jos paine sivulle olisi pienempi kuin alaspäin, vesi valuisi sivuun eikä pysyisi levossa. Jos pullon kylkeen tekee reikiä usealle korkeudelle, alimmasta reiästä vesi suihkuaa voimakkaimmin, koska paine kasvaa syvyyden mukana. Paineen aiheuttama voima on aina kohtisuorassa pintaa vastaan: padon pystysuoraan seinään voima osoittaa vaakasuoraan, sukeltajan kehoon joka puolelta. Siksi tässä riittää laskea voiman suuruus. Suunta määräytyy pinnan asennosta.
 
 ```pysahdy
 Miksi levossa olevassa nesteessä paine sivulle on yhtä suuri kuin alaspäin?
@@ -129,7 +129,7 @@ Sukeltaja on järvessä $12{,}0\,\text{m}$:n syvyydessä vedenalaisen tarkkailuh
 
 **Tunnetut ja kysytty.** Syvyys $h = 12{,}0\,\text{m}$, ilmanpaine $p_0 = 101\,\text{kPa}$, taulukosta tai tehtävästä veden tiheys $\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$ ja ikkunan ala $A = 150\,\text{cm}^2$.
 
-Kysytään kokonaispaine $p$ sukeltajan ympärillä ja ikkunaan kohdistuva voima $F$.
+Kysytään kokonaispainetta $p$ sukeltajan ympärillä ja ikkunaan kohdistuvaa voimaa $F$.
 
 <!-- vaihe -->
 

@@ -110,14 +110,14 @@
       "kind": [
         "concept"
       ],
-      "answer": "Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+      "answer": "Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaeron vuoksi energiaa siirtyy lämpimämmästä kylmempään.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
           "text": "Kylmyys siirtyy seinän läpi ulkoa sisälle, ja siksi seinän sisäpinta tuntuu kylmältä.",
           "figure": "fy3-12/pick-wall-cold",
-          "feedback": "Kylmyys ei ole mikään, mikä siirtyisi. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Siirtyvä asia on aina energia, ja se kulkee lämpimästä kylmään."
+          "feedback": "Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Siirtyvä asia on aina energia, ja se kulkee lämpimästä kylmään."
         },
         {
           "text": "Lämpöä siirtyy seinän läpi yhtä paljon kumpaankin suuntaan, joten sisälämpötila pysyy ilman lämmitystäkin samana.",
@@ -125,7 +125,7 @@
           "feedback": "Lämpötilaero saa energiaa siirtymään nettomääräisesti sisältä ulos. Jos lämmitystä ei ole, sisälämpötila laskee, kunnes ero on poistunut."
         },
         {
-          "text": "Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+          "text": "Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaeron vuoksi energiaa siirtyy lämpimämmästä kylmempään.",
           "figure": "fy3-12/pick-wall-net",
           "correct": true,
           "feedback": "Oikein: energiaa siirtyy nettomääräisesti lämpimästä sisältä kylmään ulos."
@@ -133,7 +133,7 @@
         {
           "text": "Lämpöä siirtyy sisältä ulos vain, jos seinässä on aukko, koska umpinaisen seinän läpi ei johdu lämpöä.",
           "figure": "fy3-12/pick-wall-hole",
-          "feedback": "Lämpö johtuu umpinaisenkin seinän läpi, ja rakennuksen lämpöhäviön suuri osa kulkee juuri seinien, katon ja ikkunoiden läpi. Eristys vain pienentää tätä tehoa."
+          "feedback": "Lämpö johtuu umpinaisenkin seinän läpi, ja suuri osa rakennuksen lämpöhäviöstä kulkee juuri seinien, katon ja ikkunoiden läpi. Eristys vain pienentää tätä tehoa."
         }
       ]
     },
@@ -146,7 +146,7 @@
       "unit": "W",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Lämmönjohtavuuksia: Kiinteät aineet*."
+        "Arvo löytyy MAFY-taulukosta *Lämmönjohtavuuksia: Kiinteät aineet*."
       ]
     }
   ],
@@ -187,7 +187,7 @@
     {
       "id": "fy3-12-L2-05",
       "level": 2,
-      "text": "Kaksi samanlaista kuppia täytetään $0{,}25\\,\\text{kg}$:lla kuumaa vettä, jonka lämpötila on $80{,}0\\,{}^\\circ\\text{C}$. Kuppi A on avoin, ja kupissa B on kansi. Kupit ovat samassa huoneessa, ja lämpötilat mitataan viiden minuutin välein (esimerkkiaineisto). Kupin oma lämpökapasiteetti jätetään huomiotta, ja veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Laske, kuinka suuri keskimääräinen lämpöteho kannen ansiosta jää karkaamatta ensimmäisten $10\\,\\text{min}$ aikana.\n\nb) Mitä kansi estää avoimessa kupissa, ja miksi kupin B vesi silti jäähtyy?\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kaksi samanlaista kuppia täytetään $0{,}25\\,\\text{kg}$:lla kuumaa vettä, jonka lämpötila on $80{,}0\\,{}^\\circ\\text{C}$. Kuppi A on avoin, ja kupissa B on kansi. Kupit ovat samassa huoneessa, ja lämpötilat mitataan viiden minuutin välein (esimerkkiaineisto). Kupin oma lämpökapasiteetti jätetään huomiotta, ja veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$.\n\na) Laske, kuinka paljon kansi keskimäärin pienentää kupista karkaavaa lämpötehoa ensimmäisten $10\\,\\text{min}$ aikana.\n\nb) Minkä ilmiön kansi estää kupissa B, ja miksi kupin B vesi silti jäähtyy?\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"
@@ -350,7 +350,7 @@
     {
       "id": "fy3-12-L3-04",
       "level": 3,
-      "text": "Jäämeren jääpeite on pienentynyt. Taulukossa on jään pinta-ala syyskuun minimissä (esimerkkiaineisto). Arvioidaan mallilla, mitä jään vähenemisestä seuraa. Jään tilalle tullut avoin meri saa saman auringonsäteilyn kuin jää sai, keskimäärin $90\\,\\text{W/m}^2$. Albedo kertoo, kuinka suuri osuus tulevasta säteilystä heijastuu: jään albedo on $0{,}60$ ja avoimen meren $0{,}06$. Maapallon pinta-ala on $5{,}1 \\cdot 10^{14}\\,\\text{m}^2$.\n\na) Lue taulukosta jään pinta-alan pieneneminen vuodesta 1980 vuoteen 2020 ja muuta se neliömetreiksi.\n\nb) Kuinka paljon suurempaa tehoa alue nyt imee? Laske sitten tämä lisäys keskimäärin koko maapallon pinta-alaa kohti ja vertaa sitä energiaepätasapainoon $1{,}0\\,\\text{W/m}^2$.\n\nc) Selitä, miksi jään väheneminen on positiivinen palautekytkentä (muutosta vahvistava vaikutus) ja mikä mallin yksinkertaistus tekee arviosta karkean.\n\nAnna b)-kohdan koko maapallon pinta-alaa kohti laskettu teho vastauslaatikkoon.",
+      "text": "Jäämeren jääpeite on pienentynyt. Taulukossa on jään pinta-ala syyskuun minimissä (esimerkkiaineisto). Arvioidaan mallilla, mitä jään vähenemisestä seuraa. Jään tilalle tullut avoin meri saa saman auringonsäteilyn kuin jää sai, keskimäärin $90\\,\\text{W/m}^2$. Albedo kertoo, kuinka suuri osuus tulevasta säteilystä heijastuu: jään albedo on $0{,}60$ ja avoimen meren $0{,}06$. Maapallon pinta-ala on $5{,}1 \\cdot 10^{14}\\,\\text{m}^2$.\n\na) Lue taulukosta jään pinta-alan pieneneminen vuodesta 1980 vuoteen 2020 ja muuta se neliömetreiksi.\n\nb) Kuinka paljon enemmän tehoa alue nyt imee? Laske sitten tämä lisäys keskimäärin koko maapallon pinta-alaa kohti ja vertaa sitä energiaepätasapainoon $1{,}0\\,\\text{W/m}^2$.\n\nc) Selitä, miksi jään väheneminen on positiivinen palautekytkentä (muutosta vahvistava vaikutus) ja mikä mallin yksinkertaistus tekee arviosta karkean.\n\nAnna b)-kohdan koko maapallon pinta-alaa kohti laskettu teho vastauslaatikkoon.",
       "kind": [
         "data",
         "model",

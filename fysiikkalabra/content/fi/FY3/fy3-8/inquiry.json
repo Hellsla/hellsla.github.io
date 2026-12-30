@@ -46,7 +46,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: lämmitetään kuumemmaksi",
-      "prompt": "Teräksisen sauvan pituus on $20\\,{}^\\circ\\text{C}$:ssa $10\\,\\text{m}$. Sauva lämmitetään ensin $70\\,{}^\\circ\\text{C}$:seen ja sitten $120\\,{}^\\circ\\text{C}$:seen. Miten sauvan pituuden muutos $\\Delta l$ (verrattuna $20\\,{}^\\circ\\text{C}$:n pituuteen) on $120\\,{}^\\circ\\text{C}$:ssa verrattuna $70\\,{}^\\circ\\text{C}$:seen?",
+      "prompt": "Teräksisen sauvan pituus on $20\\,{}^\\circ\\text{C}$:ssa $10\\,\\text{m}$. Sauva lämmitetään ensin $70\\,{}^\\circ\\text{C}$:seen ja sitten $120\\,{}^\\circ\\text{C}$:seen. Pituuden muutos $\\Delta l$ lasketaan $20\\,{}^\\circ\\text{C}$:n pituudesta. Kuinka suuri muutos on $120\\,{}^\\circ\\text{C}$:ssa verrattuna muutokseen $70\\,{}^\\circ\\text{C}$:ssa?",
       "justify": true,
       "reveal": {
         "after": "exp-1",
@@ -77,7 +77,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: pidempi sauva",
-      "prompt": "Kaksi teräksistä sauvaa lämpenee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Sauva A on $20\\,{}^\\circ\\text{C}$:ssa $10\\,\\text{m}$ pitkä, sauva B $20\\,\\text{m}$ pitkä. Miten B:n pituuden muutos on verrattuna A:n pituuden muutokseen?",
+      "prompt": "Kaksi teräksistä sauvaa lämpenee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Sauva A on $20\\,{}^\\circ\\text{C}$:ssa $10\\,\\text{m}$ pitkä, sauva B $20\\,\\text{m}$ pitkä. Kuinka suuri B:n pituuden muutos on verrattuna A:n pituuden muutokseen?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -86,12 +86,12 @@
       "choices": [
         {
           "text": "Yhtä suuri, koska aine ja lämpötilan muutos ovat samat.",
-          "feedback": "Aine ja lämpötilan muutos määräävät *suhteellisen* muutoksen $\\Delta l / l_0 = \\alpha \\Delta T$, joka on mallissa molemmilla $0{,}0600\\,\\%$. Pidemmässä sauvassa on kuitenkin kaksi kertaa enemmän hiukkasvälejä, ja jokainen kasvaa yhtä paljon: A pitenee $6{,}00\\,\\text{mm}$, B $12{,}0\\,\\text{mm}$."
+          "feedback": "Aine ja lämpötilan muutos määräävät *suhteellisen* muutoksen $\\Delta l / l_0 = \\alpha \\Delta T$, joka on mallissa molemmilla $0{,}0600\\,\\%$. Pidemmässä sauvassa on kuitenkin kaksi kertaa niin paljon hiukkasvälejä, ja jokainen kasvaa yhtä paljon: A pitenee $6{,}00\\,\\text{mm}$, B $12{,}0\\,\\text{mm}$."
         },
         {
           "text": "Kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: A pitenee $6{,}00\\,\\text{mm}$ ja B $12{,}0\\,\\text{mm}$, ja suhteellinen muutos $\\Delta l / l_0$ on molemmilla sama $0{,}0600\\,\\%$. Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä, jotka kaikki kasvavat yhtä paljon."
+          "feedback": "Mallissa käy juuri näin: A pitenee $6{,}00\\,\\text{mm}$ ja B $12{,}0\\,\\text{mm}$, ja suhteellinen muutos $\\Delta l / l_0$ on molemmilla sama $0{,}0600\\,\\%$. Kaksi kertaa niin pitkässä sauvassa on kaksi kertaa niin paljon hiukkasvälejä, jotka kaikki kasvavat yhtä paljon."
         },
         {
           "text": "Puolet, koska pitkä sauva lämpenee hitaammin.",
@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse aine, sauvan alkupituus $l_0$ (mitattu $20\\,{}^\\circ\\text{C}$:ssa) ja lämpötila $T$.",
-      "howto": "Vasemmalla mikromalli, oikealla sauva ja $(T, \\Delta l)$-kuvaaja, alla kahden hiukkasen sidoksen potentiaalienergia. Muutokset on piirretty sata kertaa liioiteltuina; todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat: jyrkin on alumiini, loivin borosilikaattilasi. Hilan ja sauvan katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. Potentiaalienergian kuvaajassa vaakaviiva näyttää, kuinka lähelle ja kauas toisistaan hiukkaset käyvät, liikkuva pallo on hiukkanen ja punainen katkoviiva on keskietäisyys. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
+      "howto": "Vasemmalla mikromalli, oikealla sauva ja $(T, \\Delta l)$-kuvaaja, alla kahden hiukkasen sidoksen potentiaalienergia. Muutokset on piirretty satakertaisina; todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat esittävät muita aineita: jyrkin on alumiini, loivin borosilikaattilasi. Hilan ja sauvan katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. Potentiaalienergian kuvaajassa vaakaviiva näyttää, kuinka lähellä ja kuinka kaukana toisistaan hiukkaset käyvät, liikkuva pallo on hiukkanen ja punainen katkoviiva on keskietäisyys. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
       "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi, eivät mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan, ja niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Potentiaalienergian kuvaaja on epäsymmetrinen, joten hiukkasten värähdellessä enemmän niiden keskietäisyys kasvaa. Kuvaaja on laadullinen ja sama kaikille aineille."
     },
     {
@@ -272,7 +272,7 @@
           {
             "text": "Mitä heikompia hiukkasten väliset vuorovaikutukset ovat, sitä enemmän lämpötilan nousu loitontaa niitä: kiinteässä aineessa vuorovaikutukset ovat vahvimpia, kaasun hiukkaset ovat lähes vapaita.",
             "correct": true,
-            "feedback": "Juuri näin. Kiinteän aineen hiukkaset värähtelevät tasapainoasemiensa ympärillä naapuriensa vetovoimien pitäminä, nesteen hiukkaset pysyvät yhdessä mutta liikkuvat toistensa ohi, ja kaasun hiukkaset liikkuvat lähes vapaasti. Taulukossa järjestys on sama: $0{,}36\\,\\text{cm}^3$, $2{,}1\\,\\text{cm}^3$ ja $11\\,\\text{cm}^3$, $34\\,\\text{cm}^3$."
+            "feedback": "Juuri näin. Kiinteän aineen hiukkaset värähtelevät tasapainoasemiensa ympärillä naapuriensa vetovoimien pitäminä, nesteen hiukkaset pysyvät yhdessä mutta liikkuvat toistensa ohi, ja kaasun hiukkaset liikkuvat lähes vapaasti. Taulukossa järjestys on sama: teräs $0{,}36\\,\\text{cm}^3$, nesteet $2{,}1\\,\\text{cm}^3$ ja $11\\,\\text{cm}^3$ sekä ilma $34\\,\\text{cm}^3$."
           },
           {
             "text": "Kaasun ja nesteen hiukkaset kasvavat lämmetessään enemmän kuin kiinteän aineen hiukkaset.",
@@ -344,7 +344,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Nestelämpömittarin säiliössä on $0{,}20\\,\\text{cm}^3$ etanolia ($\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$). Säiliöstä lähtee ohut putki, jonka poikkipinta-ala on $0{,}050\\,\\text{mm}^2$. Kuinka monta millimetriä nestepatsas nousee, kun lämpötila nousee $15\\,{}^\\circ\\text{C}$:sta $25\\,{}^\\circ\\text{C}$:seen? Lasin laajeneminen jätetään huomiotta (lasin $\\gamma \\approx 3\\alpha$ on noin neljäkymmentä kertaa etanolin kerrointa pienempi), ja putkessa olevan etanolin oma laajeneminen on pieni säiliöön verrattuna.",
+      "prompt": "Nestelämpömittarin säiliössä on $0{,}20\\,\\text{cm}^3$ etanolia ($\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$). Säiliöstä lähtee ohut putki, jonka poikkipinta-ala on $0{,}050\\,\\text{mm}^2$. Kuinka monta millimetriä nestepatsas nousee, kun lämpötila nousee $15\\,{}^\\circ\\text{C}$:sta $25\\,{}^\\circ\\text{C}$:seen? Lasin laajeneminen jätetään huomiotta (lasin $\\gamma \\approx 3\\alpha$ on vain noin neljäskymmenesosa etanolin kertoimesta), ja putkessa olevan etanolin oma laajeneminen on pieni säiliöön verrattuna.",
       "answer": 44,
       "unit": "mm",
       "tolerance": 0.03,
@@ -363,21 +363,21 @@
           "feedback": "Käytit loppulämpötilaa $25\\,{}^\\circ\\text{C}$ lämpötilan muutoksen paikalla. Lämpötila nousee $15\\,{}^\\circ\\text{C}$:sta $25\\,{}^\\circ\\text{C}$:seen eli $\\Delta T = 10\\,\\text{K}$."
         }
       ],
-      "solution": "**Annettu:** etanoli, $V_0 = 0{,}20\\,\\text{cm}^3$, $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ (tehtävässä annettu), putken poikkipinta-ala $A = 0{,}050\\,\\text{mm}^2$, $T_0 = 15\\,{}^\\circ\\text{C}$, $T = 25\\,{}^\\circ\\text{C}$\n\n**Kysytty:** nestepatsaan nousu $h$ millimetreinä\n\n**Periaate:** Etanoli on nestettä ja laajenee lämmetessään, joten sen tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen: $\\Delta V = \\gamma V_0 \\Delta T$. Lasin laajeneminen on noin neljäkymmentä kertaa pienempi ja jätetään huomiotta, joten koko tilavuuden kasvu menee ohueen putkeen. Putkessa nousevan patsaan tilavuus on lieriön tilavuus $\\Delta V = A h$.\n\n**Kaava:** $\\Delta V = \\gamma V_0 \\Delta T$ ja $\\Delta V = A h$, joten $\\gamma V_0 \\Delta T = A h$, josta\n\n$$h = \\frac{\\gamma V_0 \\Delta T}{A}$$\n\n**Muunnokset:** Pinta-ala on neliömillimetreinä, joten tilavuus muunnetaan: $V_0 = 0{,}20\\,\\text{cm}^3 = 200\\,\\text{mm}^3$, koska $1\\,\\text{cm}^3 = 1000\\,\\text{mm}^3$. Lämpötilan muutos on sama kelvineinä: $\\Delta T = 25\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 10\\,\\text{K}$.\n\n**Sijoitus:**\n\n$$\\begin{aligned} \\Delta V &= 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}} \\\\ &\\cdot 200\\,\\text{mm}^3 \\cdot 10\\,\\text{K} \\\\ &= 2{,}2\\,\\text{mm}^3 \\end{aligned}$$\n\n$$h = \\frac{2{,}2\\,\\text{mm}^3}{0{,}050\\,\\text{mm}^2} = 44\\,\\text{mm}$$\n\n**Vastaus:** $h = 44\\,\\text{mm}$, kaksi merkitsevää numeroa. Rajoittavia tietoja on neljä: $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$, $V_0 = 0{,}20\\,\\text{cm}^3$, $A = 0{,}050\\,\\text{mm}^2$ ja kokonaisasteiden erotus $\\Delta T = 10\\,\\text{K}$ ovat kaikki kahden numeron arvoja.\n\n**Järkevyys:** Etanolin tilavuus kasvaa vain $\\gamma \\Delta T = 1{,}1\\,\\%$, mutta ohuessa putkessa pienikin tilavuus on pitkä patsas: $44\\,\\text{mm} / 10\\,\\text{K} \\approx 4\\,\\text{mm}$ kelviniä kohti, mikä on tavallisen lämpömittarin asteikon mittaluokka. Patsas nousee, koska neste lämpenee. Jos lasin laajeneminen otetaan huomioon, patsas nousee noin $43\\,\\text{mm}$.",
+      "solution": "**Annettu:** etanoli, $V_0 = 0{,}20\\,\\text{cm}^3$, $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ (tehtävässä annettu), putken poikkipinta-ala $A = 0{,}050\\,\\text{mm}^2$, $T_0 = 15\\,{}^\\circ\\text{C}$, $T = 25\\,{}^\\circ\\text{C}$\n\n**Kysytty:** nestepatsaan nousu $h$ millimetreinä\n\n**Periaate:** Etanoli on nestettä ja laajenee lämmetessään, joten sen tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen: $\\Delta V = \\gamma V_0 \\Delta T$. Lasin laajeneminen on vain noin neljäskymmenesosa tästä ja jätetään huomiotta, joten koko tilavuuden kasvu menee ohueen putkeen. Putkessa nousevan patsaan tilavuus on lieriön tilavuus $\\Delta V = A h$.\n\n**Kaava:** $\\Delta V = \\gamma V_0 \\Delta T$ ja $\\Delta V = A h$, joten $\\gamma V_0 \\Delta T = A h$, josta\n\n$$h = \\frac{\\gamma V_0 \\Delta T}{A}$$\n\n**Muunnokset:** Pinta-ala on neliömillimetreinä, joten tilavuus muunnetaan: $V_0 = 0{,}20\\,\\text{cm}^3 = 200\\,\\text{mm}^3$, koska $1\\,\\text{cm}^3 = 1000\\,\\text{mm}^3$. Lämpötilan muutos on sama kelvineinä: $\\Delta T = 25\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 10\\,\\text{K}$.\n\n**Sijoitus:**\n\n$$\\begin{aligned} \\Delta V &= 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}} \\\\ &\\cdot 200\\,\\text{mm}^3 \\cdot 10\\,\\text{K} \\\\ &= 2{,}2\\,\\text{mm}^3 \\end{aligned}$$\n\n$$h = \\frac{2{,}2\\,\\text{mm}^3}{0{,}050\\,\\text{mm}^2} = 44\\,\\text{mm}$$\n\n**Vastaus:** $h = 44\\,\\text{mm}$, kaksi merkitsevää numeroa. Rajoittavia tietoja on neljä: $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$, $V_0 = 0{,}20\\,\\text{cm}^3$, $A = 0{,}050\\,\\text{mm}^2$ ja kokonaisasteiden erotus $\\Delta T = 10\\,\\text{K}$ ovat kaikki kahden numeron arvoja.\n\n**Järkevyys:** Etanolin tilavuus kasvaa vain $\\gamma \\Delta T = 1{,}1\\,\\%$, mutta ohuessa putkessa pienikin tilavuus on pitkä patsas: $44\\,\\text{mm} / 10\\,\\text{K} \\approx 4\\,\\text{mm}$ kelviniä kohti, mikä on tavallisen lämpömittarin asteikon mittaluokka. Patsas nousee, koska neste lämpenee. Jos lasin laajeneminen otetaan huomioon, patsas nousee noin $43\\,\\text{mm}$.",
       "optional": true
     },
     {
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä sijoitetaan yhteen kaavaan, taso 3 vaatii päättelyä ja kahden ilmiön yhdistämistä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä sijoitetaan yhteen kaavaan, tason 3 tehtävissä tarvitaan päättelyä ja yhdistetään kaksi ilmiötä."
     },
     {
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Syksyllä järven vesi jäähtyy pinnalta käsin. Koko järvi on jo jäähtynyt $4\\,{}^\\circ\\text{C}$:seen, ja pintavesi jäähtyy edelleen $2\\,{}^\\circ\\text{C}$:seen. Mitä 2-asteiselle pintavedelle tapahtuu?",
+      "prompt": "Syksyllä järven vesi jäähtyy pinnalta alkaen. Koko järvi on jo jäähtynyt $4\\,{}^\\circ\\text{C}$:seen, ja pintavesi jäähtyy edelleen $2\\,{}^\\circ\\text{C}$:seen. Mitä 2-asteiselle pintavedelle tapahtuu?",
       "choices": [
         {
           "text": "Se painuu pohjalle, koska kylmempi vesi on aina tiheämpää.",
@@ -456,14 +456,14 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä ja siirrä",
-      "prompt": "Selitä mikromallin avulla, miksi teräskisko pitenee lämmetessään, ja miksi saman lämpötilan nousu kasvattaa vakiopaineisen ilman tilavuutta suhteessa paljon enemmän kuin kiskon tilavuutta.",
+      "prompt": "Selitä mikromallin avulla, miksi teräskisko pitenee lämmetessään, ja miksi sama lämpötilan nousu kasvattaa vakiopaineisen ilman tilavuutta suhteessa paljon enemmän kuin kiskon tilavuutta.",
       "criteria": [
         "Sanon, että lämpötilan noustessa hiukkasten värähtely tai liike voimistuu, mutta hiukkaset itse eivät kasva.",
         "Perustelen, miksi keskimääräinen etäisyys kasvaa: hiukkasten on helpompi loitota toisistaan kuin puristua lähemmäs.",
         "Yhdistän hiukkasvälien kasvun koko kiskon pitenemiseen: kaikki välit kasvavat samassa suhteessa.",
         "Selitän eron sidoksilla: kiinteän aineen hiukkaset ovat vahvasti sidottuja, kaasun hiukkaset lähes vapaita."
       ],
-      "model": "Kiskon hiukkaset värähtelevät tasapainoasemiensa ympärillä. Kun lämpötila nousee, värähtely voimistuu. Hiukkasten on helpompi loitota toisistaan kuin puristua lähemmäs, joten hiukkanen heilahtaa kauemmas naapuristaan kuin lähemmäs sitä, ja hiukkasten keskimääräinen etäisyys kasvaa. Hiukkaset itse eivät kasva. Kun kaikki hiukkasvälit kasvavat samassa suhteessa, koko kisko pitenee. Kiinteässä aineessa vahvat sidokset pitävät hiukkaset tiukasti paikoillaan, joten suhteellinen muutos on pieni. Kaasun hiukkaset ovat kaukana toisistaan ja lähes vapaita, joten vakiopaineessa lämpötilan nousu kasvattaa niiden keskimääräistä etäisyyttä paljon enemmän: ilman tilavuuden lämpötilakerroin on noin sata kertaa teräksen $\\gamma \\approx 3\\alpha$.",
+      "model": "Kiskon hiukkaset värähtelevät tasapainoasemiensa ympärillä. Kun lämpötila nousee, värähtely voimistuu. Hiukkasten on helpompi loitota toisistaan kuin puristua lähemmäs, joten hiukkanen heilahtaa kauemmas naapuristaan kuin lähemmäs sitä, ja hiukkasten keskimääräinen etäisyys kasvaa. Hiukkaset itse eivät kasva. Kun kaikki hiukkasvälit kasvavat samassa suhteessa, koko kisko pitenee. Kiinteässä aineessa vahvat sidokset pitävät hiukkaset tiukasti paikoillaan, joten suhteellinen muutos on pieni. Kaasun hiukkaset ovat kaukana toisistaan ja lähes vapaita, joten vakiopaineessa lämpötilan nousu kasvattaa niiden keskimääräistä etäisyyttä paljon enemmän: ilman tilavuuden lämpötilakerroin on noin sata kertaa niin suuri kuin teräksen $\\gamma \\approx 3\\alpha$.",
       "optional": true
     },
     {

@@ -98,7 +98,7 @@
         {
           "text": "Paine on sijoitettu kilopascaleina eikä pascaleina, joten osoittaja on liian pieni.",
           "correct": true,
-          "feedback": "Oikein: $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$. Kun paine on pascaleina, tulos on $0{,}12\\,\\text{mol}$, eli tuhat kertaa suurempi."
+          "feedback": "Oikein: $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$. Kun paine on pascaleina, tulos on $0{,}12\\,\\text{mol}$ eli tuhatkertainen oppilaan tulokseen verrattuna."
         },
         {
           "text": "Lämpötila on sijoitettu celsiusasteina eikä kelvineinä, joten nimittäjä on liian pieni.",
@@ -123,7 +123,7 @@
       "unit": "MPa",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Alkuaineiden atomimassat ja moolimassat*."
+        "Arvo löytyy MAFY-taulukosta *Alkuaineiden atomimassat ja moolimassat*."
       ]
     }
   ],
@@ -156,7 +156,7 @@
     {
       "id": "fy3-10-L2-04",
       "level": 2,
-      "text": "Kaksi samanlaista, suljettua ja jäykkää astiaa, joiden tilavuus on kummankin $2{,}00\\,\\textsf{l}$, sisältää kaasunäytteet A ja B.\n\nKun astioita lämmitetään, niiden paine mitataan eri lämpötiloissa. Kuvaajassa on mittaustulokset.\n\nKuinka monta moolia enemmän kaasua on astiassa A kuin astiassa B? Lue tarvittavat arvot kuvaajasta. Käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$ ja oleta, että kaasut noudattavat ideaalikaasun tilanyhtälöä.",
+      "text": "Kahdessa samanlaisessa, suljetussa ja jäykässä astiassa on kaasunäytteet A ja B. Kummankin astian tilavuus on $2{,}00\\,\\textsf{l}$.\n\nAstioita lämmitetään, ja kaasujen paine mitataan eri lämpötiloissa. Mittaustulokset on esitetty kuvaajassa.\n\nKuinka monta moolia enemmän kaasua on astiassa A kuin astiassa B? Lue tarvittavat arvot kuvaajasta. Käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$ ja oleta, että kaasut noudattavat ideaalikaasun tilanyhtälöä.",
       "figure": "fy3-10/pt-suorat",
       "answer": 0.024,
       "unit": "mol",
@@ -240,7 +240,7 @@
     {
       "id": "fy3-10-L2-07",
       "level": 2,
-      "text": "Taulukossa on kahden saman kaasumäärän paine tilavuuden funktiona (esimerkkiaineisto). Sarjat A ja B on mitattu eri lämpötiloissa, ja mittauksissa tilavuudet ovat erilaiset. Kumpi sarja on mitattu korkeammassa lämpötilassa?",
+      "text": "Taulukossa on saman kaasumäärän paine eri tilavuuksissa (esimerkkiaineisto). Sarjat A ja B on mitattu eri lämpötiloissa, eivätkä niiden tilavuudet ole samat. Kumpi sarja on mitattu korkeammassa lämpötilassa?",
       "kind": [
         "data",
         "concept"
@@ -264,7 +264,7 @@
         },
         {
           "text": "Sitä ei voi päätellä, koska sarjojen tilavuudet ovat erilaiset ja paine pienenee kummassakin.",
-          "feedback": "Väärin: tilavuudet voi huomioida laskemalla tulon $pV$. Se on suoraan verrannollinen lämpötilaan, joten lämpötilat voi vertailla, vaikka tilavuudet olisivat eri suuria."
+          "feedback": "Väärin: tilavuudet voi ottaa huomioon laskemalla tulon $pV$. Se on suoraan verrannollinen lämpötilaan, joten lämpötiloja voi vertailla, vaikka tilavuudet olisivat erisuuret."
         }
       ],
       "data": {
@@ -317,15 +317,15 @@
       "choices": [
         {
           "text": "Rivi 1: paineen ja tilavuuden muunnokset",
-          "feedback": "Rivi 1 on oikein: $100\\,\\text{kPa} = 100\\,000\\,\\text{Pa}$ ja $$\\begin{aligned} 2{,}00\\,\\textsf{l} &= 2{,}00\\,\\text{dm}^3 \\\\ &= 0{,}00200\\,\\text{m}^3 \\end{aligned}$$. Jos rivin luulee virheelliseksi, sekoittaa litran ja kuutiometrin (kuutiometrissä on $1000\\,\\textsf{l}$)."
+          "feedback": "Rivi 1 on oikein: $100\\,\\text{kPa} = 100\\,000\\,\\text{Pa}$ ja $$\\begin{aligned} 2{,}00\\,\\textsf{l} &= 2{,}00\\,\\text{dm}^3 \\\\ &= 0{,}00200\\,\\text{m}^3 \\end{aligned}$$. Jos valitsit tämän rivin, sekoitit ehkä litran ja kuutiometrin (kuutiometrissä on $1000\\,\\textsf{l}$)."
         },
         {
           "text": "Rivi 2: tilanyhtälön ratkaiseminen",
-          "feedback": "Rivi 2 on oikein: kun yhtälö $pV = nRT$ jaetaan puolittain tulolla $nR$, lämpötilaksi tulee $T = pV / (nR)$. Jos rivin luulee virheelliseksi, ajattelee, että lämpötila kuuluu osoittajaan."
+          "feedback": "Rivi 2 on oikein: kun yhtälö $pV = nRT$ jaetaan puolittain tulolla $nR$, lämpötilaksi tulee $T = pV / (nR)$. Jos valitsit tämän rivin, ajattelit ehkä, että lämpötila kuuluu osoittajaan."
         },
         {
           "text": "Rivi 3: sijoitus ja lasku",
-          "feedback": "Rivi 3 on oikein: osoittaja on $200\\,\\text{J}$, nimittäjä $0{,}0800 \\cdot 8{,}31 = 0{,}665$ ja osamäärä $301\\,\\text{K}$. Tulos on jo kelvineinä, koska $R$:n yksikössä on kelvin. Jos rivin luulee virheelliseksi, ajattelee, että tulos olisi jo celsiusasteina."
+          "feedback": "Rivi 3 on oikein: osoittaja on $200\\,\\text{J}$, nimittäjä $0{,}0800 \\cdot 8{,}31 = 0{,}665$ ja osamäärä $301\\,\\text{K}$. Tulos on jo kelvineinä, koska $R$:n yksikössä on kelvin. Jos valitsit tämän rivin, ajattelit ehkä, että tulos on jo celsiusasteina."
         },
         {
           "text": "Rivi 4: kelvinien muuntaminen celsiusasteiksi",
@@ -341,7 +341,7 @@
     {
       "id": "fy3-10-L2-09",
       "level": 2,
-      "text": "Kuvaajassa on kahden samanlaisen, suljetun ja jäykän astian, A ja B, kaasun paine lämpötilan funktiona, kun astioita lämmitetään. Kummankin astian tilavuus on $2{,}00\\,\\textsf{l}$.\n\nMontako kertaa niin paljon kaasua on astiassa A kuin astiassa B? Lue tarvittavat arvot kuvaajasta ja päättele suorien kulmakertoimien suhteesta. Oleta, että kaasut noudattavat ideaalikaasun tilanyhtälöä.",
+      "text": "Kaksi samanlaista, suljettua ja jäykkää astiaa, A ja B, sisältää kaasua. Kuvaaja esittää kaasujen paineen lämpötilan funktiona, kun astioita lämmitetään. Kummankin astian tilavuus on $2{,}00\\,\\textsf{l}$.\n\nMontako kertaa niin paljon kaasua on astiassa A kuin astiassa B? Lue tarvittavat arvot kuvaajasta ja päättele suorien kulmakertoimien suhteesta. Oleta, että kaasut noudattavat ideaalikaasun tilanyhtälöä.",
       "figure": "fy3-10/pt-suorat",
       "answer": 1.67,
       "unit": "kertaa",
@@ -350,7 +350,7 @@
     {
       "id": "fy3-10-L2-10",
       "level": 2,
-      "text": "Arvioi päässä ilman ainemäärä $n$ luokkahuoneessa. Arvioi huoneen tilavuus sen pituudesta, leveydestä ja korkeudesta. Oleta paineeksi $10^{5}\\,\\text{Pa}$ ja lämpötilaksi huoneenlämpötila. Käytä tilanyhtälöä $pV = nRT$, $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Arvioi päässälaskulla, mikä on luokkahuoneen ilman ainemäärä $n$. Arvioi huoneen tilavuus sen pituudesta, leveydestä ja korkeudesta. Oleta paineeksi $10^{5}\\,\\text{Pa}$ ja lämpötilaksi huoneenlämpötila. Käytä tilanyhtälöä $pV = nRT$, $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -370,14 +370,14 @@
         },
         {
           "text": "$10^{5}\\,\\text{mol}$",
-          "feedback": "Virhe: lämpötila sijoitetaan Celsius-asteina, $T = 20$. Silloin $n = \\tfrac{10^{5}\\cdot168}{8{,}31\\cdot20} = 1{,}0\\cdot10^{5}\\,\\text{mol}$. Tilanyhtälössä lämpötilan on oltava kelvineinä, $293\\,\\text{K}$."
+          "feedback": "Virhe: lämpötila sijoitetaan celsiusasteina, $T = 20$. Silloin $n = \\tfrac{10^{5}\\cdot168}{8{,}31\\cdot20} = 1{,}0\\cdot10^{5}\\,\\text{mol}$. Tilanyhtälössä lämpötilan on oltava kelvineinä, $293\\,\\text{K}$."
         },
         {
           "text": "$10^{6}\\,\\text{mol}$",
           "feedback": "Virhe: arvoa $R = 0{,}0831$ (baarille ja litralle) käytetään pascalien ja kuutiometrien kanssa. Silloin $n = \\tfrac{10^{5}\\cdot168}{0{,}0831\\cdot293} = 6{,}9\\cdot10^{5}\\,\\text{mol}$. SI-yksiköillä $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Ainemäärä riippuu vain paineesta ja lämpötilasta, $n = \\tfrac{p}{RT}$, joten huoneen koolla ei ole väliä.",
@@ -403,7 +403,7 @@
     {
       "id": "fy3-10-L3-01",
       "level": 3,
-      "text": "Levossa ihminen hengittää yhdellä sisäänhengityksellä keuhkoihinsa ilmaa, joka vie $37\\,{}^\\circ\\text{C}$:n lämpöisenä tilavuuden $0{,}55\\,\\textsf{l}$. Ilman paine keuhkoissa on $101\\,\\text{kPa}$.\n\nKuinka monta molekyyliä yhdessä hengenvedossa on? Avogadron vakio on $6{,}022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ ja $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Anna vastaus muodossa $a \\cdot 10^{22}$. Perustele, miksi laskussa ei tarvita tietoa siitä, mistä kaasuista ilma koostuu.",
+      "text": "Lepäävä ihminen vetää keuhkoihinsa yhdellä hengenvedolla ilmaa, jonka tilavuus on $37\\,{}^\\circ\\text{C}$:n lämpötilassa $0{,}55\\,\\textsf{l}$. Ilman paine keuhkoissa on $101\\,\\text{kPa}$.\n\nKuinka monta molekyyliä yhdessä hengenvedossa on? Avogadron vakio on $6{,}022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ ja $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Anna vastaus muodossa $a \\cdot 10^{22}$. Perustele, miksi laskussa ei tarvita tietoa siitä, mistä kaasuista ilma koostuu.",
       "answer": 1.3,
       "unit": "· 10²²",
       "tolerance": 0.02
@@ -419,7 +419,7 @@
     {
       "id": "fy3-10-L3-03",
       "level": 3,
-      "text": "Autokorjaamon kompressorin paineilmasäiliön tilavuus on $200{,}0\\,\\textsf{l}$. Illalla säiliön painemittari näyttää $10{,}0\\,\\text{bar}$, mutta aamulla vain $7{,}0\\,\\text{bar}$, koska liitoksesta vuotaa ilmaa.\n\nMittari näyttää ylipainetta eli sitä, kuinka paljon säiliön paine on ilmanpainetta suurempi ($1\\,\\text{bar} = 100\\,\\text{kPa}$). Korjaamon lämpötila on koko ajan $18\\,{}^\\circ\\text{C}$.\n\nKuinka monta kilogrammaa ilmaa säiliöstä vuoti yön aikana? Ilman moolimassa on $29\\,\\text{g/mol}$, ja $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Perustele, miksi tässä laskussa mittarin lukemia voi käyttää ilman, että niihin lisätään ilmanpaine.",
+      "text": "Autokorjaamon kompressorin paineilmasäiliön tilavuus on $200{,}0\\,\\textsf{l}$. Illalla säiliön painemittari näyttää $10{,}0\\,\\text{bar}$, mutta aamulla vain $7{,}0\\,\\text{bar}$, koska liitoksesta vuotaa ilmaa.\n\nMittari näyttää ylipainetta eli sitä, kuinka paljon säiliön paine on ilmanpainetta suurempi ($1\\,\\text{bar} = 100\\,\\text{kPa}$). Korjaamon lämpötila on koko ajan $18\\,{}^\\circ\\text{C}$.\n\nKuinka monta kilogrammaa ilmaa säiliöstä vuoti yön aikana? Ilman moolimassa on $29\\,\\text{g/mol}$, ja $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Perustele, miksi tässä laskussa mittarin lukemia voi käyttää, vaikka niihin ei lisätä ilmanpainetta.",
       "answer": 0.72,
       "unit": "kg",
       "tolerance": 0.02
@@ -427,7 +427,7 @@
     {
       "id": "fy3-10-L3-04",
       "level": 3,
-      "text": "Juhlissa täytetään ilmapalloja heliumpullosta, jonka tilavuus on $20{,}0\\,\\textsf{l}$. Pullo oli ensin kylmässä varastossa ja sitä käytettiin sitten sisällä kahdessa vaiheessa. Taulukossa on painemittarin osoittama kokonaispaine baareina ($1\\,\\text{bar} = 100\\,\\text{kPa}$) kolmella hetkellä (esimerkkiaineisto). Pullon kaasun lämpötila on aina sama kuin ympäristön, eikä pullo vuoda. Käsittele heliumia ideaalikaasuna ja käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Yhteen täytettyyn ilmapalloon menee heliumia niin paljon, että se vie ilmanpaineessa $101\\,\\text{kPa}$ ja lämpötilassa $21{,}0\\,{}^\\circ\\text{C}$ tilavuuden $5{,}0\\,\\textsf{l}$.\n\na) Laske pullon heliumin ainemäärä hetkillä 1, 2 ja 3.\n\nb) Laske hetkien 1 ja 3 välillä käytetyn heliumin massa. Moolimassa on $M = 4{,}0\\,\\tfrac{\\text{g}}{\\text{mol}}$. Selitä, miksi käytettyä määrää ei voi laskea suoraan paineiden erotuksesta.\n\nc) Kuinka monta ilmapalloa käytetyllä heliumilla täytettiin? Kuinka monta palloa pullosta saadaan vielä, kun sitä käytetään, kunnes paine on laskenut ilmanpaineeseen $101\\,\\text{kPa}$?\n\nVastauslaatikkoon tulee b-kohdan massa.",
+      "text": "Juhlissa täytetään ilmapalloja heliumpullosta, jonka tilavuus on $20{,}0\\,\\textsf{l}$. Pullo oli ensin kylmässä varastossa ja sitä käytettiin sitten sisällä kahdessa vaiheessa. Taulukossa on painemittarin osoittama kokonaispaine baareina ($1\\,\\text{bar} = 100\\,\\text{kPa}$) kolmella hetkellä (esimerkkiaineisto). Pullon kaasun lämpötila on aina sama kuin ympäristön, eikä pullo vuoda. Käsittele heliumia ideaalikaasuna ja käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Yhdessä täytetyssä ilmapallossa on heliumia $5{,}0\\,\\textsf{l}$, kun sen paine on $101\\,\\text{kPa}$ ja lämpötila $21{,}0\\,{}^\\circ\\text{C}$.\n\na) Laske pullon heliumin ainemäärä hetkillä 1, 2 ja 3.\n\nb) Laske hetkien 1 ja 3 välillä käytetyn heliumin massa. Moolimassa on $M = 4{,}0\\,\\tfrac{\\text{g}}{\\text{mol}}$. Selitä, miksi käytettyä määrää ei voi laskea suoraan paineiden erotuksesta.\n\nc) Kuinka monta ilmapalloa käytetyllä heliumilla täytettiin? Kuinka monta palloa pullosta saadaan vielä, kun sitä käytetään, kunnes paine on laskenut ilmanpaineeseen $101\\,\\text{kPa}$?\n\nVastauslaatikkoon tulee b-kohdan massa.",
       "kind": [
         "data",
         "model",
@@ -465,7 +465,7 @@
     {
       "id": "fy3-10-L3-05",
       "level": 3,
-      "text": "Sääpallo täytetään maanpinnalla heliumilla, ja sen tilavuus on silloin $2{,}50\\,\\text{m}^3$. Taulukossa on ilmakehän paine ja lämpötila eri korkeuksilla (ICAO:n standardi-ilmakehä, pyöristetty). Oleta, että pallon kaasun paine ja lämpötila ovat aina samat kuin ympäröivän ilman, kaasua ei pääse pois ja pallo nousee. Käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$.\n\na) Laske pallossa olevan heliumin ainemäärä maanpinnalla.\n\nb) Laske pallon tilavuus korkeudella $10\\,\\text{km}$.\n\nc) Pallon kuori kestää enintään tilavuuden $12{,}0\\,\\text{m}^3$. Laske tilavuus korkeudella $15\\,\\text{km}$ ja arvioi, mihin korkeuteen asti pallo kestää: oleta tilavuus lineaariseksi korkeuden suhteen korkeuksien $10\\,\\text{km}$ ja $15\\,\\text{km}$ välillä. Selitä, miksi tilavuus kasvaa, vaikka kaasu jäähtyy.\n\nVastauslaatikkoon tulee b-kohdan tilavuus.",
+      "text": "Sääpallo täytetään maanpinnalla heliumilla, ja sen tilavuus on silloin $2{,}50\\,\\text{m}^3$. Taulukossa on ilmakehän paine ja lämpötila eri korkeuksilla (ICAO:n standardi-ilmakehä, pyöristetty). Oleta, että pallon kaasun paine ja lämpötila ovat aina samat kuin ympäröivän ilman, kaasua ei pääse pois ja pallo nousee. Käytä arvoa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$.\n\na) Laske pallossa olevan heliumin ainemäärä maanpinnalla.\n\nb) Laske pallon tilavuus korkeudella $10\\,\\text{km}$.\n\nc) Pallon kuori kestää enintään tilavuuden $12{,}0\\,\\text{m}^3$. Laske tilavuus korkeudella $15\\,\\text{km}$ ja arvioi, mihin korkeuteen asti pallo kestää: oleta, että tilavuus kasvaa lineaarisesti, kun korkeus kasvaa $10\\,\\text{km}$:stä $15\\,\\text{km}$:iin. Selitä, miksi tilavuus kasvaa, vaikka kaasu jäähtyy.\n\nVastauslaatikkoon tulee b-kohdan tilavuus.",
       "kind": [
         "data",
         "model",

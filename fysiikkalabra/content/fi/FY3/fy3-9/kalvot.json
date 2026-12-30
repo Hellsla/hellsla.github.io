@@ -393,7 +393,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Tutkimuspalloon laitetaan heliumia vain yläosaan.",
+     "p": "Heliumia laitetaan vain tutkimuspallon yläosaan.",
      "f": false
     },
     {
@@ -415,7 +415,7 @@
   {
    "type": "tilanne",
    "id": "kooste",
-   "title": "Kolme asiaa mukaan",
+   "title": "Muista nämä kolme asiaa",
    "box": "Kooste",
    "cols": "c46",
    "left": [

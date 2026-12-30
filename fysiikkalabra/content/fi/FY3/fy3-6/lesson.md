@@ -7,11 +7,11 @@
 </svg>
 
 ## Ydinajatus
-Kun kappaleeseen siirtyy lämpöä eikä sen olomuoto muutu, sen sisäenergia kasvaa ja lämpötila nousee. Kokeissa havaitaan, että tarvittava lämpömäärä on suoraan verrannollinen sekä lämpötilan muutokseen että kappaleen massaan: kaksi kertaa suurempi lämpötilan nousu vaatii kaksinkertaisen lämpömäärän, ja kaksinkertainen vesimäärä vaatii kaksinkertaisen lämpömäärän. Lisäksi lämpömäärä riippuu aineesta. Kilogramman veden lämmittäminen yhdellä asteella vaatii noin $4{,}2\,\text{kJ}$, mutta kilogramman raudan lämmittäminen vain noin $0{,}45\,\text{kJ}$. Aineelle ominainen kerroin on ominaislämpökapasiteetti $c$, jonka yksikkö on J/(kg·K). Se kertoo, kuinka paljon energiaa tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä, ja sama määrä vapautuu, kun aine jäähtyy yhden kelvinin.
+Kun kappaleeseen siirtyy lämpöä eikä sen olomuoto muutu, sen sisäenergia kasvaa ja lämpötila nousee. Kokeissa havaitaan, että tarvittava lämpömäärä on suoraan verrannollinen sekä lämpötilan muutokseen että kappaleen massaan: kaksinkertainen lämpötilan nousu vaatii kaksinkertaisen lämpömäärän, ja samoin kaksinkertainen vesimäärä. Lisäksi lämpömäärä riippuu aineesta. Kilogramman veden lämmittäminen yhdellä asteella vaatii noin $4{,}2\,\text{kJ}$, mutta kilogramman raudan lämmittäminen vain noin $0{,}45\,\text{kJ}$. Aineelle ominainen kerroin on ominaislämpökapasiteetti $c$, jonka yksikkö on J/(kg·K). Se kertoo, kuinka paljon energiaa tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä, ja sama määrä vapautuu, kun aine jäähtyy yhden kelvinin.
 
 <figure class="unit-photo"><img src="pics/fy3/steaming-kettle.webp" alt="Vedenkeittimestä kaadetaan kuumaa vettä lasikannuun tummaa taustaa vasten, ja vesi höyryää."><figcaption>Kuumaa vettä kaadetaan vedenkeittimestä. Näkyvä huuru on tiivistyneitä vesipisaroita.</figcaption></figure>
 
-Rannan hiekka kuumenee vettä nopeammin. Tärkeä syy on, että veden ominaislämpökapasiteetti on poikkeuksellisen suuri: vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti, kun taas hiekka, jonka $c$ on noin viidesosa veden arvosta, kuumenee samalla energialla moninkertaisesti enemmän. Lisäksi aurinko lämmittää vain hiekan ohutta pintakerrosta, kun taas vedessä lämpeneminen ulottuu syvemmälle. Suuren ominaislämpökapasiteettinsa vuoksi järvet tasaavat rannikon lämpötiloja ja vesi on hyvä lämmönsiirtoaine lämmitysputkissa.
+Rannan hiekka kuumenee vettä nopeammin. Tärkeä syy on, että veden ominaislämpökapasiteetti on poikkeuksellisen suuri: vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta, joten sama energia nostaa sen lämpötilaa moninkertaisesti veteen verrattuna. Lisäksi aurinko lämmittää vain hiekan ohutta pintakerrosta, kun taas vedessä lämpeneminen ulottuu syvemmälle. Suuren ominaislämpökapasiteettinsa vuoksi järvet tasaavat rannikon lämpötiloja ja vesi on hyvä lämmönsiirtoaine lämmitysputkissa.
 
 <svg data-fig="water-sand" viewBox="0 0 600 384" role="img" aria-label="Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q, mitä kuvaavat yhtä pitkät nuolet. Veden lämpömittarin lukema nousee vähän, hiekan noin viisi kertaa enemmän, koska hiekan ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on tiheämpää kuin vesi." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-6-water-sand.webp" x="0" y="1.2" width="600" height="392.5" preserveAspectRatio="none"/>
@@ -29,10 +29,10 @@ Rannan hiekka kuumenee vettä nopeammin. Tärkeä syy on, että veden ominaislä
 ```pysahdy
 Samaan määrään vettä ja hiekkaa siirtyy yhtä paljon energiaa, ja massat ovat yhtä suuret. Kumpi lämpenee enemmän, ja miksi?
 ---
-Hiekka. Sen ominaislämpökapasiteetti on noin viidesosa veden arvosta, joten sama energia nostaa sen lämpötilaa noin viisi kertaa enemmän.
+Hiekka. Sen ominaislämpökapasiteetti on noin viidesosa veden arvosta, joten sen lämpötilan nousu on noin viisinkertainen veteen verrattuna.
 ```
 
-Kun kuuma ja kylmä kappale laitetaan yhteen eristettyyn astiaan, lämpöä siirtyy kuumemmasta kylmempään, kunnes molemmilla on sama lämpötila. Tätä tilaa sanotaan lämpötasapainoksi. Energia säilyy: kuuman kappaleen luovuttama lämpömäärä on yhtä suuri kuin kylmän vastaanottama. Eristettyä astiaa, jossa tämä mitataan, sanotaan kalorimetriksi, ja mittausta kalorimetriseksi mittaukseksi. Sillä voidaan määrittää tuntemattoman aineen ominaislämpökapasiteetti, kun veden ominaislämpökapasiteetti tunnetaan.
+Kun kuuma ja kylmä kappale laitetaan samaan eristettyyn astiaan, lämpöä siirtyy kuumemmasta kylmempään, kunnes molemmilla on sama lämpötila. Tätä tilaa sanotaan lämpötasapainoksi. Energia säilyy: kuuman kappaleen luovuttama lämpömäärä on yhtä suuri kuin kylmän vastaanottama. Eristettyä astiaa, jossa tämä mitataan, sanotaan kalorimetriksi, ja mittausta kalorimetriseksi mittaukseksi. Sillä voidaan määrittää tuntemattoman aineen ominaislämpökapasiteetti, kun veden ominaislämpökapasiteetti tunnetaan.
 
 <svg data-fig="calorimeter" viewBox="0 0 600 432" role="img" aria-label="Kalorimetri ennen ja jälkeen lämpötasapainon, periaatekuva, ei mittakaavassa. Ennen: eristetyssä astiassa on 0,300 kg vettä 20,0 °C:ssa ja sen yläpuolella langasta roikkuu 0,200 kg:n metallikappale 100,0 °C:ssa. Jälkeen: kappale on vedessä, ja sekä vesi että kappale ovat lämpötilassa 24,5 °C. Metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-6-calorimeter.webp" x="0" y="0" width="600" height="440" preserveAspectRatio="none"/>
@@ -95,7 +95,7 @@ T = \frac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2}
 Tasapainolämpötila on siis alkulämpötilojen painotettu keskiarvo, jossa painoina ovat kappaleiden lämpökapasiteetit $c_1 m_1$ ja $c_2 m_2$. Tavallinen keskiarvo saadaan vain, kun lämpökapasiteetit ovat yhtä suuret.
 
 ```pysahdy
-Eristetyssä astiassa sekoitetaan yhtä suuret massat samaa nestettä, joiden lämpötilat ovat $20\,{}^\circ\text{C}$ ja $60\,{}^\circ\text{C}$. Mikä on tasapainolämpötila?
+Eristetyssä astiassa sekoitetaan kaksi yhtä suurta määrää samaa nestettä. Toisen lämpötila on $20\,{}^\circ\text{C}$ ja toisen $60\,{}^\circ\text{C}$. Mikä on tasapainolämpötila?
 ---
 Lämpökapasiteetit ovat yhtä suuret, joten tasapainolämpötila on tavallinen keskiarvo: $(20\,{}^\circ\text{C} + 60\,{}^\circ\text{C})/2 = 40\,{}^\circ\text{C}$.
 ```
@@ -187,7 +187,7 @@ Kysytään metallin ominaislämpökapasiteettia $c_\text{m}$.
 Vesi lämpeni vain $4{,}5\,\text{K}$, vaikka metalli jäähtyi $75{,}5\,\text{K}$: veden lämpökapasiteetti on $C_\text{v} = m_\text{v} c_\text{v} = 0{,}300\,\text{kg} \cdot 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} = 1257\,\tfrac{\text{J}}{\text{K}}$, mikä on paljon enemmän kuin kappaleen lämpökapasiteetti $C_\text{m} = m_\text{m} c_\text{m} = 0{,}200\,\text{kg} \cdot 374{,}6\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \approx 75\,\tfrac{\text{J}}{\text{K}}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että lämpömäärä ja lämpötila ovat sama asia, tai että samaan lämpötilaan lämmitetyt kappaleet ovat saaneet saman määrän energiaa. Kilon veden ja kilon raudan lämmittäminen $20\,{}^\circ\text{C}$:sta $60\,{}^\circ\text{C}$:seen vaatii vedelle lähes kymmenkertaisen energian. Toinen virhe on laskea tasapainolämpötila keskiarvona. Kun $1{,}0\,\text{kg}$ 80-asteista vettä kaadetaan $3{,}0\,\text{kg}$:aan 20-asteista vettä, veden ominaislämpökapasiteetti $c$ on yhtälön molemmilla puolilla ja supistuu pois:
+Moni ajattelee, että lämpömäärä ja lämpötila ovat sama asia, tai että samaan lämpötilaan lämmitetyt kappaleet ovat saaneet saman määrän energiaa. Kun kilo vettä ja kilo rautaa lämmitetään $20\,{}^\circ\text{C}$:sta $60\,{}^\circ\text{C}$:seen, vesi tarvitsee rautaan verrattuna lähes kymmenkertaisen energian. Toinen virhe on laskea tasapainolämpötila keskiarvona. Kun $1{,}0\,\text{kg}$ 80-asteista vettä kaadetaan $3{,}0\,\text{kg}$:aan 20-asteista vettä, veden ominaislämpökapasiteetti $c$ on yhtälön molemmilla puolilla ja supistuu pois:
 ```latex
 \begin{aligned}
 &Q_\text{luovutettu} = Q_\text{vastaanotettu} \\[6pt]
@@ -200,7 +200,7 @@ Moni ajattelee, että lämpömäärä ja lämpötila ovat sama asia, tai että s
 &T = 35\,{}^\circ\text{C}
 \end{aligned}
 ```
-Kuuma vesi on vasemmalla puolella kuten yleisessä yhtälössä. Viimeisen ryhmän ensimmäisellä rivillä yhtälö on jaettu puolittain kilogrammalla ja sulut on kerrottu auki. Lopputulos ei siis ole $50\,{}^\circ\text{C}$ vaan $35\,{}^\circ\text{C}$, koska kylmää vettä on kolme kertaa enemmän kuin kuumaa. Sama tulos saadaan painotetulla keskiarvolla: $$\begin{aligned} &T \\ &= (3{,}0\,\text{kg} \cdot 20\,{}^\circ\text{C} + 1{,}0\,\text{kg} \cdot 80\,{}^\circ\text{C}) \\ &: 4{,}0\,\text{kg} \\ &= 35\,{}^\circ\text{C} \end{aligned}$$.
+Kuuma vesi on vasemmalla puolella kuten yleisessä yhtälössä. Viimeisen ryhmän ensimmäisellä rivillä yhtälö on jaettu puolittain kilogrammalla ja sulut on kerrottu auki. Lopputulos ei siis ole $50\,{}^\circ\text{C}$ vaan $35\,{}^\circ\text{C}$, koska kylmää vettä on kolminkertainen määrä kuumaan verrattuna. Sama tulos saadaan painotetulla keskiarvolla: $$\begin{aligned} &T \\ &= (3{,}0\,\text{kg} \cdot 20\,{}^\circ\text{C} + 1{,}0\,\text{kg} \cdot 80\,{}^\circ\text{C}) \\ &: 4{,}0\,\text{kg} \\ &= 35\,{}^\circ\text{C} \end{aligned}$$.
 
 Kolmas virhe on muuntaa $\Delta T$ kelvineiksi lisäämällä 273: lämpötilan muutos on sama kummallakin asteikolla.
 

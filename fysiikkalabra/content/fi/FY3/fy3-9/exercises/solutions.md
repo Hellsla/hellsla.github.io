@@ -5,7 +5,7 @@
 **Kaava:** $$\begin{aligned} p_1 V_1 &= p_2 V_2 \\ p_2 &= \dfrac{p_1 V_1}{V_2} \end{aligned}$$
 **Muunnokset:** Yksikköjä ei tarvitse muuntaa: tilavuudet ovat molemmat millilitroina, joten $\text{ml}$ supistuu pois, ja paine saadaan samassa yksikössä kuin $p_1$.
 **Sijoitus:** $p_2 = \dfrac{101\,\text{kPa} \cdot 30{,}0\,\text{ml}}{45{,}0\,\text{ml}} = 67{,}333\,\text{kPa}$
-**Vastaus:** $p_2 \approx 67{,}3\,\text{kPa}$, kolme merkitsevää numeroa. Kaikki kolme lähtötietoa ($101\,\text{kPa}$, $30{,}0\,\text{ml}$ ja $45{,}0\,\text{ml}$) ovat kolmen numeron arvoja, joten mikään ei rajoita tulosta kolmatta numeroa pidemmälle.
+**Vastaus:** $p_2 \approx 67{,}3\,\text{kPa}$, kolme merkitsevää numeroa. Kaikki kolme lähtötietoa ($101\,\text{kPa}$, $30{,}0\,\text{ml}$ ja $45{,}0\,\text{ml}$) ovat kolmen numeron arvoja, joten myös tulos annetaan kolmella numerolla.
 **Järkevyys:** Tilavuus kasvaa 1,5-kertaiseksi, joten paineen pitää pienentyä samalla kertoimella: $101\,\text{kPa} / 1{,}5 \approx 67\,\text{kPa}$. Paine on alle ilmanpaineen, joten ulkoilma painaa mäntää sisäänpäin, minkä tuntee mäntää vetäessä. Tulo $pV$ ennen ja jälkeen on $3030\,\text{kPa}\cdot\text{ml}$ molemmissa.
 
 ## fy3-9-L1-02
@@ -37,7 +37,7 @@
 **Muunnokset:** Lämpötilat kelvineinä: $T_1 = (22 + 273{,}15)\,\text{K} = 295{,}15\,\text{K}$ ja $T_2 = (-18 + 273{,}15)\,\text{K} = 255{,}15\,\text{K}$.
 **Sijoitus:** $V_2 = \dfrac{3{,}0\,\textsf{l} \cdot 255{,}15\,\text{K}}{295{,}15\,\text{K}} = 2{,}5934\,\textsf{l}$
 **Vastaus:** $V_2 \approx 2{,}6\,\textsf{l}$, kaksi merkitsevää numeroa. Rajoittava tieto on tilavuus $3{,}0\,\textsf{l}$; kelvinlämpötilat $295\,\text{K}$ ja $255\,\text{K}$ (kokonaisasteista) ovat kolmen numeron arvoja eivätkä rajoita.
-**Järkevyys:** Lämpötila laskee $40\,\text{K}$ eli noin $14\,\%$ alkuperäisestä $295\,\text{K}$:sta, joten tilavuus pienenee noin $14\,\%$ ja $3{,}0\,\textsf{l} \cdot 0{,}86 \approx 2{,}6\,\textsf{l}$. Pallo kutistuu, mikä näkyy ryppyisenä kumina. Celsiusasteilla laskettu $V_2 = 3{,}0\,\textsf{l} \cdot \dfrac{-18}{22}$ olisi negatiivinen, mikä on mahdotonta. Siksi lämpötilat on käytettävä kelvineinä.
+**Järkevyys:** Lämpötila laskee $40\,\text{K}$ eli noin $14\,\%$ alkuperäisestä $295\,\text{K}$:stä, joten tilavuus pienenee noin $14\,\%$ ja $3{,}0\,\textsf{l} \cdot 0{,}86 \approx 2{,}6\,\textsf{l}$. Pallo kutistuu, mikä näkyy ryppyisenä kumina. Celsiusasteilla laskettu $V_2 = 3{,}0\,\textsf{l} \cdot \dfrac{-18}{22}$ olisi negatiivinen, mikä on mahdotonta. Siksi lämpötilat on käytettävä kelvineinä.
 
 ## fy3-9-L1-05
 **Annettu:** $p_1 = 101\,\text{kPa}$, $\theta_1 = 22\,{}^\circ\text{C}$, $\theta_2 = -18\,{}^\circ\text{C}$, tilavuus vakio
@@ -52,7 +52,7 @@
 ## fy3-9-L2-01
 **Annettu:** $V_1 = 6{,}8\,\textsf{l}$, $p_1 = 300{,}0\,\text{bar}$, $p_2 = 101\,\text{kPa}$, $1\,\text{bar} = 100\,\text{kPa}$, lämpötila vakio
 **Kysytty:** ilman tilavuus $V_2$ ulkoilman paineessa kuutiometreinä
-**Periaate:** Ilman määrä ja lämpötila pysyvät samoina, kun ilma lasketaan ulos, joten Boylen laki pätee (tehtävä käskee olettaa sen päteväksi myös suurella paineella). Ilma laajenee, kunnes sen paine on sama kuin ilmanpaine.
+**Periaate:** Ilman määrä ja lämpötila pysyvät samoina, kun ilma lasketaan ulos, joten Boylen laki pätee (tehtävässä sen oletetaan pätevän myös suurella paineella). Ilma laajenee, kunnes sen paine on sama kuin ilmanpaine.
 **Kaava:** $$\begin{aligned} p_1 V_1 &= p_2 V_2 \\ V_2 &= \dfrac{p_1 V_1}{p_2} \end{aligned}$$
 **Muunnokset:** Paineet samaan yksikköön: $p_1 = 300{,}0\,\text{bar} = 300{,}0 \cdot 100\,\text{kPa} = 30\,000\,\text{kPa}$ (kerroin $100\,\text{kPa/bar}$ on määritelmä eikä rajoita). Tulos tulee litroina, ja $1\,\text{m}^3 = 1000\,\textsf{l}$.
 **Sijoitus:** $V_2 = \dfrac{30\,000\,\text{kPa} \cdot 6{,}8\,\textsf{l}}{101\,\text{kPa}} = 2019{,}8\,\textsf{l} = 2{,}0198\,\text{m}^3$
@@ -66,7 +66,7 @@
 **Kaava:** $$\begin{aligned} \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ T_2 &= \dfrac{T_1 p_2}{p_1} \\ \theta_2 &= T_2 - 273{,}15\,\text{K} \end{aligned}$$
 **Muunnokset:** $T_1 = (20 + 273{,}15)\,\text{K} = 293{,}15\,\text{K}$. Lopuksi kelvinit takaisin celsiusasteiksi vähentämällä $273{,}15$. Paineita ei tarvitse muuntaa, koska ne ovat samassa yksikössä.
 **Sijoitus:** $T_2 = \dfrac{293{,}15\,\text{K} \cdot 125\,\text{kPa}}{101\,\text{kPa}} = 362{,}81\,\text{K}$, joten $\theta_2 = (362{,}81 - 273{,}15)\,{}^\circ\text{C} = 89{,}66\,{}^\circ\text{C}$
-**Vastaus:** $\theta_2 \approx 90\,{}^\circ\text{C}$, kokonaisina celsiusasteina. Kelvinlämpötila $T_2 = 362{,}8\,\text{K} \approx 363\,\text{K}$ on kolmen numeron arvo, sillä paineet $101\,\text{kPa}$ ja $125\,\text{kPa}$ sekä $T_1 = 293\,\text{K}$ (kokonaisasteesta $20\,{}^\circ\text{C}$) ovat kolmen numeron arvoja. Kun vähennetään $273{,}15\,\text{K}$, lämpötilan tarkkuus on yksiköt, joten tulos annetaan täysinä asteina: $90\,{}^\circ\text{C}$.
+**Vastaus:** $\theta_2 \approx 90\,{}^\circ\text{C}$, kokonaisina celsiusasteina. Kelvinlämpötila $T_2 = 362{,}8\,\text{K} \approx 363\,\text{K}$ on kolmen numeron arvo, sillä paineet $101\,\text{kPa}$ ja $125\,\text{kPa}$ sekä $T_1 = 293\,\text{K}$ (kokonaisasteesta $20\,{}^\circ\text{C}$) ovat kolmen numeron arvoja. Kun siitä vähennetään $273{,}15\,\text{K}$, celsiuslämpötila tunnetaan yhden asteen tarkkuudella, joten tulos annetaan täysinä asteina: $90\,{}^\circ\text{C}$.
 **Järkevyys:** Paine kasvaa $125/101 \approx 1{,}24$-kertaiseksi, joten kelvinlämpötilan pitää kasvaa $24\,\%$: $293\,\text{K} \cdot 1{,}24 \approx 363\,\text{K}$. Saunan lauteilla on usein 80–$90\,{}^\circ\text{C}$, joten korkki voi todella ponnahtaa. Jos lasku tehtäisiin celsiusasteina, tulos olisi $20\,{}^\circ\text{C} \cdot \dfrac{125}{101} \approx 25\,{}^\circ\text{C}$, jolloin korkki ponnahtaisi jo huoneessa. Se ei pidä paikkaansa.
 
 ## fy3-9-L2-03
@@ -111,9 +111,9 @@ Keuhkot eivät veny niin paljon, vaan keuhkokudos voi vaurioitua jo paljon piene
 **Kysytty:** mittarin lukema eli ylipaine $\Delta p_2$ pakkasaamuna kilopascaleina
 **Periaate:** Renkaan tilavuus ja ilman määrä pysyvät samoina, joten paine on suoraan verrannollinen kelvinlämpötilaan. Verrannollisuus koskee kokonaispainetta, ei mittarin ylipainetta: ylipaine on kokonaispaine miinus ilmanpaine, ja renkaassa on ilmaa vielä silloinkin, kun mittari näyttää nollaa.
 **Kaava:** $$\begin{aligned} p_1 &= \Delta p_1 + p_0 \\ \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ p_2 &= \dfrac{p_1 T_2}{T_1} \\ \Delta p_2 &= p_2 - p_0 \end{aligned}$$
-**Muunnokset:** Kokonaispaine $p_1 = 250{,}0\,\text{kPa} + 101\,\text{kPa} = 351\,\text{kPa}$ (summan tarkkuus on yksiköt, koska $101\,\text{kPa}$ on annettu yksiköiden tarkkuudella). Lämpötilat kelvineinä: $T_1 = (20 + 273{,}15)\,\text{K} = 293{,}15\,\text{K}$ ja $T_2 = (-20 + 273{,}15)\,\text{K} = 253{,}15\,\text{K}$.
+**Muunnokset:** Kokonaispaine $p_1 = 250{,}0\,\text{kPa} + 101\,\text{kPa} = 351\,\text{kPa}$ (summa tunnetaan yhden kilopascalin tarkkuudella, koska $101\,\text{kPa}$ on annettu sillä tarkkuudella). Lämpötilat kelvineinä: $T_1 = (20 + 273{,}15)\,\text{K} = 293{,}15\,\text{K}$ ja $T_2 = (-20 + 273{,}15)\,\text{K} = 253{,}15\,\text{K}$.
 **Sijoitus:** $p_2 = \dfrac{351\,\text{kPa} \cdot 253{,}15\,\text{K}}{293{,}15\,\text{K}} = 303{,}11\,\text{kPa}$, joten $\Delta p_2 = 303{,}11\,\text{kPa} - 101\,\text{kPa} = 202{,}11\,\text{kPa}$
-**Vastaus:** $\Delta p_2 \approx 202\,\text{kPa}$, kolme merkitsevää numeroa. Ilmanpaine $101\,\text{kPa}$ on annettu yksiköiden tarkkuudella, joten sekä kokonaispaine $351\,\text{kPa}$ että $p_2 = 303\,\text{kPa}$ tunnetaan yksiköiden tarkkuudella (kolme numeroa); myös $T_1 = 293\,\text{K}$ ja $T_2 = 253\,\text{K}$ ovat kolmen numeron arvoja. Erotus $303 - 101$ säilyttää yksiköt, joten $202\,\text{kPa}$ on kolmen numeron arvo.
+**Vastaus:** $\Delta p_2 \approx 202\,\text{kPa}$, kolme merkitsevää numeroa. Ilmanpaine $101\,\text{kPa}$ on annettu yksiköiden tarkkuudella, joten sekä kokonaispaine $351\,\text{kPa}$ että $p_2 = 303\,\text{kPa}$ tunnetaan yksiköiden tarkkuudella (kolme numeroa); myös $T_1 = 293\,\text{K}$ ja $T_2 = 253\,\text{K}$ ovat kolmen numeron arvoja. Myös erotus $303 - 101$ tunnetaan yhden kilopascalin tarkkuudella, joten $202\,\text{kPa}$ on kolmen numeron arvo.
 **Järkevyys:** Kokonaispaine pienenee noin $14\,\%$ ($253/293 \approx 0{,}864$): $351\,\text{kPa} \cdot 0{,}864 \approx 303\,\text{kPa}$. Jos lukema sijoitettaisiin suoraan kaavaan, tulos olisi $250\,\text{kPa} \cdot 0{,}864 \approx 216\,\text{kPa}$, mikä on väärin, koska ylipaine ei ole verrannollinen lämpötilaan. Lukema laskee $250\,\text{kPa}$:sta $202\,\text{kPa}$:iin eli lähes viidenneksen, joten renkaat kannattaa tarkistaa pakkasella.
 
 ## fy3-9-L3-03
@@ -170,12 +170,12 @@ p &= kT \\
 \end{aligned}$$
 
 **Vastaus:** $p \approx 127\,\text{kPa}$, kolme merkitsevää numeroa kuten taulukon paineissa.
-**Järkevyys:** Kelvinlämpötila kasvaa lämpötilasta $80\,{}^\circ\text{C}$ lämpötilaan $100\,{}^\circ\text{C}$ suhteessa $373{,}15 : 353{,}15 \approx 1{,}057$, ja $$\begin{aligned} &119{,}8\,\text{kPa} \cdot 1{,}057 \\ &\approx 126{,}6\,\text{kPa} \end{aligned}$$. Sama lasku alkutilasta: $99{,}8\,\text{kPa} \cdot \dfrac{373{,}15}{293{,}15} \approx 127{,}0\,\text{kPa}$. Tulos on suurempi kuin viimeinen mitattu arvo $119{,}8\,\text{kPa}$, kuten pitääkin, kun lämpötila nousee.
+**Järkevyys:** Kun lämpötila nousee $80\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen, kelvinlämpötila kasvaa suhteessa $373{,}15 : 353{,}15 \approx 1{,}057$, ja $$\begin{aligned} &119{,}8\,\text{kPa} \cdot 1{,}057 \\ &\approx 126{,}6\,\text{kPa} \end{aligned}$$. Sama lasku alkutilasta: $99{,}8\,\text{kPa} \cdot \dfrac{373{,}15}{293{,}15} \approx 127{,}0\,\text{kPa}$. Tulos on suurempi kuin viimeinen mitattu arvo $119{,}8\,\text{kPa}$, kuten pitääkin, kun lämpötila nousee.
 
 ## fy3-9-L2-06
 **Annettu:** taulukosta $V = 10{,}0$; $20{,}0$; $30{,}0$; $40{,}0\,\text{ml}$ ja $p = 200$; $109$; $75{,}0$; $57{,}1\,\text{kPa}$, lämpötila vakio; letkun ja mittarin ilman tilavuus $V_\text{h}$ on vakio mutta tuntematon
 **Kysytty:** a) tulon $pV$ käyttäytyminen ja virheen laji; b) tilavuus $V_\text{h}$ millilitroina
-**Periaate:** Suljettua ilmaa on ruiskussa ja letkussa yhteensä tilavuus $V + V_\text{h}$. Lämpötila ja ilman määrä pysyvät samoina, joten Boylen laki pätee koko ilmalle: $p\,(V + V_\text{h})$ on vakio. Oppilas laski tulon vain ruiskun tilavuudella.
+**Periaate:** Ruiskussa ja letkussa olevan suljetun ilman kokonaistilavuus on $V + V_\text{h}$. Lämpötila ja ilman määrä pysyvät samoina, joten Boylen laki pätee koko ilmalle: $p\,(V + V_\text{h})$ on vakio. Oppilas laski tulon vain ruiskun tilavuudella.
 **Kuvaajan lukeminen:** Taulukosta lasketaan jokaisen rivin tulo $pV$ ja valitaan b)-kohtaan ensimmäinen rivi $(10{,}0\,\text{ml};\ 200\,\text{kPa})$ ja viimeinen rivi $(40{,}0\,\text{ml};\ 57{,}1\,\text{kPa})$.
 **Mallivastaus a):** Tulot ovat $pV = 2000$; $2180$; $2250$; $2284\,\text{kPa}\cdot\text{ml}$. Ne kasvavat tilavuuden mukana, koska ilmaa on todellisuudessa aina $V_\text{h}$ enemmän kuin asteikolta luetaan. Kun $V$ on pieni, tämä lisätilavuus on suuri osa kokonaistilavuudesta ja tulo $pV$ jää todellista pienemmäksi.
 
@@ -189,7 +189,7 @@ V_\text{h} &= \dfrac{284\,\text{kPa}\cdot\text{ml}}{142{,}9\,\text{kPa}} \\
 &= 1{,}99\,\text{ml}
 \end{aligned}$$
 
-**Vastaus:** $V_\text{h} \approx 2{,}0\,\text{ml}$, kaksi merkitsevää numeroa. Tulo-ero $284\,\text{kPa}\cdot\text{ml}$ on pieni verrattuna tuloihin, joten tulos on herkkä lukemille ja sitä ei voi antaa tarkemmin.
+**Vastaus:** $V_\text{h} \approx 2{,}0\,\text{ml}$, kaksi merkitsevää numeroa. Tulojen erotus $284\,\text{kPa}\cdot\text{ml}$ on pieni verrattuna tuloihin, joten tulos on herkkä lukemille ja sitä ei voi antaa tarkemmin.
 **Järkevyys:** Tulot $p\,(V + V_\text{h})$ arvolla $V_\text{h} = 2{,}0\,\text{ml}$ ovat $200 \cdot 12{,}0 = 2400$; $109 \cdot 22{,}0 = 2398$; $75{,}0 \cdot 32{,}0 = 2400$ ja $$\begin{aligned} &57{,}1 \cdot 42{,}0 \\ &= 2398\,\text{kPa}\cdot\text{ml} \end{aligned}$$. Ne ovat vakioita alle $0{,}1\,\%$:n tarkkuudella, joten korjattu Boylen laki sopii kaikkiin neljään riviin. Kahden millilitran letkutilavuus on järkevä: ohut letku ja mittarin sisus mahtuvat pieneen tilaan.
 
 ## fy3-9-L2-07
@@ -270,9 +270,9 @@ h &= \dfrac{399{,}5\,\text{kPa} - 101\,\text{kPa}}{9{,}81\,\tfrac{\text{kPa}}{\t
 &= 30{,}43\,\text{m}
 \end{aligned}$$
 
-**Vastaus:** $h \approx 30\,\text{m}$, kaksi merkitsevää numeroa kuten rajatilavuudessa $1{,}5\,\textsf{l}$. Jos käytetään pintaa vastaavaa tuloa $101\,\text{kPa} \cdot 6{,}0\,\textsf{l} = 606\,\text{kPa}\cdot\textsf{l}$, tulos on $31\,\text{m}$, mikä on saman suuruinen.
+**Vastaus:** $h \approx 30\,\text{m}$, kaksi merkitsevää numeroa kuten rajatilavuudessa $1{,}5\,\textsf{l}$. Jos käytetään pintaa vastaavaa tuloa $101\,\text{kPa} \cdot 6{,}0\,\textsf{l} = 606\,\text{kPa}\cdot\textsf{l}$, tulos on $31\,\text{m}$, siis lähes sama.
 **Mallivastaus c):** Paineen suhde on $399{,}5 : 101 \approx 4{,}0$, eli paine on nelinkertainen pintaan verrattuna. Kolmenkymmenen metrin vesipatsas lisää painetta noin $3 \cdot 101\,\text{kPa}$, ja siihen lisätään vielä ilmanpaine. Tilavuuksien suhde on $6{,}0\,\textsf{l} : 1{,}5\,\textsf{l} = 4{,}0$, eli tilavuus on neljäsosa. Suhteet ovat käänteiset, kuten Boylen laki vaatii.
-**Järkevyys:** Taulukon rivi $h = 20{,}0\,\text{m}$ antaa paineen $297\,\text{kPa}$ eli noin kolminkertaisen ilmanpaineen ja tilavuuden $2{,}0\,\textsf{l}$ eli kolmasosan. Jokainen lisätty $10\,\text{m}$ lisää painetta noin $98\,\text{kPa}$ eli noin ilmanpaineen verran, joten syvyydessä $30\,\text{m}$ paine on noin $4$-kertainen ja tilavuus neljäsosa, $6{,}0\,\textsf{l} : 4 = 1{,}5\,\textsf{l}$. Syvyys $30\,\text{m}$ on taulukon syvimmän rivin $20\,\text{m}$ alapuolella, joten kyseessä on ekstrapolointi, jonka luotettavuus perustuu oletukseen vakiolämpötilasta ja vakioilmamäärästä.
+**Järkevyys:** Taulukon rivi $h = 20{,}0\,\text{m}$ antaa paineen $297\,\text{kPa}$ eli noin kolminkertaisen ilmanpaineen ja tilavuuden $2{,}0\,\textsf{l}$ eli kolmasosan. Jokainen lisätty $10\,\text{m}$ lisää painetta noin $98\,\text{kPa}$ eli noin ilmanpaineen verran, joten syvyydessä $30\,\text{m}$ paine on noin $4$-kertainen ja tilavuus neljäsosa, $6{,}0\,\textsf{l} : 4 = 1{,}5\,\textsf{l}$. Syvyys $30\,\text{m}$ on taulukon syvimmän rivin $20\,\text{m}$ alapuolella, joten kyseessä on ekstrapolointi, jonka luotettavuus perustuu oletukseen, että lämpötila ja ilman määrä pysyvät samoina.
 
 ## fy3-9-L2-08
 **Kysytty:** mikä neljästä kuvaajasta esittää ruiskun ilman paineen $p$ tilavuuden $V$ funktiona, kun $40\,\text{ml}$ ilmaa paineessa $100\,\text{kPa}$ puristetaan hitaasti tilavuuteen $10\,\text{ml}$ samassa lämpötilassa.
@@ -296,7 +296,7 @@ Kuvaaja B kulkee pisteiden $(40\,\text{ml};\ 100\,\text{kPa})$, $(20\,\text{ml};
 **Kaava:** $$\begin{aligned} p_1 V_1 &= p_2 V_2 \\ V_2 &= \dfrac{p_1 V_1}{p_2} \end{aligned}$$
 **Muunnokset:** $70\,100\,\text{Pa} = 70{,}1\,\text{kPa}$, koska $1\,\text{kPa} = 1000\,\text{Pa}$. Tilavuus pysyy litroissa, koska paineyksiköt supistuvat.
 **Sijoitus:** $V_2 = \dfrac{101\,\text{kPa} \cdot 2{,}0\,\textsf{l}}{70{,}1\,\text{kPa}} = 2{,}882\,\textsf{l}$
-**Vastaus:** $V_2 \approx 2{,}9\,\textsf{l}$, kaksi merkitsevää numeroa kuten tilavuudessa $2{,}0\,\textsf{l}$. Paine $70\,100\,\text{Pa}$ on MAFY-taulukosta (ilmanpaine, tiheys ja lämpötila eri korkeuksilla); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $V_2 \approx 2{,}9\,\textsf{l}$, kaksi merkitsevää numeroa kuten tilavuudessa $2{,}0\,\textsf{l}$. Paine $70\,100\,\text{Pa}$ on MAFY-taulukosta (ilmanpaine, tiheys ja lämpötila eri korkeuksilla); vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Paine pienenee, joten tilavuuden täytyy kasvaa. Painesuhde on $101 : 70{,}1 \approx 1{,}44$, ja $2{,}0\,\textsf{l} \cdot 1{,}44 \approx 2{,}9\,\textsf{l}$. Tulo $pV$ on lopussa $70{,}1\,\text{kPa} \cdot 2{,}882\,\textsf{l} = 202\,\text{kPa}\cdot\textsf{l}$, sama kuin alussa $$\begin{aligned} &101\,\text{kPa} \cdot 2{,}0\,\textsf{l} \\ &= 202\,\text{kPa}\cdot\textsf{l} \end{aligned}$$.
 
 ## fy3-9-L2-09

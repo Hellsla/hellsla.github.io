@@ -152,7 +152,7 @@ $$
 ## fy3-15-L2-05
 **Annettu:** taulukosta vuonna 2023 polttoaineen energia $E_\text{o} = 2450\,\text{GWh}$, sähkö $E_\text{s} = 735\,\text{GWh}$ ja kaukolämpö $E_\text{k} = 1470\,\text{GWh}$; vuosien 2021 ja 2022 arvot ovat taulukossa
 **Kysytty:** vuoden 2023 kokonaishyötysuhde $\eta_\text{kok}$ prosentteina
-**Periaate:** Yhteistuotantolaitoksessa hyödyksi saadaan sekä sähkö että kaukolämpö, joten kokonaishyötysuhteessa lasketaan molemmat. Sama suhde energioina kuin tehoina, koska laitos toimii saman ajan.
+**Periaate:** Yhteistuotantolaitoksessa hyödyksi saadaan sekä sähkö että kaukolämpö, joten kokonaishyötysuhteessa lasketaan molemmat. Suhde on energioille sama kuin tehoille, koska energiat koskevat samaa aikaa.
 **Kaava:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ ja $\eta_\text{kok} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
 **Muunnokset:** Kaikki energiat ovat gigawattitunteina, joten yksiköt supistuvat eikä muunnoksia tarvita. Tulokset kerrotaan sadalla prosenteiksi.
 **Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2550} = 31{,}4\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2550} = 86{,}7\,\%$ (2022).
@@ -247,7 +247,7 @@ $$
 **Vastaus:** $13{,}6\,\text{kt}$, kolme merkitsevää numeroa, koska sähköenergia $36{,}0\,\text{GWh}$, hyötysuhde $0{,}380$, lämpöarvo $25{,}0\,\tfrac{\text{MJ}}{\text{kg}}$ ja muuntokerroin $3{,}60 \cdot 10^{12}\,\text{J}/\text{GWh}$ ovat kaikki kolmella numerolla.
 **Järkevyys:** Arvio: $\tfrac{1{,}3 \cdot 10^{14}\,\text{J}}{0{,}4 \cdot 2{,}5 \cdot 10^7\,\tfrac{\text{J}}{\text{kg}}} \approx 1{,}3 \cdot 10^7\,\text{kg}$. Määrä vastaa noin 270 junavaunullista hiiltä, kun vaunuun mahtuu $50\,\text{t}$.
 
-Hyötysuhteita ei voi verrata suoraan: hiilivoimalassa nimittäjä on ostettu polttoaine, joka kuluu: sen energiasta noin $38\,\%$ muuttuu sähköksi ja loput siirtyy hukkalämpönä ympäristöön, ja palamisessa syntyy päästöjä, mutta tuulen energia ei ole varasto, jota kuluu. Tuulipuiston hyötysuhde kertoo vain, kuinka suuri osa roottorin läpi virtaavan ilman liike-energiasta saadaan sähköksi.
+Hyötysuhteita ei voi verrata suoraan. Hiilivoimalassa nimittäjä on ostettu polttoaine, joka kuluu. Sen energiasta noin $38\,\%$ muuttuu sähköksi ja loput siirtyy hukkalämpönä ympäristöön, ja palamisessa syntyy päästöjä. Tuulen energia taas ei ole varasto, joka kuluisi. Tuulipuiston hyötysuhde kertoo vain, kuinka suuri osa roottorin läpi virtaavan ilman liike-energiasta saadaan sähköksi.
 
 ## fy3-15-L3-03
 **Annettu:** lämmitystarve $Q_1 = 100\,\text{kWh}$, lämpökerroin $\varepsilon = 3{,}00$, voimalan hyötysuhde $\eta_\text{voimala} = 0{,}400$ ja siirron osuus $\eta_\text{siirto} = 0{,}950$
@@ -312,7 +312,7 @@ P_\text{k} &= \dfrac{Q}{t} \\
 $$
 **Muunnokset:** $\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot \dfrac{\text{kg}}{\text{s}} \cdot \text{K} = \dfrac{\text{kJ}}{\text{s}} = \text{kW}$ ja $1\,\text{MW} = 1000\,\text{kW}$
 **Sijoitus:** $P_\text{k} = 4{,}182\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 80\,\dfrac{\text{kg}}{\text{s}} \cdot 40\,\text{K} = 13\,382\,\text{kW} = 13{,}4\,\text{MW}$
-**Vastaus:** $P_\text{k} \approx 13\,\text{MW}$, kaksi merkitsevää numeroa kuten tiedoissa $80\,\text{kg/s}$ ja $40\,\text{K}$. Arvo $c = 4{,}182\,\text{kJ/(kg}\cdot\text{K)}$ on MAFY-taulukosta (ominaislämpökapasiteetit, nesteet, vesi, $20\,{}^\circ\text{C}$); kuumalle vedelle ero on pieni, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $P_\text{k} \approx 13\,\text{MW}$, kaksi merkitsevää numeroa kuten tiedoissa $80\,\text{kg/s}$ ja $40\,\text{K}$. Arvo $c = 4{,}182\,\text{kJ/(kg}\cdot\text{K)}$ on MAFY-taulukosta (ominaislämpökapasiteetit, nesteet, vesi, $20\,{}^\circ\text{C}$); kuumalle vedelle ero on pieni, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Karkea arvio: $4\,\text{kJ/(kg}\cdot\text{K)} \cdot 80\,\text{kg/s} \cdot 40\,\text{K} = 12\,800\,\text{kW} \approx 13\,\text{MW}$. Teho on sopiva kaupungin kaukolämpöverkon osalle, ja se on pienempi kuin voimalaitoksen polttoaineteho, joka on kymmeniä tai satoja megawatteja.
 
 ## fy3-15-L2-09

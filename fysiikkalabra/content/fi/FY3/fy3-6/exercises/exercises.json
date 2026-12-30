@@ -97,13 +97,13 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Ominaislämpökapasiteetteja: Kiinteät aineet*."
+        "Arvo löytyy MAFY-taulukosta *Ominaislämpökapasiteetteja: Kiinteät aineet*."
       ]
     },
     {
       "id": "fy3-6-L1-10",
       "level": 1,
-      "text": "Täyteen laskettuun ammeeseen mahtuu vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$ vettä on massaltaan $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
+      "text": "Täyteen ammeeseen mahtuu vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$:n vesimäärän massa on $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
       "kind": [
         "model",
         "reasoning"
@@ -216,7 +216,7 @@
     {
       "id": "fy3-6-L2-06",
       "level": 2,
-      "text": "Kahta nestettä, A ja B, lämmitetään kahdessa samanlaisessa kalorimetrissä samalla sähkövastuksen teholla. Kummassakin on $0{,}40\\,\\text{kg}$ nestettä. Toinen neste on vettä ja toinen öljyä. Lämpötilat mitataan puolen minuutin välein (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Kumpi neste on vettä? Perustele.\n\nb) Laske öljyn ominaislämpökapasiteetti käyttämällä veden taulukkoarvoa. Vertaa nesteiden lämpötilan nousua ajassa $120\\,\\text{s}$.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kahta nestettä, A ja B, lämmitetään kahdessa samanlaisessa kalorimetrissä samalla sähkövastuksen teholla. Kummassakin on $0{,}40\\,\\text{kg}$ nestettä. Toinen neste on vettä ja toinen öljyä. Lämpötilat mitataan puolen minuutin välein (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Kumpi neste on vettä? Perustele.\n\nb) Laske öljyn ominaislämpökapasiteetti veden taulukkoarvon avulla. Vertaa sitä varten, kuinka paljon kummankin nesteen lämpötila nousee $120\\,\\text{s}$:n aikana.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"
@@ -285,7 +285,7 @@
       "choices": [
         {
           "text": "Rivi 1: lämpötilan muutoksen laskeminen",
-          "feedback": "Rivi 1 on oikein: $\\Delta T$ on loppulämpötila miinus alkulämpötila, ja jäähtyessä se on negatiivinen. Lämpötilan muutos on sama kelvineinä ja celsiusasteina, joten lukua $273$ ei lisätä. Jos rivin luulee virheelliseksi, ajattelee, että muutos pitää muuntaa kelvineiksi lisäämällä $273$."
+          "feedback": "Rivi 1 on oikein: $\\Delta T$ on loppulämpötila miinus alkulämpötila, ja jäähtyessä se on negatiivinen. Lämpötilan muutos on sama kelvineinä ja celsiusasteina, joten lukua $273$ ei lisätä. Jos valitsit tämän rivin, ajattelit ehkä, että muutos pitää muuntaa kelvineiksi lisäämällä $273$."
         },
         {
           "text": "Rivi 2: lämpömäärän kaava",

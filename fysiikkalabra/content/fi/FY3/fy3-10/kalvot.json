@@ -59,7 +59,7 @@
   {
    "type": "tilanne",
    "id": "punnitus",
-   "title": "Punnitaan sama pallo neljällä kaasulla",
+   "title": "Punnitaan sama pallo neljällä eri kaasulla täytettynä",
    "box": "Tutki",
    "cols": "c64",
    "left": [
@@ -426,7 +426,7 @@
      "f": "a"
     },
     {
-     "p": "**Sekayksiköt.** kPa ja $\\text{m}^3$, tai Pa ja litrat: tulos on tuhatkertaisesti väärä.",
+     "p": "**Sekayksiköt.** kPa ja $\\text{m}^3$, tai Pa ja litrat: tulos on tuhatkertainen tai tuhannesosa oikeasta.",
      "f": "b"
     },
     {

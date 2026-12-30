@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Työ pysyy samana, koska voima ei muutu.",
-          "feedback": "Mallin arvot näyttävät, että työ kasvaa, vaikka voima pysyy samana. Työ riippuu myös matkasta: $(s, F)$-kuvaajan pinta-ala levenee, kun $s$ kasvaa."
+          "feedback": "Mallin arvot näyttävät, että työ kasvaa, vaikka voima pysyy samana. Työ riippuu myös matkasta: $(s, F)$-kuvaajan pinta-ala kasvaa, kun $s$ kasvaa."
         },
         {
           "text": "Työ kaksinkertaistuu.",
@@ -105,7 +105,7 @@
       "type": "choice",
       "layout": "models",
       "title": "Ennuste 3: reppu käytävällä",
-      "prompt": "Kannat $98\\,\\text{N}$ painavaa reppua $20\\,\\text{m}$ vaakasuoraa käytävää tasaisella vauhdilla. Kolme opiskelijaa selittää, kuinka suuren työn kannatteleva voimasi tekee reppuun. Kuka on oikeassa? Simulaatio ei testaa tätä, sillä siinä voima on aina liikkeen suuntainen; vertaa ennustettasi Teoriatiivistelmän malliin ja kuvaan.",
+      "prompt": "Kannat $98\\,\\text{N}$ painavaa reppua $20\\,\\text{m}$ vaakasuoraa käytävää tasaisella vauhdilla. Kolme opiskelijaa selittää, kuinka suuren työn kannatteleva voimasi tekee reppuun. Kuka on oikeassa? Simulaatiolla tätä ei voi testata, sillä siinä voima on aina liikkeen suuntainen. Vertaa ennustettasi Teoria-osan malliin ja kuvaan.",
       "justify": true,
       "choices": [
         {
@@ -115,7 +115,7 @@
         {
           "text": "Aino: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
           "correct": true,
-          "feedback": "Juuri näin: liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa voiman ylläpitoon, mutta se ei ole reppuun tehtyä työtä. Todiste on Teorian kuvassa ja mallissa: työ lasketaan vain liikkeen suuntaisesta voimasta, ja kannattelevalla voimalla sitä ei ole."
+          "feedback": "Juuri näin: liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa voiman ylläpitoon, mutta se ei ole reppuun tehtyä työtä. Katso Teoria-osan kuvaa ja mallia: työtä tekee vain liikkeen suuntainen voima, eikä kannatteleva voima ole liikkeen suuntainen."
         },
         {
           "text": "Cem: Työ on jotain nollan ja $2{,}0\\,\\text{kJ}$:n väliltä, koska osa voimasta on liikkeen suuntainen.",
@@ -328,7 +328,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 vaatii päättelyä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 3 tehtävissä tarvitaan päättelyä."
     },
     {
       "id": "check-1",
@@ -362,7 +362,7 @@
         {
           "text": "Noin $98\\,\\text{J}$.",
           "correct": true,
-          "feedback": "Oikein. Nostossa voima on ylöspäin ja liike ylöspäin, joten $$\\begin{aligned} W &= G h \\\\ &= 98{,}1\\,\\text{N} \\cdot 1{,}0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. Vaakasuoralla kantamisella kannatteleva voima on pystysuora ja liike vaakasuora, eli voima on kohtisuorassa liikettä vastaan, joten se ei tee työtä."
+          "feedback": "Oikein. Nostossa voima on ylöspäin ja liike ylöspäin, joten $$\\begin{aligned} W &= G h \\\\ &= 98{,}1\\,\\text{N} \\cdot 1{,}0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. Vaakasuoraan kannettaessa kannatteleva voima on pystysuora ja liike vaakasuora. Voima on siis kohtisuorassa liikettä vastaan, joten se ei tee työtä."
         },
         {
           "text": "Noin $590\\,\\text{J}$.",
@@ -370,7 +370,7 @@
         },
         {
           "text": "Noin $490\\,\\text{J}$, koska kantaminen on raskaampaa kuin nostaminen.",
-          "feedback": "Väsyminen ei ole fysiikan työtä. Vaakasuoralla kantamisella kannatteleva voima on kohtisuorassa liikettä vastaan, joten työ on nolla, vaikka lihakset väsyvät. Lukuarvo $490\\,\\text{J}$ olisi $98{,}1\\,\\text{N} \\cdot 5{,}0\\,\\text{m}$."
+          "feedback": "Väsyminen ei ole fysiikan työtä. Vaakasuoraan kannettaessa kannatteleva voima on kohtisuorassa liikettä vastaan, joten työ on nolla, vaikka lihakset väsyvät. Lukuarvo $490\\,\\text{J}$ olisi $98{,}1\\,\\text{N} \\cdot 5{,}0\\,\\text{m}$."
         },
         {
           "text": "$0\\,\\text{J}$, koska laatikon vauhti ei muutu.",
@@ -410,14 +410,14 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä ja siirrä",
-      "prompt": "Selitä omin sanoin, miksi hissin moottori tekee saman työn riippumatta nostonopeudesta, mutta tarvitsee nopeammassa nostossa suuremman tehon. Käytä käsitteitä työ, teho ja yksiköitä.",
+      "prompt": "Selitä omin sanoin, miksi hissin moottori tekee saman työn riippumatta nostonopeudesta, mutta tarvitsee nopeammassa nostossa suuremman tehon. Käytä käsitteitä työ ja teho sekä niiden yksiköitä.",
       "criteria": [
         "Sanon, että työ $W = Fs$ riippuu nostovoimasta ja nostokorkeudesta, ei ajasta.",
         "Sanon, että teho on työ jaettuna ajalla, $P = W/t$, tai voima kertaa nopeus, $P = Fv$.",
         "Käytän yksiköitä oikein: työ jouleina, teho watteina.",
         "Yhdistän päättelyn hissiin: sama kuorma ja korkeus, lyhyempi aika."
       ],
-      "model": "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen ja matka on nostokorkeus. Työ $W = Fs = Gh$ riippuu vain näistä, ei siitä, kuinka kauan nosto kestää. Nopeampi hissi tekee saman työn lyhyemmässä ajassa, joten sen teho $P = W/t$ on suurempi; esimerkiksi kaksi kertaa nopeampi hissi tarvitsee kaksinkertaisen tehon. Työ mitataan jouleina ja teho watteina, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
+      "model": "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen ja matka on nostokorkeus. Työ $W = Fs = Gh$ riippuu vain näistä, ei siitä, kuinka kauan nosto kestää. Nopeampi hissi tekee saman työn lyhyemmässä ajassa, joten sen teho $P = W/t$ on suurempi. Jos nopeus on esimerkiksi kaksinkertainen, hissi tarvitsee kaksinkertaisen tehon. Työ mitataan jouleina ja teho watteina, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
       "optional": true
     },
     {

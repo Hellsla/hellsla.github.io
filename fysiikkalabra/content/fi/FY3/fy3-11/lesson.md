@@ -20,7 +20,7 @@ Kun kaasu laajenee ja työntää mäntää, se tekee työtä. Kaasu painaa mänt
 </svg>
 
 ```pysahdy
-Kaasun paine on $100\,\text{kPa}$, ja se laajenee tilavuuden $0{,}010\,\text{m}^3$ verran. Paine pysyy vakiona. Kuinka suuren työn kaasu tekee?
+Kaasun paine on $100\,\text{kPa}$, ja kaasun tilavuus kasvaa $0{,}010\,\text{m}^3$. Paine pysyy vakiona. Kuinka suuren työn kaasu tekee?
 ---
 $W_\text{k} = p\,\Delta V$, joten $W_\text{k} = 1{,}0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3$).
 ```
@@ -225,13 +225,13 @@ Hyötysuhteet ovat osamääriä, joten niissä on yhtä monta numeroa kuin epät
 **Järkevyys.** Energia säilyy: $190\,\text{MW} + 310\,\text{MW} = 500\,\text{MW}$ ja $$\begin{aligned} &150\,\text{MW} + 290\,\text{MW} + 60\,\text{MW} \\ &= 500\,\text{MW} \end{aligned}$$. Sähköntuotannon hyötysuhde jää selvästi alle $100\,\%$:n, koska lämpövoimakoneen on luovutettava osa lämmöstä kylmempään. Kokonaishyötysuhdekaan ei ole $100\,\%$, koska osa lämmöstä poistuu savukaasujen ja muiden häviöiden mukana. Sähköä saadaan yhteistuotannossa vähemmän, koska höyry lauhdutetaan korkeammassa lämpötilassa, jotta sen lämpö kelpaa kaukolämmöksi. Polttoaineen energia käytetään silti paljon paremmin hyödyksi.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että parempi tekniikka voisi tehdä lämpövoimakoneesta lähes täydellisen, niin että kaikki lämpö muuttuisi työksi. Kitkan ja muiden häviöiden vähentäminen auttaa, mutta osa lämmöstä on aina luovutettava kylmempään ympäristöön, joten lämpövoimakoneen hyötysuhde jää selvästi alle $100\,\%$:n. Simulaation kitkaton mäntä näyttää syyn: jotta mäntä saadaan alas pienemmällä työllä kuin se nousi, kaasua on jäähdytettävä, ja jäähdytyksessä lämpöä siirtyy kylmään veteen. Raja koskee lämpöä työksi muuttavaa konetta, ei kaikkia laitteita: esimerkiksi sähkölämmittimessä käytännössä kaikki sähköenergia kasvattaa vastuksen sisäenergiaa ja siirtyy lämpönä huoneeseen.
+Moni ajattelee, että parempi tekniikka voisi tehdä lämpövoimakoneesta lähes täydellisen, niin että kaikki lämpö muuttuisi työksi. Kitkan ja muiden häviöiden vähentäminen auttaa, mutta osa lämmöstä on aina luovutettava kylmempään ympäristöön, joten lämpövoimakoneen hyötysuhde jää selvästi alle $100\,\%$:n. Simulaation kitkaton mäntä näyttää syyn: jotta mäntä saadaan alas pienemmällä työllä kuin kaasu teki männän noustessa, kaasua on jäähdytettävä, ja jäähdytyksessä lämpöä siirtyy kylmään veteen. Raja koskee lämpöä työksi muuttavaa konetta, ei kaikkia laitteita: esimerkiksi sähkölämmittimessä käytännössä kaikki sähköenergia kasvattaa vastuksen sisäenergiaa ja siirtyy lämpönä huoneeseen.
 
-Toinen virhe on pitää lämpöpumppua ikiliikkujana, koska se luovuttaa enemmän lämpöä kuin käyttää sähköä. Ylimääräinen lämpö tulee ulkoilmasta, eikä energiaa synny tyhjästä. Kolmas virhe on ajatella, että paineistettu kaasu tekee työtä jo sillä, että sen paine on suuri. Työtä tehdään vain, kun tilavuus muuttuu ja mäntä liikkuu.
+Toinen virhe on pitää lämpöpumppua ikiliikkujana, koska se luovuttaa enemmän lämpöä kuin käyttää sähköä. Ylimääräinen lämpö tulee ulkoilmasta, eikä energiaa synny tyhjästä. Kolmas virhe on ajatella, että paineistettu kaasu tekee työtä jo siksi, että sen paine on suuri. Työtä tehdään vain, kun tilavuus muuttuu ja mäntä liikkuu.
 
 ## Tiivistelmä
 - Vakiopaineessa laajeneva kaasu tekee työn $W_\text{k} = p\,\Delta V$, joka on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Ensimmäisessä pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $W = -W_\text{k}$ ja $\Delta U = Q - p\,\Delta V$.
-- Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen männän palautusta tai sen aikana; silloin lämpöä siirtyy kylmempään.
+- Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen männän palautusta tai sen aikana; silloin lämpöä siirtyy kylmempään ympäristöön.
 - Lämpövoimakone ottaa lämpöä $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$.
 - Hyötysuhde on $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. Lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi.
 - Lauhdevoimalaitoksen sähköntuotannon hyötysuhde on noin $40\,\%$. Sähkön ja lämmön yhteistuotannossa lauhduttimen lämpö käytetään kaukolämpönä, joten kokonaishyötysuhde, jossa hyödyksi lasketaan sähkö ja lämpö, on 85–$90\,\%$.

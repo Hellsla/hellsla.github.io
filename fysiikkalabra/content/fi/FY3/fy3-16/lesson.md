@@ -32,7 +32,7 @@ Saunan kiuas lämmittää kiviä, joiden ominaislämpökapasiteetti on noin $800
 ```pysahdy
 Miksi kivet jäähtyvät heti, kun niille heitetään löylyvettä?
 ---
-Veden höyrystäminen vaatii $452\,\text{kJ}$ $0{,}20\,\text{kg}$:lle, paljon enemmän kuin lämmittäminen ($67\,\text{kJ}$), ja tämä energia otetaan kivistä.
+$0{,}20\,\text{kg}$:n vesimäärän höyrystäminen vaatii $452\,\text{kJ}$, paljon enemmän kuin lämmittäminen ($67\,\text{kJ}$), ja tämä energia otetaan kivistä.
 ```
 
 Auton jäähdytysneste kuljettaa moottorin hukkalämmön jäähdyttimeen. Teho on energiaa sekunnissa, joten siirtyvän tehon määräävät nesteen sekunnissa kuljettama massa ja sen lämpötilan nousu moottorissa. Samalla teholla suurempi massavirta tarkoittaa pienempää lämpötilan nousua. Veden ominaislämpökapasiteetti on suuri, $4190\,\text{J/(kg}\cdot\text{K)}$, mutta vesi jäätyy pakkasella ja kiehuu helposti, joten siihen sekoitetaan glykolia. Seos kestää pakkasta ja kuumuutta, mutta sen ominaislämpökapasiteetti on pienempi, noin $3500\,\text{J/(kg}\cdot\text{K)}$.
@@ -195,7 +195,7 @@ Jäätä riittää noin $2{,}4\,\text{h}$. Tulos ilmoitetaan kahdella merkitsev�
 
 <!-- vaihe -->
 
-**Järkevyys.** Ilman lämpimiä juomia jäätä riittäisi $\tfrac{334\,000\,\text{J}}{33{,}6\,\text{W}} \approx 9940\,\text{s} \approx 2{,}8\,\text{h}$, joten tulos on kohtuullisen vähän lyhyempi. Juomien jäähdyttäminen sulattaa jäästä osuuden $\tfrac{41\,900\,\text{J}}{334\,000\,\text{J}} \approx 0{,}13 = 13\,\%$, ja aika lyhenee saman osuuden: $2{,}8\,\text{h} \cdot 0{,}87 \approx 2{,}4\,\text{h}$.
+**Järkevyys.** Ilman lämpimiä juomia jäätä riittäisi $\tfrac{334\,000\,\text{J}}{33{,}6\,\text{W}} \approx 9940\,\text{s} \approx 2{,}8\,\text{h}$, joten tulos on odotetusti vähän lyhyempi. Juomien jäähdyttäminen sulattaa jäästä osuuden $\tfrac{41\,900\,\text{J}}{334\,000\,\text{J}} \approx 0{,}13 = 13\,\%$, ja aika lyhenee saman osuuden: $2{,}8\,\text{h} \cdot 0{,}87 \approx 2{,}4\,\text{h}$.
 
 Kun jää on sulanut, laukussa on $1{,}0\,\text{kg}$ sulamisvettä ja $0{,}50\,\text{kg}$ juomia. Kun juomien ominaislämpökapasiteetin oletetaan olevan yhtä suuri kuin veden, sisällön yhteenlaskettu lämpökapasiteetti on
 ```latex

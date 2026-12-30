@@ -14,7 +14,7 @@
    "keys": [
     "**Sisäenergia** on systeemin ominaisuus",
     "**Lämpö** ja **työ** siirtävät energiaa",
-    "Miksi pyörän pumppu kuumenee?"
+    "Miksi pyöräpumppu kuumenee?"
    ]
   },
   {
@@ -318,7 +318,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Suljettu systeemi, johon tai josta ei siirry energiaa **lämpönä** eikä **työnä**.",
+     "p": "Suljettu systeemi, jonka rajan yli ei siirry energiaa **lämpönä** eikä **työnä**.",
      "f": false
     },
     {
@@ -410,7 +410,7 @@
   {
    "type": "tilanne",
    "id": "kooste",
-   "title": "Mukaan tästä tunnista",
+   "title": "Muista tästä tunnista",
    "box": "Kooste",
    "cols": "c46",
    "left": [

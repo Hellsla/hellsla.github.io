@@ -13,7 +13,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Lauhdevoimalaitoksen polttoaineteho on $500\\,\\text{MW}$, mutta sähköverkkoon lähtee vain $200\\,\\text{MW}$. Energia kuitenkin säilyy: se ei voi hävitä mihinkään. Laitoksen lauhduttimesta lähtevä jäähdytysvesi on samaan aikaan merkittävästi lämpimämpää kuin sisään tuleva merivesi.",
-      "question": "Missä energiaketjun vaiheessa polttoaineen energiasta menee eniten sähkön ulkopuolelle, ja voisiko sen käyttää hyödyksi?"
+      "question": "Missä energiaketjun vaiheessa polttoaineen energiaa menee eniten hukkaan, ja voisiko hukkaan menevän energian käyttää hyödyksi?"
     },
     {
       "id": "kertaus",
@@ -33,7 +33,7 @@
         },
         {
           "text": "$Q_2 = 280\\,\\text{MJ}$",
-          "feedback": "Tämä on koneen tekemä työ $W$, ei kylmempään luovutettu lämpö. Energian säilyminen sanoo $Q_1 = W + Q_2$, joten $$\\begin{aligned} Q_2 &= 800\\,\\text{MJ} - 280\\,\\text{MJ} \\\\ &= 520\\,\\text{MJ} \\end{aligned}$$."
+          "feedback": "Tämä on koneen tekemä työ $W$, ei kylmempään luovutettu lämpö. Energian säilymisen perusteella $Q_1 = W + Q_2$, joten $$\\begin{aligned} Q_2 &= 800\\,\\text{MJ} - 280\\,\\text{MJ} \\\\ &= 520\\,\\text{MJ} \\end{aligned}$$."
         },
         {
           "text": "$Q_2 = 0$, koska energia säilyy.",
@@ -48,11 +48,11 @@
       "type": "choice",
       "title": "Ennuste 1: missä vaiheessa energiaa menee eniten?",
       "justify": true,
-      "prompt": "Lauhdevoimalaitoksen ketju on polttoaine, kattila, turbiini ja lauhdutin, generaattori ja muuntaja, sähköverkko. Polttoaineteho on $500\\,\\text{MW}$ ja sähköteho $200\\,\\text{MW}$, joten ketjun varrella siirtyy ympäristöön lämpönä yhteensä $300\\,\\text{MW}$. Missä vaiheessa mielestäsi menee eniten?",
+      "prompt": "Lauhdevoimalaitoksen ketju on polttoaine, kattila, turbiini ja lauhdutin, generaattori ja muuntaja, sähköverkko. Polttoaineteho on $500\\,\\text{MW}$ ja sähköteho $200\\,\\text{MW}$, joten ketjun varrella siirtyy ympäristöön lämpönä yhteensä $300\\,\\text{MW}$. Missä vaiheessa energiaa menee mielestäsi eniten hukkaan?",
       "choices": [
         {
           "text": "Kattilassa, kun savukaasut vievät osan polttoaineen energiasta.",
-          "feedback": "Savukaasut vievät osan, mutta kattila on laitoksen tehokkaimpia osia: nykyaikaisessa kattilassa yli $90\\,\\%$ polttoaineen energiasta siirtyy höyryyn. Tutki-osan taulukko näyttää, kuinka paljon vaiheet todella häviävät."
+          "feedback": "Savukaasut vievät osan, mutta kattila on laitoksen tehokkaimpia osia: nykyaikaisessa kattilassa yli $90\\,\\%$ polttoaineen energiasta siirtyy höyryyn. Tutki-osan taulukosta näet, kuinka paljon tehoa eri vaiheissa todella häviää."
         },
         {
           "text": "Turbiinissa ja lauhduttimessa: höyry laajenee turbiinissa ja tiivistyy lauhduttimessa.",
@@ -65,7 +65,7 @@
         },
         {
           "text": "Sähköverkon voimajohdoissa, kun sähkö siirtyy kuluttajille.",
-          "feedback": "Siirtohäviöt ovat vain muutaman prosentin, koska sähkö siirretään suurella jännitteellä pienellä virralla. Suurempi häviö on jossakin aiemmassa vaiheessa; tarkista Tutki-osan taulukosta."
+          "feedback": "Siirtohäviöt ovat vain muutama prosentti, koska sähkö siirretään suurella jännitteellä ja pienellä virralla. Suurempi häviö on jossakin aiemmassa vaiheessa; tarkista Tutki-osan taulukosta."
         }
       ]
     },
@@ -84,10 +84,10 @@
         },
         {
           "text": "Bea: Sähköteho pienenee yhtä paljon kuin kaukolämpöä saadaan, koska polttoaineen energiaa on vain tietty määrä.",
-          "feedback": "Kaukolämpö otetaan lauhduttimen hukkalämmöstä, ei sähköstä. Jos sähköteho pienenisi yhtä paljon kuin lämpöä saadaan, yhteistuotannolla ei voitettaisi mitään. Tutki-osan taulukossa sähkö vähenee vain pienen osan lämmön lisäyksestä."
+          "feedback": "Kaukolämpö otetaan lauhduttimen hukkalämmöstä, ei sähköstä. Jos sähköteho pienenisi yhtä paljon kuin lämpöä saadaan, yhteistuotannolla ei voitettaisi mitään. Tutki-osan taulukossa sähköteho pienenee paljon vähemmän kuin kaukolämpöteho kasvaa."
         },
         {
-          "text": "Cem: Sähköteho pienenee, mutta paljon vähemmän kuin kaukolämpöä saadaan, koska lauhduttimen lämpö oli ennenkin hukkaan menevää.",
+          "text": "Cem: Sähköteho pienenee, mutta paljon vähemmän kuin kaukolämpöä saadaan, koska lauhduttimen lämpö meni ennenkin hukkaan.",
           "correct": true,
           "feedback": "Tutki-osan toinen taulukko tukee tätä: kun kaukolämpöä otetaan $232\\,\\text{MW}$, sähköteho pienenee vain $40\\,\\text{MW}$. Jokaista kaukolämpömegawattia kohti sähköä menetetään noin $0{,}17\\,\\text{MW}$."
         },
@@ -102,7 +102,7 @@
       "stage": "tutki",
       "type": "interpret",
       "title": "Seuraa tehoa energiaketjussa",
-      "text": "Taulukossa on esimerkkilauhdevoimalaitoksen energiaketjun vaiheet. Turbiini ja lauhdutin muodostavat yhdessä höyrykierron. Tällä taulukolla testaat ensimmäisen ennusteesi: laske, kuinka suuri teho kussakin vaiheessa häviää. Polttoaineteho on $P_\\text{o} = 500\\,\\text{MW}$. Kattilan ulostuloteho on $\\eta_1 P_\\text{o}$, höyrykierron ulostuloteho on $\\eta_2$ kertaa tämä, ja niin edelleen. Vaiheen häviö on sen sisään tulevan ja ulos tulevan tehon erotus.\n\n| Vaihe | Hyötysuhde |\n|---|---|\n| Kattila | 0,920 |\n| Höyrykierto | 0,460 |\n| Generaattori ja muuntaja | 0,945 |",
+      "text": "Taulukossa on esimerkkilauhdevoimalaitoksen energiaketjun vaiheet. Turbiini ja lauhdutin muodostavat yhdessä höyrykierron. Tällä taulukolla testaat ensimmäisen ennusteesi: laske, kuinka suuri teho kussakin vaiheessa häviää. Polttoaineteho on $P_\\text{o} = 500\\,\\text{MW}$. Kattilan antoteho on $\\eta_1 P_\\text{o}$, höyrykierron antoteho saadaan kertomalla tämä luvulla $\\eta_2$, ja niin edelleen. Vaiheen häviö on sen sisään tulevan ja ulos tulevan tehon erotus.\n\n| Vaihe | Hyötysuhde |\n|---|---|\n| Kattila | 0,920 |\n| Höyrykierto | 0,460 |\n| Generaattori ja muuntaja | 0,945 |",
       "question": {
         "type": "numeric",
         "prompt": "Kuinka suuri teho häviää höyrykierrossa eli turbiinissa ja lauhduttimessa? Vastaa megawatteina.",
@@ -145,7 +145,7 @@
       "text": "Yhteistuotantolaitoksen polttoaineteho on $400\\,\\text{MW}$. Taulukossa on laitoksen kaksi ääritilaa; lämpö tarkoittaa kaukolämpötehoa ja sähkö sähkötehoa, molemmat megawatteina. Niiden välissä sähköteho pienenee likimain lineaarisesti kaukolämpötehon kasvaessa. Tällä taulukolla testaat toisen ennusteesi.\n\n| Tila | Lämpö | Sähkö |\n|---|---|---|\n| Vain sähköä | 0 | 160 |\n| Täysi kaukolämpö | 232 | 120 |\n\nLaske täyden kaukolämmön tilassa hukkalämmön teho $P_\\text{h} = P_\\text{o} - P_\\text{s} - P_\\text{k}$. Vain sähköä -tilan lukuja tarvitset vertailuun.",
       "question": {
         "type": "numeric",
-        "prompt": "Kuinka suuri on hukkalämmön teho, kun laitos tuottaa täyttä kaukolämpöä? Vastaa megawatteina.",
+        "prompt": "Kuinka suuri on hukkalämmön teho, kun laitos tuottaa kaukolämpöä täydellä teholla? Vastaa megawatteina.",
         "answer": 48,
         "unit": "MW",
         "tolerance": 0.02,
@@ -204,7 +204,7 @@
             "feedback": "Käytit osuutta $(232 - 174)/232 = 0{,}25$ eli menetit vain neljänneksen $40\\,\\text{MW}$:sta. Kaukolämpöteho $174\\,\\text{MW}$ on $174/232 = 0{,}75$ täydestä yhteistuotannosta, joten menetetään kolme neljäsosaa $40\\,\\text{MW}$:sta."
           }
         ],
-        "solution": "**Annettu:** polttoaineteho $P_\\text{o} = 400\\,\\text{MW}$; edellisen taulukon ääritilat: pelkkä sähkö $P_\\text{s,0} = 160\\,\\text{MW}$ ja täysi kaukolämpö $P_\\text{k,täysi} = 232\\,\\text{MW}$ sähköteholla $P_\\text{s,täysi} = 120\\,\\text{MW}$; nyt $P_\\text{k} = 174\\,\\text{MW}$\n\n**Kysytty:** sähköteho $P_\\text{s}$ megawatteina\n\n**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti kaukolämpötehon kasvaessa, joten välitilassa sähköteho on pudonnut saman osuuden täyden yhteistuotannon pudotuksesta kuin kaukolämpöteho on osuus täydestä kaukolämpötehosta.\n\n**Kaava:** $$\\begin{aligned} P_\\text{s} &= P_\\text{s,0} \\\\ &- \\dfrac{P_\\text{k}}{P_\\text{k,täysi}}\\,(P_\\text{s,0} - P_\\text{s,täysi}) \\end{aligned}$$\n\n**Muunnokset:** Kaikki tehot ovat megawatteina ja osuus on dimensioton luku, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $$\\begin{aligned} P_\\text{s} &= 160\\,\\text{MW} \\\\ &- \\dfrac{174\\,\\text{MW}}{232\\,\\text{MW}} \\\\ &\\cdot (160\\,\\text{MW} - 120\\,\\text{MW}) \\\\ &= 160\\,\\text{MW} - 0{,}75 \\cdot 40\\,\\text{MW} \\\\ &= 130\\,\\text{MW} \\end{aligned}$$\n\n**Vastaus:** $130\\,\\text{MW}$, kolme merkitsevää numeroa. Tehot on annettu megawatin tarkkuudella, ja tuloksella on sama tarkkuus.\n\n**Järkevyys:** Tulos on ääritilojen $120\\,\\text{MW}$ ja $160\\,\\text{MW}$ välissä, ja kaukolämpöteho $174\\,\\text{MW}$ on kolme neljäsosaa täydestä, joten sähköteho on kolme neljäsosaa matkaa kohti pienempää arvoa. Rajatapaus: kun $P_\\text{k} = 232\\,\\text{MW}$, kaava antaa $160 - 40 = 120\\,\\text{MW}$. Kokonaishyötysuhde on $\\dfrac{130 + 174}{400} = 0{,}76$, joka on tilojen $0{,}40$ ja $0{,}88$ välissä."
+        "solution": "**Annettu:** polttoaineteho $P_\\text{o} = 400\\,\\text{MW}$; edellisen taulukon ääritilat: pelkkä sähkö $P_\\text{s,0} = 160\\,\\text{MW}$ ja täysi kaukolämpö $P_\\text{k,täysi} = 232\\,\\text{MW}$ sähköteholla $P_\\text{s,täysi} = 120\\,\\text{MW}$; nyt $P_\\text{k} = 174\\,\\text{MW}$\n\n**Kysytty:** sähköteho $P_\\text{s}$ megawatteina\n\n**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti kaukolämpötehon kasvaessa, joten sähkötehon pudotus on yhtä suuri osa täyden yhteistuotannon pudotuksesta kuin kaukolämpöteho on täydestä kaukolämpötehosta.\n\n**Kaava:** $$\\begin{aligned} P_\\text{s} &= P_\\text{s,0} \\\\ &- \\dfrac{P_\\text{k}}{P_\\text{k,täysi}}\\,(P_\\text{s,0} - P_\\text{s,täysi}) \\end{aligned}$$\n\n**Muunnokset:** Kaikki tehot ovat megawatteina ja osuus on dimensioton luku, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $$\\begin{aligned} P_\\text{s} &= 160\\,\\text{MW} \\\\ &- \\dfrac{174\\,\\text{MW}}{232\\,\\text{MW}} \\\\ &\\cdot (160\\,\\text{MW} - 120\\,\\text{MW}) \\\\ &= 160\\,\\text{MW} - 0{,}75 \\cdot 40\\,\\text{MW} \\\\ &= 130\\,\\text{MW} \\end{aligned}$$\n\n**Vastaus:** $130\\,\\text{MW}$, kolme merkitsevää numeroa. Tehot on annettu megawatin tarkkuudella, ja tuloksella on sama tarkkuus.\n\n**Järkevyys:** Tulos on ääritilojen $120\\,\\text{MW}$ ja $160\\,\\text{MW}$ välissä, ja kaukolämpöteho $174\\,\\text{MW}$ on kolme neljäsosaa täydestä, joten sähköteho on kolme neljäsosaa matkaa kohti pienempää arvoa. Rajatapaus: kun $P_\\text{k} = 232\\,\\text{MW}$, kaava antaa $160 - 40 = 120\\,\\text{MW}$. Kokonaishyötysuhde on $\\dfrac{130 + 174}{400} = 0{,}76$, joka on tilojen $0{,}40$ ja $0{,}88$ välissä."
       },
       "optional": true
     },
@@ -216,7 +216,7 @@
       "text": "Taulukossa on voimalaitostyyppien tyypillisiä hyötysuhteita. Hyötysuhteen nimittäjä on laitokseen tuotu teho: polttolaitoksessa polttoaineteho, vesivoimalassa virtaavan veden teho, tuulivoimalassa roottorin läpi virtaavan ilman teho ja aurinkopaneelissa paneeliin osuvan säteilyn teho.\n\n| Laitos | Hyötysuhde |\n|---|---|\n| Lauhdevoimala | 0,38–0,42 |\n| Ydinvoimala | noin 0,35 |\n| Yhteistuotanto (kiinteä polttoaine), sähkö | 0,25–0,35 |\n| Yhteistuotanto, kaikki | 0,85–0,90 |\n| Vesivoimala | noin 0,90 |\n| Tuulivoimala | 0,40–0,45 |\n| Aurinkopaneeli | noin 0,20 |",
       "question": {
         "type": "choice",
-        "prompt": "Vesivoimalan hyötysuhde on yli kaksi kertaa lauhdevoimalaitoksen. Mikä selittää eron parhaiten?",
+        "prompt": "Vesivoimalan hyötysuhde on yli kaksinkertainen lauhdevoimalaitoksen hyötysuhteeseen verrattuna. Mikä selittää eron parhaiten?",
         "choices": [
           {
             "text": "Vesivoimala ei ole lämpövoimakone, joten sen ei tarvitse luovuttaa lämpöä kylmempään ympäristöön. Turbiini ottaa veden liike-energian suoraan.",
@@ -229,7 +229,7 @@
           },
           {
             "text": "Vesivoimalan generaattori on paljon parempi kuin lauhdevoimalaitoksen generaattori.",
-            "feedback": "Generaattorit ovat samanlaisia, ja niiden hyötysuhde on kummassakin yli 0,95. Ero syntyy vaiheessa, joka tuottaa pyörimisliikkeen: höyrykierrossa menee noin puolet energiasta, vesiturbiinissa alle kymmenesosa."
+            "feedback": "Generaattorit ovat samanlaisia, ja niiden hyötysuhde on kummassakin yli 0,95. Ero syntyy vaiheessa, joka tuottaa pyörimisliikkeen: höyrykierrossa menee hukkaan noin puolet energiasta, vesiturbiinissa alle kymmenesosa."
           },
           {
             "text": "Vesivoimalassa ei synny lainkaan häviöitä.",
@@ -244,7 +244,7 @@
       "type": "explain",
       "title": "Johtopäätös: missä energia menetetään?",
       "prompt": "Kirjoita taulukoiden perusteella lyhyesti, missä energiaketjun vaiheessa lauhdevoimalaitos menettää eniten tehoa ja miksi, ja mitä yhteistuotanto muuttaa. Miksi vesivoimalan hyötysuhde voi olla paljon suurempi?",
-      "model": "Eniten tehoa häviää höyrykierrossa, $248\\,\\text{MW}$ eli noin puolet polttoainetehosta: lämpövoimakone luovuttaa aina osan lämmöstä lauhduttimeen, eikä parempi tekniikka poista tätä kokonaan. Yhteistuotannossa sama lämpö käytetään kaukolämpönä: sähköteho pienenee $160\\,\\text{MW}$:sta $120\\,\\text{MW}$:iin, mutta kokonaishyötysuhde nousee $(120 + 232)/400 = 88\\,\\%$:iin. Vesivoimalassa energia ei kulje lämmön kautta, vaan mekaaninen energia muuttuu sähköksi, joten häviöitä on vain kitkasta, virtaushäviöistä ja sähköisistä häviöistä. Taulukoiden luvut ovat esimerkki- ja tyyppiarvoja, eivät yhden laitoksen mittauksia.",
+      "model": "Eniten tehoa häviää höyrykierrossa, $248\\,\\text{MW}$ eli noin puolet polttoainetehosta: lämpövoimakone luovuttaa aina osan lämmöstä lauhduttimeen, eikä parempi tekniikka poista tätä kokonaan. Yhteistuotannossa sama lämpö käytetään kaukolämpönä: sähköteho pienenee $160\\,\\text{MW}$:sta $120\\,\\text{MW}$:iin, mutta kokonaishyötysuhde nousee $(120 + 232)/400 = 88\\,\\%$:iin. Vesivoimalassa energia ei kulje lämmön kautta, vaan mekaaninen energia muuttuu sähköksi, joten energiaa menee hukkaan vain kitkan, virtaushäviöiden ja sähköisten häviöiden takia. Taulukoiden luvut ovat esimerkki- ja tyyppiarvoja, eivät yhden laitoksen mittauksia.",
       "criteria": [
         "Nimesin höyrykierron suurimmaksi häviöksi ja perustelin sen lämpövoimakoneen rajoituksella.",
         "Erotin sähkön hyötysuhteen ja kokonaishyötysuhteen yhteistuotannossa.",
@@ -265,7 +265,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi Tutki-osan lukuihin ja kaavoihin $\\eta = \\eta_1\\,\\eta_2\\,\\eta_3$ ja $P_\\text{h} = P_\\text{o} - P_\\text{a}$. Palaa sitten alun kysymykseen: missä energiaketjun vaiheessa polttoaineen energiasta menee eniten sähkön ulkopuolelle, miksi sitä ei voi välttää ja miten sen voi käyttää hyödyksi?",
+      "prompt": "Vertaa ennusteitasi Tutki-osan lukuihin ja kaavoihin $\\eta = \\eta_1\\,\\eta_2\\,\\eta_3$ ja $P_\\text{h} = P_\\text{o} - P_\\text{a}$. Palaa sitten alun kysymykseen: missä energiaketjun vaiheessa polttoaineen energiaa menee eniten hukkaan, miksi sitä ei voi välttää ja miten hukkaan menevän energian voi käyttää hyödyksi?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -289,7 +289,7 @@
       "choices": [
         {
           "text": "Hyötysuhteet pitäisi laskea yhteen: $$\\begin{aligned} &0{,}90 + 0{,}40 + 0{,}95 \\\\ &= 2{,}25 \\end{aligned}$$.",
-          "feedback": "Hyötysuhde ei voi olla yli 1, koska laitos ei voi tuottaa enemmän kuin siihen tuodaan. Peräkkäisissä vaiheissa jokainen vaihe saa vain edellisen ulostulon, joten kertoimet kerrotaan."
+          "feedback": "Hyötysuhde ei voi olla yli 1, koska laitos ei voi tuottaa enemmän kuin siihen tuodaan. Jokaiseen vaiheeseen tulee vain se teho, joka edellisestä vaiheesta lähtee, joten hyötysuhteet kerrotaan keskenään."
         },
         {
           "text": "Hyötysuhteet kerrotaan, niistä ei lasketa keskiarvoa.",
@@ -320,7 +320,7 @@
       "mistakes": [
         {
           "value": 20,
-          "feedback": "Tämä on höyryn tehon lisäys kattilan jälkeen: $0{,}05 \\cdot 400\\,\\text{MW}$. Höyrykierto ja generaattori vähentävät lisäystä vielä: vain $0{,}45 \\cdot 0{,}96 = 0{,}432$ osa siitä tulee sähkönä."
+          "feedback": "Tämä on höyryn tehon lisäys kattilan jälkeen: $0{,}05 \\cdot 400\\,\\text{MW}$. Höyrykierto ja generaattori vähentävät lisäystä vielä: siitä muuttuu sähköksi vain osuus $0{,}45 \\cdot 0{,}96 = 0{,}432$."
         },
         {
           "value": 164,
@@ -334,7 +334,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa, taso 3 vaatii päättelyä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 3 tehtävissä tarvitaan päättelyä."
     },
     {
       "id": "check-1",
@@ -419,7 +419,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä ja vertaa",
-      "prompt": "Kaupunki harkitsee voimalaitosta. Lauhdevoimalaitoksen hyötysuhde on 0,40. Yhteistuotantolaitoksen kokonaishyötysuhde on 0,88, mutta sähköä siitä on vain 0,30 polttoaineen tehosta. Selitä, miksi yhteistuotantolaitos ei ole yksinkertaisesti yli kaksi kertaa parempi kuin lauhdevoimalaitos, ja kerro, mitä tietoa vertailuun tarvitaan.",
+      "prompt": "Kaupunki harkitsee voimalaitosta. Lauhdevoimalaitoksen hyötysuhde on 0,40. Yhteistuotantolaitoksen kokonaishyötysuhde on 0,88, mutta sen sähköhyötysuhde on vain 0,30. Selitä, miksi yhteistuotantolaitos ei ole yksinkertaisesti yli kaksi kertaa parempi kuin lauhdevoimalaitos, ja kerro, mitä tietoa vertailuun tarvitaan.",
       "criteria": [
         "Sanon, että kokonaishyötysuhde laskee yhteen sähkön ja kaukolämmön, jotka ovat eri arvoisia energiamuotoja.",
         "Huomaan, että yhteistuotantolaitos tuottaa sähköä vain 0,30 eikä 0,40 polttoaineen tehosta, eli sähköä saadaan vähemmän.",
