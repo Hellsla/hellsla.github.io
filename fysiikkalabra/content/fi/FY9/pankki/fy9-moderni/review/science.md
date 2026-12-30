@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8e3ef5aa2e4ff63d
+CONTENT-HASH: f7bfd484bd0a5bf3
 
 Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
@@ -7,8 +7,9 @@ Delta review of the Finnish language read-through (work queue 121.8, docs/audits
 None.
 
 ## Polish
-- p-13 ratkaisu/3 (486 nm): fi now says 'syaani viiva', but en still says 'the blue line' and fi-easy 'sininen viiva'. Proposal: en 'the cyan line of the hydrogen spectrum', fi-easy 'Se on vetyspektrin syaani (sinivihreä) viiva.'
+None.
 
 ## Checked
 - Changed photon, level and decay sentences checked; 2.55 eV = 486 nm is cyan, so the new Finnish colour name is right.
 - All changed sentences of the bank read old against new in the changed languages.
+- Round 2: p-13 names the 486 nm line cyan in all three languages; p-25 about a million times the energy of a chemical reaction: right.

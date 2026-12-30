@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: eec03ad54970bd15
+CONTENT-HASH: 1a471070efcd0e16
 
 Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
@@ -12,3 +12,4 @@ None.
 ## Checked
 - 70 changed fi rows in the list read.
 - Hints s10-s15 still ask for the quantity without naming the result; s9 c question matches its new wording; criteria tickable.
+- Round 2 change: s15 d peak-to-rms sentence grammar corrected.
