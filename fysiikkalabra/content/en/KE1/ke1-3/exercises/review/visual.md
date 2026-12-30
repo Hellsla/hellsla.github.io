@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0e893606c4823f4e
+CONTENT-HASH: 3e4184c7e8652f25
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] figure ke1-3/spektri (3-19) — ticks only every 100 nm, while the solution quotes 410, 434 and 486 nm — add minor ticks (identical in Finnish).
-- [Minor] for science: 3-19 model answer (identical in Finnish) — "No helium lines appear", although X's yellow line sits where helium also has one — "No other helium lines appear."
 
 ## Checked
-- Delta: sulfur task and solution, mass-number hint, boron equation, spectrum description (now lists the reference lines, closing the earlier follow-up; read in the packet source).
-- stage-exercises-390-1, -2; open-exercises-1280-1; open-exercises-L2-1280-1, -2, -3, -4; fig-13-390
-- Own render of the opened sulfur solution: clean.
+- Delta only: task 3-19 (ke1-3-L3-04), the changed feedback of "hydrogen and helium" and the changed model answer.
+- Own render of the built preview at 390 and 360 px with the option answered and Answer and Solution open (the packet captures do not open level 3): text, numbers with units and spectrum figure read correctly; nothing clipped, card layout intact.
+- Both changed sentences are natural and unambiguous.
 
 ## Scores
-illustrations 4 · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 4 · English 4 · accessibility 4

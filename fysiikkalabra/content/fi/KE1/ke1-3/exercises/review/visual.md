@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 782cc7e8985da057
+CONTENT-HASH: 9402ba0cb5de3427
 
 ## Blocking
 
 ## Polish
-- [Minor] ke1-3-L3-03 solution (task 3-18) — after solving $x = 0{,}81$, "Lukujen 10 ja 11 väli on 1 …" derives the same result again with no link, so it reads as repetition — open it with "Saman näkee myös päättelemällä: lukujen …" or drop the second route.
-- [Minor] ke1-3-L3-03 solution — "boori-10- että boori-11-atomeja" still renders with long dashes after the numbers — "sekä boori-10- että boori-11-atomeja" could be "sekä atomeja boori-10 että atomeja boori-11".
 
 ## Checked
-- Delta only: contact-3, contact-5, contact-6; stage-exercises-390-1 and -2 (task 3-4 sulphur, options, layout).
-- open-exercises-L2-1280-2 and -3 (task 3-18 solution equation chain; task 3-19 spectrum figure and solution).
-- Own 390 px renders of the changed hint (3-1) and the 3-4 solution, which the packet captures do not open.
-- Spectrum figure description: the added line positions match the drawn figure.
+- Delta only: task 3-19 (ke1-3-L3-04), the changed feedback of "hydrogen and helium" and the changed model answer.
+- Own render of the built preview at 390 px with the option answered and Answer and Solution open (the packet captures do not open level 3): text, numbers with units and spectrum figure read correctly; nothing clipped, card layout intact.
+- Both changed sentences are natural and unambiguous.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

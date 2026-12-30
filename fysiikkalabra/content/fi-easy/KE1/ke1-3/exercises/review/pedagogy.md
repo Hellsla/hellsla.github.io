@@ -1,21 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1bcf989f701972bf
+CONTENT-HASH: c1473967ec68d9fb
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/KE1/ke1-3/exercises/exercises.json:392 — "energiatasojen hienorakennetta" on vaikea — "Malli ei kerro elektronien tarkkaa paikkaa. Se ei myöskään näytä, että yhdellä kuorella on useita lähekkäisiä energiatasoja."
-- content/fi-easy/KE1/ke1-3/exercises/exercises.json:285 — "väriarvio on silmämääräinen" on vaikea — "Väri on arvioitu vain silmällä."
-- content/fi-easy/KE1/ke1-3/exercises/exercises.json:457 — L3-05 on lähinnä lukujen yhdistämistä, kevyt tasolle 3 — anna viivat luettaviksi spektrikuvasta tai lisää näyte, jossa on tuntematon viiva.
-- content/fi-easy/KE1/ke1-3/exercises/exercises.json:401 — L3-02 ratkeaa muistamalla teorian kobolttilasilause — kysy myös, mitä lasin läpi näkyisi, jos kaliumia on tai ei ole.
-- content/fi-easy/KE1/ke1-3/exercises/solutions.md:35 — "N_u = N_M" ei selitä mitään — "Lasketaan elektronit uloimmalta kuorelta, jolla niitä on. Tässä se on M-kuori."
+- content/fi-easy/KE1/ke1-3/exercises/solutions.md:114 — 'muut viivat' tulee ennen kuin lukijalle on kerrottu heliumin keltaisesta viivasta — lisää ennen lausetta 'Myös heliumilla on keltainen viiva melkein samassa kohdassa.'
 
 ## Checked
-- 8 + 7 + 5 tehtävää täyttää määrät; tasot nousevat järkevästi.
-- Mikään ei toista esimerkkiä.
-- Valintapalautteet korjaavat valitun virhekäsityksen.
-- Ratkaisut etenevät symboleista lukuihin, sanallisissa on perusteltu mallivastaus.
-- Aineistotehtävät vaativat taulukon tai kuvan lukemista.
-- Kuvat antavat tarvittavat tiedot paljastamatta vastausta.
-- Boorin painotetun keskiarvon ratkaisu on seurattavissa.
-- 390 ja 1280 px:n kuvissa mikään ei leikkaudu.
+- L3-04 diff: feedback for 'vetyä ja heliumia' now says why the yellow line does not show helium.
+- L3-04 model answer and feedback agree; the blanket 'no helium lines' claim is gone.
+- Feedback appears only after the choice; no early disclosure.
+- The changed sentences are short and clear enough for S2 readers.
