@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c897c6ea91056e9
+CONTENT-HASH: d2b27b9fdd8651f0
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1c897c6ea91056e9
 - none
 
 ## Checked
-- Batch delta review: solutions.md L584 and tasks.json L985 (no echo heard from the pillar; agrees with the diffraction and scattering answer, wavelengths 0.11 to 1.1 m); solutions.md L630 (the halving rule holds for non-integer steps, as part c uses) and tasks.json L1076 (recomputed 7.5 min and 2.0 h).
+- Batch delta review: solutions.md L630 now writes the 3 dB multiple in words; the halving rule and its use for non-integer steps are unchanged and agree with part c (n = -0.67 gives 12.7 h). L584, tasks.json L985 and L1076 as judged in round 3 (no echo heard from the pillar, wavelengths 0.11 to 1.1 m; 7.5 min and 2.0 h).

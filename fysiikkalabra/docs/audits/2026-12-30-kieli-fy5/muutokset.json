@@ -6233,7 +6233,7 @@
   "tiedosto": "content/fi/FY5/koe/solutions.md",
   "kohta": "katselmoijan parannus, kierros 3",
   "vanha": "ja puolittuminen pätee jatkuvasti, joten askelten määrä $n$ voi olla myös murtoluku.",
-  "uusi": "ja sääntöä voi käyttää myös silloin, kun nousu ei ole $3\\,\\text{dB}$:n monikerta, joten askelten määrä $n$ voi olla myös murtoluku."
+  "uusi": "ja sääntöä voi käyttää myös silloin, kun nousu ei ole kolmen desibelin monikerta, joten askelten määrä $n$ voi olla myös murtoluku."
  },
  {
   "id": "katselmointi/r3-20",

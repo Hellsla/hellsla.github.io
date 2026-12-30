@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c897c6ea91056e9
+CONTENT-HASH: d2b27b9fdd8651f0
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1c897c6ea91056e9
 - none
 
 ## Checked
-- Batch delta review: solutions.md L630, the halving rule with non-integer steps: clear; previous polish resolved.
+- Batch delta review: solutions.md L630, "kolmen desibelin monikerta" (number written in words) is natural Finnish and the sentence stays clear.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c897c6ea91056e9
+CONTENT-HASH: d2b27b9fdd8651f0
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 1c897c6ea91056e9
 - none
 
 ## Checked
-- Batch delta review: solutions.md L584, L630 and tasks.json L985, L1076: echo and sound-dose wording; questions and solutions still match.
+- Batch delta review: solutions.md L630, "kolmen desibelin monikerta" in words reads clearly after the $3\,\text{dB}$ step named just before; same meaning.
