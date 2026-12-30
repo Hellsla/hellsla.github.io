@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa on kilogrammoina ja korkeus metreinä, joten tulos tulee jouleina. Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
     "**Sijoitus.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: kun korkeus kaksinkertaistuu, potentiaalienergia kaksinkertaistuu. Massa ${{m}}\\,\\text{kg}$ ja korkeus ${{h}}\\,\\text{m}$ antavat ${{a}}\\,\\text{kJ}$, mikä sopii noin ${{m}}\\,\\text{kg}$ massan nostamiseen ${{h}}\\,\\text{m}$."
+    "**Järkevyys.** Tarkistus: kun korkeus kaksinkertaistuu, potentiaalienergia kaksinkertaistuu. Massa ${{m}}\\,\\text{kg}$ ja korkeus ${{h}}\\,\\text{m}$ antavat ${{a}}\\,\\text{kJ}$, mikä on energia, joka tarvitaan noin ${{m}}\\,\\text{kg}$:n massan nostamiseen ${{h}}\\,\\text{m}$:n korkeuteen."
    ]
   },
   "ep-g-cm": {

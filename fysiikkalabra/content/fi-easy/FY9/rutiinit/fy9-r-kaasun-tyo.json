@@ -16,7 +16,7 @@
     "**Muunnokset.** Paine on kilopascaleina ja tilavuuden muutos litroina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $\\Delta V={{dV}}\\cdot0{,}001\\,\\text{m}^{3}$.",
     "**Laskeminen.** $W={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{dV}}\\cdot0{,}001\\,\\text{m}^{3}$",
     "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot0{,}001\\,\\text{m}^{3}$. Kun $1\\,\\text{kPa}\\cdot1\\,\\text{L}=1\\,\\text{J}$, työ on kymmeniä tai satoja joulea, kun paine on satoja kilopascaleja ja tilavuus kasvaa alle litran tai muutaman litran."
+    "**Onko järkevä?** Tarkistus: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot0{,}001\\,\\text{m}^{3}$. Koska $1\\,\\text{kPa}\\cdot1\\,\\text{L}=1\\,\\text{J}$, työ on kymmeniä tai satoja jouleja, kun paine on satoja kilopascaleja ja tilavuus kasvaa alle litran tai muutaman litran."
    ]
   },
   "tyo-kj": {

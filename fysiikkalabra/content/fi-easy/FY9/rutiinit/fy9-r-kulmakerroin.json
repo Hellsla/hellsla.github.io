@@ -55,14 +55,14 @@
   }
  },
  "virheet": {
-  "nopeus-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $s$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
-  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "nopeus-kaanteinen": "Tulos on kulmakertoimen käänteisluku. Kulmakerroin on suureen $s$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
+  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske pisteiden koordinaattien erotukset.",
   "nopeus-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus.",
-  "jousi-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $l$ muutos jaettuna suureen $m$ muutoksella, ei toisin päin.",
-  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "jousi-kaanteinen": "Tulos on kulmakertoimen käänteisluku. Kulmakerroin on suureen $l$ muutos jaettuna suureen $m$ muutoksella, ei toisin päin.",
+  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske pisteiden koordinaattien erotukset.",
   "jousi-vain-x2": "Jakajassa on vain $m_2$. Jakajaan tulee erotus $m_2-m_1$, kuten osoittajassa on erotus.",
-  "lampotila-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $T$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
-  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "lampotila-kaanteinen": "Tulos on kulmakertoimen käänteisluku. Kulmakerroin on suureen $T$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
+  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske pisteiden koordinaattien erotukset.",
   "lampotila-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus."
  }
 }

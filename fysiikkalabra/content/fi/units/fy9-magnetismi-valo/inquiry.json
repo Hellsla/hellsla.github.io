@@ -161,7 +161,7 @@
    "prompt": "Neodyymimagneetti pudotetaan pystysuoraan $1{,}00\\,\\text{m}$:n pituiseen kupariputkeen. Magneetti ei tartu kupariin. Mitä tapahtuu?",
    "choices": [
     {
-     "text": "Magneetti putoaa lähes vapaasti kuin muoviputkessa, koska se ei tartu kupariin eikä kupari ole magneettista.",
+     "text": "Magneetti putoaa lähes vapaasti, kuten muoviputkessa, koska se ei tartu kupariin eikä kupari ole magneettista.",
      "feedback": "Magneettinen vetovoima ei ole syy, mutta kupari johtaa sähköä. Putoava magneetti muuttaa putken seinän läpi kulkevaa vuota, joten seinään indusoituu jännite ja pyörrevirtoja. Lenzin lain mukaan virtojen kenttä vastustaa vuon muutosta ja jarruttaa magneettia. Kertaa luvussa *Lenzin laki ja pyörrevirrat*."
     },
     {
