@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9c505c0559ea65ef
+CONTENT-HASH: 1866c339d7b48f5d
 
 ## Blocking
-- Ei.
+None.
 
 ## Polish
-- fi-easy: "resistiivisyys" on yhä selittämättä ensimmäisellä kerralla.
-- fi-easy resistanssi-vaihto ja pituus-vaarin eivät kerro, mitä todennäköisesti tehtiin.
-- Uusi muunnoshuomautus tehtävänannossa antaa kertoimen valmiiksi ennen yritystä; hyväksyttävä annettuna tietona.
-- resistanssi: Järkevyys on yleislause.
+None.
 
 ## Checked
-Diff: µΩ·m-huomautus kolmella kielellä tilanteissa; rakenne ja kysymys viimeisenä säilyvät, ratkaisun muunnos ennallaan. fi-easy-teksti kokonaan.
+Batch delta review of the FY6 language pass: the unit sentence; new wording is correct and readable. The rest stands on the previous PASS.

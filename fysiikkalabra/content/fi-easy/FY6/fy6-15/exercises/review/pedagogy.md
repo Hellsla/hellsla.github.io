@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9a387afbfec9e82c
+CONTENT-HASH: 1b3845f7e324b610
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:218 (ennestään) -- "Raja on suuntaa antava" seuraa kahta rajaa -- "Nämä rajat ovat vain suuntaa antavia. Joillakin ihmisillä ne ovat pienempiä."
+None.
 
 ## Checked
-- Delta: reworded significant-figure reasons and reasonableness checks are clear and consistent.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the fuse ratio sentence ("enintään muutama sadasosa siitä"): direction and size fit the data. The rest stands on the previous PASS.

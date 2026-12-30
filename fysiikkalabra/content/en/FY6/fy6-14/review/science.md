@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bb19f5eb1d20ae47
+CONTENT-HASH: 99b13cc311a54af6
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: the English prompt's new last sentence agrees with the last criterion and the model answer's end. The greatest power is consistent: 5.0 V · 184 mA = 0.92 W, 5.0 V : 184 mA = 27 Ω. Simulation not rerun.
+- Batch delta review of the FY6 language pass: energy is converted, not power; three rows ask at what power, and the answer is the power of the resistor: 4.0 V · 0.020 A = 0.080 W, right. Shorter curve labels (silicon, red, blue) name the same curves; the slide note that U_oc and I_sc do not occur together is right.
+- The rest stands on the previous PASS and was not read again.

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ca3046d3b5cc156a
+CONTENT-HASH: 31c56710e87db855
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added "Kerro myös" sentence is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: the changed power question in inquiry.json. The rest stands on the previous PASS.

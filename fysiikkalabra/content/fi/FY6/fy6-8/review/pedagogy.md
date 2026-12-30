@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d1ccd7e10d2327ae
+CONTENT-HASH: 34498975da922070
 
 ## Blocking
 None.
 
 ## Polish
+- inquiry.json experiment intros — "Pidä valintoina ... ja ... ja kytkin suljettuna" chains three "ja" — "Valitse uusi paristo ja yksi paristo ja sulje kytkin; muuta vain kuormitusvastusta $R$."
 
 ## Checked
-batch delta review: read the diff; the added request about model values or measurements matches the model answer (constant source voltage and internal resistance in the model) and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.

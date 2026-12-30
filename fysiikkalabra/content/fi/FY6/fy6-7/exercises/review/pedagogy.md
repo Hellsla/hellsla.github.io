@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 674b704c892d27ed
+CONTENT-HASH: 7ca7ee766d73e9cf
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "kuusi sadasosaa kilowattitunnista" is exact for 0,060 kWh and clearer than the old order-of-magnitude wording.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.

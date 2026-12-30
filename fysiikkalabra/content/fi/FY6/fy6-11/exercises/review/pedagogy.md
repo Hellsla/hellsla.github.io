@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a1404d2fcbb53940
+CONTENT-HASH: 2b7bb84ad860d02a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: order-of-magnitude feedback and check now agree with the 15 kV result; the membrane principle reads well.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.

@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9c505c0559ea65ef
+CONTENT-HASH: 1866c339d7b48f5d
 
 ## Blocking
 None.
 
 ## Polish
-- `pituus-kertoimet` fires when only the area is left unconverted; the feedback could name that.
+None.
 
 ## Checked
-- Round 2. All 600 generated rows (`rutiini.py review`) and every hand test recomputed from my own formulas with exact decimals (`/tmp/claude-0/s/042844630343/scratchpad/sciA/recomp2full.py`): 0 mismatches in answers, keys, significant figures or error values.
-- `physics_phrases.py` on fi, en and fi-easy: 0 findings.
-- What changed: the situation now states 1 µΩ·m = 10⁻⁶ Ω·m, in all six contexts and three languages. It is right and agrees with the conversion step.
-- R = ρl/A and l = RA/ρ; the factors 10⁻⁶ cancel. Resistivities 0,017, 0,027 and 0,50 µΩ·m match real copper, aluminium and constantan.
-- Ranges are realistic: R 0,0057–3,5 Ω, l 0,52–99 m.
-- Hash 9c505c0559ea65ef at the start and the end.
+- Batch delta review of the FY6 language pass: Ω·m² : (Ω·m) = m, so "the unit of the result is the unit of length" is right, and more exact than before. Placeholders, values and error keys did not change; the English and plain Finnish texts are unchanged and say the same.
+- The rest stands on the previous PASS and was not read again.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 89c9d8bbb0044e8c
+CONTENT-HASH: 0ecf6bf2c550d1c2
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: "häviö on alle kymmenesosa siitä" agrees with 3,24 kJ against 43 kJ and is concrete for the reader.
-- Diff and previous report only; no captures opened.
+Batch delta review of the FY6 language pass: the internal-resistance sentence and the following 16-fold sentence. The rest stands on the previous PASS.

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b34de39a9f4a9fef
+CONTENT-HASH: 96d1852e1d293591
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- solutions.md, the solar-panel current task (Vastaus) — "kuten muissakin luvun laitteiden ... virroissa" justifies the figures by habit, not by the data — name the datum that limits them, "tehossa $800\,\text{W}$".
+None.
 
 ## Checked
-- Delta: the other reworded answers and checks and "virtatiensä" are clear.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.

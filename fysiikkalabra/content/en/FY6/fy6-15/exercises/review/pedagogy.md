@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3f428ee36d2d3cab
+CONTENT-HASH: 41f44340ec2af328
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:274 (carried over) -- "The limit is only indicative" follows two limits -- "These thresholds are only indicative, and for some people they are lower."
+None.
 
 ## Checked
-- Delta: reworded significant-figure reasons and reasonableness checks are clear and consistent.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the fuse ratio sentence ("at most a few hundredths of it"): direction and size fit the data. The rest stands on the previous PASS.

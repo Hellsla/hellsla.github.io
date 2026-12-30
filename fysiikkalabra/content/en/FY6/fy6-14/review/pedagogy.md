@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bb19f5eb1d20ae47
+CONTENT-HASH: 99b13cc311a54af6
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request "model values or measured results" matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: the worked example question and answer and the matching slide. The rest stands on the previous PASS.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7990bc4a3ca7413c
+CONTENT-HASH: 2fba132e2166f672
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: limit and power wording, extra current digit and significant-figure reasons are consistent and followable.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the two reworded power questions. The rest stands on the previous PASS.

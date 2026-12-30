@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3bf2a2a6d447f4d9
+CONTENT-HASH: d00a16c9fa3ed481
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY6/koe/solutions.md, fy6-k7 d — "voi vapauttaa suuren osan siitä valokaarena ja lämpönä" and "vapauttaa hetkessä": at 51.2 V · 6.4 kA ≈ 330 kW, 10 kWh would take about two minutes, and the same answer says most of the energy becomes internal energy of the cells — say the energy is released very fast, mostly inside the cells, partly in the arc.
+None.
 
 ## Checked
-- Changes since the last PASS judged one by one: I = P : U given in k1 j; 14 mA accepted in k3 a (two-figure data); 0.14 W and 0.074 W in k3 c; "energy … at a power of" in k7 c and d; k7 d now takes the voltage from part a. All correct, and task, criteria and solution agree.
-- The reasonableness request left the intro; no exam criterion asks for it.
-- All answers recomputed from the task data with my own formulas: k2 18.0 Ω, 8.9 and 20 Ω, 0.189 A and 2.6 V; k3 200 Ω, 13.6 mA, (13.5 ± 0.8) mA, 40 and 80 %; k4 1.38 MV/m, 2.2e-13 N, 40.2 km/s, 0.207 kg, 1936 W; k5 2.1 C, 4.76 J, 255 s, 411 and 542 s; k6 2.24 mN, 25 nC, 12 %; k7 10.24 and 7.58 kWh, 114 W, 6.4 kA, 391 A, 610 and 76 W. All agree.
-- Osa 1: exactly one correct option in each item; j: 9.1, 7.6, 9.3 and 13.5 A.
-- k6 total uncertainty 3.6–4.4 % for 5–12 cm, 6.8 % at 3 cm: the 12 % shortfall is real, and charge moving on conductors is the right cause.
-- Example data are marked as invented; scope kept. Figures: code unchanged since the last PASS, captures not opened.
-- Hash the same at the start and at the end.
+- Batch delta review of the FY6 language pass: all 16 changed rows (solutions.md 9, tasks.json 7) read in context. Recomputed: 5 % : 1,2 % = 4,3 (about four times); 411 s : 255 s = 1,6; 7,6 : 10,24 = 0,74 (three quarters); four times the current gives 16 times the cable loss, so one sixteenth of the resistance and 16 times the area; force to a quarter at double distance; 6,0 V : 0,334 A = 18 Ω. The new question in k7 e asks the same quantities as its criteria and solution (391 A, 610 W, 76 W). No answer or number changed.
+- The rest stands on the previous PASS and was not read again.

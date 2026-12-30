@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7f2e8430b4a50998
+CONTENT-HASH: e20d376d24c551ab
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json, ennuste-1 and ennuste-2 `pending`: "Teoriatiivistelmä" is no longer the section's name; "Teoria".
+None.
 
 ## Checked
-- batch delta review: "Ihmistä sulake suojaa vain ..." removes an ambiguous pronoun; the check value 22,5 A is now exact and the comparison still reads; both consistent with the theory and the check feedback; approved figures not re-judged.
+Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.

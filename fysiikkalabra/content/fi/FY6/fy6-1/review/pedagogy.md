@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0b8d25c3f8db29aa
+CONTENT-HASH: ccfc37334b721ee5
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json `johtopaatos` model: sanoo vain "mallin arvoissa", vaikka tehtävä ja kriteeri kysyvät, ovatko luvut mittaustuloksia. Lisää lause "Luvut ovat mallin arvoja eivätkä mittaustuloksia."
+- inquiry.json `johtopaatos` model — says only "mallin arvoissa" although task and criterion ask whether the numbers are measurements — add "Luvut ovat mallin arvoja eivätkä mittaustuloksia."
 
 ## Checked
-batch delta review: read the diff; compared the new prompt sentence with the full model answer and criteria (the sentence now asks what the model-values criterion already required); "jokaista coulombia kohti siirtyy" is clear in feedback and solution; viewed the listed captures as one montage; simulation not operated.
+Full review: lesson.md, inquiry.json, exit ticket from the packet; changed lines in the files, including the reworded slide question.
+Path, predictions, experiments, staged example and checks work; new terms virtamittari/jännitemittari consistent.
+Symbol figure rendered at 390 and 1280 px: legible, nothing clipped. Other captures were not available; simulation not operated.

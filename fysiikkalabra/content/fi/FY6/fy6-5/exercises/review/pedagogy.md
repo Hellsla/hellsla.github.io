@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7c1461617d1e5b57
+CONTENT-HASH: a77c25f837817d91
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: oppilas to opiskelija throughout the task and solution; SI-unit and decimal wording is clear and consistent.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.

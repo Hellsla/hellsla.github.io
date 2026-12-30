@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 00d3e2187ad37930
+CONTENT-HASH: 5609f7f834c9bcf3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "häviö on alle kymmenesosa siitä" follows from 3,24 kJ against about 43 kJ and is a check the student can verify.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.

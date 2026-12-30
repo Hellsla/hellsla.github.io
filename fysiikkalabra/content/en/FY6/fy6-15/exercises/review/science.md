@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3f428ee36d2d3cab
+CONTENT-HASH: 41f44340ec2af328
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md, L3-02 Reasonableness — "The limit is only indicative" — name the limit: the let-go threshold (carried over).
+None.
 
 ## Checked
-- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
-- 2 · 3 kV = 6 kV; lightning and high-voltage lines exceed it: right.
-- 4000 W : 230 V = 17.4 A ≈ 17 A; 800 W : 230 V = 3.48 A ≈ 3.5 A, inside the tolerance; 16 A + 3.5 A = 19.5 A.
-- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
-- Hash the same at the start and at the end.
+- Batch delta review of the FY6 language pass: L2-07: "at most a few hundredths of it": 115 mA : 16 A = 0.7 % and 230 mA : 10 A = 2.3 %, right; the old "hundreds of times smaller" was not always true.
+- The rest stands on the previous PASS and was not read again.

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 126f4a71d647fcb4
+CONTENT-HASH: 3c02bec7a6924806
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request about model values or measurements matches the model answer (simplified model, with what real lithium-ion charging does differently) and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.

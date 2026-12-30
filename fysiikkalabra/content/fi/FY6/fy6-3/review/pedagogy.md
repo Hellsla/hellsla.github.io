@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: da14bcdae1805b8b
+CONTENT-HASH: f6a0747adbdb0a2f
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request "mallin arvoja vai mittaustuloksia" matches the model answer ("Arvot ovat mallin arvoja", with the assumptions) and the existing criterion, is clear and gives nothing away; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.

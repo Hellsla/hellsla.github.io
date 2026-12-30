@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e68cf5401ab4d2df
+CONTENT-HASH: 002c9d56b742956f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the intermediate ratio 0,3548 now leads clearly to the stated 35 % (the old 0,355 invited rounding to 36 %).
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: read every changed task, choice, feedback and solution line in context; task, solution and feedback still agree, no answer disclosed. No captures opened; unchanged tasks stand on the previous PASS.

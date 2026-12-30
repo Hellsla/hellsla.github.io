@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 382abaa1bb81900f
+CONTENT-HASH: 3903f9aff83dda5d
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request "model values or measured results" matches the model answer (values calculated by the model) and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: the changed power question in inquiry.json. The rest stands on the previous PASS.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5ea281146a9bac46
+CONTENT-HASH: f539ce32488d8144
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: "less than a tenth of it" is correct (3.24 kJ of about 43 kJ) and more precise than "a few percent".
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the internal-resistance explanation sentence. The rest stands on the previous PASS.

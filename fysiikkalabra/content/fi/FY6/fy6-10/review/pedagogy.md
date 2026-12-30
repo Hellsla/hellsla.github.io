@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1ea1ab318c1e1a26
+CONTENT-HASH: 911d00862497f25c
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request matches the model answer and the existing criterion; Koe 2, which the conclusion depends on, is now marked core, so inquiry.py keeps it visible (flag and code line checked, experiment capture not opened); viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: read every changed line of the lesson files in its paragraph; new wording is clear, questions ask the same thing, feedback still targets the same mistake. No captures opened; the rest stands on the previous PASS.

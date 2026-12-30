@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5db7939077a89648
+CONTENT-HASH: b6ec9d4e320ba5fe
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta review: one unit changed in L2-09 (Answer), `snt/kWh` to `c/kWh`. It now matches the task and the rest of the solution; no `snt` is left in the set. The rest of the set was not read again.
-- L2-09 recomputed: (2 + 5 + 7 + 3) kW · 1.0 h = 17 kWh; 0.16 €/kWh · 17 kWh = 2.72 €, given as 2.7 €. Right.
-- Hash the same at the start and at the end.
+- Batch delta review of the FY6 language pass: energy is converted, not power; the question asks at what power: 0.25 Ω · (16 A)² = 64 W, the same answer. The added figure words carry no physics change.
+- The rest stands on the previous PASS and was not read again.
