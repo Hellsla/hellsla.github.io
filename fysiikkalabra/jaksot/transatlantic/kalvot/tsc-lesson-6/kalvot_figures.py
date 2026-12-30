@@ -76,7 +76,7 @@ def logbook():
 
 
 def flow():
-    steps = (("problem", "who needs what"), ("question", "one measure"), ("hypothesis", "with a reason"), ("design", "a sketch"), ("test plan", "runs and time"))
+    steps = (("problem", "who needs it"), ("question", "one measure"), ("hypothesis", "with a reason"), ("design", "a sketch"), ("test plan", "runs and time"))
     out = []
     for i, (name, what) in enumerate(steps):
         x = 10 + i * 290
@@ -146,12 +146,13 @@ def funnel():
 
 
 def projects():
-    cells = (("A", "habitat · greenhouse", "· Mars power", "#cfe3f5"), ("B", "sensor up a hill ·", "data from space · frame", "#d8efd3"),
-             ("C", "rover · disaster map ·", "delivery cart", "#fff3bf"), ("D", "faulty sensor · control", "screen · rules or AI", PINK))
+    cells = (("A", ("habitat", "greenhouse", "Mars power"), "#cfe3f5"), ("B", ("hill sensor", "space data", "frame"), "#d8efd3"),
+             ("C", ("rover", "disaster map", "delivery cart"), "#fff3bf"), ("D", ("faulty sensor", "control screen", "rules or AI"), PINK))
     out = []
-    for i, (n, a, b, col) in enumerate(cells):
+    for i, (n, rows, col) in enumerate(cells):
         x = 20 + i * 390
-        out += [box(x, 20, 370, 300, col), t(x + 185, 100, n, 90, 200, True, NAVY), t(x + 185, 205, a, 26, 370), t(x + 185, 255, b, 26, 370)]
+        out += [box(x, 10, 370, 320, col), t(x + 185, 80, n, 80, 200, True, NAVY)]
+        out += [t(x + 185, 160 + 58 * k, row, 30, 360) for k, row in enumerate(rows)]
     return svg(1580, 340, "The twelve Mission Projects in four groups: A, habitat, greenhouse and Mars power; B, a sensor up a hill, data from space and a satellite frame; "
                "C, a rover, a disaster map and a delivery cart; D, a faulty sensor, a control screen and rules or AI.", *out)
 

@@ -143,7 +143,7 @@ def log():
     for i, (hour, value, *_) in enumerate(rows):
         time, n = hour.strip("$").replace("{:}", ":"), int(value.strip("$"))
         x = x0 + 30 + i * 82
-        out += [box(x, y0 - n * k, 56, n * k, "#8fbbe0", r=4, width=2), t(x + 28, y0 - n * k - 22, str(n), 27, 80), t(x + 28, y0 + 32, time[:2], 28, 80)]
+        out += [box(x, y0 - n * k, 56, n * k, "#8fbbe0", r=4, width=2), t(x + 28, y0 - n * k + (62 if n == 350 else -22), str(n), 27, 80), t(x + 28, y0 + 32, time[:2], 28, 80)]
     for v, col, dash in ((400, "#7a5200", "18 10"), (300, "#5c9a5c", "6 8")):
         out += [line(x0, y0 - v * k, 1100, y0 - v * k, col, 5, f' stroke-dasharray="{dash}"'), t(1150, y0 - v * k, str(v), 34, 90, True, col)]
     out.append(t(600, y0 + 80, "time of day (h)", 30, 320))

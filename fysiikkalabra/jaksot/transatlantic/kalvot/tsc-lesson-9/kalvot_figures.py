@@ -137,6 +137,25 @@ def intervals():
     return svg(1240, 360, "Two intervals on a kelvin scale: wool from 6.4 to 8.0 and foil from 8.9 to 10.5 kelvins, with a gap between them.", *out)
 
 
+def groups():
+    Y = lambda v: 420 - (v - 6) * 70
+    out = [line(130, 40, 130, 420, INK, 5), line(130, 420, 960, 420, INK, 5), t(330, 30, "temperature drop (K)", 34, 420)]
+    for v in range(6, 12):
+        out += [line(118, Y(v), 130, Y(v), INK, 4), t(70, Y(v), str(v), 34, 80)]
+    for x, name, mean, vals, col in ((300, "foil cup", "9.7", (9.5, 10.0, 9.0, 10.5, 9.5), PINK), (620, "wool cup", "7.2", (7.0, 7.5, 6.5, 8.0, 7.0), BLUE)):
+        seen = []
+        for v in vals:
+            out.append(circle(x + (26 if v in seen else 0), Y(v), 14, col, NAVY, 4))
+            seen.append(v)
+        lo, hi = min(vals), max(vals)
+        out += [line(x - 60, Y(float(mean)), x + 80, Y(float(mean)), NAVY, 4, ' stroke-dasharray="14 10"'),
+                path(f"M{x + 92},{Y(hi)} h16 V{Y(lo)} h-16", stroke=NAVY, width=4), t(x, 462, name, 34, 240), t(x, 506, "mean " + mean + " K", 34, 280)]
+    out += [line(410, Y(9), 850, Y(9), GREY, 3, ' stroke-dasharray="4 8"'), line(728, Y(8), 850, Y(8), GREY, 3, ' stroke-dasharray="4 8"'),
+            path(f"M836,{Y(9)} h28 M850,{Y(9)} V{Y(8)} M836,{Y(8)} h28", stroke=NAVY, width=4), t(940, (Y(9) + Y(8)) / 2, "gap 1.0 K", 34, 170),
+            t(530, 558, "dashed line: mean · bracket: range", 34, 800)]
+    return svg(1040, 590, "A dot plot of temperature drop in kelvin from 6 to 11. Five foil cup readings lie between 9.0 and 10.5 with mean 9.7, five wool cup readings between 6.5 and 8.0 with mean 7.2, and there is a gap of 1.0 kelvins between them.", *out)
+
+
 def errors():
     out = []
     for x, name, dots in ((20, "random", ((-60, -40), (50, -55), (-30, 45), (65, 35), (5, -5))), (620, "systematic", ((60, -60), (85, -45), (70, -30), (95, -68), (78, -52)))):
@@ -163,4 +182,4 @@ def para():
                "".join(line(100, y, 500, y, GREY, 9) for y in (270, 315, 360, 405, 450)))
 
 
-FIGURES = {"title": title_fig, "cooling": cooling, "table": table, "groups": page("fig-groups"), "spread": spread, "intervals": intervals, "errors": errors, "offset": offset, "glass": think, "claim": claimfig, "paragraph": para, "swap": swap, "stopwatch": stopwatch, "logbook": logbook}
+FIGURES = {"title": title_fig, "cooling": cooling, "table": table, "groups": groups, "spread": spread, "intervals": intervals, "errors": errors, "offset": offset, "glass": think, "claim": claimfig, "paragraph": para, "swap": swap, "stopwatch": stopwatch, "logbook": logbook}
