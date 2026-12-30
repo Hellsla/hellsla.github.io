@@ -1,0 +1,17 @@
+[
+ {"expr": "(() => { const s=window.simState; return s.suola===0&&s.aika===0&&s.T===10&&s.jaa===0&&s.tAlku===0 ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "on load: pure water at 10 °C"},
+ {"expr": "(() => { const r=[...document.querySelectorAll('#sim-root input[type=range]')]; return r.length===2 && r.map(x=>x.min+'-'+x.max+'-'+x.step).join()==='0-6-0.5,0-30-0.5' ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "two sliders"},
+ {"expr": "Object.keys(window.simAdapter.params).sort().join()==='aika,suola' ? 1 : 0", "expected": 1, "tol": 0, "note": "adapter params"},
+ {"setup": "window.simAdapter.set({aika: 10});", "expr": "window.simState.T", "expected": 0, "tol": 0.05, "note": "pure water freezing: 0 °C"},
+ {"setup": "window.simAdapter.set({aika: 5});", "expr": "window.simState.T", "expected": 0, "tol": 0.05, "note": "pure water still 0 °C at 5 min"},
+ {"setup": "window.simAdapter.set({aika: 10});", "expr": "window.simState.jaa > 30 && window.simState.jaa < 45 ? 1 : 0", "expected": 1, "tol": 0, "note": "ice share grows"},
+ {"setup": "window.simAdapter.set({aika: 30});", "expr": "window.simState.jaa===100 && window.simState.T < -18 ? 1 : 0", "expected": 1, "tol": 0, "note": "all frozen, ice cools toward the bath"},
+ {"setup": "window.simAdapter.set({suola: 3});", "expr": "window.simState.tAlku", "expected": -1.91, "tol": 0.02, "note": "3 g salt: freezing starts at -1.9 °C"},
+ {"setup": "window.simAdapter.set({suola: 6});", "expr": "window.simState.tAlku", "expected": -3.82, "tol": 0.02, "note": "6 g salt: freezing starts at -3.8 °C"},
+ {"setup": "window.simAdapter.set({suola: 3, aika: 10});", "expr": "window.__t10 = window.simState.T, window.simState.T < -1.91 && window.simState.T > -6 ? 1 : 0", "expected": 1, "tol": 0, "note": "salt water below the start temperature while freezing"},
+ {"setup": "window.simAdapter.set({suola: 3, aika: 10}); window.__a=window.simState.T; window.simAdapter.set({aika: 20});", "expr": "window.simState.T < window.__a - 0.3 ? 1 : 0", "expected": 1, "tol": 0, "note": "temperature keeps falling during freezing"},
+ {"expr": "/Lämpötila/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0", "expected": 1, "tol": 0, "note": "readout"},
+ {"expr": "(() => { const s=[...document.querySelectorAll('#sim-root select option')].map(o=>o.textContent); return s.join()==='hidas,normaali,nopea' ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "speed control"},
+ {"setup": "[...document.querySelectorAll('#sim-root button')][0].click();", "expr": "window.simState.running && window.simState.aika > 0 ? 1 : 0", "expected": 1, "tol": 0, "note": "run advances time"},
+ {"setup": "[...document.querySelectorAll('#sim-root button')][1].click();", "expr": "window.simState.aika===0 && !window.simState.running ? 1 : 0", "expected": 1, "tol": 0, "note": "reset"}
+]

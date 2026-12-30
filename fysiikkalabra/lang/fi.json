@@ -2910,6 +2910,23 @@
       "el_18": "argon",
       "el_19": "kalium",
       "el_20": "kalsium"
+    },
+    "ke1-5": {
+      "kaynnista": "Käynnistä",
+      "tauko": "Tauko",
+      "alusta": "Alusta",
+      "nopeus": "Nopeus",
+      "hidas": "hidas",
+      "normaali": "normaali",
+      "nopea": "nopea",
+      "suolaa": "Suolaa $100\\,\\text{g}$:ssa vettä: ${{v}}\\,\\text{g}$",
+      "aika": "Aika $t = {{v}}\\,\\text{min}$",
+      "akseliT": "$T\\ (^\\circ\\text{C})$",
+      "akselit": "$t\\ (\\text{min})$",
+      "malli": "$\\text{hiukkasmalli}$",
+      "vesi": "$\\text{vesi}$",
+      "suolaa_leg": "$\\text{suola}$",
+      "lukemat": "Lämpötila $T = {{T}}\\,{}^\\circ\\text{C}$, jäätyminen alkaa ${{alku}}\\,{}^\\circ\\text{C}$:ssa, vedestä jäätä ${{j}}\\,\\%$."
     }
   },
   "practice": {

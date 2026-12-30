@@ -587,6 +587,12 @@
   "bytes": 8532,
   "settled": true
  },
+ "ke1-5": {
+  "hash": "ee394b05e31bbbc9",
+  "title": "Puhtaat aineet ja seokset",
+  "bytes": 5884,
+  "settled": true
+ },
  "ke1-7": {
   "hash": "9b02af8c01424ac7",
   "title": "Ainemäärä ja moolimassa",

@@ -5931,5 +5931,150 @@
       "elektronikuori"
     ],
     "locked": false
+  },
+  {
+    "term": "puhdas aine",
+    "definition": "Aine, jossa on vain yhtä ainetta: alkuainetta tai yhdistettä. Sillä on tietyssä paineessa määrätty sulamis- ja kiehumislämpötila.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "seos",
+      "alkuaine",
+      "yhdiste"
+    ],
+    "locked": false
+  },
+  {
+    "term": "seos",
+    "definition": "Kahden tai useamman aineen sekoitus, jossa aineet eivät ole reagoineet keskenään. Seoksen koostumus voi vaihdella.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "puhdas aine",
+      "liuos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "alkuaine",
+    "definition": "Aine, jossa on vain atomeja, joilla on sama järjestysluku. Alkuaine voi koostua yksittäisistä atomeista tai molekyyleistä.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "yhdiste",
+      "puhdas aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "yhdiste",
+    "definition": "Puhdas aine, jossa eri alkuaineiden atomit ovat liittyneet toisiinsa kemiallisin sidoksin aina samassa lukumääräsuhteessa.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "alkuaine",
+      "seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "homogeeninen seos",
+    "definition": "Seos, jonka koostumus on sama joka kohdassa ja jonka osia ei erota edes mikroskoopilla.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "liuos",
+      "heterogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "heterogeeninen seos",
+    "definition": "Seos, jonka eri osat voi erottaa silmällä tai mikroskoopilla.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "suspensio",
+      "emulsio",
+      "homogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "liuos",
+    "definition": "Homogeeninen seos, jossa aineet ovat liuenneet liuottimeen.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "liuotin",
+      "liuennut aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "liuotin",
+    "definition": "Liuoksen aine, johon muut aineet liukenevat; yleensä se aine, jota on eniten.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "liuos",
+      "liuennut aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "liuennut aine",
+    "definition": "Liuoksen aine, joka on liuennut liuottimeen.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "liuos",
+      "liuotin"
+    ],
+    "locked": false
+  },
+  {
+    "term": "suspensio",
+    "definition": "Heterogeeninen seos, jossa nesteessä on kiinteitä rakeita.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "emulsio",
+      "heterogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "emulsio",
+    "definition": "Heterogeeninen seos, jossa nesteessä on toisen nesteen pieniä pisaroita.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "suspensio",
+      "heterogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "alijäähtyminen",
+    "definition": "Ilmiö, jossa neste jäähtyy jäätymislämpötilansa alapuolelle ennen kuin kiteytyminen alkaa.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "puhdas aine"
+    ],
+    "locked": false
   }
 ]

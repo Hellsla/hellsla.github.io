@@ -2,10 +2,26 @@
   "id": "ke1-5",
   "course": "KE1",
   "title": "Puhtaat aineet ja seokset",
-  "goals": [],
+  "goals": [
+    "LOPS KE1: puhtaat aineet, seokset ja erotusmenetelmät (menetelmät luvussa Erotusmenetelmät)",
+    "LOPS KE1: osaa tutkia kokeellisesti seoksen koostumusta ja ottaa huomioon työturvallisuusnäkökohdat"
+  ],
   "prerequisites": [],
-  "glossary": [],
-  "sim": false,
+  "glossary": [
+    "puhdas aine",
+    "seos",
+    "alkuaine",
+    "yhdiste",
+    "homogeeninen seos",
+    "heterogeeninen seos",
+    "liuos",
+    "liuotin",
+    "liuennut aine",
+    "suspensio",
+    "emulsio",
+    "alijäähtyminen"
+  ],
+  "sim": true,
   "solutions": "all",
   "image": false
 }

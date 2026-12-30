@@ -1,0 +1,114 @@
+## ke1-5-L1-01
+**Kysytty:** puhdas aine
+**Periaate:** Puhtaassa aineessa on vain yhtä ainetta.
+**Mallivastaus:** Kupari on alkuaine, joten se on puhdas aine. Hanavesi, kahvi ja ilma ovat seoksia.
+
+## ke1-5-L1-02
+**Kysytty:** alkuaineen kaava
+**Periaate:** Alkuaineen kaavassa esiintyy vain yksi alkuaineen merkki.
+**Mallivastaus:** $\ce{N2}$ on alkuaine: siinä on vain typpiatomeja. Muissa kaavoissa on kahden eri alkuaineen atomeja.
+
+## ke1-5-L1-03
+**Kysytty:** aineen tyyppi
+**Periaate:** Yhdisteessä on vain yhdenlaisia molekyylejä, joissa on eri alkuaineiden atomeja.
+**Mallivastaus:** Jokaisessa molekyylissä on yksi neliö ja yksi kolmio, ja kaikki molekyylit ovat samanlaisia. Aine on yhdiste.
+
+## ke1-5-L1-04
+**Annettu:** kuvassa yksittäisiä ympyröitä, neliöiden pareja sekä ympyrän ja kolmion muodostamia molekyylejä
+**Kysytty:** eri aineiden lukumäärä $N$
+**Periaate:** Eri aineet näkyvät hiukkasmallissa erilaisina hiukkasina tai molekyyleinä. Samanlaiset kuuluvat samaan aineeseen.
+**Kaava:** $N = N_\text{alk} + N_\text{yhd}$, missä $N_\text{alk}$ on alkuaineiden ja $N_\text{yhd}$ yhdisteiden lukumäärä.
+**Muunnokset:** Ei tarvita: lasketaan lukumääriä.
+**Sijoitus:** $$\begin{aligned} N &= N_\text{alk} + N_\text{yhd} \\ &= 2 + 1 \\ &= 3 \end{aligned}$$
+**Vastaus:** $3$ eri ainetta. Lukumäärä on tarkka.
+**Järkevyys:** Alkuaineita ovat ympyrät yksittäin ja neliöparit, yhdiste on ympyrän ja kolmion molekyyli. Näyte on siis seos.
+
+## ke1-5-L1-05
+**Kysytty:** heterogeeninen seos
+**Periaate:** Heterogeenisessa seoksessa eri osat erottuvat silmällä tai mikroskoopilla.
+**Mallivastaus:** Hiekka ei liukene veteen, ja sen rakeet näkyvät. Muut seokset ovat liuoksia.
+
+## ke1-5-L1-06
+**Kysytty:** liuotin
+**Periaate:** Liuotin on aine, johon muut aineet liukenevat ja jota on yleensä eniten.
+**Mallivastaus:** Vesi on liuotin ja sokeri liuennut aine.
+
+## ke1-5-L1-07
+**Kysytty:** seoksen tyyppi
+**Periaate:** Emulsiossa nesteessä on toisen nesteen pieniä pisaroita.
+**Mallivastaus:** Nesteet eivät liukene toisiinsa, ja suurennoksessa näkyy pisaroita, joten seos on emulsio. Se on heterogeeninen.
+
+## ke1-5-L1-08
+**Kysytty:** lokero, johon pronssi kuuluu
+**Periaate:** Seoksessa on vähintään kaksi ainetta, ja tasainen seos on homogeeninen.
+**Mallivastaus:** Aineita on kaksi, joten pronssi ei ole puhdas aine. Koostumus on sama joka kohdassa, joten se kuuluu lokeroon $3$.
+
+## ke1-5-L2-01
+**Annettu:** jäähtymiskäyrä, jossa on tasainen osa
+**Kysytty:** jäätymislämpötila $T$ yksikössä $^\circ\text{C}$
+**Periaate:** Puhdas aine jäätyy tietyssä lämpötilassa, joka pysyy jäätymisen ajan samana.
+**Kuvaajan lukeminen:** Tasainen osa on ajankohtien $3\,\text{min}$ ja $7\,\text{min}$ välissä. Sen korkeus lukuakselilla on $31\,{}^\circ\text{C}$.
+**Kaava:** $T = T_\text{tasainen}$
+**Muunnokset:** Ei tarvita: lämpötila on valmiiksi celsiusasteina.
+**Sijoitus:** $$\begin{aligned} T &= T_\text{tasainen} \\ &= 31\,{}^\circ\text{C} \end{aligned}$$
+**Vastaus:** $31\,{}^\circ\text{C}$, kuvan lukutarkkuudella.
+**Järkevyys:** Lämpötila laski ennen tasaista osaa ja sen jälkeen, joten tasainen osa on jäätymisen aikaa. Tasainen lämpötila viittaa puhtaaseen aineeseen, mutta ei todista sitä.
+
+## ke1-5-L2-02
+**Kysytty:** puhtain näyte
+**Periaate:** Puhdas aine sulaa tietyssä lämpötilassa. Epäpuhtaudet yleensä laskevat ja leventävät sulamisväliä.
+**Taulukon lukeminen:** Jokaiselta näytteeltä luetaan sulamisvälin alku ja loppu ja verrataan niitä arvoon $122\,{}^\circ\text{C}$.
+**Mallivastaus:** Näyte $2$ sulaa välillä $121$–$122\,{}^\circ\text{C}$, joten se on lähimpänä kirjallisuusarvoa ja sen väli on kapein. Se on todennäköisesti puhtain.
+
+## ke1-5-L2-03
+**Kysytty:** näyte, joka voi olla yhdiste
+**Periaate:** Seoksessa aineiden ominaisuudet säilyvät, yhdisteellä on omat ominaisuutensa.
+**Mallivastaus:** Näytteessä A kupari ja rikki näkyvät erikseen, joten se on seos. Näytteen B musta väri ei ole kuparin eikä rikin väri, joten se voi olla yhdiste.
+
+## ke1-5-L2-04
+**Kysytty:** onko juoma puhdas aine
+**Periaate:** Puhtaassa aineessa on vain yhtä ainetta.
+**Mallivastaus:** Juomassa on vettä, glukoosia, natriumkloridia ja sitruunahappoa. Se on seos, tarkemmin liuos.
+
+## ke1-5-L2-05
+**Kysytty:** kuvan virhe
+**Periaate:** Yhdisteessä eri alkuaineiden atomit ovat samoissa molekyyleissä.
+**Mallivastaus:** Piirroksessa on erikseen kaksi vetyatomin molekyyliä ja kaksi happiatomin molekyyliä, siis alkuaineiden seos. Vedessä jokaisessa molekyylissä on kaksi vetyatomia ja yksi happiatomi.
+
+## ke1-5-L2-06
+**Kysytty:** seos
+**Periaate:** Puhtaan aineen lämpötila pysyy jäätymisen ajan samana, seoksen yleensä laskee.
+**Taulukon lukeminen:** Jäätymisajan lämpötilat luetaan hetkestä $2{,}0\,\text{min}$ alkaen.
+**Mallivastaus:** Hetken $2{,}0\,\text{min}$ jälkeen P:n lämpötila on koko ajan $5\,{}^\circ\text{C}$, mutta Q:n laskee $4\,{}^\circ\text{C}$:sta nollaan. Siksi Q on todennäköisesti seos.
+
+## ke1-5-L2-07
+**Kysytty:** onko lähdevesi puhdas aine
+**Periaate:** Kemiassa puhdas aine on yhtä ainetta, arkikielessä sana tarkoittaa usein haitattomuutta.
+**Mallivastaus:** Lähdeveteen on liuennut kalliosta ja maaperästä suoloja, joten se on seos, tarkemmin liuos.
+
+## ke1-5-L3-01
+**Kysytty:** koesuunnitelma
+**Periaate:** Puhdas aine jäätyy tietyssä lämpötilassa, liuoksen lämpötila laskee jäätymisen aikana ja jäätyminen alkaa alempana.
+**Mallivastaus:** Jäähdytän näytettä jää-suolahauteessa koeputkessa ja sekoitan sitä. Kirjaan lämpötilan $30\,\text{s}$:n välein ja hetken, jolloin näen ensimmäisen kerran jäätä. Tislattu vesi jäätyy lähellä $0\,{}^\circ\text{C}$:ta vakiolämpötilassa. Suolavesi alkaa jäätyä alempana, ja sen lämpötila laskee jäätymisen aikana. Lämpömittari mittaa vain anturia ympäröivää nestettä, ja neste voi alijäähtyä, joten toistan mittauksen. Käytän käsineitä ja suojalaseja.
+
+## ke1-5-L3-02
+**Kysytty:** päätelmän arviointi
+**Periaate:** Puhtaan aineen lämpötila pysyy kiehumisen ajan samana, seoksen yleensä muuttuu.
+**Kuvaajan lukeminen:** Kiehumisen alku on kohdassa $4\,\text{min}$, ja käyrä nousee vielä sen jälkeen.
+**Mallivastaus:** Kiehuminen ei yksin kerro puhtaudesta, sillä myös seokset kiehuvat. Kuvaajassa lämpötila nousee kiehumisen aikana $101\,{}^\circ\text{C}$:sta $105\,{}^\circ\text{C}$:een, joten neste on todennäköisesti seos. Mittaukseen voi vaikuttaa esimerkiksi se, että anturi on lähellä astian kuumaa pohjaa eikä nesteessä, tai se, että nestettä ei sekoiteta.
+
+## ke1-5-L3-03
+**Kysytty:** alijäähtymisen selitys ja jäätymislämpötila
+**Periaate:** Neste voi jäähtyä alle jäätymislämpötilansa, ennen kuin kiteytyminen alkaa.
+**Kuvaajan lukeminen:** Alin kohta on noin $40\,{}^\circ\text{C}$ ja tasainen osa $44\,{}^\circ\text{C}$.
+**Mallivastaus:** Neste alijäähtyy noin $40\,{}^\circ\text{C}$:een, koska kiteytyminen ei vielä ole alkanut. Kun kiteitä alkaa muodostua, lämpötila nousee takaisin ja pysyy tasaisena. Jäätymislämpötila on tasaisen osan lämpötila, noin $44\,{}^\circ\text{C}$. Alimman kohdan lämpötila ei ole jäätymislämpötila.
+
+## ke1-5-L3-04
+**Kysytty:** kaksi perustelua
+**Periaate:** Yhdisteessä alkuaineet ovat aina samassa suhteessa ja niiden omat ominaisuudet eivät säily. Seoksessa koostumus voi vaihdella.
+**Mallivastaus:** Ensinnäkin ilman koostumus vaihtelee: esimerkiksi vesihöyryn määrä on erilainen saunassa ja pakkasessa. Yhdisteen koostumus ei vaihtele. Toiseksi happi säilyttää ilmassa ominaisuutensa: se ylläpitää palamista, vaikka mukana on muita kaasuja. Ulkonäön tasaisuus kertoo vain, että ilma on homogeeninen.
+
+## ke1-5-L3-05
+**Kysytty:** aineen luokka ja sulaminen
+**Periaate:** Seoksessa on useita aineita, joiden suhde voi vaihdella. Seos sulaa yleensä lämpötilavälillä.
+**Mallivastaus:** Sormuksessa on kultaa ja muita metalleja, joten se ei ole puhdas aine. Metallien suhde voi vaihdella, joten se ei ole yhdiste vaan seos. Tasaisena metalliseoksena se on homogeeninen. Siksi sen sulaminen tapahtuu yleensä lämpötilavälillä eikä yhdessä lämpötilassa.

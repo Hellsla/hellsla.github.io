@@ -1,0 +1,572 @@
+{
+ "level1": [
+  {
+   "id": "ke1-5-L1-01",
+   "level": 1,
+   "text": "Mikä seuraavista on puhdas aine?",
+   "answer": "kupari",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "kupari",
+     "feedback": "Oikein: kupari on alkuaine, ja siinä on vain kupariatomeja.",
+     "correct": true
+    },
+    {
+     "text": "hanavesi",
+     "feedback": "Hanaveteen on liuennut suoloja ja kaasuja, joten se on seos."
+    },
+    {
+     "text": "kahvi",
+     "feedback": "Kahvissa on vettä ja siihen liuenneita aineita, joten se on seos."
+    },
+    {
+     "text": "ilma",
+     "feedback": "Ilmassa on monta kaasua, joten se on seos."
+    }
+   ],
+   "kind": [
+    "concept"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L1-02",
+   "level": 1,
+   "text": "Mikä seuraavista kaavoista esittää alkuainetta?",
+   "answer": "$\\ce{N2}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$\\ce{N2}$",
+     "feedback": "Oikein: molekyylissä on kaksi typpiatomia, siis vain yhtä alkuainetta.",
+     "correct": true
+    },
+    {
+     "text": "$\\ce{CO2}$",
+     "feedback": "Kaavassa on hiiltä ja happea, joten aine on yhdiste."
+    },
+    {
+     "text": "$\\ce{NaCl}$",
+     "feedback": "Kaavassa on natriumia ja klooria, joten aine on yhdiste."
+    },
+    {
+     "text": "$\\ce{CH4}$",
+     "feedback": "Kaavassa on hiiltä ja vetyä, joten aine on yhdiste."
+    }
+   ],
+   "kind": [
+    "concept"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L1-03",
+   "level": 1,
+   "text": "Kuva esittää ainetta hiukkasmallina. Sama väri ja muoto tarkoittavat samaa alkuainetta. Mikä aine on kyseessä?",
+   "answer": "yhdiste",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "yhdiste",
+     "feedback": "Oikein: kaikki molekyylit ovat samanlaisia, ja niissä on kahden alkuaineen atomeja.",
+     "correct": true
+    },
+    {
+     "text": "alkuaine molekyyleinä",
+     "feedback": "Alkuaineen molekyylissä kaikki atomit ovat samanlaisia. Tässä molekyyleissä on kaksi erilaista hiukkasta."
+    },
+    {
+     "text": "kahden alkuaineen seos",
+     "feedback": "Seoksessa eri alkuaineiden hiukkaset olisivat erillään. Tässä ne ovat samoissa molekyyleissä."
+    },
+    {
+     "text": "alkuaine atomeina",
+     "feedback": "Yksittäiset atomit näkyisivät erillään. Tässä hiukkaset on liitetty pareiksi."
+    }
+   ],
+   "figure": "ke1-5/yhdiste",
+   "kind": [
+    "concept",
+    "model"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L1-04",
+   "level": 1,
+   "text": "Kuvassa on näyte hiukkasmallina. Kuinka monta eri ainetta näytteessä on?",
+   "answer": 3,
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-5/kolme",
+   "hints": [
+    "Laske, montako erilaista hiukkasta tai molekyyliä kuvassa on. Atomien lukumäärää ei kysytä."
+   ],
+   "kind": [
+    "concept",
+    "data"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L1-05",
+   "level": 1,
+   "text": "Mikä seuraavista seoksista on heterogeeninen?",
+   "answer": "hiekan ja veden seos",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "hiekan ja veden seos",
+     "feedback": "Oikein: hiekan rakeet erottuvat vedestä silmällä.",
+     "correct": true
+    },
+    {
+     "text": "suolavesi",
+     "feedback": "Suola on liuennut veteen, ja koostumus on sama joka kohdassa."
+    },
+    {
+     "text": "sokerivesi",
+     "feedback": "Sokeri on liuennut veteen. Seos on homogeeninen."
+    },
+    {
+     "text": "etikan ja veden seos",
+     "feedback": "Etikka ja vesi sekoittuvat tasaisesti, joten seos on homogeeninen."
+    }
+   ],
+   "kind": [
+    "concept"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L1-06",
+   "level": 1,
+   "text": "Lusikallinen sokeria sekoitetaan lasiin vettä, kunnes sokeri on liuennut. Mikä on liuotin?",
+   "answer": "vesi",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "vesi",
+     "feedback": "Oikein: sokeri liukenee veteen, ja vettä on eniten.",
+     "correct": true
+    },
+    {
+     "text": "sokeri",
+     "feedback": "Sokeri on liuennut aine, koska se liukenee veteen."
+    },
+    {
+     "text": "sokerivesi",
+     "feedback": "Sokerivesi on koko liuos, ei liuotin."
+    },
+    {
+     "text": "lasi",
+     "feedback": "Lasi on astia. Se ei kuulu liuokseen."
+    }
+   ],
+   "kind": [
+    "concept"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L1-07",
+   "level": 1,
+   "text": "Astiassa on sekoitettu kahta nestettä, jotka eivät liukene toisiinsa. Kuvassa on myös suurennus seoksesta. Millainen seos kuvassa on?",
+   "answer": "emulsio",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "emulsio",
+     "feedback": "Oikein: nesteen joukossa on toisen nesteen pieniä pisaroita.",
+     "correct": true
+    },
+    {
+     "text": "suspensio",
+     "feedback": "Suspensiossa olisi kiinteitä rakeita. Kuvan pisarat ovat nestettä."
+    },
+    {
+     "text": "liuos",
+     "feedback": "Liuoksen osia ei erota suurennuksessakaan. Kuvassa pisarat erottuvat."
+    },
+    {
+     "text": "yhdiste",
+     "feedback": "Yhdiste ei ole seos. Tässä kaksi nestettä on vain sekoitettu."
+    }
+   ],
+   "figure": "ke1-5/emulsio",
+   "kind": [
+    "concept",
+    "model"
+   ]
+  },
+  {
+   "id": "ke1-5-L1-08",
+   "level": 1,
+   "text": "Pronssi on kuparin ja tinan tasainen metalliseos. Mihin kuvan lokeroon pronssi kuuluu?",
+   "answer": "lokeroon $3$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "lokeroon $3$",
+     "feedback": "Oikein: pronssissa on kaksi ainetta, ja koostumus on sama joka kohdassa.",
+     "correct": true
+    },
+    {
+     "text": "lokeroon $1$",
+     "feedback": "Lokerossa $1$ on alkuaine. Pronssissa on kuparia ja tinaa, siis kaksi ainetta."
+    },
+    {
+     "text": "lokeroon $2$",
+     "feedback": "Lokerossa $2$ on yhdiste. Pronssi on seos, koska sen koostumus voi vaihdella."
+    },
+    {
+     "text": "lokeroon $4$",
+     "feedback": "Lokeron $4$ seoksessa koostumus vaihtelee kohdasta toiseen. Pronssi on tasainen seos."
+    }
+   ],
+   "figure": "ke1-5/puu",
+   "kind": [
+    "model",
+    "concept"
+   ]
+  }
+ ],
+ "level2": [
+  {
+   "id": "ke1-5-L2-01",
+   "level": 2,
+   "text": "Kuvassa on erään kirkkaan nesteen jäähtymiskäyrä. Missä lämpötilassa neste jäätyy?",
+   "answer": 31,
+   "unit": "°C",
+   "tolerance": 0.03,
+   "figure": "ke1-5/tkayra",
+   "kind": [
+    "graph",
+    "data"
+   ],
+   "core": true,
+   "reason_prompt": "Mikä käyrässä viittaa siihen, että neste on puhdas aine?",
+   "reasons": [
+    {
+     "text": "Lämpötila pysyy vakiona koko jäätymisen ajan.",
+     "feedback": "Oikein. Puhdas aine jäätyy tietyssä lämpötilassa.",
+     "correct": true
+    },
+    {
+     "text": "Lämpötila laskee nopeasti heti mittauksen alussa.",
+     "feedback": "Jäähtyminen alussa näkyy kaikilla näytteillä. Se ei kerro puhtaudesta."
+    },
+    {
+     "text": "Neste jäähtyy vielä jäätymisen jälkeenkin.",
+     "feedback": "Kiinteä aine jäähtyy myös jäätymisen jälkeen, olipa se puhdas tai seos."
+    }
+   ]
+  },
+  {
+   "id": "ke1-5-L2-02",
+   "level": 2,
+   "text": "Aineen X puhtaan muodon sulamislämpötila on kirjallisuuden mukaan $122\\,{}^\\circ\\text{C}$. Taulukossa on kolmen näytteen sulamisvälit. Mikä näyte on todennäköisesti puhtain?",
+   "answer": "näyte 2",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "näyte 2",
+     "feedback": "Oikein: sulamisväli on kapein ja lähimpänä kirjallisuusarvoa.",
+     "correct": true
+    },
+    {
+     "text": "näyte 1",
+     "feedback": "Näytteen $1$ sulamisväli on leveä ja alkaa kauimpana arvosta $122\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "text": "näyte 3",
+     "feedback": "Näytteen $3$ väli on leveämpi ja alempana kuin näytteen $2$."
+    }
+   ],
+   "kind": [
+    "data",
+    "reasoning"
+   ],
+   "core": true,
+   "data": {
+    "caption": "Näytteiden sulamisvälit",
+    "columns": [
+     "Näyte",
+     "Sulaminen alkaa (°C)",
+     "Sulaminen päättyy (°C)"
+    ],
+    "rows": [
+     [
+      "1",
+      "115",
+      "119"
+     ],
+     [
+      "2",
+      "121",
+      "122"
+     ],
+     [
+      "3",
+      "118",
+      "121"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ke1-5-L2-03",
+   "level": 2,
+   "text": "Näytteessä A näkyy suurennuslasilla punaruskeita ja keltaisia rakeita erikseen. Näyte B on joka kohdasta samanlaista mustaa ainetta. Kummassakin on vain kuparia ja rikkiä. Kumpi näyte voi olla yhdiste?",
+   "answer": "näyte B, koska sen ominaisuudet eroavat kuparin ja rikin ominaisuuksista",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "näyte B, koska sen ominaisuudet eroavat kuparin ja rikin ominaisuuksista",
+     "feedback": "Oikein. Yhdisteessä alkuaineiden omat ominaisuudet, kuten väri, eivät säily. Ulkonäkö yksin ei vielä todista asiaa.",
+     "correct": true
+    },
+    {
+     "text": "näyte A, koska siinä näkyvät erikseen kupari ja rikki",
+     "feedback": "Kun aineet näkyvät erikseen, ne ovat säilyttäneet ominaisuutensa. Näyte A on seos."
+    },
+    {
+     "text": "kumpikin, koska niissä on samoja alkuaineita",
+     "feedback": "Samat alkuaineet voivat muodostaa seoksen tai yhdisteen."
+    }
+   ],
+   "kind": [
+    "reasoning",
+    "concept"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L2-04",
+   "level": 2,
+   "text": "Urheilujuoman ainesosaluettelo on: vesi, glukoosi, natriumkloridi ja sitruunahappo. Onko juoma puhdas aine?",
+   "answer": "Ei ole, koska siinä on useita aineita liuenneina veteen.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Ei ole, koska siinä on useita aineita liuenneina veteen.",
+     "feedback": "Oikein. Luettelossa on useita aineita, joten juoma on seos.",
+     "correct": true
+    },
+    {
+     "text": "On, koska kaikki ainesosat ovat syötäviä ja turvallisia.",
+     "feedback": "Turvallisuus ei tee aineesta puhdasta. Kemiassa puhdas aine on yhtä ainetta."
+    },
+    {
+     "text": "On, koska juoma näyttää joka kohdasta samanlaiselta.",
+     "feedback": "Homogeeninenkin seos näyttää samanlaiselta. Aineita on silti useita."
+    }
+   ],
+   "kind": [
+    "data",
+    "concept"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L2-05",
+   "level": 2,
+   "text": "Opiskelija piirsi kuvan ja kirjoitti sen otsikoksi ”puhdas vesi”. Mikä kuvassa on vialla?",
+   "answer": "Vesimolekyylissä on sekä vetyä että happea, mutta piirroksessa ne ovat eri molekyyleissä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Vesimolekyylissä on sekä vetyä että happea, mutta piirroksessa ne ovat eri molekyyleissä.",
+     "feedback": "Oikein. Piirroksessa on vedyn ja hapen seos. Vedessä jokaisessa molekyylissä on kaksi vetyatomia ja yksi happiatomi.",
+     "correct": true
+    },
+    {
+     "text": "Vesi on neste, joten molekyylien pitäisi olla piirroksessa tiiviisti rivissä.",
+     "feedback": "Hiukkasten järjestys ei kerro, mitä ainetta ne ovat. Tässä vika on molekyylien rakenteessa."
+    },
+    {
+     "text": "Vedyn hiukkaset pitäisi piirtää ympyröinä ja hapen hiukkaset neliöinä.",
+     "feedback": "Muotojen valinta on vain sopimus. Selite kertoo, mitä kukin muoto tarkoittaa."
+    }
+   ],
+   "figure": "ke1-5/vesi",
+   "kind": [
+    "error",
+    "model"
+   ],
+   "core": true
+  },
+  {
+   "id": "ke1-5-L2-06",
+   "level": 2,
+   "text": "Kahta näytettä, P ja Q, jäähdytettiin samalla tavalla. Jäätä näkyi kummassakin näytteessä ensimmäisen kerran hetkellä $2{,}0\\,\\text{min}$. Kumpi näyte on todennäköisesti seos?",
+   "answer": "näyte Q",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "näyte Q",
+     "feedback": "Oikein: lämpötila laskee jäätymisen aikana.",
+     "correct": true
+    },
+    {
+     "text": "näyte P",
+     "feedback": "P:n lämpötila pysyy jäätymisen aikana samana, mikä viittaa puhtaaseen aineeseen."
+    },
+    {
+     "text": "ei kumpikaan",
+     "feedback": "Näytteen Q lämpötila muuttuu jäätymisen aikana, mikä viittaa seokseen."
+    }
+   ],
+   "kind": [
+    "data",
+    "reasoning"
+   ],
+   "core": true,
+   "data": {
+    "caption": "Näytteiden lämpötilat",
+    "columns": [
+     "Aika (min)",
+     "Näyte P (°C)",
+     "Näyte Q (°C)"
+    ],
+    "rows": [
+     [
+      "0.0",
+      "14",
+      "14"
+     ],
+     [
+      "1.0",
+      "9",
+      "8"
+     ],
+     [
+      "2.0",
+      "5",
+      "4"
+     ],
+     [
+      "3.0",
+      "5",
+      "3"
+     ],
+     [
+      "4.0",
+      "5",
+      "2"
+     ],
+     [
+      "5.0",
+      "5",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ke1-5-L2-07",
+   "level": 2,
+   "text": "Lähdevesipullon etiketissä lukee ”puhdasta lähdevettä”. Onko lähdevesi kemian mielessä puhdas aine?",
+   "answer": "Ei ole, koska siinä on veden lisäksi liuenneita suoloja.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Ei ole, koska siinä on veden lisäksi liuenneita suoloja.",
+     "feedback": "Oikein. Etiketin ”puhdas” tarkoittaa, ettei vedessä ole haitallisia aineita.",
+     "correct": true
+    },
+    {
+     "text": "On, koska etiketti vakuuttaa sen olevan puhdasta.",
+     "feedback": "Etiketti käyttää sanaa arkikielen merkityksessä. Kemistille lähdevesi on seos."
+    },
+    {
+     "text": "On, koska lähdevesi on kirkasta ja väritöntä.",
+     "feedback": "Liuenneet aineet eivät välttämättä näy."
+    }
+   ],
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "core": true
+  }
+ ],
+ "level3": [
+  {
+   "id": "ke1-5-L3-01",
+   "level": 3,
+   "text": "Pullossa on kirkasta nestettä, joka on joko tislattua vettä tai laimeaa suolavettä. Suunnittele koe, jolla selvität, kumpaa se on. Nestettä ei maisteta.",
+   "answer": "Jäähdytetään näytettä, mitataan lämpötilaa ajan kuluessa ja verrataan jäätymistä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "experiment",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-5-L3-02",
+   "level": 3,
+   "text": "Opiskelija kuumensi kirkasta nestettä ja sai kuvan käyrän. Hän päätteli, että neste on puhdas aine, koska se kiehui. Onko päätelmä oikea? Perustele ja nimeä yksi asia, joka voi vaikuttaa mittauksen tulokseen.",
+   "answer": "Ei ole: lämpötila nousee kiehumisen aikana, mikä viittaa seokseen.",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-5/kiehuminen",
+   "kind": [
+    "graph",
+    "error"
+   ]
+  },
+  {
+   "id": "ke1-5-L3-03",
+   "level": 3,
+   "text": "Kuvassa on sulan aineen jäähtymiskäyrä. Selitä, miksi lämpötila käy hetkeksi alle tasaisen osan, ja arvioi aineen jäätymislämpötila.",
+   "answer": "Neste alijäähtyy, ja jäätymislämpötila on noin $44\\,{}^\\circ\\text{C}$.",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-5/alijaahtyminen",
+   "kind": [
+    "graph",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-5-L3-04",
+   "level": 3,
+   "text": "Opiskelija väittää, että ilma on yhdiste, koska se näyttää joka kohdasta samanlaiselta. Kumoa väite kahdella perustelulla.",
+   "answer": "Ilman koostumus voi vaihdella, ja sen kaasut säilyttävät omat ominaisuutensa, joten ilma on seos.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "error",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ke1-5-L3-05",
+   "level": 3,
+   "text": "Kultasormuksessa on 14 karaatin kultaa. Puhdas kulta on 24 karaattia, ja 14 karaatin kullassa $24$ osasta $14$ on kultaa ja loput muita metalleja, kuten hopeaa ja kuparia. Onko sormuksen aine puhdas aine, yhdiste vai seos? Perustele ja kerro, miksi sen sulamisen ei odoteta tapahtuvan yhdessä tarkassa lämpötilassa.",
+   "answer": "Se on homogeeninen metalliseos, joten se sulaa yleensä lämpötilavälillä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning",
+    "data"
+   ]
+  }
+ ]
+}
