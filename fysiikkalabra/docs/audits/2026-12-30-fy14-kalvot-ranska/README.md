@@ -19,10 +19,17 @@ Kontaktiarkit: `<sivu>-kaikki.jpg` (EN) ja `<sivu>-fi.jpg` (suomi näkyvissä). 
 
 Riippumatonta tiede-, ulkoasu- tai pedagogiikkatarkastusta ei ole tehty.
 
+## Koordinaattorin pyytämät korjaukset
+
+- Fraasilistoissa ranskankielinen fraasi on omalla rivillään ja merkitys sen alla; näillä kalvoilla ei ole sanastopalkkia.
+- Ranskankielisessä tekstissä on typografinen heittomerkki (’), eikä välimerkki ? ! : putoa yksin seuraavalle riville.
+- bonjour: kalvon 3 kuvateksti on heti kuvan alla; tu/vous-henkilöt eivät mene päällekkäin. Kahvilan tarjoilija on piirretty kuten sivun kuvassa.
+
 ## Mikä ei ole sanasta sanaan sivulta
 
 - Kalvojen englanninkieliset tekstit on lyhennetty ja muotoiltu sivun tekstistä; kaikki suomennokset ovat uusia.
   Ranskankieliset kappaleet lire-sarjassa ovat sivun omat ja samat kummallakin kielellä.
+- Fraasien merkityksistä osa on omia käännöksiäni (esim. Merci beaucoup, c'est très gentil; Vous avez choisi ?; Au revoir).
 - Itse laaditut väärät vastausvaihtoehdot: bonjour (Salut!, Bonjour, madame), cadarache (≈ 13 ja ≈ 39 min),
   nombres (8 · 10, 60 + 20, 87 € ja 77 €). Lire-sarjan vaihtoehdot ovat sivun tehtävästä.
 - Uudet piirrokset: tu/vous-henkilöt, tervehdyskortit (aurinko, kuu), puhekuplat, mykät kirjaimet, finlandais(e),
@@ -50,23 +57,14 @@ Riippumatonta tiede-, ulkoasu- tai pedagogiikkatarkastusta ei ole tehty.
 | nasal-vowel | nasal vowel | nasaalivokaali |
 | fr-liaison | liaison | sidonta (liaison) |
 | fr-excusez | excusez-moi | anteeksi |
-| fr-silvous | s'il vous plaît | kiitos, olkaa hyvä (pyynnössä) |
-| fr-merci | merci beaucoup | paljon kiitoksia |
-| fr-gauche | à gauche | vasemmalla |
-| fr-droite | à droite | oikealla |
-| fr-droit | tout droit | suoraan eteenpäin |
 | fr-rez | rez-de-chaussée | pohjakerros |
 | fr-etage | premier étage | toinen kerros |
 | fr-voudrais | je voudrais | haluaisin |
-| fr-addition | l'addition | lasku |
+| fr-addition | l’addition | lasku |
 | fr-aimant | aimants | magneetit |
 | fr-chantier | chantier | työmaa |
 | fr-actuel | actuel | nykyinen |
-| fr-experience | expérience | koe, kokemus |
-| fr-milliard | milliard | miljardi |
-| fr-librairie | librairie | kirjakauppa |
-| fr-calendrier | calendrier | kalenteri, aikataulu |
 | fr-euro | centime | sentti (euron sadasosa) |
 | magnet | magnet | magneetti |
 
-Tarkista erityisesti: s'il vous plaît, liaison (sidonta), premier étage (toinen kerros), rez-de-chaussée (pohjakerros).
+Tarkista erityisesti: liaison (sidonta), premier étage (toinen kerros), rez-de-chaussée (pohjakerros).

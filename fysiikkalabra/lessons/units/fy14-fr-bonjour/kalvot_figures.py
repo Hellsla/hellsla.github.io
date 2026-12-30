@@ -84,14 +84,14 @@ def hero():
 
 
 def who():
-    f = canvas(700, 620, "Two drawings. Above: one person greeting a friend, with the word tu. Below: one person facing a group of three, with the word vous.")
-    H.person(f, 170, 290, shirt=COLD, trousers=INK, sc=.9); H.person(f, 330, 290, shirt=COLD, trousers=INK, sc=.9)
-    word(f, 550, 150, "tu", 90, COLD, 260, 130, True)
-    f.line(20, 320, 680, 320, METAL_EDGE, 3)
-    H.person(f, 90, 600, shirt=GOOD, trousers=IRON, sc=.9)
-    for x in (210, 290, 370):
-        H.person(f, x, 600, shirt=HOT, trousers=IRON, sc=.9)
-    word(f, 560, 460, "vous", 90, HOT, 240, 130, True)
+    f = canvas(700, 700, "Two drawings. Above: one person greeting a friend, with the word tu. Below: one person facing a group of three, with the word vous.")
+    H.person(f, 170, 310, shirt=COLD, trousers=INK, sc=.9); H.person(f, 320, 310, shirt=COLD, trousers=INK, sc=.9)
+    word(f, 540, 160, "tu", 90, COLD, 260, 130, True)
+    f.line(20, 342, 680, 342, METAL_EDGE, 3)
+    H.person(f, 50, 690, shirt=GOOD, trousers=IRON, sc=.9)
+    for x in (172, 272, 372):
+        H.person(f, x, 690, shirt=HOT, trousers=IRON, sc=.9)
+    word(f, 570, 540, "vous", 80, HOT, 220, 130, True)
     return f.svg()
 
 
@@ -112,9 +112,11 @@ def greetings():
 
 
 def change():
-    f = canvas(700, 620, "A young person and an engineer. The engineer asks in a speech bubble: On peut se tutoyer ?")
+    f = canvas(700, 620, "A student with a backpack and an engineer with a staff badge, as in the page's picture. The engineer asks in a speech bubble: On peut se tutoyer ?")
+    f.rect(122, 350, 40, 104, IRON, INK, 2, 10)          # the student's backpack
     H.person(f, 190, 610, shirt=COLD, trousers=INK, sc=1.15); H.person(f, 500, 610, shirt=GOOD, trousers=IRON, sc=1.15)
-    bubble(f, 80, 40, 540, 150, (480, 270), INK, ["On peut se tutoyer ?"], 46)
+    f.rect(516, 382, 26, 34, WHITE, INK, 2, 3)           # the engineer's staff badge
+    bubble(f, 80, 30, 540, 140, (490, 218), INK, ["On peut se tutoyer ?"], 46)
     return f.svg()
 
 

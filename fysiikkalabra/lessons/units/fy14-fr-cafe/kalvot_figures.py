@@ -52,16 +52,25 @@ def cups():
 
 def talk():
     f = canvas(640, 620, "Two friends at a café table; one asks: Tu prends quoi ?")
-    H.person(f, 150, 590, shirt=COLD, trousers=INK, sc=1.05); H.person(f, 490, 590, shirt=HOT, trousers=INK, sc=1.05)
+    H.person(f, 150, 590, shirt=COLD, trousers=INK, sc=1.05); H.person(f, 490, 590, shirt=HOT, trousers=IRON, sc=1.05)
     f.line(235, 450, 405, 450, INK, 14); f.line(320, 450, 320, 590, INK, 10)
     bubble(f, 70, 40, 440, 130, (170, 250), INK, ["Tu prends quoi ?"], 50)
     return f.svg()
 
 
 def waiter():
-    f = canvas(640, 620, "A waiter and a guest; the waiter asks: Vous avez choisi ?")
-    H.person(f, 150, 600, shirt=COLD, trousers=INK, sc=1.1); H.person(f, 490, 600, shirt="#343a40", trousers=INK, sc=1.2)
-    bubble(f, 100, 30, 500, 130, (480, 250), INK, ["Vous avez choisi ?"], 50)
+    f = canvas(640, 620, "A guest and a waiter in a white shirt and a long apron holding up a tray with two cups, as in the page's picture; the waiter asks: Vous avez choisi ?")
+    H.person(f, 140, 600, shirt=COLD, trousers=INK, sc=1.0)
+    # the page's waiter: white shirt, arms up, apron, tray (outlined, the slide is white behind)
+    for sgn in (-1, 1):
+        f.line(470 + sgn * 27, 357, 470 + sgn * 42, 258, INK, 31)
+    H.person(f, 470, 600, shirt=WHITE, trousers=INK, sc=1.05, arms="up")
+    f.path("M434,352 Q430,337 470,331 Q510,337 506,352 L506,453 H434 Z", "none", INK, 3)
+    f.path("M438,442 H502 L498,600 H442 Z", INK)
+    f.add(f'<ellipse cx="470" cy="247" rx="74" ry="11" fill="{METAL}" stroke="{INK}" stroke-width="3"/>')
+    for x in (446, 494):
+        f.path(f"M{x - 15},218 H{x + 15} L{x + 11},244 H{x - 11} Z", WHITE, INK, 3)
+    bubble(f, 70, 30, 500, 130, (420, 222), INK, ["Vous avez choisi ?"], 50)
     return f.svg()
 
 

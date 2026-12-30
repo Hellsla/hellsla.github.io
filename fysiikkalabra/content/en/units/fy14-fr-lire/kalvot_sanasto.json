@@ -11,7 +11,7 @@
   "site": [["fr-chantier", "g1"]],
   "truefalse": [],
   "actuel": [["fr-actuel"]],
-  "friends": [["fr-actuel"], ["fr-experience"], ["fr-milliard"], ["fr-librairie"], ["fr-calendrier"]],
+  "friends": [],
   "endings": [],
   "summary": []
 }}

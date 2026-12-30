@@ -83,11 +83,11 @@
      "f": false
     },
     {
-     "p": "Kutsu tarjoilijaa: **S'il vous plaît !** tai **Excusez-moi !**",
+     "p": "Kutsu tarjoilijaa: **S’il vous plaît !** tai **Excusez-moi !**",
      "f": true
     },
     {
-     "p": "Älä huuda Garçon !: se on vanhanaikaista, ja moni tarjoilija pitää sitä töykeänä.",
+     "p": "Älä huuda Garçon !: se on vanhanaikaista, ja moni tarjoilija pitää sitä töykeänä.",
      "f": true
     }
    ]
@@ -98,16 +98,44 @@
    "title": "2. Tilaa",
    "left": [
     {
-     "p": "Tarjoilija kysyy **Vous avez choisi ?** tai **Vous désirez ?** (Oletteko valinneet? Mitä saisi olla?)",
+     "p": "**Vous avez choisi ? / Vous désirez ?**",
      "f": false
     },
     {
-     "p": "Vastaa: **Je voudrais …** (haluaisin) tai **Je vais prendre …** (otan) ja lisää s'il vous plaît.",
-     "f": true
+     "p": "Tarjoilija: Oletteko valinneet? Mitä saisi olla?",
+     "f": false
     },
     {
-     "p": "**Et avec ça ?** tarkoittaa: tuleeko muuta?",
-     "f": true
+     "p": "**Je voudrais …**",
+     "f": "a0"
+    },
+    {
+     "p": "Haluaisin …",
+     "f": "a0"
+    },
+    {
+     "p": "**Je vais prendre …**",
+     "f": "a1"
+    },
+    {
+     "p": "Otan …",
+     "f": "a1"
+    },
+    {
+     "p": "**… s’il vous plaît.**",
+     "f": "a2"
+    },
+    {
+     "p": "Lisää loppuun kohteliaasti kiitos.",
+     "f": "a2"
+    },
+    {
+     "p": "**Et avec ça ?**",
+     "f": "b0"
+    },
+    {
+     "p": "Tuleeko muuta?",
+     "f": "b0"
     }
    ],
    "cols": "c55",
@@ -144,7 +172,7 @@
      "f": true
     },
     {
-     "p": "Lyhyt tilaus käy, kun sen lopettaa kohteliaasti: Un café, s'il vous plaît.",
+     "p": "Lyhyt tilaus käy, kun sen lopettaa kohteliaasti: Un café, s’il vous plaît.",
      "f": true
     }
    ]
@@ -155,16 +183,28 @@
    "title": "3. Kysy",
    "left": [
     {
-     "p": "**Qu'est-ce que vous avez comme sandwichs ?** Millaisia voileipiä teillä on?",
+     "p": "**Qu’est-ce que vous avez comme sandwichs ?**",
      "f": false
     },
     {
-     "p": "**Qu'est-ce qu'il y a dans la quiche ?** Mitä piirakassa (quiche) on?",
-     "f": true
+     "p": "Millaisia voileipiä teillä on?",
+     "f": false
     },
     {
-     "p": "**C'est combien, le croque-monsieur ?** Paljonko croque-monsieur maksaa?",
-     "f": true
+     "p": "**Qu’est-ce qu’il y a dans la quiche ?**",
+     "f": "a0"
+    },
+    {
+     "p": "Mitä piirakassa (quiche) on?",
+     "f": "a0"
+    },
+    {
+     "p": "**C’est combien, le croque-monsieur ?**",
+     "f": "a1"
+    },
+    {
+     "p": "Paljonko croque-monsieur maksaa?",
+     "f": "a1"
     }
    ],
    "cols": "c55",
@@ -185,7 +225,7 @@
      "f": false
     },
     {
-     "p": "**L'addition, s'il vous plaît.** (Lasku, kiitos.)",
+     "p": "**L’addition, s’il vous plaît.** (Lasku, kiitos.)",
      "f": true
     },
     {
@@ -200,20 +240,55 @@
    "title": "4. Maksa ja kiitä",
    "left": [
     {
-     "p": "**Je peux payer par carte ?** (Voinko maksaa kortilla?) Tai maksa käteisellä (en espèces).",
+     "p": "**Je peux payer par carte ?**",
      "f": false
     },
     {
+     "p": "Voinko maksaa kortilla?",
+     "f": false
+    },
+    {
+     "p": "**en espèces**",
+     "f": "a0"
+    },
+    {
+     "p": "käteisellä",
+     "f": "a0"
+    },
+    {
+     "p": "**Gardez la monnaie.**",
+     "f": "a1"
+    },
+    {
+     "p": "Pitäkää vaihtorahat.",
+     "f": "a1"
+    },
+    {
+     "p": "**Merci, bonne journée !**",
+     "f": "c0"
+    },
+    {
+     "p": "Kiitos, mukavaa päivää!",
+     "f": "c0"
+    },
+    {
+     "p": "**Au revoir !**",
+     "f": "c1"
+    },
+    {
+     "p": "Näkemiin!",
+     "f": "c1"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
      "p": "Palvelumaksu sisältyy Ranskassa lain mukaan jo hintoihin (service compris), joten juomarahaa ei tarvitse antaa.",
-     "f": true
+     "f": "b"
     },
     {
-     "p": "Moni pyöristää pienen laskun ylöspäin: **Gardez la monnaie.** (Pitäkää vaihtorahat.)",
-     "f": true
-    },
-    {
-     "p": "Sitten **Merci, bonne journée !** ja **Au revoir !**",
-     "f": true
+     "p": "Moni pyöristää pienen laskun ylöspäin.",
+     "f": "b"
     }
    ]
   },
@@ -247,7 +322,7 @@
      "f": "g1"
     },
     {
-     "p": "Ystävälle sanot **tu**: Tu prends quoi ? (Mitä sinä otat?)",
+     "p": "Ystävälle sanot **tu**: Tu prends quoi ? (Mitä sinä otat?)",
      "f": "g2"
     }
    ],
@@ -265,12 +340,20 @@
    "title": "Tarjoilija voi myös sanoa",
    "left": [
     {
-     "p": "**Sur place ou à emporter ?** Syöttekö täällä vai otatteko mukaan?",
+     "p": "**Sur place ou à emporter ?**",
      "f": false
     },
     {
-     "p": "**Ça fait …** Se tekee …",
-     "f": true
+     "p": "Syöttekö täällä vai otatteko mukaan?",
+     "f": false
+    },
+    {
+     "p": "**Ça fait …**",
+     "f": "a0"
+    },
+    {
+     "p": "Se tekee …",
+     "f": "a0"
     }
    ],
    "cols": "c55",
@@ -287,11 +370,11 @@
    "title": "Omat lauseesi",
    "left": [
     {
-     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
+     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
      "f": false
     },
     {
-     "p": "**Je voudrais un thé, s'il vous plaît.**",
+     "p": "**Je voudrais un thé, s’il vous plaît.**",
      "f": false
     },
     {
@@ -299,15 +382,15 @@
      "f": false
     },
     {
-     "p": "**C'est combien, la tarte ?**",
+     "p": "**C’est combien, la tarte ?**",
      "f": false
     },
     {
-     "p": "**L'addition, s'il vous plaît. Voilà.**",
+     "p": "**L’addition, s’il vous plaît. Voilà.**",
      "f": false
     },
     {
-     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
+     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
      "f": false
     }
    ],
@@ -319,20 +402,28 @@
    "title": "Sano ääneen",
    "left": [
     {
-     "p": "**Je voudrais un café, s'il vous plaît.** žö vu-DRÈ ẽ ka-FE, sil vu PLÈ",
+     "p": "**Je voudrais un café, s’il vous plaît.**",
      "f": false
     },
     {
-     "p": "Sanan vous s on mykkä konsonantin edellä.",
-     "f": true
+     "p": "žö vu-DRÈ ẽ ka-FE, sil vu PLÈ. Sanan vous s on mykkä konsonantin edellä.",
+     "f": false
     },
     {
-     "p": "**L'addition, s'il vous plaît.** la-di-SJÕ: -tion ääntyy sjõ.",
-     "f": true
+     "p": "**L’addition, s’il vous plaît.**",
+     "f": "a"
     },
     {
-     "p": "**Un croissant et un jus d'orange.** ẽ krwa-SÃ e ẽ žy do-RÃŽ: sanojen croissant ja et t on mykkä.",
-     "f": true
+     "p": "la-di-SJÕ: -tion ääntyy sjõ.",
+     "f": "a"
+    },
+    {
+     "p": "**Un croissant et un jus d’orange.**",
+     "f": "b"
+    },
+    {
+     "p": "ẽ krwa-SÃ e ẽ žy do-RÃŽ: sanojen croissant ja et t on mykkä.",
+     "f": "b"
     }
    ]
   }

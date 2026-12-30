@@ -163,7 +163,7 @@
      "f": false
     },
     {
-     "p": "Cadarache and ITER are in **Saint-Paul-lez-Durance**, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur: dry hills and oak woods, about 35 km north of Aix-en-Provence.",
+     "p": "Cadarache and ITER are in **Saint-Paul-lez-Durance**, Bouches-du-Rhône, Provence-Alpes-Côte d’Azur: dry hills and oak woods, about 35 km north of Aix-en-Provence.",
      "f": true
     },
     {
@@ -189,19 +189,54 @@
      "f": false
     },
     {
-     "p": "1. Get attention: **Excusez-moi** or **Pardon**, with madame or monsieur.",
+     "p": "**Excusez-moi ! / Pardon !**",
      "f": false
     },
     {
-     "p": "2. Say what you need: **Je cherche …** (I am looking for) or **Où est … ?** (Where is …?)",
+     "p": "1. Get attention, with madame or monsieur.",
      "f": false
     },
     {
-     "p": "3. Be polite: **s'il vous plaît**.",
+     "p": "**Je cherche …**",
      "f": false
     },
     {
-     "p": "4. Thank: **Merci beaucoup, c'est très gentil.** The answer is often Je vous en prie.",
+     "p": "2. Say what you need: I am looking for …",
+     "f": false
+    },
+    {
+     "p": "**Où est … ?**",
+     "f": false
+    },
+    {
+     "p": "… or: where is …?",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**s’il vous plaît**",
+     "f": false
+    },
+    {
+     "p": "3. Be polite: please.",
+     "f": false
+    },
+    {
+     "p": "**Merci beaucoup, c’est très gentil.**",
+     "f": false
+    },
+    {
+     "p": "4. Thank you very much, that is very kind.",
+     "f": false
+    },
+    {
+     "p": "**Je vous en prie.**",
+     "f": false
+    },
+    {
+     "p": "The usual answer: you are welcome.",
      "f": false
     }
    ]
@@ -212,27 +247,70 @@
    "title": "Directions",
    "left": [
     {
-     "p": "**à gauche** on the left  ·  **à droite** on the right",
+     "p": "**à gauche**",
      "f": false
     },
     {
-     "p": "**tout droit** straight on",
+     "p": "on the left",
      "f": false
     },
     {
-     "p": "**au bout du couloir** at the end of the corridor",
+     "p": "**à droite**",
      "f": false
     },
     {
-     "p": "**à côté de …** next to …  ·  **en face de …** opposite …",
+     "p": "on the right",
      "f": false
     },
     {
-     "p": "**au rez-de-chaussée** on the ground floor",
+     "p": "**tout droit**",
      "f": false
     },
     {
-     "p": "**au premier étage** on the first floor (one level up)",
+     "p": "straight on",
+     "f": false
+    },
+    {
+     "p": "**au bout du couloir**",
+     "f": false
+    },
+    {
+     "p": "at the end of the corridor",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**à côté de …**",
+     "f": false
+    },
+    {
+     "p": "next to …",
+     "f": false
+    },
+    {
+     "p": "**en face de …**",
+     "f": false
+    },
+    {
+     "p": "opposite …",
+     "f": false
+    },
+    {
+     "p": "**au rez-de-chaussée**",
+     "f": false
+    },
+    {
+     "p": "on the ground floor",
+     "f": false
+    },
+    {
+     "p": "**au premier étage**",
+     "f": false
+    },
+    {
+     "p": "on the first floor (one level up)",
      "f": false
     }
    ]
@@ -269,7 +347,7 @@
      "f": false
     },
     {
-     "p": "**C'est à gauche, la deuxième porte.** It is on the left, the second door.",
+     "p": "**C’est à gauche, la deuxième porte.** It is on the left, the second door.",
      "f": true
     },
     {
@@ -291,23 +369,23 @@
    "title": "Introduce and ask",
    "left": [
     {
-     "p": "**Je m'appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
+     "p": "**Je m’appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
      "f": false
     },
     {
-     "p": "**Je viens de Finlande, d'Espoo, près d'Helsinki.**",
+     "p": "**Je viens de Finlande, d’Espoo, près d’Helsinki.**",
      "f": false
     },
     {
-     "p": "**Nous visitons ITER avec notre classe. J'ai rendez-vous avec …**",
+     "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
      "f": false
     },
     {
-     "p": "**Qu'est-ce que vous faites ici ? Vous venez d'où ?**",
+     "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
      "f": false
     },
     {
-     "p": "**Vous pouvez m'aider, s'il vous plaît ? Vous pouvez répéter plus lentement ?**",
+     "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
      "f": false
     }
    ]
@@ -318,7 +396,7 @@
    "title": "From which country?",
    "left": [
     {
-     "p": "**de** / **d'**: feminine countries, and every singular country that starts with a vowel.",
+     "p": "**de** / **d’**: feminine countries, and every singular country that starts with a vowel.",
      "f": false
     },
     {

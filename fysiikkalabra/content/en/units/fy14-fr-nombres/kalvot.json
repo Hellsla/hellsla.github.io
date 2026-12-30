@@ -195,24 +195,47 @@
    "title": "Ask when you miss it",
    "left": [
     {
-     "p": "**C'est combien ?** How much is it?",
+     "p": "**C’est combien ?**",
      "f": false
     },
     {
-     "p": "**Ça fait combien ?** How much does it come to?",
-     "f": true
+     "p": "How much is it?",
+     "f": false
     },
     {
-     "p": "**Vous pouvez répéter, s'il vous plaît ?** Could you repeat, please?",
-     "f": true
+     "p": "**Ça fait combien ?**",
+     "f": "a0"
     },
     {
-     "p": "**Vous pouvez l'écrire, s'il vous plaît ?** Could you write it down, please?",
-     "f": true
+     "p": "How much does it come to?",
+     "f": "a0"
     },
     {
-     "p": "**Plus lentement, s'il vous plaît.** More slowly, please.",
-     "f": true
+     "p": "**Plus lentement, s’il vous plaît.**",
+     "f": "a1"
+    },
+    {
+     "p": "More slowly, please.",
+     "f": "a1"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**Vous pouvez répéter, s’il vous plaît ?**",
+     "f": "b0"
+    },
+    {
+     "p": "Could you repeat, please?",
+     "f": "b0"
+    },
+    {
+     "p": "**Vous pouvez l’écrire, s’il vous plaît ?**",
+     "f": "b1"
+    },
+    {
+     "p": "Could you write it down, please?",
+     "f": "b1"
     }
    ]
   },

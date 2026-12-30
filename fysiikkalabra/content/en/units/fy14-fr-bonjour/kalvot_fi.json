@@ -1,5 +1,5 @@
 {
- "title": "Bonjour ! Esittele itsesi",
+ "title": "Bonjour ! Esittele itsesi",
  "slides": [
   {
    "type": "title",
@@ -40,10 +40,7 @@
     {
      "p": "Muutama kohteliaasti sanottu ranskankielinen fraasi avaa ovia.",
      "f": true
-    }
-   ],
-   "cols": "c55",
-   "right": [
+    },
     {
      "fig": "kalvo/hero",
      "f": false
@@ -67,7 +64,7 @@
      "f": false,
      "options": [
       {
-       "text": "Salut !"
+       "text": "Salut !"
       },
       {
        "text": "Bonsoir, madame.",
@@ -183,23 +180,62 @@
    "title": "Vastaa",
    "left": [
     {
-     "p": "**Je m'appelle …** Nimeni on …",
+     "p": "**Je m’appelle …**",
      "f": false
     },
     {
-     "p": "**Ça va bien, merci.** Hyvää, kiitos. Vous-muodolla: **Je vais bien, merci.**",
+     "p": "Nimeni on …",
      "f": false
     },
     {
-     "p": "**Je viens de Finlande. Je suis finlandais(e).** Olen Suomesta. Olen suomalainen.",
+     "p": "**Ça va bien, merci.**",
      "f": false
     },
     {
-     "p": "**J'habite à Espoo.** Asun Espoossa.",
+     "p": "Hyvää, kiitos.",
      "f": false
     },
     {
-     "p": "**Je parle un peu français.** Puhun vähän ranskaa.",
+     "p": "**Je vais bien, merci.**",
+     "f": false
+    },
+    {
+     "p": "Sama vous-muodolla.",
+     "f": false
+    },
+    {
+     "p": "**Je parle un peu français.**",
+     "f": false
+    },
+    {
+     "p": "Puhun vähän ranskaa.",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**Je viens de Finlande.**",
+     "f": false
+    },
+    {
+     "p": "Olen Suomesta.",
+     "f": false
+    },
+    {
+     "p": "**Je suis finlandais(e).**",
+     "f": false
+    },
+    {
+     "p": "Olen suomalainen.",
+     "f": false
+    },
+    {
+     "p": "**J’habite à Espoo.**",
+     "f": false
+    },
+    {
+     "p": "Asun Espoossa.",
      "f": false
     }
    ]

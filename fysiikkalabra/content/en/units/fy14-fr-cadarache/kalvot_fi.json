@@ -163,7 +163,7 @@
      "f": false
     },
     {
-     "p": "Cadarache ja ITER ovat **Saint-Paul-lez-Durancen** kunnassa, Bouches-du-Rhônen departementissa Provence-Alpes-Côte d'Azurin alueella: kuivia kukkuloita ja tammimetsää, noin 35 km Aix-en-Provencesta pohjoiseen.",
+     "p": "Cadarache ja ITER ovat **Saint-Paul-lez-Durancen** kunnassa, Bouches-du-Rhônen departementissa Provence-Alpes-Côte d’Azurin alueella: kuivia kukkuloita ja tammimetsää, noin 35 km Aix-en-Provencesta pohjoiseen.",
      "f": true
     },
     {
@@ -189,19 +189,54 @@
      "f": false
     },
     {
-     "p": "1. Herätä huomio: **Excusez-moi** tai **Pardon**, lisää madame tai monsieur.",
+     "p": "**Excusez-moi ! / Pardon !**",
      "f": false
     },
     {
-     "p": "2. Kerro mitä tarvitset: **Je cherche …** (etsin) tai **Où est … ?** (missä on …?)",
+     "p": "1. Herätä huomio, lisää madame tai monsieur.",
      "f": false
     },
     {
-     "p": "3. Ole kohtelias: **s'il vous plaît**.",
+     "p": "**Je cherche …**",
      "f": false
     },
     {
-     "p": "4. Kiitä: **Merci beaucoup, c'est très gentil.** Vastaus on usein Je vous en prie (ole hyvä).",
+     "p": "2. Kerro, mitä tarvitset: etsin …",
+     "f": false
+    },
+    {
+     "p": "**Où est … ?**",
+     "f": false
+    },
+    {
+     "p": "… tai: missä on …?",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**s’il vous plaît**",
+     "f": false
+    },
+    {
+     "p": "3. Ole kohtelias: kiitos, olkaa hyvä (pyynnössä).",
+     "f": false
+    },
+    {
+     "p": "**Merci beaucoup, c’est très gentil.**",
+     "f": false
+    },
+    {
+     "p": "4. Paljon kiitoksia, todella ystävällistä.",
+     "f": false
+    },
+    {
+     "p": "**Je vous en prie.**",
+     "f": false
+    },
+    {
+     "p": "Tavallinen vastaus: ole hyvä.",
      "f": false
     }
    ]
@@ -212,27 +247,70 @@
    "title": "Suunnat",
    "left": [
     {
-     "p": "**à gauche** vasemmalla  ·  **à droite** oikealla",
+     "p": "**à gauche**",
      "f": false
     },
     {
-     "p": "**tout droit** suoraan eteenpäin",
+     "p": "vasemmalla",
      "f": false
     },
     {
-     "p": "**au bout du couloir** käytävän päässä",
+     "p": "**à droite**",
      "f": false
     },
     {
-     "p": "**à côté de …** jonkin vieressä  ·  **en face de …** vastapäätä",
+     "p": "oikealla",
      "f": false
     },
     {
-     "p": "**au rez-de-chaussée** pohjakerroksessa",
+     "p": "**tout droit**",
      "f": false
     },
     {
-     "p": "**au premier étage** yhtä kerrosta ylempänä",
+     "p": "suoraan eteenpäin",
+     "f": false
+    },
+    {
+     "p": "**au bout du couloir**",
+     "f": false
+    },
+    {
+     "p": "käytävän päässä",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**à côté de …**",
+     "f": false
+    },
+    {
+     "p": "jonkin vieressä",
+     "f": false
+    },
+    {
+     "p": "**en face de …**",
+     "f": false
+    },
+    {
+     "p": "vastapäätä",
+     "f": false
+    },
+    {
+     "p": "**au rez-de-chaussée**",
+     "f": false
+    },
+    {
+     "p": "pohjakerroksessa",
+     "f": false
+    },
+    {
+     "p": "**au premier étage**",
+     "f": false
+    },
+    {
+     "p": "yhtä kerrosta ylempänä",
      "f": false
     }
    ]
@@ -269,7 +347,7 @@
      "f": false
     },
     {
-     "p": "**C'est à gauche, la deuxième porte.** Se on vasemmalla, toinen ovi.",
+     "p": "**C’est à gauche, la deuxième porte.** Se on vasemmalla, toinen ovi.",
      "f": true
     },
     {
@@ -291,23 +369,23 @@
    "title": "Esittele ja kysy",
    "left": [
     {
-     "p": "**Je m'appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
+     "p": "**Je m’appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
      "f": false
     },
     {
-     "p": "**Je viens de Finlande, d'Espoo, près d'Helsinki.**",
+     "p": "**Je viens de Finlande, d’Espoo, près d’Helsinki.**",
      "f": false
     },
     {
-     "p": "**Nous visitons ITER avec notre classe. J'ai rendez-vous avec …**",
+     "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
      "f": false
     },
     {
-     "p": "**Qu'est-ce que vous faites ici ? Vous venez d'où ?**",
+     "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
      "f": false
     },
     {
-     "p": "**Vous pouvez m'aider, s'il vous plaît ? Vous pouvez répéter plus lentement ?**",
+     "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
      "f": false
     }
    ]
@@ -318,7 +396,7 @@
    "title": "Mistä maasta?",
    "left": [
     {
-     "p": "**de** / **d'**: feminiiniset maat ja jokainen vokaalilla alkava yksikkömuotoinen maa.",
+     "p": "**de** / **d’**: feminiiniset maat ja jokainen vokaalilla alkava yksikkömuotoinen maa.",
      "f": false
     },
     {

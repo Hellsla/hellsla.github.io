@@ -126,11 +126,11 @@
    "title": "First look: names and numbers",
    "left": [
     {
-     "p": "**Fusion nucléaire : record de durée à Cadarache**",
+     "p": "**Fusion nucléaire : record de durée à Cadarache**",
      "f": false
     },
     {
-     "p": "Saint-Paul-lez-Durance (Bouches-du-Rhône). Le 12 février 2025, dans leur tokamak WEST, installé au centre de Cadarache, les physiciens du CEA ont maintenu un plasma pendant 1 337 secondes, soit plus de 22 minutes. Selon le CEA, ils ont battu un record mondial de durée : c'est 25 % de plus que le record du tokamak chinois EAST, établi quelques semaines plus tôt.",
+     "p": "Saint-Paul-lez-Durance (Bouches-du-Rhône). Le 12 février 2025, dans leur tokamak WEST, installé au centre de Cadarache, les physiciens du CEA ont maintenu un plasma pendant 1 337 secondes, soit plus de 22 minutes. Selon le CEA, ils ont battu un record mondial de durée : c’est 25 % de plus que le record du tokamak chinois EAST, établi quelques semaines plus tôt.",
      "f": false
     },
     {
@@ -145,7 +145,7 @@
    "title": "Magnets from context",
    "left": [
     {
-     "p": "Un plasma est un gaz très chaud, à plusieurs dizaines de millions de degrés. Aucun matériau ne résiste à cette température : la machine utilise donc des aimants très puissants pour garder le plasma loin des parois.",
+     "p": "Un plasma est un gaz très chaud, à plusieurs dizaines de millions de degrés. Aucun matériau ne résiste à cette température : la machine utilise donc des aimants très puissants pour garder le plasma loin des parois.",
      "f": false
     },
     {
@@ -164,7 +164,7 @@
    "title": "The ITER paragraph",
    "left": [
     {
-     "p": "Selon les chercheurs, ce résultat est important pour ITER, le grand projet international construit juste à côté. Sept membres participent au projet : la Chine, l'Union européenne, l'Inde, le Japon, la Corée, la Russie et les États-Unis. Leur objectif : produire 500 mégawatts de puissance de fusion avec seulement 50 mégawatts de chauffage. Attention : ITER ne produira pas d'électricité. C'est une expérience scientifique.",
+     "p": "Selon les chercheurs, ce résultat est important pour ITER, le grand projet international construit juste à côté. Sept membres participent au projet : la Chine, l’Union européenne, l’Inde, le Japon, la Corée, la Russie et les États-Unis. Leur objectif : produire 500 mégawatts de puissance de fusion avec seulement 50 mégawatts de chauffage. Attention : ITER ne produira pas d’électricité. C’est une expérience scientifique.",
      "f": false
     },
     {
@@ -179,7 +179,7 @@
    "title": "The worksite",
    "left": [
     {
-     "p": "Le chantier avance. En juillet 2026, les équipes ont installé le sixième des neuf modules qui forment le cœur de la machine, avec presque six mois d'avance sur le calendrier. Selon le calendrier actuel, les premières expériences scientifiques commenceront en 2034.",
+     "p": "Le chantier avance. En juillet 2026, les équipes ont installé le sixième des neuf modules qui forment le cœur de la machine, avec presque six mois d’avance sur le calendrier. Selon le calendrier actuel, les premières expériences scientifiques commenceront en 2034.",
      "f": false
     },
     {
@@ -210,7 +210,7 @@
      "f": "g1"
     },
     {
-     "p": "Faux: ITER ne produira pas d'électricité. It is a scientific experiment.",
+     "p": "Faux: ITER ne produira pas d’électricité. It is a scientific experiment.",
      "f": "g2"
     }
    ]
@@ -221,7 +221,7 @@
    "title": "A look-alike",
    "left": [
     {
-     "p": "The text ends: « Selon le calendrier actuel … » **What does actuel mean?**",
+     "p": "The text ends: « Selon le calendrier actuel … » **What does actuel mean?**",
      "f": false
     },
     {
@@ -251,27 +251,62 @@
    "title": "False friends",
    "left": [
     {
-     "p": "**actuel** current · **éventuellement** possibly (not eventually)",
+     "p": "**actuel**",
      "f": false
     },
     {
-     "p": "**une expérience** an experiment, or an experience",
+     "p": "current",
      "f": false
     },
     {
-     "p": "**un milliard** a billion, $10^{9}$ (not a million)",
+     "p": "**éventuellement**",
      "f": false
     },
     {
-     "p": "**un billion** a trillion, $10^{12}$",
+     "p": "possibly (not eventually)",
      "f": false
     },
     {
-     "p": "**une librairie** a bookshop (not a library)",
+     "p": "**une expérience**",
      "f": false
     },
     {
-     "p": "**le calendrier** a calendar, but also a schedule",
+     "p": "an experiment, or an experience",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**un milliard**",
+     "f": false
+    },
+    {
+     "p": "a billion, $10^{9}$ (not a million)",
+     "f": false
+    },
+    {
+     "p": "**un billion**",
+     "f": false
+    },
+    {
+     "p": "a trillion, $10^{12}$",
+     "f": false
+    },
+    {
+     "p": "**une librairie**",
+     "f": false
+    },
+    {
+     "p": "a bookshop (not a library)",
+     "f": false
+    },
+    {
+     "p": "**le calendrier**",
+     "f": false
+    },
+    {
+     "p": "a calendar, but also a schedule",
      "f": false
     }
    ]

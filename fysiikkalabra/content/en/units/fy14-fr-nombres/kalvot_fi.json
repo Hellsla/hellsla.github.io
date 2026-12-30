@@ -195,24 +195,47 @@
    "title": "Kysy, jos et ymmärrä",
    "left": [
     {
-     "p": "**C'est combien ?** Paljonko se maksaa?",
+     "p": "**C’est combien ?**",
      "f": false
     },
     {
-     "p": "**Ça fait combien ?** Paljonko se tekee yhteensä?",
-     "f": true
+     "p": "Paljonko se maksaa?",
+     "f": false
     },
     {
-     "p": "**Vous pouvez répéter, s'il vous plaît ?** Voisitteko toistaa?",
-     "f": true
+     "p": "**Ça fait combien ?**",
+     "f": "a0"
     },
     {
-     "p": "**Vous pouvez l'écrire, s'il vous plaît ?** Voisitteko kirjoittaa sen?",
-     "f": true
+     "p": "Paljonko se tekee yhteensä?",
+     "f": "a0"
     },
     {
-     "p": "**Plus lentement, s'il vous plaît.** Hitaammin, kiitos.",
-     "f": true
+     "p": "**Plus lentement, s’il vous plaît.**",
+     "f": "a1"
+    },
+    {
+     "p": "Hitaammin, kiitos.",
+     "f": "a1"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**Vous pouvez répéter, s’il vous plaît ?**",
+     "f": "b0"
+    },
+    {
+     "p": "Voisitteko toistaa?",
+     "f": "b0"
+    },
+    {
+     "p": "**Vous pouvez l’écrire, s’il vous plaît ?**",
+     "f": "b1"
+    },
+    {
+     "p": "Voisitteko kirjoittaa sen?",
+     "f": "b1"
     }
    ]
   },

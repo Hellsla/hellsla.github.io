@@ -4,7 +4,7 @@
   "terrace": [],
   "order": [],
   "greet": [["fr-bonjour"], ["fr-excusez", "left2"]],
-  "choose": [["fr-voudrais", "left2"]],
+  "choose": [],
   "veux": [["fr-voudrais", "left3"]],
   "ask": [],
   "bill": [["fr-addition", "left2"]],

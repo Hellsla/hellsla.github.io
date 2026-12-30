@@ -83,11 +83,11 @@
      "f": false
     },
     {
-     "p": "Call a waiter with **S'il vous plaît !** or **Excusez-moi !**",
+     "p": "Call a waiter with **S’il vous plaît !** or **Excusez-moi !**",
      "f": true
     },
     {
-     "p": "Not with Garçon !: it is old-fashioned, and many waiters find it rude.",
+     "p": "Not with Garçon !: it is old-fashioned, and many waiters find it rude.",
      "f": true
     }
    ]
@@ -98,16 +98,44 @@
    "title": "2. Order",
    "left": [
     {
-     "p": "The waiter asks **Vous avez choisi ?** or **Vous désirez ?**",
+     "p": "**Vous avez choisi ? / Vous désirez ?**",
      "f": false
     },
     {
-     "p": "Answer: **Je voudrais …** (I would like) or **Je vais prendre …** (I'll have), and s'il vous plaît.",
-     "f": true
+     "p": "The waiter: Have you chosen? What would you like?",
+     "f": false
     },
     {
-     "p": "**Et avec ça ?** means anything else?",
-     "f": true
+     "p": "**Je voudrais …**",
+     "f": "a0"
+    },
+    {
+     "p": "I would like …",
+     "f": "a0"
+    },
+    {
+     "p": "**Je vais prendre …**",
+     "f": "a1"
+    },
+    {
+     "p": "I'll have …",
+     "f": "a1"
+    },
+    {
+     "p": "**… s’il vous plaît.**",
+     "f": "a2"
+    },
+    {
+     "p": "End with please.",
+     "f": "a2"
+    },
+    {
+     "p": "**Et avec ça ?**",
+     "f": "b0"
+    },
+    {
+     "p": "Anything else?",
+     "f": "b0"
     }
    ],
    "cols": "c55",
@@ -144,7 +172,7 @@
      "f": true
     },
     {
-     "p": "Short orders are fine when they end politely: Un café, s'il vous plaît.",
+     "p": "Short orders are fine when they end politely: Un café, s’il vous plaît.",
      "f": true
     }
    ]
@@ -155,16 +183,28 @@
    "title": "3. Ask",
    "left": [
     {
-     "p": "**Qu'est-ce que vous avez comme sandwichs ?** What kind of sandwiches do you have?",
+     "p": "**Qu’est-ce que vous avez comme sandwichs ?**",
      "f": false
     },
     {
-     "p": "**Qu'est-ce qu'il y a dans la quiche ?** What is in the quiche?",
-     "f": true
+     "p": "What kind of sandwiches do you have?",
+     "f": false
     },
     {
-     "p": "**C'est combien, le croque-monsieur ?** How much is the croque-monsieur?",
-     "f": true
+     "p": "**Qu’est-ce qu’il y a dans la quiche ?**",
+     "f": "a0"
+    },
+    {
+     "p": "What is in the quiche?",
+     "f": "a0"
+    },
+    {
+     "p": "**C’est combien, le croque-monsieur ?**",
+     "f": "a1"
+    },
+    {
+     "p": "How much is the croque-monsieur?",
+     "f": "a1"
     }
    ],
    "cols": "c55",
@@ -185,7 +225,7 @@
      "f": false
     },
     {
-     "p": "**L'addition, s'il vous plaît.**",
+     "p": "**L’addition, s’il vous plaît.**",
      "f": true
     },
     {
@@ -200,20 +240,55 @@
    "title": "4. Pay and thank",
    "left": [
     {
-     "p": "**Je peux payer par carte ?** Or pay in cash (en espèces).",
+     "p": "**Je peux payer par carte ?**",
      "f": false
     },
     {
+     "p": "Can I pay by card?",
+     "f": false
+    },
+    {
+     "p": "**en espèces**",
+     "f": "a0"
+    },
+    {
+     "p": "in cash",
+     "f": "a0"
+    },
+    {
+     "p": "**Gardez la monnaie.**",
+     "f": "a1"
+    },
+    {
+     "p": "Keep the change.",
+     "f": "a1"
+    },
+    {
+     "p": "**Merci, bonne journée !**",
+     "f": "c0"
+    },
+    {
+     "p": "Thank you, have a nice day!",
+     "f": "c0"
+    },
+    {
+     "p": "**Au revoir !**",
+     "f": "c1"
+    },
+    {
+     "p": "Goodbye!",
+     "f": "c1"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
      "p": "The service charge is already included in French prices by law (service compris), so a tip is not required.",
-     "f": true
+     "f": "b"
     },
     {
-     "p": "Many people round up a small bill: **Gardez la monnaie.** (Keep the change.)",
-     "f": true
-    },
-    {
-     "p": "Then **Merci, bonne journée !** and **Au revoir !**",
-     "f": true
+     "p": "Many people round up a small bill.",
+     "f": "b"
     }
    ]
   },
@@ -247,7 +322,7 @@
      "f": "g1"
     },
     {
-     "p": "With your friend you say **tu**: Tu prends quoi ? (What are you having?)",
+     "p": "With your friend you say **tu**: Tu prends quoi ? (What are you having?)",
      "f": "g2"
     }
    ],
@@ -265,12 +340,20 @@
    "title": "The waiter may also say",
    "left": [
     {
-     "p": "**Sur place ou à emporter ?** To eat here or to take away?",
+     "p": "**Sur place ou à emporter ?**",
      "f": false
     },
     {
-     "p": "**Ça fait …** That comes to …",
-     "f": true
+     "p": "To eat here or to take away?",
+     "f": false
+    },
+    {
+     "p": "**Ça fait …**",
+     "f": "a0"
+    },
+    {
+     "p": "That comes to …",
+     "f": "a0"
     }
    ],
    "cols": "c55",
@@ -287,11 +370,11 @@
    "title": "Your phrases",
    "left": [
     {
-     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
+     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
      "f": false
     },
     {
-     "p": "**Je voudrais un thé, s'il vous plaît.**",
+     "p": "**Je voudrais un thé, s’il vous plaît.**",
      "f": false
     },
     {
@@ -299,15 +382,15 @@
      "f": false
     },
     {
-     "p": "**C'est combien, la tarte ?**",
+     "p": "**C’est combien, la tarte ?**",
      "f": false
     },
     {
-     "p": "**L'addition, s'il vous plaît. Voilà.**",
+     "p": "**L’addition, s’il vous plaît. Voilà.**",
      "f": false
     },
     {
-     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
+     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
      "f": false
     }
    ],
@@ -319,20 +402,28 @@
    "title": "Say it",
    "left": [
     {
-     "p": "**Je voudrais un café, s'il vous plaît.** žö vu-DRÈ ẽ ka-FE, sil vu PLÈ",
+     "p": "**Je voudrais un café, s’il vous plaît.**",
      "f": false
     },
     {
-     "p": "The s of vous is silent before a consonant.",
-     "f": true
+     "p": "žö vu-DRÈ ẽ ka-FE, sil vu PLÈ. The s of vous is silent before a consonant.",
+     "f": false
     },
     {
-     "p": "**L'addition, s'il vous plaît.** la-di-SJÕ: -tion sounds like sjõ.",
-     "f": true
+     "p": "**L’addition, s’il vous plaît.**",
+     "f": "a"
     },
     {
-     "p": "**Un croissant et un jus d'orange.** ẽ krwa-SÃ e ẽ žy do-RÃŽ: the t of croissant and et is silent.",
-     "f": true
+     "p": "la-di-SJÕ: -tion sounds like sjõ.",
+     "f": "a"
+    },
+    {
+     "p": "**Un croissant et un jus d’orange.**",
+     "f": "b"
+    },
+    {
+     "p": "ẽ krwa-SÃ e ẽ žy do-RÃŽ: the t of croissant and et is silent.",
+     "f": "b"
     }
    ]
   }

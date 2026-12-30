@@ -126,11 +126,11 @@
    "title": "Ensisilmäys: nimet ja luvut",
    "left": [
     {
-     "p": "**Fusion nucléaire : record de durée à Cadarache**",
+     "p": "**Fusion nucléaire : record de durée à Cadarache**",
      "f": false
     },
     {
-     "p": "Saint-Paul-lez-Durance (Bouches-du-Rhône). Le 12 février 2025, dans leur tokamak WEST, installé au centre de Cadarache, les physiciens du CEA ont maintenu un plasma pendant 1 337 secondes, soit plus de 22 minutes. Selon le CEA, ils ont battu un record mondial de durée : c'est 25 % de plus que le record du tokamak chinois EAST, établi quelques semaines plus tôt.",
+     "p": "Saint-Paul-lez-Durance (Bouches-du-Rhône). Le 12 février 2025, dans leur tokamak WEST, installé au centre de Cadarache, les physiciens du CEA ont maintenu un plasma pendant 1 337 secondes, soit plus de 22 minutes. Selon le CEA, ils ont battu un record mondial de durée : c’est 25 % de plus que le record du tokamak chinois EAST, établi quelques semaines plus tôt.",
      "f": false
     },
     {
@@ -145,7 +145,7 @@
    "title": "Magneetit yhteydestä",
    "left": [
     {
-     "p": "Un plasma est un gaz très chaud, à plusieurs dizaines de millions de degrés. Aucun matériau ne résiste à cette température : la machine utilise donc des aimants très puissants pour garder le plasma loin des parois.",
+     "p": "Un plasma est un gaz très chaud, à plusieurs dizaines de millions de degrés. Aucun matériau ne résiste à cette température : la machine utilise donc des aimants très puissants pour garder le plasma loin des parois.",
      "f": false
     },
     {
@@ -164,7 +164,7 @@
    "title": "ITER-kappale",
    "left": [
     {
-     "p": "Selon les chercheurs, ce résultat est important pour ITER, le grand projet international construit juste à côté. Sept membres participent au projet : la Chine, l'Union européenne, l'Inde, le Japon, la Corée, la Russie et les États-Unis. Leur objectif : produire 500 mégawatts de puissance de fusion avec seulement 50 mégawatts de chauffage. Attention : ITER ne produira pas d'électricité. C'est une expérience scientifique.",
+     "p": "Selon les chercheurs, ce résultat est important pour ITER, le grand projet international construit juste à côté. Sept membres participent au projet : la Chine, l’Union européenne, l’Inde, le Japon, la Corée, la Russie et les États-Unis. Leur objectif : produire 500 mégawatts de puissance de fusion avec seulement 50 mégawatts de chauffage. Attention : ITER ne produira pas d’électricité. C’est une expérience scientifique.",
      "f": false
     },
     {
@@ -179,7 +179,7 @@
    "title": "Työmaa",
    "left": [
     {
-     "p": "Le chantier avance. En juillet 2026, les équipes ont installé le sixième des neuf modules qui forment le cœur de la machine, avec presque six mois d'avance sur le calendrier. Selon le calendrier actuel, les premières expériences scientifiques commenceront en 2034.",
+     "p": "Le chantier avance. En juillet 2026, les équipes ont installé le sixième des neuf modules qui forment le cœur de la machine, avec presque six mois d’avance sur le calendrier. Selon le calendrier actuel, les premières expériences scientifiques commenceront en 2034.",
      "f": false
     },
     {
@@ -210,7 +210,7 @@
      "f": "g1"
     },
     {
-     "p": "Faux: ITER ne produira pas d'électricité. Se on tieteellinen koe.",
+     "p": "Faux: ITER ne produira pas d’électricité. Se on tieteellinen koe.",
      "f": "g2"
     }
    ]
@@ -221,7 +221,7 @@
    "title": "Samannäköinen sana",
    "left": [
     {
-     "p": "Teksti päättyy: « Selon le calendrier actuel … » **Mitä actuel tarkoittaa?**",
+     "p": "Teksti päättyy: « Selon le calendrier actuel … » **Mitä actuel tarkoittaa?**",
      "f": false
     },
     {
@@ -251,27 +251,62 @@
    "title": "Pettävät ystävät",
    "left": [
     {
-     "p": "**actuel** nykyinen · **éventuellement** mahdollisesti (ei lopulta)",
+     "p": "**actuel**",
      "f": false
     },
     {
-     "p": "**une expérience** koe tai kokemus",
+     "p": "nykyinen",
      "f": false
     },
     {
-     "p": "**un milliard** miljardi, $10^{9}$ (ei miljoona)",
+     "p": "**éventuellement**",
      "f": false
     },
     {
-     "p": "**un billion** biljoona, $10^{12}$",
+     "p": "mahdollisesti (ei lopulta)",
      "f": false
     },
     {
-     "p": "**une librairie** kirjakauppa (ei kirjasto)",
+     "p": "**une expérience**",
      "f": false
     },
     {
-     "p": "**le calendrier** kalenteri mutta myös aikataulu",
+     "p": "koe tai kokemus",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**un milliard**",
+     "f": false
+    },
+    {
+     "p": "miljardi, $10^{9}$ (ei miljoona)",
+     "f": false
+    },
+    {
+     "p": "**un billion**",
+     "f": false
+    },
+    {
+     "p": "biljoona, $10^{12}$",
+     "f": false
+    },
+    {
+     "p": "**une librairie**",
+     "f": false
+    },
+    {
+     "p": "kirjakauppa (ei kirjasto)",
+     "f": false
+    },
+    {
+     "p": "**le calendrier**",
+     "f": false
+    },
+    {
+     "p": "kalenteri mutta myös aikataulu",
      "f": false
     }
    ]
