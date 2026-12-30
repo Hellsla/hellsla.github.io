@@ -12,7 +12,7 @@
   {
    "id": "ke1-8-L1-02",
    "level": 1,
-   "text": "Kasteluliuoksen massa on $350\\,\\text{g}$ ja ravinnesuolan massaprosentti $6{,}0\\,\\%$. Kuinka monta grammaa ravinnesuolaa liuoksessa on?",
+   "text": "Ravinnetiivisteen massa on $350\\,\\text{g}$ ja ravinnesuolan massaprosentti $6{,}0\\,\\%$. Kuinka monta grammaa ravinnesuolaa tiivisteessä on?",
    "answer": 21,
    "unit": "g",
    "tolerance": 0.02,
@@ -30,7 +30,7 @@
   {
    "id": "ke1-8-L1-04",
    "level": 1,
-   "text": "Suolaliuoksen konsentraatio on $0{,}15\\,\\text{mol/}\\textsf{l}$. Kuinka monta moolia suolaa on $3{,}0\\,\\textsf{l}$:ssa liuosta?",
+   "text": "Ruokasuolaliuoksen konsentraatio on $0{,}15\\,\\text{mol/}\\textsf{l}$. Kuinka monta moolia ruokasuolaa $\\ce{NaCl}$ on $3{,}0\\,\\textsf{l}$:ssa liuosta?",
    "answer": 0.45,
    "unit": "mol",
    "tolerance": 0.02,

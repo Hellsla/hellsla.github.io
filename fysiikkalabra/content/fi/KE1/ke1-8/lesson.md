@@ -123,7 +123,7 @@ Sokerivesi on **liuos**. Vesi on **liuotin**, ja sokeri on siihen **liuennut ain
   <foreignObject x="120" y="25.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{malli, ei mittakaavassa}$</div></foreignObject>
 </svg>
 
-### Pitoisuus on osuus, ei määrä
+### Pitoisuus on suhde, ei määrä
 
 **Pitoisuus** kertoo, kuinka paljon liuennutta ainetta on suhteessa liuoksen määrään. Liuos on sitä väkevämpää, mitä suurempi pitoisuus on.
 
@@ -339,7 +339,7 @@ Tilavuus $V$ on liuoksen tilavuus, ei veden. Siksi liuos tehdään mittapullossa
   <foreignObject x="90" y="411.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{viiva = liuoksen tilavuus}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-8-mittapullo-kuparisulfaatti.webp" alt="Tasapohjainen mittapullo, jossa on kirkkaan sinistä liuosta ja käsin kirjoitettu merkintä."><figcaption>Kuparisulfaattiliuosta mittapullossa. Pullon kylkeen on kirjoitettu aineen kaava $\ce{CuSO4}$.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/ke1/ke1-8-mittapullo-kuparisulfaatti.webp" alt="Tasapohjainen mittapullo, jossa on kirkkaan sinistä liuosta ja käsin kirjoitettu merkintä."><figcaption>Kuparisulfaattiliuosta mittapullossa. Tätä pulloa ei ole täytetty kaulan viivaan asti. Lasiin kirjoitettu aineen kaava $\ce{CuSO4}$ näkyy kuvassa peilikuvana.</figcaption></figure>
 
 Kun massasta halutaan päästä konsentraatioon, edetään kahdessa vaiheessa: ensin massa muutetaan ainemääräksi ja sitten ainemäärä jaetaan liuoksen tilavuudella.
 
@@ -449,7 +449,7 @@ Väkevä ja vahva eivät tarkoita samaa. Väkevä tarkoittaa suurta pitoisuutta.
 ## Tiivistelmä
 
 - Liuoksessa on liuotin ja liuennut aine.
-- Pitoisuus on osuus: se ei muutu, kun samaa liuosta otetaan enemmän tai vähemmän.
+- Pitoisuus on suhde: se ei muutu, kun samaa liuosta otetaan enemmän tai vähemmän.
 - Massaprosentti on liuenneen aineen massan osuus koko liuoksen massasta.
 - Konsentraatio $c = \tfrac{n}{V}$, yksikkö $\text{mol/}\textsf{l}$. $V$ on liuoksen tilavuus.
 - Ainemäärä massasta: $n = \tfrac{m}{M}$.

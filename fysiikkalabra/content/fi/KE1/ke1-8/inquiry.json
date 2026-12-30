@@ -1,6 +1,6 @@
 {
  "version": 1,
- "contribution": "Pitoisuus osuutena: massaprosentti massoista ja konsentraatio ainemäärästä ja liuoksen tilavuudesta.",
+ "contribution": "Pitoisuus suhteena: massaprosentti massoista ja konsentraatio ainemäärästä ja liuoksen tilavuudesta.",
  "learn": [
   "laskemaan liuoksen massaprosentin.",
   "laskemaan konsentraation ainemäärästä ja liuoksen tilavuudesta.",
@@ -337,7 +337,7 @@
    "type": "explain",
    "optional": true,
    "title": "Kotikoe: sokeriliuos",
-   "prompt": "Kuinka paljon sokeria ja vettä tarvitaan $500\\,\\text{g}$:aan liuosta, jonka massaprosentti on $5{,}0\\,\\%$? Laske ensin sokerin ja veden massa. Punnitse ne sitten kotona tai luokassa ja liuota sokeri veteen. Kirjaa sokerin, veden ja liuoksen massa ja laske massaprosentti. Talousvaaka näyttää massan yleensä $1\\,\\text{g}$:n tarkkuudella. Jos valmistaisit liuosta vain $100\\,\\text{g}$ (sokeria $5\\,\\text{g}$), punnitusvirhe olisi suuri. Tee siksi $500\\,\\text{g}$:n erä. **Turvallisuus:** kokeessa käytetään vain sokeria, vettä ja talousvaakaa. Mitään ei kuumenneta, eikä koeastioista maisteta mitään.",
+   "prompt": "Kuinka paljon sokeria ja vettä tarvitaan $500\\,\\text{g}$:aan liuosta, jonka massaprosentti on $5{,}0\\,\\%$? Laske ensin sokerin ja veden massa. Punnitse ne sitten kotona tai luokassa ja liuota sokeri veteen. Kirjaa sokerin, veden ja liuoksen massa ja laske massaprosentti. Talousvaaka näyttää massan yleensä $1\\,\\text{g}$:n tarkkuudella. Jos valmistaisit liuosta vain $100\\,\\text{g}$ (sokeria $5\\,\\text{g}$), punnitusvirhe olisi suuri. Tee siksi $500\\,\\text{g}$:n erä.\n\n**Välineet:** talousvaaka, kulho, lusikka, sokeri ja vesi.\n\n**Turvallisuus:** kokeessa käytetään vain sokeria, vettä ja talousvaakaa. Mitään ei kuumenneta, eikä koeastioista maisteta mitään.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, älä koske siruihin paljain käsin, vaan kerää ne harjalla. Koulussa kerro asiasta opettajalle.\n\n**Jätteet:** kaada sokeriliuos lopuksi viemäriin. Kääri lasinsirut paperiin ja laita ne sekajätteeseen, sillä juomalasin sirut eivät kuulu lasinkeräykseen. Koulussa anna sirut opettajalle.",
    "model": "Sokeria tarvitaan $5{,}0\\,\\%$ massasta $500\\,\\text{g}$ eli $25\\,\\text{g}$. Vettä tarvitaan loput, $475\\,\\text{g}$. Liuoksen massa on silloin $500\\,\\text{g}$ ja massaprosentti $25 : 500 \\cdot 100\\,\\% = 5{,}0\\,\\%$. Suuressa erässä vaa'an $1\\,\\text{g}$:n tarkkuus vaikuttaa tulokseen vähän.",
    "criteria": [
     "Kirjasin sokerin, veden ja liuoksen massan.",
@@ -350,7 +350,7 @@
    "type": "explain",
    "optional": true,
    "title": "Luokkakoe: arvio väristä",
-   "prompt": "Luokassa: elintarvikevärin laimennossarja, jonka pitoisuudet tunnetaan, ja tuntematon näyte samanlaisissa lasiastioissa. Vertaa näytteen väriä sarjaan ja kirjaa, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro. **Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia.",
+   "prompt": "Luokassa: elintarvikevärin laimennossarja, jonka pitoisuudet tunnetaan, ja tuntematon näyte samanlaisissa lasiastioissa.\n\n**Välineet:** viisi samanlaista lasiastiaa, neljä elintarvikeväriliuosta, joiden pitoisuudet tunnetaan, tuntematon näyte ja valkoinen paperi taustaksi. Kaada jokaiseen astiaan yhtä paljon liuosta, noin $50\\,\\textsf{ml}$.\n\nVertaa näytteen väriä sarjaan. Kirjaa tunnettujen liuosten pitoisuudet ja se, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro.\n\n**Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia. Liuoksia ei maisteta.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, kerro opettajalle äläkä koske siruihin paljain käsin.\n\n**Jätteet:** liuokset voi kaataa viemäriin. Anna lasinsirut opettajalle, älä laita niitä lasinkeräykseen.",
    "model": "Näyte kuuluu niiden kahden liuoksen väliin, joista toinen on sitä vaaleampi ja toinen voimakkaamman värinen. Silmä vertaa vain värin voimakkuutta samanlaisissa astioissa, kun väriaine on sama. Silmä ei anna pitoisuudelle lukuarvoa.",
    "criteria": [
     "Kirjasin, mihin kahden tunnetun liuoksen väliin näyte kuuluu.",
