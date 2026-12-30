@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8ceec53a73598405
+CONTENT-HASH: 2e196bac164be81a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review of the 121.8 language corrections: rewritten tasks ask the same quantities; solution comparisons are correct and clearer.
+B 1220 content corrections, items 68–75, delta: doorbell voltage plausibility sentence; clear.

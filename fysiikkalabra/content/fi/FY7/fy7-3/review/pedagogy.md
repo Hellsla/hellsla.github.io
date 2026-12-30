@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 813ff11238730e0e
+CONTENT-HASH: 1292be61759d167f
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY7/fy7-3/inquiry.json:18 — "sen yläpuolella kulkee ... kuparijohdin. Johdin on aivan neulan yläpuolella." repeats itself — say "aivan neulan yläpuolella" once in the first sentence.
 
 ## Checked
-batch delta review of the 121.8 language corrections: hook, predictions, feedback, past-tense criteria and lesson sentences stay clear and consistent.
+B 1220 content corrections, items 68–75, delta: compass set-up steps are buildable; the unchanged koe-maa model answer and criteria answer the new question (value from measurements, justification, comparison).

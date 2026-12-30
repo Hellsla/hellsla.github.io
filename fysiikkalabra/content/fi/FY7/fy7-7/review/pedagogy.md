@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ade7b4132249a6c7
+CONTENT-HASH: eb1610edee9e2f48
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review of the 121.8 language corrections: inquiry and theory changes are clear; past-tense criteria match the model answer; the single-coil solution matches its task.
+B 1220 content corrections, items 68–75, delta: inquiry prompt now names the law of induction; does not give away the result.
