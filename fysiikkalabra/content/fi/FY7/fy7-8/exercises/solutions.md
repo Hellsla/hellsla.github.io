@@ -219,7 +219,7 @@ $P_\text{h} = 0{,}50\,\Omega \cdot (150\,\text{A})^2$
 
 $P_\text{h} = 11\,250\,\text{W} \approx 11\,\text{kW}$
 
-Häviöteho on noin $11\,\text{kW}$, eli suuruusluokka on $10\,\text{kW}$. Se on vain noin $0{,}4\,\%$ siirrettävästä tehosta. Väärät vaihtoehdot syntyvät tyypillisistä virheistä. Tulo $RI = 75\,\text{V}$ on kaapelin jännitehäviö, ei teho. Jos sen tulkitsee tehoksi, saa väärän suuruusluokan $0{,}1\,\text{kW}$. Jos muuntajan unohtaa ja laskee virran jännitteellä $690\,\text{V}$, virraksi tulee noin $4\,350\,\text{A}$ ja häviötehoksi noin $9{,}5\,\text{MW}$, mikä on enemmän kuin voimala tuottaa.
+Häviöteho on noin $11\,\text{kW}$, eli suuruusluokka on $10\,\text{kW}$. Se on vain noin $0{,}4\,\%$ siirrettävästä tehosta. Väärät vaihtoehdot syntyvät tyypillisistä virheistä. Tulo $RI = 75\,\text{V}$ on kaapelin jännitehäviö, ei teho. Tehoksi tulkittuna se antaisi suuruusluokan $0{,}1\,\text{kW}$. Jos muuntajan unohtaa ja laskee virran jännitteellä $690\,\text{V}$, virraksi tulee noin $4\,350\,\text{A}$ ja häviötehoksi noin $9{,}5\,\text{MW}$, mikä on enemmän kuin voimala tuottaa.
 
 Lauseke $U^2 : R$ siirtojännitteellä antaa $800\,\text{MW}$, eli suuruusluokka on $1000\,\text{MW}$. Sekin on mahdotonta, koska häviö olisi yli satakertainen voimalan tehoon verrattuna. Järkevyys: jännitteellä $690\,\text{V}$ virta olisi noin $29$-kertainen ja häviöteho noin $840$-kertainen.
 

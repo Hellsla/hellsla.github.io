@@ -51,7 +51,7 @@
 ## fy7-14-L1-06
 **Kysytty:** kummassa saippuakalvon heijastuksessa aalto kääntyy ja miksi.
 **Periaate:** Heijastunut aalto kääntyy eli saa puolen aallonpituuden siirtymän, kun valo heijastuu suuremman taitekertoimen ainetta vasten. Yläpinnalla valo tulee ilmasta kalvoon ($1{,}00 \to 1{,}33$), joten taitekerroin kasvaa ja aalto kääntyy. Alapinnalla valo tulee kalvosta ilmaan ($1{,}33 \to 1{,}00$), joten taitekerroin pienenee eikä aalto käänny. Kääntyminen ei riipu siitä, tuleeko valo kohtisuoraan.
-**Mallivastaus:** Aalto kääntyy vain kalvon yläpinnassa, koska valo heijastuu siinä suuremman taitekertoimen ainetta vasten. Alapinnassa valo heijastuu pienemmän taitekertoimen ainetta vasten, joten siitä heijastuneen aallon vaihe ei muutu. Se, että kalvon molemmin puolin on sama aine, ei tee pinnoista samanlaisia: ratkaisevaa on, kasvaako vai pieneneekö taitekerroin kulkusuunnassa. Siksi heijastuksissa on yksi puolen aallonpituuden siirtymä, ja saippuakalvossa vahvistava ehto on $2nd = (k + \tfrac{1}{2})\lambda$.
+**Mallivastaus:** Aalto kääntyy vain kalvon yläpinnassa, koska valo heijastuu siinä suuremman taitekertoimen ainetta vasten. Alapinnassa valo heijastuu pienemmän taitekertoimen ainetta vasten, joten siitä heijastunut aalto ei käänny. Se, että kalvon molemmin puolin on sama aine, ei tee pinnoista samanlaisia: ratkaisevaa on, kasvaako vai pieneneekö taitekerroin kulkusuunnassa. Siksi heijastuksissa on yksi puolen aallonpituuden siirtymä, ja saippuakalvossa vahvistava ehto on $2nd = (k + \tfrac{1}{2})\lambda$.
 
 ## fy7-14-L1-07
 **Annettu:** öljyn taitekerroin $n_\text{ö} = 1{,}47$, veden taitekerroin $n_\text{v} = 1{,}33$, ilman taitekerroin $1{,}00$, aallonpituus $\lambda = 570\,\text{nm}$, kohtisuora tulo
