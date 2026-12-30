@@ -1018,5 +1018,13 @@
   "ignition": {"en": "ignition", "fi": "syttyminen"},
   "stationary-state": {"en": "stationary state", "fi": "stationaarinen tila", "match": "stationary states?"},
   "energy-barrier": {"en": "energy barrier", "fi": "energiavalli", "match": "energy barriers?"},
-  "de-broglie-wavelength": {"en": "de Broglie wavelength", "fi": "de Broglien aallonpituus"}
+  "de-broglie-wavelength": {"en": "de Broglie wavelength", "fi": "de Broglien aallonpituus"},
+  "toroidal-field": {"en": "toroidal field", "fi": "toroidaalinen kenttä", "match": "toroidal(?: field)?"},
+  "poloidal-field": {"en": "poloidal field", "fi": "poloidaalinen kenttä", "match": "poloidal(?: field)?"},
+  "helical-field-line": {"en": "helical field line", "fi": "kierteinen kenttäviiva", "match": "helical field lines?"},
+  "plasma-current": {"en": "plasma current", "fi": "plasmavirta"},
+  "central-solenoid": {"en": "central solenoid", "fi": "keskussolenoidi"},
+  "disruption": {"en": "disruption", "fi": "disruptio (plasman romahdus)", "match": "disruptions?"},
+  "current-drive": {"en": "non-inductive current drive", "fi": "ei-induktiivinen virranajo"},
+  "bootstrap-current": {"en": "bootstrap current", "fi": "bootstrap-virta"}
 }

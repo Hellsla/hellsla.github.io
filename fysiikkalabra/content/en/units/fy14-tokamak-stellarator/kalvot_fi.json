@@ -1,0 +1,398 @@
+{
+ "title": "Tokamak vai stellaraattori?",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Kierteiset kenttäviivat**",
+    "**Tokamak**: virta plasmassa",
+    "**Stellaraattori**: kierteiset **käämit**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Kaksi rengasta, kaksi muotoa",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Jos molemmat pitävät plasman renkaassa, miksi rakentaa näin vaikeita käämejä?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "ITERissä (tokamak) on litteät D-muotoiset käämit. Saksan Wendelstein 7-X:ssä (stellaraattori) on kierteisiksi taivutetut käämit. Kertaa: renkaalla ei ole avoimia päitä."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Kenttä renkaan suuntaan",
+   "left": [
+    {
+     "p": "Käämit tekevät **toroidaalisen kentän** renkaan pitkää kierrosta pitkin. **Pitääkö se yksin kuuman plasman irti seinistä?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Kyllä: viivat ovat suljettuja."
+      },
+      {
+       "text": "Ei: plasma ajautuu ulospäin.",
+       "right": true
+      },
+      {
+       "text": "Kyllä, jos kenttä on riittävän voimakas."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Kaareva kenttä, sisäreunalla voimakkaampi, antaa plasman ajautua ulos.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ring",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "twist",
+   "title": "Kierrä kenttäviivat",
+   "left": [
+    {
+     "fig": "kalvo/helix",
+     "f": false
+    },
+    {
+     "p": "Kenttä on sisäreunalla voimakkaampi ja kaareva: varaukset erottuvat ja plasma ajautuu ulos.",
+     "f": "g1"
+    },
+    {
+     "p": "Lisää **poloidaalinen kenttä**: **kierteisiä kenttäviivoja** pitkin varaukset virtaavat takaisin.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Tällaisella viivalla hiukkanen käy sisä- ja ulkoreunalla sekä ylhäällä ja alhaalla. Näytä toroidaalinen ja poloidaalinen bagelilla tai teippirullalla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "field",
+   "title": "Toroidaalinen kenttä",
+   "left": [
+    {
+     "math": "B = \\frac{\\mu_0 N I}{2 \\pi R}",
+     "f": false
+    },
+    {
+     "p": "$N$ kierrosta **käämiä**, virta $I$; $R$ keskiakselista.",
+     "f": false
+    },
+    {
+     "p": "$\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$",
+     "f": false
+    },
+    {
+     "p": "Kenttä heikkenee kuten $1/R$: sisäreunalla voimakkaampi.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "oivalla",
+   "id": "tokamak",
+   "title": "Tokamak: virta plasmassa",
+   "left": [
+    {
+     "fig": "kalvo/transformer",
+     "f": false
+    },
+    {
+     "p": "Suuri **plasmavirta** tekee **poloidaalisen kentän**; ITERissä $15\\,\\text{MA}$.",
+     "f": "g1"
+    },
+    {
+     "p": "**Keskussolenoidi** indusoi sen kuten muuntajassa.",
+     "f": "g2"
+    },
+    {
+     "p": "Riski: **disruptio**, jossa virta häviää millisekunneissa.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Igor Tamm ja Andrei Saharov ehdottivat sitä 1950-luvun alussa. Käämit ovat litteitä ja melko yksinkertaisia, ja tokamakeilla on toistaiseksi saavutettu parhaat plasmaolosuhteet."
+  },
+  {
+   "type": "teoria",
+   "id": "stellarator",
+   "title": "Stellaraattori: kierteiset käämit",
+   "left": [
+    {
+     "p": "Lyman Spitzer 1951. Kolmiulotteiset **käämit** tekevät koko kierteen.",
+     "f": false
+    },
+    {
+     "p": "Ei suurta plasmavirtaa, joten ei tokamakin kaltaisia disruptioita.",
+     "f": "g1"
+    },
+    {
+     "p": "Wendelstein 7-X: $50$ kierteistä ja $20$ tasomaista suprajohtavaa käämiä. Vuonna 2023 plasma noin kahdeksan minuuttia.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/w7x",
+     "f": false,
+     "credit": "Photo: Siarhei Besarab, CC BY-SA 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Varhaiset stellaraattorit koossapitivät tokamakeja huonommin; nykyiset optimoidaan tietokoneella. Vuonna 2025 W7-X teki pitkien plasmojen kolmitulon ennätyksen. Käämit on hyvin vaikea suunnitella, rakentaa ja asettaa paikoilleen."
+  },
+  {
+   "type": "pohdi",
+   "id": "ways",
+   "title": "Kaksi tapaa kiertää",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miten kumpikin laite kiertää kenttäviivansa, ja miksi vain toisessa on disruption riski?**",
+     "f": false
+    },
+    {
+     "p": "**Tokamak**: virta plasmassa, joka voi romahtaa. **Stellaraattori**: käämit tekevät sen.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Pulsseja vai jatkuvaa?",
+   "left": [
+    {
+     "p": "Keskellä oleva käämi indusoi **plasmavirran**. **Kuinka kauan tokamak voi pitää sen yllä?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Vain niin kauan kuin keskikäämin virta muuttuu."
+      },
+      {
+       "text": "Niin kauan kuin jokin ajaa sitä.",
+       "right": true
+      },
+      {
+       "text": "Ikuisesti, kun se on kerran käynnistetty."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Muutkin kuin käämi voivat ajaa sitä.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/transformer",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Pelkkä induktiivinen ajo antaa pulsseja: ITER suunnittelee 400–600 s:n pulsseja. Muuntaja toimii vain, kun ensiövirta muuttuu."
+  },
+  {
+   "type": "teoria",
+   "id": "drive",
+   "title": "Virta ilman induktiota",
+   "left": [
+    {
+     "fig": "kalvo/drive",
+     "f": false
+    },
+    {
+     "p": "**Ei-induktiivinen virranajo**: neutraalisuihkut, radioaallot ja painegradientin **bootstrap-virta**.",
+     "f": "g1"
+    },
+    {
+     "p": "**Stellaraattori** ei tarvitse ajettua virtaa: se voi toimia jatkuvasti rakenteensa ansiosta.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Neutraalit atomit tunkeutuvat plasmaan, muuttuvat nopeiksi ioneiksi ja kuljettavat virtaa renkaassa; alahybridiaallot työntävät elektroneja kentän suuntaan."
+  },
+  {
+   "type": "tulkitse",
+   "id": "records",
+   "title": "Pitkät plasmat",
+   "left": [
+    {
+     "fig": "kalvo/durations",
+     "f": false
+    },
+    {
+     "p": "**Kuinka moninkertainen WESTin vuoden 2025 plasma oli Tore Supraan 2003 verrattuna?**",
+     "f": false
+    },
+    {
+     "p": "Noin $3{,}4$-kertainen. WEST on uudelleen rakennettu Tore Supra.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Joulukuussa 2026 WEST saavutti 2322 s; kaaviossa ovat tulokset vuoteen 2025 asti. WESTin ajoissa ei käytetty induktiota (alahybridiaallot). Tarkista CEA:n, IPP:n ja ITERin uutiset ennen tuntia."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "ITERin kenttä",
+   "left": [
+    {
+     "p": "ITERissä on $18$ toroidaalikäämiä, joissa on $134$ kierrosta ja virta $68\\,\\text{kA}$. **Laske kenttä etäisyydellä $R = 6{,}2\\,\\text{m}$.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ampèren laki",
+   "left": [
+    {
+     "p": "Käämit toimivat yhdessä kuin yksi rengasmainen **käämi**, jossa on $N$ kierrosta.",
+     "f": false
+    },
+    {
+     "math": "N = 18 \\cdot 134 = 2412",
+     "f": "g1"
+    },
+    {
+     "math": "B = \\frac{\\mu_0 N I}{2 \\pi R} = \\frac{4\\pi \\cdot 10^{-7} \\cdot 2412 \\cdot 6{,}8 \\cdot 10^{4}}{2\\pi \\cdot 6{,}2}\\,\\text{T}",
+     "f": "g2"
+    },
+    {
+     "answer": "$B \\approx 5{,}3\\,\\text{T}$, noin $100\\,000$ kertaa Maan kenttä",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Käämien suurin kenttä, 11,8 T, on suurempi, koska niiden sisäosat ovat lähellä akselia."
+  },
+  {
+   "type": "sovella",
+   "id": "inner",
+   "title": "Sisäreuna",
+   "left": [
+    {
+     "p": "Plasma ulottuu $R = 4{,}2\\,\\text{m}$:stä $8{,}2\\,\\text{m}$:iin. **Mikä on kenttä sisäreunalla?**",
+     "f": false
+    },
+    {
+     "math": "B = 5{,}29\\,\\text{T} \\cdot \\frac{6{,}2\\,\\text{m}}{4{,}2\\,\\text{m}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$B \\approx 7{,}8\\,\\text{T}$, noin kaksinkertainen ulkoreunan $4{,}0\\,\\text{T}$:aan verrattuna",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "fig": "kalvo/statement",
+     "f": false
+    },
+    {
+     "p": "**Mikä on pääasiallinen virhe?**",
+     "f": false
+    },
+    {
+     "p": "Ilman virran **poloidaalista kenttää** kenttäviivat eivät ole kierteisiä, ja plasma ajautuu ulos.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "back",
+   "title": "Kumpi ratkaisu?",
+   "left": [
+    {
+     "p": "**Tokamak vai stellaraattori: kummalla on paras mahdollisuus?** Yksi etu, yksi haitta ja yksi mitattu tulos vuosilukuineen.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/west",
+     "f": false,
+     "credit": "Photo: Christophe Roux / IRFM, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+     "p": "Erota mitatut tulokset siitä, mikä on vasta suunnitelmaa.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Molemmat pitävät plasman kierteisissä kenttäviivoissa. Tokamak: yksinkertaisemmat käämit ja parhaat tulokset toistaiseksi, mutta disruptiot, ja jatkuva käyttö vaatii virranajoa. Stellaraattori: jatkuva eikä disruptioita, mutta käämit ovat hyvin vaikeita."
+  }
+ ]
+}

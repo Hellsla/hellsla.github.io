@@ -1,0 +1,398 @@
+{
+ "title": "Tokamak or stellarator?",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Helical field lines**",
+    "**Tokamak**: a current in the plasma",
+    "**Stellarator**: twisted **coils**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Two rings, two shapes",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**If both machines hold a plasma in a ring, why build coils that are so hard to make?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "ITER (tokamak) has flat, D-shaped coils. Wendelstein 7-X in Germany (stellarator) has coils bent into twisted shapes. Recall: a ring has no open ends."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "A field along the ring",
+   "left": [
+    {
+     "p": "Coils make a **toroidal field**, the long way round. **Can it alone hold a hot plasma off the walls?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Yes: the lines are closed."
+      },
+      {
+       "text": "No: the plasma drifts outward.",
+       "right": true
+      },
+      {
+       "text": "Yes, if the field is strong enough."
+      }
+     ]
+    },
+    {
+     "p": "**B.** The curved field, stronger inside, lets the plasma drift out.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ring",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "twist",
+   "title": "Twist the field lines",
+   "left": [
+    {
+     "fig": "kalvo/helix",
+     "f": false
+    },
+    {
+     "p": "The field is stronger inside and curved: charges separate and the plasma drifts out.",
+     "f": "g1"
+    },
+    {
+     "p": "Add a **poloidal field**: **helical field lines** let the charges flow back.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "A particle on such a line visits the inside and the outside, the top and the bottom. Show toroidal and poloidal with a bagel or a roll of tape."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "field",
+   "title": "The toroidal field",
+   "left": [
+    {
+     "math": "B = \\frac{\\mu_0 N I}{2 \\pi R}",
+     "f": false
+    },
+    {
+     "p": "$N$ turns of **coil** with current $I$; $R$ from the central axis.",
+     "f": false
+    },
+    {
+     "p": "$\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$",
+     "f": false
+    },
+    {
+     "p": "The field falls as $1/R$: stronger on the inner side.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "oivalla",
+   "id": "tokamak",
+   "title": "Tokamak: current in the plasma",
+   "left": [
+    {
+     "fig": "kalvo/transformer",
+     "f": false
+    },
+    {
+     "p": "A large **plasma current** makes the **poloidal field**; in ITER $15\\,\\text{MA}$.",
+     "f": "g1"
+    },
+    {
+     "p": "It is induced like in a transformer by the **central solenoid**.",
+     "f": "g2"
+    },
+    {
+     "p": "Risk: a **disruption**, when the current dies within milliseconds.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Proposed by Igor Tamm and Andrei Sakharov in the early 1950s. The coils are flat and fairly simple, and tokamaks have reached the best plasma conditions so far."
+  },
+  {
+   "type": "teoria",
+   "id": "stellarator",
+   "title": "Stellarator: twisted coils",
+   "left": [
+    {
+     "p": "Lyman Spitzer, 1951. Three-dimensional **coils** make the whole twist.",
+     "f": false
+    },
+    {
+     "p": "No large plasma current, so no disruptions of the tokamak kind.",
+     "f": "g1"
+    },
+    {
+     "p": "Wendelstein 7-X: $50$ non-planar and $20$ planar superconducting coils. Plasma for about eight minutes in 2023.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/w7x",
+     "f": false,
+     "credit": "Photo: Siarhei Besarab, CC BY-SA 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Early stellarators confined worse than tokamaks; modern ones are optimised by computer. In 2025 W7-X set a record triple product for long plasmas. The coils are very hard to design, build and place."
+  },
+  {
+   "type": "pohdi",
+   "id": "ways",
+   "title": "Two ways to twist",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**How does each machine twist its field lines, and why does only one risk disruptions?**",
+     "f": false
+    },
+    {
+     "p": "**Tokamak**: a current in the plasma, which can collapse. **Stellarator**: the coils do it.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Pulses or steady?",
+   "left": [
+    {
+     "p": "A coil in the middle induces the **plasma current**. **How long can a tokamak keep it going?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Only while the middle coil's current changes."
+      },
+      {
+       "text": "As long as something drives it.",
+       "right": true
+      },
+      {
+       "text": "For ever, once started."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Not only the coil can drive it.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/transformer",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Inductive drive alone gives pulses: ITER plans pulses of 400 to 600 s. A transformer works only while the primary current keeps changing."
+  },
+  {
+   "type": "teoria",
+   "id": "drive",
+   "title": "Driving without induction",
+   "left": [
+    {
+     "fig": "kalvo/drive",
+     "f": false
+    },
+    {
+     "p": "**Non-inductive current drive**: neutral beams, radio waves, and the **bootstrap current** from the pressure gradient.",
+     "f": "g1"
+    },
+    {
+     "p": "A **stellarator** needs no driven current: it can run steadily by design.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Neutral atoms enter, become fast ions and carry current round the ring; lower hybrid waves push electrons along the field."
+  },
+  {
+   "type": "tulkitse",
+   "id": "records",
+   "title": "Long plasmas",
+   "left": [
+    {
+     "fig": "kalvo/durations",
+     "f": false
+    },
+    {
+     "p": "**How many times longer was WEST's plasma of 2025 than Tore Supra's of 2003?**",
+     "f": false
+    },
+    {
+     "p": "About $3.4$ times. WEST is Tore Supra rebuilt.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "In December 2026 WEST reached 2322 s; the chart shows results up to 2025. Both WEST runs used no induction (lower hybrid waves). Check CEA, IPP and ITER news before the lesson."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "ITER's field",
+   "left": [
+    {
+     "p": "ITER has $18$ toroidal field coils of $134$ turns, each carrying $68\\,\\text{kA}$. **Find the field at $R = 6.2\\,\\text{m}$.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ampère's law",
+   "left": [
+    {
+     "p": "The coils act together as one ring **coil** of $N$ turns.",
+     "f": false
+    },
+    {
+     "math": "N = 18 \\cdot 134 = 2412",
+     "f": "g1"
+    },
+    {
+     "math": "B = \\frac{\\mu_0 N I}{2 \\pi R} = \\frac{4\\pi \\cdot 10^{-7} \\cdot 2412 \\cdot 6.8 \\cdot 10^{4}}{2\\pi \\cdot 6.2}\\,\\text{T}",
+     "f": "g2"
+    },
+    {
+     "answer": "$B \\approx 5.3\\,\\text{T}$, about $100\\,000$ times the Earth's field",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "The peak field in the coils, 11.8 T, is higher, because their inner legs are close to the axis."
+  },
+  {
+   "type": "sovella",
+   "id": "inner",
+   "title": "The inner edge",
+   "left": [
+    {
+     "p": "The plasma reaches from $R = 4.2\\,\\text{m}$ to $8.2\\,\\text{m}$. **What is the field at the inner edge?**",
+     "f": false
+    },
+    {
+     "math": "B = 5.29\\,\\text{T} \\cdot \\frac{6.2\\,\\text{m}}{4.2\\,\\text{m}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$B \\approx 7.8\\,\\text{T}$, about twice the outer edge's $4.0\\,\\text{T}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/toroidal",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "error",
+   "title": "Find the error",
+   "left": [
+    {
+     "fig": "kalvo/statement",
+     "f": false
+    },
+    {
+     "p": "**What is the main error?**",
+     "f": false
+    },
+    {
+     "p": "Without the current's **poloidal field** the field lines are not twisted, and the plasma drifts out.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "back",
+   "title": "Which design?",
+   "left": [
+    {
+     "p": "**Tokamak or stellarator: which has the best chance?** One advantage, one drawback, one measured result with its year.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/west",
+     "f": false,
+     "credit": "Photo: Christophe Roux / IRFM, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+     "p": "Separate measured results from what is only planned.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Both hold the plasma in twisted field lines. Tokamak: simpler coils and best results so far, but disruptions, and steady operation needs current drive. Stellarator: steady and no disruptions, but very hard coils."
+  }
+ ]
+}
