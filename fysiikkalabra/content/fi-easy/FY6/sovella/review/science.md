@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6dad36ea71c3520b
+CONTENT-HASH: 0453ec2abb01e506
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 - solutions.md, fy6-s4 d — "kondensaattorin varattu energia": energy is stored, not charged — write "varastoitunut energia".
 
 ## Checked
+- 2026-12-30 delta: figure coordinates of task 3a only.
 - Delta review of the fy6-s3 a free-body diagram only, since the PASS of version 3f9516bc9c75ab23; judged from the diff (figures.py, alt text, removed caption line).
 - Object is the droplet, now a circle. F and G point down, F_v up against the motion; no velocity drawn as a force. The F_v arrow tip lies on the circle: (28, 19.3) from the centre, radius 34.
 - Drawn lengths 170 down, 55 down, 95 up: net force down, which fits a droplet speeding up. The not-to-scale note is now inside the figure and in the alt text.

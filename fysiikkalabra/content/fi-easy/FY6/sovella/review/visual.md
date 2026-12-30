@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6dad36ea71c3520b
+CONTENT-HASH: 0453ec2abb01e506
 
 ## Blocking
 None.
@@ -13,6 +13,7 @@ None.
 ## Checked
 - delta review of 117.4 (Sovella 3a, new free-body diagram): the diff; captures 3-fy6-sovella-3a task at 390 px and solution at 390 px (fi, en, fi-easy) and 1280 px. Earlier figures not re-opened.
 - delta 2 (3a model free-body diagram: round droplet, label F as in the text, scale note inside the figure): review-batch/117-4-fig.diff; 3-fy6-sovella-3a-fi-easy-390-ratkaisu. Legible, nothing clipped or overlapping; no new finding.
+- 2026-12-30 delta: figure layout of task 3a only (fi captures at 390 and 1280 px; en and fi-easy share the drawing).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
