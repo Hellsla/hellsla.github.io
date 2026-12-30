@@ -6,5 +6,9 @@
   {
     "q": "Mittauksiin sovitettu suora leikkaa $y$-akselin kohdassa $b = 80\\,\\text{g}$. Tässä $y$ on mittalasin ja nesteen yhteismassa ja $x$ on nesteen tilavuus. Mitä $b$ kertoo? Onko massa suoraan verrannollinen tilavuuteen?",
     "a": "Vakiotermi $b$ on yhteismassa silloin, kun nestettä on $0\\,\\text{ml}$. Se on siis tyhjän mittalasin massa, $80\\,\\text{g}$. Yhteismassa ei ole suoraan verrannollinen tilavuuteen, koska suora ei kulje origon kautta. Kaksinkertainen tilavuus ei kaksinkertaista yhteismassaa."
+  },
+  {
+    "q": "Mittauspisteisiin on sovitettu suora. Mittaussarjan alussa ja lopussa pisteet ovat suoran yläpuolella, ja keskellä ne ovat sen alapuolella. Mitä tästä voi päätellä?",
+    "a": "Lineaarinen malli ei sovi. Satunnaisvirhe hajottaisi pisteitä suoran molemmille puolille ilman mitään säännöllistä kuviota. Tässä poikkeamat riippuvat kuitenkin siitä, missä kohdassa ollaan: pisteet muodostavat kaarevan käyrän. Riippuvuudelle pitää etsiä toisenlainen malli."
   }
 ]
