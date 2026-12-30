@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 68ec180371ccae5f
+CONTENT-HASH: 8388afe20b4766c9
 
 ## Blocking
 
 ## Polish
-- Ei huomautettavaa.
 
 ## Checked
-batch delta review: mallikuvauksen sanamuoto (liike-energia kuluu pysyvään muodonmuutokseen ja muuttuu sisäenergiaksi) on selkeää suomea ja fysikaalisesti entistä täsmällisempi; ohjeet ja lukemat ennallaan.
+batch delta review: fy4-9 [fi] lesson: Alkutila-johdannot, kriteerit, aikavertailut ja impulssiperiaatteen sanallinen muoto.

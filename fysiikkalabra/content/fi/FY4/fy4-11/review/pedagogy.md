@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 81d0ee2d0e9d0bb0
+CONTENT-HASH: 176a8375000cf67d
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-batch delta review: the conclusion and reflection prompts match the criteria and model answer; the summary condition on air resistance matches the theory text; figures 3 and 6 and the 1280 px row read well with darker label colours.
+batch delta review: fy4-11 [fi] lesson: Miksi-kysymys, jarrutusmatkan selitykset, Alkutila-johdannot ja kriteerit.

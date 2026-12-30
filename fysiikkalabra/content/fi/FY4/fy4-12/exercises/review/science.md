@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 7c81b63062cab381
+CONTENT-HASH: 46e294bac1c4216e
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-12/exercises/exercises.json:65 (L1-06, feedback) — (carried, still there) "Kohtaamisen näkee vain (t,x)-kuvaajasta", while the lesson says a meeting can also be deduced from areas and starting positions — "Kohtaaminen näkyy (t,x)-kuvaajan leikkauspisteenä".
-- content/fi/FY4/fy4-12/exercises/solutions.md:242 and 246 (L3-05) — (carried, still there) the place is shown as 52,5 m and answered as 52 m; the unrounded value is 52.46 m — show 52,46 m.
+- row 318 (solutions.md): "$0{,}7\,\text{s}$ekuntia" splits a word into a unit and letters: write "noin $0{,}7$ sekuntia".
 
 ## Checked
-- Mode: delta. Judged: L2-08 whole (new option labels, key, feedback, solution, the four figures). The other tasks stand on the earlier PASS.
-- Each label matches its figure, feedback and solution text: 1 = pick-alku (starts at 12 m/s), 2 = pick-kaari (curve), 3 = pick-kohtaus (crossing at 8 s), 4 = pick-oikea.
-- Recomputed: the car stops at 20/2.0 = 10 s; equal speeds at 4.0 s; positions at 8.0 s are 160 − 64 = 96 m and 12 · 8.0 = 96 m. Only graph 4 fits.
-- Distractor figures: the curve 20 − 0.2t² crosses 12 m/s at 6.3 s, as its description says; the line of graph 3 loses 1.0 m/s each second, as its feedback says.
-- Capture of L2-08 opened: the graphs stand in the order 1–4 on the page, and graphs 3 and 4 show the lines described.
-- Hash the same at the start and the end.
+- batch delta review: rows 313-320: A is three times as fast as B (30 m and 10 m); 150 m at 5.0 m/s takes 30 s; 33 m / 49 m/s = 0.67 s; 29 m/s = 104 km/h, so the car in the model breaks the limit.

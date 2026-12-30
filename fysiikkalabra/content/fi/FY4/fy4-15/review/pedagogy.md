@@ -1,11 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: 8e51a4f90339a31c
+VERDICT: FAIL
+CONTENT-HASH: 3152e42ccc6d6331
 
 ## Blocking
-(none)
+- Rivi 444 (inquiry.json): kaksi kaavaa peräkkäin ("$\tfrac{1}{2}mv^2$ $(8 : 6)^2 \approx 1{,}78$") luetaan tuloksi. Korvaa toinen virke: "Lisäksi jokaisen ilmakilogramman liike-energia $\tfrac{1}{2}mv^2$ on $(8 : 6)^2 \approx 1{,}78$ kertaa niin suuri."
 
 ## Polish
-- lesson.md, Tiivistelmä: "P on ajan keskiteho" would read more clearly as "P on kyseisen aikavälin keskiteho".
 
 ## Checked
-- batch delta review: the power estimate, the added "same flow and efficiency" condition in the pause answer and the condition on E = Pt are clear and consistent with the surrounding text; captures of figures 1, 3, 4 and the 1280 px figure row read well.
+batch delta review: fy4-15 [fi] lesson: "moninkertainen"-kysymykset vaihtoehtoineen (avattu), tehokäyrätehtävä, kriteerit ja teorian lauseet.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bacb6b0a95d84512
+CONTENT-HASH: 0e336d7b0c35c673
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: "samanpainoinen" keeps the comparison at equal weight, so the answer (larger drag at the same speed, smaller terminal speed) still holds; the summary keeps its conditions for F_v = G (negligible buoyancy, no other forces), and the reference "ks. luku *Noste*" names an existing FY4 chapter (fy4-17); no number, choice or feedback changed; the figures were marked as approved by the teacher in the packet and were not re-judged.
+- batch delta review: rows 381-395: belly-down, 80 kg and unopened parachute match `initial`; 3.9 kN/785 N = 5.0; drag about three weights leaves about two weights upwards; F_v = G only at vertical terminal speed; drag grows with area and a less streamlined shape.

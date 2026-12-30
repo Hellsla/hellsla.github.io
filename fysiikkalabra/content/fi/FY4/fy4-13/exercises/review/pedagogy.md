@@ -1,14 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: c1f032858ec71843
+VERDICT: FAIL
+CONTENT-HASH: 5ff91421a919ad5a
 
 ## Blocking
-(none)
+- Rivi 335 (exercises.json, L1-08): uusi kysymys pyytää "väitettä", mutta vaihtoehdot luettelevat voimia, ja ratkaisun Kysytty-rivi kysyy "mitkä voimat". Korvaa: "Kärrystä piirretään voimakuvio. Mitkä voimat vaikuttavat kärryyn pöydän suunnassa?"
 
 ## Polish
-- content/fi/FY4/fy4-13/exercises/solutions.md:342 — (fy4-13-L3-04, carried over) "sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten ..." is muddled — "Kytkimen 1–2 voiman on kiihdytettävä kaikki sen takana olevat vaunut, 2 ja 3."
+- Rivi 338: "hetkellä, jolla" → "hetkellä, jolloin".
 
 ## Checked
-- Delta only.
-- L3-01: the motor and brake released now states why the system accelerates; agrees with the solution's diagrams, directions and Järkevyys.
-- L3-01 keeps the situation first and the question last as its own sentence.
-- "lähes suoralla" matches the measured points and the two slightly different slopes the solution quotes.
+batch delta review: fy4-13 [fi] exercises: muuttuneet kysymykset avattuina (L1-08, väkipyörä, vaunut, L3-05) ja ratkaisujen Kysytty-rivit.

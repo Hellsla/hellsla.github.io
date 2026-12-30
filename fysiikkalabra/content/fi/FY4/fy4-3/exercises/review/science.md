@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 80258ed44cb56ac6
+CONTENT-HASH: 8759243c9c31a544
 
 ## Blocking
 
 ## Polish
-- solutions.md:105 (L2-01) — (carried over) "sen painon" can be read as the table's weight — write "ylemmän kirjan painon".
 
 ## Checked
-- Mode: delta. Only the one changed line and its task were judged; the other polish items of the previous report were not looked at again.
-- L2-01: 8.0 N + 5.0 N = 13.0 N; a sum of values known to 0.1 N is known to 0.1 N, so three figures are right, and the substitution now agrees with the answer line and the key 13.0.
-- Hash the same at the start and the end.
+- batch delta review: rows 75-87: third-law partners act on the right bodies (the book on what supports it); 410 + 40 + 30 = 480 N; the force sensor is at the pulling end of the rope; the feedback still names the right error in each wrong option.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 68ec180371ccae5f
+CONTENT-HASH: 8388afe20b4766c9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: the changed sentence of the simulation's model box ("liike-energia kuluu puskurin pysyvään muodonmuutokseen ja muuttuu sisäenergiaksi") is right: deformation is no longer called a form of energy, the cart stops in the crumpling bumper, and the wording follows the guardrails (internal energy, not heat); the rest of the box is unchanged, no choice or number is touched.
+- batch delta review: rows 253-264: 1.0 kg, 2.0 m/s, stopping cart and medium bumper match `initial`; four times the time gives a quarter of the force and a tenth gives ten times; ball weight 0.57 N and racket force about 1500 times it; momentum change equals the impulse of the net force.
