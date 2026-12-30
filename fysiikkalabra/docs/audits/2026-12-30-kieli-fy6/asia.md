@@ -1,6 +1,6 @@
 # FY6: sisältöä muuttavat ehdotukset (B-rivit, opettajalle)
 
-Mitään näistä ei ole tehty. Kysymys, asia tai perustelu muuttuisi. Tunnukset ovat samat kuin tiedostossa README.md.
+Kaikki 12 on tehty 2026-12-30 hyväksynnällä B 1220 (`muutokset-b1220.md`). Alkuperäinen teksti: Kysymys, asia tai perustelu muuttuisi. Tunnukset ovat samat kuin tiedostossa README.md.
 
 | tunnus | paikka | nyt | ehdotus | miksi |
 |---|---|---|---|---|
