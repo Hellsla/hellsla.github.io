@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f67a95da12671f34
+CONTENT-HASH: 8752de31d7dc1eb8
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- delta: only the prompt of the experiment 2 conclusion box (one added sentence; model text unchanged).
-- captures opened: stage-tutki-390-3 (the changed box: wraps cleanly, maths intact, no clipping), lab-1280 (surrounding Tutki layout).
-- diff read for language: the added sentence is clear and consistent with the model answer and the chapter's terms.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; ennusta-390-1; tutki-390-1; selita-390-2, -6; open-tarkista-1280-2 (composites, parts only).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -225,7 +225,7 @@ $\alpha_\text{r} = 48{,}75^\circ \approx 48{,}8^\circ$
 
 Tulokulma $50{,}0^\circ$ on suurempi kuin rajakulma $48{,}8^\circ$. Taittumislaista tulisi $\sin\alpha_2 = 1{,}33 \cdot \sin 50{,}0^\circ$, eli $\sin\alpha_2 = 1{,}02 > 1$, joten taittunutta sädettä ei ole. Säde kokonaisheijastuu: kaikki valo heijastuu vedenpinnasta takaisin veteen heijastuskulmassa $50{,}0^\circ$.
 
-Perustelu on siis, että tulokulma $50{,}0^\circ$ on suurempi kuin veden ja ilman rajakulma $48{,}8^\circ$. Jos pitää kulmaa $40{,}0^\circ$ tulokulmana, on mitannut kulman pinnasta ja päätyy virheellisesti siihen, että osa valosta taittuu ilmaan.
+Perustelu on siis, että tulokulma $50{,}0^\circ$ on suurempi kuin veden ja ilman rajakulma $48{,}8^\circ$. Jos tulokulmaksi ottaa $40{,}0^\circ$, on mitannut kulman pinnasta eikä normaalista ja päätyy virheellisesti siihen, että osa valosta taittuu ilmaan.
 
 Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näyttää siltä, ettei rajakulmaa ole. Väite taittumisesta normaalista poispäin on tosi, mutta se ei kerro, ylittääkö tulokulma rajakulman. Valo kulkisi pitkin vedenpintaa vain, jos tulokulma olisi täsmälleen rajakulma.
 

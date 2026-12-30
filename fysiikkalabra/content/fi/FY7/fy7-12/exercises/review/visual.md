@@ -1,16 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 7261a0d6adb11a49
+VERDICT: FAIL
+CONTENT-HASH: faff1363d4f68e7d
 
 ## Blocking
+- [Major] content/fi/FY7/fy7-12/exercises/solutions.md:228 — ”Jos pitää kulmaa $40{,}0^\circ$ tulokulmana, on mitannut kulman pinnasta” on kömpelö ja tuntuu käännökseltä. — ”Jos tulokulmaksi ottaa $40{,}0^\circ$, on mitannut kulman pinnasta eikä normaalista ja päätyy virheellisesti siihen, että osa valosta taittuu ilmaan.”
 
 ## Polish
-- [Minor] card 12-23 — the three Viiveluvut fractions (A, B, C) stack with almost no line space at 390 px — set them as separate display rows. The changed feedback with √10 was read in the diff, not triggered.
+- solutions.md, L1-10 Järkevyys: ”puolet lyhyempään, $100\,\text{km}$:n matkaan” → ”$100\,\text{km}$:n matkaan, joka on puolet tästä, ”.
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-12.html with the solutions open (changed steps only).
-- Cards: 12-19, 12-23, 12-24, the graph task with the 1,7·10^5 km/s answer.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; open L3-1280-2 (composites, parts only).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5
