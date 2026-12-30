@@ -285,6 +285,20 @@
       ]
     },
     {
+      "id": "oikea-koe",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Measure string length and frequency",
+      "optional": true,
+      "prompt": "**Safety:** Do not tighten the strings. A tight string can snap and hit your eye. Pluck calmly.\n\n**Equipment:** an acoustic guitar, a measuring tape (millimetre scale), a phone and a tuner app that shows the frequency in hertz (approved by the teacher).\n\n**Task:** How does the length of the vibrating part of a string affect the fundamental frequency, and how fast does the wave travel along the string?\n\n1. Choose one string. Use the same string for the whole measurement.\n2. Measure the length $L$ of the open string from the nut to the bridge.\n3. Pluck the string in the middle and record the frequency $f$ shown by the app.\n4. Press the string against a fret, measure the new length from the fret to the bridge and measure the frequency.\n5. Measure with at least five different frets.\n6. Plot $f$ as a function of the reciprocal of the length, $\\tfrac{1}{L}$. Fit a straight line through the origin to the points and calculate the wave speed.\n\n**Record:** fret, $L$ (m), $f$ (Hz).",
+      "model": "The fundamental frequency is $f_1 = \\dfrac{v}{2L}$, so the slope of the line in the $(\\tfrac{1}{L}, f_1)$ graph is $\\tfrac{v}{2}$.\n\n**Example data**, G string:\n\n| $L$ (m) | $0.650$ | $0.547$ | $0.487$ | $0.434$ | $0.325$ |\n|---|---|---|---|---|---|\n| $f$ (Hz) | $196$ | $234$ | $262$ | $295$ | $394$ |\n\nThe slope is about $128\\,\\text{m/s}$, so $v = 2 \\cdot 128\\,\\text{m/s} \\approx 256\\,\\text{m/s}$. When the length is halved, the frequency doubles (in these data $196 \\to 394\\,\\text{Hz}$).\n\n**If the result is wrong**\n\n- The app is showing an overtone. The frequency is then about two or three times too large. Pluck the string in the middle and measure again.\n- The length was measured from the wrong point (from your finger, not from the fret).\n- Your finger stretches the string, so the frequency is slightly too large.\n- Noise or other ringing strings disturb the measurement. Damp the other strings.",
+      "criteria": [
+        "I compared the frequencies at different lengths and said how the frequency changed when the vibrating part got shorter.",
+        "I calculated the wave speed from the slope of the line in the $(\\tfrac{1}{L}, f)$ graph.",
+        "I said what could cause an error in my own results."
+      ]
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",

@@ -292,6 +292,20 @@
       ]
     },
     {
+      "id": "oikea-koe",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Rakenna piiri ja mittaa",
+      "optional": true,
+      "prompt": "**Turvallisuus:** Käytä vain $4{,}5\\,\\text{V}$:n paristoa, älä koskaan pistorasiaa. Älä yhdistä pariston napoja suoraan johtimella. Kytke virtamittari aina sarjaan. Jos jokin kuumenee, irrota paristo heti.\n\n**Välineet:** $4{,}5\\,\\text{V}$:n paristo, vastukset $150\\,\\Omega$ ja $330\\,\\Omega$ (vähintään $0{,}25\\,\\text{W}$), kytkentäalusta, johtimet ja yleismittari. Yleismittarilla mitataan jännitettä ja virtaa (tasajännite $20\\,\\text{V}$:n alue, tasavirta $200\\,\\text{mA}$:n alue).\n\n**Tehtävä:** Pitävätkö sarja- ja rinnankytkennän lait paikkansa oikeassa piirissä?\n\n1. Laske ensin virrat ja jännitteet kummassakin kytkennässä. Käytä vastusten nimellisarvoja eli vastuksiin merkittyjä arvoja. Pariston jännite on $4{,}5\\,\\text{V}$.\n2. Kytke vastukset sarjaan. Näytä kytkentä opettajalle ennen kuin liität pariston.\n3. Mittaa pariston napajännite, kummankin vastuksen jännite ja piirin virta.\n4. Irrota paristo ja kytke vastukset rinnan.\n5. Mittaa jännite kummankin vastuksen yli, kummankin haaran virta ja pariston virta.\n6. Vertaa mittauksia laskuihin. Mikä suure on sama kummassakin vastuksessa, ja mikä suure jakautuu vastusten kesken?\n\n**Kirjaa:** kytkentä, $U_1$, $U_2$, $I_1$, $I_2$, $I$ ja pariston napajännite $U$.",
+      "model": "**Esimerkkiaineisto:**\n\n| kytkentä | $U$ (V) | $U_1$ (V) | $U_2$ (V) | $I_1$ (mA) | $I_2$ (mA) | $I$ (mA) |\n|---|---|---|---|---|---|---|\n| sarja | $4{,}47$ | $1{,}40$ | $3{,}07$ | $9{,}3$ | $9{,}3$ | $9{,}3$ |\n| rinnan | $4{,}40$ | $4{,}40$ | $4{,}40$ | $29{,}1$ | $13{,}2$ | $42{,}4$ |\n\nSarjassa virta on sama ja jännitteet lasketaan yhteen: $1{,}40\\,\\text{V} + 3{,}07\\,\\text{V} = 4{,}47\\,\\text{V}$. Rinnankytkennässä jännite on sama ja virrat lasketaan yhteen: $29{,}1\\,\\text{mA} + 13{,}2\\,\\text{mA} = 42{,}3\\,\\text{mA}$. Tämä vastaa mitattua virtaa $42{,}4\\,\\text{mA}$. Kun virrat lasketaan nimellisarvoista, sarjavirta on $9{,}4\\,\\text{mA}$ ja rinnankytkennän virta $43{,}6\\,\\text{mA}$.\n\n**Jos tulos on väärä**\n\n- Virtamittari on kytketty vastuksen rinnalle. Silloin se oikosulkee vastuksen (virta kulkee mittarin kautta vastuksen ohi), ja sulake voi palaa.\n- Mittarin alue tai liitin on väärä (virta mitataan mA-liittimestä).\n- Paristo on heikko: sen jännite pienenee, kun virta kasvaa. Siksi napajännite on rinnankytkennässä pienempi.\n- Vastuksen todellinen arvo eroaa nimellisarvosta muutaman prosentin.",
+      "criteria": [
+        "Vertasin mitattuja virtoja ja jännitteitä nimellisarvoista laskettuihin.",
+        "Näytin mittaustuloksilla, että sarjassa virta on sama ja jännitteet lasketaan yhteen.",
+        "Näytin mittaustuloksilla, että rinnan jännite on sama ja virrat lasketaan yhteen."
+      ]
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",
