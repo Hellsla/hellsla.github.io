@@ -68,7 +68,7 @@ $$
 **Muunnokset:** $0{,}88\,\text{h} = 0{,}88 \cdot 60\,\text{min} \approx 53\,\text{min}$
 **Sijoitus:** $t = \dfrac{42{,}7\,\text{kWh}}{11\,\text{kW}} \approx 3{,}88\,\text{h}$
 **Vastaus:** Lataus kestää noin $3{,}9\,\text{h}$ eli vajaat neljä tuntia (noin $3\,\text{h}\ 50\,\text{min}$).
-**Järkevyys:** $11\,\text{kW}$:n teholla saadaan neljässä tunnissa $44\,\text{kWh}$, mikä on lähellä tarvittavaa energiaa. Yön aikana lataus ehtii hyvin.
+**Järkevyys:** $11\,\text{kW}$:n teholla saadaan neljässä tunnissa $44\,\text{kWh}$, mikä on lähellä tarvittavaa energiaa. Lataus ehtii hyvin valmistua yön aikana.
 
 ### c)
 **Annettu:** $E_\text{verkko} = 42{,}7\,\text{kWh}$, hinta $12\,\text{snt/kWh}$
