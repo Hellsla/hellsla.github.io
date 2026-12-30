@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 212642d491800853
+CONTENT-HASH: a73658ac00fc3a19
+SCOPE: delta added-exercise from 212642d491800853 base 57fb159093e1
 
 ## Blocking
-none
+None.
 
 ## Polish
-- content/fi/FY5/fy5-7/exercises/solutions.md:190 — L3-04 substitutes $p = (t_\text{lepo}/t_\text{rasitus} - 1)\cdot100\,\%$, but the Kaava step ends at the frequency form — add the row $p = \left(\dfrac{t_\text{lepo}}{t_\text{rasitus}} - 1\right)\cdot100\,\%$ after it (since $f = 6/t_6$).
-- content/fi/FY5/fy5-7/exercises/solutions.md:185 — 'levossa lyönti 6 eli kuudennen lyöntivälin loppu' is hard to parse — 'kuuden lyöntivälin kokonaisaika levossa $t_\text{lepo} = 4{,}96\,\text{s}$ ja rasituksen jälkeen ...'.
+- `content/fi/FY5/fy5-7/exercises/solutions.md`, fy5-7-L3-06, 'sama käyrä' is not shown in the solution; after 'Malli on ...' add 'koska kosini saa arvon 1, kun t = 0'.
 
 ## Checked
-- Delta only: L1-08 feedback and model answer tie period to frequency by T = 1/f and repair the 'fixed property' option.
-- L2-07 quotation marks and '0,37 s:n päässä' are correct.
-- L3-04 new expression gives 79,06 %, matching the stored 79,1 %.
+- Delta review: only fy5-7-L3-06.
+- Level 3 is acceptable: the student must reject the sine model, choose the cosine form the lesson teaches and interpret the sign; no other task or the example repeats this.
+- Solution steps are complete: -3.46 cm, position above equilibrium, reasonableness by quarter and half period.
+- Mistake feedback matches real errors: sine model 2.0 cm, sign 3.46 cm, degree mode 4.0 cm.

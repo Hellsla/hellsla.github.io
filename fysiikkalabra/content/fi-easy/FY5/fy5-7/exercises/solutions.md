@@ -217,3 +217,13 @@ Kuvaajassa B peräkkäiset huiput ovat $0{,}50\,\text{s}$:n välein. Huiput ovat
 Kuvaajassa A tasapainoaseman ohitukset ovat $0{,}50\,\text{s}$:n välein, mutta jaksonaika on $1{,}0\,\text{s}$. Siinä puolikas jakso on luettu kokonaiseksi. Kuvaajassa C huippujen ja pohjien etäisyys on $3{,}0\,\text{cm}$, joten amplitudi on vain $1{,}5\,\text{cm}$. Siinä amplitudi on sekoitettu ääriasemien väliseen etäisyyteen $2A$. Kuvaajassa D jaksonaika on $2{,}0\,\text{s}$. Siinä taajuuden lukuarvo on otettu jaksonajaksi.
 
 **Kuvaajan lukeminen:** Jokaisesta kuvaajasta luetaan kahden peräkkäisen huipun välinen aika. Lisäksi luetaan huipun korkeus tasapainoaseman katkoviivasta. Kuvaajat B ja C värähtelevät samaan tahtiin, joten ne erottaa vasta huippujen korkeus.
+
+## fy5-7-L3-06
+**Annettu:** $A = 4{,}0\,\text{cm}$, $T = 1{,}2\,\text{s}$, $t = 0{,}50\,\text{s}$
+**Kysytty:** poikkeama $x$
+**Periaate:** Hetkellä $t = 0$ punnus on ääriasemassa $x = +A$. Sinimallissa $x(0) = 0$, joten se ei sovi. Malli on $x = A \cos\left(\tfrac{2\pi t}{T}\right)$.
+**Kaava:** $$x = A \cos\left(\dfrac{2\pi t}{T}\right)$$
+**Muunnokset:** Yksiköitä ei tarvitse muuntaa. Kulma lasketaan radiaaneina.
+**Sijoitus:** $$\begin{aligned} x &= 4{,}0\,\text{cm} \cdot \cos\left(\tfrac{2\pi \cdot 0{,}50\,\text{s}}{1{,}2\,\text{s}}\right) \\ &= 4{,}0\,\text{cm} \cdot \cos\left(\tfrac{5\pi}{6}\right) \\ &\approx -3{,}5\,\text{cm} \end{aligned}$$
+**Vastaus:** $-3{,}5\,\text{cm}$. Miinusmerkki tarkoittaa, että punnus on tasapainoaseman yläpuolella. Vastauksessa on kaksi merkitsevää numeroa niin kuin lähtötiedoissa.
+**Järkevyys:** Neljännesjakson ($0{,}30\,\text{s}$) jälkeen punnus on ohittanut tasapainoaseman. Puoli jaksoa ($0{,}60\,\text{s}$) ei ole vielä kulunut. Siksi punnus on yläpuolella, lähellä ylintä kohtaa.

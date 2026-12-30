@@ -6,5 +6,9 @@
   {
     "q": "A sled slides on level snow and stops. Where did its kinetic energy go, and was energy conserved?",
     "a": "Friction and air resistance did negative work, and the kinetic energy turned into internal energy of the snow, the runners and the air. The mechanical energy decreased, but the total energy was conserved."
+  },
+  {
+    "q": "A sledder starts from rest at the top of a hill. The sled and the rider have a total mass of $40\\,\\text{kg}$. The start is $5.0\\,\\text{m}$ higher than the foot of the hill, and at the bottom the speed is $8.0\\,\\text{m/s}$. How much work did friction and air resistance do in total? Give the work with its sign.",
+    "a": "By the work–energy principle $mgh + W = \\tfrac{1}{2}mv^2$, so\n\n$$\\begin{aligned} W &= \\tfrac{1}{2}mv^2 - mgh \\\\ &= 1280\\,\\text{J} - 1962\\,\\text{J} \\\\ &\\approx -0.68\\,\\text{kJ} \\end{aligned}$$\n\nThe work is negative because the resistive forces point against the motion. This much mechanical energy turned into internal energy."
   }
 ]

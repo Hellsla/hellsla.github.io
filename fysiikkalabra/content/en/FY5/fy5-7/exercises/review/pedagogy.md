@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 19d92a10eacbfc1b
+CONTENT-HASH: ce9e915ff2029046
+SCOPE: delta added-exercise from 19d92a10eacbfc1b base 57fb159093e1
 
 ## Blocking
-none
+None.
 
 ## Polish
-- content/en/FY5/fy5-7/exercises/solutions.md:74 — after the new sentence, "Nor does it grow" has no clear antecedent — "Nor does the period grow".
-- content/en/FY5/fy5-7/exercises/solutions.md:197 — the percentage jumps from the frequency formula to a ratio of times — add "because f = 6/t_6, f_exercise/f_rest = t_6,rest/t_6,exercise".
+- `content/en/FY5/fy5-7/exercises/solutions.md`, fy5-7-L3-06, the choice of cosine is not explained positively; add 'because the cosine equals 1 at t = 0'.
 
 ## Checked
-- Delta: the new model answer repairs the "period is a fixed property" claim without restating only the answer.
-- Percentage from the time ratio gives 79.06 %, as before.
+- Delta review: only fy5-7-L3-06.
+- Level 3 is acceptable: the student must reject the sine model, choose the cosine form the lesson teaches and interpret the sign; no other task or the example repeats this.
+- Solution steps are complete: -3.46 cm, position above equilibrium, reasonableness by quarter and half period.
+- Mistake feedback matches real errors: sine model 2.0 cm, sign 3.46 cm, degree mode 4.0 cm.
