@@ -1,0 +1,611 @@
+{
+  "level1": [
+    {
+      "id": "ke1-5-L1-01",
+      "level": 1,
+      "text": "Which of the following is a pure substance?",
+      "answer": "copper",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "copper",
+          "feedback": "Correct: copper is an element, and it contains only copper atoms.",
+          "correct": true
+        },
+        {
+          "text": "tap water",
+          "feedback": "Salts and gases are dissolved in tap water, so it is a mixture."
+        },
+        {
+          "text": "coffee",
+          "feedback": "Coffee contains water and substances dissolved in it, so it is a mixture."
+        },
+        {
+          "text": "air",
+          "feedback": "Air contains many gases, so it is a mixture."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L1-02",
+      "level": 1,
+      "text": "Which of the following formulas represents an element?",
+      "answer": "$\\ce{N2}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$\\ce{N2}$",
+          "feedback": "Correct: the molecule has two nitrogen atoms, so only one element.",
+          "correct": true
+        },
+        {
+          "text": "$\\ce{CO2}$",
+          "feedback": "The formula contains carbon and oxygen, so the substance is a compound."
+        },
+        {
+          "text": "$\\ce{NaCl}$",
+          "feedback": "The formula contains sodium and chlorine, so the substance is a compound."
+        },
+        {
+          "text": "$\\ce{CH4}$",
+          "feedback": "The formula contains carbon and hydrogen, so the substance is a compound."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L1-03",
+      "level": 1,
+      "text": "The picture shows a substance as a particle model. The same colour and shape mean the same element. What kind of substance is it?",
+      "answer": "compound",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "compound",
+          "feedback": "Correct: all the molecules are alike, and they contain atoms of two elements.",
+          "correct": true
+        },
+        {
+          "text": "element as molecules",
+          "feedback": "In a molecule of an element all the atoms are alike. Here the molecules have two different particles."
+        },
+        {
+          "text": "mixture of two elements",
+          "feedback": "In a mixture the particles of different elements would be separate. Here they are in the same molecules."
+        },
+        {
+          "text": "element as atoms",
+          "feedback": "Single atoms would appear separately. Here the particles are joined in pairs."
+        }
+      ],
+      "figure": "ke1-5/yhdiste",
+      "kind": [
+        "concept",
+        "model"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L1-04",
+      "level": 1,
+      "text": "The picture shows a sample as a particle model. The same colour and shape mean the same element, and particles drawn attached to each other are in the same molecule. How many different substances are in the sample?",
+      "answer": "$3$",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-5/kolme",
+      "kind": [
+        "concept",
+        "data"
+      ],
+      "core": true,
+      "choices": [
+        {
+          "text": "$3$",
+          "correct": true,
+          "feedback": "Correct: the single circles, the pairs of squares and the molecules of a circle and a square are three different substances."
+        },
+        {
+          "text": "$2$",
+          "feedback": "There are two elements, but the question asks about substances. Compare the single particles, the pairs and the molecules made of two different particles. Which of them are different substances?"
+        },
+        {
+          "text": "$5$",
+          "feedback": "Molecules that are alike belong to the same substance. Their number is not counted."
+        },
+        {
+          "text": "$4$",
+          "feedback": "Do not count elements but substances: how many different types of particle or molecule do you see?"
+        }
+      ],
+      "hints": [
+        "Particles or molecules that are alike are the same substance. Count the number of different kinds."
+      ]
+    },
+    {
+      "id": "ke1-5-L1-05",
+      "level": 1,
+      "text": "Which of the following mixtures is heterogeneous?",
+      "answer": "mixture of sand and water",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "mixture of sand and water",
+          "feedback": "Correct: the grains of sand can be told apart from the water by eye.",
+          "correct": true
+        },
+        {
+          "text": "salt water",
+          "feedback": "The salt has dissolved in the water, and the composition is the same everywhere."
+        },
+        {
+          "text": "sugar water",
+          "feedback": "The sugar has dissolved in the water. The mixture is homogeneous."
+        },
+        {
+          "text": "mixture of vinegar and water",
+          "feedback": "Vinegar and water mix evenly, so the mixture is homogeneous."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L1-06",
+      "level": 1,
+      "text": "A spoonful of sugar is stirred into a glass of water until the sugar has dissolved. What is the solvent?",
+      "answer": "water",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "water",
+          "feedback": "Correct: the sugar dissolves in water, and there is more water than anything else.",
+          "correct": true
+        },
+        {
+          "text": "sugar",
+          "feedback": "Sugar is the solute, because it dissolves in water."
+        },
+        {
+          "text": "sugar water",
+          "feedback": "Sugar water is the whole solution, not the solvent."
+        },
+        {
+          "text": "glass",
+          "feedback": "The glass is the container. It is not part of the solution."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L1-07",
+      "level": 1,
+      "text": "Two liquids that do not dissolve in each other have been mixed in a container. The picture also shows a magnification of the mixture. What kind of mixture is shown?",
+      "answer": "emulsion",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "emulsion",
+          "feedback": "Correct: the liquid contains small droplets of another liquid.",
+          "correct": true
+        },
+        {
+          "text": "suspension",
+          "feedback": "A suspension would have solid grains. The droplets in the picture are liquid."
+        },
+        {
+          "text": "solution",
+          "feedback": "The parts of a solution cannot be told apart even in a magnification. In the picture the droplets can be seen."
+        },
+        {
+          "text": "compound",
+          "feedback": "A compound is not a mixture. Here two liquids have only been mixed."
+        }
+      ],
+      "figure": "ke1-5/emulsio",
+      "kind": [
+        "concept",
+        "model"
+      ]
+    },
+    {
+      "id": "ke1-5-L1-08",
+      "level": 1,
+      "text": "Bronze is a uniform (homogeneous) alloy of copper and tin. Which box in the picture does bronze belong to?",
+      "answer": "box $3$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "box $3$",
+          "feedback": "Correct: bronze contains two substances, and the composition is the same everywhere.",
+          "correct": true
+        },
+        {
+          "text": "box $1$",
+          "feedback": "Box $1$ holds an element. Bronze contains copper and tin, so two substances."
+        },
+        {
+          "text": "box $2$",
+          "feedback": "Box $2$ holds a compound. Bronze is a mixture because its composition can vary."
+        },
+        {
+          "text": "box $4$",
+          "feedback": "In the mixture of box $4$ the composition varies from place to place. Bronze is a homogeneous mixture."
+        }
+      ],
+      "figure": "ke1-5/puu",
+      "kind": [
+        "model",
+        "concept"
+      ]
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-5-L2-01",
+      "level": 2,
+      "text": "The picture shows the cooling curve of a clear liquid. At what temperature does the liquid freeze?",
+      "answer": 31,
+      "unit": "°C",
+      "tolerance": 0.03,
+      "figure": "ke1-5/tkayra",
+      "kind": [
+        "graph",
+        "data"
+      ],
+      "core": true,
+      "reason_prompt": "What in the curve suggests that the liquid is a pure substance?",
+      "reasons": [
+        {
+          "text": "The temperature stays constant during the whole freezing.",
+          "feedback": "Correct. A pure substance freezes at a definite temperature.",
+          "correct": true
+        },
+        {
+          "text": "The temperature falls quickly right at the start of the measurement.",
+          "feedback": "Cooling at the start appears in all samples. It says nothing about purity."
+        },
+        {
+          "text": "The liquid keeps cooling after freezing too.",
+          "feedback": "A solid also cools after freezing, whether it is pure or a mixture."
+        }
+      ]
+    },
+    {
+      "id": "ke1-5-L2-02",
+      "level": 2,
+      "text": "According to the literature, the melting point of the pure substance X is $122\\,{}^\\circ\\text{C}$. The table gives the melting ranges of three samples. Which sample is probably the purest?",
+      "answer": "sample 2",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "sample 2",
+          "feedback": "Correct: the melting range is the narrowest and closest to the literature value.",
+          "correct": true
+        },
+        {
+          "text": "sample 1",
+          "feedback": "The melting range of sample $1$ is wide and starts farthest from $122\\,{}^\\circ\\text{C}$."
+        },
+        {
+          "text": "sample 3",
+          "feedback": "The range of sample $3$ is wider and lower than that of sample $2$."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "core": true,
+      "data": {
+        "caption": "Melting ranges of the samples",
+        "columns": [
+          "Sample",
+          "Melting starts (°C)",
+          "Melting ends (°C)"
+        ],
+        "rows": [
+          [
+            "1",
+            "115",
+            "119"
+          ],
+          [
+            "2",
+            "121",
+            "122"
+          ],
+          [
+            "3",
+            "118",
+            "121"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-5-L2-03",
+      "level": 2,
+      "text": "In sample A, separate reddish-brown and yellow grains can be seen with a magnifying glass. Sample B is a black substance that is the same everywhere. Each contains only copper and sulfur. Which sample can be a compound?",
+      "answer": "sample B, because its properties differ from those of copper and sulfur",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "sample B, because its properties differ from those of copper and sulfur",
+          "feedback": "Correct. In a compound the elements' own properties, such as colour, are not kept. Appearance alone does not prove it yet.",
+          "correct": true
+        },
+        {
+          "text": "sample A, because copper and sulfur can be seen separately in it",
+          "feedback": "When the substances can be seen separately, they have kept their properties. Sample A is a mixture."
+        },
+        {
+          "text": "both, because they contain the same elements",
+          "feedback": "The same elements can form a mixture or a compound."
+        }
+      ],
+      "kind": [
+        "reasoning",
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L2-04",
+      "level": 2,
+      "text": "The list of ingredients of a sports drink is: water, glucose, sodium chloride and citric acid. Is the drink a pure substance?",
+      "answer": "No, because several substances are dissolved in the water.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "No, because several substances are dissolved in the water.",
+          "feedback": "Correct. The list contains several substances, so the drink is a mixture.",
+          "correct": true
+        },
+        {
+          "text": "Yes, because all the ingredients are edible and safe.",
+          "feedback": "Safety does not make a substance pure. In chemistry a pure substance is one substance."
+        },
+        {
+          "text": "Yes, because the drink looks the same everywhere.",
+          "feedback": "A homogeneous mixture looks the same too. There are still several substances."
+        }
+      ],
+      "kind": [
+        "data",
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L2-05",
+      "level": 2,
+      "text": "A student drew a picture and titled it “pure water”. What is wrong with the picture?",
+      "answer": "A water molecule contains both hydrogen and oxygen, but in the drawing they are in different molecules.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A water molecule contains both hydrogen and oxygen, but in the drawing they are in different molecules.",
+          "feedback": "Correct. The drawing shows a mixture of hydrogen and oxygen. In water every molecule has two hydrogen atoms and one oxygen atom.",
+          "correct": true
+        },
+        {
+          "text": "Water is a liquid, so the molecules should be packed tightly in rows in the drawing.",
+          "feedback": "The arrangement of particles does not tell what substance they are. Here the fault is in the structure of the molecules."
+        },
+        {
+          "text": "The hydrogen particles should be drawn as circles and the oxygen particles as squares.",
+          "feedback": "The choice of shapes is only a convention. The key tells what each shape means."
+        }
+      ],
+      "figure": "ke1-5/vesi",
+      "kind": [
+        "error",
+        "model"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-5-L2-06",
+      "level": 2,
+      "text": "Two samples, P and Q, were cooled in the same way. Solid was first seen in both samples at $2.0\\,\\text{min}$. Which sample is probably a mixture?",
+      "answer": "sample Q",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "sample Q",
+          "feedback": "Correct: the temperature falls during freezing.",
+          "correct": true
+        },
+        {
+          "text": "sample P",
+          "feedback": "The temperature of P stays the same during freezing, which suggests a pure substance."
+        },
+        {
+          "text": "neither",
+          "feedback": "The temperature of sample Q changes during freezing, which suggests a mixture."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "core": true,
+      "data": {
+        "caption": "Temperatures of the samples",
+        "columns": [
+          "Time (min)",
+          "Sample P (°C)",
+          "Sample Q (°C)"
+        ],
+        "rows": [
+          [
+            "0.0",
+            "14",
+            "14"
+          ],
+          [
+            "1.0",
+            "9",
+            "8"
+          ],
+          [
+            "2.0",
+            "5",
+            "4"
+          ],
+          [
+            "3.0",
+            "5",
+            "3"
+          ],
+          [
+            "4.0",
+            "5",
+            "2"
+          ],
+          [
+            "5.0",
+            "5",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-5-L2-07",
+      "level": 2,
+      "text": "Two bottled waters, X and Y, were evaporated to dryness. The table gives the sample volume and the mass of the solid left behind. Which water has more dissolved solid per litre, and is either water a pure substance?",
+      "answer": "Water X, and neither water is a pure substance.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Water X, and neither water is a pure substance.",
+          "feedback": "Correct. Water X would leave more substance per litre, and something is left from both waters, so both are mixtures.",
+          "correct": true
+        },
+        {
+          "text": "Water Y, and neither water is a pure substance.",
+          "feedback": "Sample Y left more substance, but its volume was twice as large. Compare the masses for the same volume."
+        },
+        {
+          "text": "Water X, but water Y is still a pure substance.",
+          "feedback": "Solid was left from water Y too, so it contains other substances besides water. Even a small amount makes the water a mixture."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "core": true,
+      "data": {
+        "caption": "Evaporation results",
+        "columns": [
+          "Water",
+          "Volume (ml)",
+          "Mass of residue (g)"
+        ],
+        "rows": [
+          [
+            "X",
+            "250",
+            "0.080"
+          ],
+          [
+            "Y",
+            "500",
+            "0.12"
+          ]
+        ]
+      }
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-5-L3-01",
+      "level": 3,
+      "text": "A bottle holds a clear liquid that is either distilled water or dilute salt water. Design an experiment to find out which it is. The liquid is not tasted.",
+      "answer": "Cool a sample, measure the temperature over time and compare the freezing.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "experiment",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-5-L3-02",
+      "level": 3,
+      "text": "A student heated a clear liquid and got the curve in the picture. The student concluded that the liquid is a pure substance because it boiled. Is the conclusion correct? Justify your answer and name one thing that can affect the result of the measurement.",
+      "answer": "No: the temperature rises during boiling, which suggests a mixture.",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-5/kiehuminen",
+      "kind": [
+        "graph",
+        "error"
+      ]
+    },
+    {
+      "id": "ke1-5-L3-03",
+      "level": 3,
+      "text": "The picture shows the cooling curve of a molten substance. Explain why the temperature briefly drops below the flat part, and estimate the freezing point of the substance.",
+      "answer": "The liquid supercools, and the freezing point is about $44\\,{}^\\circ\\text{C}$.",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-5/alijaahtyminen",
+      "kind": [
+        "graph",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-5-L3-04",
+      "level": 3,
+      "text": "A student claims that air is a compound because it looks the same everywhere. Refute the claim with two arguments.",
+      "answer": "The composition of air can vary, and its gases keep their own properties, so air is a mixture.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "error",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-5-L3-05",
+      "level": 3,
+      "text": "A gold ring is $14$-carat gold. Pure gold is $24$ carats, and in $14$-carat gold $14$ parts out of $24$ are gold and the rest are other metals, such as silver and copper. Is the material of the ring a pure substance, a compound or a mixture? Justify your answer. Why does the ring probably not melt at one exact temperature?",
+      "answer": "It is a homogeneous alloy, so it usually melts over a temperature range.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "data"
+      ]
+    }
+  ]
+}

@@ -278,7 +278,9 @@ LINES = {"H": ((410, VIOLET), (434, VIOLET), (486, COLD), (656, HOT)),
 
 def t_spektri():
     f = Fig("ke13-spektri", 372, "Viivaspektrit piirroksena (viivojen paikat pyöristetty): vedyn, heliumin ja natriumin spektrit sekä näytteen X "
-            "spektri. Näytteessä X näkyvät viivat kohdissa 410, 434, 486, 589 ja 656 nanometriä.")
+            "spektri. Näytteessä X näkyvät viivat kohdissa 410, 434, 486, 589 ja 656 nanometriä. "
+            "Vedyn viivat ovat kohdissa 410, 434, 486 ja 656 nanometriä, heliumin kohdissa 447, 502, 588 ja 668 nanometriä ja natriumin "
+            "kohdassa 589 nanometriä.")
     sx = lambda lam: 130 + (lam - 400) / 300 * 420
     rows = (("H", LINES["H"]), ("He", LINES["He"]), ("Na", LINES["Na"]), ("X", LINES["H"] + LINES["Na"]))
     for i, (name, lines) in enumerate(rows):

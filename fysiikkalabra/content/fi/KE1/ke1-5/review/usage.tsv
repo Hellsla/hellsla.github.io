@@ -1,0 +1,10 @@
+date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
+2026-12-30T15:41Z	ke1-5	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	2	271299	12	5363	175749	90175	91017	5	3783	12		0.5933	transcript	3c819007326a
+2026-12-30T15:41Z	ke1-5	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	635648	12	12355	485025	138256	138872	6	2621	41		0.5662	transcript	a102eeb9db35
+2026-12-30T15:41Z	ke1-5	KE1	developer	develop	claude-sonnet-5-6	medium	fix	1	1580730	28	22980	1393680	164042	174774	13	3375	24		0.9187	transcript	04e72f69c9e7
+2026-12-30T15:41Z	ke1-5	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	2	1244089	26	8583	1086223	149257	150025	12	3827	24		0.6763	transcript	8b3c6343daaa
+2026-12-30T15:41Z	ke1-5	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	7084580	64	80953	6413654	589909	315997	32	1625	55		3.5672	transcript	b1d23d850c91
+2026-12-30T15:41Z	ke1-5	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	707307	12	12833	541897	152565	153665	6	2733	13		1.1279	transcript	cd53eaed3ead
+2026-12-30T15:41Z	ke1-5	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	744475	20	12414	612560	119481	120233	9	2636	18		0.5454	transcript	ffdfd0709674
+2026-12-30T15:41Z	ke1-5	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	2	691437	22	5335	588794	97286	97593	10	3803	19		0.4144	transcript	cf95fe28abbd
+2026-12-30T15:41Z	ke1-5	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	2	9129064	89	25412	8885999	217564	278712	41	4437	45		2.9018	transcript	1be9600e34a4
