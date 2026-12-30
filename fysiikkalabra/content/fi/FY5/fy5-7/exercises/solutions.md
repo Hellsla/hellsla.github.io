@@ -52,7 +52,7 @@
 ## fy5-7-L1-06
 **Kysytty:** kumpi punnus tekee enemmän värähdyksiä sekunnissa, kun toisesta tunnetaan jaksonaika ja toisesta taajuus.
 **Periaate:** Värähdysten määrä sekunnissa on taajuus. Jaksonaika ja taajuus ovat toistensa käänteislukuja $f = \tfrac{1}{T}$, joten ne ovat eri suureita eri yksiköissä, eikä niiden lukuarvoja voi verrata suoraan. Vertailua varten kummastakin lasketaan taajuus.
-**Mallivastaus:** Punnuksen, jonka jaksonaika on $0{,}25\,\text{s}$, taajuus on $\tfrac{1}{0{,}25\,\text{s}} = 4{,}0\,\text{Hz}$. Se on suurempi kuin toisen punnuksen taajuus $3{,}0\,\text{Hz}$, joten jaksonajaltaan tunnettu punnus A tekee neljä värähdystä sekunnissa ja punnus B kolme.
+**Mallivastaus:** Punnuksen, jonka jaksonaika on $0{,}25\,\text{s}$, taajuus on $\tfrac{1}{0{,}25\,\text{s}} = 4{,}0\,\text{Hz}$. Se on suurempi kuin toisen punnuksen taajuus $3{,}0\,\text{Hz}$, joten punnus A, jonka jaksonaika tunnetaan, tekee neljä värähdystä sekunnissa ja punnus B kolme.
 
 Lukuarvojen suoraan vertaaminen ($3{,}0$ suurempi kuin $0{,}25$) on virhe, koska ne ovat eri suureita. Myös päätelmä, että pidempi jaksonaika tarkoittaisi nopeampaa värähtelyä, on väärä: pidempi jakso tarkoittaa harvempia värähdyksiä. Jaksonaikoina vertailu olisi $0{,}25\,\text{s}$ ja $\tfrac{1}{3{,}0}\,\text{s} = 0{,}33\,\text{s}$, ja lyhyempi jakso kuuluu nopeammalle värähtelijälle.
 
@@ -71,7 +71,7 @@ Lukuarvojen suoraan vertaaminen ($3{,}0$ suurempi kuin $0{,}25$) on virhe, koska
 **Periaate:** Taajuus ja jaksonaika ovat toistensa käänteislukuja $f = \tfrac{1}{T}$. Kun taajuus kasvaa, aikaa yhtä värähdystä kohti jää vähemmän, joten jaksonaika pienenee samassa suhteessa. Oppilas piti suureita verrannollisina, vaikka toinen on toisen käänteisluku.
 **Mallivastaus:** Jos taajuus kaksinkertaistuu, esimerkiksi $2{,}0\,\text{Hz}$:stä $4{,}0\,\text{Hz}$:iin, jaksonaika puolittuu $0{,}50\,\text{s}$:sta $0{,}25\,\text{s}$:iin, koska $T = \tfrac{1}{f}$. Oppilaan väite on väärin: nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa.
 
-Jos taajuus muuttuu, jaksonaika muuttuu aina sen mukana, koska ne ovat toistensa käänteislukuja: ne eivät voi muuttua toisistaan riippumatta. Se ei myöskään kasva sillä perusteella, että värähdyksiä on enemmän, koska jaksonaika on yhden värähdyksen kesto eikä kaikkien yhteenlaskettu aika.
+Jos taajuus muuttuu, jaksonaika muuttuu aina sen mukana, koska ne ovat toistensa käänteislukuja: ne eivät voi muuttua toisistaan riippumatta. Jaksonaika ei myöskään kasva siksi, että värähdyksiä on enemmän: se on yhden värähdyksen kesto eikä kaikkien yhteenlaskettu aika.
 
 ## fy5-7-L2-01
 **Annettu:** kuvaaja vaunun poikkeamasta $x$ ajan $t$ funktiona sinimallin mukaan, aika $t = 0{,}10\,\text{s}$
@@ -134,18 +134,18 @@ Jos taajuus muuttuu, jaksonaika muuttuu aina sen mukana, koska ne ovat toistensa
 **Sijoitus:** Aikojen summa on $75{,}5\,\text{s}$, joten $t_{\text{ka}} = \dfrac{75{,}5\,\text{s}}{5} = 15{,}1\,\text{s}$ ja $T = \dfrac{15{,}1\,\text{s}}{10} = 1{,}51\,\text{s}$
 **Vastaus:** a) $1{,}51\,\text{s}$, kolme merkitsevää numeroa kuten mittausajoissa. Kohta b): mittausten vaihteluväli on $15{,}4\,\text{s} - 14{,}8\,\text{s} = 0{,}6\,\text{s}$, joten hajonnan arvio on sen puolikas $0{,}3\,\text{s}$ kymmenelle heilahdukselle. Jaksonajalle se on $\tfrac{0{,}3\,\text{s}}{10} = 0{,}03\,\text{s}$, eli $T \approx 1{,}51\,\text{s} \pm 0{,}03\,\text{s}$.
 
-Käsin ajanotossa virhe on samaa suuruusluokkaa riippumatta heilahdusten määrästä, mutta kymmenen heilahduksen aika jaetaan kymmenellä, joten virhe jaksonajassa pienenee kymmenesosaan. Yhden heilahduksen ajanotossa sama $0{,}3\,\text{s}$ olisi lähes viidesosa jaksonajasta.
+Kun aika otetaan käsin, virhe on samaa suuruusluokkaa riippumatta heilahdusten määrästä, mutta kymmenen heilahduksen aika jaetaan kymmenellä, joten virhe jaksonajassa pienenee kymmenesosaan. Yhden heilahduksen ajanotossa sama $0{,}3\,\text{s}$ olisi lähes viidesosa jaksonajasta.
 **Järkevyys:** Jaksonaika $1{,}51\,\text{s}$ on lähellä jokaista yksittäistä mittausta jaettuna kymmenellä ($1{,}48\,\text{s}$ … $1{,}54\,\text{s}$), ja heilurin tavallinen jaksonaika on muutama sekunti tai alle, joten tulos on uskottava.
 
 
 ## fy5-7-L2-07
 **Annettu:** tasapainoaseman ohitukset hetkinä $0{,}00\,\text{s}$ (ylös), $0{,}37\,\text{s}$ (alas), $0{,}75\,\text{s}$ (ylös), $1{,}12\,\text{s}$ (alas) ja $1{,}49\,\text{s}$ (ylös); oppilaan tulos $T = 0{,}37\,\text{s}$
 **Kysytty:** oppilaan virhe ja oikea taajuus $f$ hertseinä
-**Periaate:** Jaksonaika on aika, jonka kuluttua kappale on samassa paikassa ja liikkuu samaan suuntaan. Peräkkäisissä ohituksissa suunta vaihtuu (taulukossa ylös ja alas vuorotellen), joten niiden väli on vain puoli jaksoa. Täysi jakso mitataan saman suuntaisten ohitusten väliltä.
+**Periaate:** Jaksonaika on aika, jonka kuluttua kappale on samassa paikassa ja liikkuu samaan suuntaan. Peräkkäisissä ohituksissa suunta vaihtuu (taulukossa ylös ja alas vuorotellen), joten niiden väli on vain puoli jaksoa. Täysi jakso mitataan samansuuntaisten ohitusten väliltä.
 **Kuvaajan lukeminen:** Taulukosta valitaan vain ylöspäin tapahtuvat ohitukset hetkinä $0{,}00\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}49\,\text{s}$; ensimmäisen ja viimeisen väliin mahtuu kaksi täyttä jaksoa.
 **Kaava:** $$\begin{aligned} t_5 - t_1 &= 2T \\ T &= \dfrac{t_5 - t_1}{2} \\ f &= \dfrac{1}{T} \end{aligned}$$
 **Muunnokset:** Ei tarvita: ajat ovat sekunteina.
-**Sijoitus:** Ylöspäin ohitukset ovat hetkinä $t_1 = 0{,}00\,\text{s}$, $t_3 = 0{,}75\,\text{s}$ ja $t_5 = 1{,}49\,\text{s}$, ja niiden välillä on kaksi jaksoa. $T = \dfrac{1{,}49\,\text{s} - 0{,}00\,\text{s}}{2} = 0{,}745\,\text{s}$ ja $f = \dfrac{1}{0{,}745\,\text{s}} = 1{,}342\,\text{Hz}$
+**Sijoitus:** Ohitukset ylöspäin tapahtuvat hetkillä $t_1 = 0{,}00\,\text{s}$, $t_3 = 0{,}75\,\text{s}$ ja $t_5 = 1{,}49\,\text{s}$, ja niiden välillä on kaksi jaksoa. $T = \dfrac{1{,}49\,\text{s} - 0{,}00\,\text{s}}{2} = 0{,}745\,\text{s}$ ja $f = \dfrac{1}{0{,}745\,\text{s}} = 1{,}342\,\text{Hz}$
 **Vastaus:** $1{,}34\,\text{Hz}$, kolme merkitsevää numeroa kuten taulukon ajoissa. Oppilas käytti puolta jaksoa jaksonaikana, joten hänen taajuutensa oli kaksinkertainen.
 **Järkevyys:** Peräkkäisten ohitusten välit ovat $0{,}37\,\text{s}$, $0{,}38\,\text{s}$, $0{,}37\,\text{s}$ ja $0{,}37\,\text{s}$, kaikki noin puolet arvosta $0{,}745\,\text{s}$. Oikea jaksonaika on siis kaksi kertaa oppilaan luku, ja oikea taajuus on likimain puolet oppilaan taajuudesta $2{,}7\,\text{Hz}$.
 
@@ -164,7 +164,7 @@ Suorakulmaisessa kolmiossa, jonka kulma on $30^\circ$, vastainen kateetti on puo
 ## fy5-7-L3-02
 **Annettu:** napin etäisyys akselista $r = 15\,\text{cm}$, pyörimistaajuus $45\,\tfrac{1}{\text{min}}$, aika keskikohdan ohituksesta $t = 0{,}20\,\text{s}$
 **Kysytty:** varjon etäisyys $x$ liikkeen keskikohdasta senttimetreinä
-**Periaate:** Nappi on tasaisessa ympyräliikkeessä, ja vaakasuora valo heittää seinälle sen korkeuden akselin tasosta. Ympyräliikkeen pisteen korkeus värähtelee sinimuotoisesti: amplitudi on ympyrän säde ja taajuus on pyörimistaajuus. Valo tulee kaukaa ja on yhdensuuntaista, joten varjo on yhtä suuri kuin napin korkeus akselin tasosta. Aika lasketaan keskikohdan ohituksesta ylöspäin, joten käytetään sinimallia.
+**Periaate:** Nappi on tasaisessa ympyräliikkeessä, ja vaakasuorassa valossa napin varjo osuu seinällä samalle korkeudelle kuin nappi. Ympyräliikkeen pisteen korkeus värähtelee sinimuotoisesti: amplitudi on ympyrän säde ja taajuus on pyörimistaajuus. Valo tulee kaukaa ja on yhdensuuntaista, joten varjon etäisyys keskikohdasta on yhtä suuri kuin napin korkeus akselin tasosta. Aika lasketaan keskikohdan ohituksesta ylöspäin, joten käytetään sinimallia.
 **Kaava:** $$\begin{aligned} x &= A \sin(2\pi f t) \\ A &= r \\ x &= r \sin(2\pi f t) \end{aligned}$$
 **Muunnokset:** $f = 45\,\tfrac{1}{\text{min}} = \dfrac{45}{60\,\text{s}} = 0{,}75\,\text{Hz}$
 **Sijoitus:** $x = 15\,\text{cm} \cdot \sin(2\pi \cdot 0{,}75\,\text{Hz} \cdot 0{,}20\,\text{s}) = 15\,\text{cm} \cdot \sin 0{,}9425 = 15\,\text{cm} \cdot 0{,}8090 = 12{,}14\,\text{cm}$
@@ -199,7 +199,7 @@ Suorakulmaisessa kolmiossa, jonka kulma on $30^\circ$, vastainen kateetti on puo
 **Kaava:** $$\begin{aligned} d_{\max} &= D + A \\ d_{\min} &= D - A \\ D &= \dfrac{d_{\max} + d_{\min}}{2} \\ A &= \dfrac{d_{\max} - d_{\min}}{2} \\ d &= D + A \sin\left(\dfrac{2\pi t}{T}\right) \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyydet ovat senttimetreinä ja ajat sekunteina. Laskin on radiaanitilassa.
 **Sijoitus:** $D = \dfrac{46{,}0\,\text{cm} + 34{,}0\,\text{cm}}{2} = 40{,}0\,\text{cm}$ ja $A = \dfrac{46{,}0\,\text{cm} - 34{,}0\,\text{cm}}{2} = 6{,}0\,\text{cm}$. Hetkellä $5{,}0\,\text{s}$ sinin argumentti on $19{,}63$, ja $d = 40{,}0\,\text{cm} + 6{,}0\,\text{cm} \cdot \sin 19{,}63 = 40{,}0\,\text{cm} + 6{,}0\,\text{cm} \cdot 0{,}7071 = 44{,}24\,\text{cm}$
-**Vastaus:** $44\,\text{cm}$, kaksi merkitsevää numeroa, koska jaksonaika $1{,}6\,\text{s}$ on luettu taulukosta $0{,}2\,\text{s}$:n välein ja ennuste on ekstrapolointia. $D$ kelpaa sekä $40{,}0\,\text{cm}$ että $40{,}1\,\text{cm}$.
+**Vastaus:** $44\,\text{cm}$, kaksi merkitsevää numeroa, koska jaksonaika $1{,}6\,\text{s}$ on luettu taulukosta, jossa ajat ovat $0{,}2\,\text{s}$:n välein, ja ennuste on ekstrapolointia. $D$:n arvoksi kelpaa sekä $40{,}0\,\text{cm}$ että $40{,}1\,\text{cm}$.
 **Järkevyys:** Aika $5{,}0\,\text{s}$ on $3{,}125$ jaksoa eli kolme täyttä jaksoa ja $45\,{}^\circ$, ja $\sin 45\,{}^\circ = 0{,}7071$. Kohta c): ennuste ulottuu yli kaksi jaksoa ($3{,}4\,\text{s}$) mittausalueen ohi, joten jaksonajan virhe kertautuu: jaksonajalla $1{,}62\,\text{s}$ ennuste olisi $43{,}1\,\text{cm}$.
 
 ## fy5-7-L1-09

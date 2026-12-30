@@ -32,7 +32,7 @@
 **Muunnokset:** $r = 42\,164\,\text{km} = 4{,}2164 \cdot 10^{7}\,\text{m}$
 **Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $a_\text{n} = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(4{,}2164 \cdot 10^{7}\,\text{m})^2} = 0{,}2241\,\text{m/s}^2$
 **Vastaus:** $0{,}224\,\text{m/s}^2$, kolme merkitsevää numeroa kuten Maan massassa.
-**Järkevyys:** Satelliitti on noin $6{,}6$ kertaa kauempana Maan keskipisteestä kuin maanpinta, joten kiihtyvyys on noin $\tfrac{9{,}81\,\text{m/s}^2}{6{,}6^2} \approx 0{,}23\,\text{m/s}^2$. Yksikkö: $\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \tfrac{\text{kg}}{\text{m}^2} = \tfrac{\text{N}}{\text{kg}} = \text{m/s}^2$.
+**Järkevyys:** Satelliitti on noin $6{,}6$ kertaa niin kaukana Maan keskipisteestä kuin maanpinta, joten kiihtyvyys on noin $\tfrac{9{,}81\,\text{m/s}^2}{6{,}6^2} \approx 0{,}23\,\text{m/s}^2$. Yksikkö: $\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \tfrac{\text{kg}}{\text{m}^2} = \tfrac{\text{N}}{\text{kg}} = \text{m/s}^2$.
 
 ## fy5-6-L1-04
 **Annettu:** radan säde $r = 384\,400\,\text{km}$, kiertoaika $T = 27{,}3\,\text{d}$
@@ -42,7 +42,7 @@
 **Muunnokset:** $r = 384\,400\,\text{km} = 3{,}844 \cdot 10^{8}\,\text{m}$, $T = 27{,}3 \cdot 24 \cdot 3600\,\text{s} = 2{,}3587 \cdot 10^{6}\,\text{s}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $v = \dfrac{2\pi \cdot 3{,}844 \cdot 10^{8}\,\text{m}}{2{,}3587 \cdot 10^{6}\,\text{s}} = 1024\,\text{m/s} = 1{,}024\,\text{km/s}$
 **Vastaus:** $1{,}02\,\text{km/s}$, kolme merkitsevää numeroa kuten kiertoajassa $27{,}3\,\text{d}$.
-**Järkevyys:** Kuu on noin $57$ kertaa kauempana kuin ISS ($384\,400 : 6790 \approx 57$), joten ympyrämallin mukaan sen nopeuden pitäisi olla noin $\tfrac{1}{\sqrt{57}} \approx \tfrac{1}{7{,}5}$ ISS:n nopeudesta $7{,}66\,\text{km/s}$, eli noin $1{,}0\,\text{km/s}$.
+**Järkevyys:** Kuu on noin $57$ kertaa niin kaukana Maan keskipisteestä kuin ISS ($384\,400 : 6790 \approx 57$), joten ympyrämallin mukaan sen nopeuden pitäisi olla noin $\tfrac{1}{\sqrt{57}} \approx \tfrac{1}{7{,}5}$ ISS:n nopeudesta $7{,}66\,\text{km/s}$, eli noin $1{,}0\,\text{km/s}$.
 
 ## fy5-6-L1-05
 **Annettu:** radan säde $r = 1847\,\text{km}$, Kuun massa $M = 7{,}35 \cdot 10^{22}\,\text{kg}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
@@ -130,7 +130,7 @@
 <svg data-fig="fy5-6/voima-maa-asema"></svg>
 
 **Kaava:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \\ \Delta v &= v_2 - v_1 \\ v_1 &= \sqrt{\dfrac{\gamma M}{R + h_1}} \\ v_2 &= \sqrt{\dfrac{\gamma M}{R + h_2}} \end{aligned}$$
-**Muunnokset:** $r_1 = 6771\,\text{km} = 6{,}771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6{,}769 \cdot 10^{6}\,\text{m}$, ja $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Kaksi nopeutta on lähes yhtä suuria ja niiden erotus on vain noin yksi metri sekunnissa, joten välituloksia ei pyöristetä ennen vähennystä: nopeudet lasketaan kolmen desimaalin tarkkuudella ja vähennetään vasta sitten.
+**Muunnokset:** $r_1 = 6771\,\text{km} = 6{,}771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6{,}769 \cdot 10^{6}\,\text{m}$, ja $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Nopeudet ovat lähes yhtä suuret, ja niiden erotus on vain noin yksi metri sekunnissa, joten välituloksia ei pyöristetä ennen vähennystä: nopeudet lasketaan kolmen desimaalin tarkkuudella ja vähennetään vasta sitten.
 **Sijoitus:** $v_1 = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6{,}771 \cdot 10^{6}\,\text{m}}} = 7671{,}033\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6{,}769 \cdot 10^{6}\,\text{m}}} = 7672{,}166\,\text{m/s}$, joten $\Delta v = 7672{,}166\,\text{m/s} - 7671{,}033\,\text{m/s} = 1{,}133\,\text{m/s}$
 **Vastaus:** Ratanopeus kasvaa noin $1{,}13\,\text{m/s}$. Kolme merkitsevää numeroa kuten Maan massassa $5{,}97 \cdot 10^{24}\,\text{kg}$: korkeudet käsitellään tässä mallin tarkkoina arvoina, koska tehtävä ei anna niille mittausepävarmuutta. Kilometrin tarkkuudella mitattujen korkeuksien erotuksessa $2\,\text{km}$ olisi vain yksi merkitsevä numero, ja tulos olisi noin $1\,\text{m/s}$.
 **Järkevyys:** Säde pienenee vain $2\,\text{km}$ eli noin $0{,}03\,\%$, joten nopeuden muutos on pieni: $1{,}13\,\text{m/s}$ on noin $0{,}015\,\%$ nopeudesta $7671\,\text{m/s}$, mikä sopii niin pieneen säteen muutokseen. Etumerkki on positiivinen, vaikka ilma jarruttaa: rata madaltuu, ja alempana gravitaatio vaatii suuremman nopeuden.
@@ -146,14 +146,14 @@
 **Muunnokset:** $R = 6371\,\text{km} = 6{,}371 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $T = 2\pi\sqrt{\dfrac{(6{,}371 \cdot 10^{6}\,\text{m})^3}{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}} = 5062\,\text{s} = 5062 : 60\,\text{min} = 84{,}36\,\text{min}$
 **Vastaus:** noin $84{,}4\,\text{min}$, kolme merkitsevää numeroa kuten Maan massassa.
-**Järkevyys:** Tämä on maanpinnan tasolla kiertävän satelliitin kiertoaika, ja ISS kiertää vain vähän ylempänä $92{,}8\,\text{min}$:ssa, joten tulos on oikeaa suuruusluokkaa ja hieman lyhyempi kuten pitää. Todellinen pyörähdysaika, noin $24\,\text{h}$, on noin $17$ kertaa pidempi, joten painottomuudesta ollaan kaukana.
+**Järkevyys:** Tämä on maanpinnan tasolla kiertävän satelliitin kiertoaika, ja ISS kiertää vain vähän ylempänä $92{,}8\,\text{min}$:ssa, joten tulos on oikeaa suuruusluokkaa ja hieman lyhyempi kuten pitää. Todellinen pyörähdysaika, noin $24\,\text{h}$, on noin $17$-kertainen, joten painottomuudesta ollaan kaukana.
 
 ## fy5-6-L1-06
 **Kysytty:** miksi astronautti leijuu avaruusasemalla, vaikka Maan gravitaatio vaikuttaa häneen.
 **Periaate:** Aseman korkeudella etäisyys Maan keskipisteestä on noin $6\,\%$ suurempi kuin maanpinnalla, joten gravitaatiovoima on edelleen noin $89\,\%$ maanpinnan arvosta. Asema ja astronautti liikkuvat vain gravitaation varassa samalla kiihtyvyydellä, eli ne putoavat vapaasti. Painottomuus tarkoittaa tukivoiman puuttumista, ei gravitaation puuttumista.
 **Mallivastaus:** Astronautti ja asema putoavat vapaasti samalla kiihtyvyydellä, joten asema ei työnnä astronauttia tukivoimalla. Hän leijuu aseman sisällä, vaikka gravitaatiovoima vaikuttaa häneen. Vaihtoehto, jonka mukaan gravitaatio on korkeudella lähes olematon, on väärä, koska voima on yhä noin $89\,\%$ maanpinnan arvosta.
 
-Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatistossa, joten sitä ei tarvita selitykseen: gravitaatio on ainoa voima ja se on ympyräliikkeen kokonaisvoima, joten voimat eivät kumoa toisiaan. Vaihtoehto, jonka mukaan vauhti poistaa gravitaation vaikutuksen, on väärä: suuri sivuttaisvauhti ei kumoa gravitaatiota, vaan se saa aseman putoamaan koko ajan Maan ohi.
+Keskipakoisvoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatistossa, joten sitä ei tarvita selitykseen: gravitaatio on ainoa voima ja se on ympyräliikkeen kokonaisvoima, joten voimat eivät kumoa toisiaan. Vaihtoehto, jonka mukaan vauhti poistaa gravitaation vaikutuksen, on väärä: suuri sivuttaisvauhti ei kumoa gravitaatiota, vaan se saa aseman putoamaan koko ajan Maan ohi.
 
 ## fy5-6-L1-07
 **Annettu:** radan säde $r = 4{,}22 \cdot 10^{5}\,\text{km}$, Jupiterin massa $M = 1{,}90 \cdot 10^{27}\,\text{kg}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
@@ -189,7 +189,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 **Muunnokset:** $r$ metreiksi: $421{,}7 \cdot 10^{3}\,\text{km} = 4{,}217 \cdot 10^{8}\,\text{m}$, $6{,}711 \cdot 10^{8}\,\text{m}$, $1{,}070 \cdot 10^{9}\,\text{m}$ ja $1{,}883 \cdot 10^{9}\,\text{m}$. $T$ sekunneiksi: $1{,}769 \cdot 86\,400\,\text{s} = 152\,842\,\text{s}$, $3{,}551 \cdot 86\,400\,\text{s} = 306\,806\,\text{s}$, $7{,}155 \cdot 86\,400\,\text{s} = 618\,192\,\text{s}$ ja $16{,}69 \cdot 86\,400\,\text{s} = 1\,442\,016\,\text{s}$.
 **Sijoitus:** Suhteet ovat Iolle $3{,}2102 \cdot 10^{15}\,\text{m}^3/\text{s}^2$, Europalle $3{,}2110 \cdot 10^{15}\,\text{m}^3/\text{s}^2$, Ganymedekselle $3{,}2056 \cdot 10^{15}\,\text{m}^3/\text{s}^2$ ja Callistolle $3{,}2108 \cdot 10^{15}\,\text{m}^3/\text{s}^2$. Ne poikkeavat toisistaan alle $0{,}2\,\%$. Summa on $1{,}2837 \cdot 10^{16}\,\text{m}^3/\text{s}^2$, joten keskiarvo on $3{,}2094 \cdot 10^{15}\,\text{m}^3/\text{s}^2$. Tällöin $4\pi^2 \cdot 3{,}2094 \cdot 10^{15}\,\text{m}^3/\text{s}^2 = 1{,}2670 \cdot 10^{17}\,\text{m}^3/\text{s}^2$, joten $M = \dfrac{1{,}2670 \cdot 10^{17}\,\text{m}^3/\text{s}^2}{6{,}674 \cdot 10^{-11}\,\text{N}\cdot\text{m}^2/\text{kg}^2} = 1{,}898 \cdot 10^{27}\,\text{kg}$
 **Vastaus:** $1{,}90 \cdot 10^{27}\,\text{kg}$, kolme merkitsevää numeroa: taulukon arvoissa on neljä, mutta kuiden suhteet eroavat toisistaan jo neljännessä numerossa, joten massan neljäs numero on epävarma.
-**Järkevyys:** Tulos on noin $318$ kertaa Maan massa $5{,}97 \cdot 10^{24}\,\text{kg}$, mikä on Jupiterin tunnettu massa. Myös suhteet sopivat yhteen: Callisto on $1883 : 421{,}7 \approx 4{,}47$ kertaa kauempana kuin Io, ja sen kiertoaika on $4{,}47^{1{,}5} \approx 9{,}4$ kertaa pidempi, mikä vastaa suhdetta $16{,}69 : 1{,}769 \approx 9{,}4$.
+**Järkevyys:** Tulos on noin $318$ kertaa Maan massa $5{,}97 \cdot 10^{24}\,\text{kg}$, mikä on Jupiterin tunnettu massa. Myös suhteet sopivat yhteen: Callisto on $1883 : 421{,}7 \approx 4{,}47$ kertaa niin kaukana kuin Io, ja sen kiertoaika on $4{,}47^{1{,}5} \approx 9{,}4$-kertainen, mikä vastaa suhdetta $16{,}69 : 1{,}769 \approx 9{,}4$.
 
 ## fy5-6-L2-06
 **Annettu:** taulukosta korkeudet $h$ ja nopeudet $v$, Maan massa $M = 5{,}97 \cdot 10^{24}\,\text{kg}$ ja säde $R = 6371\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
@@ -202,7 +202,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 **Muunnokset:** $r = R + h$ on rivien mukaan $6771\,\text{km}$, $7571\,\text{km}$, $25\,471\,\text{km}$ ja $42\,157\,\text{km}$, ja ne muutetaan metreiksi, esimerkiksi $7571\,\text{km} = 7{,}571 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Rivien nopeudet ovat A: $7{,}67\,\text{km/s}$, C: $3{,}96\,\text{km/s}$ ja D: $3{,}07\,\text{km/s}$, ja ne täsmäävät taulukon kanssa. Riville B tulee $v = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}571 \cdot 10^{6}\,\text{m}}} = 7254\,\text{m/s} = 7{,}254\,\text{km/s}$, kun taulukossa on $7{,}52\,\text{km/s}$.
 **Vastaus:** satelliitin B nopeus on $7{,}25\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa $5{,}97 \cdot 10^{24}\,\text{kg}$ ja taulukon nopeuksissa. Taulukossa kaksi numeroa on vaihtanut paikkaa ($7{,}52$ ja $7{,}25$).
-**Järkevyys:** Satelliitin B säde on A:n sädettä $7571 : 6771 \approx 1{,}118$ kertaa suurempi, joten nopeus on $\tfrac{7{,}67\,\text{km/s}}{\sqrt{1{,}118}} \approx 7{,}25\,\text{km/s}$. Nopeus pienenee korkeuden kasvaessa, ja B:n oikea arvo sopii A:n ja C:n arvojen väliin.
+**Järkevyys:** Satelliitin B radan säde on $7571 : 6771 \approx 1{,}118$-kertainen A:n radan säteeseen verrattuna, joten nopeus on $\tfrac{7{,}67\,\text{km/s}}{\sqrt{1{,}118}} \approx 7{,}25\,\text{km/s}$. Nopeus pienenee korkeuden kasvaessa, ja B:n oikea arvo sopii A:n ja C:n arvojen väliin.
 
 ## fy5-6-L2-07
 **Annettu:** massat $m_1 = 500\,\text{kg}$ ja $m_2 = 2000\,\text{kg}$, korkeus $h = 800\,\text{km}$, Maan massa $M = 5{,}97 \cdot 10^{24}\,\text{kg}$ ja säde $R = 6371\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
@@ -214,7 +214,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 **Kaava:** $$\begin{aligned} r &= R + h \\ F &= \gamma\dfrac{Mm}{r^2} \\ F &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \end{aligned}$$
 **Muunnokset:** $r = 6371\,\text{km} + 800\,\text{km} = 7171\,\text{km} = 7{,}171 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ ja $F_2 = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7{,}454\,\text{km/s}$
-**Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja voima on neljä kertaa suurempi raskaammalla. Virhe: oppilas ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
+**Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja raskaampaan satelliittiin vaikuttava voima on nelinkertainen. Virhe: oppilas ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
 **Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}67\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
 
 ## fy5-6-L3-04
@@ -229,17 +229,17 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 **Sijoitus:** a) Suhteet $\tfrac{r^3}{T^2}$ ovat b: $2{,}67 \cdot 10^{18}\,\text{m}^3/\text{s}^2$, c: $2{,}71 \cdot 10^{18}\,\text{m}^3/\text{s}^2$, d: $1{,}08 \cdot 10^{19}\,\text{m}^3/\text{s}^2$ ja e: $2{,}67 \cdot 10^{18}\,\text{m}^3/\text{s}^2$. Planeetan d suhde on noin nelinkertainen muihin verrattuna. b) Kolmen muun suhteen summa on $8{,}054 \cdot 10^{18}\,\text{m}^3/\text{s}^2$, joten keskiarvo on $2{,}685 \cdot 10^{18}\,\text{m}^3/\text{s}^2$ ja $4\pi^2 \cdot 2{,}685 \cdot 10^{18}\,\text{m}^3/\text{s}^2 = 1{,}0599 \cdot 10^{20}\,\text{m}^3/\text{s}^2$, joten $M = \dfrac{1{,}0599 \cdot 10^{20}\,\text{m}^3/\text{s}^2}{6{,}674 \cdot 10^{-11}\,\text{N}\cdot\text{m}^2/\text{kg}^2} = 1{,}588 \cdot 10^{30}\,\text{kg}$. c) $T_\text{d} = \sqrt{\dfrac{r^3}{2{,}685 \cdot 10^{18}\,\text{m}^3/\text{s}^2}} = \sqrt{\dfrac{4{,}913 \cdot 10^{30}\,\text{m}^3}{2{,}685 \cdot 10^{18}\,\text{m}^3/\text{s}^2}} = 1{,}353 \cdot 10^{6}\,\text{s} = 15{,}7\,\text{d}$
 **Vastaus:** tähden massa on $1{,}59 \cdot 10^{30}\,\text{kg}$, kolme merkitsevää numeroa kuten kiertoajoissa ja säteissä $10{,}5 \cdot 10^{9}\,\text{m}$ ja $27{,}0 \cdot 10^{9}\,\text{m}$. Säteessä $6{,}0 \cdot 10^{9}\,\text{m}$ on vain kaksi merkitsevää numeroa, joten planeetan b suhde on epävarmempi, mutta se sopii planeettojen c ja e suhteisiin, joiden keskiarvo antaa yksinään saman tuloksen $1{,}59 \cdot 10^{30}\,\text{kg}$.
 
-Perustelu: kolmen planeetan suhteet poikkeavat toisistaan alle $2\,\%$, mutta planeetan d suhde on noin nelinkertainen, joten sen kiertoaika ei sovi malliin. Vertailu on perustelu: kun säde kasvaa noin $60\,\%$ planeetasta c planeettaan d, kiertoaika kasvaa vain noin $3\,\%$, vaikka sen pitäisi kasvaa yli kaksinkertaiseksi.
+Perustelu: kolmen planeetan suhteet poikkeavat toisistaan alle $2\,\%$, mutta planeetan d suhde on noin nelinkertainen, joten sen kiertoaika ei sovi malliin. Sama näkyy vertaamalla planeettoja c ja d: kun säde kasvaa noin $60\,\%$ planeetasta c planeettaan d, kiertoaika kasvaa vain noin $3\,\%$, vaikka sen pitäisi kasvaa yli kaksinkertaiseksi.
 
-Pois jättäminen on perusteltua, koska poikkeama on selvä ja sille on looginen selitys; arvo on tarkistettava mittaamalla uudelleen, ei hylättävä pelkästään siksi, että se poikkeaa. Oikea kiertoaika on noin $15{,}7\,\text{d}$, ja listattu $7{,}82\,\text{d}$ on tästä likimain puolet, koska suhteessa $\tfrac{r^3}{T^2}$ kiertoaika on toisessa potenssissa ja nelinkertainen suhde vastaa puolta kiertoajasta.
+Pois jättäminen on perusteltua, koska poikkeama on selvä ja sille on looginen selitys; arvo on tarkistettava mittaamalla uudelleen, ei hylättävä pelkästään siksi, että se poikkeaa. Oikea kiertoaika on noin $15{,}7\,\text{d}$, ja taulukon arvo $7{,}82\,\text{d}$ on tästä likimain puolet, koska suhteessa $\tfrac{r^3}{T^2}$ kiertoaika on toisessa potenssissa ja nelinkertainen suhde vastaa puolta kiertoajasta.
 
 Selitys: jokaisella kierroksella on tulkittu kaksi kirkkauden heikkenemistä ohitukseksi (esimerkiksi myös hetki, jolloin planeetta kulkee tähden taakse), tai kahden eri planeetan ohitukset on sekoitettu, jolloin havaittu väli on puolet todellisesta kiertoajasta.
 **Järkevyys:** Tähden massa on $$\begin{aligned} &1{,}588 \cdot 10^{30}\,\text{kg} : 1{,}99 \cdot 10^{30}\,\text{kg} \\ &\approx 0{,}80 \end{aligned}$$ aurinkomassaa, mikä on tavallisen tähden suuruusluokkaa. Planeetan d korjattu kiertoaika sopii radan paikkaan: se on planeettojen c ($7{,}57\,\text{d}$) ja e ($31{,}4\,\text{d}$) välissä, kuten ratasäde $17{,}0 \cdot 10^{9}\,\text{m}$ on säteiden $10{,}5 \cdot 10^{9}\,\text{m}$ ja $27{,}0 \cdot 10^{9}\,\text{m}$ välissä.
 
 ## fy5-6-L3-05
 **Annettu:** korkeudet $h_\text{A} = 400\,\text{km}$ ja $h_\text{B} = 1000\,\text{km}$, Maan massa $M = 5{,}97 \cdot 10^{24}\,\text{kg}$ ja säde $R = 6371\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; ilmanvastus ja satelliittien massan vaikutus oletetaan merkityksettömiksi
-**Kysytty:** a) kiertoajat $T_\text{A}$ ja $T_\text{B}$, b) aika $t$ seuraavaan samalle suoralle tuloon tunteina, c) miksi massoja ei tarvita
-**Periaate:** Kummankin satelliitin ainoa voima on Maan gravitaatiovoima, joka on ympyräliikkeen kokonaisvoima: $\gamma \tfrac{Mm}{r^2} = \tfrac{mv^2}{r}$ ja $v = \tfrac{2\pi r}{T}$, josta saadaan kiertoaika. Massa $m$ supistuu pois, joten massoja ei tarvita (kohta c). Alempi satelliitti A kiertää nopeammin ja kiertää kierroksen verran enemmän kuin B, kun satelliitit ovat ensimmäisen kerran taas samalla suoralla samalla puolella.
+**Kysytty:** a) kiertoajat $T_\text{A}$ ja $T_\text{B}$, b) aika $t$ tunteina, jonka kuluttua satelliitit ovat seuraavan kerran samalla suoralla, c) miksi massoja ei tarvita
+**Periaate:** Kummankin satelliitin ainoa voima on Maan gravitaatiovoima, joka on ympyräliikkeen kokonaisvoima: $\gamma \tfrac{Mm}{r^2} = \tfrac{mv^2}{r}$ ja $v = \tfrac{2\pi r}{T}$, josta saadaan kiertoaika. Massa $m$ supistuu pois, joten massoja ei tarvita (kohta c). Alempi satelliitti A kiertää nopeammin. Satelliitit ovat seuraavan kerran samalla suoralla ja samalla puolella Maata, kun A on kiertänyt yhden kierroksen enemmän kuin B.
 
 <svg data-fig="fy5-6/voima-maa-satelliitti"></svg>
 
@@ -281,16 +281,16 @@ Tunneiksi muutettuna $T = \tfrac{2{,}76 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}
 **Muunnokset:** $r = \dfrac{147{,}1 + 152{,}1}{2}\,\text{milj. km} = 149{,}6\,\text{milj. km} = 1{,}496 \cdot 10^{11}\,\text{m}$; lopuksi $1\,\text{mm/s}^2 = 10^{-3}\,\text{m/s}^2$.
 **Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 1{,}99 \cdot 10^{30}\,\text{kg} \\ &= 1{,}3281 \cdot 10^{20}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $a = \dfrac{1{,}3281 \cdot 10^{20}\,\text{m}^3/\text{s}^2}{(1{,}496 \cdot 10^{11}\,\text{m})^2} = 5{,}934 \cdot 10^{-3}\,\text{m/s}^2 = 5{,}934\,\text{mm/s}^2$
 **Vastaus:** $5{,}93\,\text{mm/s}^2$, kolme merkitsevää numeroa kuten Auringon massassa.
-**Järkevyys:** Kiihtyvyys on $\dfrac{v^2}{r} = \dfrac{(29{,}8 \cdot 10^{3}\,\text{m/s})^2}{1{,}496 \cdot 10^{11}\,\text{m}} \approx 5{,}9 \cdot 10^{-3}\,\text{m/s}^2$, sama kuin yllä. Se on alle tuhannesosa Maan putoamiskiihtyvyydestä $9{,}81\,\text{m/s}^2$, ja Aurinko on hyvin kaukana.
+**Järkevyys:** Kiihtyvyys on $\dfrac{v^2}{r} = \dfrac{(29{,}8 \cdot 10^{3}\,\text{m/s})^2}{1{,}496 \cdot 10^{11}\,\text{m}} \approx 5{,}9 \cdot 10^{-3}\,\text{m/s}^2$, sama kuin yllä. Se on alle tuhannesosa Maan putoamiskiihtyvyydestä $9{,}81\,\text{m/s}^2$, koska Aurinko on hyvin kaukana.
 
 ## fy5-6-L1-11
 **Annettu:** radan säde Kuun keskipisteestä $r = 1840\,\text{km}$; MAFY-taulukosta (Aurinkokunta, Kuu) massa $M = 7{,}346 \cdot 10^{22}\,\text{kg}$; $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
 **Kysytty:** Kuun gravitaatiokiihtyvyys $g$ radalla yksikössä $\text{m/s}^2$
-**Periaate:** Kuun gravitaatiovoima massaltaan $m$ olevaan luotaimeen on $F = \gamma \tfrac{Mm}{r^2}$, ja sen aiheuttama kiihtyvyys on $g = \tfrac{F}{m}$; luotaimen massa $m$ supistuu pois.
+**Periaate:** Luotaimeen, jonka massa on $m$, vaikuttaa Kuun gravitaatiovoima $F = \gamma \tfrac{Mm}{r^2}$, ja sen aiheuttama kiihtyvyys on $g = \tfrac{F}{m}$; luotaimen massa $m$ supistuu pois.
 **Kaava:** $$\begin{aligned} F &= \gamma\dfrac{Mm}{r^2} \\ g &= \dfrac{F}{m} \\ g &= \dfrac{\gamma M}{r^2} \end{aligned}$$
 **Muunnokset:** $r = 1840\,\text{km} = 1840 \cdot 1000\,\text{m} = 1{,}840 \cdot 10^{6}\,\text{m}$
 **Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 7{,}346 \cdot 10^{22}\,\text{kg} \\ &= 4{,}9027 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $g = \dfrac{4{,}9027 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1{,}840 \cdot 10^{6}\,\text{m})^2} = 1{,}448\,\text{m/s}^2$
-**Vastaus:** $1{,}45\,\text{m/s}^2$, kolme merkitsevää numeroa: säteessä $1840\,\text{km}$ ja massassa $7{,}346 \cdot 10^{22}\,\text{kg}$ on neljä, mutta eri taulukoiden arvot poikkeavat hieman, joten neljäs numero ei olisi luotettava. Arvo on MAFY-taulukosta (Aurinkokunta, Kuu), ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $1{,}45\,\text{m/s}^2$, kolme merkitsevää numeroa: säteessä $1840\,\text{km}$ ja massassa $7{,}346 \cdot 10^{22}\,\text{kg}$ on neljä, mutta eri taulukoiden arvot poikkeavat hieman, joten neljäs numero ei olisi luotettava. Arvo on MAFY-taulukosta (Aurinkokunta, Kuu), ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Kuun pinnalla (säde $1737\,\text{km}$) kiihtyvyys on $1{,}62\,\text{m/s}^2$. Rata on hieman kauempana keskipisteestä, ja suhde $\left(\tfrac{1737}{1840}\right)^2 = 0{,}891$ antaa $$1{,}62\,\text{m/s}^2 \cdot 0{,}891 = 1{,}44\,\text{m/s}^2$$, eli sama pyöristyksen tarkkuudella.
 
 ## fy5-6-L2-08
@@ -304,8 +304,8 @@ Tunneiksi muutettuna $T = \tfrac{2{,}76 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}
 **Kaava:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \\ \dfrac{v_1}{v_2} &= \dfrac{\sqrt{\gamma M / r_1}}{\sqrt{\gamma M / r_2}} \\ &= \sqrt{\dfrac{r_2}{r_1}} \end{aligned}$$
 **Muunnokset:** Ei tarvita, koska etäisyydet ovat samassa yksikössä ja suhde on yksikötön.
 **Sijoitus:** $\dfrac{v_1}{v_2} = \sqrt{\dfrac{5250\,\text{milj. km}}{88\,\text{milj. km}}} = \sqrt{59{,}66} = 7{,}724$
-**Vastaus:** noin $7{,}7$-kertainen, kaksi merkitsevää numeroa, koska etäisyys $88\,\text{milj. km}$ on ilmoitettu vain kahdella (pyöristämätön arvo $7{,}724$). Etäisyys on suurimmillaan noin $60$ kertaa pienin, ja nopeus on neliöjuuren vuoksi vain noin $7{,}7$-kertainen. Komeetan todellinen rata on kuvan mukaan hyvin pitkänomainen ellipsi, joten ympyrämalli ei kuvaa sitä; tehtävä vertaa vain mallin nopeuksia.
-**Järkevyys:** Koska $7{,}7^2 \approx 59$, tulos sopii etäisyyksien suhteeseen $59{,}7$. Nopeus on suurempi lähempänä Aurinkoa, kuten kaavasta $v \propto \tfrac{1}{\sqrt{r}}$ pitääkin.
+**Vastaus:** noin $7{,}7$-kertainen, kaksi merkitsevää numeroa, koska etäisyys $88\,\text{milj. km}$ on ilmoitettu vain kahdella (pyöristämätön arvo $7{,}724$). Suurin etäisyys on noin $60$ kertaa pienin etäisyys, ja nopeus on neliöjuuren vuoksi vain noin $7{,}7$-kertainen. Komeetan todellinen rata on kuvan mukaan hyvin pitkänomainen ellipsi, joten ympyrämalli ei kuvaa sitä; tehtävä vertaa vain mallin nopeuksia.
+**Järkevyys:** Koska $7{,}7^2 \approx 59$, tulos sopii etäisyyksien suhteeseen $59{,}7$. Nopeus on suurempi lähempänä Aurinkoa, kuten kaavan $v \propto \tfrac{1}{\sqrt{r}}$ mukaan pitääkin.
 
 ## fy5-6-L2-09
 **Annettu:** NASAn *Planetary Fact Sheet* -taulukon rivit *Distance from Sun* (keskietäisyys Auringosta eli radan isoakselin puolikas $a$, yksikkö $10^{6}\,\text{km}$) ja *Orbital Period* (kiertoaika $T$ vuorokausina). Kohta a), esimerkki, aineisto luettu 15. marraskuuta 2026. Toinen planeettojen valinta tai myöhempi lukukerta antaa hieman eri luvut, mutta menetelmä on sama.
@@ -367,7 +367,7 @@ Lisäksi laki tässä muodossa olettaa, että planeetan massa on mitätön Aurin
 
 ## fy5-6-L1-12
 **Kysytty:** Maan Kuuhun kohdistaman gravitaatiovoiman $F$ suuruusluokka.
-**Periaate:** Kuuhun vaikuttaa Maan gravitaatiovoima, jonka suuruus on $F = \gamma\dfrac{Mm}{r^2}$. Suuruusluokan arvioimiseen riittää, että jokainen tekijä on oikeaa kymmenpotenssia ja etäisyys on muunnettu metreiksi.
+**Periaate:** Kuuhun vaikuttaa Maan gravitaatiovoima, jonka suuruus on $F = \gamma\dfrac{Mm}{r^2}$. Suuruusluokan arvioimiseen riittää, että jokaisen tekijän kymmenpotenssi on oikein ja etäisyys on muunnettu metreiksi.
 
 <svg data-fig="fy5-6/voima-maa-kuu"></svg>
 

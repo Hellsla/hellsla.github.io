@@ -59,7 +59,7 @@ Ei tarkoita. Kipu alkaa vasta noin $120\,\text{dB}$:n tasolla, mutta karvasolut 
 
 ### Annos: taso ja aika
 
-Kuulolle haitallinen annos kertyy samalla tavalla kuin energia: ratkaisevaa on, kuinka paljon ääni tuo korvaan energiaa koko altistuksen aikana. Luvussa *Intensiteetti ja desibeliasteikko* opittiin, että intensiteettitason kasvu $3\,\text{dB}$ vastaa noin intensiteetin kaksinkertaistumista. Kun intensiteetti kaksinkertaistuu, korvaan tulee sekunnissa kaksi kertaa enemmän energiaa, joten sama annos täyttyy puolessa ajassa. Siksi melutaso, joka on vain muutaman desibelin suurempi, voi lyhentää moninkertaisesti aikaa, jossa sama annos kertyy.
+Kuulolle haitallinen annos kertyy samalla tavalla kuin energia: ratkaisevaa on, kuinka paljon ääni tuo korvaan energiaa koko altistuksen aikana. Luvussa *Intensiteetti ja desibeliasteikko* opittiin, että kun intensiteettitaso kasvaa $3\,\text{dB}$, intensiteetti suunnilleen kaksinkertaistuu. Kun intensiteetti kaksinkertaistuu, korvaan tulee sekunnissa kaksi kertaa niin paljon energiaa, joten sama annos täyttyy puolessa ajassa. Siksi aika, jossa sama annos kertyy, voi lyhentyä murto-osaan, vaikka melutaso on vain muutaman desibelin suurempi.
 
 ### Työmelu laissa
 
@@ -137,7 +137,7 @@ Melutaso korvalla on $115\,\text{dB}$. Kuinka kauan kestää, että ylempää to
 Taso on $30\,\text{dB}$ toiminta-arvon yläpuolella, joten $n = 30\,\text{dB} : 3\,\text{dB} = 10$. Vertailuaika on $8\,\text{h} : 2^{10} \approx 28\,\text{s}$.
 ```
 
-Vertailuaika ei ole sallittu eikä turvallinen aika, vaan laskennallinen vertailuarvo. Vertailuannoksen alittaminen ei takaa yksilön kuulon turvallisuutta, koska ihmisten kuulo kestää melua eri tavoin, eikä se poista työnantajan muita velvoitteita: ne alkavat jo alemmasta toiminta-arvosta $80\,\text{dB(A)}$. Altistus kannattaa pitää selvästi vertailuannoksen alapuolella. Melutaso korvalla saadaan luvun *Intensiteetti ja desibeliasteikko* säännöillä: kaksi yhtä voimakasta lähdettä nostaa tasoa noin $3\,\text{dB}$, ja etäisyyden kaksinkertaistuminen pistemäisestä lähteestä laskee tasoa avoimessa tilassa noin $6\,\text{dB}$. Kuulonsuojain vähentää korvaan pääsevää tasoa, hyvin asetettuna, vaimennuksensa verran.
+Vertailuaika ei ole sallittu eikä turvallinen aika, vaan laskennallinen vertailuarvo. Vertailuannoksen alittaminen ei takaa yksilön kuulon turvallisuutta, koska ihmisten kuulo kestää melua eri tavoin, eikä se poista työnantajan muita velvoitteita: ne alkavat jo alemmasta toiminta-arvosta $80\,\text{dB(A)}$. Altistus kannattaa pitää selvästi vertailuannoksen alapuolella. Melutaso korvalla saadaan luvun *Intensiteetti ja desibeliasteikko* säännöillä: kaksi yhtä voimakasta lähdettä nostaa tasoa noin $3\,\text{dB}$, ja kun etäisyys pistemäisestä lähteestä kaksinkertaistuu avoimessa tilassa, taso laskee noin $6\,\text{dB}$. Hyvin asetettu kuulonsuojain pienentää korvaan pääsevää tasoa vaimennuksensa verran.
 
 ## Melun torjunta
 
@@ -169,7 +169,7 @@ Huoneessa ääni tulee kuulijalle suoraan ja seinien, katon ja lattian kautta he
 
 ### Jälkikaiunta
 
-Kun äänilähde vaikenee, heijastuksia kuuluu vielä hetken. Tätä hiipuvaa ääntä kutsutaan **jälkikaiunnaksi**. Jälkikaiunta-aika $T$ on aika, jossa äänitaso laskee $60\,\text{dB}$ lähteen vaiettua; silloin intensiteetti on pienentynyt miljoonasosaan. Pitkä jälkikaiunta sotkee puheen tavut toisiinsa, ja tila tuntuu meluisalta, koska ihmiset korottavat ääntään toistensa yli. Luokkahuoneessa tavoitellaan usein noin puolen sekunnin jälkikaiunta-aikaa, konserttisalissa musiikki hyötyy noin kahden sekunnin ajasta. Vaimentavat levyt katossa ja seinillä lyhentävät jälkikaiunta-aikaa.
+Kun äänilähde vaikenee, heijastuksia kuuluu vielä hetken. Tätä hiipuvaa ääntä kutsutaan **jälkikaiunnaksi**. Jälkikaiunta-aika $T$ on aika, jossa äänitaso laskee $60\,\text{dB}$ lähteen vaiettua; silloin intensiteetti on pienentynyt miljoonasosaan. Pitkä jälkikaiunta sotkee puheen tavut toisiinsa, ja tila tuntuu meluisalta, koska ihmiset korottavat ääntään toistensa yli. Luokkahuoneessa tavoitellaan usein noin puolen sekunnin jälkikaiunta-aikaa, kun taas konserttisalissa musiikille sopii noin kahden sekunnin aika. Vaimentavat levyt katossa ja seinillä lyhentävät jälkikaiunta-aikaa.
 
 <svg data-fig="decay" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja: äänitaso L desibeleinä ajan t funktiona, kun äänilähde vaikenee hetkellä nolla. Kummassakin huoneessa taso on aluksi 90 dB ja laskee tasaisesti. Paljaiden pintojen luokassa (sininen) taso on pudonnut 60 dB eli arvoon 30 dB 1,2 sekunnissa, akustiikkalevyillä vaimennetussa luokassa (vihreä) jo 0,6 sekunnissa. Nämä ajat ovat jälkikaiunta-aikoja." style="max-width:100%;font-size:24px">
   <line x1="145" y1="290" x2="145" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -231,7 +231,7 @@ Kun äänilähde vaikenee, heijastuksia kuuluu vielä hetken. Tätä hiipuvaa ä
 ```pysahdy
 Miksi ruokala, jossa on kovat seinät ja pitkä jälkikaiunta, tuntuu meluisalta?
 ---
-Heijastunut ääni täyttää koko huoneen ja vaimenee hitaasti, joten sama puhe antaa kaikkialla korkeamman melutason ja tavut sotkeutuvat toisiinsa. Siksi ihmiset alkavat vielä korottaa ääntään.
+Heijastunut ääni täyttää koko huoneen ja vaimenee hitaasti, joten sama puhe nostaa melutasoa kaikkialla enemmän ja tavut sotkeutuvat toisiinsa. Siksi ihmiset alkavat vielä korottaa ääntään.
 ```
 
 ## Vastamelu

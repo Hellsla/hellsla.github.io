@@ -35,7 +35,7 @@ Lankun keskipisteen kohdalle eli painopisteen alle. Silloin painon varsi on noll
 ```
 
 ### Milloin kappale kaatuu
-Paikallaan olevan kappaleen **tukipinta** on alue, jonka kappaleen ja alustan kosketuskohdat rajaavat: laatikolla sen pohja, tuolilla jalkojen väliin jäävä alue. Kaatumista arvioidaan painopisteen kautta kulkevalla pystysuoralla suoralla eli painopisteen pystysuoralla projektiolla. Kun suora osuu tukipinnan kohdalle, painon momentti tukipinnan reunan suhteen kääntää kappaletta takaisin alustan varaan, ja kappale pysyy pystyssä. Jos suora osuu tukipinnan ulkopuolelle, painon momentti alemman reunan suhteen kiertää kappaletta reunan yli, ja kappale kaatuu. Matala ja leveä kappale kestää siksi suuremman kallistuksen kuin korkea ja kapea. Tarkastelu olettaa, ettei kappaletta kaada mikään muu voima, kuten työntö tai tuuli.
+Paikallaan olevan kappaleen **tukipinta** on alue, jonka kappaleen ja alustan kosketuskohdat rajaavat: laatikolla sen pohja, tuolilla jalkojen väliin jäävä alue. Kaatumista arvioidaan painopisteen kautta kulkevalla pystysuoralla suoralla eli painopisteen pystysuoralla projektiolla. Kun suora osuu tukipinnan kohdalle, painon momentti tukipinnan reunan suhteen kääntää kappaletta takaisin alustan varaan, ja kappale pysyy pystyssä. Jos suora osuu tukipinnan ulkopuolelle, painon momentti alemman reunan suhteen kiertää kappaletta reunan yli, ja kappale kaatuu. Matala ja leveä kappale kestää siksi suuremman kallistuksen kuin korkea ja kapea. Tässä oletetaan, ettei mikään muu voima, kuten työntö tai tuuli, kaada kappaletta.
 
 Kaatuminen on kiertymistä reunan ympäri, liukuminen taas koko kappaleen siirtymistä alustaa pitkin, ja liukumisen estää kitka. Kuvan laatikot ovat samalla kaltevalla tasolla, ja kitka estää niitä liukumasta, joten ne voivat vain pysyä paikallaan tai kaatua.
 
@@ -63,7 +63,7 @@ Kappale on tasapainossa, kun sekä voimien summa että voimien momenttien summa 
 missä $\Sigma\overline{F}$ on kappaleeseen vaikuttavien voimien vektorisumma ($\text{N}$) ja $\Sigma M$ voimien momenttien summa ($\text{Nm}$) jonkin pisteen suhteen. Ensimmäinen on **tasapainoehto etenemisen suhteen** ja toinen **momenttiehto** eli tasapainoehto pyörimisen suhteen. Ehdot eivät yksin tarkoita lepoa, sillä myös tasaisesti liikkuva tai pyörivä kappale voi täyttää ne; tässä luvussa kappaleet ovat levossa. Komponenteittain ensimmäinen ehto on $\Sigma F_x = 0$ ja $\Sigma F_y = 0$. Momentit lasketaan kuten luvussa *Momentti: voiman kiertävä vaikutus*: $M = Fr$, missä $r$ on voiman varsi, ja etumerkki kertoo kiertosuunnan. Tässä luvussa vastapäivään kiertävä momentti on positiivinen.
 
 ### Momenttipisteen valinta
-Levossa oleva kappale ei kierry minkään pisteen ympäri, joten momenttiehto pätee jokaisen pisteen suhteen. Momenttipisteeksi kannattaa valita tuntemattoman voiman vaikutuspiste: sen voiman varsi on nolla, joten voima ei esiinny momenttiehdossa. Jos voima ei ole kohtisuorassa sauvamaista kappaletta (lankku, tanko) vastaan, se jaetaan komponentteihin. Kun momenttipiste on sauvan suoralla, momentin antaa sauvaa vastaan kohtisuora komponentti kerrottuna etäisyydellä momenttipisteestä. Kuvassa tangon päähän vaikuttava voima $\overline{F}$ muodostaa kulman $\alpha$ tangon kanssa: tangon suuntainen komponentti $F\cos\alpha$ kulkee saranan kautta eikä kierrä tankoa, ja kohtisuora komponentti $F\sin\alpha$ antaa momentin $M = F\sin\alpha \cdot d$. Tässä $d$ on vaikutuskohdan etäisyys saranasta, kuten luvussa *Momentti: voiman kiertävä vaikutus*, eli kohtisuoran komponentin varsi. Tapa antaa saman tuloksen kuin koko voiman varsi: koko voiman varsi on $r = d\sin\alpha$, ja $M = Fr = Fd\sin\alpha$.
+Levossa oleva kappale ei kierry minkään pisteen ympäri, joten momenttiehto pätee jokaisen pisteen suhteen. Momenttipisteeksi kannattaa valita tuntemattoman voiman vaikutuspiste: sen voiman varsi on nolla, joten voima ei esiinny momenttiehdossa. Jos voima ei ole kohtisuorassa sauvamaista kappaletta (lankku, tanko) vastaan, se jaetaan komponentteihin. Kun momenttipiste on sauvan suoralla, momentin antaa sauvaa vastaan kohtisuora komponentti kerrottuna etäisyydellä momenttipisteestä. Kuvassa tangon päähän vaikuttava voima $\overline{F}$ muodostaa kulman $\alpha$ tangon kanssa: tangon suuntainen komponentti $F\cos\alpha$ kulkee saranan kautta eikä kierrä tankoa, ja kohtisuora komponentti $F\sin\alpha$ antaa momentin $M = F\sin\alpha \cdot d$. Tässä $d$ on vaikutuskohdan etäisyys saranasta, kuten luvussa *Momentti: voiman kiertävä vaikutus*, eli kohtisuoran komponentin varsi. Tulos on sama, jos momentti lasketaan koko voiman ja sen varren avulla: koko voiman varsi on $r = d\sin\alpha$, ja $M = Fr = Fd\sin\alpha$.
 
 <svg data-fig="komponentit" viewBox="0 0 600 290" role="img" aria-label="Kaavakuva: vaakasuora tanko on saranalla seinässä. Tangon uloimpaan päähän vaikuttaa voima F, joka osoittaa vinosti ylös kohti seinää ja muodostaa kulman alfa tangon kanssa. Voima on jaettu katkoviivanuolilla tangon suuntaiseen komponenttiin, joka kulkee saranan kautta eikä kierrä tankoa, ja tankoa vastaan kohtisuoraan komponenttiin F sin alfa, joka antaa momentin saranan suhteen. Kohtisuoran komponentin varsi on tangon pituus d." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-2-komponentit.webp" x="2.5" y="6.3" width="606.1" height="305.6" preserveAspectRatio="none"/>
@@ -93,9 +93,9 @@ missä $N_1$ ja $N_2$ ovat tukivoimat ($\text{N}$) ja $r_1$ ja $r_2$ tukien etä
 </svg>
 
 ```pysahdy
-Tasa-aineinen lankku on kahden tuen varassa. Tuet ovat $0{,}40\,\text{m}$ ja $1{,}20\,\text{m}$:n päässä painopisteestä. Kantaako kumpikin tuki puolet painosta?
+Tasa-aineinen lankku on kahden tuen varassa. Tuet ovat $0{,}40\,\text{m}$:n ja $1{,}20\,\text{m}$:n päässä painopisteestä. Kantaako kumpikin tuki puolet painosta?
 ---
-Ei kanna. Koska $N_1 r_1 = N_2 r_2$, lähempi tuki kantaa kolminkertaisen voiman, eli $\tfrac{3}{4}$ painosta, ja kauempi tuki kantaa $\tfrac{1}{4}$.
+Ei kanna. Koska $N_1 r_1 = N_2 r_2$, lähempi tuki kantaa kolme kertaa niin paljon kuin kauempi. Lähempi tuki kantaa siis $\tfrac{3}{4}$ painosta ja kauempi $\tfrac{1}{4}$.
 ```
 
 ### Yhteinen painopiste
@@ -172,7 +172,7 @@ Kysytään kantajien voimia $N_\text{A}$ ja $N_\text{B}$.
 **Järkevyys.** Voimien summa on $196{,}2\,\text{N} + 392{,}4\,\text{N} = 588{,}6\,\text{N}$ eli hirren paino. B on painopisteestä $1{,}00\,\text{m}$:n ja A $2{,}00\,\text{m}$:n päässä, joten B kantaa kaksi kertaa niin paljon kuin A, kuten painopisteen suhteen laskettu momenttiehto vaatii: $196{,}2\,\text{N} \cdot 2{,}00\,\text{m} = 392{,}4\,\text{N} \cdot 1{,}00\,\text{m}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että kaksi tukea kantavat aina puolet painosta tai että kauempana oleva tuki kantaa enemmän, koska sen ”vipuvarsi” on pidempi. Momenttiehto painopisteen suhteen näyttää, että asia on päinvastoin: $N_1 r_1 = N_2 r_2$, joten painopistettä *lähempänä* oleva tuki kantaa enemmän. Puolet painosta kumpikin tuki kantaa vain, kun tuet ovat yhtä kaukana painopisteestä.
+Moni ajattelee, että kaksi tukea kantaa aina kumpikin puolet painosta tai että kauempana oleva tuki kantaa enemmän, koska sen ”vipuvarsi” on pidempi. Momenttiehto painopisteen suhteen näyttää, että asia on päinvastoin: $N_1 r_1 = N_2 r_2$, joten painopistettä *lähempänä* oleva tuki kantaa enemmän. Puolet painosta kumpikin tuki kantaa vain, kun tuet ovat yhtä kaukana painopisteestä.
 
 Toinen virhe on luulla, että kuormitettu lankku kaatuu heti, kun kuorma on tuen ohi. Lankku kaatuu vasta, kun lankun ja kuorman *yhteinen* painopiste on tuen ohi: siihen asti lankun oma paino tukien välissä kumoaa kuorman momentin.
 

@@ -51,7 +51,7 @@
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $L = 85\,\text{dB} + 3\,\text{dB} = 88\,\text{dB}$, $n = \dfrac{88\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 1$, $t_\text{v} = \dfrac{8\,\text{h}}{2^1} = 4{,}0\,\text{h}$
 **Vastaus:** $4{,}0\,\text{h}$. Sääntö on arvio, joten kaksi merkitsevää numeroa riittää.
-**Järkevyys:** Toinen kone tuo saman energian lisää, joten kokonaisenergia kertyy kaksi kertaa nopeammin, ja annos täyttyy puolessa ajassa. Tulos on johdonmukainen: $2 \cdot 4\,\text{h} = 8\,\text{h}$.
+**Järkevyys:** Toinen kone tuo saman energian lisää, joten kokonaisenergia kertyy kaksinkertaisella nopeudella, ja annos täyttyy puolessa ajassa. Tulos on johdonmukainen: $2 \cdot 4\,\text{h} = 8\,\text{h}$.
 
 ## fy5-16-L2-02
 **Annettu:** taso korvassa $L = 94\,\text{dB}$, kuunteluaika $t = 1{,}5\,\text{h}$; vertailu $L_0 = 85\,\text{dB}$ ja $t_0 = 8\,\text{h}$
@@ -71,12 +71,12 @@
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $k = \dfrac{78\,\text{dB} - 60\,\text{dB}}{6\,\text{dB}} = 3$, $r_2 = 2^3 \cdot 2{,}0\,\text{m} = 16\,\text{m}$
 **Vastaus:** $16\,\text{m}$, kaksi merkitsevää numeroa kuten etäisyydessä $2{,}0\,\text{m}$.
-**Järkevyys:** Etäisyydet $2\,\text{m}$, $4\,\text{m}$, $8\,\text{m}$ ja $16\,\text{m}$ antavat tasot $78\,\text{dB}$, $72\,\text{dB}$, $66\,\text{dB}$ ja $60\,\text{dB}$. Pihalla talojen seinät heijastavat ääntä, joten todellisuudessa tarvittaisiin hieman pidempi matka.
+**Järkevyys:** Etäisyyksillä $2\,\text{m}$, $4\,\text{m}$, $8\,\text{m}$ ja $16\,\text{m}$ tasot ovat $78\,\text{dB}$, $72\,\text{dB}$, $66\,\text{dB}$ ja $60\,\text{dB}$. Pihalla talojen seinät heijastavat ääntä, joten todellisuudessa tarvittaisiin hieman pidempi matka.
 
 ## fy5-16-L2-04
 **Annettu:** taso laskee $L_1 = 92\,\text{dB}$:stä $L_2 = 62\,\text{dB}$:iin ajassa $\Delta t = 0{,}45\,\text{s}$; lasku on tasainen
 **Kysytty:** jälkikaiunta-aika $T$ eli aika, jossa taso laskee $60\,\text{dB}$
-**Periaate:** Kun taso laskee tasaisesti, se laskee yhtä monta desibeliä jokaisessa sekunnissa. Jälkikaiunta-aika saadaan laskunopeudesta: $60\,\text{dB}$ vaatii yhtä monta kertaa pidemmän ajan kuin mitattu lasku on pienempi. Mittaus tehdään usein näin, koska huoneen taustamelu peittää täyden $60\,\text{dB}$:n pudotuksen.
+**Periaate:** Kun taso laskee tasaisesti, se laskee yhtä monta desibeliä jokaisessa sekunnissa. Jälkikaiunta-aika saadaan laskunopeudesta: mitattu aika kerrotaan luvulla, joka kertoo, kuinka moninkertainen $60\,\text{dB}$:n lasku on mitattuun laskuun verrattuna. Mittaus tehdään usein näin, koska huoneen taustamelu peittää täyden $60\,\text{dB}$:n pudotuksen.
 **Kaava:** $$\begin{aligned} \dfrac{L_1 - L_2}{\Delta t} &= \dfrac{60\,\text{dB}}{T} \\ T &= \dfrac{60\,\text{dB}}{L_1 - L_2}\cdot\Delta t \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $T = \dfrac{60\,\text{dB}}{92\,\text{dB} - 62\,\text{dB}} \cdot 0{,}45\,\text{s} = 2 \cdot 0{,}45\,\text{s} = 0{,}90\,\text{s}$
@@ -84,7 +84,7 @@
 **Järkevyys:** Mitattu lasku $30\,\text{dB}$ on puolet $60\,\text{dB}$:stä, joten aika kaksinkertaistuu. Tulos on pidempi kuin luokille tavoiteltu noin puoli sekuntia, mikä sopii tyhjään, kovapintaiseen luokkaan.
 
 ## fy5-16-L2-08
-**Kysytty:** minkä päätelmän kompressorin melutason mittaukset neljältä etäisyydeltä tukevat, kun lukeman epävarmuus on $\Delta L = 1\,\text{dB}$
+**Kysytty:** mitä päätelmää kompressorin melutason mittaukset neljältä etäisyydeltä tukevat, kun lukeman epävarmuus on $\Delta L = 1\,\text{dB}$
 **Periaate:** Pistemäisen lähteen intensiteetti on avoimessa tilassa kääntäen verrannollinen etäisyyden neliöön. Kun etäisyys kaksinkertaistuu, intensiteetti putoaa neljäsosaan ja taso pienenee $10\,\text{dB} \cdot \lg 4 \approx 6{,}0\,\text{dB}$. Kahden lukeman erotuksen epävarmuus on enintään $2\Delta L = 2\,\text{dB}$, joten tätä pienemmät erot eivät ole mitattavia.
 **Mallivastaus:** Aineisto tukee päätelmää, että taso laskee noin $6\,\text{dB}$ joka kerta, kun etäisyys kaksinkertaistuu. Peräkkäisten lukemien erotukset ovat
 
@@ -116,7 +116,7 @@ Etäisyydellä $4{,}0\,\text{m}$ lukema on $85\,\text{dB}$, mutta epävarmuuden 
 **Muunnokset:** Ei tarvita: $r_2 : r_1 = 12\,\text{m} : 3{,}0\,\text{m} = 4$, joten $2^{\,k} = 4$ ja $k = 2$.
 **Sijoitus:** $L_\text{yksi} = 55\,\text{dB} - 2 \cdot 6\,\text{dB} = 43\,\text{dB}$. $L = 43\,\text{dB} + 3\,\text{dB} = 46\,\text{dB}$
 **Vastaus:** $46\,\text{dB}$, kokonaisina desibeleinä kuten lähtötieto.
-**Järkevyys:** Yhden yksikön taso on etäisyyden vuoksi selvästi pienempi kuin lähellä, ja toinen yksikkö nostaa sitä vain vähän. Tulos on hiljaisen keskustelun alapuolella, mutta makuuhuoneessa tasainen humina voi silti häiritä unta.
+**Järkevyys:** Yhden yksikön taso on etäisyyden vuoksi selvästi pienempi kuin lähellä, ja toinen yksikkö nostaa sitä vain vähän. Taso on pienempi kuin hiljaisen keskustelun taso, mutta makuuhuoneessa tasainen humina voi silti häiritä unta.
 
 ## fy5-16-L3-03
 **Kysytty:** miksi vastamelu vaimentaa matalaa huminaa paremmin kuin puhetta
@@ -143,7 +143,7 @@ Pienikin ajoitusvirhe tai muutaman senttimetrin paikkaero siirtää vaihetta pal
 ## fy5-16-L1-08
 **Kysytty:** miten kaiutin tuottaa äänen sähköisestä signaalista
 **Periaate:** Kaiuttimessa signaali on vaihtovirta, joka kulkee magneetin kentässä olevassa kelassa. Magneettikenttä kohdistaa virtaan vaihtuvan voiman, joten kela ja siihen kiinnitetty kartio värähtelevät, ja kartio synnyttää ilmaan ääniaallon.
-**Mallivastaus:** Kelan vaihtovirta ja magneetti saavat kartion värähtelemään signaalin tahdissa, ja kartio työntää ilmaa edestakaisin. Ääni, joka liikuttaa kalvoa ja synnyttää jännitteen, on mikrofonin toimintaa eikä kaiuttimen. Magneetti on kaiuttimessa paikallaan, eikä äänen synty perustu ilman lämpenemiseen.
+**Mallivastaus:** Kelan vaihtovirta ja magneetti saavat kartion värähtelemään signaalin tahdissa, ja kartio työntää ilmaa edestakaisin. Mikrofonissa tapahtuu päinvastoin: ääni liikuttaa kalvoa, ja liike synnyttää jännitteen. Magneetti on kaiuttimessa paikallaan, eikä äänen synty perustu ilman lämpenemiseen.
 
 ## fy5-16-L2-05
 **Annettu:** ennen levyjä taso laskee $90{,}3\,\text{dB}$:stä $74{,}4\,\text{dB}$:iin ja levyjen jälkeen $90{,}2\,\text{dB}$:stä $50{,}1\,\text{dB}$:iin ajassa $\Delta t = 0{,}40\,\text{s}$; lasku on tasainen
@@ -162,12 +162,12 @@ T_2 &= \frac{60\,\text{dB}}{40{,}1\,\text{dB}} \cdot 0{,}40\,\text{s} \\
 &= 60{,}3\,\%
 \end{aligned}$$
 **Vastaus:** $60{,}3\,\%$. Lähtötiedoissa on kolme merkitsevää numeroa, joten tulos annetaan kolmella.
-**Järkevyys:** Jälkikaiunta-aika lyheni noin $1{,}5\,\text{s}$:sta noin $0{,}6\,\text{s}$:iin, eli se on noin $0{,}4$-kertainen. Levyjen jälkeen taso laskee $40{,}1\,\text{dB} : 15{,}9\,\text{dB} \approx 2{,}5$ kertaa nopeammin, ja $1 - 1 : 2{,}5 = 0{,}6$ vastaa tulosta. Aika $0{,}6\,\text{s}$ sopii puheluokkaan.
+**Järkevyys:** Jälkikaiunta-aika lyheni noin $1{,}5\,\text{s}$:sta noin $0{,}6\,\text{s}$:iin, eli se on noin $0{,}4$-kertainen. Levyjen jälkeen taso laskee $40{,}1\,\text{dB} : 15{,}9\,\text{dB} \approx 2{,}5$-kertaisella nopeudella, ja $1 - 1 : 2{,}5 = 0{,}6$ vastaa tulosta. Aika $0{,}6\,\text{s}$ sopii puheluokkaan.
 
 ## fy5-16-L2-06
 **Annettu:** vaimennus $\Delta L = L_\text{ilman} - L_\text{este}$ taajuuksilla $125$, $500$, $2000$ ja $4000\,\text{Hz}$ taulukon arvoista; äänen nopeus $v = 343\,\text{m/s}$
 **Kysytty:** a) ero vaimennuksessa taajuuksilla $4000\,\text{Hz}$ ja $500\,\text{Hz}$; b) miksi matala ääni vaimenee huonommin
-**Periaate:** Esteen vaimennus on tason pudotus esteen takana. Aalto kiertyy esteen ohi sitä paremmin, mitä pidempi sen aallonpituus $\lambda = \dfrac{v}{f}$ on esteen kokoon verrattuna.
+**Periaate:** Esteen vaimennus on tason pudotus esteen takana. Aalto taipuu esteen taakse sitä paremmin, mitä pidempi sen aallonpituus $\lambda = \dfrac{v}{f}$ on esteen kokoon verrattuna.
 **Taulukon lukeminen:** Taulukosta vaimennukset ovat $125\,\text{Hz}$: $8{,}1\,\text{dB}$, $500\,\text{Hz}$: $13{,}4\,\text{dB}$, $2000\,\text{Hz}$: $22{,}2\,\text{dB}$ ja $4000\,\text{Hz}$: $25{,}2\,\text{dB}$.
 **Kaava:** $\Delta L = L_\text{ilman} - L_\text{este}$ ja $\lambda = \dfrac{v}{f}$
 **Muunnokset:** Ei tarvita.
@@ -225,7 +225,7 @@ $$\begin{aligned}
 \end{aligned}$$
 Kohta c: kotelo laskee sahauksen tason arvoon $87\,\text{dB}$, jolloin $n_1 = \dfrac{2}{3}$ ja $t_{\text{v},1} = \dfrac{8\,\text{h}}{2^{2/3}} = 5{,}04\,\text{h}$, osuus $1{,}0 : 5{,}04 = 0{,}198$. Uusi annos on $$\begin{aligned} D &= 0{,}198 + 1{,}0 + 0{,}375 \\ &= 1{,}57 \end{aligned}$$.
 **Vastaus:** a) noin $340\,\%$. b) vähintään $5{,}3\,\text{dB}$. c) Ei riitä yksin, koska annos on edelleen noin $160\,\%$ vertailuannoksesta. Kotelon lisäksi tarvitaan esimerkiksi kuulonsuojaimet, joiden vaimennus on vähintään $\dfrac{3\,\text{dB} \cdot \lg 1{,}57}{\lg 2} = 2{,}0\,\text{dB}$, tai höyläyskoneen sijoittaminen erilleen työpisteestä.
-**Järkevyys:** Sahaus ja höyläys ovat yli toiminta-arvon, joten annoksen täytyy olla yli $100\,\%$. Tavalliset suojaimet vaimentavat $20$–$30\,\text{dB}$, joten $5{,}3\,\text{dB}$ täyttyy helposti.
+**Järkevyys:** Sahaus ja höyläys ovat yli toiminta-arvon, joten annoksen täytyy olla yli $100\,\%$. Tavalliset suojaimet vaimentavat $20$–$30\,\text{dB}$, joten vaatimus $5{,}3\,\text{dB}$ täyttyy helposti.
 
 ## fy5-16-L3-05
 **Annettu:** $L_1 = 112\,\text{dB}$ etäisyydellä $r_1 = 2{,}0\,\text{m}$, kuulija etäisyydellä $r_2 = 8{,}0\,\text{m}$; tulppien vaimennus $\Delta L = 8\,\text{dB}$; konsertin kesto $t = 3{,}0\,\text{h}$; vertailu $L_0 = 85\,\text{dB}$ ja $t_0 = 8\,\text{h}$
@@ -266,7 +266,7 @@ Kohta c: annos on $\dfrac{3{,}0\,\text{h}}{1{,}59\,\text{h}} = 1{,}89$ eli $190\
 **Muunnokset:** $t_0 = 8\,\text{h} = 8 \cdot 60\,\text{min} = 480\,\text{min}$.
 **Sijoitus:** $L_\text{korva} = 105\,\text{dB} - 12\,\text{dB} = 93\,\text{dB}$, $n = \dfrac{93\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{8}{3}$, $t_\text{v} = \dfrac{480\,\text{min}}{2^{8/3}} = \dfrac{480\,\text{min}}{6{,}350} = 75{,}6\,\text{min}$
 **Vastaus:** $76\,\text{min}$. Taso luetaan kuvasta kokonaisena desibelinä ja sääntö on arvio, joten kaksi merkitsevää numeroa riittää.
-**Järkevyys:** Taso korvassa on $8\,\text{dB}$ vertailutason yläpuolella, tasojen $6\,\text{dB}$ ($120\,\text{min}$) ja $9\,\text{dB}$ ($60\,\text{min}$) välissä, joten noin $76\,\text{min}$ on järkevä. Ilman tulppia aika olisi vain $4{,}7\,\text{min}$, joten tulpat pidentävät sitä noin kuusitoistakertaiseksi.
+**Järkevyys:** Taso korvassa on $8\,\text{dB}$ vertailutason yläpuolella, siis $6\,\text{dB}$:n ($120\,\text{min}$) ja $9\,\text{dB}$:n ($60\,\text{min}$) ylityksen välissä, joten noin $76\,\text{min}$ on järkevä tulos. Ilman tulppia aika olisi vain $4{,}7\,\text{min}$, joten tulpat pidentävät sitä noin kuusitoistakertaiseksi.
 
 ## fy5-16-L2-10
 **Annettu:** tasot $L_1 = 85\,\text{dB}$ ja $L_2 = 94\,\text{dB}$, aika $t_1 = 8\,\text{h}$; b-kohdassa tason muutos $3\,\text{dB}$ tai $10\,\text{dB}$. Aineistosta (Työterveyslaitos, *Melu*, luettu 15. marraskuuta 2026): meluasetuksen alempi toiminta-arvo $80\,\text{dB(A)}$, ylempi toiminta-arvo $85\,\text{dB(A)}$ ja raja-arvo $87\,\text{dB(A)}$ sekä tieto, että melun energia-annos määritetään aina kahdeksan tunnin laskennalliselle työpäivälle. Laskuissa kirjoitetaan lyhyesti dB.
@@ -303,7 +303,7 @@ t_2 &= \frac{8\,\text{h}}{7{,}943} \\
 
 a) Taso ei ole verrannollinen intensiteettiin $I$, vaan sen logaritmiin: yhtä suuri lisäys tasossa vastaa aina yhtä suurta kerrointa intensiteetissä. Siksi kuuloalueen intensiteetit, jotka kasvavat kuulokynnyksestä kipukynnykseen noin $10^{12}$-kertaisiksi, mahtuvat välille $0$–$120\,\text{dB}$.
 
-b) $3\,\text{dB}$:n lisäys noin kaksinkertaistaa intensiteetin (kerroin $2{,}0$), ja $10\,\text{dB}$:n lisäys kymmenkertaistaa sen.
+b) $3\,\text{dB}$:n lisäys suunnilleen kaksinkertaistaa intensiteetin (kerroin $2{,}0$), ja $10\,\text{dB}$:n lisäys kymmenkertaistaa sen.
 
 c) Kun altistus saavuttaa ylemmän toiminta-arvon $85\,\text{dB}$ tai ylittää sen, kuulonsuojaimia on käytettävä. Jos arvo ylittyy, työnantajan on lisäksi laadittava meluntorjuntaohjelma ja merkittävä alueet, joilla tällaista altistumista voi esiintyä.
 

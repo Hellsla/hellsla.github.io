@@ -123,7 +123,7 @@ akselit 0
 **Muunnokset:** Tulos muutetaan lopuksi yksikköön $\text{km/h}$: $1\,\text{m/s} = \dfrac{0{,}001\,\text{km}}{\tfrac{1}{3600}\,\text{h}} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $v = \sqrt{0{,}10\cdot 9{,}81\,\text{m/s}^2\cdot 60\,\text{m}} = \sqrt{58{,}86\,\text{m}^2/\text{s}^2} = 7{,}672\,\text{m/s} = 7{,}672\cdot 3{,}6\,\text{km/h} = 27{,}62\,\text{km/h}$
 **Vastaus:** $27\,\text{km/h}$. Tarkka arvo on $27{,}62\,\text{km/h}$, ja kaksi merkitsevää numeroa on kuten säteessä $60\,\text{m}$ ja kertoimessa $0{,}10$. Kyse on suurimmasta sallitusta nopeudesta, joten raja pyöristetään alaspäin: $28\,\text{km/h}$ ylittäisi rajan.
-**Järkevyys:** Jäällä kaarteeseen on ajettava hyvin hitaasti, ja kuivalla asfaltilla ($\mu_0 \approx 0{,}8$) sama kaarre onnistuisi $\sqrt{8} \approx 2{,}8$ kertaa suuremmalla nopeudella, noin $78\,\text{km/h}$. Massa supistui, joten raskaskaan auto ei pysy kaarteessa paremmin.
+**Järkevyys:** Jäällä kaarteeseen on ajettava hyvin hitaasti, ja kuivalla asfaltilla ($\mu_0 \approx 0{,}8$) sama kaarre onnistuisi $\sqrt{8} \approx 2{,}8$-kertaisella nopeudella, noin $78\,\text{km/h}$. Massa supistui, joten raskaskaan auto ei pysy kaarteessa paremmin.
 
 ## fy5-4-L3-02
 **Annettu:** $m = 0{,}40\,\text{kg}$, $r = 0{,}80\,\text{m}$, narun suurin jännitysvoima $T_\text{max} = 25\,\text{N}$, pöytä sileä ja vaakasuora
@@ -173,7 +173,7 @@ Väite, ettei sivuttaista voimaa ole, on väärä, koska nopeuden suunta muuttuu
 ## fy5-4-L1-07
 **Kysytty:** mihin suuntaan tasaisesti kaarteessa ajavan pyöräilijän kiihtyvyys osoittaa.
 **Periaate:** Kiihtyvyys on nopeuden muutos jaettuna ajalla, ja nopeus on vektori. Kun vauhti pysyy samana mutta nopeuden suunta kääntyy kaarteen sisäpuolelle, nopeuden muutos ja kiihtyvyys osoittavat kohti radan keskipistettä.
-**Mallivastaus:** Kiihtyvyys osoittaa kohti radan keskipistettä, koska nopeuden suunta kääntyy koko ajan sisäänpäin. Se on kohtisuorassa nopeutta vastaan, joten se muuttaa vain suuntaa eikä vauhtia. Liikkeen suuntainen kiihtyvyys muuttaisi vauhtia, mikä ei pidä paikkaansa. Kiihtyvyys ei ole nolla, koska nopeuden suunta muuttuu. Ulospäin osoittava kiihtyvyys ei ole oikein, vaikka pyöräilijästä tuntuu kuin hän työntyisi ulos.
+**Mallivastaus:** Kiihtyvyys osoittaa kohti radan keskipistettä, koska nopeuden suunta kääntyy koko ajan sisäänpäin. Se on kohtisuorassa nopeutta vastaan, joten se muuttaa vain suuntaa eikä vauhtia. Liikkeen suuntainen kiihtyvyys muuttaisi vauhtia, mutta vauhti pysyy samana. Kiihtyvyys ei ole nolla, koska nopeuden suunta muuttuu. Ulospäin osoittava kiihtyvyys ei ole oikein, vaikka pyöräilijästä tuntuu kuin hän työntyisi ulos.
 
 ## fy5-4-L1-08
 **Annettu:** alkuperäinen normaalikiihtyvyys $a_1 = 1{,}0\,\text{m/s}^2$, uusi nopeus $v_2 = 3\,v_1$, sama kaarre eli sama säde $r$
@@ -226,7 +226,7 @@ akselit 0
 **Sijoitus:** $F_\mu = 850\,\text{kg}\cdot\dfrac{(18\,\text{m/s})^2}{75\,\text{m}} = 850\,\text{kg}\cdot 4{,}32\,\text{m/s}^2 = 3672\,\text{N} = 3{,}672\,\text{kN}$
 **Vastaus:** $3{,}7\,\text{kN}$ kohti kaarteen keskipistettä, kaksi merkitsevää numeroa kuten nopeudessa $18\,\text{m/s}$ ja säteessä $75\,\text{m}$.
 **Järkevyys:** Normaalikiihtyvyys on $4{,}32\,\text{m/s}^2$ eli noin $0{,}44\,g$, ja auton paino on noin $8{,}3\,\text{kN}$. Kitkan on siis oltava noin $0{,}44$-kertainen painoon verrattuna, mikä on mahdollista märällä asfaltilla. Oppilaan tulos vaatisi kitkan, joka on noin $0{,}88$-kertainen painoon verrattuna, ja se vaatisi jo erittäin hyvän pidon.
-**Mallivastaus virheestä:** Oppilas piirsi autoon ulospäin osoittavan keskipakoisvoiman ja lisäsi sen kitkaan. Sellaista todellista voimaa ei ole, koska mikään kappale ei vedä autoa ulospäin. Lauseke $m\tfrac{v^2}{r}$ on kokonaisvoiman suuruus eikä oma voimansa, ja kokonaisvoima syntyy pelkästä kitkasta. Siksi kitka on $m\tfrac{v^2}{r} = 3672\,\text{N}$, ja oppilaan laskema kaksinkertainen arvo $7344\,\text{N}$ on kaksi kertaa liian suuri.
+**Mallivastaus virheestä:** Oppilas piirsi autoon ulospäin osoittavan keskipakoisvoiman ja lisäsi sen kitkaan. Sellaista todellista voimaa ei ole, koska mikään kappale ei vedä autoa ulospäin. Lauseke $m\tfrac{v^2}{r}$ on kokonaisvoiman suuruus eikä erillinen voima, ja kokonaisvoima syntyy pelkästä kitkasta. Siksi kitka on $m\tfrac{v^2}{r} = 3672\,\text{N}$, ja oppilaan laskema kaksinkertainen arvo $7344\,\text{N}$ on kaksi kertaa liian suuri.
 
 ## fy5-4-L2-08
 **Kysytty:** mikä neljästä voimakuviosta esittää oikein vaunuun vaikuttavat voimat silmukan ylimmässä kohdassa.
@@ -280,7 +280,7 @@ akselit 0
 b) $N_2 = 60{,}0\,\text{kg}\cdot(14{,}1 - 9{,}81)\,\text{m/s}^2 = 60{,}0\,\text{kg}\cdot 4{,}29\,\text{m/s}^2 = 257{,}4\,\text{N}$ ja $N_1 = 60{,}0\,\text{kg}\cdot(9{,}81 + 53{,}2)\,\text{m/s}^2 = 3780{,}6\,\text{N}$. Painoa $mg = 588{,}6\,\text{N}$ verrataan: $\tfrac{N_1}{mg} = \tfrac{3780{,}6}{588{,}6} = 6{,}42$.
 c) $v_\text{min} = \sqrt{9{,}81\,\text{m/s}^2\cdot 13{,}90\,\text{m}} = \sqrt{136{,}4\,\text{m}^2/\text{s}^2} = 11{,}7\,\text{m/s}$
 **Vastaus:** Tukivoima ylhäällä on noin $260\,\text{N}$ (kaksi merkitsevää numeroa, koska erotus $14{,}1 - 9{,}81$ on tarkka vain noin kahden numeron tarkkuudella). Alhaalla tukivoima on $3{,}8\,\text{kN}$ eli noin $6{,}4$-kertainen painoon verrattuna, ja silmukan säde on noin $13{,}9\,\text{m}$. Pienin nopeus ylhäällä on $11{,}7\,\text{m/s}$.
-**Järkevyys:** Taulukon nopeus ylhäällä $14{,}0\,\text{m/s}$ on suurempi kuin $11{,}7\,\text{m/s}$, ja mitattu kiihtyvyys $14{,}1\,\text{m/s}^2$ on suurempi kuin $g$, joten tukivoima on positiivinen: matkustaja pysyy kosketuksessa vaunuun ja tuntee itsensä ylhäällä kevyeksi, vain noin $0{,}44$-kertaiseksi painoonsa verrattuna ($257{,}4 : 588{,}6$).
+**Järkevyys:** Taulukon nopeus ylhäällä $14{,}0\,\text{m/s}$ on suurempi kuin $11{,}7\,\text{m/s}$, ja mitattu kiihtyvyys $14{,}1\,\text{m/s}^2$ on suurempi kuin $g$, joten tukivoima on positiivinen: matkustaja pysyy kosketuksessa vaunuun ja tuntee itsensä ylhäällä kevyeksi, koska tukivoima on vain noin $0{,}44$-kertainen hänen painoonsa verrattuna ($257{,}4 : 588{,}6$).
 
 Alhaalla hän painuu istuinta vasten, mikä sopii kokemukseen vuoristoradasta. Säteen kaksi arvoa ovat lähellä toisiaan ($13{,}91\,\text{m}$ ja $13{,}90\,\text{m}$), joten aineisto sopii ympyrärataan. Energiatarkistus (ilman kitkaa): $v_1^2 - v_2^2 = 543{,}8\,\text{m}^2/\text{s}^2$ ja $4\,g\,r = 545{,}4\,\text{m}^2/\text{s}^2$, joten aineisto on energian säilymisen mukainen ja alhaalla tukivoima on yli $6\,mg$, kuten kitkattomassa silmukassa kuuluukin.
 
@@ -305,7 +305,7 @@ Yhtälöt jaetaan keskenään, jolloin $N$ ja $m$ supistuvat:
 
 $$\dfrac{\sin\alpha + \mu_0\cos\alpha}{\cos\alpha - \mu_0\sin\alpha} = \dfrac{v^2}{g\,r}$$
 
-Murtolauseke jaetaan osoittajasta ja nimittäjästä suureella $\cos\alpha$:
+Murtolausekkeen osoittaja ja nimittäjä jaetaan luvulla $\cos\alpha$:
 
 $$\dfrac{\tan\alpha + \mu_0}{1 - \mu_0\tan\alpha} = \dfrac{v^2}{g\,r}$$
 
@@ -317,12 +317,12 @@ a) $v_0 = \sqrt{1275{,}3\,\text{m}^2/\text{s}^2\cdot 0{,}1405} = 13{,}39\,\text{
 b) Murtolauseke on $\dfrac{0{,}1405 + 0{,}40}{1 - 0{,}40\cdot 0{,}1405} = \dfrac{0{,}5405}{0{,}9438} = 0{,}5727$, joten
 $v_\text{max} = \sqrt{1275{,}3\,\text{m}^2/\text{s}^2\cdot 0{,}5727} = 27{,}03\,\text{m/s} = 97{,}3\,\text{km/h}$.
 Vaakasuorassa kaarteessa ($\alpha = 0$) olisi $v = \sqrt{\mu_0\,g\,r} = \sqrt{0{,}40\cdot 1275{,}3\,\text{m}^2/\text{s}^2} = 22{,}58\,\text{m/s} = 81{,}3\,\text{km/h}$.
-**Vastaus:** $v_\text{max} \approx 97\,\text{km/h}$, kaksi merkitsevää numeroa kuten kulmassa $8{,}0\,{}^\circ$ ja kertoimessa $0{,}40$. Ilman kitkaa kaarre kulkisi nopeudella $v_0 \approx 48\,\text{km/h}$, ja vaakasuorassa kaarteessa suurin nopeus olisi noin $81\,\text{km/h}$, joten kallistus nostaa rajaa noin $16\,\text{km/h}$ eli noin viidenneksen.
+**Vastaus:** $v_\text{max} \approx 97\,\text{km/h}$, kaksi merkitsevää numeroa kuten kulmassa $8{,}0\,{}^\circ$ ja kertoimessa $0{,}40$. Ilman kitkaa auto voisi ajaa kaarteen nopeudella $v_0 \approx 48\,\text{km/h}$, ja vaakasuorassa kaarteessa suurin nopeus olisi noin $81\,\text{km/h}$, joten kallistus nostaa rajaa noin $16\,\text{km/h}$ eli noin viidenneksen.
 **Järkevyys:** Rajatapaus $\mu_0 = 0$ antaa $v_\text{max} = v_0$, ja rajatapaus $\alpha = 0$ antaa vaakasuoran kaarteen tuloksen, joten kaava toimii molemmissa. Tulos $97\,\text{km/h}$ on suurempi kuin $81\,\text{km/h}$ ja $48\,\text{km/h}$, kuten kuuluukin. Voimakuvion kitkan suuruus on $0{,}40\cdot N$ ja tukivoima suurempi kuin paino ($N \approx 1{,}07\,mg$, koska $N = \tfrac{mg}{\cos\alpha - \mu_0\sin\alpha}$), joten pystysuunnan tasapaino täsmää.
 **Mallivastaus perustelusta:** Kallistetulla tiellä tukivoima ei ole pystysuora, vaan se kallistuu kohti kaarteen keskipistettä. Sen vaakasuora komponentti antaa osan keskipisteeseen osoittavasta kokonaisvoimasta, joten kitkan ei tarvitse antaa koko keskipisteeseen osoittavaa kokonaisvoimaa. Sama kitkakerroin riittää siksi suuremmalle nopeudelle, ja jäisellä tai märällä tiellä kallistus voi olla ratkaiseva. Nopeudella $v_0$ kitkaa ei tarvita lainkaan.
 
 ## fy5-4-L3-06
-**Annettu:** $m = 1200\,\text{kg}$; $v = 20\,\text{m/s}$; kuvaajasta tässä nopeudessa $F = 8{,}0\,\text{kN}$; $g = 9{,}81\,\text{m/s}^2$; vaakasuora tie, kitka on ainoa vaakasuuntainen voima
+**Annettu:** $m = 1200\,\text{kg}$; $v = 20\,\text{m/s}$; kuvaajasta tällä nopeudella $F = 8{,}0\,\text{kN}$; $g = 9{,}81\,\text{m/s}^2$; vaakasuora tie, kitka on ainoa vaakasuuntainen voima
 **Kysytty:** pienin lepokitkakerroin $\mu_0$ (ei yksikköä)
 **Periaate:** Kitkavoima on ainoa vaakasuuntainen voima, joten se on kokonaisvoima kohti kaarteen keskipistettä. Tie on vaakasuora ja pystysuunnassa ei ole kiihtyvyyttä, joten tukivoima on $N = mg$. Auto pysyy tiellä, kun tarvittava kitka ei ylitä lähtökitkaa $\mu_0 N$; rajatapauksessa $F = \mu_0 N$.
 **Kuvaajan lukeminen:** Käyrälle merkitty piste on apuviivojen $v = 20\,\text{m/s}$ ja $F = 8{,}0\,\text{kN}$ risteyksessä (pystyakselin luku on kilonewtoneina). Luetaan tarvittava kitka $F = 8{,}0\,\text{kN}$ nopeudella $20\,\text{m/s}$.

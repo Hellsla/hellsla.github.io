@@ -63,7 +63,7 @@
       "choices": [
         {
           "text": "Pienempään, koska suurempi lohkare vetää voimakkaammin.",
-          "feedback": "Mallissa käy toisin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$:n voima, ja voimanuolet ovat yhtä pitkät. Gravitaatio on kahden kappaleen vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat yhtä suuret. Massojen ero näkyy kiihtyvyyksissä: pienempi lohkare kiihtyy viisi kertaa enemmän, $41{,}7\\,\\text{nm/s}^2$, kun suurempi kiihtyy $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy toisin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$:n voima, ja voimanuolet ovat yhtä pitkät. Gravitaatio on kahden kappaleen vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat yhtä suuret. Massojen ero näkyy kiihtyvyyksissä: pienemmän lohkareen kiihtyvyys on viisinkertainen, $41{,}7\\,\\text{nm/s}^2$, kun suuremman kiihtyvyys on $8{,}34\\,\\text{nm/s}^2$."
         },
         {
           "text": "Kumpaankin vaikuttaa yhtä suuri voima.",
@@ -90,7 +90,7 @@
       "choices": [
         {
           "text": "Voima puolittuu, koska etäisyys kaksinkertaistuu.",
-          "feedback": "Mallissa käy toisin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin eli neljäsosaan. Voima ei ole kääntäen verrannollinen etäisyyteen vaan etäisyyden neliöön: kaksinkertainen etäisyys tarkoittaa $2^2 = 4$ kertaa pienempää voimaa."
+          "feedback": "Mallissa käy toisin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin eli neljäsosaan. Voima ei ole kääntäen verrannollinen etäisyyteen vaan etäisyyden neliöön: kun etäisyys kaksinkertaistuu, voima pienenee neljäsosaan ($2^2 = 4$)."
         },
         {
           "text": "Voima pienenee neljäsosaan alkuperäisestä.",
@@ -282,7 +282,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja gravitaatiolakiin. Palaa sitten alun kysymykseen: vetääkö omena Maata, ja miksi Maa ei liiku omenaa kohti?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja gravitaatiolakiin. Palaa sitten alun kysymykseen: vetääkö omena Maata, ja miksi Maa ei liiku omenaa kohti?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -328,7 +328,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Avaruusluotain, jonka massa on $m$, nousee suoraan ylöspäin Maan pinnalta. Kuinka korkealla Maan pinnan yläpuolella Maan luotaimeen kohdistama gravitaatiovoima on puolet sen arvosta Maan pinnalla? Maan säde on $6378\\,\\text{km}$. Anna vastaus kilometreinä.",
+      "prompt": "Avaruusluotain, jonka massa on $m$, nousee suoraan ylöspäin Maan pinnalta. Kuinka korkealla Maan pinnan yläpuolella luotain on, kun Maa vetää sitä voimalla, joka on puolet voimasta Maan pinnalla? Maan säde on $6378\\,\\text{km}$. Anna vastaus kilometreinä.",
       "answer": 2640,
       "unit": "km",
       "tolerance": 0.02,
@@ -405,7 +405,7 @@
           "feedback": "Kerroit neljällä. Etäisyys on kaavan nimittäjässä, joten etäisyyden kasvaessa voima pienenee: jaa luvulla $2^2 = 4$."
         }
       ],
-      "solution": "**Annettu:** alkuperäinen voima $F = 12\\,\\text{N}$; toinen massa $3m_2$; etäisyys $2r$\n\n**Kysytty:** uusi gravitaatiovoima $F'$ newtoneina\n\n**Periaate:** Newtonin gravitaatiolain mukaan voima on suoraan verrannollinen kumpaankin massaan ja kääntäen verrannollinen etäisyyden neliöön. Kun lasketaan uuden ja vanhan voiman suhde, $\\gamma$, $m_1$, $m_2$ ja $r$ supistuvat pois.\n\n**Kaava:** $\\dfrac{F'}{F} = \\dfrac{\\gamma \\tfrac{m_1 \\cdot 3m_2}{(2r)^2}}{\\gamma \\tfrac{m_1 m_2}{r^2}} = \\dfrac{3}{4}$, josta $F' = \\dfrac{3}{4} F$\n\n**Muunnokset:** Ei tarvita: voima on newtoneina, ja suhde on ilman yksikköä.\n\n**Sijoitus:** $F' = \\tfrac{3}{4} \\cdot 12\\,\\text{N} = 9{,}0\\,\\text{N}$\n\n**Vastaus:** $9{,}0\\,\\text{N}$, kaksi merkitsevää numeroa kuten voimassa $12\\,\\text{N}$.\n\n**Järkevyys:** Massan kolminkertaistuminen yksinään antaisi $36\\,\\text{N}$ ja etäisyyden kaksinkertaistuminen yksinään $3{,}0\\,\\text{N}$. Yhdessä vaikutukset melkein kumoavat toisensa, joten voima on vähän pienempi kuin alussa, kuten $9{,}0\\,\\text{N}$ on."
+      "solution": "**Annettu:** alkuperäinen voima $F = 12\\,\\text{N}$; toinen massa $3m_2$; etäisyys $2r$\n\n**Kysytty:** uusi gravitaatiovoima $F'$ newtoneina\n\n**Periaate:** Newtonin gravitaatiolain mukaan voima on suoraan verrannollinen kumpaankin massaan ja kääntäen verrannollinen etäisyyden neliöön. Kun lasketaan uuden ja vanhan voiman suhde, $\\gamma$, $m_1$, $m_2$ ja $r$ supistuvat pois.\n\n**Kaava:** $\\dfrac{F'}{F} = \\dfrac{\\gamma \\tfrac{m_1 \\cdot 3m_2}{(2r)^2}}{\\gamma \\tfrac{m_1 m_2}{r^2}} = \\dfrac{3}{4}$, josta $F' = \\dfrac{3}{4} F$\n\n**Muunnokset:** Ei tarvita: voima on newtoneina, ja suhde on ilman yksikköä.\n\n**Sijoitus:** $F' = \\tfrac{3}{4} \\cdot 12\\,\\text{N} = 9{,}0\\,\\text{N}$\n\n**Vastaus:** $9{,}0\\,\\text{N}$, kaksi merkitsevää numeroa kuten voimassa $12\\,\\text{N}$.\n\n**Järkevyys:** Massan kolminkertaistuminen yksinään antaisi $36\\,\\text{N}$ ja etäisyyden kaksinkertaistuminen yksinään $3{,}0\\,\\text{N}$. Yhdessä vaikutukset melkein kumoavat toisensa, joten on järkevää, että voima $9{,}0\\,\\text{N}$ on vain vähän pienempi kuin alussa."
     },
     {
       "id": "tarkistus-3",

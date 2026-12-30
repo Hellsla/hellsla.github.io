@@ -102,7 +102,7 @@ M &= \dfrac{g R^2}{\gamma} \\
 ## fy5-5-L2-03
 **Annettu:** luotaimen massa $m = 1200\,\text{kg}$, voima $F = 1{,}00\,\text{kN}$, Maan massa $M = 5{,}97 \cdot 10^{24}\,\text{kg}$ ja säde $R = 6378\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
 **Kysytty:** korkeus $h$ Maan pinnasta kilometreinä
-**Periaate:** Maa vetää luotainta kuin sen massa olisi keskipisteessä, joten gravitaatiolaista saadaan ensin etäisyys $r$ Maan keskipisteestä. Korkeus pinnasta on tämä etäisyys vähennettynä Maan säteellä.
+**Periaate:** Maa vetää luotainta kuin sen massa olisi keskipisteessä, joten gravitaatiolaista saadaan ensin etäisyys $r$ Maan keskipisteestä. Korkeus pinnasta saadaan, kun tästä etäisyydestä vähennetään Maan säde.
 **Kaava:** $$\begin{aligned} F &= \gamma\dfrac{Mm}{r^2} \\ r^2 &= \dfrac{\gamma M m}{F} \\ r &= \sqrt{\dfrac{\gamma M m}{F}} \\ h &= r - R \\ &= \sqrt{\dfrac{\gamma M m}{F}} - R \end{aligned}$$
 **Muunnokset:** $F = 1{,}00\,\text{kN} = 1000\,\text{N}$; $R = 6378\,\text{km} = 6{,}378 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km} = 1000\,\text{m}$
 **Sijoitus:** Osoittaja on
@@ -155,17 +155,17 @@ Voima $1{,}00\,\text{kN}$ on noin $\tfrac{1}{11{,}8}$ siitä, joten etäisyyden 
 **Muunnokset:** Ei tarvita: etäisyys voidaan pitää kilometreinä, koska vastaus pyydetään kilometreinä, ja massojen suhteessa yksikkö supistuu.
 **Sijoitus:** $\sqrt{\dfrac{7{,}35 \cdot 10^{22}\,\text{kg}}{5{,}97 \cdot 10^{24}\,\text{kg}}} = 0{,}11096$ ja $x = \dfrac{3{,}84 \cdot 10^{5}\,\text{km}}{1{,}11096} = 3{,}456 \cdot 10^{5}\,\text{km}$. Yhtälöllä $\dfrac{d - x}{x} = -\sqrt{\tfrac{m_\text{K}}{M}}$ on toinenkin juuri, $x \approx 4{,}32 \cdot 10^{5}\,\text{km}$ Kuun takana, mutta se hylätään, koska luotain on Maan ja Kuun välissä.
 **Vastaus:** $346\,000\,\text{km}$ eli $3{,}46 \cdot 10^{5}\,\text{km}$, kolme merkitsevää numeroa kuten massoissa ja etäisyydessä.
-**Järkevyys:** Kohta on noin $90\,\%$ matkasta Kuuhun, mikä on järkevää, koska Maan massa on noin $81$-kertainen Kuun massaan verrattuna: voimat ovat yhtä suuret, kun Maahan on $\sqrt{81} = 9$ kertaa pidempi matka kuin Kuuhun. Tässä $\tfrac{345\,600}{38\,400} \approx 9{,}0$.
+**Järkevyys:** Kohta on noin $90\,\%$ matkasta Kuuhun, mikä on järkevää, koska Maan massa on noin $81$-kertainen Kuun massaan verrattuna: voimat ovat yhtä suuret, kun Maahan on $\sqrt{81} = 9$ kertaa niin pitkä matka kuin Kuuhun. Tässä $\tfrac{345\,600}{38\,400} \approx 9{,}0$.
 
 ## fy5-5-L3-02
 **Annettu:** planeetan säde $R_\text{p} = 2R$, sama keskimääräinen tiheys $\rho$ kuin Maalla, Maan pinnalla $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** gravitaatiokentän voimakkuus $g_\text{p}$ planeetan pinnalla
-**Periaate:** Pallosymmetrisen planeetan kenttä pinnalla on $g = \gamma \tfrac{M}{R^2}$. Kun tiheys on sama, massa on tiheys kertaa pallon tilavuus, $M = \rho \cdot \tfrac{4}{3}\pi R^3$, joten massa kasvaa säteen kuutiossa mutta nimittäjä vain neliössä. Silloin $g$ on suoraan verrannollinen säteeseen.
+**Periaate:** Pallosymmetrisen planeetan kenttä pinnalla on $g = \gamma \tfrac{M}{R^2}$. Kun tiheys on sama, massa on tiheys kertaa pallon tilavuus, $M = \rho \cdot \tfrac{4}{3}\pi R^3$, joten massa on verrannollinen säteen kuutioon mutta nimittäjä vain säteen neliöön. Silloin $g$ on suoraan verrannollinen säteeseen.
 **Kaava:** $$\begin{aligned} M &= \rho\,\tfrac{4}{3}\pi R^3 \\ g &= \gamma\dfrac{M}{R^2} \\ &= \tfrac{4}{3}\pi\gamma\rho R \\ \dfrac{g_\text{p}}{g} &= \dfrac{R_\text{p}}{R} \\ g_\text{p} &= \dfrac{R_\text{p}}{R}\, g \end{aligned}$$
 **Muunnokset:** Ei tarvita: säteiden suhde on ilman yksikköä.
 **Sijoitus:** $g_\text{p} = \dfrac{2R}{R} \cdot 9{,}81\,\text{m/s}^2 = 19{,}62\,\text{m/s}^2$
 **Vastaus:** $19{,}6\,\text{m/s}^2$, kolme merkitsevää numeroa kuten Maan arvossa $9{,}81\,\text{m/s}^2$.
-**Järkevyys:** Toisella reitillä: kaksinkertainen säde ja sama tiheys antavat $2^3 = 8$ kertaa suuremman massan, ja etäisyyden neliö kasvaa $2^2 = 4$-kertaiseksi, joten kenttä on $\tfrac{8}{4} = 2$-kertainen. Tulos on Jupiterin kentän ($24{,}8\,\text{m/s}^2$) ja Maan kentän välissä.
+**Järkevyys:** Toisella reitillä: kaksinkertainen säde ja sama tiheys antavat $2^3 = 8$-kertaisen massan, ja etäisyyden neliö kasvaa $2^2 = 4$-kertaiseksi, joten kenttä on $\tfrac{8}{4} = 2$-kertainen. Tulos on Jupiterin kentän ($24{,}8\,\text{m/s}^2$) ja Maan kentän välissä.
 
 ## fy5-5-L3-03
 **Annettu:** Auringon massa $M_\text{A} = 1{,}99 \cdot 10^{30}\,\text{kg}$ ja etäisyys $r_\text{A} = 1{,}50 \cdot 10^{8}\,\text{km}$; Kuun massa $M_\text{K} = 7{,}35 \cdot 10^{22}\,\text{kg}$ ja etäisyys $r_\text{K} = 3{,}84 \cdot 10^{5}\,\text{km}$
@@ -181,24 +181,24 @@ $$\begin{aligned}
 &= 2{,}707 \cdot 10^{7} \cdot 6{,}554 \cdot 10^{-6} \\
 &= 177{,}4
 \end{aligned}$$
-**Vastaus:** Aurinko vetää Maata noin $177$ kertaa voimakkaammin kuin Kuu; kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Auringon massa on noin $27$ miljoonakertainen, mutta se on noin $390$ kertaa kauempana, mikä pienentää voimaa $390^2 \approx 150\,000$-kertaisesti: $\tfrac{2{,}7 \cdot 10^{7}}{1{,}5 \cdot 10^{5}} \approx 180$. Aurinko pitää Maan radallaan, vaikka Kuu on paljon lähempänä.
+**Vastaus:** Aurinko vetää Maata voimalla, joka on noin $177$-kertainen Kuun vetovoimaan verrattuna; kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Auringon massa on noin $27$ miljoonaa kertaa Kuun massa, mutta Aurinko on noin $390$ kertaa niin kaukana kuin Kuu, mikä pienentää voimaa $390^2 \approx 150\,000$-kertaisesti: $\tfrac{2{,}7 \cdot 10^{7}}{1{,}5 \cdot 10^{5}} \approx 180$. Aurinko pitää Maan radallaan, vaikka Kuu on paljon lähempänä.
 
 ## fy5-5-L1-06
 **Kysytty:** kuinka suurella voimalla Kuu vetää Maata, kun Maa vetää Kuuta gravitaatiovoimalla.
 **Periaate:** Gravitaatio on kahden kappaleen välinen vuorovaikutus. Newtonin kolmannen lain mukaan vuorovaikutuksen osapuolet vaikuttavat toisiinsa yhtä suurilla ja vastakkaissuuntaisilla voimilla, ja Newtonin gravitaatiolain mukaan voiman suuruus on $F = \gamma \tfrac{m_1 m_2}{r^2}$, jossa kumpikin massa on tulossa mukana.
 **Mallivastaus:** Kuu vetää Maata täsmälleen yhtä suurella voimalla kuin Maa vetää Kuuta, koska voimat ovat saman vuorovaikutuksen vastavoimia. Gravitaatiolaissa massat ovat symmetrisessä tulossa $m_1 m_2$, joten voima on kummallekin kappaleelle sama.
 
-Massojen ero ei näy voimassa vaan kiihtyvyydessä: Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa Maata noin $81$ kertaa kevyempään kappaleeseen (Maan massa on noin $81$-kertainen Kuun massaan verrattuna). Liike ei vaikuta voimaan, ja pienikin kappale vetää suurta.
+Massojen ero ei näy voimassa vaan kiihtyvyydessä: Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa kappaleeseen, jonka massa on noin $81$. osa Maan massasta (Maan massa on noin $81$-kertainen Kuun massaan verrattuna). Liike ei vaikuta voimaan, ja pienikin kappale vetää suurta.
 
 ## fy5-5-L1-07
 **Kysytty:** mikä on gravitaatiovoima, kun toisen kappaleen massa ja kappaleiden etäisyys kaksinkertaistuvat.
-**Periaate:** Newtonin gravitaatiolain $F = \gamma \tfrac{m_1 m_2}{r^2}$ mukaan voima on suoraan verrannollinen massojen tuloon ja kääntäen verrannollinen etäisyyden neliöön. Kumpikin muutos kerrotaan omalla kertoimellaan.
+**Periaate:** Newtonin gravitaatiolain $F = \gamma \tfrac{m_1 m_2}{r^2}$ mukaan voima on suoraan verrannollinen massojen tuloon ja kääntäen verrannollinen etäisyyden neliöön. Voima kerrotaan kummankin muutoksen kertoimella.
 **Mallivastaus:** Kun toinen massa kaksinkertaistuu, voima kaksinkertaistuu. Kun etäisyys kaksinkertaistuu, voima pienenee neljäsosaan, koska etäisyys on kaavassa toisessa potenssissa. Uusi voima on $F' = \tfrac{2}{2^2}\,F = \tfrac{1}{2}\,F$ eli voima puolittuu. Muutokset eivät kumoa toisiaan, koska etäisyyden vaikutus on voimakkaampi. Pelkkä massan muutos antaisi kertoimen $2$ ja pelkkä etäisyyden muutos kertoimen $\tfrac{1}{4}$, mutta kumpikin muutos on huomioitava.
 
 ## fy5-5-L1-08
 **Kysytty:** mikä virhe opiskelijan laskussa on, kun hän käyttää etäisyytenä $r = 400\,\text{km}$ ja saa liian suuren voiman.
-**Periaate:** Newtonin gravitaatiolaissa $r$ on kappaleiden keskipisteiden välinen etäisyys. Pallosymmetrinen Maa vetää ulkopuolista kappaletta kuin sen koko massa olisi keskipisteessä, joten $r$ mitataan Maan keskipisteestä, ei pinnalta.
+**Periaate:** Newtonin gravitaatiolaissa $r$ on kappaleiden keskipisteiden välinen etäisyys. Pallosymmetrinen Maa vetää ulkopuolista kappaletta kuin sen koko massa olisi keskipisteessä, joten $r$ mitataan Maan keskipisteestä, ei pinnasta.
 **Mallivastaus:** Opiskelija käyttää korkeutta pinnasta, vaikka etäisyys pitää mitata Maan keskipisteestä satelliittiin. Oikea etäisyys on Maan säde plus korkeus, noin $6378\,\text{km} + 400\,\text{km} \approx 6800\,\text{km}$.
 
 Opiskelijan etäisyys on noin $17$ kertaa liian pieni, joten voima on noin $17^2 \approx 290$ kertaa liian suuri, mikä sopii tehtävän tietoon, että tulos on moninkertainen. Gravitaatiolaki pätee avaruudessa, voimaa ei jaeta kahtia eikä etäisyyttä anneta Maan säteinä, joten ne eivät ole virheitä.
@@ -228,12 +228,12 @@ Kohta b:
 &= 1{,}2468
 \end{aligned}
 ```
-**Vastaus:** Neptunuksen pintakenttä on $1{,}25$-kertainen Uranuksen kenttään verrattuna, kolme merkitsevää numeroa kuten taulukon massoissa. Kohdan a arvot ovat Saturnukselle $11{,}2\,\text{m/s}^2$, Uranukselle $9{,}01\,\text{m/s}^2$ ja Neptunukselle $11{,}2\,\text{m/s}^2$. Kohdassa c selitetään, miksi Saturnuksen kenttä on silti lähes sama kuin Neptunuksen.
-**Järkevyys:** Kenttä on kaikilla kolmella samaa suuruusluokkaa kuin Maalla ($9{,}81\,\text{m/s}^2$), koska massan kasvu kompensoituu suurella säteellä. Tarkistus suhteesta: $\tfrac{102}{86{,}8} \cdot \left(\tfrac{25\,362}{24\,622}\right)^2 = 1{,}175 \cdot 1{,}061 \approx 1{,}25$. Kohta c: Saturnuksen massa on $\tfrac{568}{102} \approx 5{,}6$-kertainen Neptunuksen massaan verrattuna, mutta säde on $\tfrac{58\,232}{24\,622} \approx 2{,}37$-kertainen, ja säteen neliö on $2{,}37^2 \approx 5{,}6$-kertainen. Massan ja säteen neliön vaikutukset kumoavat toisensa lähes täysin, joten $g_\text{S} \approx g_\text{N}$ (ero on noin $0{,}4\,\%$).
+**Vastaus:** gravitaatiokentän voimakkuus Neptunuksen pinnalla on $1{,}25$-kertainen Uranuksen pinnalla olevaan verrattuna, kolme merkitsevää numeroa kuten taulukon massoissa. Kohdan a arvot ovat Saturnukselle $11{,}2\,\text{m/s}^2$, Uranukselle $9{,}01\,\text{m/s}^2$ ja Neptunukselle $11{,}2\,\text{m/s}^2$. Kohdan c selitys on Järkevyys-kohdassa.
+**Järkevyys:** Kenttä on kaikilla kolmella samaa suuruusluokkaa kuin Maalla ($9{,}81\,\text{m/s}^2$), koska suuri säde kumoaa suuren massan vaikutuksen lähes kokonaan. Tarkistus suhteesta: $\tfrac{102}{86{,}8} \cdot \left(\tfrac{25\,362}{24\,622}\right)^2 = 1{,}175 \cdot 1{,}061 \approx 1{,}25$. Kohta c: Saturnuksen massa on $\tfrac{568}{102} \approx 5{,}6$-kertainen Neptunuksen massaan verrattuna, mutta säde on $\tfrac{58\,232}{24\,622} \approx 2{,}37$-kertainen, ja säteen neliö on $2{,}37^2 \approx 5{,}6$-kertainen. Massan ja säteen neliön vaikutukset kumoavat toisensa lähes täysin, joten $g_\text{S} \approx g_\text{N}$ (ero on noin $0{,}4\,\%$).
 
 ## fy5-5-L2-06
 **Annettu:** $M = 1{,}50\,\text{kg}$ ja $m = 20{,}0\,\text{g}$; mittaukset $(r, F)$: $(4{,}0\,\text{cm};\ 1{,}29\,\text{nN})$, $(5{,}0\,\text{cm};\ 0{,}80\,\text{nN})$, $(6{,}0\,\text{cm};\ 0{,}56\,\text{nN})$, $(8{,}0\,\text{cm};\ 0{,}31\,\text{nN})$
-**Kysytty:** a) $\gamma$ jokaisesta mittauksesta ja niiden keskiarvo; b) vertailu tunnettuun arvoon ja kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ muoto
+**Kysytty:** a) $\gamma$ jokaisesta mittauksesta ja niiden keskiarvo; b) vertailu tunnettuun arvoon ja kuvaajan muoto, kun $F$ esitetään suureen $\tfrac{1}{r^2}$ funktiona
 **Periaate:** Pallot ovat pallosymmetrisiä, joten $F = \gamma \tfrac{M m}{r^2}$, kun $r$ on keskipisteiden etäisyys. Ratkaisemalla $\gamma$ saadaan jokaisesta mittauksesta oma arvo, ja satunnaisvaihtelua pienennetään ottamalla arvojen keskiarvo.
 **Kuvaajan lukeminen:** Taulukosta luetaan jokaiselta riviltä etäisyys $r$ ja voima $F$. Tämän jälkeen yksiköt muunnetaan SI-yksiköiksi.
 **Kaava:** $$\begin{aligned} F &= \gamma\dfrac{Mm}{r^2} \\ \gamma &= \dfrac{F r^2}{M m} \\ \gamma_\text{ka} &= \dfrac{\gamma_1 + \gamma_2 + \gamma_3 + \gamma_4}{4} \end{aligned}$$
@@ -251,8 +251,8 @@ Kohta b:
 Arvojen summa on $26{,}88 \cdot 10^{-11}$, joten keskiarvo on $\gamma_\text{ka} = \tfrac{26{,}88}{4} \cdot 10^{-11} = 6{,}72 \cdot 10^{-11}$ (yksikkö $\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$).
 **Vastaus:** $\gamma_\text{ka} \approx 6{,}72 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$. Etäisyyksissä ja useimmissa voimissa on kaksi merkitsevää numeroa, joten tulos on luotettava kahden numeron tarkkuudella, $6{,}7 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$. Kolmas numero on mukana vain vertailua varten. Tunnettu arvo $6{,}674 \cdot 10^{-11}$ eroaa tuloksesta noin $0{,}7\,\%$.
 
-Kohta b: koska $F = \gamma M m \cdot \tfrac{1}{r^2}$, kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ pitäisi olla origon kautta kulkeva suora, jonka kulmakerroin on $\gamma M m \approx 2{,}0 \cdot 10^{-12}\,\text{N}\cdot\text{m}^2$. Kuvaaja $(r, F)$ taas on laskeva käyrä, ei suora.
-**Järkevyys:** Yksittäiset arvot ovat välillä $6{,}61 \cdot 10^{-11}$ ja $6{,}88 \cdot 10^{-11}$, eli enintään noin $2{,}5\,\%$ keskiarvosta, mikä on pieni satunnaisvaihtelu kokeessa, jossa voimat ovat nanonewtonien luokkaa. Keskiarvo on lähellä tunnettua arvoa, joten mittaus tukee gravitaatiolakia. Tarkistus: $F$ pienenee, kun $r$ kasvaa $4{,}0\,\text{cm}$:sta $8{,}0\,\text{cm}$:iin, ja $1{,}29\,\text{nN}$ on noin nelinkertainen arvoon $0{,}31\,\text{nN}$ verrattuna, kuten pitääkin.
+Kohta b: koska $F = \gamma M m \cdot \tfrac{1}{r^2}$, voiman $F$ kuvaajan suureen $\tfrac{1}{r^2}$ funktiona pitäisi olla origon kautta kulkeva suora, jonka kulmakerroin on $\gamma M m \approx 2{,}0 \cdot 10^{-12}\,\text{N}\cdot\text{m}^2$. Kuvaaja $(r, F)$ taas on laskeva käyrä, ei suora.
+**Järkevyys:** Yksittäiset arvot ovat välillä $6{,}61 \cdot 10^{-11}$ ja $6{,}88 \cdot 10^{-11}$, eli ne poikkeavat keskiarvosta enintään noin $2{,}5\,\%$. Se on pieni satunnaisvaihtelu kokeessa, jossa voimat ovat nanonewtonien luokkaa. Keskiarvo on lähellä tunnettua arvoa, joten mittaus tukee gravitaatiolakia. Tarkistus: $F$ pienenee, kun $r$ kasvaa $4{,}0\,\text{cm}$:sta $8{,}0\,\text{cm}$:iin, ja $1{,}29\,\text{nN}$ on noin nelinkertainen arvoon $0{,}31\,\text{nN}$ verrattuna, kuten pitääkin.
 
 ## fy5-5-L2-07
 **Annettu:** Maan säde $R = 6378\,\text{km}$; mittaukset $(h, g)$: $(0;\ 9{,}81\,\text{m/s}^2)$, $(400\,\text{km};\ 8{,}69\,\text{m/s}^2)$, $(1000\,\text{km};\ 7{,}33\,\text{m/s}^2)$, $(2000\,\text{km};\ 5{,}68\,\text{m/s}^2)$, $(3000\,\text{km};\ 4{,}53\,\text{m/s}^2)$
@@ -274,13 +274,13 @@ p_5 &= 3{,}984 \cdot 10^{14}
 \end{aligned}
 ```
 Tulojen summa on $19{,}944 \cdot 10^{14}$, joten keskiarvo on $\tfrac{19{,}944}{5} \cdot 10^{14} = 3{,}989 \cdot 10^{14}$ (yksikkö $\text{m}^3/\text{s}^2$).
-**Vastaus:** keskiarvo on $3{,}99 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, kolme merkitsevää numeroa kuten kentän voimakkuuksissa. Kohta b: tulo vastaa suuretta $\gamma M$. Sen pysyminen likimain vakiona osoittaa, että $g$ on kääntäen verrannollinen etäisyyden neliöön Maan keskipisteestä. Jos piirretään $g$ suhteessa $\tfrac{1}{(R + h)^2}$, pisteet ovat suoralla, joka kulkee origon kautta ja jonka kulmakerroin on $\gamma M$.
+**Vastaus:** keskiarvo on $3{,}99 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, kolme merkitsevää numeroa kuten kentän voimakkuuksissa. Kohta b: tulo vastaa suuretta $\gamma M$. Sen pysyminen likimain vakiona osoittaa, että $g$ on kääntäen verrannollinen etäisyyden neliöön Maan keskipisteestä. Jos $g$ piirretään suureen $\tfrac{1}{(R + h)^2}$ funktiona, pisteet ovat suoralla, joka kulkee origon kautta ja jonka kulmakerroin on $\gamma M$.
 **Järkevyys:** Tulot poikkeavat toisistaan noin $0{,}2\,\%$. Tunnetuilla arvoilla $\gamma M \approx 3{,}98 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, mikä vastaa keskiarvoa. Kenttä pienenee korkeuden mukana: $3000\,\text{km}$:n korkeudella se on enää alle puolet pinta-arvosta, koska $\left(\tfrac{6378}{9378}\right)^2 \approx 0{,}46$.
 
 ## fy5-5-L3-04
 **Annettu:** $g = 9{,}81\,\text{m/s}^2$, Maan keskimääräinen säde $R = 6371\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; kivilajien tiheydet: graniitti $2700\,\text{kg/m}^3$, basaltti $3000\,\text{kg/m}^3$, hiekkakivi $2400\,\text{kg/m}^3$
 **Kysytty:** a) Maan massa $M$; b) Maan keskitiheys $\rho$; c) voiko Maa koostua kokonaan taulukon kivilajeista ja mitä tämä kertoo sisuksesta
-**Periaate:** Maa on pallosymmetrinen, joten pinnalla $g = \gamma \tfrac{M}{R^2}$, josta massa saadaan ratkaistua. Keskitiheys on massa jaettuna pallon tilavuudella $V = \tfrac{4}{3}\pi R^3$. Tulo $g R^2$ on sama kuin $\gamma M$. Lopuksi keskitiheys verrataan kuoren kivilajien tiheyksiin.
+**Periaate:** Maa on pallosymmetrinen, joten pinnalla $g = \gamma \tfrac{M}{R^2}$, josta massa saadaan ratkaistua. Keskitiheys on massa jaettuna pallon tilavuudella $V = \tfrac{4}{3}\pi R^3$. Tulo $g R^2$ on sama kuin $\gamma M$. Lopuksi keskitiheyttä verrataan kuoren kivilajien tiheyksiin.
 **Kaava:** $$\begin{aligned} m g &= \gamma\dfrac{Mm}{R^2} \\ M &= \dfrac{g R^2}{\gamma} \\ V &= \tfrac{4}{3}\pi R^3 \\ \rho &= \dfrac{M}{V} \\ &= \dfrac{M}{\tfrac{4}{3}\pi R^3} \end{aligned}$$
 **Muunnokset:** $R = 6371\,\text{km} = 6371 \cdot 10^{3}\,\text{m} = 6{,}371 \cdot 10^{6}\,\text{m}$
 **Sijoitus:** Kohta a:
@@ -375,7 +375,7 @@ Myöskään sääntö ”kaikki kappaleet putoavat samalla kiihtyvyydellä” ei
 **Muunnokset:** Tiedot ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 85\,\text{kg}\cdot 3{,}71\,\text{m/s}^2 = 315{,}35\,\text{N}$
 **Vastaus:** $3{,}2\cdot 10^{2}\,\text{N}$ ($320\,\text{N}$). Massa $85\,\text{kg}$ on ilmoitettu vain kahdella merkitsevällä numerolla, joten tuloksessakin on kaksi, vaikka kiihtyvyydessä $3{,}71\,\text{m/s}^2$ on kolme.
-**Järkevyys:** Maassa voima olisi $85\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 834\,\text{N}$. Suhde $\dfrac{3{,}71}{9{,}81} = 0{,}38$ antaa $0{,}38\cdot 834\,\text{N} \approx 320\,\text{N}$, joten Marsissa astronautti painaa noin kaksi viidesosaa Maan painostaan.
+**Järkevyys:** Maassa voima olisi $85\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 834\,\text{N}$. Suhde $\dfrac{3{,}71}{9{,}81} = 0{,}38$ antaa $0{,}38\cdot 834\,\text{N} \approx 320\,\text{N}$, joten astronautin paino Marsissa on noin kaksi viidesosaa hänen painostaan Maassa.
 
 ## fy5-5-L2-09
 **Annettu:** luotaimen massa $m = 850\,\text{kg}$, päiväntasaajan säde $R = 7{,}15 \cdot 10^{7}\,\text{m}$, korkeus pinnasta $h = 7{,}15 \cdot 10^{7}\,\text{m}$; Jupiterin kentän voimakkuus pinnalla luetaan kuvasta

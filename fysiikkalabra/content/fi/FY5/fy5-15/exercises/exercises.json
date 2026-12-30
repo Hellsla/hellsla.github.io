@@ -27,7 +27,7 @@
     {
       "id": "fy5-15-L1-03",
       "level": 1,
-      "text": "Moottoripyörän ohittaessa jalankulkijan desibelimittari näyttää $95\\,\\text{dB}$. Ääni etenee ulkona vapaasti, joten lukemaa voi käsitellä intensiteettitasona. Kuinka suuri on äänen intensiteetti mittarin kohdalla? Anna vastaus yksikössä $\\text{W/m}^2$.",
+      "text": "Kun moottoripyörä ohittaa jalankulkijan, desibelimittari näyttää $95\\,\\text{dB}$. Ääni etenee ulkona vapaasti, joten lukemaa voi käsitellä intensiteettitasona. Kuinka suuri on äänen intensiteetti mittarin kohdalla? Anna vastaus yksikössä $\\text{W/m}^2$.",
       "answer": 0.0032,
       "unit": "W/m²",
       "tolerance": 0.02
@@ -101,15 +101,15 @@
       "choices": [
         {
           "text": "Tasoista lasketaan keskiarvo, koska desibelit kuvaavat voimakkuutta keskimäärin, joten yhteistaso on $64\\,\\text{dB}$.",
-          "feedback": "Toinen kone lisää ääntä, joten yhteistason täytyy olla suurempi kuin yhden koneen taso. Keskiarvo ei kuvaa kahden lähteen yhteisvaikutusta, ja desibelit eivät ole keskiarvoistettavia voimakkuuksia."
+          "feedback": "Toinen kone lisää ääntä, joten yhteistason täytyy olla suurempi kuin yhden koneen taso. Keskiarvo ei kuvaa kahden lähteen yhteisvaikutusta, eikä yhteistasoa saada desibelien keskiarvona."
         },
         {
           "text": "Jokainen kone lisää tasoon kolme desibeliä, joten yhteistaso on $64\\,\\text{dB} + 2 \\cdot 3\\,\\text{dB} = 70\\,\\text{dB}$.",
-          "feedback": "Vakiolisäys $3\\,\\text{dB}$ koskee koko yhteistasoa vain kerran, ei kutakin konetta erikseen. Kaksinkertainen intensiteetti nostaa tason yhteensä vain noin $3\\,\\text{dB}$, ei kuutta desibeliä."
+          "feedback": "Yhden koneen tasoon lisätään $3\\,\\text{dB}$ vain kerran, ei kummastakin koneesta erikseen. Kaksinkertainen intensiteetti nostaa tason yhteensä vain noin $3\\,\\text{dB}$, ei kuutta desibeliä."
         },
         {
           "text": "Kaksi konetta kasvattaa intensiteetin kymmenkertaiseksi, joten taso nousee $10\\,\\text{dB}$ arvoon $74\\,\\text{dB}$.",
-          "feedback": "Kahden samanlaisen koneen intensiteetti on kaksinkertainen, ei kymmenkertainen. Taso nousee $10\\,\\text{dB}$ vasta, kun intensiteetti kasvaa kymmenkertaiseksi, eli kymmenen samanlaisen koneen yhteisvaikutuksesta."
+          "feedback": "Kahden samanlaisen koneen intensiteetti on kaksinkertainen, ei kymmenkertainen. Taso nousee $10\\,\\text{dB}$ vasta, kun intensiteetti kasvaa kymmenkertaiseksi, eli kun samanlaisia koneita on kymmenen."
         },
         {
           "text": "Desibelejä ei lasketa yhteen, vaan intensiteetit, joten taso nousee vain noin $3\\,\\text{dB}$ arvoon $67\\,\\text{dB}$.",
@@ -234,7 +234,7 @@
     {
       "id": "fy5-15-L2-06",
       "level": 2,
-      "text": "Kaiutinta mitattiin kaikuisessa liikuntasalissa eri etäisyyksiltä (esimerkkiaineisto). Mittarin lukemat ovat taulukossa.\n\na) Laske, mikä taso olisi $8{,}0\\,\\text{m}$:n päässä, jos kaiutin olisi pistemäinen lähde eikä ääni heijastuisi, ja $1{,}0\\,\\text{m}$:n lukema olisi oikea.\n\nb) Kuinka monta desibeliä mitattu taso $8{,}0\\,\\text{m}$:n päässä on suurempi kuin kohdan a) ennuste?\n\nc) Selitä lyhyesti, mistä ero johtuu. Anna vastauslaatikkoon kohdan b) tulos desibeleinä.",
+      "text": "Kaiutinta mitattiin kaikuisessa liikuntasalissa eri etäisyyksiltä (esimerkkiaineisto). Mittarin lukemat ovat taulukossa.\n\na) Oleta, että lukema $1{,}0\\,\\text{m}$:n päässä on oikea. Laske, mikä taso olisi $8{,}0\\,\\text{m}$:n päässä, jos kaiutin olisi pistemäinen lähde eikä ääni heijastuisi.\n\nb) Kuinka monta desibeliä mitattu taso $8{,}0\\,\\text{m}$:n päässä on suurempi kuin kohdan a) ennuste?\n\nc) Selitä lyhyesti, mistä ero johtuu. Anna vastauslaatikkoon kohdan b) tulos desibeleinä.",
       "kind": [
         "data",
         "reasoning"
@@ -271,7 +271,7 @@
     {
       "id": "fy5-15-L2-07",
       "level": 2,
-      "text": "Opiskelija vertaa puhelimen äänitasosovellusta kalibroituun äänitasomittariin mittaamalla saman äänen kummallakin (esimerkkiaineisto). Lukemat ovat taulukossa.\n\na) Laske puhelimen keskimääräinen virhe neljällä pienimmällä tasolla, joilla ero on tasainen.\n\nb) Kuinka moninkertaiseksi puhelin arvioi äänen intensiteetin näillä tasoilla? Anna vastauslaatikkoon kohdan b) tulos lukuna.\n\nc) Mikä viittaa siihen, että puhelimen mikrofoni ei toimi enää kohdassa $90{,}0\\,\\text{dB}$ luotettavasti?",
+      "text": "Opiskelija vertaa puhelimen äänitasosovellusta kalibroituun äänitasomittariin mittaamalla saman äänen kummallakin (esimerkkiaineisto). Lukemat ovat taulukossa.\n\na) Laske puhelimen keskimääräinen virhe neljällä pienimmällä tasolla, joilla ero on tasainen.\n\nb) Kuinka moninkertaiseksi puhelin arvioi äänen intensiteetin näillä tasoilla? Anna vastauslaatikkoon kohdan b) tulos lukuna.\n\nc) Mikä viittaa siihen, että puhelimen mikrofoni ei enää toimi luotettavasti tasolla $90{,}0\\,\\text{dB}$?",
       "kind": [
         "data",
         "experiment",
@@ -317,7 +317,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Puhelimen äänitasosovellus näyttää vilkkaalla kadulla intensiteettitason $82\\,\\text{dB}$ ja kotona olohuoneessa $42\\,\\text{dB}$. Lukemat ovat esimerkkiarvoja.\n\nNoin kuinka moninkertainen äänen intensiteetti on kadulla olohuoneeseen verrattuna?",
+      "text": "Puhelimen äänitasosovellus näyttää vilkkaalla kadulla intensiteettitason $82\\,\\text{dB}$ ja kotona olohuoneessa $42\\,\\text{dB}$. Lukemat ovat esimerkkiarvoja.\n\nKuinka moninkertainen äänen intensiteetti kadulla suunnilleen on olohuoneeseen verrattuna?",
       "answer": "Noin $10^{4}$-kertainen",
       "unit": "",
       "tolerance": 0.02,
@@ -356,7 +356,7 @@
     {
       "id": "fy5-15-L2-10",
       "level": 2,
-      "text": "Pistemäinen kaiutin säteilee ääntä tasaisesti joka suuntaan, eikä ääni heijastu tai vaimene. Kaiuttimen ääniteho on $1{,}0\\,\\text{mW}$, ja kuuntelija on noin $10\\,\\text{m}$:n päässä siitä. Arvioi ensin päässä, minkä suuruusluokan intensiteetti on kuuntelijan kohdalla.",
+      "text": "Pistemäinen kaiutin säteilee ääntä tasaisesti joka suuntaan, eikä ääni heijastu tai vaimene. Kaiuttimen ääniteho on $1{,}0\\,\\text{mW}$, ja kuuntelija on noin $10\\,\\text{m}$:n päässä siitä. Arvioi ensin päässä, mitä suuruusluokkaa intensiteetti on kuuntelijan kohdalla.",
       "kind": [
         "model",
         "reasoning"
@@ -376,14 +376,14 @@
         },
         {
           "text": "$10^{-5}\\,\\text{W/m}^2$",
-          "feedback": "Tämä syntyy, kun pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $I = 10^{-5}\\,\\text{W/m}^2$. Pallon ala on $4\\pi \\approx 12{,}6$ kertaa suurempi, noin $1260\\,\\text{m}^2$."
+          "feedback": "Tämä syntyy, kun pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $I = 10^{-5}\\,\\text{W/m}^2$. Pallon ala on $4\\pi \\approx 12{,}6$-kertainen, noin $1260\\,\\text{m}^2$."
         },
         {
           "text": "$10^{-3}\\,\\text{W/m}^2$",
           "feedback": "Tämä olisi teho, ei intensiteetti: $I = P/A$ vastaisi tulosta vain, jos kaikki teho kulkisi $1\\,\\text{m}^2$:n läpi. Teho leviää noin $1260\\,\\text{m}^2$:n pallopinnalle, joten intensiteetti on tuhannesosa tehosta."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Koko teho kulkee kuuntelijan kohdalta, joten intensiteetti on sama kuin ääniteho.",
@@ -400,7 +400,7 @@
         },
         {
           "text": "Etäisyys kannattaa sijoittaa senttimetreinä, koska se on tarkempi yksikkö.",
-          "feedback": "Yksikkö ei ole tarkempi tai epätarkempi vaan sen pitää sopia yksikköön $\\text{W/m}^2$. Senttimetreinä sijoitettu etäisyys tekisi alasta $10^{4}$ kertaa liian suuren."
+          "feedback": "Mikään yksikkö ei ole toista tarkempi, vaan yksikön pitää sopia yksikköön $\\text{W/m}^2$. Senttimetreinä sijoitettu etäisyys tekisi alasta $10^{4}$ kertaa liian suuren."
         }
       ]
     }
@@ -417,7 +417,7 @@
     {
       "id": "fy5-15-L3-02",
       "level": 3,
-      "text": "Hyttysen ininä on $0{,}50\\,\\text{m}$:n päässä hyttysestä tasoltaan $30\\,\\text{dB}$. Kuinka kaukaa ininän voisi periaatteessa kuulla, eli millä etäisyydellä sen taso laskee kuulokynnykselle? Oletetaan, että hyttynen on pistemäinen lähde, ääni leviää tasaisesti joka suuntaan eikä heijastu tai vaimene ja ympärillä on täysin hiljaista. Anna vastaus metreinä.",
+      "text": "Hyttysen ininän intensiteettitaso $0{,}50\\,\\text{m}$:n päässä hyttysestä on $30\\,\\text{dB}$. Kuinka kaukaa ininän voisi periaatteessa kuulla, eli millä etäisyydellä sen taso laskee kuulokynnykselle? Oletetaan, että hyttynen on pistemäinen lähde, ääni leviää tasaisesti joka suuntaan eikä heijastu tai vaimene ja ympärillä on täysin hiljaista. Anna vastaus metreinä.",
       "answer": 16,
       "unit": "m",
       "tolerance": 0.03,
@@ -436,7 +436,7 @@
     {
       "id": "fy5-15-L3-04",
       "level": 3,
-      "text": "Ulkoilmatapahtumassa mitattiin kaiuttimen äänen intensiteettitasoa neljältä etäisyydeltä (esimerkkiaineisto). Lukemat ovat taulukossa. Oletetaan, että kaiutin on pistemäinen lähde, ääni leviää tasaisesti joka suuntaan eikä heijastu tai vaimene.\n\na) Laske jokaisesta lukemasta kaiuttimen ääniteho ja ota tehoksi neljän arvon keskiarvo.\n\nb) Lähimmän asunnon pihalla taso saa olla enintään $55\\,\\text{dB}$. Kuinka kaukana kaiuttimesta taso on tämä, kun käytetään kohdan a) tehoa?\n\nc) Perustele, miksi teho kannattaa määrittää kaikista lukemista eikä vain yhdestä, ja mikä todellisessa ulkoilmassa voisi saada pitkän matkan tason poikkeamaan mallista. Anna vastauslaatikkoon kohdan b) tulos metreinä.",
+      "text": "Ulkoilmatapahtumassa mitattiin kaiuttimen äänen intensiteettitasoa neljältä etäisyydeltä (esimerkkiaineisto). Lukemat ovat taulukossa. Oletetaan, että kaiutin on pistemäinen lähde, ääni leviää tasaisesti joka suuntaan eikä heijastu tai vaimene.\n\na) Laske jokaisesta lukemasta kaiuttimen ääniteho ja ota tehoksi neljän arvon keskiarvo.\n\nb) Lähimmän asunnon pihalla taso saa olla enintään $55\\,\\text{dB}$. Millä etäisyydellä kaiuttimesta taso on tasan tämän suuruinen, kun käytetään kohdan a) tehoa?\n\nc) Perustele, miksi teho kannattaa määrittää kaikista lukemista eikä vain yhdestä, ja mikä ulkona voisi saada tason poikkeamaan mallista, kun etäisyys on pitkä. Anna vastauslaatikkoon kohdan b) tulos metreinä.",
       "kind": [
         "data",
         "model",

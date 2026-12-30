@@ -117,7 +117,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 1: kävele mittauslinjaa pitkin",
-   "intro": "Testaa ennuste 2. Lähteiden väli on $6{,}0\\,\\text{cm}$ ja aallonpituus $2{,}0\\,\\text{cm}$, ja ne pysyvät vakioina. Siirrä pistettä P keskeltä oikealle ja kirjaa mittaus ainakin kohdissa $x = 0$, $1{,}4\\,\\text{cm}$, $3{,}0\\,\\text{cm}$, $4{,}9\\,\\text{cm}$ ja $7{,}4\\,\\text{cm}$. Millä matkaeroilla amplitudi on suurin ja millä lähes nolla?",
+   "intro": "Testaa ennuste 2. Lähteiden väli on $6{,}0\\,\\text{cm}$ ja aallonpituus $2{,}0\\,\\text{cm}$, ja ne pysyvät vakioina. Siirrä pistettä P keskeltä oikealle ja kirjaa matkaero ja amplitudi ainakin kohdissa $x = 0$, $1{,}4\\,\\text{cm}$, $3{,}0\\,\\text{cm}$, $4{,}9\\,\\text{cm}$ ja $7{,}4\\,\\text{cm}$. Millä matkaeroilla amplitudi on suurin ja millä lähes nolla?",
    "initial": {
     "d": 6,
     "lam": 2,
@@ -159,7 +159,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 2: sama piste, eri aallonpituus",
-   "intro": "Piste P on nyt kohdassa $x = 3{,}0\\,\\text{cm}$ suoraan lähteen $S_2$ edessä, joten $s_1 = 10{,}0\\,\\text{cm}$, $s_2 = 8{,}0\\,\\text{cm}$ ja matkaero $2{,}0\\,\\text{cm}$ pysyy vakiona. Muuta vain aallonpituutta ja kirjaa mittaus ainakin arvoilla $1{,}0\\,\\text{cm}$, $2{,}0\\,\\text{cm}$ ja $4{,}0\\,\\text{cm}$. Lähteiden taajuus muuttuu samalla, koska $f = \\tfrac{v}{\\lambda}$.",
+   "intro": "Piste P on nyt kohdassa $x = 3{,}0\\,\\text{cm}$ suoraan lähteen $S_2$ edessä, joten $s_1 = 10{,}0\\,\\text{cm}$, $s_2 = 8{,}0\\,\\text{cm}$ ja matkaero $2{,}0\\,\\text{cm}$ pysyy vakiona. Muuta vain aallonpituutta ja kirjaa matkaeron ja aallonpituuden suhde sekä amplitudi ainakin arvoilla $1{,}0\\,\\text{cm}$, $2{,}0\\,\\text{cm}$ ja $4{,}0\\,\\text{cm}$. Lähteiden taajuus muuttuu samalla, koska $f = \\tfrac{v}{\\lambda}$.",
    "initial": {
     "d": 6,
     "lam": 2,
@@ -206,7 +206,7 @@
      },
      {
       "text": "Matkaero yksin: kun se pysyy samana, interferenssi pysyy samana.",
-      "feedback": "Matkaero pysyi kokeessa vakiona $2{,}0\\,\\text{cm}$, mutta amplitudi muuttui $2{,}0\\,\\text{mm}$:stä $0\\,\\text{mm}$:iin, kun aallonpituus kasvoi $2{,}0\\,\\text{cm}$:stä $4{,}0\\,\\text{cm}$:iin. Matkaeroa pitää verrata aallonpituuteen: $2{,}0\\,\\text{cm}$ on yksi aallonpituus mutta vain puolikas, kun $\\lambda = 4{,}0\\,\\text{cm}$."
+      "feedback": "Matkaero pysyi kokeessa vakiona $2{,}0\\,\\text{cm}$, mutta amplitudi muuttui $2{,}0\\,\\text{mm}$:stä $0\\,\\text{mm}$:iin, kun aallonpituus kasvoi $2{,}0\\,\\text{cm}$:stä $4{,}0\\,\\text{cm}$:iin. Matkaeroa pitää verrata aallonpituuteen: $2{,}0\\,\\text{cm}$ oli ensin kokonainen aallonpituus, mutta kun $\\lambda = 4{,}0\\,\\text{cm}$, se on vain puolikas."
      },
      {
       "text": "Aallonpituus yksin: pitkät aallot vahvistavat ja lyhyet heikentävät toisiaan.",
@@ -231,7 +231,7 @@
    "prompt": "Kirjoita taulukoidesi perusteella: millä suhteen $\\tfrac{\\Delta s}{\\lambda}$ arvoilla amplitudi pisteessä P oli suurin ja millä lähes nolla? Selitä, miksi juuri nämä matkaerot vahvistavat tai heikentävät, ja miksi sama piste voi olla toisella aallonpituudella hiljainen.",
    "model": "Kokeessa 1 amplitudi oli suurin, $2{,}0\\,\\text{mm}$, kun matkaero oli $0$, $2{,}0\\,\\text{cm}$ tai noin $4{,}0\\,\\text{cm}$ eli $\\tfrac{\\Delta s}{\\lambda}$ oli $0$, $1$ tai $2$. Lähes nolla, noin $0{,}1\\,\\text{mm}$, se oli matkaeroilla $0{,}97\\,\\text{cm}$ ja $3{,}02\\,\\text{cm}$, joilla suhde on noin $0{,}5$ ja $1{,}5$. Lähteet lähettävät harjan samalla hetkellä, joten kokonaisen aallonpituuden pidempi matka tuo aallon perille samassa vaiheessa: harja kohtaa harjan. Puolen aallonpituuden lisämatka tuo sen perille puoli jaksoa myöhässä, jolloin harja kohtaa pohjan ja poikkeamat kumoavat toisensa. Kokeessa 2 matkaero oli koko ajan $2{,}0\\,\\text{cm}$, mutta aallonpituudella $4{,}0\\,\\text{cm}$ suhde oli $0{,}5$ ja amplitudi $0\\,\\text{mm}$, kun taas aallonpituuksilla $1{,}0\\,\\text{cm}$ ja $2{,}0\\,\\text{cm}$ amplitudi oli $2{,}0\\,\\text{mm}$. Luvut ovat simulaation arvoja.",
    "criteria": [
-    "Nimesin taulukon perusteella, että amplitudi on suurin, kun $\\tfrac{\\Delta s}{\\lambda}$ on kokonaisluku, ja lähes nolla, kun se on puolikas, ja käytin vähintään kahta taulukon riviä.",
+    "Totesin taulukon perusteella, että amplitudi on suurin, kun $\\tfrac{\\Delta s}{\\lambda}$ on kokonaisluku, ja lähes nolla, kun se on puolikas, ja käytin vähintään kahta taulukon riviä.",
     "Selitin vaiheen avulla: kokonainen aallonpituus lisää tuo harjan harjan kohdalle, puolikas tuo harjan pohjan kohdalle.",
     "Selitin kokeen 2 avulla, että sama matkaero voi olla yhdellä aallonpituudella vahvistava ja toisella heikentävä.",
     "Mainitsin, että luvut ovat simulaation arvoja."
@@ -251,7 +251,7 @@
    "stage": "selita",
    "type": "reflect",
    "title": "Palaa ennusteisiisi",
-   "prompt": "Vertaa ennusteitasi teoriaan ja taulukoihisi. Palaa sitten alun kysymykseen: miksi kahden kaiuttimen edessä on hiljaisia kohtia, ja miksi peittämällä toisen kaiuttimen ääni voimistuu?",
+   "prompt": "Vertaa ennusteitasi teoriaan ja taulukoihisi. Palaa sitten alun kysymykseen: miksi kahden kaiuttimen edessä on hiljaisia kohtia, ja miksi ääni voimistuu, kun toinen kaiutin peitetään?",
    "predictions": [
     "ennuste-1",
     "ennuste-2"
@@ -287,7 +287,7 @@
     },
     {
      "text": "Äänen taajuus on piikkien keskiarvo, $220\\,\\text{Hz}$.",
-     "feedback": "Taajuuksia ei lasketa keskiarvoksi. Ääni on superpositio, jossa jokainen siniaalto säilyttää oman taajuutensa. Sävelkorkeuden määrää perustaajuus $110\\,\\text{Hz}$, ja monikerrat antavat äänelle sen sävyn."
+     "feedback": "Taajuuksista ei lasketa keskiarvoa. Ääni on superpositio, jossa jokainen siniaalto säilyttää oman taajuutensa. Sävelkorkeuden määrää perustaajuus $110\\,\\text{Hz}$, ja monikerrat antavat äänelle sen sävyn."
     },
     {
      "text": "Spektri näyttää, kuinka kauas ääni kuuluu kullakin taajuudella.",
@@ -367,7 +367,7 @@
    "stage": "tarkista",
    "type": "choice",
    "title": "1. Käsite",
-   "prompt": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa samalla taajuudella, ja aallot ovat yhtä suuret. Mikä väite pitää paikkansa solmuviivan pisteestä?",
+   "prompt": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa samalla taajuudella, ja aallot ovat yhtä suuret. Mikä väite solmuviivan pisteestä pitää paikkansa?",
    "choices": [
     {
      "text": "Molempien aallot saapuvat, mutta harja kohtaa aina pohjan, joten vesi on lähes levossa.",

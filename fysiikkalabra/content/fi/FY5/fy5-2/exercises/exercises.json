@@ -50,7 +50,7 @@
   {
    "id": "fy5-2-L1-05",
    "level": 1,
-   "text": "Kevyen, $0{,}80\\,\\text{m}$:n pituisen tangon toisessa päässä on $2{,}0\\,\\text{kg}$:n ja toisessa päässä $6{,}0\\,\\text{kg}$:n punnus. Kuinka kaukana kevyemmästä punnuksesta tangon yhteinen painopiste on eli mistä kohdasta tanko on tuettava, jotta se pysyy vaakasuorassa?",
+   "text": "Kevyen, $0{,}80\\,\\text{m}$:n pituisen tangon toisessa päässä on $2{,}0\\,\\text{kg}$:n ja toisessa päässä $6{,}0\\,\\text{kg}$:n punnus. Kuinka kaukana kevyemmästä punnuksesta punnusten yhteinen painopiste on eli mistä kohdasta tanko on tuettava, jotta se pysyy vaakasuorassa?",
    "answer": 0.6,
    "unit": "m",
    "tolerance": 0.02,
@@ -73,7 +73,7 @@
    "choices": [
     {
      "text": "Tanko pysyy levossa, koska voimien summa on nolla ja se riittää tasapainoon.",
-     "feedback": "Voimien summa nolla takaa vain sen, ettei tangon painopiste lähde liikkumaan. Kiertymisen estää vasta momenttiehto, ja se on tässä tilanteessa rikki: voimat eivät ole samalla suoralla."
+     "feedback": "Voimien summa nolla takaa vain sen, ettei tangon painopiste lähde liikkumaan. Kappale pysyy kiertymättä vain, jos myös momenttiehto täyttyy. Tässä se ei täyty, koska voimat eivät ole samalla suoralla."
     },
     {
      "text": "Tanko lähtee liikkumaan ylöspäin, koska ylöspäin vetävä voima on vasemmassa päässä.",
@@ -93,7 +93,7 @@
   {
    "id": "fy5-2-L1-07",
    "level": 1,
-   "text": "Kevyt keinulauta on tuettu keskeltä, ja sen paino voidaan jättää huomiotta. Laudan toisella puolella istuu $28\\,\\text{kg}$:n lapsi $1{,}4\\,\\text{m}$:n päässä tukipisteestä. Kuinka kaukana tukipisteestä toisella puolella $40\\,\\text{kg}$:n lapsen on istuttava, jotta lauta pysyy vaakasuorassa?",
+   "text": "Kevyt keinulauta on tuettu keskeltä, ja sen paino voidaan jättää huomiotta. Laudan toisella puolella istuu $28\\,\\text{kg}$:n lapsi $1{,}4\\,\\text{m}$:n päässä tukipisteestä. Kuinka kaukana tukipisteestä $40\\,\\text{kg}$:n lapsen on istuttava laudan toisella puolella, jotta lauta pysyy vaakasuorassa?",
    "answer": 0.98,
    "unit": "m",
    "tolerance": 0.02,
@@ -225,7 +225,7 @@
   {
    "id": "fy5-2-L2-07",
    "level": 2,
-   "text": "Tasa-aineisen metrimitan ($100{,}0\\,\\text{cm}$) massa määritettiin kokeella. Mitan painopiste on kohdassa $50{,}0\\,\\text{cm}$. Mitan $5{,}0\\,\\text{cm}$:n kohtaan ripustettiin punnus, ja mitta tuettiin terävälle tuelle siitä kohdasta $x$, jossa se pysyi vaakasuorassa. Koe toistettiin eri punnuksilla. Aineisto on esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta mitan massa $M$ ja laske tulosten keskiarvo.\n\nb) Miksi koe kannattaa tehdä usealla eri punnuksella eikä vain yhdellä?\n\nVastauslaatikkoon tulee a)-kohdan keskiarvo grammoina.",
+   "text": "Tasa-aineisen metrimitan ($100{,}0\\,\\text{cm}$) massa määritettiin kokeella. Mitan painopiste on kohdassa $50{,}0\\,\\text{cm}$. Mitan $5{,}0\\,\\text{cm}$:n kohtaan ripustettiin punnus, ja mitta asetettiin terävän tuen päälle. Tuelle etsittiin kohta $x$, jossa mitta pysyi vaakasuorassa. Koe toistettiin eri punnuksilla. Aineisto on esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta mitan massa $M$ ja laske tulosten keskiarvo.\n\nb) Miksi koe kannattaa tehdä usealla eri punnuksella eikä vain yhdellä?\n\nVastauslaatikkoon tulee a)-kohdan keskiarvo grammoina.",
    "kind": [
     "data",
     "experiment"
@@ -274,7 +274,7 @@
    "choices": [
     {
      "text": "Rivi 1: momenttipisteen valinta",
-     "feedback": "Rivi 1 on oikein: momenttiehto pätee minkä tahansa pisteen suhteen, ja tuntemattoman voiman vaikutuspiste on hyvä valinta. Jos rivin luulee virheelliseksi, ajattelee, että momentit pitää laskea painopisteen suhteen."
+     "feedback": "Rivi 1 on oikein: momenttiehto pätee minkä tahansa pisteen suhteen, ja tuntemattoman voiman vaikutuspiste on hyvä valinta. Jos pidit riviä virheellisenä, ajattelit ehkä, että momentit pitää laskea painopisteen suhteen."
     },
     {
      "text": "Rivi 2: voimien varret",
@@ -283,11 +283,11 @@
     },
     {
      "text": "Rivi 3: tukivoiman $N_\\text{B}$ laskeminen",
-     "feedback": "Rivi 3 on rivin 2 varsilla oikein: $160\\,\\text{N} \\cdot 1{,}5\\,\\text{m} = 240\\,\\text{Nm}$ ja $40\\,\\text{N} \\cdot 1{,}0\\,\\text{m} = 40\\,\\text{Nm}$, yhteensä $280\\,\\text{Nm}$. Jos rivin luulee virheelliseksi, ajattelee ehkä, että kumpikin tuki kantaa puolet painoista eli $100\\,\\text{N}$."
+     "feedback": "Rivi 3 on rivin 2 varsilla oikein: $160\\,\\text{N} \\cdot 1{,}5\\,\\text{m} = 240\\,\\text{Nm}$ ja $40\\,\\text{N} \\cdot 1{,}0\\,\\text{m} = 40\\,\\text{Nm}$, yhteensä $280\\,\\text{Nm}$. Jos pidit riviä virheellisenä, ajattelit ehkä, että kumpikin tuki kantaa puolet painoista eli $100\\,\\text{N}$."
     },
     {
      "text": "Rivi 4: tukivoiman $N_\\text{A}$ laskeminen",
-     "feedback": "Rivi 4 on rivin 3 tuloksella oikein: tukivoimien summa on painojen summa $200\\,\\text{N}$. Jos rivin luulee virheelliseksi, ajattelee ehkä, että purkin paino jätetään voimien summasta pois, koska purkki on tuen B ulkopuolella."
+     "feedback": "Rivi 4 on rivin 3 tuloksella oikein: tukivoimien summa on painojen summa $200\\,\\text{N}$. Jos pidit riviä virheellisenä, ajattelit ehkä, että purkin paino jätetään voimien summasta pois, koska purkki on tuen B ulkopuolella."
     },
     {
      "text": "Laskussa ei ole virhettä",
@@ -300,7 +300,7 @@
   {
    "id": "fy5-2-L3-01",
    "level": 3,
-   "text": "Maalari asettaa tasa-aineisen lankun ($4{,}00\\,\\text{m}$, $20{,}0\\,\\text{kg}$) kahden pukin päälle niin, että pukit ovat $0{,}50\\,\\text{m}$:n ja $3{,}00\\,\\text{m}$:n päässä lankun vasemmasta päästä. Maalarin massa on $60{,}0\\,\\text{kg}$. Kuinka kauas lankun vasemmasta päästä maalari voi kävellä oikeanpuoleisen pukin yli ennen kuin lankku alkaa kaatua?",
+   "text": "Maalari asettaa tasa-aineisen lankun ($4{,}00\\,\\text{m}$, $20{,}0\\,\\text{kg}$) kahden pukin päälle niin, että pukit ovat $0{,}50\\,\\text{m}$:n ja $3{,}00\\,\\text{m}$:n päässä lankun vasemmasta päästä. Maalarin massa on $60{,}0\\,\\text{kg}$. Maalari kävelee lankkua pitkin oikealle. Kuinka kaukana lankun vasemmasta päästä hän on, kun lankku alkaa kaatua oikeanpuoleisen pukin yli?",
    "answer": 3.33,
    "unit": "m",
    "tolerance": 0.02
@@ -330,7 +330,7 @@
   {
    "id": "fy5-2-L3-04",
    "level": 3,
-   "text": "Tasa-aineiset tikkaat ($5{,}00\\,\\text{m}$, $12{,}0\\,\\text{kg}$) nojaavat yläpäästään sileää pystysuoraa seinää vasten ja alapäästään vaakasuoraa lattiaa vasten. Tikkaat muodostavat lattian kanssa kulman $65{,}0\\,{}^\\circ$. Seinä on sileä, joten seinän voima on vaakasuora. Lattian ja tikkaiden välinen lepokitkakerroin on $\\mu_0 = 0{,}40$.\n\nTikkaita kiipeää $75{,}0\\,\\text{kg}$:n henkilö. Hänen painonsa vaikuttaa tikkaiden suoralla sillä kohdalla, jossa hän on.\n\na) Piirrä tikkaiden voimakuvio, kun henkilö on tikkaiden keskikohdan yläpuolella, matkan $s$ päässä alapäästä. Nimeä voimat.\n\nb) Kuinka pitkän matkan $s$ alapäästä tikkaita pitkin henkilö voi kiivetä, ennen kuin tikkaat alkavat liukua?\n\nc) Perustele sanallisesti, miksi liukumisen vaara kasvaa henkilön noustessa ylemmäs.\n\nVastauslaatikkoon tulee b)-kohdan tulos.",
+   "text": "Tasa-aineiset tikkaat ($5{,}00\\,\\text{m}$, $12{,}0\\,\\text{kg}$) nojaavat yläpäästään sileää pystysuoraa seinää vasten ja alapäästään vaakasuoraa lattiaa vasten. Tikkaat muodostavat lattian kanssa kulman $65{,}0\\,{}^\\circ$. Seinä on sileä, joten seinän voima on vaakasuora. Lattian ja tikkaiden välinen lepokitkakerroin on $\\mu_0 = 0{,}40$.\n\nTikkaita kiipeää $75{,}0\\,\\text{kg}$:n henkilö. Hänen painonsa vaikuttaa siinä tikkaiden kohdassa, jossa hän on.\n\na) Piirrä tikkaiden voimakuvio, kun henkilö on tikkaiden keskikohdan yläpuolella, matkan $s$ päässä alapäästä. Nimeä voimat.\n\nb) Kuinka pitkän matkan $s$ alapäästä tikkaita pitkin henkilö voi kiivetä, ennen kuin tikkaat alkavat liukua?\n\nc) Perustele sanallisesti, miksi liukumisen vaara kasvaa henkilön noustessa ylemmäs.\n\nVastauslaatikkoon tulee b)-kohdan tulos.",
    "kind": [
     "model",
     "reasoning"
@@ -342,7 +342,7 @@
   {
    "id": "fy5-2-L3-05",
    "level": 3,
-   "text": "Tuolin etu- ja takajalkojen väli on $0{,}40\\,\\text{m}$ ja tuolin massa $8{,}00\\,\\text{kg}$. Tuolin painopiste on jalkojen puolivälissä. Tuolilla istuu $72{,}0\\,\\text{kg}$:n henkilö, joka kurkottaa eteenpäin kallistamalla ylävartaloaan. Taulukossa on henkilön painopisteen vaakaetäisyys $x_\\text{h}$ takajaloista ylävartalon kallistuskulman $\\theta$ funktiona. Henkilön jalat eivät ylety lattiaan, joten koko hänen painonsa on tuolin varassa. Aineisto on esimerkkiaineistoa. Jalat eivät liu'u, ja tuoli voi kaatua vain etujalkojensa varaan.\n\na) Laske, kuinka kaukana takajaloista henkilön painopiste saa enintään olla, jotta tuoli ei kaadu.\n\nb) Määritä taulukosta lineaarisella interpoloinnilla kallistuskulma, jolla tuoli alkaa kaatua.\n\nc) Selitä sanallisesti, miksi kurkottelu kaataa tuolin, ja keksi yksi muutos, joka sallisi pidemmän kurkottelun.\n\nVastauslaatikkoon tulee b)-kohdan kulma asteina.",
+   "text": "Tuolin etu- ja takajalkojen väli on $0{,}40\\,\\text{m}$ ja tuolin massa $8{,}00\\,\\text{kg}$. Tuolin painopiste on jalkojen puolivälissä. Tuolilla istuu $72{,}0\\,\\text{kg}$:n henkilö, joka kurkottaa eteenpäin kallistamalla ylävartaloaan. Taulukossa on henkilön painopisteen vaakaetäisyys $x_\\text{h}$ takajaloista ylävartalon kallistuskulman $\\theta$ funktiona. Henkilön jalat eivät ylety lattiaan, joten koko hänen painonsa on tuolin varassa. Aineisto on esimerkkiaineistoa. Jalat eivät liu'u, ja tuoli voi kaatua vain etujalkojensa varaan.\n\na) Laske, kuinka kaukana takajaloista henkilön painopiste saa enintään olla, jotta tuoli ei kaadu.\n\nb) Määritä taulukosta lineaarisella interpoloinnilla kallistuskulma, jolla tuoli alkaa kaatua.\n\nc) Selitä sanallisesti, miksi kurkottelu kaataa tuolin, ja keksi yksi muutos, jonka ansiosta tuolilla voisi kurkottaa pidemmälle.\n\nVastauslaatikkoon tulee b)-kohdan kulma asteina.",
    "kind": [
     "data",
     "model",

@@ -50,7 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 1: kaksi kertaa kauempana",
+      "title": "Ennuste 1: kaksinkertainen etäisyys",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Noin $45\\,\\text{dB}$, koska kaksinkertaisella etäisyydellä ääni on puolet heikompi.",
-          "feedback": "Mallissa käy toisin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$), mutta desibeliasteikko on logaritminen: intensiteetin muutos kertoimella näkyy tasossa vain muutamana desibelinä."
+          "feedback": "Mallissa käy toisin: $4{,}0\\,\\text{m}$:n päässä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$), mutta desibeliasteikko on logaritminen: vaikka intensiteetti muuttuu moninkertaisesti, taso muuttuu vain muutaman desibelin."
         },
         {
           "text": "Noin $22\\,\\text{dB}$, koska sama teho jakautuu nelinkertaiselle alalle.",
@@ -69,7 +69,7 @@
         {
           "text": "Noin $84\\,\\text{dB}$, koska nelinkertainen intensiteettiero näkyy tasossa vain muutamana desibelinä.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:ssä $77{,}9\\,\\text{dB}$. Intensiteetti putoaa joka kerta neljäsosaan, mutta taso pienenee vain noin $6\\,\\text{dB}$, koska asteikko on logaritminen."
+          "feedback": "Mallissa käy juuri näin: $4{,}0\\,\\text{m}$:n päässä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:n päässä $77{,}9\\,\\text{dB}$. Intensiteetti putoaa joka kerta neljäsosaan, mutta taso pienenee vain noin $6\\,\\text{dB}$, koska asteikko on logaritminen."
         },
         {
           "text": "Edelleen $90\\,\\text{dB}$, koska kaiuttimen teho ei muutu.",
@@ -91,7 +91,7 @@
       "choices": [
         {
           "text": "$180\\,\\text{dB}$, koska kaksi kaiutinta tuottaa kaksinkertaisen äänen.",
-          "feedback": "Mallissa käy toisin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Kaksinkertaistuu teho ja siksi intensiteetti, ei desibelilukema. $180\\,\\text{dB}$ olisi intensiteetiltään miljardi kertaa yhden kaiuttimen $90\\,\\text{dB}$ ja tuhansia kertoja suihkukonetta lähietäisyydeltä voimakkaampi."
+          "feedback": "Mallissa käy toisin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Kaksinkertaistuu teho ja siksi intensiteetti, ei desibelilukema. Tasolla $180\\,\\text{dB}$ intensiteetti olisi miljardi kertaa niin suuri kuin yhden kaiuttimen tasolla $90\\,\\text{dB}$ ja tuhansia kertoja niin suuri kuin suihkukoneen lähellä."
         },
         {
           "text": "Noin $93\\,\\text{dB}$, koska kaksinkertainen intensiteetti lisää tasoa vain muutamalla desibelillä.",
@@ -240,7 +240,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $L = 10\\lg\\left(\\tfrac{I}{I_0}\\right)\\,\\text{dB}$. Palaa sitten alun kysymykseen: miksi konsertin ääni kuuluu vielä rinteelle asti, vaikka intensiteetti on siellä vain pieni osa lavan edustan intensiteetistä?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja yhtälöön $L = 10\\lg\\left(\\tfrac{I}{I_0}\\right)\\,\\text{dB}$. Palaa sitten alun kysymykseen: miksi konsertin ääni kuuluu vielä rinteelle asti, vaikka intensiteetti on siellä vain pieni osa lavan edustan intensiteetistä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -277,7 +277,7 @@
         },
         {
           "text": "Laskussa ei ole virhettä; $65\\,\\text{dB}$ on hiljainen ääni, joten pieni intensiteetti on oikein.",
-          "feedback": "$65\\,\\text{dB}$ on keskustelun tai sitä vähän kovemman äänen taso, ja sen intensiteetti on $3{,}2 \\cdot 10^{-6}\\,\\text{W/m}^2$, noin kolme miljoonaa kertaa kuulokynnys. Laskussa logaritmia ei ole purettu potenssiksi $10^{6{,}5}$."
+          "feedback": "$65\\,\\text{dB}$ on keskustelun tai sitä vähän kovemman äänen taso, ja sen intensiteetti on $3{,}2 \\cdot 10^{-6}\\,\\text{W/m}^2$, noin kolme miljoonaa kertaa niin suuri kuin kuulokynnys. Laskussa logaritmia ei ole purettu potenssiksi $10^{6{,}5}$."
         }
       ]
     },
@@ -291,14 +291,14 @@
       "unit": "dB",
       "tolerance": 0.03,
       "hints": [
-        "Kumpi kaiutin tuottaa kuulijan kohdalle suuremman intensiteetin, ja kuinka moninkertaisen? Kaukaisempi on kaksi kertaa kauempana.",
+        "Kumpi kaiutin tuottaa kuulijan kohdalle suuremman intensiteetin, ja kuinka moninkertaisen? Kaukaisempi on kaksi kertaa niin kaukana.",
         "Laske lähemmän kaiuttimen intensiteetti $I_1 = I_0 \\cdot 10^{\\,L_1/(10\\,\\text{dB})}$. Kaukaisemman intensiteetti on $I_2 = \\tfrac{I_1}{4}$, koska intensiteetti on kääntäen verrannollinen etäisyyden neliöön.",
         "$L = 10\\lg\\left(\\dfrac{I_1 + I_2}{I_0}\\right)\\,\\text{dB} = 10\\lg\\left(\\dfrac{1{,}25\\, I_1}{I_0}\\right)\\,\\text{dB} = 80\\,\\text{dB} + 10\\lg(1{,}25)\\,\\text{dB}$."
       ],
       "mistakes": [
         {
           "value": 3.0,
-          "feedback": "Käsittelit kaiuttimia ikään kuin kumpikin tuottaisi kuulijalle $80\\,\\text{dB}$. Kaukaisempi kaiutin on kaksi kertaa kauempana, joten sen intensiteetti kuulijan kohdalla on vain neljäsosa lähemmän intensiteetistä."
+          "feedback": "Käsittelit kaiuttimia ikään kuin kumpikin tuottaisi kuulijalle $80\\,\\text{dB}$. Kaukaisempi kaiutin on kaksi kertaa niin kaukana, joten sen intensiteetti kuulijan kohdalla on vain neljäsosa lähemmän intensiteetistä."
         },
         {
           "value": 1.76,
@@ -325,7 +325,7 @@
           "feedback": "Taso $0\\,\\text{dB}$ ei tarkoita nollaintensiteettiä. Koska $\\lg 1 = 0$, taso on $0\\,\\text{dB}$, kun $I = I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Vielä heikommilla äänillä taso on negatiivinen."
         },
         {
-          "text": "Intensiteetti on kuulokynnyksen suuruinen, noin $1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$, eli juuri ja juuri kuultava, kun taajuus on noin $1000\\,\\text{Hz}$.",
+          "text": "Intensiteetti on kuulokynnyksen suuruinen, noin $1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$, eli ääni on juuri ja juuri kuultavissa, kun taajuus on noin $1000\\,\\text{Hz}$.",
           "correct": true,
           "feedback": "Oikein. Kuulokynnys $I_0$ on intensiteettitason vertailuarvo, ja $\\tfrac{I}{I_0} = 1$ antaa tason $0\\,\\text{dB}$. Se on heikoin ääni, jonka normaalikuuloinen ihminen erottaa noin $1000\\,\\text{Hz}$:n taajuudella."
         },
@@ -344,7 +344,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Tasojen ero",
-      "prompt": "Hiljaisessa toimistossa taso on $50\\,\\text{dB}$ ja vilkkaan kadun varressa $70\\,\\text{dB}$. Kuinka moninkertainen on äänen intensiteetti kadun varressa toimistoon verrattuna? Vastaa paljaana lukuna.",
+      "prompt": "Hiljaisessa toimistossa taso on $50\\,\\text{dB}$ ja vilkkaan kadun varressa $70\\,\\text{dB}$. Kuinka moninkertainen on äänen intensiteetti kadun varressa toimistoon verrattuna? Vastaa pelkkänä lukuna ilman yksikköä.",
       "answer": 100,
       "unit": "",
       "tolerance": 0.02,
@@ -360,10 +360,10 @@
         },
         {
           "value": 20,
-          "feedback": "$20\\,\\text{dB}$ on tasojen erotus, ei intensiteettien suhde. Jokainen $10\\,\\text{dB}$ tarkoittaa kymmenkertaista intensiteettiä, joten $20\\,\\text{dB}$ tarkoittaa kertoimen $10 \\cdot 10$."
+          "feedback": "$20\\,\\text{dB}$ on tasojen erotus, ei intensiteettien suhde. Jokainen $10\\,\\text{dB}$ tarkoittaa kymmenkertaista intensiteettiä, joten $20\\,\\text{dB}$ tarkoittaa kerrointa $10 \\cdot 10$."
         }
       ],
-      "solution": "**Annettu:** toimiston taso $L_1 = 50\\,\\text{dB}$, kadun taso $L_2 = 70\\,\\text{dB}$\n\n**Kysytty:** intensiteettien suhde $\\tfrac{I_2}{I_1}$ paljaana lukuna\n\n**Periaate:** Kahden äänen tasojen erotus riippuu vain niiden intensiteettien suhteesta, koska kuulokynnys $I_0$ supistuu pois. Suhde saadaan purkamalla logaritmi potenssiksi.\n\n**Kaava:** $L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg \\dfrac{I_2}{I_1}$, joten $\\lg \\dfrac{I_2}{I_1} = \\dfrac{L_2 - L_1}{10\\,\\text{dB}}$ ja\n\n$$\\frac{I_2}{I_1} = 10^{\\,(L_2 - L_1)/(10\\,\\text{dB})}$$\n\n**Muunnokset:** Ei tarvita: desibelit supistuvat osamäärässä.\n\n**Sijoitus:** $\\dfrac{I_2}{I_1} = 10^{\\,(70\\,\\text{dB} - 50\\,\\text{dB})/(10\\,\\text{dB})} = 10^{2} = 100$\n\n**Vastaus:** $100$. Tasojen erotus $20\\,\\text{dB}$ on kokonaisluku, ja suhde ilmoitetaan sen mukaan.\n\n**Järkevyys:** Toimiston intensiteetti on $10^{-7}\\,\\text{W/m}^2$ ja kadun $10^{-5}\\,\\text{W/m}^2$, ja niiden suhde on $100$. Kadun ääni ei kuulosta sata kertaa voimakkaammalta vaan noin neljä kertaa niin voimakkaalta, koska noin $10\\,\\text{dB}$:n lisäys kuulostaa suunnilleen kaksinkertaiselta ja ero on $20\\,\\text{dB}$."
+      "solution": "**Annettu:** toimiston taso $L_1 = 50\\,\\text{dB}$, kadun taso $L_2 = 70\\,\\text{dB}$\n\n**Kysytty:** intensiteettien suhde $\\tfrac{I_2}{I_1}$ pelkkänä lukuna\n\n**Periaate:** Kahden äänen tasojen erotus riippuu vain niiden intensiteettien suhteesta, koska kuulokynnys $I_0$ supistuu pois. Suhde saadaan purkamalla logaritmi potenssiksi.\n\n**Kaava:** $L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg \\dfrac{I_2}{I_1}$, joten $\\lg \\dfrac{I_2}{I_1} = \\dfrac{L_2 - L_1}{10\\,\\text{dB}}$ ja\n\n$$\\frac{I_2}{I_1} = 10^{\\,(L_2 - L_1)/(10\\,\\text{dB})}$$\n\n**Muunnokset:** Ei tarvita: desibelit supistuvat osamäärässä.\n\n**Sijoitus:** $\\dfrac{I_2}{I_1} = 10^{\\,(70\\,\\text{dB} - 50\\,\\text{dB})/(10\\,\\text{dB})} = 10^{2} = 100$\n\n**Vastaus:** $100$. Tasojen erotus $20\\,\\text{dB}$ on kokonaisluku, ja suhde ilmoitetaan sen mukaan.\n\n**Järkevyys:** Toimiston intensiteetti on $10^{-7}\\,\\text{W/m}^2$ ja kadun $10^{-5}\\,\\text{W/m}^2$, ja niiden suhde on $100$. Kadun ääni ei kuulosta satakertaiselta vaan noin nelinkertaiselta, koska noin $10\\,\\text{dB}$:n lisäys kuulostaa suunnilleen kaksinkertaiselta ja ero on $20\\,\\text{dB}$."
     },
     {
       "id": "tarkistus-3",
@@ -378,7 +378,7 @@
         "Lasken, että taso pienenee noin $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, eli desibelilukema ei puolitu.",
         "Mainitsen oletuksen, ettei ääni heijastu eikä vaimene."
       ],
-      "model": "Väite ei pidä. Kun ääni leviää tasaisesti joka suuntaan eikä heijastu, kaiuttimen teho jakautuu pallopinnalle, jonka pinta-ala on $4\\pi r^2$. Kaksinkertaisella etäisyydellä pinta-ala on nelinkertainen, joten intensiteetti putoaa neljäsosaan eikä puoleen. Desibelilukema ei kuitenkaan puolitu eikä putoa neljäsosaan: taso pienenee $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, esimerkiksi $100\\,\\text{dB}$:sta noin $94\\,\\text{dB}$:iin. Korvalle tämä on selvä mutta ei suuri hiljeneminen. Huomaa, että \"puolet\" voi tarkoittaa myös koettua voimakkuutta: noin $10\\,\\text{dB}$:n pudotus kuulostaa suunnilleen puolta hiljaisemmalta, vaikka intensiteetti pienenee silloin kymmenesosaan. Intensiteetti ja koettu voimakkuus eivät ole sama asia, eikä kumpikaan tulkinta täsmää: intensiteetti putoaa neljäsosaan, ja noin $6\\,\\text{dB}$:n pudotus kuulostaa vain noin kolmanneksen hiljaisemmalta, ei puolta. Todellisuudessa maa ja rakenteet heijastavat ääntä, joten taso pienenee usein vielä vähemmän."
+      "model": "Väite ei pidä paikkaansa. Kun ääni leviää tasaisesti joka suuntaan eikä heijastu, kaiuttimen teho jakautuu pallopinnalle, jonka pinta-ala on $4\\pi r^2$. Kaksinkertaisella etäisyydellä pinta-ala on nelinkertainen, joten intensiteetti putoaa neljäsosaan eikä puoleen. Desibelilukema ei kuitenkaan puolitu eikä putoa neljäsosaan: taso pienenee $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$, esimerkiksi $100\\,\\text{dB}$:sta noin $94\\,\\text{dB}$:iin. Korvalle tämä on selvä mutta ei suuri hiljeneminen. Huomaa, että \"puolet\" voi tarkoittaa myös koettua voimakkuutta: noin $10\\,\\text{dB}$:n pudotus kuulostaa suunnilleen puolta hiljaisemmalta, vaikka intensiteetti pienenee silloin kymmenesosaan. Intensiteetti ja koettu voimakkuus eivät ole sama asia, eikä kumpikaan tulkinta täsmää: intensiteetti putoaa neljäsosaan, ja noin $6\\,\\text{dB}$:n pudotus kuulostaa vain noin kolmanneksen hiljaisemmalta, ei puolta. Todellisuudessa maa ja rakenteet heijastavat ääntä, joten taso pienenee usein vielä vähemmän."
     },
     {
       "id": "lahtolippu",

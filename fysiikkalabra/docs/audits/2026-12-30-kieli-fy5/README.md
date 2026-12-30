@@ -1,6 +1,6 @@
-# FY5: suomen kielen läpiluku, luettelo (työjono 121.8, vaihe 1)
+# FY5: suomen kielen läpiluku (työjono 121.8)
 
-Vain luettelo: yhtään sisältötiedostoa ei ole muutettu. Luettu 30.12.2026: FY5:n luvut 1–17 (oppitunti, tutki-osio simulaatioineen, tehtävät, ratkaisut, lopputarkistus, kalvot ja kuvien tekstit), esimerkkikoe, Sovella itsenäisesti ja rutiinitehtävät.
+Alla on ensin tilanne vaiheen 2 jälkeen ja sitten vaiheen 1 luettelo sellaisena kuin se tehtiin. Luettu 30.12.2026: FY5:n luvut 1–17 (oppitunti, tutki-osio simulaatioineen, tehtävät, ratkaisut, lopputarkistus, kalvot ja kuvien tekstit), esimerkkikoe, Sovella itsenäisesti ja rutiinitehtävät.
 
 Kolme aliagenttia luki tekstit ensin. Sen jälkeen työistunto tarkisti jokaisen löydöksen virkkeen yhteydessä: osa hylättiin ja osa ehdotuksista kirjoitettiin uudelleen. Jokainen kohta "Nyt" löytyy sanasta sanaan nykyisestä tekstistä.
 
@@ -10,6 +10,160 @@ Kolme aliagenttia luki tekstit ensin. Sen jälkeen työistunto tarkisti jokaisen
 - **B** = koskee turvallisuusohjetta, muuttaa sisältöä tai vastausta, vaatii uutta tekstiä tai koskee virkettä, jonka opettaja on hyväksynyt sanasta sanaan.
 
 Sama luettelo koneluettavana: `loydokset.json`.
+
+## Vaihe 2: tehdyt muutokset
+
+Luokan A 650 rivistä on tehty 628 ja jätetty tekemättä 22 (makuasia). Luokan B 32 riviä odottavat opettajan lupaa, eikä niitä ole muutettu. Rivin tila on tiedostossa `loydokset.json` (`tila`; jos sanamuoto poikkeaa ehdotuksesta, `tehty_muodossa`). Kaikki muutokset vanha -> uusi ovat tiedostossa `muutokset.json`. Yhtään vastausta, lukuarvoa, id:tä, tarkistimen arvoa, avainta tai valintojen järjestystä ei ole muutettu; viiden käsitetehtävän vastausteksti muuttui samalla sanamuodolla kuin oikea vaihtoehto.
+
+`lang/fi.json`: läpiluvussa ei löytynyt korjattavaa, joten `jaetut.json` on tyhjä.
+
+### Ei tehdä: makuasia
+
+| Id | Nyt | Ehdotus, jota ei tehdä |
+| --- | --- | --- |
+| fy5-4/11 | Kun aikaväliä pienennetään, | Kun aikaväliä lyhennetään, |
+| fy5-5/32 | Kerroin $1{,}6$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku | Kerroin $1{,}6$ on pienempi kuin raja $\sqrt{10} \approx 3{,}2$ (luku |
+| fy5-6/38 | Kerroin $1{,}98$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku | Kerroin $1{,}98$ on pienempi kuin raja $\sqrt{10} \approx 3{,}2$ (luku |
+| fy5-8/17 | Kuvaajassa on jousta venyttävä voima $F_\text{v}$ jousen venymän $x$ funktiona. | Kuvaaja esittää jousta venyttävää voimaa $F_\text{v}$ jousen venymän $x$ funktiona. |
+| fy5-8/24 | jouset puristuvat lisää $3{,}0\,\text{cm}$. | jouset puristuvat $3{,}0\,\text{cm}$ lisää. |
+| fy5-9/16 | Kirjoitan energian säilymisen yhtälön tai sanallisen vastineen. | Kirjoitan energian säilymisen yhtälönä tai sanoin. |
+| fy5-9/41 | Oppitunnin taulukon mukaan | Luvun taulukon mukaan |
+| fy5-10/6 | anna aallon edetä ainakin kolme sekuntia, niin että se on ohittanut kohdan $P$ ja kulkenut kuvan oikeaan reunaan. | anna aallon edetä ainakin kolme sekuntia, kunnes se on ohittanut kohdan $P$ ja saavuttanut kuvan oikean reunan. |
+| fy5-10/18 | vaikka kohta liikahtaa myöhemmin. | vaikka se lähtee liikkeelle myöhemmin. |
+| fy5-10/24 | Kuvaajassa on kireän narun yhden kohdan poikkeama ajan funktiona | Kuvaaja esittää kireän narun yhden kohdan poikkeamaa ajan funktiona |
+| fy5-10/45 | Kättä heilutetaan tasaisesti ylös ja alas. | Narun päätä heilutetaan tasaisesti ylös ja alas. |
+| fy5-12/12 | kulkenut "pidemmän matkan". | kulkenut ”pidemmän matkan”. |
+| fy5-14/10 | Kaiutin lähettää lyhyen naksahduksen, ja mittausohjelman tallentamista signaaleista luetaan, että naksahdus saapuu | Kaiutin lähettää lyhyen naksahduksen. Mittausohjelman tallentamista signaaleista nähdään, että naksahdus saapuu |
+| fy5-14/39 | riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia. | riittää, että taajuuden ja nopeuden kymmenpotenssit ovat oikein. |
+| fy5-15/49 | riittää, että teho ja ala ovat oikeaa kymmenpotenssia. | riittää, että tehon ja alan kymmenpotenssit ovat oikein. |
+| fy5-15/50 | tiivistää välin noin lukemiin | tiivistää välin suunnilleen lukemiin |
+| fy5-16/19 | Sisällä, ikkunat kiinni, taso on $41\,\text{dB}$. | Sisällä taso on $41\,\text{dB}$, kun ikkunat ovat kiinni. |
+| koe/1 | Oikea vastaus on $2$ p, väärä tai puuttuva $0$ p. | Oikeasta vastauksesta saa $2$ p, väärästä tai puuttuvasta $0$ p. |
+| koe/9 | miksi pylväs ei antanut kaikua. | miksi pylväästä ei kuulunut kaikua. |
+| koe/12 | Kuinka pitkässä ajassa järjestyksenvalvojalle kertyisi lavan edessä ilman kuulonsuojaimia vertailuannos? | Kuinka pitkässä ajassa vertailuannos kertyisi järjestyksenvalvojalle lavan edessä ilman kuulonsuojaimia? |
+| sovella/13 | vain sen verran, että vaijeri voi kääntää sitä. | vain sen verran, että vaijeri voi kääntää sen liikesuuntaa. |
+| rutiinit/9 | ja hitaampi S-aalto myöhästyy. | ja hitaampi S-aalto saapuu myöhemmin. |
+
+### Sama virke tai ilmaus muualla (korjattu samalla sanamuodolla)
+
+| Tiedosto | Vanha | Uusi |
+| --- | --- | --- |
+| fy5-1/exercises/solutions.md | Noin kolmasosametrin varrella momentti on noin kolmasosa voiman lukuarvosta, | Kun varsi on noin kolmasosametri, momentin lukuarvo on noin kolmasosa voiman lukuarvosta, |
+| fy5-2/inquiry.json | Vertaa ennusteitasi kokeiden mallin arvoihin | Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin |
+| fy5-6/inquiry.json | Vertaa ennusteitasi kokeiden mallin arvoihin | Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin |
+| fy5-4/inquiry.json | loivemmin kuin rata, ja sitä suoremmin mitä suurempi nopeus, ja ajautuu | loivemmin kuin rata, sitä loivemmin, mitä suurempi nopeus on, ja ajautuu |
+| fy5-4/lesson.md | Se on todellisten voimien summa, ei oma voimansa. | Se on todellisten voimien summa, ei erillinen voima. |
+| fy5-4/exercises/solutions.md | on kokonaisvoiman suuruus eikä oma voimansa, | on kokonaisvoiman suuruus eikä erillinen voima, |
+| fy5-4/kalvot.json | Keskeisvoima ei ole oma voimansa: se on | Keskeisvoima ei ole erillinen voima: se on |
+| fy5-4/exercises/exercises.json | "caption": "Narun voima" | "caption": "Narun jännitysvoima" |
+| fy5-5/exercises/solutions.md | keskipisteestä, ei pinnalta. | keskipisteestä, ei pinnasta. |
+| fy5-5/exercises/exercises.json | mutta sen pintakenttä on silti lähes sama. | mutta gravitaatiokentän voimakkuus sen pinnalla on silti lähes sama. |
+| fy5-5/exercises/solutions.md | Neptunuksen pintakenttä on $1{,}25$-kertainen Uranuksen kenttään verrattuna, | gravitaatiokentän voimakkuus Neptunuksen pinnalla on $1{,}25$-kertainen Uranuksen pinnalla olevaan verrattuna, |
+| fy5-5/exercises/solutions.md | vertailu tunnettuun arvoon ja kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ muoto | vertailu tunnettuun arvoon ja kuvaajan muoto, kun $F$ esitetään suureen $\tfrac{1}{r^2}$ funktiona |
+| fy5-5/exercises/solutions.md | kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ pitäisi olla origon kautta kulkeva suora, | voiman $F$ kuvaajan suureen $\tfrac{1}{r^2}$ funktiona pitäisi olla origon kautta kulkeva suora, |
+| fy5-5/exercises/solutions.md | Jos piirretään $g$ suhteessa $\tfrac{1}{(R + h)^2}$, | Jos $g$ piirretään suureen $\tfrac{1}{(R + h)^2}$ funktiona, |
+| fy5-5/exercises/exercises.json | on neljä kertaa B:n, | on neljä kertaa asteroidin B kiihtyvyys, |
+| fy5-5/exercises/exercises.json | Mikä päättely tuottaa vastauksesi? | Miten päättelit vastauksesi? |
+| fy5-6/inquiry.json | joten säteen nelinkertaistuminen pienentää nopeutta tekijällä $\\tfrac{1}{\\sqrt{4}} = \\tfrac{1}{2}$. | joten kun säde nelinkertaistuu, nopeus on $\\tfrac{1}{\\sqrt{4}} = \\tfrac{1}{2}$ alkuperäisestä. |
+| fy5-6/exit-ticket.json | jos satelliitin nopeus ei ole sen radan ympyräradan nopeus | jos satelliitin nopeus ei ole se, jonka ympyrärata tällä etäisyydellä vaatii, |
+| fy5-6/exercises/solutions.md | Keskipakovoima ei ole voima, | Keskipakoisvoima ei ole voima, |
+| fy5-7/kalvot.json | miten keinun liikkeen voisi kertoa muutamalla luvulla? | miten keinun liikettä voisi kuvata muutamalla luvulla? |
+| fy5-7/kalvot.json | Millä luvuilla keinun liikkeen voi kertoa? | Millä luvuilla keinun liikettä voi kuvata? |
+| fy5-8/exercises/solutions.md | kaksi merkitsevää numeroa, joilla kuvaajan arvot voi lukea. | kaksi merkitsevää numeroa, koska kuvaajan arvot voi lukea sillä tarkkuudella. |
+| fy5-8/exercises/solutions.md | mutta venytys tehdään myös kaksi kertaa pidemmällä matkalla, ja | mutta myös venytysmatka on kaksinkertainen, ja |
+| fy5-9/inquiry.json | käsin ajanoton epävarmuus noin | käsin tehdyn ajanoton epävarmuus noin |
+| fy5-9/inquiry.json | mutta käsin ajanotossa reaktioaika | mutta käsin tehdyssä ajanotossa reaktioaika |
+| fy5-9/lesson.md | kuin käsin ajanoton epävarmuus | kuin käsin tehdyn ajanoton epävarmuus |
+| fy5-9/exercises/solutions.md | kuin käsin ajanoton epävarmuus | kuin käsin tehdyn ajanoton epävarmuus |
+| fy5-9/exercises/solutions.md | palauttava voima jää harmonista pienemmäksi | palauttava voima jää pienemmäksi kuin harmoninen voima |
+| fy5-9/exercises/exercises.json | on $10{,}0\\,{}^\\circ$ kulmassa pystysuoraan | on $10{,}0\\,{}^\\circ$:n kulmassa pystysuoraan |
+| fy5-9/exercises/solutions.md | $60\,{}^\circ$ lähtökulmalla | $60\,{}^\circ$:n lähtökulmalla |
+| fy5-9/inquiry.json | \\tfrac{l}{g}}$ toiseen ja ratkaise $g$. | \\tfrac{l}{g}}$ toiseen potenssiin ja ratkaise $g$. |
+| fy5-9/exercises/solutions.md | jaksonaika pienenee kertoimella $\sqrt{2}$, noin $0{,}71$-kertaiseksi. | jaksonaika jaetaan luvulla $\sqrt{2}$ eli lyhenee noin $0{,}71$-kertaiseksi. |
+| fy5-9/exercises/exercises.json | Vastaa laatikkoon jousivakio. | Kirjoita vastauslaatikkoon jousivakio. |
+| fy5-9/exercises/exercises.json | Vastaa laatikkoon kohdan a) tulos prosentteina. | Kirjoita vastauslaatikkoon a-kohdan tulos prosentteina. |
+| fy5-9/exercises/exercises.json | Vastaa laatikkoon kohdan a) jousivakio. | Kirjoita vastauslaatikkoon a-kohdan jousivakio. |
+| fy5-9/exercises/exercises.json | Vastaa laatikkoon kohdan b) suurin nopeus. | Kirjoita vastauslaatikkoon b-kohdan suurin nopeus. |
+| fy5-9/exercises/solutions.md (2 kohtaa) | kevyimmästä mittauksesta laske | kevyimmän punnuksen mittauksesta laske |
+| fy5-9/exercises/solutions.md | Raskaimmasta mittauksesta laske | Raskaimman punnuksen mittauksesta laske |
+| fy5-10/kalvot.json | mikä muuttuu, mikä pysyy? | mikä muuttuu, mikä pysyy samana? |
+| fy5-10/exercises/solutions.md | joten ne mahtuvat lähemmäs toisiaan. | joten ne ovat lähempänä toisiaan. |
+| fy5-11/inquiry.json | Tilanne on aallot ja rako, ja aallonpituus | Tilanteena on *aallot ja rako*, ja aallonpituus |
+| fy5-11/kalvot.json | Kun kumpaakin suoraa käännetään $90^\\circ$, | Kun sekä rintamaa että seinää kuvaavaa suoraa käännetään $90^\\circ$, |
+| fy5-11/exercises/exercises.json | $3{,}2\\,\\text{s}$ kuluttua | $3{,}2\\,\\text{s}$:n kuluttua |
+| fy5-11/exercises/solutions.md | jokainen mitattu aika on liian pitkä saman verran | jokainen mitattu aika on yhtä paljon liian pitkä |
+| fy5-11/exercises/exercises.json | Kuvassa on aaltoaltaan pohja ylhäältä katsottuna: tasoaallot | Kuva esittää aaltoallasta ylhäältä katsottuna: tasoaallot |
+| fy5-11/exercises/solutions.md | vuori on $2{,}0 \cdot 10^2$ kertaa FM-aallonpituuden levyinen, | vuori on $2{,}0 \cdot 10^2$ FM-radion aallonpituuden levyinen, |
+| fy5-12/exercises/solutions.md | Matkaero on kahden lähteen etäisyyksien erotus pisteestä P. | Matkaero on niiden matkojen erotus, jotka aallot kulkevat lähteistä pisteeseen P. |
+| fy5-12/exit-ticket.json | on lähteiden etäisyyksien erotus tarkastelupisteestä ja | on niiden matkojen erotus, jotka aallot kulkevat lähteistä tarkastelupisteeseen, ja |
+| fy5-12/exercises/solutions.md | kun se on puolikkaan yli kokonaisen määrän, | kun se on puoli aallonpituutta suurempi kuin jokin kokonainen määrä aallonpituuksia, |
+| fy5-12/exercises/solutions.md | matkaero on puolen aallonpituuden verran yli kokonaisen määrän, | matkaero on puoli aallonpituutta suurempi kuin jokin kokonainen määrä aallonpituuksia, |
+| fy5-12/exercises/exercises.json | Anna b)-kohdan tulos | Anna b-kohdan tulos |
+| fy5-12/exercises/exercises.json | Anna a)-kohdan tulos | Anna a-kohdan tulos |
+| fy5-12/exercises/exercises.json (2 kohtaa) | Jos rivin luulee virheelliseksi, ajattelee, että | Jos luulit riviä virheelliseksi, ajattelit ehkä, että |
+| fy5-14/kalvot.json | Lyhyt aallonpituus heijastuu pienistäkin kohteista. | Lyhytaaltoinen ääni heijastuu pienistäkin kohteista. |
+| fy5-14/kalvot.json | Dopplerin ilmiöllä mitataan nopeuksia, esimerkiksi ultraäänilaite | Dopplerin ilmiön avulla mitataan nopeuksia, esimerkiksi ultraäänilaitteella |
+| fy5-14/exercises/solutions.md | mikä korkeammasta äänestä on pakostakin totta | mikä pitää varmasti paikkansa korkeammasta äänestä |
+| fy5-14/exercises/exercises.json | Kuulija seisoo aivan suoran tien vieressä ja mittaa | Kuulija seisoo suoran tien varressa, aivan tien reunassa, ja mittaa |
+| fy5-14/exercises/exercises.json | "Sillan lähellä" | "Tallan lähellä" |
+| fy5-14/exercises/solutions.md | Sillan lähellä kaikki | Tallan läheltä näpättäessä kaikki |
+| fy5-14/exercises/exercises.json | keskeltä näpäytettäessä | keskeltä näpättäessä |
+| fy5-14/exercises/solutions.md (2 kohtaa) | eskeltä näpäytettäessä | eskeltä näpättäessä |
+| fy5-14/exercises/solutions.md | eikä näpäytys solmussa viritä niitä. | eivätkä ne synny, kun kieltä näpätään solmukohdasta. |
+| fy5-15/inquiry.json | $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:ssä | $4{,}0\\,\\text{m}$:n päässä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:n päässä |
+| fy5-15/inquiry.json | \\tfrac{I_2}{I_1}$ paljaana lukuna | \\tfrac{I_2}{I_1}$ pelkkänä lukuna |
+| fy5-15/exercises/solutions.md | suhde on paljas luku. | suhteella ei ole yksikköä. |
+| fy5-15/exercises/solutions.md | $N$ on paljas luku ja intensiteetit yksikössä | luvulla $N$ ei ole yksikköä, ja intensiteetit ovat yksikössä |
+| fy5-15/exercises/solutions.md | ja $n$ on paljas luku. | ja luvulla $n$ ei ole yksikköä. |
+| fy5-16/exercises/solutions.md | minkä päätelmän kompressorin | mitä päätelmää kompressorin |
+| fy5-17/exercises/solutions.md (2 kohtaa) | joten kulkuaikana se etenee kaksi kertaa syvyyden. | joten se etenee kulkuaikana matkan, joka on kaksi kertaa syvyys. |
+| fy5-17/exercises/solutions.md | joten kulkuaikana ääni etenee kaksi kertaa etäisyyden. | joten ääni etenee kulkuaikana matkan, joka on kaksi kertaa etäisyys. |
+| fy5-17/kalvot.json | Prosentit ovat tyypillisiä mallin arvoja kohtisuoralle tulolle. | Prosentit ovat tyypillisiä mallin arvoja, kun aalto osuu rajapintaan kohtisuorasti. |
+| fy5-17/exercises/solutions.md | Suuri taajuus vaimenee kudoksessa nopeasti, | Suuritaajuinen ultraääni vaimenee kudoksessa nopeasti, |
+| koe/tasks.json | arvot on laadittu esimerkiksi. | arvot on keksitty tätä tehtävää varten. |
+| koe/tasks.json | "Mittaustulokset on laadittu esimerkiksi, eivätkä | "Mittaustulokset on keksitty tätä tehtävää varten, eivätkä |
+| koe/tasks.json | taajuus on laadittu esimerkiksi; ne | taajuus on keksitty tätä tehtävää varten; ne |
+| koe/tasks.json | Mittaustulokset on laadittu esimerkiksi tällaisesta kaikumittauksesta, eivätkä ne ole | Mittaustulokset on keksitty tätä tehtävää varten, eivätkä ne ole |
+| koe/tasks.json | "Tilanne ja mittaustulokset on laadittu esimerkiksi. | "Tilanne ja mittaustulokset on keksitty tätä tehtävää varten. |
+| koe/solutions.md | koska nollamatkan kulkemiseen kuluu nolla aikaa, | koska kuljettu matka on nolla, kun aika on nolla, |
+| sovella/solutions.md | Kun yhtälö korotetaan toiseen, | Kun yhtälön molemmat puolet korotetaan toiseen potenssiin, |
+| rutiinit/fy5-r-varahtelykuvaaja.json | myös $2\\pi$ korotetaan toiseen. | myös $2\\pi$ korotetaan toiseen potenssiin. |
+| rutiinit/fy5-r-intensiteetti.json | säde korotetaan toiseen. | säde korotetaan toiseen potenssiin. |
+| rutiinit/fy5-r-putoamiskiihtyvyys.json | Säde korotetaan toiseen: | Säde korotetaan toiseen potenssiin: |
+| fy5-6/exercises/solutions.md | … % tarkkuudella | … %:n tarkkuudella |
+| fy5-9/exercises/solutions.md | … % tarkkuudella | … %:n tarkkuudella |
+| fy5-3/exercises/solutions.md | … % tarkkuudella | … %:n tarkkuudella |
+| fy5-13/exercises/solutions.md | … % tarkkuudella | … %:n tarkkuudella |
+
+### Englanti ja selkosuomi (sama epäselvyys tai asiavirhe)
+
+| Tiedosto | Vanha | Uusi |
+| --- | --- | --- |
+| en/FY5/fy5-7/inquiry.json | Change only the period of the model and record at least the values $0.80\\,\\text{s}$ and $1.60\\,\\text{s}$. | Change only the period of the model. Record the number of complete cycles $N$ and the fit error $d$ at least for the periods $0.80\\,\\text{s}$ and $1.60\\,\\text{s}$. |
+| fi-easy/FY5/fy5-7/inquiry.json | Muuta vain mallin jaksonaikaa ja kirjaa ainakin arvot $0{,}80\\,\\text{s}$ ja $1{,}60\\,\\text{s}$. | Muuta vain mallin jaksonaikaa. Kirjaa täysien värähdysten määrä $N$ ja sovitusvirhe $d$ ainakin jaksonajoilla $0{,}80\\,\\text{s}$ ja $1{,}60\\,\\text{s}$. |
+| en/FY5/fy5-10/inquiry.json | Record the measurement. Then change the kind of wave to longitudinal, start again and record again. | Record the distance the wave has travelled and the greatest displacement of the point $P$. Then change the kind of wave to longitudinal, start again and record the same readings. |
+| fi-easy/FY5/fy5-10/inquiry.json | Kirjaa mittaus. Vaihda sitten aallon lajiksi pitkittäinen, käynnistä uudelleen ja kirjaa taas. | Kirjaa aallon etenemä matka ja kohdan $P$ suurin poikkeama. Vaihda sitten aallon lajiksi pitkittäinen, käynnistä uudelleen ja kirjaa samat lukemat. |
+| fi-easy/FY5/fy5-5/exercises/exercises.json | minkä muotoinen kuvaajan $F$ suhteessa $\\tfrac{1}{r^2}$ pitäisi olla. | minkä muotoinen kuvaajan pitäisi olla, kun $F$ esitetään suureen $\\tfrac{1}{r^2}$ funktiona. |
+| fi-easy/FY5/fy5-5/exercises/solutions.md | ja kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ muoto | ja kuvaajan muoto, kun $F$ esitetään suureen $\tfrac{1}{r^2}$ funktiona |
+| fi-easy/FY5/fy5-5/exercises/solutions.md | kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ pitäisi olla suora, | voiman $F$ kuvaajan suureen $\tfrac{1}{r^2}$ funktiona pitäisi olla suora, |
+| fi-easy/FY5/fy5-5/exercises/solutions.md | Jos piirretään $g$ suhteessa $\tfrac{1}{(R + h)^2}$, | Jos $g$ piirretään suureen $\tfrac{1}{(R + h)^2}$ funktiona, |
+| fi-easy/FY5/fy5-6/lesson.md | satelliitin nopeus on juuri sen radan säteen ympyräradan nopeus, | satelliitin nopeus on juuri se, jonka ympyrärata tällä etäisyydellä vaatii, |
+| fi-easy/FY5/fy5-6/exit-ticket.json | jos satelliitin nopeus ei ole sen radan ympyräradan nopeus. | jos satelliitin nopeus ei ole se, jonka ympyrärata tällä etäisyydellä vaatii. |
+| fi-easy/FY5/fy5-6/exercises/solutions.md | Keskipakovoima ei vaikuta | Keskipakoisvoima ei vaikuta |
+| fi-easy/FY5/fy5-6/exercises/exercises.json | vetävä keskipakovoima | vetävä keskipakoisvoima |
+| fi-easy/FY5/fy5-9/inquiry.json | Kankaan alla oleva palkki | Kuvan alla oleva palkki |
+| en/FY5/fy5-9/inquiry.json | The bar under the canvas | The bar under the picture |
+| fi-easy/FY5/fy5-14/exercises/exercises.json | Kitaransoittaja näpäyttää | Kitaransoittaja näppää |
+| fi-easy/FY5/fy5-14/exercises/exercises.json | aivan sillan läheltä | aivan tallan läheltä |
+| fi-easy/FY5/fy5-14/exercises/exercises.json | "Sillan lähellä" | "Tallan lähellä" |
+| fi-easy/FY5/fy5-14/exercises/exercises.json | keskeltä näpäytettäessä | keskeltä näpättäessä |
+| fi-easy/FY5/fy5-14/exercises/solutions.md (2 kohtaa) | eskeltä näpäytettäessä | eskeltä näpättäessä |
+| fi-easy/FY5/fy5-14/exercises/solutions.md | Sillan lähellä kaikki | Tallan läheltä näpättäessä kaikki |
+| fi-easy/FY5/fy5-16/exercises/solutions.md | Pudotus $60\,\text{dB}$ vaatii yhtä monta kertaa pidemmän ajan kuin mitattu lasku on pienempi. | Mitattu aika kerrotaan luvulla. Se kertoo, kuinka moninkertainen $60\,\text{dB}$:n lasku on mitattuun laskuun verrattuna. |
+| en/FY5/fy5-16/exercises/solutions.md | a fall of $60\,\text{dB}$ takes as many times longer as the measured fall is smaller. | the measured time is multiplied by the number that tells how many times greater a fall of $60\,\text{dB}$ is than the measured fall. |
+| fi-easy/FY5/koe/tasks.json | Puolittuminen pätee jatkuvasti myös askelten osille. Samaa | Sääntöä voi käyttää myös silloin, kun nousu ei ole $3\\,\\text{dB}$:n monikerta. Samaa |
+| en/FY5/koe/tasks.json | The halving holds continuously also for parts of a step, and in the task the same rule | The rule can also be used when the increase is not a multiple of $3\\,\\text{dB}$, and in the task the same rule |
+| en/FY5/koe/solutions.md | the measured $l$ differs from it by an addition. | the measured $l$ is shorter than it by the radius of the ball. |
 
 ## Kymmenen tärkeintä
 

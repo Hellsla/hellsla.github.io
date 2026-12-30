@@ -4,7 +4,7 @@
     "a": "Aalto kuljettaa energiaa mutta ei ainetta, ainakaan ideaalisessa aaltomallissa. Väliaineen hiukkaset värähtelevät tasapainoasemansa ympärillä, ja eteenpäin siirtyy vain häiriö eli värähtelyn vaihe."
   },
   {
-    "q": "Samaa narua heilutetaan kolme kertaa tiheämmin kuin äsken, eikä narun jännitys muutu. Miten aallonpituus muuttuu?",
+    "q": "Samaa narua heilutetaan kolminkertaisella taajuudella äskeiseen verrattuna, eikä narun jännitys muutu. Miten aallonpituus muuttuu?",
     "a": "Aallonpituus on kolmasosa entisestä. Nopeus $v = f\\lambda$ riippuu narusta eikä muutu, joten kun $f$ kolminkertaistuu, $\\lambda = \\tfrac{v}{f}$ pienenee kolmasosaan."
   }
 ]

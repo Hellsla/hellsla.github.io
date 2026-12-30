@@ -1,7 +1,7 @@
 ## fy5-8-L1-01
 **Annettu:** jousivakio $k = 250\,\text{N/m}$, venymä $x = 0{,}12\,\text{m}$, kahva levossa
 **Kysytty:** jousen voiman suuruus $F$ yksikössä $\text{N}$
-**Periaate:** Jousen voima on harmoninen voima: sen suuruus on suoraan verrannollinen venymään, ja se osoittaa kohti tasapainoasemaa eli tässä jousen suuntaan takaisin laitetta kohti. Suuruuteen riittää lausekkeen itseisarvo.
+**Periaate:** Jousen voima on harmoninen voima: sen suuruus on suoraan verrannollinen venymään, ja se osoittaa kohti tasapainoasemaa eli tässä takaisin laitetta kohti. Voiman suuruus on lausekkeen itseisarvo.
 **Kaava:** $F = -kx$, joten voiman suuruus on $|F| = kx$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $|F| = 250\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}12\,\text{m} = 30\,\text{N}$
@@ -36,7 +36,7 @@
 **Kaava:** $k = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Muunnokset:** Kuvaajan arvot ovat newtoneina ja metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $k = \dfrac{12\,\text{N} - 0\,\text{N}}{0{,}20\,\text{m} - 0\,\text{m}} = 60\,\text{N/m}$
-**Vastaus:** $60\,\text{N/m}$, kaksi merkitsevää numeroa, joilla kuvaajan ruudukon arvot voi lukea.
+**Vastaus:** $60\,\text{N/m}$, kaksi merkitsevää numeroa, koska kuvaajan arvot voi lukea sillä tarkkuudella.
 **Järkevyys:** Toinen suoran piste antaa saman: kohdassa $0{,}10\,\text{m}$ voima on $6\,\text{N}$, ja $\tfrac{6\,\text{N}}{0{,}10\,\text{m}} = 60\,\text{N/m}$. Suuruusluokka täsmää: $10\,\text{cm}$:n venymään tarvitaan $6\,\text{N}$, joka vastaa noin $0{,}6\,\text{kg}$:n punnuksen painoa, ja tällainen venymä on mitattavissa viivaimella.
 
 ## fy5-8-L1-05
@@ -82,12 +82,12 @@
 ## fy5-8-L2-04
 **Annettu:** jousten A ja B $(x, F_\text{v})$-kuvaajat; jousen A venymä $x = 0{,}080\,\text{m}$
 **Kysytty:** jousen A potentiaalienergia $E_\text{p}$ yksikössä $\text{J}$
-**Periaate:** Jousen A jousivakio on sen kuvaajan kulmakerroin. Potentiaalienergia on venyttävän voiman työ, eli kuvaajan ja $x$-akselin väliin jäävä kolmio venymään $0{,}080\,\text{m}$ asti.
+**Periaate:** Jousen A jousivakio on sen kuvaajan kulmakerroin. Potentiaalienergia on venyttävän voiman työ eli sen kolmion pinta-ala, joka jää kuvaajan ja $x$-akselin väliin venymään $0{,}080\,\text{m}$ asti.
 **Kuvaajan lukeminen:** Jyrkempi, yhtenäinen suora on jousen A. Se kulkee origon ja ruudukon pisteen $(0{,}10\,\text{m};\ 6{,}0\,\text{N})$ kautta, joten sen kulmakerroin on $k_\text{A} = \tfrac{6{,}0\,\text{N}}{0{,}10\,\text{m}} = 60\,\text{N/m}$.
 **Kaava:** $E_\text{p} = \tfrac{1}{2}k_\text{A}x^2$, missä jousivakio $k_\text{A}$ on kuvaajan kulmakerroin
 **Muunnokset:** Kuvaajan arvot ovat newtoneina ja metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_\text{p} = \tfrac{1}{2}\cdot 60\,\tfrac{\text{N}}{\text{m}}\cdot(0{,}080\,\text{m})^2 = \tfrac{1}{2}\cdot 60\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}0064\,\text{m}^2 = 0{,}192\,\text{J}$
-**Vastaus:** $0{,}19\,\text{J}$, kaksi merkitsevää numeroa, joilla kuvaajan arvot voi lukea.
+**Vastaus:** $0{,}19\,\text{J}$, kaksi merkitsevää numeroa, koska kuvaajan arvot voi lukea sillä tarkkuudella.
 **Järkevyys:** Kolmion pinta-alana: venymällä $0{,}080\,\text{m}$ jousen A voima on $60\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}080\,\text{m} = 4{,}8\,\text{N}$, ja $$\tfrac{1}{2}\cdot 4{,}8\,\text{N}\cdot 0{,}080\,\text{m} = 0{,}19\,\text{J}$$. Loivemman jousen B energia samalla venymällä olisi pienempi, koska sen kolmio on matalampi.
 
 ## fy5-8-L3-01
@@ -98,7 +98,7 @@
 **Muunnokset:** $\Delta x = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$; lopuksi $1\,\text{kN/m} = 1000\,\text{N/m}$
 **Sijoitus:** $k = \dfrac{300\,\text{kg}\cdot 9{,}81\,\text{m/s}^2}{4\cdot 0{,}030\,\text{m}} = \dfrac{2943\,\text{N}}{0{,}12\,\text{m}} = 24\,525\,\text{N/m} = 24{,}525\,\text{kN/m}$
 **Vastaus:** $25\,\text{kN/m}$, kaksi merkitsevää numeroa kuten puristumassa $3{,}0\,\text{cm}$.
-**Järkevyys:** Kymmenien kilonewtonien jousivakio metriä kohti on tavallinen auton jousituksessa. Jos koko $1200\,\text{kg}$:n auto kuormittaisi samoja jousia, ne olisivat puristuneet noin $12\,\text{cm}$, mikä on uskottava jousituksen liikevara. Auton omaa massaa ei tarvittu, koska vain voiman ja puristuman muutokset ovat mukana.
+**Järkevyys:** Auton jousituksessa jousivakio on tavallisesti kymmeniä kilonewtoneita metriä kohti. Jos koko $1200\,\text{kg}$:n auto kuormittaisi samoja jousia, ne olisivat puristuneet noin $12\,\text{cm}$, mikä on uskottava jousituksen liikevara. Auton omaa massaa ei tarvittu, koska vain voiman ja puristuman muutokset ovat mukana.
 
 ## fy5-8-L3-02
 **Annettu:** jousivakio $k = 200\,\text{N/m}$, puristuma $x = 3{,}0\,\text{cm}$, lelun massa $m = 50\,\text{g}$; $g = 9{,}81\,\text{m/s}^2$
@@ -140,18 +140,18 @@ akselit 0
 **Periaate:** Jousen potentiaalienergia on $(x, F_\text{v})$-kuvaajan kolmion pinta-ala, $E_\text{p} = \tfrac{1}{2}kx^2$. Venymä on kaavassa toisessa potenssissa, joten energia on verrannollinen venymän neliöön.
 **Mallivastaus:** Energia nelinkertaistuu, koska se on verrannollinen venymän toiseen potenssiin: $\tfrac{1}{2}k(2x)^2 = 4\cdot\tfrac{1}{2}kx^2$. Kuvaajassa kolmion kanta ja korkeus molemmat kaksinkertaistuvat, joten sen pinta-ala kasvaa nelinkertaiseksi.
 
-Voima kaksinkertaistuu, mutta venytys tehdään myös kaksi kertaa pidemmällä matkalla, ja siksi energia kasvaa enemmän kuin voima. Se ei pysy samana, koska kaava riippuu venymästä, eikä kasva vain neliöjuuren verran, koska venymä on potenssissa kaksi eikä puoli.
+Voima kaksinkertaistuu, mutta myös venytysmatka on kaksinkertainen, ja siksi energia kasvaa enemmän kuin voima. Se ei pysy samana, koska kaava riippuu venymästä, eikä kasva vain neliöjuuren verran, koska venymä on potenssissa kaksi eikä puoli.
 
 ## fy5-8-L1-08
 **Annettu:** kuvaajan jousen B suora (katkoviiva), $F_\text{v}$ venymän $x$ funktiona
 **Kysytty:** jousen B jousivakio $k_\text{B}$ yksikössä $\text{N/m}$
 **Periaate:** Venyttävä voima on suoraan verrannollinen venymään, $F_\text{v} = kx$, joten kuvaaja on origon kautta kulkeva suora, ja sen kulmakerroin on jousivakio.
-**Kuvaajan lukeminen:** Jousen B suora on loivempi katkoviiva. Se kulkee ruudukon pisteiden $(0{,}08\,\text{m};\ 2{,}0\,\text{N})$ ja $(0{,}12\,\text{m};\ 3{,}0\,\text{N})$ kautta, joissa suora leikkaa kokonaisen newtonin ja venymän ruudukkoviivan. Valitaan nämä kaksi pistettä, koska ne voi lukea tarkasti.
+**Kuvaajan lukeminen:** Jousen B suora on loivempi katkoviiva. Se kulkee ruudukon pisteiden $(0{,}08\,\text{m};\ 2{,}0\,\text{N})$ ja $(0{,}12\,\text{m};\ 3{,}0\,\text{N})$ kautta, joissa suora kulkee ruudukon viivojen risteyskohdan kautta. Valitaan nämä kaksi pistettä, koska ne voi lukea tarkasti.
 **Kaava:** $k_\text{B} = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Muunnokset:** Kuvaajan arvot ovat newtoneina ja metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $k_\text{B} = \dfrac{3{,}0\,\text{N} - 2{,}0\,\text{N}}{0{,}12\,\text{m} - 0{,}08\,\text{m}} = \dfrac{1{,}0\,\text{N}}{0{,}04\,\text{m}} = 25\,\text{N/m}$
-**Vastaus:** $25\,\text{N/m}$, kaksi merkitsevää numeroa, joilla kuvaajan ruudukon arvot voi lukea.
-**Järkevyys:** Jousen B suora on loivempi kuin jousen A, joten sen jousivakion pitää olla pienempi. Tarkistus ruudukon pisteestä $(0{,}04\,\text{m};\ 1{,}0\,\text{N})$ origon kautta:
+**Vastaus:** $25\,\text{N/m}$, kaksi merkitsevää numeroa, koska kuvaajan arvot voi lukea sillä tarkkuudella.
+**Järkevyys:** Jousen B suora on loivempi kuin jousen A, joten sen jousivakion pitää olla pienempi. Tarkistus origon ja ruudukon pisteen $(0{,}04\,\text{m};\ 1{,}0\,\text{N})$ avulla:
 ```latex
 k_\text{B} = \dfrac{1{,}0\,\text{N}}{0{,}04\,\text{m}} = 25\,\text{N/m}
 ```

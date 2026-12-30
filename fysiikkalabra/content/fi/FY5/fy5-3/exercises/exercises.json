@@ -38,7 +38,7 @@
   {
    "id": "fy5-3-L1-04",
    "level": 1,
-   "text": "Jääkiekkoilija pyörittää kiekkoa narun päässä jäällä ympyrärataa, jonka säde on $1{,}5\\,\\text{m}$, ja kiekon ratanopeus on $3{,}0\\,\\text{m/s}$. Naru katkeaa. Kuinka kaukana radan keskipisteestä kiekko on $2{,}0\\,\\text{s}$ katkeamisen jälkeen? Jää on kitkaton, ja kiekko ei osu mihinkään.",
+   "text": "Jääkiekkoilija pyörittää kiekkoa narun päässä jäällä ympyrärataa, jonka säde on $1{,}5\\,\\text{m}$, ja kiekon ratanopeus on $3{,}0\\,\\text{m/s}$. Naru katkeaa. Kuinka kaukana radan keskipisteestä kiekko on $2{,}0\\,\\text{s}$ katkeamisen jälkeen? Jää on kitkaton, eikä kiekko osu mihinkään.",
    "answer": 6.2,
    "unit": "m",
    "tolerance": 0.02,
@@ -170,7 +170,7 @@
   {
    "id": "fy5-3-L1-12",
    "level": 1,
-   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY), ja Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, minkä suuruusluokan nopeudella päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi.",
+   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY), ja Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, mitä suuruusluokkaa on nopeus, jolla päiväntasaajalla seisova ihminen liikkuu Maan pyörimisen vuoksi.",
    "kind": [
     "model",
     "reasoning"
@@ -234,7 +234,7 @@
   {
    "id": "fy5-3-L2-04",
    "level": 2,
-   "text": "Tuulivoimalan lavan kärki on $52\\,\\text{m}$:n päässä akselista ja liikkuu ratanopeudella $65\\,\\text{m/s}$. Kuinka suuri on ratanopeus samassa lavassa kohdassa, joka on $20\\,\\text{m}$:n päässä akselista?",
+   "text": "Tuulivoimalan lavan kärki on $52\\,\\text{m}$:n päässä akselista ja liikkuu ratanopeudella $65\\,\\text{m/s}$. Kuinka suuri ratanopeus on saman lavan kohdassa, joka on $20\\,\\text{m}$:n päässä akselista?",
    "answer": 25,
    "unit": "m/s",
    "tolerance": 0.02,
@@ -288,7 +288,7 @@
   {
    "id": "fy5-3-L2-06",
    "level": 2,
-   "text": "Taulukossa on kolmen Maata kiertävän satelliitin likimääräiset ratojen säteet $r$ Maan keskipisteestä ja kierrosajat $T$ (esimerkkiaineisto, pyöristettyjä arvoja). Oletetaan, että radat ovat ympyröitä.\n\na) Laske kunkin satelliitin ratanopeus yksikössä km/s.\n\nb) Mitä aineisto kertoo radan koon ja ratanopeuden yhteydestä: onko kauempana oleva satelliitti nopeampi vai hitaampi?\n\nVastauslaatikkoon tulee kohdan a) geostationaarisen satelliitin ratanopeus.",
+   "text": "Taulukossa on kolmen Maata kiertävän satelliitin ratojen likimääräiset säteet $r$ Maan keskipisteestä mitattuina ja kierrosajat $T$ (esimerkkiaineisto, pyöristettyjä arvoja). Oletetaan, että radat ovat ympyröitä.\n\na) Laske kunkin satelliitin ratanopeus yksikössä km/s.\n\nb) Mitä aineisto kertoo radan koon ja ratanopeuden yhteydestä: onko kauempana oleva satelliitti nopeampi vai hitaampi?\n\nVastauslaatikkoon tulee kohdan a) geostationaarisen satelliitin ratanopeus.",
    "kind": [
     "data",
     "reasoning"
@@ -325,7 +325,7 @@
   {
    "id": "fy5-3-L2-07",
    "level": 2,
-   "text": "Oppilas laskee auton renkaan reunan ratanopeutta. Renkaan halkaisija on $64\\,\\text{cm}$ ja se pyörii pyörimistaajuudella $8{,}0\\,\\tfrac{1}{\\text{s}}$.\n\nOppilaan ratkaisu: \"Sijoitan kaavaan $v = 2\\pi r f$ arvot $0{,}64\\,\\text{m}$ ja $8{,}0\\,\\tfrac{1}{\\text{s}}$, jolloin $v = 32\\,\\text{m/s}$.\"\n\na) Etsi oppilaan virhe ja selitä, miten se vaikuttaa tulokseen.\n\nb) Laske renkaan reunan oikea ratanopeus.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+   "text": "Oppilas laskee auton renkaan reunan ratanopeutta. Renkaan halkaisija on $64\\,\\text{cm}$, ja rengas pyörii pyörimistaajuudella $8{,}0\\,\\tfrac{1}{\\text{s}}$.\n\nOppilaan ratkaisu: \"Sijoitan kaavaan $v = 2\\pi r f$ arvot $0{,}64\\,\\text{m}$ ja $8{,}0\\,\\tfrac{1}{\\text{s}}$, jolloin $v = 32\\,\\text{m/s}$.\"\n\na) Etsi oppilaan virhe ja selitä, miten se vaikuttaa tulokseen.\n\nb) Laske renkaan reunan oikea ratanopeus.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
    "kind": [
     "error"
    ],
@@ -339,7 +339,7 @@
   {
    "id": "fy5-3-L2-08",
    "level": 2,
-   "text": "Kuvan karuselli pyörii tasaisesti ja tekee $20\\,\\tfrac{1}{\\text{min}}$. Lue kuvasta pisteiden $A$ ja $B$ etäisyydet keskipisteestä. Kuinka monta metriä sekunnissa suurempi on pisteen $B$ ratanopeus kuin pisteen $A$ ratanopeus?",
+   "text": "Kuvan karuselli pyörii tasaisesti pyörimistaajuudella $20\\,\\tfrac{1}{\\text{min}}$. Lue kuvasta pisteiden $A$ ja $B$ etäisyydet keskipisteestä. Kuinka monta metriä sekunnissa suurempi on pisteen $B$ ratanopeus kuin pisteen $A$ ratanopeus?",
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,
@@ -388,7 +388,7 @@
   {
    "id": "fy5-3-L3-04",
    "level": 3,
-   "text": "Raketit laukaistaan usein itään läheltä päiväntasaajaa, koska Maan pyöriminen antaa niille lisää vauhtia. Taulukossa on kolmen laukaisupaikan leveysaste $\\varphi$ (pyöristettyjä arvoja).\n\nMallinnetaan Maa pallona, jonka säde on $R = 6371\\,\\text{km}$ ja joka tekee yhden kierroksen kierrosajassa $T = 86\\,164\\,\\text{s}$. Leveysasteella $\\varphi$ oleva paikka kiertää Maan akselia ympyrää, jonka säde on $r = R\\cos\\varphi$.\n\na) Laske laukaisupaikkojen ratanopeudet Maan pyörimisen mukana.\n\nb) Kuinka monta metriä sekunnissa suuremman vauhdin Kourou antaa itään laukaistulle raketille kuin Plesetsk?\n\nc) Kuinka monta prosenttia Kourousta saatava vauhti on matalan radan vauhdista $7{,}7\\,\\text{km/s}$? Perustele, miksi paikkojen ratanopeudet eroavat, vaikka kaikki tekevät kierroksen samassa ajassa.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+   "text": "Raketit laukaistaan usein itään läheltä päiväntasaajaa, koska Maan pyöriminen antaa niille lisää vauhtia. Taulukossa on kolmen laukaisupaikan leveysaste $\\varphi$ (pyöristettyjä arvoja).\n\nMallinnetaan Maa pallona, jonka säde on $R = 6371\\,\\text{km}$ ja joka tekee yhden kierroksen kierrosajassa $T = 86\\,164\\,\\text{s}$. Leveysasteella $\\varphi$ oleva paikka kiertää Maan akselia ympyrää, jonka säde on $r = R\\cos\\varphi$.\n\na) Laske, kuinka suurella ratanopeudella kukin laukaisupaikka liikkuu Maan pyörimisen mukana.\n\nb) Kuinka monta metriä sekunnissa suuremman vauhdin Kourou antaa itään laukaistulle raketille kuin Plesetsk?\n\nc) Kuinka monta prosenttia Kourousta saatava vauhti on matalan radan vauhdista $7{,}7\\,\\text{km/s}$? Perustele, miksi paikkojen ratanopeudet eroavat, vaikka kaikki tekevät kierroksen samassa ajassa.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
    "kind": [
     "data",
     "model",
@@ -422,7 +422,7 @@
   {
    "id": "fy5-3-L3-05",
    "level": 3,
-   "text": "CD-levyä soitettaessa levy pyörii niin, että lukulaser kulkee uraa pitkin vakioratanopeudella $v = 1{,}2\\,\\text{m/s}$. Ura on tiivis spiraali, joka alkaa etäisyydeltä $r_1 = 25\\,\\text{mm}$ levyn keskipisteestä ja päättyy etäisyydelle $r_2 = 58\\,\\text{mm}$. Viereisten uran kierrosten väli on $1{,}6\\,\\mu\\text{m}$ (esimerkkiaineisto, tyypillisiä arvoja).\n\na) Laske levyn pyörimistaajuus yksikössä $\\tfrac{1}{\\text{min}}$ uran alussa ja lopussa.\n\nb) Oletetaan, että uran säde kasvaa tasaisesti kierros kierrokselta, jolloin uran pituus on kierrosten lukumäärä kertaa keskimääräisen säteen $r_{\\text{ka}}$ ympyrän kehä. Laske uran kierrosten lukumäärä, uran pituus ja levyn soittoaika minuutteina.\n\nc) Perustele, miksi levyn pyörimistaajuuden täytyy pienentyä soiton aikana.\n\nVastauslaatikkoon tulee kohdan b) soittoaika.",
+   "text": "CD-levyä soitettaessa levy pyörii niin, että lukulaser kulkee uraa pitkin vakioratanopeudella $v = 1{,}2\\,\\text{m/s}$. Ura on tiivis spiraali, joka alkaa etäisyydeltä $r_1 = 25\\,\\text{mm}$ levyn keskipisteestä ja päättyy etäisyydelle $r_2 = 58\\,\\text{mm}$. Uran vierekkäisten kierrosten väli on $1{,}6\\,\\mu\\text{m}$ (esimerkkiaineisto, tyypillisiä arvoja).\n\na) Laske levyn pyörimistaajuus yksikössä $\\tfrac{1}{\\text{min}}$ uran alussa ja lopussa.\n\nb) Oletetaan, että uran säde kasvaa tasaisesti kierros kierrokselta, jolloin uran pituus on kierrosten lukumäärä kertaa keskimääräisen säteen $r_{\\text{ka}}$ ympyrän kehä. Laske uran kierrosten lukumäärä, uran pituus ja levyn soittoaika minuutteina.\n\nc) Perustele, miksi levyn pyörimistaajuuden täytyy pienentyä soiton aikana.\n\nVastauslaatikkoon tulee kohdan b) soittoaika.",
    "kind": [
     "model",
     "reasoning"

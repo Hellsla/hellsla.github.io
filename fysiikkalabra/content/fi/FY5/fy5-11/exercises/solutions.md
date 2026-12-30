@@ -16,7 +16,7 @@
 **Muunnokset:** Ei tarvita: kulmat ovat asteina.
 **Sijoitus:** $\alpha = 90^\circ - 20^\circ = 70^\circ$
 **Vastaus:** $70^\circ$, kokonaisina asteina kuten annettu kulma $20^\circ$.
-**Järkevyys:** Säde tulee loivasti, lähes seinän suuntaisesti, joten sen kulma normaalista on suuri. Pienellä pinnasta mitatulla kulmalla tulokulma lähestyy $90^\circ$:ta, kuten pitää.
+**Järkevyys:** Säde tulee loivasti, lähes seinän suuntaisesti, joten sen kulma normaalista on suuri. Kun pinnasta mitattu kulma pienenee, tulokulma lähestyy $90^\circ$:ta, kuten pitää.
 
 ## fy5-11-L1-03
 **Annettu:** taajuus $f = 8{,}0\,\text{Hz}$, aallon nopeus $v = 0{,}24\,\text{m/s}$
@@ -53,7 +53,7 @@
 **Periaate:** Aallon nopeus pysyy samana, joten yhtälön $v = f\lambda$ mukaan aallonpituus pienenee, kun taajuus kasvaa. Diffraktio on sitä voimakkaampaa, mitä kapeampi rako on aallonpituuteen verrattuna.
 **Mallivastaus:** Uusi aallonpituus on puolet entisestä eli $2{,}0\,\text{cm}$. Raon leveys aallonpituuteen verrattuna kasvaa suhteesta $\tfrac{3{,}0\,\text{cm}}{4{,}0\,\text{cm}} = 0{,}75$ suhteeseen $\tfrac{3{,}0\,\text{cm}}{2{,}0\,\text{cm}} = 1{,}5$. Rako on siis suhteessa leveämpi, ja taipuminen heikkenee, vaikka se on yhä selvää, koska rako on vielä aallonpituuden suuruusluokkaa.
 
-Taipumisen voimakkuuteen ei vaikuta aallon energia, ja raon leveys yksinään ei ratkaise sitä, vaan se, kuinka leveä rako on aallonpituuteen verrattuna. Aalto kulkee raosta kummallakin taajuudella.
+Aallon energia ei vaikuta taipumisen voimakkuuteen. Raon leveys yksinäänkään ei ratkaise sitä. Ratkaisevaa on, kuinka leveä rako on aallonpituuteen verrattuna. Aalto kulkee raosta kummallakin taajuudella.
 
 ## fy5-11-L1-08
 **Annettu:** pohjan syvyys $d = 36\,\text{m}$, äänen nopeus vedessä $v = 1500\,\text{m/s}$
@@ -63,17 +63,17 @@ Taipumisen voimakkuuteen ei vaikuta aallon energia, ja raon leveys yksinään ei
 **Muunnokset:** Tulos saadaan sekunteina, ja lopuksi $1\,\text{s} = 1000\,\text{ms}$.
 **Sijoitus:** $t = \dfrac{2 \cdot 36\,\text{m}}{1500\,\text{m/s}} = \dfrac{72\,\text{m}}{1500\,\text{m/s}} = 0{,}048\,\text{s} = 0{,}048 \cdot 1000\,\text{ms} = 48\,\text{ms}$
 **Vastaus:** $48\,\text{ms}$, kaksi merkitsevää numeroa kuten syvyydessä $36\,\text{m}$.
-**Järkevyys:** Tarkistus: $1500\,\text{m/s} \cdot 0{,}048\,\text{s} = 72\,\text{m} = 2 \cdot 36\,\text{m}$. Ilmassa sama matka vaatisi $\tfrac{72\,\text{m}}{343\,\text{m/s}} \approx 0{,}21\,\text{s}$, joten vedessä kaiku palaa $4{,}4$ kertaa nopeammin, koska ääni etenee vedessä $4{,}4$ kertaa nopeammin kuin ilmassa.
+**Järkevyys:** Tarkistus: $1500\,\text{m/s} \cdot 0{,}048\,\text{s} = 72\,\text{m} = 2 \cdot 36\,\text{m}$. Ilmassa sama matka vaatisi $\tfrac{72\,\text{m}}{343\,\text{m/s}} \approx 0{,}21\,\text{s}$, joten ilmassa kaiun paluu kestäisi $4{,}4$ kertaa niin kauan kuin vedessä, koska äänen nopeus on vedessä $4{,}4$-kertainen ilmaan verrattuna.
 
 ## fy5-11-L2-01
 **Annettu:** tulokulma $\alpha = 30^\circ$, kohtien $A$ ja $B$ etäisyys seinällä $d = 0{,}60\,\text{m}$, aallon nopeus $v = 0{,}40\,\text{m/s}$
 **Kysytty:** aika $\Delta t$, jonka rintama tarvitsee $A$:sta $B$:hen
-**Periaate:** Kun rintama koskettaa kohtaa $A$, rintaman se piste, joka osuu $B$:hen, on vielä matkan $s$ päässä seinästä säteen suunnassa. Rintama on kohtisuorassa sädettä vastaan, joten matka $s$ on suorakulmaisen kolmion kateetti, jonka hypotenuusa on $d$ ja vastainen kulma $\alpha$, kuten Huygensin rakennelmassa.
+**Periaate:** Kun rintama koskettaa kohtaa $A$, rintaman se piste, joka osuu $B$:hen, on vielä matkan $s$ päässä seinästä säteen suunnassa. Rintama on kohtisuorassa sädettä vastaan, joten matka $s$ on suorakulmaisen kolmion kateetti, jonka hypotenuusa on $d$ ja vastainen kulma $\alpha$, kuten Huygensin periaatteen mukaisessa piirroksessa.
 **Kaava:** $$\begin{aligned} s &= d\sin\alpha \\ s &= v\,\Delta t \\ v\,\Delta t &= d\sin\alpha \\ \Delta t &= \dfrac{d\sin\alpha}{v} \end{aligned}$$
 **Muunnokset:** Ei tarvita: matka on metreinä ja nopeus yksikössä m/s.
 **Sijoitus:** $\Delta t = \dfrac{0{,}60\,\text{m} \cdot \sin 30^\circ}{0{,}40\,\text{m/s}} = \dfrac{0{,}30\,\text{m}}{0{,}40\,\text{m/s}} = 0{,}75\,\text{s}$
 **Vastaus:** $0{,}75\,\text{s}$, kaksi merkitsevää numeroa kuten etäisyydessä $0{,}60\,\text{m}$ ja nopeudessa $0{,}40\,\text{m/s}$.
-**Järkevyys:** Kohtisuorassa tulossa ($\alpha = 0^\circ$) rintama koskettaisi koko seinää yhtä aikaa, $\Delta t = 0$. Jos aalto kulkisi seinän suuntaisesti, $\Delta t = \tfrac{0{,}60\,\text{m}}{0{,}40\,\text{m/s}} = 1{,}5\,\text{s}$. Tulos on näiden välissä.
+**Järkevyys:** Jos aalto tulisi kohtisuoraan ($\alpha = 0^\circ$), rintama koskettaisi koko seinää yhtä aikaa, $\Delta t = 0$. Jos aalto kulkisi seinän suuntaisesti, $\Delta t = \tfrac{0{,}60\,\text{m}}{0{,}40\,\text{m/s}} = 1{,}5\,\text{s}$. Tulos on näiden välissä.
 
 ## fy5-11-L2-02
 **Annettu:** köyden pituus $L = 8{,}0\,\text{m}$, aika lähtökohtaan palaamiseen $t = 3{,}2\,\text{s}$
@@ -88,7 +88,7 @@ Taipumisen voimakkuuteen ei vaikuta aallon energia, ja raon leveys yksinään ei
 ## fy5-11-L2-03
 **Annettu:** ensimmäisen kaiun viive $t_1 = 0{,}40\,\text{s}$, toisen $t_2 = 0{,}70\,\text{s}$, äänen nopeus $v = 343\,\text{m/s}$
 **Kysytty:** seinien välinen etäisyys $D$
-**Periaate:** Kumpikin kaiku on ääni, joka on kulkenut omalle seinälleen ja heijastunut takaisin. Lähempi seinä antaa ensimmäisen kaiun. Etäisyys kumpaankin seinään on puolet äänen kulkemasta matkasta, ja seinät ovat eri puolilla kuulijaa, joten etäisyydet lasketaan yhteen.
+**Periaate:** Kumpikin kaiku on ääni, joka on kulkenut omalle seinälleen ja heijastunut takaisin. Ensimmäinen kaiku tulee lähemmästä seinästä. Etäisyys kumpaankin seinään on puolet äänen kulkemasta matkasta, ja seinät ovat eri puolilla kuulijaa, joten etäisyydet lasketaan yhteen.
 **Kaava:** $$\begin{aligned} s &= vt \\ s &= 2d \\ d &= \dfrac{vt}{2} \\ D &= d_1 + d_2 \\ &= \dfrac{v(t_1 + t_2)}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeus on yksikössä m/s ja ajat sekunteina.
 **Sijoitus:** $D = \dfrac{343\,\text{m/s} \cdot (0{,}40\,\text{s} + 0{,}70\,\text{s})}{2} = \dfrac{343\,\text{m/s} \cdot 1{,}10\,\text{s}}{2} = 188{,}65\,\text{m}$
@@ -106,9 +106,9 @@ Taipumisen voimakkuuteen ei vaikuta aallon energia, ja raon leveys yksinään ei
 **Järkevyys:** Taajuus on puheäänen alueella, joten puheen aallonpituus on oviaukon suuruusluokkaa ja puhe taipuu ovesta käytävään. Tätä matalammilla taajuuksilla aallonpituus on aukkoa pidempi ja taipuminen vielä voimakkaampaa.
 
 ## fy5-11-L2-05
-**Annettu:** ensimmäinen mittaus $d_1 = 20{,}0\,\text{m}$, $t_1 = 0{,}157\,\text{s}$; viimeinen mittaus $d_4 = 80{,}0\,\text{m}$, $t_4 = 0{,}507\,\text{s}$; puhelimen äänentoistolla on tuntematon mutta vakio viive $t_0$ soittokäskyn ja äänen lähdön välillä, joten jokainen mitattu aika on liian pitkä saman verran
+**Annettu:** ensimmäinen mittaus $d_1 = 20{,}0\,\text{m}$, $t_1 = 0{,}157\,\text{s}$; viimeinen mittaus $d_4 = 80{,}0\,\text{m}$, $t_4 = 0{,}507\,\text{s}$; puhelimen äänentoistolla on tuntematon mutta vakio viive $t_0$ soittokäskyn ja äänen lähdön välillä, joten jokainen mitattu aika on yhtä paljon liian pitkä
 **Kysytty:** äänen nopeus $v$
-**Periaate:** Ääni kulkee seinälle ja takaisin, matkan $2d$. Sovelluksen mittaama aika on tämän kulkuaika ja tuntematon vakioviive $t_0$. Kun otetaan kahden mittauksen aikojen erotus, sama viive kumoutuu, ja jäljelle jää pelkkä lisämatka $2(d_4 - d_1)$, jonka ääni kulkee ajan $t_4 - t_1$ kuluessa.
+**Periaate:** Ääni kulkee seinälle ja takaisin, matkan $2d$. Sovelluksen mittaama aika on tähän matkaan kuluvan ajan ja tuntemattoman vakioviiveen $t_0$ summa. Kun otetaan kahden mittauksen aikojen erotus, sama viive kumoutuu, ja jäljelle jää pelkkä lisämatka $2(d_4 - d_1)$, jonka ääni kulkee ajan $t_4 - t_1$ kuluessa.
 **Kaava:** $$\begin{aligned} t_4 &= \dfrac{2d_4}{v} + t_0 \\ t_1 &= \dfrac{2d_1}{v} + t_0 \\ t_4 - t_1 &= \dfrac{2(d_4 - d_1)}{v} \\ v &= \dfrac{2(d_4 - d_1)}{t_4 - t_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: matkat ovat metreinä ja ajat sekunteina.
 **Sijoitus:**
@@ -127,7 +127,7 @@ $$
 **Kysytty:** a) aallonpituus $\lambda$; b) suhde $\tfrac{b}{\lambda}$ siinä mittauksessa, jossa aalto jatkui lähes suorana; c) sääntö, milloin aalto taipuu
 **Periaate:** Aallonpituus saadaan yhtälöstä $v = f\lambda$. Diffraktion voimakkuus riippuu siitä, kuinka leveä rako on aallonpituuteen verrattuna, joten taulukon rakoleveydet kannattaa jakaa aallonpituudella.
 **Kaava:** $\lambda = \dfrac{v}{f}$ ja suhde $\dfrac{b}{\lambda}$
-**Muunnokset:** $\lambda$ saadaan metreinä, ja $1\,\text{m} = 100\,\text{cm}$, jotta se vertautuu rakoihin.
+**Muunnokset:** $\lambda$ saadaan metreinä, ja $1\,\text{m} = 100\,\text{cm}$, jotta sitä voi verrata rakojen leveyksiin.
 **Sijoitus:**
 $$
 \begin{aligned}
@@ -136,7 +136,7 @@ $$
 \frac{b}{\lambda} &= \frac{14{,}4\,\text{cm}}{1{,}8\,\text{cm}} = 8{,}0
 \end{aligned}
 $$
-**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa $12\,\text{Hz}$. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$, ja vähän, kun suhde on selvästi suurempi.
+**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) rako on $8{,}0$ aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa $12\,\text{Hz}$. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$, ja vähän, kun suhde on selvästi suurempi.
 **Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} = 0{,}5$, leviää laajalle mutta heikkenee sivuille, kun $\tfrac{b}{\lambda} = 1{,}0$, taipuu selvästi, kun suhde on $2{,}0$, ja taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
 
 c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”leviää laajalle, heikkenee sivuille”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
@@ -173,12 +173,12 @@ Symbaalin aallonpituus on $\lambda = \tfrac{343\,\text{m/s}}{5000\,\text{Hz}} \a
 ## fy5-11-L3-03
 **Annettu:** köyden pituus $L = 6{,}0\,\text{m}$, pulssin nopeus $v = 4{,}0\,\text{m/s}$, pulssi alussa ylöspäin; molemmat päät pidetään paikallaan
 **Kysytty:** aika $t$ siihen, kun pulssi saapuu tolpalle toisen kerran
-**Periaate:** Pulssi etenee tasaisella nopeudella. Tolppa on kiinteä pää, ja tiukasti paikallaan pidetty käsi on myös kiinteä pää, joten pulssi kääntyy kummassakin heijastuksessa. Tolpalle toisen kerran pulssi on kulkenut köyden pituuden kolme kertaa: tolpalle, takaisin kädelle ja uudelleen tolpalle.
+**Periaate:** Pulssi etenee tasaisella nopeudella. Tolppa on kiinteä pää, ja tiukasti paikallaan pidetty käsi on myös kiinteä pää, joten pulssi kääntyy kummassakin heijastuksessa. Kun pulssi saapuu tolpalle toisen kerran, se on kulkenut köyden pituuden kolme kertaa: tolpalle, takaisin kädelle ja uudelleen tolpalle.
 **Kaava:** $$\begin{aligned} s &= vt \\ s &= 3L \\ t &= \dfrac{3L}{v} \end{aligned}$$
 **Muunnokset:** Ei tarvita: pituus on metreinä ja nopeus yksikössä m/s.
 **Sijoitus:** $t = \dfrac{3 \cdot 6{,}0\,\text{m}}{4{,}0\,\text{m/s}} = \dfrac{18\,\text{m}}{4{,}0\,\text{m/s}} = 4{,}5\,\text{s}$
 **Vastaus:** $4{,}5\,\text{s}$, kaksi merkitsevää numeroa kuten pituudessa ja nopeudessa. Lisäksi poikkeama osoittaa silloin ylöspäin: tolppa käänsi pulssin alaspäin ja käsi takaisin ylöspäin.
-**Järkevyys:** Yhteen suuntaan pulssi kulkee köyden $1{,}5\,\text{s}$:ssa, joten kolme matkaa vie $4{,}5\,\text{s}$. Kahden kääntymisen jälkeen pulssi on taas samansuuntainen kuin alussa, kuten kahden peräkkäisen merkin vaihdon pitääkin.
+**Järkevyys:** Yhteen suuntaan pulssi kulkee köyden $1{,}5\,\text{s}$:ssa, joten kolme matkaa vie $4{,}5\,\text{s}$. Kahden kääntymisen jälkeen pulssi on taas samansuuntainen kuin alussa, kuten kahden peräkkäisen merkinvaihdon jälkeen pitääkin.
 
 ## fy5-11-L3-04
 **Annettu:** viiveet taulukossa, mittauspisteiden väli $\Delta x = 20{,}0\,\text{m}$, äänen nopeus $v = 1480\,\text{m/s}$; pulssi kulkee pystysuoraan ja pohja on suora pisteiden välillä
@@ -199,7 +199,7 @@ d_{100} &= 740\,\text{m/s} \cdot 0{,}085\,\text{s} = 62{,}90\,\text{m}
 $$
 Syvyydet ovat kahden merkitsevän numeron tarkkuudella kuten viiveet: $40$, $44$, $53$, $67$, $72$ ja $63\,\text{m}$.
 
-b) Syvyyden muutokset välillä ovat $4{,}4\,\text{m}$; $8{,}1\,\text{m}$; $14{,}1\,\text{m}$; $5{,}2\,\text{m}$ ja $-8{,}9\,\text{m}$. Suurin muutos on pisteiden $x = 40\,\text{m}$ ja $x = 60\,\text{m}$ välillä:
+b) Syvyyden muutokset peräkkäisten pisteiden väleillä ovat $4{,}4\,\text{m}$; $8{,}1\,\text{m}$; $14{,}1\,\text{m}$; $5{,}2\,\text{m}$ ja $-8{,}9\,\text{m}$. Suurin muutos on pisteiden $x = 40\,\text{m}$ ja $x = 60\,\text{m}$ välillä:
 $$
 \begin{aligned}
 \Delta d &= 66{,}60\,\text{m} - 52{,}54\,\text{m} \\
@@ -209,7 +209,7 @@ $$
 \end{aligned}
 $$
 **Vastaus:** pohja on jyrkin välillä $x = 40\,\text{m}$ … $60\,\text{m}$, ja sen kaltevuuskulma on $35^\circ$, kaksi merkitsevää numeroa kuten viiveiden erotus $90\,\text{ms} - 71\,\text{ms} = 19\,\text{ms}$. Syvin kohta on $x = 80\,\text{m}$, syvyys noin $72\,\text{m}$.
-**c) Perustelut:** Pulssi kulkee alas pohjaan ja takaisin pintaan, joten mitattu viive vastaa kaksinkertaista syvyyttä. Siksi $d = \tfrac{vt}{2}$, eikä viivettä saa kertoa nopeudella sellaisenaan. Mittauspisteiden välistä tiedetään vain, että syvyys on päätepisteiden välillä, koska pohjan oletetaan olevan suora.
+**c) Perustelut:** Pulssi kulkee alas pohjaan ja takaisin pintaan, joten mitattu viive vastaa kaksinkertaista syvyyttä. Siksi $d = \tfrac{vt}{2}$, eikä viivettä saa kertoa nopeudella sellaisenaan. Mittauspisteiden välissä syvyyden tiedetään vain olevan päätepisteiden syvyyksien välillä, koska pohjan oletetaan olevan suora.
 
 Oletus suorasta pohjasta pettää eniten siellä, missä rinne muuttuu nopeasti: jyrkässä rinteessä kynnys tai kuoppa voi jäädä pisteiden väliin, joten tiheämmät mittaukset antavat tarkemman profiilin. Malli olettaa, että pulssi kulkee pystysuoraan alas ja kaiku palaa suoraan alta. Jyrkässä rinteessä oletus ei päde, koska ensimmäinen kaiku palaa pohjan lähimmästä pisteestä eikä suoraan alta, joten malli aliarvioi syvyyden siinä kohdassa.
 **Järkevyys:** Muiden välien kulmat ovat $12{,}5^\circ$; $22{,}1^\circ$; $14{,}5^\circ$ ja $23{,}9^\circ$ (pohja nousee), kaikki alle $35^\circ$. Tarkistus: $\tan 35^\circ = 0{,}70$, ja $0{,}70 \cdot 20{,}0\,\text{m} = 14\,\text{m}$ vastaa syvyyden muutosta.
@@ -232,7 +232,7 @@ b) FM-radiolle
 $$
 \frac{b}{\lambda_\text{FM}} = \frac{600\,\text{m}}{3{,}00\,\text{m}} = 200
 $$
-**Vastaus:** vuori on $2{,}0 \cdot 10^2$ kertaa FM-aallonpituuden levyinen, kaksi merkitsevää numeroa kuten vuoren leveydessä.
+**Vastaus:** vuori on $2{,}0 \cdot 10^2$ FM-radion aallonpituuden levyinen, kaksi merkitsevää numeroa kuten vuoren leveydessä.
 **c) Perustelut:** AM-radion aallonpituus $333\,\text{m}$ on samaa suuruusluokkaa kuin vuoren leveys, $\tfrac{b}{\lambda} = \tfrac{600\,\text{m}}{333\,\text{m}} = 1{,}8$, joten diffraktio on voimakasta ja AM-lähetys taipuu vuoren taakse laaksoon. FM-radion aallonpituus on vain $\tfrac{1}{200}$ vuoren leveydestä ja digi-tv:n $\tfrac{b}{\lambda} = \tfrac{600\,\text{m}}{0{,}500\,\text{m}} = 1200$, joten niiden diffraktio on heikkoa: aallot etenevät lähes suoraan, ja vuoren taakse jää radiovarjo.
 
 Näkyvän valon aallonpituus $550\,\text{nm} = 5{,}5 \cdot 10^{-7}\,\text{m}$ on vielä paljon lyhyempi, $\tfrac{b}{\lambda} \approx 1 \cdot 10^9$, joten valo etenee käytännössä suoraan eikä taivu vuoren taakse.
@@ -263,7 +263,7 @@ D: $6{,}0\,\text{cm} : 24\,\text{cm} = 0{,}25$
 
 Suhteen mukaan pienimmästä suurimpaan eli diffraktion mukaan heikoimmasta voimakkaimpaan järjestys on D, A, C, B. Asetelmassa D rako on neljä aallonpituutta leveä, joten aalto kaartuu vain reunoilta. Asetelmissa C ja B rako on aallonpituutta kapeampi, ja aalto leviää laajalle raon taakse, voimakkaimmin asetelmassa B.
 
-Pelkkä raon leveys ei ratkaise järjestystä: kapein rako on C:ssä, mutta B:n aalto leviää enemmän, koska sen aallonpituus on suurempi. Pelkkä aallonpituuskaan ei ratkaise: D:n aallonpituus on suurin, mutta sen rako on niin leveä, että se taipuu heikoimmin.
+Pelkkä raon leveys ei ratkaise järjestystä: kapein rako on C:ssä, mutta B:n aalto leviää enemmän, koska sen aallonpituus on suurempi. Pelkkä aallonpituuskaan ei ratkaise: D:n aallonpituus on suurin, mutta sen rako on niin leveä, että aalto taipuu heikoimmin.
 
 ## fy5-11-L2-09
 **Annettu:** aaltoaltaan pohjan ruudukko (kuva), yksi ruutu $2{,}0\,\text{cm}$, aaltokoneen taajuus $f = 4{,}0\,\text{Hz}$

@@ -113,7 +113,7 @@
    "stage": "tutki",
    "type": "sim",
    "text": "Siirrä tukia ja laatikkoa. Seuraa voimakuviosta, miten tukivoimat muuttuvat, ja tilannekuvasta, missä lankun ja laatikon yhteinen painopiste on.",
-   "howto": "Liukusäätimet siirtävät tukia 1 ja 2 sekä laatikkoa; paikat mitataan lankun vasemmasta päästä. Valitse laatikon massa tai *ei laatikkoa*. Tilannekuvan katkoviiva kulkee lankun ja laatikon yhteisen painopisteen kautta lattian metriasteikolle; sen alapään pallo on vihreä, kun painopiste on tukien välissä, ja punainen, kun ei ole. Alla on lankun voimakuvio samassa vaakamittakaavassa: $\\overline{G}$ on lankun paino, $\\overline{F}_\\text{k}$ laatikon lankkuun kohdistama voima ja $\\overline{N}_1$, $\\overline{N}_2$ tukivoimat. Saman laatikon massan kaikilla asetuksilla nuolet ovat samassa mittakaavassa; raskaampi laatikko pienentää mittakaavaa, jotta suurinkin tukivoima mahtuu kuvaan. *Alusta* palauttaa alkuasetukset. Simulaatiossa ei ole animaatiota, joten nopeudensäädintä ei tarvita.",
+   "howto": "Liukusäätimet siirtävät tukia 1 ja 2 sekä laatikkoa; paikat mitataan lankun vasemmasta päästä. Valitse laatikon massa tai *ei laatikkoa*. Tilannekuvan katkoviiva kulkee lankun ja laatikon yhteisen painopisteen kautta lattian metriasteikolle; sen alapään pallo on vihreä, kun painopiste on tukien välissä, ja punainen, kun ei ole. Alla on lankun voimakuvio samassa vaakamittakaavassa: $\\overline{G}$ on lankun paino, $\\overline{F}_\\text{k}$ laatikon lankkuun kohdistama voima ja $\\overline{N}_1$, $\\overline{N}_2$ tukivoimat. Kun laatikon massa pysyy samana, nuolten mittakaava ei muutu; raskaampi laatikko pienentää mittakaavaa, jotta suurinkin tukivoima mahtuu kuvaan. *Alusta* palauttaa alkuasetukset. Simulaatiossa ei ole animaatiota, joten nopeudensäädintä ei tarvita.",
    "model": "Lankku on tasa-aineinen ja jäykkä: pituus $4{,}0\\,\\text{m}$, massa $20\\,\\text{kg}$, painopiste keskellä kohdassa $2{,}0\\,\\text{m}$. Tuet ovat pisteitä, jotka voivat vain työntää lankkua ylöspäin. Laatikko on levossa lankun päällä, joten sen lankkuun kohdistama voima on yhtä suuri kuin laatikon paino. Kun tasapaino ei ole mahdollinen, lankku piirretään kaatuneena, ja negatiivinen tukivoima taulukossa kertoo, että tuen pitäisi vetää lankkua alas, mihin tuki ei pysty. Arvot ovat mallin laskemia, eivät mittauksia.",
    "calc": "Paino on $G = m_\\text{L} g$ ja laatikon voima $F_\\text{k} = m_\\text{k} g$, $g = 9{,}81\\,\\text{m/s}^2$. Momenttiehto tuen 1 suhteen, kun vastapäivään on positiivinen:\n\n$$\\begin{aligned} &N_2 (x_2 - x_1) \\\\ &\\quad - G (2{,}0\\,\\text{m} - x_1) \\\\ &\\quad - F_\\text{k} (x_\\text{k} - x_1) = 0 \\end{aligned}$$\n\njosta ratkaistaan $N_2$. Sitten voimien summasta $N_1 = G + F_\\text{k} - N_2$. Lukemissa näkyvät momentit tuen 1 suhteen, ja niiden summa on nolla. Kokonaisiksi pyöristettyjen lukemien summa voi poiketa nollasta $1\\,\\text{Nm}$:n. Yhteinen painopiste on $x_\\text{pp} = \\dfrac{m_\\text{L} \\cdot 2{,}0\\,\\text{m} + m_\\text{k} x_\\text{k}}{m_\\text{L} + m_\\text{k}}$."
   },
@@ -241,7 +241,7 @@
    "type": "reflect",
    "title": "Palaa ennusteisiisi",
    "optional": true,
-   "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja tasapainoehtoihin. Palaa sitten alun kysymykseen: miksi maalari voi työntää purkin pukin ohi ulokkeelle, ja mikä ratkaisee, missä kohdassa lankku kaatuu?",
+   "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja tasapainoehtoihin. Palaa sitten alun kysymykseen: miksi maalari voi työntää purkin pukin ohi ulokkeelle, ja mikä ratkaisee, missä kohdassa lankku kaatuu?",
    "predictions": [
     "ennuste-1",
     "ennuste-2"
@@ -265,7 +265,7 @@
    "prompt": "Tasa-aineinen $20\\,\\text{kg}$:n lankku on kahden tuen varassa. Tuki 1 on $1{,}5\\,\\text{m}$:n ja tuki 2 $1{,}0\\,\\text{m}$:n päässä lankun keskikohdasta. Opiskelija on piirtänyt lankun voimakuvion. Mikä siinä on väärin?",
    "choices": [
     {
-     "text": "Tukivoimat ovat yhtä pitkät, vaikka $\\overline{N}_2$:n pitäisi olla pidempi kuin $\\overline{N}_1$.",
+     "text": "Tukivoimien nuolet ovat yhtä pitkät, vaikka nuolen $\\overline{N}_2$ pitäisi olla pidempi kuin nuolen $\\overline{N}_1$.",
      "correct": true,
      "feedback": "Oikein. Momenttiehto painopisteen suhteen antaa $N_1 \\cdot 1{,}5\\,\\text{m} = N_2 \\cdot 1{,}0\\,\\text{m}$. Kun lisäksi $N_1 + N_2 = 196{,}2\\,\\text{N}$, saadaan $N_1 = 78{,}5\\,\\text{N}$ ja $N_2 = 117{,}7\\,\\text{N}$. Yhtä pitkät nuolet täyttävät vain voimien summan ehdon, eivät momenttiehtoa."
     },
@@ -368,7 +368,7 @@
      "feedback": "Oikein. Silloin painon momentti alemman reunan suhteen kiertää hyllyä reunan yli. Niin kauan kuin pystysuora osuu pohjan kohdalle, painon momentti kääntää hyllyn takaisin pohjansa varaan."
     },
     {
-     "text": "Kun hyllyn yläreunan etureuna on siirtynyt pohjan etureunan ulkopuolelle.",
+     "text": "Kun hyllyn yläosan etureuna on siirtynyt pohjan etureunan ulkopuolelle.",
      "feedback": "Yläreunan paikka ei ratkaise. Hyllyn yläosa voi olla pohjan ulkopuolella, mutta hylly pysyy pystyssä, kunnes painopisteen kautta kulkeva pystysuora ohittaa pohjan reunan."
     },
     {

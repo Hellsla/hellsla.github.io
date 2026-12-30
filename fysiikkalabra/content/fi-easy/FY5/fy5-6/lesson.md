@@ -169,7 +169,7 @@ Tasaisen ympyräliikkeen malli on yksinkertaistus. Se kuvaa satelliitin liikett�
 
 - keskuskappale on paljon massiivisempi kuin satelliitti, joten sitä voidaan pitää paikallaan pysyvänä,
 - muiden kappaleiden gravitaatio ja ilmanvastus ovat niin pieniä, että vain keskuskappaleen gravitaatio vaikuttaa,
-- satelliitin nopeus on juuri sen radan säteen ympyräradan nopeus, jolloin etäisyys keskipisteestä pysyy vakiona.
+- satelliitin nopeus on juuri se, jonka ympyrärata tällä etäisyydellä vaatii, jolloin etäisyys keskipisteestä pysyy vakiona.
 
 Todellinen satelliitti poikkeaa aina hieman mallista. Matalalla radalla ohut yläilmakehä jarruttaa liikettä. Kuun ja Auringon gravitaatio vetää satelliittia. Lisäksi Maa on navoiltaan hieman litistynyt, joten sen massa ei jakaudu täsmälleen pallon tavoin. Yläilmakehän jarrutuksen vuoksi esimerkiksi ISS:n rataa nostetaan välillä rakettimoottoreilla.
 

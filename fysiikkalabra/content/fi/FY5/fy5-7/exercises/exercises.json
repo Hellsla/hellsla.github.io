@@ -114,7 +114,7 @@
       "choices": [
         {
           "text": "Jaksonaika kaksinkertaistuu, koska jaksonaika ja taajuus ovat suoraan verrannolliset.",
-          "feedback": "Ne eivät ole suoraan verrannolliset vaan käänteisluvut. Kun värähdyksiä tulee kaksi kertaa enemmän sekunnissa, yhden värähdyksen on kestettävä lyhyemmän aikaa."
+          "feedback": "Ne eivät ole suoraan verrannolliset vaan käänteisluvut. Kun värähdyksiä tulee sekunnissa kaksi kertaa niin monta, yhden värähdyksen on kestettävä lyhyemmän aikaa."
         },
         {
           "text": "Jaksonaika ei muutu, koska se on värähtelijän oma kiinteä ominaisuus.",
@@ -215,7 +215,7 @@
     {
       "id": "fy5-7-L2-05",
       "level": 2,
-      "text": "Liiketunnistin mittasi jousen varassa värähtelevän punnuksen paikan, ja kuvaajan peräkkäisten huippujen ajat luettiin taulukkoon (esimerkkiaineisto).\n\nMikä on värähtelyn taajuus? Käytä koko mittaussarjaa.",
+      "text": "Liiketunnistin mittasi jousen varassa värähtelevän punnuksen paikan, ja kuvaajan peräkkäisten huippujen ajat kirjattiin taulukkoon (esimerkkiaineisto).\n\nMikä on värähtelyn taajuus? Käytä koko mittaussarjaa.",
       "kind": [
         "data",
         "experiment"

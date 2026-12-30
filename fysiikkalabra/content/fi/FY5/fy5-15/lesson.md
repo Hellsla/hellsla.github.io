@@ -26,7 +26,7 @@ Pieni äänilähde, joka säteilee tasaisesti joka suuntaan, on pistemäinen lä
   <foreignObject x="42" y="311.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy5/sound-level-meter-park.webp" alt="Puistossa istuu ihmisiä penkeillä puiden alla. Tolpan päässä on punainen numeronäyttö, jossa lukee 62 dB."><figcaption>Melunäyttö Chengdun kansanpuistossa Kiinassa. Näyttö kertoo äänitason desibeleinä. Tällaiset mittarit näyttävät yleensä A-painotettua äänenpainetasoa. Painottamaton äänenpainetaso on ulkona vapaassa äänikentässä lukuarvoltaan likimain sama kuin intensiteettitaso; A-painotettu lukema voi poiketa siitä, varsinkin matalilla taajuuksilla. $62\,\text{dB}$ on noin tavallisen keskustelun taso.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy5/sound-level-meter-park.webp" alt="Puistossa istuu ihmisiä penkeillä puiden alla. Tolpan päässä on punainen numeronäyttö, jossa lukee 62 dB."><figcaption>Melunäyttö Chengdun kansanpuistossa Kiinassa. Näyttö kertoo äänitason desibeleinä. Tällaiset mittarit näyttävät yleensä A-painotettua äänenpainetasoa. Painottamaton äänenpainetaso on ulkona vapaassa äänikentässä lukuarvoltaan likimain sama kuin intensiteettitaso; A-painotettu lukema voi poiketa siitä, varsinkin matalilla taajuuksilla. $62\,\text{dB}$ vastaa suunnilleen tavallisen keskustelun tasoa.</figcaption></figure>
 
 ```pysahdy
 Miksi intensiteetti pienenee, kun siirrytään kauemmas pistemäisestä lähteestä, vaikka lähteen teho pysyy samana?
@@ -38,7 +38,7 @@ Sama teho jakautuu yhä suuremmalle pallopinnalle. Pinta-alaa on enemmän, joten
 Ihmisen korva on hämmästyttävän herkkä. Heikoin ääni, jonka nuori normaalikuuloinen ihminen erottaa noin $1000\,\text{Hz}$:n taajuudella, on intensiteetiltään noin $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$. Tätä sanotaan **kuulokynnykseksi**. Kuulokynnys ei ole hiljaisuus vaan heikoin kuultavissa oleva ääni, ja se on eri taajuuksilla eri suuri. Voimakkaimmat äänet alkavat tuntua kipuna, kun intensiteetti on noin $1\,\text{W/m}^2$. Tämä kipukynnys on biljoona eli $10^{12}$ kertaa kuulokynnyksen suuruinen. Niin laajaa vaihteluväliä on hankala esittää tavallisella asteikolla. Kumpikin kynnys vaihtelee yksilöittäin ja taajuuden mukaan, joten nämä arvot ovat sovittuja likiarvoja eivätkä luonnonvakioita.
 
 ### Desibeliasteikko
-Laajan vaihteluvälin vuoksi äänen voimakkuutta kuvataan **intensiteettitasolla** $L$, joka vertaa intensiteettiä kuulokynnykseen logaritmin avulla. Tason yksikkö on **desibeli** ($\text{dB}$). Kuulokynnyksellä taso on noin $0\,\text{dB}$, kipukynnyksellä noin $120\,\text{dB}$. Asteikko on logaritminen: aina kun intensiteetti kymmenkertaistuu, tasoon lisätään $10\,\text{dB}$. Keskustelu, noin $60\,\text{dB}$, ei siis ole puolet kipukynnyksestä vaan miljoonasosa sen intensiteetistä. Korva ei kuitenkaan aisti voimakkuutta suorassa suhteessa intensiteettiin: noin $10\,\text{dB}$:n lisäys kuulostaa suunnilleen kaksi kertaa niin voimakkaalta, vaikka intensiteetti kymmenkertaistuu.
+Laajan vaihteluvälin vuoksi äänen voimakkuutta kuvataan **intensiteettitasolla** $L$, joka vertaa intensiteettiä kuulokynnykseen logaritmin avulla. Tason yksikkö on **desibeli** ($\text{dB}$). Kuulokynnyksellä taso on noin $0\,\text{dB}$, kipukynnyksellä noin $120\,\text{dB}$. Asteikko on logaritminen: aina kun intensiteetti kymmenkertaistuu, tasoon lisätään $10\,\text{dB}$. Keskustelun intensiteetti (taso noin $60\,\text{dB}$) ei siis ole puolet kipukynnyksen intensiteetistä vaan miljoonasosa siitä. Korva ei kuitenkaan aisti voimakkuutta suorassa suhteessa intensiteettiin: noin $10\,\text{dB}$:n lisäys kuulostaa suunnilleen kaksi kertaa niin voimakkaalta, vaikka intensiteetti kymmenkertaistuu.
 
 <svg data-fig="asteikko" viewBox="0 0 600 396" role="img" aria-label="Kaavakuva: intensiteettitason asteikko pystysuorana palkkina, joka tummuu alhaalta ylös. Alhaalla 0 dB eli intensiteetti 10 potenssiin miinus 12 wattia neliömetrille, kuulokynnys. Joka 20 desibelin välein intensiteetti on sata kertaa suurempi: 20 dB kuiskaus, 40 dB hiljainen huone, 60 dB keskustelu, 80 dB vilkas katu, 100 dB moottorisaha ja ylhäällä 120 dB eli 1 watti neliömetrille, kipukynnys. Esimerkkiäänet ovat tyypillisiä suuruusluokkia." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy515-bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffc078" stop-opacity="0.35"/><stop offset="1" stop-color="#e8590c"/></linearGradient></defs>
@@ -122,7 +122,7 @@ Kun taso tunnetaan, intensiteetti ratkaistaan kahdessa vaiheessa. Ensin jaetaan 
 &I = I_0 \cdot 10^{\,L/(10\,\text{dB})}
 \end{aligned}
 ```
-Esimerkiksi keskustelun $60\,\text{dB}$ antaa $\tfrac{L}{10\,\text{dB}} = 6$, joten $I = 10^{6} \cdot I_0 = 1{,}0 \cdot 10^{-6}\,\text{W/m}^2$. Laskimessa logaritmi on näppäin $\lg$ (tai $\log$) ja potenssi $10^x$ on yleensä saman näppäimen toinen toiminto; kokeile, että $\lg 3 \approx 0{,}477$ ja $10^{0{,}477} \approx 3$.
+Esimerkiksi keskustelun tasolla $60\,\text{dB}$ on $\tfrac{L}{10\,\text{dB}} = 6$, joten $I = 10^{6} \cdot I_0 = 1{,}0 \cdot 10^{-6}\,\text{W/m}^2$. Laskimessa logaritmi on näppäin $\lg$ (tai $\log$) ja potenssi $10^x$ on yleensä saman näppäimen toinen toiminto; kokeile, että $\lg 3 \approx 0{,}477$ ja $10^{0{,}477} \approx 3$.
 
 ### Tasojen erotus
 Kahden äänen tasojen erotus riippuu vain niiden intensiteettien suhteesta, koska $I_0$ supistuu pois:
@@ -302,12 +302,12 @@ Kysytään intensiteettiä $I$ ja lähteen äänitehoa $P$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Taso $96\,\text{dB}$ on tasojen $90\,\text{dB}$ ja $100\,\text{dB}$ välissä, joten intensiteetin on oltava välillä $10^{-3}$–$10^{-2}\,\text{W/m}^2$, ja $4{,}0 \cdot 10^{-3}\,\text{W/m}^2$ on. Ääniteho $5\,\text{W}$ tuntuu pieneltä, mutta kaiutin muuttaa ääneksi tyypillisesti vain noin $1\,\%$ sähkötehostaan, joten tornin vahvistimien teho on satoja watteja.
+**Järkevyys.** Taso $96\,\text{dB}$ on tasojen $90\,\text{dB}$ ja $100\,\text{dB}$ välissä, joten intensiteetin on oltava välillä $10^{-3}$–$10^{-2}\,\text{W/m}^2$, ja tulos $4{,}0 \cdot 10^{-3}\,\text{W/m}^2$ on tällä välillä. Ääniteho $5\,\text{W}$ tuntuu pieneltä, mutta kaiutin muuttaa ääneksi tyypillisesti vain noin $1\,\%$ sähkötehostaan, joten tornin vahvistimien teho on satoja watteja.
 
 ## Yleinen virhekäsitys
-Moni laskee desibelit yhteen kuten tavalliset luvut. Kaksi konetta, joista kumpikin tuottaa yksinään $80\,\text{dB}$, eivät tuota yhdessä $160\,\text{dB}$, mikä olisi suihkukonetta kovempi ääni. Yhteen lasketaan intensiteetit: intensiteetti kaksinkertaistuu, ja taso kasvaa vain noin $3\,\text{dB}$:llä arvoon $83\,\text{dB}$.
+Moni laskee desibelit yhteen kuten tavalliset luvut. Kaksi konetta, joista kumpikin tuottaa yksinään $80\,\text{dB}$, ei tuota yhdessä $160\,\text{dB}$, mikä olisi suihkukonetta kovempi ääni. Yhteen lasketaan intensiteetit: intensiteetti kaksinkertaistuu, ja taso kasvaa vain noin $3\,\text{dB}$:llä arvoon $83\,\text{dB}$.
 
-Toinen virhe on ajatella, että kaksinkertainen desibelilukema tarkoittaa kaksinkertaista ääntä. Taso $120\,\text{dB}$ on $60\,\text{dB}$ suurempi kuin $60\,\text{dB}$, joten intensiteetti on $10^6$ eli miljoona kertaa suurempi. Kolmas virhe on luulla, että $0\,\text{dB}$ tarkoittaa, ettei ääntä ole. Se tarkoittaa kuulokynnyksen intensiteettiä $I_0$; vielä heikommilla äänillä taso on negatiivinen.
+Toinen virhe on ajatella, että kaksinkertainen desibelilukema tarkoittaa kaksinkertaista ääntä. Taso $120\,\text{dB}$ on $60\,\text{dB}$ suurempi kuin $60\,\text{dB}$, joten intensiteetti on $10^6$-kertainen eli miljoonakertainen. Kolmas virhe on luulla, että $0\,\text{dB}$ tarkoittaa, ettei ääntä ole. Se tarkoittaa kuulokynnyksen intensiteettiä $I_0$; vielä heikommilla äänillä taso on negatiivinen.
 
 ## Tiivistelmä
 - Intensiteetti on teho pinta-alaa kohti: $I = \tfrac{P}{A}$, yksikkö $\text{W/m}^2$. Pistemäiselle lähteelle ilman heijastuksia $I = \tfrac{P}{4\pi r^2}$: kaksinkertainen etäisyys antaa neljäsosan intensiteetistä.

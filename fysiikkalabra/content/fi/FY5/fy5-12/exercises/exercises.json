@@ -57,7 +57,7 @@
       "id": "fy5-12-L1-06",
       "level": 1,
       "core": true,
-      "text": "Jännitetyssä narussa kulkee kaksi samanlaista pulssia toisiaan kohti, toinen narun yläpuolella ja toinen alapuolella. Pulssit kohtaavat, menevät hetkeksi päällekkäin ja ovat sitten taas erillään.\n\nMikä seuraavista kuvaa pulssien tilannetta kohtaamisen jälkeen oikein?",
+      "text": "Jännitetyssä narussa kulkee kaksi samanlaista pulssia toisiaan kohti, toinen narun yläpuolella ja toinen alapuolella. Pulssit kohtaavat, menevät hetkeksi päällekkäin ja ovat sitten taas erillään.\n\nMikä väite kertoo oikein, mitä pulsseille tapahtuu kohtaamisen jälkeen?",
       "kind": [
         "concept"
       ],
@@ -66,7 +66,7 @@
       "answer": "Pulssit jatkavat muuttumattomina toistensa läpi, koska poikkeamat vain summautuvat kohtaamishetkellä.",
       "choices": [
         {
-          "text": "Pulssit kimpoavat toisistaan takaisin, koska ne kohtaavat vastakkaisin suunnin ja törmäävät kuin kappaleet.",
+          "text": "Pulssit kimpoavat toisistaan takaisin, koska ne tulevat vastakkaisista suunnista ja törmäävät kuin kappaleet.",
           "feedback": "Aallot eivät törmää kuin kappaleet. Kohtaamisen aikana poikkeamat lasketaan yhteen, ja sen jälkeen kumpikin pulssi etenee alkuperäiseen suuntaansa."
         },
         {
@@ -134,7 +134,7 @@
       "id": "fy5-12-L2-01",
       "level": 2,
       "core": true,
-      "text": "Kaksi samassa vaiheessa olevaa kaiutinta A ja B on $1{,}20\\,\\text{m}$:n päässä toisistaan.\n\nKuulija seisoo $1{,}60\\,\\text{m}$:n päässä kaiuttimesta B suoraan sen edessä, niin että kuulijan ja kaiuttimen B välinen suora on kohtisuorassa kaiuttimien väliseen suoraan nähden.\n\nMikä on suurin aallonpituus, jolla kuulijan kohdalla on hiljaista? Anna vastaus metreinä.",
+      "text": "Kaksi samassa vaiheessa olevaa kaiutinta A ja B on $1{,}20\\,\\text{m}$:n päässä toisistaan.\n\nKuulija seisoo $1{,}60\\,\\text{m}$:n päässä kaiuttimesta B suoraan sen edessä, niin että kuulijan ja kaiuttimen B välinen suora on kohtisuorassa kaiuttimien välistä suoraa vastaan.\n\nMikä on suurin aallonpituus, jolla kuulijan kohdalla on hiljaista? Anna vastaus metreinä.",
       "answer": 0.8,
       "unit": "m",
       "tolerance": 0.02,
@@ -145,7 +145,7 @@
     {
       "id": "fy5-12-L2-02",
       "level": 2,
-      "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa taajuudella $15\\,\\text{Hz}$, ja aallot etenevät nopeudella $0{,}30\\,\\text{m/s}$. Piste Q on keskinormaalia lähimmällä solmuviivalla, ja se on $9{,}0\\,\\text{cm}$:n päässä lähteestä $S_2$, joka on sitä lähempänä. Kuinka kaukana piste Q on lähteestä $S_1$? Anna vastaus senttimetreinä.",
+      "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa taajuudella $15\\,\\text{Hz}$, ja aallot etenevät nopeudella $0{,}30\\,\\text{m/s}$. Piste Q on keskinormaalia lähimmällä solmuviivalla, ja sen etäisyys lähemmästä lähteestä $S_2$ on $9{,}0\\,\\text{cm}$. Kuinka kaukana piste Q on lähteestä $S_1$? Anna vastaus senttimetreinä.",
       "answer": 10.0,
       "unit": "cm",
       "tolerance": 0.02,
@@ -231,7 +231,7 @@
       ],
       "unit": "",
       "tolerance": 0.02,
-      "answer": "Energia jakautuu uudelleen, koska solmuviivoille siirtyy vähemmän ja muualle enemmän.",
+      "answer": "Energia jakautuu uudelleen: solmuviivoille sitä siirtyy vähemmän ja muualle enemmän.",
       "choices": [
         {
           "text": "Väite on oikein, koska kaiuttimien kokonaisenergia pienenee, kun toinen aalto kumoaa toisen.",
@@ -242,7 +242,7 @@
           "feedback": "Aallot kulkevat toistensa läpi eivätkä hankaa toisiaan. Solmuviivoilla ei synny tavallista enempää lämpöä."
         },
         {
-          "text": "Energia jakautuu uudelleen, koska solmuviivoille siirtyy vähemmän ja muualle enemmän.",
+          "text": "Energia jakautuu uudelleen: solmuviivoille sitä siirtyy vähemmän ja muualle enemmän.",
           "feedback": "Oikein: energian kokonaismäärä säilyy. Interferenssikuvio jakaa energian eri tavalla tilaan: solmuviivoille sitä tulee vähän ja vahvistavan interferenssin kohtiin vastaavasti enemmän.",
           "correct": true
         },
@@ -255,7 +255,7 @@
     {
       "id": "fy5-12-L2-07",
       "level": 2,
-      "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa samalla taajuudella, ja niiden aallot ovat yhtä suuret. Pienellä anturilla mitataan veden värähtelyn amplitudi pisteissä, joiden matkaero lähteistä on eri suuri (esimerkkiaineisto).\n\na) Mikä on aallonpituus?\n\nb) Kuinka suuri on yhden lähteen aallon amplitudi yksinään?\n\nAnna b)-kohdan tulos millimetreinä.",
+      "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa samalla taajuudella, ja niiden aallot ovat yhtä suuret. Pienellä anturilla mitataan veden värähtelyn amplitudi pisteissä, joissa matkaero on eri suuri (esimerkkiaineisto).\n\na) Mikä on aallonpituus?\n\nb) Kuinka suuri on yhden lähteen aallon amplitudi yksinään?\n\nAnna b-kohdan tulos millimetreinä.",
       "kind": [
         "data",
         "reasoning"
@@ -309,7 +309,7 @@
         ]
       }
     },
-    {"id": "fy5-12-L2-08", "level": 2, "kind": ["error", "reasoning"], "text": "Aaltoaltaan kaksi lähdettä $S_1$ ja $S_2$ värähtelee samassa vaiheessa taajuudella $12\\,\\text{Hz}$, ja aallot etenevät nopeudella $0{,}36\\,\\text{m/s}$. Piste P on $18{,}0\\,\\text{cm}$:n päässä lähteestä $S_1$ ja $12{,}0\\,\\text{cm}$:n päässä lähteestä $S_2$. Oppilas päättelee, onko interferenssi pisteessä P vahvistava vai heikentävä.\n\nRivi 1: aallonpituus on $\\lambda = \\dfrac{0{,}36\\,\\text{m/s}}{12\\,\\text{Hz}}$, eli $\\lambda = 3{,}0\\,\\text{cm}$.\n\nRivi 2: matkaero on $\\Delta s = |s_1 - s_2|$, eli $\\Delta s = 6{,}0\\,\\text{cm}$.\n\nRivi 3: matkaeron ja aallonpituuden suhde on $\\dfrac{6{,}0\\,\\text{cm}}{3{,}0\\,\\text{cm}} = 2{,}0$.\n\nRivi 4: lähteen $S_1$ aalto on kulkenut kaksi aallonpituutta pidemmän matkan ja on jäljessä, joten interferenssi on heikentävä.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.", "answer": "Rivi 4: päätelmä interferenssin laadusta", "unit": "", "tolerance": 0.02, "choices": [{"text": "Rivi 1: aallonpituus", "feedback": "Rivi 1 on oikein: $\\lambda = \\tfrac{v}{f} = 0{,}030\\,\\text{m}$, mikä on $3{,}0\\,\\text{cm}$. Jos rivin luulee virheelliseksi, ajattelee, että aallonpituus saataisiin tulona $v f$ tai että metrit ja senttimetrit eivät sopisi samaan laskuun."}, {"text": "Rivi 2: matkaero", "feedback": "Rivi 2 on oikein: $18{,}0\\,\\text{cm} - 12{,}0\\,\\text{cm} = 6{,}0\\,\\text{cm}$. Jos rivin luulee virheelliseksi, ajattelee, että matkaero olisi etäisyyksien summa tai pisteen etäisyys lähteiden puolivälistä."}, {"text": "Rivi 3: matkaeron ja aallonpituuden suhde", "feedback": "Rivi 3 on oikein: kumpikin pituus on senttimetreinä, joten yksiköt supistuvat ja suhde on $2{,}0$. Jos rivin luulee virheelliseksi, ajattelee, että pituudet pitäisi ensin muuttaa metreiksi, vaikka suhde ei siitä muutu."}, {"text": "Rivi 4: päätelmä interferenssin laadusta", "correct": true, "feedback": "Oikein, tämä rivi on väärin: kokonaisen aallonpituuden jälkeen aalto on taas samassa vaiheessa. Kun $\\Delta s = 2\\lambda$, harja kohtaa harjan ja interferenssi on vahvistava. Heikentävä se olisi esimerkiksi, kun $\\Delta s = 2{,}5\\lambda$."}, {"text": "Laskussa ei ole virhettä", "feedback": "Laskussa on virhe. Vertaa rivin 4 päätelmää interferenssin ehtoihin: suhde $2{,}0$ on kokonaisluku, joten se täyttää ehdon $\\Delta s = n\\lambda$ eikä ehtoa $\\Delta s = \\left(n + \\tfrac{1}{2}\\right)\\lambda$."}]},
+    {"id": "fy5-12-L2-08", "level": 2, "kind": ["error", "reasoning"], "text": "Aaltoaltaan kaksi lähdettä $S_1$ ja $S_2$ värähtelee samassa vaiheessa taajuudella $12\\,\\text{Hz}$, ja aallot etenevät nopeudella $0{,}36\\,\\text{m/s}$. Piste P on $18{,}0\\,\\text{cm}$:n päässä lähteestä $S_1$ ja $12{,}0\\,\\text{cm}$:n päässä lähteestä $S_2$. Oppilas päättelee, onko interferenssi pisteessä P vahvistava vai heikentävä.\n\nRivi 1: aallonpituus on $\\lambda = \\dfrac{0{,}36\\,\\text{m/s}}{12\\,\\text{Hz}}$, eli $\\lambda = 3{,}0\\,\\text{cm}$.\n\nRivi 2: matkaero on $\\Delta s = |s_1 - s_2|$, eli $\\Delta s = 6{,}0\\,\\text{cm}$.\n\nRivi 3: matkaeron ja aallonpituuden suhde on $\\dfrac{6{,}0\\,\\text{cm}}{3{,}0\\,\\text{cm}} = 2{,}0$.\n\nRivi 4: lähteen $S_1$ aalto on kulkenut kaksi aallonpituutta pidemmän matkan ja on jäljessä, joten interferenssi on heikentävä.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.", "answer": "Rivi 4: päätelmä interferenssin laadusta", "unit": "", "tolerance": 0.02, "choices": [{"text": "Rivi 1: aallonpituus", "feedback": "Rivi 1 on oikein: $\\lambda = \\tfrac{v}{f} = 0{,}030\\,\\text{m}$, mikä on $3{,}0\\,\\text{cm}$. Jos luulit riviä virheelliseksi, ajattelit ehkä, että aallonpituus saataisiin tulona $v f$ tai että metrit ja senttimetrit eivät sopisi samaan laskuun."}, {"text": "Rivi 2: matkaero", "feedback": "Rivi 2 on oikein: $18{,}0\\,\\text{cm} - 12{,}0\\,\\text{cm} = 6{,}0\\,\\text{cm}$. Jos luulit riviä virheelliseksi, ajattelit ehkä, että matkaero olisi etäisyyksien summa tai pisteen etäisyys lähteiden puolivälistä."}, {"text": "Rivi 3: matkaeron ja aallonpituuden suhde", "feedback": "Rivi 3 on oikein: kumpikin pituus on senttimetreinä, joten yksiköt supistuvat ja suhde on $2{,}0$. Jos luulit riviä virheelliseksi, ajattelit ehkä, että pituudet pitäisi ensin muuttaa metreiksi, vaikka suhde ei siitä muutu."}, {"text": "Rivi 4: päätelmä interferenssin laadusta", "correct": true, "feedback": "Oikein, tämä rivi on väärin: kokonaisen aallonpituuden jälkeen aalto on taas samassa vaiheessa. Kun $\\Delta s = 2\\lambda$, harja kohtaa harjan ja interferenssi on vahvistava. Heikentävä se olisi esimerkiksi, kun $\\Delta s = 2{,}5\\lambda$."}, {"text": "Laskussa ei ole virhettä", "feedback": "Laskussa on virhe. Vertaa rivin 4 päätelmää interferenssin ehtoihin: suhde $2{,}0$ on kokonaisluku, joten se täyttää ehdon $\\Delta s = n\\lambda$ eikä ehtoa $\\Delta s = \\left(n + \\tfrac{1}{2}\\right)\\lambda$."}]},
     {
       "id": "fy5-12-L2-09",
       "level": 2,
@@ -322,7 +322,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1, "feedback": "Laskit ruutuina. Tarkista, mitä pituutta yksi ruutu vastaa."}
+        {"value": 1, "feedback": "Laskit matkaeron ruutuina, et metreinä. Tarkista, mitä pituutta yksi ruutu vastaa."}
       ]
     },
     {
@@ -333,7 +333,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/wave-interference\" target=\"_blank\" rel=\"noopener\">PhET – Wave Interference (Aaltojen interferenssi)</a>\n\nMissä kaksi ääniaaltoa vahvistaa toisiaan? Tutki simulaatiolla kahden samanvaiheisen aaltolähteen synnyttämää interferenssiä. Simulaatio toimii selaimessa ilman asennusta. Avaa sen toinen näkymä (Interferenssi), valitse aaltolajiksi ääni ja käynnistä molemmat lähteet lähteiden omista painikkeista.\n\na) Kuvaile, millaisiin kohtiin muodostuu vahvistavan ja heikentävän interferenssin alueita.\n\nb) Muuta aaltolähteiden taajuutta ja tutki, miten interferenssikuvio muuttuu. Selitä muutos aallonpituuden avulla.\n\nc) Kahden samanvaiheisen äänilähteen aallonpituus on $0{,}80\\,\\text{m}$. Laske pienimmät positiiviset matkaerot, joilla syntyy vahvistava ja heikentävä interferenssi. Kirjoita vastaukseen myös seuraava heikentävän interferenssin matkaero.\n\nd) Selitä, miksi kahdesta kaiuttimesta kuuluva ääni voi olla eri kohdissa huonetta voimakkuudeltaan erilainen. Miksi todellinen äänikenttä on simulaation ideaalista mallia monimutkaisempi?\n\nVastaa laatikkoon kohdan c) pienin positiivinen matkaero, jolla interferenssi on heikentävä, metreinä.",
+      "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/wave-interference\" target=\"_blank\" rel=\"noopener\">PhET – Wave Interference (Aaltojen interferenssi)</a>\n\nMissä kaksi ääniaaltoa vahvistaa toisiaan? Tutki simulaatiolla kahden samanvaiheisen aaltolähteen synnyttämää interferenssiä. Simulaatio toimii selaimessa ilman asennusta. Avaa sen toinen näkymä (Interferenssi), valitse aaltolajiksi ääni ja käynnistä molemmat lähteet lähteiden omista painikkeista.\n\na) Kuvaile, millaisiin kohtiin muodostuu vahvistavan ja heikentävän interferenssin alueita.\n\nb) Muuta aaltolähteiden taajuutta ja tutki, miten interferenssikuvio muuttuu. Selitä muutos aallonpituuden avulla.\n\nc) Kaksi samanvaiheista äänilähdettä lähettää ääntä, jonka aallonpituus on $0{,}80\\,\\text{m}$. Laske pienimmät positiiviset matkaerot, joilla syntyy vahvistava ja heikentävä interferenssi. Kirjoita vastaukseen myös seuraava heikentävän interferenssin matkaero.\n\nd) Selitä, miksi kahdesta kaiuttimesta kuuluva ääni voi olla eri kohdissa huonetta voimakkuudeltaan erilainen. Miksi todellinen äänikenttä on simulaation ideaalista mallia monimutkaisempi?\n\nKirjoita vastauslaatikkoon c-kohdan pienin positiivinen matkaero, jolla interferenssi on heikentävä. Anna se metreinä.",
       "answer": 0.4,
       "unit": "m",
       "tolerance": 0.02,
@@ -373,7 +373,7 @@
     {
       "id": "fy5-12-L3-04",
       "level": 3,
-      "text": "Konehuoneen kaiutin M toistaa jatkuvaa siniääntä, jonka taajuus on $170\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$, ja kuulija on $3{,}00\\,\\text{m}$:n päässä kaiuttimesta M (esimerkkitilanne).\n\nMelua yritetään vaimentaa lisäämällä kaiutin N, joka saa saman signaalin ja soi samassa vaiheessa kuin M. Kaiutin N sijoitetaan kuulijasta kauemmas kuin M, niin että kuulijan kohdalla on hiljaista mahdollisimman pienellä etäisyydellä. Oleta, että kummankin kaiuttimen aallot ovat kuulijalla yhtä suuret eikä ääni heijastu mistään.\n\na) Kuinka kaukana kuulijasta kaiutin N on?\n\nb) Taajuutta nostetaan arvosta $170\\,\\text{Hz}$. Mikä on pienin taajuus, jolla kuulijan kohdalla on hiljaisen sijaan voimakas ääni?\n\nc) Perustele, miksi tällainen järjestely ei sovellu melun vaimentamiseen ja miksi vastamelukuulokkeet toimivat toisin.\n\nAnna b)-kohdan tulos hertseinä.",
+      "text": "Konehuoneen kaiutin M toistaa jatkuvaa siniääntä, jonka taajuus on $170\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$, ja kuulija on $3{,}00\\,\\text{m}$:n päässä kaiuttimesta M (esimerkkitilanne).\n\nMelua yritetään vaimentaa lisäämällä kaiutin N, joka saa saman signaalin ja soi samassa vaiheessa kuin M. Kaiutin N sijoitetaan kauemmas kuulijasta kuin M. Paikaksi valitaan lähin sellainen kohta, että kuulijan kohdalla on hiljaista. Oleta, että kummankin kaiuttimen aallot ovat kuulijalla yhtä suuret eikä ääni heijastu mistään.\n\na) Kuinka kaukana kuulijasta kaiutin N on?\n\nb) Taajuutta nostetaan arvosta $170\\,\\text{Hz}$. Mikä on pienin taajuus, jolla kuulijan kohdalla kuuluu voimakas ääni?\n\nc) Perustele, miksi tällainen järjestely ei sovellu melun vaimentamiseen ja miksi vastamelukuulokkeet toimivat toisin.\n\nAnna b-kohdan tulos hertseinä.",
       "kind": [
         "model",
         "reasoning"
@@ -385,7 +385,7 @@
     {
       "id": "fy5-12-L3-05",
       "level": 3,
-      "text": "Salissa kaksi samassa vaiheessa olevaa kaiutinta soittaa samaa siniääntä. Kaiuttimet ovat $1{,}00\\,\\text{m}$:n päässä toisistaan, ja äänen nopeus on $340\\,\\text{m/s}$.\n\nKuulija kävelee suoraa viivaa, joka on kaiuttimien välisen suoran suuntainen ja $4{,}00\\,\\text{m}$:n päässä siitä. Kohdan paikka $y$ mitataan kaiuttimien keskinormaalin ja viivan leikkauspisteestä, joten kaiuttimet ovat kohdissa $y = \\pm 0{,}50\\,\\text{m}$. Taulukossa on kaksi ensimmäistä hiljaista kohtaa, kun $y$ kasvaa nollasta (esimerkkiaineisto). Niiden välissä ei ole muita hiljaisia kohtia.\n\nOleta, ettei ääni heijastu mistään.\n\na) Laske äänen taajuus ensimmäisen hiljaisen kohdan avulla.\n\nb) Perustele, miksi ensimmäinen hiljainen kohta vastaa lukua $n = 0$ ja toinen lukua $n = 1$, ja tarkista tulos toisen hiljaisen kohdan avulla.\n\nAnna a)-kohdan tulos hertseinä.",
+      "text": "Salissa kaksi samassa vaiheessa olevaa kaiutinta soittaa samaa siniääntä. Kaiuttimet ovat $1{,}00\\,\\text{m}$:n päässä toisistaan, ja äänen nopeus on $340\\,\\text{m/s}$.\n\nKuulija kävelee pitkin suoraa viivaa, joka on kaiuttimien välisen suoran suuntainen ja $4{,}00\\,\\text{m}$:n päässä siitä. Kohdan paikka $y$ mitataan kaiuttimien keskinormaalin ja viivan leikkauspisteestä, joten kaiuttimet ovat kohdissa $y = \\pm 0{,}50\\,\\text{m}$. Taulukossa on kaksi ensimmäistä hiljaista kohtaa, kun $y$ kasvaa nollasta (esimerkkiaineisto). Niiden välissä ei ole muita hiljaisia kohtia.\n\nOleta, ettei ääni heijastu mistään.\n\na) Laske äänen taajuus ensimmäisen hiljaisen kohdan avulla.\n\nb) Perustele, miksi ensimmäinen hiljainen kohta vastaa lukua $n = 0$ ja toinen lukua $n = 1$, ja tarkista tulos toisen hiljaisen kohdan avulla.\n\nAnna a-kohdan tulos hertseinä.",
       "kind": [
         "data",
         "model"

@@ -84,7 +84,7 @@ c) Earplugs attenuate sound only at the ear. d) Panels fitted in the ceiling do 
 ## fy5-16-L2-04
 **Given:** the level falls from $L_1 = 92\,\text{dB}$ to $L_2 = 62\,\text{dB}$ in a time $\Delta t = 0.45\,\text{s}$; the fall is steady
 **Find:** the reverberation time $T$, that is, the time in which the level falls by $60\,\text{dB}$
-**Principle:** When the level falls steadily, it falls by the same number of decibels every second. The reverberation time follows from the rate of fall: a fall of $60\,\text{dB}$ takes as many times longer as the measured fall is smaller.
+**Principle:** When the level falls steadily, it falls by the same number of decibels every second. The reverberation time follows from the rate of fall: the measured time is multiplied by the number that tells how many times greater a fall of $60\,\text{dB}$ is than the measured fall.
 
 The measurement is often done this way, because the background noise of the room hides the full drop of $60\,\text{dB}$.
 **Formula:** $$\begin{aligned} \dfrac{L_1 - L_2}{\Delta t} &= \dfrac{60\,\text{dB}}{T} \\ T &= \dfrac{60\,\text{dB}}{L_1 - L_2}\cdot\Delta t \end{aligned}$$

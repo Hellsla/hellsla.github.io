@@ -4,7 +4,7 @@
  "variantit": {
   "nopeus": {
    "tilanne": {
-    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+    "*": "Kuvaaja esittää narun muotoa yhdellä hetkellä, kun narussa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
    },
    "kysymys": "Mikä on aallon nopeus?",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "nopeus-b": {
    "tilanne": {
-    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+    "*": "Kuvaaja esittää narun muotoa yhdellä hetkellä, kun narussa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
    },
    "kysymys": "Mikä on aallon nopeus?",
    "ratkaisu": [
@@ -36,7 +36,7 @@
   },
   "nopeus-c": {
    "tilanne": {
-    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+    "*": "Kuvaaja esittää narun muotoa yhdellä hetkellä, kun narussa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
    },
    "kysymys": "Mikä on aallon nopeus?",
    "ratkaisu": [
@@ -52,7 +52,7 @@
   },
   "taajuus": {
    "tilanne": {
-    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+    "*": "Kuvaaja esittää narun muotoa yhdellä hetkellä, kun narussa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Mikä on aallon taajuus?",
    "ratkaisu": [
@@ -68,7 +68,7 @@
   },
   "taajuus-b": {
    "tilanne": {
-    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+    "*": "Kuvaaja esittää narun muotoa yhdellä hetkellä, kun narussa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Mikä on aallon taajuus?",
    "ratkaisu": [
@@ -84,7 +84,7 @@
   },
   "taajuus-c": {
    "tilanne": {
-    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+    "*": "Kuvaaja esittää narun muotoa yhdellä hetkellä, kun narussa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Mikä on aallon taajuus?",
    "ratkaisu": [
@@ -100,7 +100,7 @@
   }
  },
  "virheet": {
-  "puolikas": "Aallonpituus on huipusta seuraavaan huippuun. Huipun ja pohjan väli on vain puolet siitä.",
+  "puolikas": "Aallonpituus on matka huipusta seuraavaan huippuun. Huipun ja pohjan väli on vain puolet siitä.",
   "jaettu": "Perusyhtälö on $v=f\\lambda$: taajuus ja aallonpituus kerrotaan.",
   "kerrottu": "Ratkaise ensin $f=v/\\lambda$: nopeus jaetaan aallonpituudella."
  }

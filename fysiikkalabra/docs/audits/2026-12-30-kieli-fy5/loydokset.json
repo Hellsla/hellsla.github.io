@@ -9,7 +9,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/2",
@@ -21,7 +22,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/3",
@@ -33,7 +35,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/4",
@@ -45,7 +48,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/5",
@@ -57,7 +61,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/6",
@@ -69,7 +74,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/7",
@@ -81,7 +87,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/8",
@@ -93,7 +100,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/9",
@@ -105,7 +113,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/10",
@@ -117,7 +126,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/11",
@@ -129,7 +139,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/12",
@@ -141,7 +152,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Kun puomi on $40^\\circ$:n kulmassa vaakatasoon nähden, painon vaikutuskohdan vaakasuora etäisyys akselista on $1{,}50\\,\\text{m}\\cdot\\cos 40^\\circ$. Siihen ei siis kuulu $\\sin 40^\\circ$."
  },
  {
   "id": "fy5-1/13",
@@ -153,7 +166,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/14",
@@ -165,7 +179,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/15",
@@ -177,7 +192,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/16",
@@ -189,7 +205,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/17",
@@ -201,7 +218,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/18",
@@ -213,7 +231,8 @@
   "luokka": "B",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-1/19",
@@ -225,7 +244,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "solutions.md fy5-1-L2-02 Järkevyys: 'Noin kolmasosametrin varrella momentti on noin kolmasosa voiman lukuarvosta'"
+  "myos": "solutions.md fy5-1-L2-02 Järkevyys: 'Noin kolmasosametrin varrella momentti on noin kolmasosa voiman lukuarvosta'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/20",
@@ -237,7 +257,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/21",
@@ -249,7 +270,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/22",
@@ -261,7 +283,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/23",
@@ -273,7 +296,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/24",
@@ -285,7 +309,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/25",
@@ -297,7 +322,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/26",
@@ -309,7 +335,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/27",
@@ -321,7 +348,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-1/28",
@@ -333,7 +361,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/1",
@@ -345,7 +374,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/2",
@@ -357,7 +387,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/3",
@@ -369,7 +400,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/4",
@@ -381,7 +413,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/5",
@@ -393,7 +426,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/6",
@@ -405,7 +439,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/7",
@@ -417,7 +452,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/8",
@@ -429,7 +465,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/9",
@@ -441,7 +478,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/10",
@@ -453,7 +491,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/11",
@@ -465,7 +504,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/12",
@@ -477,7 +517,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/13",
@@ -489,7 +530,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/14",
@@ -501,7 +543,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/15",
@@ -513,7 +556,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/16",
@@ -525,7 +569,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/17",
@@ -537,7 +582,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/18",
@@ -549,7 +595,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/19",
@@ -561,7 +608,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/20",
@@ -573,7 +621,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/21",
@@ -585,7 +634,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/22",
@@ -597,7 +647,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/23",
@@ -609,7 +660,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/24",
@@ -621,7 +673,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/25",
@@ -633,7 +686,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/26",
@@ -645,7 +699,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-2/27",
@@ -657,7 +712,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/1",
@@ -669,7 +725,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/2",
@@ -681,7 +738,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/3",
@@ -693,7 +751,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/4",
@@ -705,7 +764,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/5",
@@ -717,7 +777,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/6",
@@ -729,7 +790,8 @@
   "luokka": "B",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-3/7",
@@ -741,7 +803,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/8",
@@ -753,7 +816,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/9",
@@ -765,7 +829,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/10",
@@ -777,7 +842,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/11",
@@ -789,7 +855,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": "inquiry.json tarkistus-1.choices[2].feedback: 'Kiihtyvyys tarkoittaa nopeuden muutosta, ja nopeus muuttuu myös silloin'"
+  "myos": "inquiry.json tarkistus-1.choices[2].feedback: 'Kiihtyvyys tarkoittaa nopeuden muutosta, ja nopeus muuttuu myös silloin'",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-3/12",
@@ -801,7 +868,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/13",
@@ -813,7 +881,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/14",
@@ -825,7 +894,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/15",
@@ -837,7 +907,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Arvioi ensin päässä, mitä suuruusluokkaa on nopeus, jolla päiväntasaajalla seisova ihminen liikkuu Maan pyörimisen vuoksi."
  },
  {
   "id": "fy5-3/16",
@@ -849,7 +921,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/17",
@@ -861,7 +934,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/18",
@@ -873,7 +947,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/19",
@@ -885,7 +960,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Kuvan karuselli pyörii tasaisesti pyörimistaajuudella $20\\,\\tfrac{1}{\\text{min}}$."
  },
  {
   "id": "fy5-3/20",
@@ -897,7 +974,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-3/21",
@@ -909,7 +987,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/22",
@@ -921,7 +1000,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/23",
@@ -933,7 +1013,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/24",
@@ -945,7 +1026,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "vaan se kääntyy yhden kierroksen aikana täyden ympyrän verran, vaikka vauhti on vakio."
  },
  {
   "id": "fy5-3/25",
@@ -957,7 +1040,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/26",
@@ -969,7 +1053,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/27",
@@ -981,7 +1066,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/28",
@@ -993,7 +1079,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-3/29",
@@ -1005,7 +1092,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/1",
@@ -1017,7 +1105,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/2",
@@ -1029,7 +1118,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 3,
-  "myos": "inquiry.json pred-2.choices[1].feedback, pred-2.choices[2].feedback ('se kaartaa loivemmin…'), johtopaatos.model"
+  "myos": "inquiry.json pred-2.choices[1].feedback, pred-2.choices[2].feedback ('se kaartaa loivemmin…'), johtopaatos.model",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/3",
@@ -1041,7 +1131,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/4",
@@ -1053,7 +1144,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/5",
@@ -1065,7 +1157,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/6",
@@ -1077,7 +1170,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/7",
@@ -1089,7 +1183,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/8",
@@ -1101,7 +1196,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "lesson.md Tiivistelmä ('ei oma voimansa'); exercises/solutions.md fy5-4-L2-07 ('eikä oma voimansa'); kalvot.json slides[10] ('ei ole oma voimansa')"
+  "myos": "lesson.md Tiivistelmä ('ei oma voimansa'); exercises/solutions.md fy5-4-L2-07 ('eikä oma voimansa'); kalvot.json slides[10] ('ei ole oma voimansa')",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/9",
@@ -1113,7 +1209,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/10",
@@ -1125,7 +1222,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/11",
@@ -1137,7 +1235,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-4/12",
@@ -1149,7 +1248,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/13",
@@ -1161,7 +1261,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 8,
-  "myos": "sama palaute: fy5-4-L1-02, L1-03, L1-05, L2-02, L2-04, L2-09, L3-03"
+  "myos": "sama palaute: fy5-4-L1-02, L1-03, L1-05, L2-02, L2-04, L2-09, L3-03",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-4/14",
@@ -1173,7 +1274,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "fy5-4-L2-05.data.caption: 'Narun voima'"
+  "myos": "fy5-4-L2-05.data.caption: 'Narun voima'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/15",
@@ -1185,7 +1287,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/16",
@@ -1197,7 +1300,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/17",
@@ -1209,7 +1313,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/18",
@@ -1221,7 +1326,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/19",
@@ -1233,7 +1339,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/20",
@@ -1245,7 +1352,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/21",
@@ -1257,7 +1365,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/22",
@@ -1269,7 +1378,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/23",
@@ -1281,7 +1391,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/24",
@@ -1293,7 +1404,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/25",
@@ -1305,7 +1417,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/26",
@@ -1317,7 +1430,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/27",
@@ -1329,7 +1443,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-4/28",
@@ -1341,7 +1456,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/1",
@@ -1353,7 +1469,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/2",
@@ -1365,7 +1482,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/3",
@@ -1377,7 +1495,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-5/4",
@@ -1389,7 +1508,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja gravitaatiolakiin."
  },
  {
   "id": "fy5-5/5",
@@ -1401,7 +1522,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/6",
@@ -1413,7 +1535,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/7",
@@ -1425,7 +1548,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Maa taas vetää heistä raskaampaa lähes $700\\,\\text{N}$:n voimalla."
  },
  {
   "id": "fy5-5/8",
@@ -1437,7 +1562,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/9",
@@ -1449,7 +1575,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 8,
-  "myos": "sama palaute: fy5-5-L1-02, L1-05, L2-01, L2-04, L2-09, L3-03; L1-03:ssa 'Säteen korotus …'"
+  "myos": "sama palaute: fy5-5-L1-02, L1-05, L2-01, L2-04, L2-09, L3-03; L1-03:ssa 'Säteen korotus …'",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-5/10",
@@ -1461,7 +1588,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 2,
-  "myos": "exercises/solutions.md fy5-5-L1-08: 'Maan keskipisteestä, ei pinnalta'"
+  "myos": "exercises/solutions.md fy5-5-L1-08: 'Maan keskipisteestä, ei pinnalta'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/11",
@@ -1473,7 +1601,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/12",
@@ -1485,7 +1614,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises.json fy5-5-L2-05 c-kohta ja solutions.md fy5-5-L2-05: 'pintakenttä'"
+  "myos": "exercises.json fy5-5-L2-05 c-kohta ja solutions.md fy5-5-L2-05: 'pintakenttä'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/13",
@@ -1497,7 +1627,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": "exercises/solutions.md fy5-5-L2-06 Kysytty ja kohta b; L2-07 Vastaus: 'g suhteessa'"
+  "myos": "exercises/solutions.md fy5-5-L2-06 Kysytty ja kohta b; L2-07 Vastaus: 'g suhteessa'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/14",
@@ -1509,7 +1640,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 2,
-  "myos": "choices[1].text: 'neljä kertaa B:n'"
+  "myos": "choices[1].text: 'neljä kertaa B:n'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/15",
@@ -1521,7 +1653,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/16",
@@ -1533,7 +1666,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/17",
@@ -1545,7 +1679,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/18",
@@ -1557,7 +1692,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/19",
@@ -1569,7 +1705,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/20",
@@ -1581,7 +1718,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/21",
@@ -1593,7 +1731,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/22",
@@ -1605,7 +1744,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/23",
@@ -1617,7 +1757,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/24",
@@ -1629,7 +1770,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/25",
@@ -1641,7 +1783,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "koska sama voima vaikuttaa kappaleeseen, jonka massa on noin $81$. osa Maan massasta"
  },
  {
   "id": "fy5-5/26",
@@ -1653,7 +1797,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/27",
@@ -1665,7 +1810,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/28",
@@ -1677,7 +1823,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/29",
@@ -1689,7 +1836,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/30",
@@ -1701,7 +1849,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/31",
@@ -1713,7 +1862,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/32",
@@ -1725,7 +1875,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-5/33",
@@ -1737,7 +1888,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/34",
@@ -1749,7 +1901,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-5/35",
@@ -1761,7 +1914,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/1",
@@ -1773,7 +1927,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/2",
@@ -1785,7 +1940,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/3",
@@ -1797,7 +1953,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/4",
@@ -1809,7 +1966,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/5",
@@ -1821,7 +1979,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/6",
@@ -1833,7 +1992,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/7",
@@ -1845,7 +2005,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/8",
@@ -1857,7 +2018,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/9",
@@ -1869,7 +2031,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "tarkistus-1.choices[1].feedback: 'pienentää nopeutta tekijällä'"
+  "myos": "tarkistus-1.choices[1].feedback: 'pienentää nopeutta tekijällä'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/10",
@@ -1881,7 +2044,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/11",
@@ -1893,7 +2057,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": "lesson.md Tiivistelmä; kalvot.json slides[12]<painottomuus>.left[0].p"
+  "myos": "lesson.md Tiivistelmä; kalvot.json slides[12]<painottomuus>.left[0].p",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-6/12",
@@ -1905,7 +2070,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/13",
@@ -1917,7 +2083,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": "exit-ticket.json [1].a: 'ei ole sen radan ympyräradan nopeus'"
+  "myos": "exit-ticket.json [1].a: 'ei ole sen radan ympyräradan nopeus'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/14",
@@ -1929,7 +2096,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/15",
@@ -1941,7 +2109,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises/solutions.md fy5-6-L1-06: 'Keskipakovoima'"
+  "myos": "exercises/solutions.md fy5-6-L1-06: 'Keskipakovoima'",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/16",
@@ -1953,7 +2122,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/17",
@@ -1965,7 +2135,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/18",
@@ -1977,7 +2148,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/19",
@@ -1989,7 +2161,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/20",
@@ -2001,7 +2174,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/21",
@@ -2013,7 +2187,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/22",
@@ -2025,7 +2200,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/23",
@@ -2037,7 +2213,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/24",
@@ -2049,7 +2226,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/25",
@@ -2061,7 +2239,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/26",
@@ -2073,7 +2252,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/27",
@@ -2085,7 +2265,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/28",
@@ -2097,7 +2278,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/29",
@@ -2109,7 +2291,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/30",
@@ -2121,7 +2304,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/31",
@@ -2133,7 +2317,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/32",
@@ -2145,7 +2330,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/33",
@@ -2157,7 +2343,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/34",
@@ -2169,7 +2356,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/35",
@@ -2181,7 +2369,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/36",
@@ -2193,7 +2382,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/37",
@@ -2205,7 +2395,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-6/38",
@@ -2217,7 +2408,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-6/39",
@@ -2229,7 +2421,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/1",
@@ -2241,7 +2434,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/2",
@@ -2253,7 +2447,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/3",
@@ -2265,7 +2460,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/4",
@@ -2277,7 +2473,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/5",
@@ -2289,7 +2486,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/6",
@@ -2301,7 +2499,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/7",
@@ -2313,7 +2512,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/8",
@@ -2325,7 +2525,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Lue kuvaajasta, millä hetkellä pisteet ohittavat tasapainoaseman seuraavan kerran ylöspäin alkuhetken jälkeen. Tämä aika on yhden täyden värähdyksen kesto."
  },
  {
   "id": "fy5-7/9",
@@ -2337,7 +2539,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/10",
@@ -2349,7 +2552,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/11",
@@ -2361,7 +2565,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/12",
@@ -2373,7 +2578,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/13",
@@ -2385,7 +2591,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/14",
@@ -2397,7 +2604,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "kalvot.json otsikko.notes: \"miten keinun liikkeen voisi kertoa muutamalla luvulla?\"; kalvot.json yhteenveto.title: \"Millä luvuilla keinun liikkeen voi kertoa?\""
+  "myos": "kalvot.json otsikko.notes: \"miten keinun liikkeen voisi kertoa muutamalla luvulla?\"; kalvot.json yhteenveto.title: \"Millä luvuilla keinun liikkeen voi kertoa?\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/15",
@@ -2409,7 +2617,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/16",
@@ -2421,7 +2630,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-7/17",
@@ -2433,7 +2643,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/18",
@@ -2445,7 +2656,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/19",
@@ -2457,7 +2669,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-7/20",
@@ -2469,7 +2682,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-7/21",
@@ -2481,7 +2695,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/22",
@@ -2493,7 +2708,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/23",
@@ -2505,7 +2721,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/24",
@@ -2517,7 +2734,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/25",
@@ -2529,7 +2747,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/26",
@@ -2541,7 +2760,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/27",
@@ -2553,7 +2773,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-7/28",
@@ -2565,7 +2786,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/1",
@@ -2577,7 +2799,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/2",
@@ -2589,7 +2812,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": "inquiry.json reflect.prompt (sama kysymys)"
+  "myos": "inquiry.json reflect.prompt (sama kysymys)",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/3",
@@ -2601,7 +2825,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/4",
@@ -2613,7 +2838,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/5",
@@ -2625,7 +2851,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/6",
@@ -2637,7 +2864,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/7",
@@ -2649,7 +2877,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/8",
@@ -2661,7 +2890,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/9",
@@ -2673,7 +2903,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/10",
@@ -2685,7 +2916,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/11",
@@ -2697,7 +2929,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/12",
@@ -2709,7 +2942,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/13",
@@ -2721,7 +2955,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/14",
@@ -2733,7 +2968,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/15",
@@ -2745,7 +2981,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/16",
@@ -2757,7 +2994,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 4,
-  "myos": "exercises.json L2-02, L2-04 ja L3-02 (sama palaute)"
+  "myos": "exercises.json L2-02, L2-04 ja L3-02 (sama palaute)",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-8/17",
@@ -2769,7 +3007,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-8/18",
@@ -2781,7 +3020,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/19",
@@ -2793,7 +3033,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/20",
@@ -2805,7 +3046,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/21",
@@ -2817,7 +3059,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/22",
@@ -2829,7 +3072,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/23",
@@ -2841,7 +3085,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/24",
@@ -2853,7 +3098,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-8/25",
@@ -2865,7 +3111,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/26",
@@ -2877,7 +3124,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": "solutions.md L1-08; L2-04 (\"joilla kuvaajan arvot voi lukea\")"
+  "myos": "solutions.md L1-08; L2-04 (\"joilla kuvaajan arvot voi lukea\")",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/27",
@@ -2889,7 +3137,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/28",
@@ -2901,7 +3150,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/29",
@@ -2913,7 +3163,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/30",
@@ -2925,7 +3176,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/31",
@@ -2937,7 +3189,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-8/32",
@@ -2949,7 +3202,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/1",
@@ -2961,7 +3215,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/2",
@@ -2973,7 +3228,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/3",
@@ -2985,7 +3241,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/4",
@@ -2997,7 +3254,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/5",
@@ -3009,7 +3267,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/6",
@@ -3021,7 +3280,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/7",
@@ -3033,7 +3293,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/8",
@@ -3045,7 +3306,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-9/9",
@@ -3057,7 +3319,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-9/10",
@@ -3069,7 +3332,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-9/11",
@@ -3081,7 +3345,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/12",
@@ -3093,7 +3358,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/13",
@@ -3105,7 +3371,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "inquiry.json mittaus.question.solution \"käsin ajanoton epävarmuus\", epavarmuus.choices[2].feedback \"käsin ajanotossa\"; lesson.md \"kuin käsin ajanoton epävarmuus\"; solutions.md L2-07 \"käsin ajanoton epävarmuus\" (-> käsin tehdyn ajanoton)"
+  "myos": "inquiry.json mittaus.question.solution \"käsin ajanoton epävarmuus\", epavarmuus.choices[2].feedback \"käsin ajanotossa\"; lesson.md \"kuin käsin ajanoton epävarmuus\"; solutions.md L2-07 \"käsin ajanoton epävarmuus\" (-> käsin tehdyn ajanoton)",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/14",
@@ -3117,7 +3384,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/15",
@@ -3129,7 +3397,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/16",
@@ -3141,7 +3410,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-9/17",
@@ -3153,7 +3423,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/18",
@@ -3165,7 +3436,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L2-07 \"palauttava voima jää harmonista pienemmäksi\""
+  "myos": "solutions.md L2-07 \"palauttava voima jää harmonista pienemmäksi\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/19",
@@ -3177,7 +3449,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises.json L3-05 \"$10{,}0\\,{}^\\circ$ kulmassa\"; solutions.md L2-07 \"$60\\,{}^\\circ$ lähtökulmalla\"; solutions.md L1-09 \"$\\pm 4\\,\\%$ tarkkuudella\""
+  "myos": "exercises.json L3-05 \"$10{,}0\\,{}^\\circ$ kulmassa\"; solutions.md L2-07 \"$60\\,{}^\\circ$ lähtökulmalla\"; solutions.md L1-09 \"$\\pm 4\\,\\%$ tarkkuudella\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/20",
@@ -3189,7 +3462,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "inquiry.json putoamiskiihtyvyys.hints[1] \"Korota ... toiseen\""
+  "myos": "inquiry.json putoamiskiihtyvyys.hints[1] \"Korota ... toiseen\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/21",
@@ -3201,7 +3475,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/22",
@@ -3213,7 +3488,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/23",
@@ -3225,7 +3501,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/24",
@@ -3237,7 +3514,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/25",
@@ -3249,7 +3527,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/26",
@@ -3261,7 +3540,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/27",
@@ -3273,7 +3553,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L1-07 \"jaksonaika pienenee kertoimella $\\sqrt{2}$, noin $0{,}71$-kertaiseksi\""
+  "myos": "solutions.md L1-07 \"jaksonaika pienenee kertoimella $\\sqrt{2}$, noin $0{,}71$-kertaiseksi\"",
+  "tila": "tehty",
+  "tehty_muodossa": "jaksonaika jaetaan luvulla $\\sqrt{2}$: se lyhenee mutta ei puolitu."
  },
  {
   "id": "fy5-9/28",
@@ -3285,7 +3567,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/29",
@@ -3297,7 +3580,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/30",
@@ -3309,7 +3593,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises.json L2-06, L2-07, L3-04 ja L3-05 (\"Vastaa laatikkoon ...\")"
+  "myos": "exercises.json L2-06, L2-07, L3-04 ja L3-05 (\"Vastaa laatikkoon ...\")",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/31",
@@ -3321,7 +3606,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/32",
@@ -3333,7 +3619,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/33",
@@ -3345,7 +3632,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/34",
@@ -3357,7 +3645,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/35",
@@ -3369,7 +3658,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/36",
@@ -3381,7 +3671,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/37",
@@ -3393,7 +3684,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/38",
@@ -3405,7 +3697,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/39",
@@ -3417,7 +3710,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/40",
@@ -3429,7 +3723,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/41",
@@ -3441,7 +3736,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "solutions.md L3-05 \"oppitunnin taulukossa\""
+  "myos": "solutions.md L3-05 \"oppitunnin taulukossa\"",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-9/42",
@@ -3453,7 +3749,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L3-04: \"kevyimmästä mittauksesta lasketun\", \"kevyimmästä mittauksesta laskettu\", \"Raskaimmasta mittauksesta laskettu\""
+  "myos": "solutions.md L3-04: \"kevyimmästä mittauksesta lasketun\", \"kevyimmästä mittauksesta laskettu\", \"Raskaimmasta mittauksesta laskettu\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/43",
@@ -3465,7 +3762,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-9/44",
@@ -3477,7 +3775,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/1",
@@ -3489,7 +3788,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/2",
@@ -3501,7 +3801,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/3",
@@ -3513,7 +3814,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/4",
@@ -3525,7 +3827,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/5",
@@ -3537,7 +3840,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/6",
@@ -3549,7 +3853,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-10/7",
@@ -3561,7 +3866,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/8",
@@ -3573,7 +3879,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/9",
@@ -3585,7 +3892,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "kalvot.json ennuste-kireys.notes \"mikä muuttuu, mikä pysyy?\""
+  "myos": "kalvot.json ennuste-kireys.notes \"mikä muuttuu, mikä pysyy?\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/10",
@@ -3597,7 +3905,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/11",
@@ -3609,7 +3918,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/12",
@@ -3621,7 +3931,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/13",
@@ -3633,7 +3944,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/14",
@@ -3645,7 +3957,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/15",
@@ -3657,7 +3970,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/16",
@@ -3669,7 +3983,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/17",
@@ -3681,7 +3996,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/18",
@@ -3693,7 +4009,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-10/19",
@@ -3705,7 +4022,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/20",
@@ -3717,7 +4035,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 2,
-  "myos": "exercises.json L2-01.mistakes[0].feedback"
+  "myos": "exercises.json L2-01.mistakes[0].feedback",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-10/21",
@@ -3729,7 +4048,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L1-07 \"joten ne mahtuvat lähemmäs toisiaan\""
+  "myos": "solutions.md L1-07 \"joten ne mahtuvat lähemmäs toisiaan\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/22",
@@ -3741,7 +4061,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/23",
@@ -3753,7 +4074,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/24",
@@ -3765,7 +4087,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-10/25",
@@ -3777,7 +4100,8 @@
   "luokka": "B",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-10/26",
@@ -3789,7 +4113,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/27",
@@ -3801,7 +4126,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/28",
@@ -3813,7 +4139,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/29",
@@ -3825,7 +4152,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/30",
@@ -3837,7 +4165,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/31",
@@ -3849,7 +4178,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Miten päättelit vastauksesi?"
  },
  {
   "id": "fy5-10/32",
@@ -3861,7 +4192,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/33",
@@ -3873,7 +4205,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/34",
@@ -3885,7 +4218,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/35",
@@ -3897,7 +4231,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/36",
@@ -3909,7 +4244,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/37",
@@ -3921,7 +4257,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/38",
@@ -3933,7 +4270,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/39",
@@ -3945,7 +4283,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/40",
@@ -3957,7 +4296,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/41",
@@ -3969,7 +4309,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/42",
@@ -3981,7 +4322,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/43",
@@ -3993,7 +4335,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/44",
@@ -4005,7 +4348,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/45",
@@ -4017,7 +4361,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-10/46",
@@ -4029,7 +4374,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-10/47",
@@ -4041,7 +4387,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/1",
@@ -4053,7 +4400,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/2",
@@ -4065,7 +4413,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "inquiry.json koe-3.intro \"Tilanne on aallot ja rako\""
+  "myos": "inquiry.json koe-3.intro \"Tilanne on aallot ja rako\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/3",
@@ -4077,7 +4426,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/4",
@@ -4089,7 +4439,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/5",
@@ -4101,7 +4452,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/6",
@@ -4113,7 +4465,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/7",
@@ -4125,7 +4478,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/8",
@@ -4137,7 +4491,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/9",
@@ -4149,7 +4504,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "kalvot.json ratk1.left[1]"
+  "myos": "kalvot.json ratk1.left[1]",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/10",
@@ -4161,7 +4517,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises.json L2-02.text \"$3{,}2\\,\\text{s}$ kuluttua\""
+  "myos": "exercises.json L2-02.text \"$3{,}2\\,\\text{s}$ kuluttua\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/11",
@@ -4173,7 +4530,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/12",
@@ -4185,7 +4543,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Kuinka paljon myöhemmin sama rintama saavuttaa kohdan $B$?"
  },
  {
   "id": "fy5-11/13",
@@ -4197,7 +4557,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-11/14",
@@ -4209,7 +4570,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L2-05 \"joten jokainen mitattu aika on liian pitkä saman verran\""
+  "myos": "solutions.md L2-05 \"joten jokainen mitattu aika on liian pitkä saman verran\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/15",
@@ -4221,7 +4583,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/16",
@@ -4233,7 +4596,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/17",
@@ -4245,7 +4609,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/18",
@@ -4257,7 +4622,8 @@
   "luokka": "B",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-11/19",
@@ -4269,7 +4635,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/20",
@@ -4281,7 +4648,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises.json L2-10.text"
+  "myos": "exercises.json L2-10.text",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/21",
@@ -4293,7 +4661,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/22",
@@ -4305,7 +4674,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/23",
@@ -4317,7 +4687,8 @@
   "luokka": "B",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-11/24",
@@ -4329,7 +4700,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/25",
@@ -4341,7 +4713,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/26",
@@ -4353,7 +4726,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/27",
@@ -4365,7 +4739,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/28",
@@ -4377,7 +4752,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-11/29",
@@ -4389,7 +4765,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/30",
@@ -4401,7 +4778,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/31",
@@ -4413,7 +4791,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/32",
@@ -4425,7 +4804,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/33",
@@ -4437,7 +4817,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/34",
@@ -4449,7 +4830,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/35",
@@ -4461,7 +4843,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/36",
@@ -4473,7 +4856,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/37",
@@ -4485,7 +4869,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L3-05 \"kertaa FM-aallonpituuden levyinen\""
+  "myos": "solutions.md L3-05 \"kertaa FM-aallonpituuden levyinen\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/38",
@@ -4497,7 +4882,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/39",
@@ -4509,7 +4895,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/40",
@@ -4521,7 +4908,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/41",
@@ -4533,7 +4921,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-11/42",
@@ -4545,7 +4934,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/1",
@@ -4557,7 +4947,8 @@
   "luokka": "B",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-12/2",
@@ -4569,7 +4960,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/3",
@@ -4581,7 +4973,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "kirjaa matkaeron ja aallonpituuden suhde sekä amplitudi ainakin arvoilla"
  },
  {
   "id": "fy5-12/4",
@@ -4593,7 +4987,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "$2{,}0\\,\\text{cm}$ oli ensin kokonainen aallonpituus, mutta kun $\\lambda = 4{,}0\\,\\text{cm}$, se on vain puolikas."
  },
  {
   "id": "fy5-12/5",
@@ -4605,7 +5001,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/6",
@@ -4617,7 +5014,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/7",
@@ -4629,7 +5027,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/8",
@@ -4641,7 +5040,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/9",
@@ -4653,7 +5053,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L2-09 \"erotus pisteestä P\"; exit-ticket.json [0].a \"erotus tarkastelupisteestä\""
+  "myos": "solutions.md L2-09 \"erotus pisteestä P\"; exit-ticket.json [0].a \"erotus tarkastelupisteestä\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/10",
@@ -4665,7 +5066,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "solutions.md L1-03 \"puolikkaan yli kokonaisen määrän\"; solutions.md L3-06 \"puolen aallonpituuden verran yli kokonaisen määrän\""
+  "myos": "solutions.md L1-03 \"puolikkaan yli kokonaisen määrän\"; solutions.md L3-06 \"puolen aallonpituuden verran yli kokonaisen määrän\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/11",
@@ -4677,7 +5079,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/12",
@@ -4689,7 +5092,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-12/13",
@@ -4701,7 +5105,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/14",
@@ -4713,7 +5118,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/15",
@@ -4725,7 +5131,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/16",
@@ -4737,7 +5144,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "ja sen etäisyys lähemmästä lähteestä $S_2$ on $9{,}0\\,\\text{cm}$."
  },
  {
   "id": "fy5-12/17",
@@ -4749,7 +5158,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-12/18",
@@ -4761,7 +5171,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-12/19",
@@ -4773,7 +5184,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": "exercises.json L2-06.answer"
+  "myos": "exercises.json L2-06.answer",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/20",
@@ -4785,7 +5197,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/21",
@@ -4797,7 +5210,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "exercises.json L3-04.text \"b)-kohdan\"; exercises.json L3-05.text \"a)-kohdan\""
+  "myos": "exercises.json L3-04.text \"b)-kohdan\"; exercises.json L3-05.text \"a)-kohdan\"",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/22",
@@ -4809,7 +5223,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": "exercises.json L2-08.choices[1].feedback; exercises.json L2-08.choices[2].feedback"
+  "myos": "exercises.json L2-08.choices[1].feedback; exercises.json L2-08.choices[2].feedback",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/23",
@@ -4821,7 +5236,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/24",
@@ -4833,7 +5249,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/25",
@@ -4845,7 +5262,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/26",
@@ -4857,7 +5275,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/27",
@@ -4869,7 +5288,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/28",
@@ -4881,7 +5301,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/29",
@@ -4893,7 +5314,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/30",
@@ -4905,7 +5327,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/31",
@@ -4917,7 +5340,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/32",
@@ -4929,7 +5353,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/33",
@@ -4941,7 +5366,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/34",
@@ -4953,7 +5379,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/35",
@@ -4965,7 +5392,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/36",
@@ -4977,7 +5405,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-12/37",
@@ -4989,7 +5418,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/1",
@@ -5001,7 +5431,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/2",
@@ -5013,7 +5444,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/3",
@@ -5025,7 +5457,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/4",
@@ -5037,7 +5470,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/5",
@@ -5049,7 +5483,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/6",
@@ -5061,7 +5496,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/7",
@@ -5073,7 +5509,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/8",
@@ -5085,7 +5522,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/9",
@@ -5097,7 +5535,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/10",
@@ -5109,7 +5548,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty (kuvat-commit)"
  },
  {
   "id": "fy5-13/11",
@@ -5121,7 +5561,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/12",
@@ -5133,7 +5574,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/13",
@@ -5145,7 +5587,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/14",
@@ -5157,7 +5600,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/15",
@@ -5169,7 +5613,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/16",
@@ -5181,7 +5626,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/17",
@@ -5193,7 +5639,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/18",
@@ -5205,7 +5652,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/19",
@@ -5217,7 +5665,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/20",
@@ -5229,7 +5678,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/21",
@@ -5241,7 +5691,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/22",
@@ -5253,7 +5704,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/23",
@@ -5265,7 +5717,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/24",
@@ -5277,7 +5730,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/25",
@@ -5289,7 +5743,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/26",
@@ -5301,7 +5756,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/27",
@@ -5313,7 +5769,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-13/28",
@@ -5325,7 +5782,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/1",
@@ -5337,7 +5795,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/2",
@@ -5349,7 +5808,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/3",
@@ -5361,7 +5821,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/4",
@@ -5373,7 +5834,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/5",
@@ -5385,7 +5847,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/6",
@@ -5397,7 +5860,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/7",
@@ -5409,7 +5873,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/8",
@@ -5421,7 +5886,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/9",
@@ -5433,7 +5899,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/10",
@@ -5445,7 +5912,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-14/11",
@@ -5457,7 +5925,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/12",
@@ -5469,7 +5938,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/13",
@@ -5483,7 +5953,8 @@
   "k": 1,
   "myos": [
    "kalvot.json ratk1.notes: Lyhyt aallonpituus heijastuu pienistäkin kohteista."
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/14",
@@ -5495,7 +5966,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/15",
@@ -5509,7 +5981,8 @@
   "k": 1,
   "myos": [
    "kalvot.json doppler.notes"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/16",
@@ -5521,7 +5994,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/17",
@@ -5533,7 +6007,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/18",
@@ -5547,7 +6022,8 @@
   "k": 1,
   "myos": [
    "solutions.md fy5-14-L1-06 Kysytty: mikä korkeammasta äänestä on pakostakin totta"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/19",
@@ -5559,7 +6035,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/20",
@@ -5571,7 +6048,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/21",
@@ -5585,7 +6063,8 @@
   "k": 2,
   "myos": [
    "exercises.json fy5-14-L1-07.answer"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/22",
@@ -5597,7 +6076,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/23",
@@ -5609,7 +6089,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/24",
@@ -5621,7 +6102,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/25",
@@ -5635,7 +6117,8 @@
   "k": 1,
   "myos": [
    "exercises.json fy5-14-L3-01.text"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/26",
@@ -5647,7 +6130,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Arvioi ensin päässä, mitä suuruusluokkaa äänen aallonpituus on."
  },
  {
   "id": "fy5-14/27",
@@ -5659,7 +6144,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/28",
@@ -5671,7 +6157,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/29",
@@ -5683,7 +6170,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/30",
@@ -5698,7 +6186,8 @@
   "myos": [
    "exercises.json fy5-14-L3-05.data.columns[2]: Sillan lähellä",
    "solutions.md fy5-14-L3-05: Sillan lähellä; näpäytettäessä"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/31",
@@ -5710,7 +6199,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/32",
@@ -5722,7 +6212,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/33",
@@ -5734,7 +6225,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/34",
@@ -5746,7 +6238,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/35",
@@ -5758,7 +6251,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/36",
@@ -5770,7 +6264,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/37",
@@ -5782,7 +6277,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/38",
@@ -5794,7 +6290,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/39",
@@ -5806,7 +6303,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-14/40",
@@ -5818,7 +6316,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-14/41",
@@ -5830,7 +6329,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/1",
@@ -5842,7 +6342,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/2",
@@ -5856,7 +6357,8 @@
   "k": 1,
   "myos": [
    "inquiry.json ennuste-1.choices[2].feedback ($4{,}0\\,\\text{m}$:ssä ja $8{,}0\\,\\text{m}$:ssä)"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/3",
@@ -5868,7 +6370,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/4",
@@ -5880,7 +6383,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/5",
@@ -5892,7 +6396,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/6",
@@ -5904,7 +6409,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/7",
@@ -5916,7 +6422,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/8",
@@ -5928,7 +6435,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/9",
@@ -5940,7 +6448,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/10",
@@ -5955,7 +6464,8 @@
   "myos": [
    "inquiry.json tarkistus-2.solution Kysytty: paljaana lukuna",
    "solutions.md fy5-15-L1-05, L2-05, L3-01 Muunnokset: paljas luku (> luvulla/suhteella ei ole yksikköä)"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/11",
@@ -5967,7 +6477,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/12",
@@ -5979,7 +6490,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/13",
@@ -5991,7 +6503,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/14",
@@ -6003,7 +6516,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/15",
@@ -6015,7 +6529,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/16",
@@ -6027,7 +6542,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty (kuvat-commit)"
  },
  {
   "id": "fy5-15/17",
@@ -6039,7 +6555,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/18",
@@ -6051,7 +6568,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/19",
@@ -6063,7 +6581,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/20",
@@ -6075,7 +6594,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/21",
@@ -6087,7 +6607,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/22",
@@ -6099,7 +6620,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/23",
@@ -6111,7 +6633,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/24",
@@ -6123,7 +6646,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/25",
@@ -6135,7 +6659,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/26",
@@ -6147,7 +6672,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/27",
@@ -6159,7 +6685,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/28",
@@ -6171,7 +6698,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Arvioi ensin päässä, mitä suuruusluokkaa intensiteetti on kuuntelijan kohdalla."
  },
  {
   "id": "fy5-15/29",
@@ -6183,7 +6712,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/30",
@@ -6195,7 +6725,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/31",
@@ -6207,7 +6738,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/32",
@@ -6219,7 +6751,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/33",
@@ -6231,7 +6764,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Millä etäisyydellä kaiuttimesta taso on tasan tämän suuruinen, kun käytetään kohdan a) tehoa?"
  },
  {
   "id": "fy5-15/34",
@@ -6243,7 +6778,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/35",
@@ -6255,7 +6791,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/36",
@@ -6267,7 +6804,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/37",
@@ -6279,7 +6817,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/38",
@@ -6291,7 +6830,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/39",
@@ -6303,7 +6843,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/40",
@@ -6315,7 +6856,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/41",
@@ -6327,7 +6869,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/42",
@@ -6339,7 +6882,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/43",
@@ -6351,7 +6895,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/44",
@@ -6363,7 +6908,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/45",
@@ -6375,7 +6921,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/46",
@@ -6387,7 +6934,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/47",
@@ -6399,7 +6947,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/48",
@@ -6411,7 +6960,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-15/49",
@@ -6423,7 +6973,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-15/50",
@@ -6435,7 +6986,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-16/1",
@@ -6447,7 +6999,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/2",
@@ -6459,7 +7012,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/3",
@@ -6471,7 +7025,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/4",
@@ -6483,7 +7038,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/5",
@@ -6495,7 +7051,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/6",
@@ -6507,7 +7064,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/7",
@@ -6519,7 +7077,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "intensiteetti on vain $16$. osa, joten aika on"
  },
  {
   "id": "fy5-16/8",
@@ -6531,7 +7091,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/9",
@@ -6543,7 +7104,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty (kuvat-commit)"
  },
  {
   "id": "fy5-16/10",
@@ -6555,7 +7117,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/11",
@@ -6567,7 +7130,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/12",
@@ -6579,7 +7143,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/13",
@@ -6591,7 +7156,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/14",
@@ -6603,7 +7169,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/15",
@@ -6615,7 +7182,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/16",
@@ -6627,7 +7195,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/17",
@@ -6639,7 +7208,8 @@
   "luokka": "B",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-16/18",
@@ -6651,7 +7221,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/19",
@@ -6663,7 +7234,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "fy5-16/20",
@@ -6675,7 +7247,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/21",
@@ -6687,7 +7260,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/22",
@@ -6699,7 +7273,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-16/23",
@@ -6711,7 +7286,8 @@
   "luokka": "B",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-16/24",
@@ -6723,7 +7299,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/25",
@@ -6737,7 +7314,8 @@
   "k": 1,
   "myos": [
    "solutions.md fy5-16-L2-08 Kysytty: minkä päätelmän ... tukevat"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/26",
@@ -6749,7 +7327,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/27",
@@ -6761,7 +7340,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/28",
@@ -6773,7 +7353,8 @@
   "luokka": "B",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-16/29",
@@ -6785,7 +7366,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/30",
@@ -6797,7 +7379,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/31",
@@ -6809,7 +7392,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/32",
@@ -6821,7 +7405,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/33",
@@ -6833,7 +7418,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/34",
@@ -6845,7 +7431,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/35",
@@ -6857,7 +7444,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/36",
@@ -6869,7 +7457,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/37",
@@ -6881,7 +7470,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/38",
@@ -6893,7 +7483,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/39",
@@ -6905,7 +7496,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/40",
@@ -6917,7 +7509,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/41",
@@ -6929,7 +7522,8 @@
   "luokka": "B",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "fy5-16/42",
@@ -6941,7 +7535,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/43",
@@ -6953,7 +7548,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/44",
@@ -6965,7 +7561,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-16/45",
@@ -6977,7 +7574,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/1",
@@ -6989,7 +7587,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/2",
@@ -7001,7 +7600,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/3",
@@ -7013,7 +7613,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/4",
@@ -7025,7 +7626,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/5",
@@ -7037,7 +7639,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/6",
@@ -7049,7 +7652,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/7",
@@ -7061,7 +7665,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/8",
@@ -7073,7 +7678,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/9",
@@ -7085,7 +7691,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/10",
@@ -7097,7 +7704,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/11",
@@ -7112,7 +7720,8 @@
   "myos": [
    "inquiry.json ennuste-1.choices[1].feedback",
    "solutions.md fy5-17-L1-01, L1-03, L1-04 Periaate"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/12",
@@ -7124,7 +7733,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/13",
@@ -7136,7 +7746,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/14",
@@ -7150,7 +7761,8 @@
   "k": 1,
   "myos": [
    "kalvot.json geeli.notes"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/15",
@@ -7164,7 +7776,8 @@
   "k": 1,
   "myos": [
    "solutions.md fy5-17-L1-05 Järkevyys: etenee noin 198 m/s"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/16",
@@ -7176,7 +7789,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/17",
@@ -7188,7 +7802,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/18",
@@ -7200,7 +7815,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/19",
@@ -7216,7 +7832,8 @@
    "exercises.json fy5-17-L1-08.choices[3].text (sama teksti)",
    "solutions.md fy5-17-L1-08 Mallivastaus",
    "lesson.md Tiivistelmä: Suuri taajuus ... vaimenee nopeasti"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/20",
@@ -7228,7 +7845,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/21",
@@ -7240,7 +7858,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/22",
@@ -7252,7 +7871,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/23",
@@ -7264,7 +7884,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/24",
@@ -7276,7 +7897,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/25",
@@ -7288,7 +7910,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/26",
@@ -7300,7 +7923,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/27",
@@ -7312,7 +7936,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/28",
@@ -7324,7 +7949,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/29",
@@ -7336,7 +7962,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Syvyys on $80$. osa syvän meren syvyydestä, joten syvän meren nopeus pitäisi jakaa noin luvulla $\\sqrt{80} \\approx 9$"
  },
  {
   "id": "fy5-17/30",
@@ -7348,7 +7976,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "(nopeudet $7{,}0$ ja $4{,}0$ kilometriä sekunnissa on annettu kahdella merkitsevällä numerolla, joten pyöristetty tulos on $170\\,\\text{km}$; $168\\,\\text{km}$ on pyöristämätön tulos)"
  },
  {
   "id": "fy5-17/31",
@@ -7360,7 +7990,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/32",
@@ -7372,7 +8003,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/33",
@@ -7384,7 +8016,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Osuuden 3 pituus on $15$. osa osuuden 1 pituudesta, mutta nopeus osuudella 3 on vain $22{,}15\\,\\text{m/s}$ eli noin $9$. osa nopeudesta $198{,}1\\,\\text{m/s}$"
  },
  {
   "id": "fy5-17/34",
@@ -7396,7 +8030,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/35",
@@ -7408,7 +8043,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "fy5-17/36",
@@ -7420,7 +8056,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "eli kymmeniä kertoja hyönteisen koko, jolloin"
  },
  {
   "id": "fy5-17/37",
@@ -7432,7 +8070,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/1",
@@ -7444,7 +8083,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "koe/2",
@@ -7456,7 +8096,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/3",
@@ -7470,7 +8111,8 @@
   "k": 1,
   "myos": [
    "tasks.json fy5-k2, k4, k5, k6, k7 source_note: laadittu esimerkiksi"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "koe/4",
@@ -7482,7 +8124,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/5",
@@ -7494,7 +8137,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/6",
@@ -7508,7 +8152,8 @@
   "k": 1,
   "myos": [
    "solutions.md fy5-k6 b Mallivastaus"
-  ]
+  ],
+  "tila": "tehty"
  },
  {
   "id": "koe/7",
@@ -7520,7 +8165,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/8",
@@ -7532,7 +8178,8 @@
   "luokka": "B",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "koe/9",
@@ -7546,7 +8193,8 @@
   "k": 1,
   "myos": [
    "solutions.md fy5-k6 e Kysytty"
-  ]
+  ],
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "koe/10",
@@ -7558,7 +8206,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/11",
@@ -7570,7 +8219,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/12",
@@ -7582,7 +8232,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "koe/13",
@@ -7594,7 +8245,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/14",
@@ -7606,7 +8258,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/15",
@@ -7618,7 +8271,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/16",
@@ -7630,7 +8284,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/17",
@@ -7642,7 +8297,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/18",
@@ -7654,7 +8310,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/19",
@@ -7666,7 +8323,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/20",
@@ -7678,7 +8336,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/21",
@@ -7690,7 +8349,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/22",
@@ -7702,7 +8362,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/23",
@@ -7714,7 +8375,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/24",
@@ -7726,7 +8388,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/25",
@@ -7738,7 +8401,9 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty",
+  "tehty_muodossa": "Kapuloiden äänen aallonpituudet ovat arvojen $\\tfrac{336\\,\\text{m/s}}{3000\\,\\text{Hz}} \\approx 0{,}11\\,\\text{m}$ ja $\\tfrac{336\\,\\text{m/s}}{300\\,\\text{Hz}} \\approx 1{,}1\\,\\text{m}$ välillä."
  },
  {
   "id": "koe/26",
@@ -7750,7 +8415,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/27",
@@ -7762,7 +8428,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/28",
@@ -7774,7 +8441,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "koe/29",
@@ -7786,7 +8454,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/1",
@@ -7798,7 +8467,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/2",
@@ -7810,7 +8480,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/3",
@@ -7822,7 +8493,8 @@
   "luokka": "B",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "sovella/4",
@@ -7834,7 +8506,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/5",
@@ -7846,7 +8519,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/6",
@@ -7858,7 +8532,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/7",
@@ -7870,7 +8545,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/8",
@@ -7882,7 +8558,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/9",
@@ -7894,7 +8571,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/10",
@@ -7906,7 +8584,8 @@
   "luokka": "A",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/11",
@@ -7918,7 +8597,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/12",
@@ -7930,7 +8610,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/13",
@@ -7942,7 +8623,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "sovella/14",
@@ -7954,7 +8636,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/15",
@@ -7966,7 +8649,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/16",
@@ -7978,7 +8662,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/17",
@@ -7990,7 +8675,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "sovella/18",
@@ -8002,7 +8688,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/1",
@@ -8014,7 +8701,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 6,
-  "myos": "variantit nopeus-b, nopeus-c, taajuus, taajuus-b, taajuus-c"
+  "myos": "variantit nopeus-b, nopeus-c, taajuus, taajuus-b, taajuus-c",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/2",
@@ -8026,7 +8714,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/3",
@@ -8038,7 +8727,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/4",
@@ -8050,7 +8740,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": "fy5-r-intensiteetti.json virheet.ei-neliota; fy5-r-putoamiskiihtyvyys.json virheet.ei-neliota; fy5-r-varahtelykuvaaja.json virheet.pii"
+  "myos": "fy5-r-intensiteetti.json virheet.ei-neliota; fy5-r-putoamiskiihtyvyys.json virheet.ei-neliota; fy5-r-varahtelykuvaaja.json virheet.pii",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/5",
@@ -8062,7 +8753,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/6",
@@ -8074,7 +8766,9 @@
   "luokka": "A",
   "paino": 2,
   "k": 6,
-  "myos": "variantit.heikentava.tilanne"
+  "myos": "variantit.heikentava.tilanne",
+  "tila": "tehty",
+  "tehty_muodossa": "Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$."
  },
  {
   "id": "rutiinit/7",
@@ -8086,7 +8780,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/8",
@@ -8098,7 +8793,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/9",
@@ -8110,7 +8806,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "ei tehdä: makuasia"
  },
  {
   "id": "rutiinit/10",
@@ -8122,7 +8819,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/11",
@@ -8134,7 +8832,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": "variantit.lepakko.tilanne"
+  "myos": "variantit.lepakko.tilanne",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/12",
@@ -8146,7 +8845,8 @@
   "luokka": "B",
   "paino": 3,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "B: odottaa"
  },
  {
   "id": "rutiinit/13",
@@ -8158,7 +8858,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/14",
@@ -8170,7 +8871,8 @@
   "luokka": "A",
   "paino": 1,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/15",
@@ -8182,7 +8884,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": "variantit.kiertoaika.tilanne"
+  "myos": "variantit.kiertoaika.tilanne",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/16",
@@ -8194,7 +8897,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 1,
-  "myos": ""
+  "myos": "",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/17",
@@ -8206,7 +8910,8 @@
   "luokka": "A",
   "paino": 2,
   "k": 2,
-  "myos": "variantit.tuki2.tilanne"
+  "myos": "variantit.tuki2.tilanne",
+  "tila": "tehty"
  },
  {
   "id": "rutiinit/18",
@@ -8218,6 +8923,7 @@
   "luokka": "A",
   "paino": 2,
   "k": 3,
-  "myos": "variantit massa-b, massa-c"
+  "myos": "variantit massa-b, massa-c",
+  "tila": "tehty"
  }
 ]

@@ -66,7 +66,7 @@
 **Muunnokset:** $r = \dfrac{40\,\text{m}}{2} = 20\,\text{m}$. Lopuksi sekunnit muunnetaan minuuteiksi sijoittamalla $1\,\text{s} = \tfrac{1}{60}\,\text{min}$.
 **Sijoitus:** $T = \dfrac{2\pi \cdot 20\,\text{m}}{0{,}35\,\text{m/s}} = \dfrac{125{,}66\,\text{m}}{0{,}35\,\text{m/s}} = 359{,}0\,\text{s} = 359{,}0 \cdot \tfrac{1}{60}\,\text{min} = 5{,}98\,\text{min}$
 **Vastaus:** $6{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten vauhdissa $0{,}35\,\text{m/s}$ ja halkaisijassa $40\,\text{m}$.
-**Järkevyys:** Kehä on noin $126\,\text{m}$, ja gondoli kulkee sen noin kolmanneksen metrin sekuntivauhdilla, joten kierros vie noin $360\,\text{s}$. Maailmanpyörän kierros kestää tavallisesti muutamia minuutteja, joten tulos on uskottava.
+**Järkevyys:** Kehä on noin $126\,\text{m}$, ja gondoli kulkee noin kolmasosametrin sekunnissa, joten kierros vie noin $360\,\text{s}$. Maailmanpyörän kierros kestää tavallisesti muutamia minuutteja, joten tulos on uskottava.
 
 ## fy5-3-L2-03
 **Annettu:** etäisyys akselista $r = 9{,}5\,\text{cm}$, ratanopeus $v = 45\,\text{m/s}$
@@ -123,7 +123,7 @@
 **Periaate:** Nopeus on aina kappaleen liikkeen suuntainen. Ympyräradalla liikkeen suunta on joka hetki radan tangentin suunta eli kohtisuorassa sädettä vastaan. Kappale kiertää rataa, joten tangentin suunta kääntyy koko ajan, ja nopeus muuttuu, vaikka vauhti pysyy samana.
 **Mallivastaus:** Nopeus on radan tangentin suuntainen, koska kappale liikkuu joka hetki radan suuntaan. Nopeus ei osoita kohti keskipistettä: kappale pysyy samalla etäisyydellä keskipisteestä eikä siis liiku sitä kohti.
 
-Se ei osoita myöskään poispäin keskipisteestä, koska kappaleen etäisyys keskipisteestä ei kasva; narun katketessa kappale jatkaa tangentin suuntaan. Nopeuden suunta ei pysy kiinteänä, vaan se kääntyy kierroksen aikana kokonaisen kierroksen, vaikka vauhti on vakio.
+Se ei osoita myöskään poispäin keskipisteestä, koska kappaleen etäisyys keskipisteestä ei kasva; narun katketessa kappale jatkaa tangentin suuntaan. Nopeuden suunta ei pysy kiinteänä, vaan se kääntyy yhden kierroksen aikana täyden ympyrän verran, vaikka vauhti on vakio.
 
 ## fy5-3-L1-07
 **Annettu:** pyörimistaajuus $f = 3000\,\tfrac{1}{\text{min}}$
@@ -133,7 +133,7 @@ Se ei osoita myöskään poispäin keskipisteestä, koska kappaleen etäisyys ke
 **Muunnokset:** $f = 3000\,\tfrac{1}{\text{min}} = \dfrac{3000}{60\,\text{s}} = 50\,\tfrac{1}{\text{s}}$
 **Sijoitus:** $T = \dfrac{1}{50\,\tfrac{1}{\text{s}}} = 0{,}020\,\text{s}$
 **Vastaus:** $0{,}020\,\text{s}$, kaksi merkitsevää numeroa.
-**Järkevyys:** Kun yksi kierros kestää $0{,}020\,\text{s}$, kierroksia mahtuu sekunnissa $\dfrac{1\,\text{s}}{0{,}020\,\text{s}} = 50$, mikä on sama kuin muunnettu pyörimistaajuus. Moottorin ääni on nopeaa surinaa, joten kierros kestää murto-osan sekunnista.
+**Järkevyys:** Kun yksi kierros kestää $0{,}020\,\text{s}$, kierroksia mahtuu sekuntiin $\dfrac{1\,\text{s}}{0{,}020\,\text{s}} = 50$, mikä on sama kuin muunnettu pyörimistaajuus. Moottorin ääni on nopeaa surinaa, joten kierros kestää murto-osan sekunnista.
 
 ## fy5-3-L1-08
 **Annettu:** kärjen etäisyys akselista $r = 12\,\text{cm}$, kierrosaika $T = 1{,}0\,\text{h}$
@@ -167,7 +167,7 @@ Ratanopeus pysyy samana. Tarkistus: alussa $f_1 = \tfrac{16}{60\,\text{s}} \appr
 ## fy5-3-L2-05
 **Annettu:** kymmenen kierroksen ajat $t_{10}$: $41{,}2\,\text{s}$, $40{,}6\,\text{s}$, $41{,}8\,\text{s}$, $40{,}9\,\text{s}$ ja $41{,}5\,\text{s}$; istuimen etäisyys akselista $r = 2{,}1\,\text{m}$
 **Kysytty:** kierrosaika $T$ ja istuimen ratanopeus $v$; vastauslaatikkoon $v$ yksikössä $\text{m/s}$
-**Periaate:** Yhden kierroksen aika on vaikea mitata tarkasti, koska kellon käynnistys ja pysäytys sisältävät reaktioajan virheen. Kun mitataan kymmenen kierrosta kerralla, sama virhe jakautuu kymmenelle kierrokselle ja kierrosajan virhe on kymmenesosa. Mittausten keskiarvo tasoittaa satunnaista hajontaa. Kierrosaika on keskiarvoaika jaettuna kierrosten määrällä, ja ratanopeus lasketaan sen jälkeen kaavalla $v = \tfrac{2\pi r}{T}$.
+**Periaate:** Yhden kierroksen aika on vaikea mitata tarkasti, koska reaktioaika aiheuttaa virheen, kun kello käynnistetään ja pysäytetään. Kun mitataan kymmenen kierrosta kerralla, sama virhe jakautuu kymmenelle kierrokselle ja kierrosajan virhe on vain kymmenesosa siitä. Mittausten keskiarvo tasoittaa satunnaista hajontaa. Kierrosaika on keskiarvoaika jaettuna kierrosten määrällä, ja ratanopeus lasketaan sen jälkeen kaavalla $v = \tfrac{2\pi r}{T}$.
 **Kaava:** $t_{\text{ka}} = \dfrac{\text{mittausten summa}}{5}$, $\quad T = \dfrac{t_{\text{ka}}}{10}$, $\quad v = \dfrac{2\pi r}{T}$
 **Muunnokset:** Ei tarvita: aika on sekunteina ja etäisyys metreinä.
 **Sijoitus:** Mittausten summa on $206{,}0\,\text{s}$, joten
@@ -200,7 +200,7 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m}}{86\,160\,\tex
 \end{aligned}
 ```
 **Vastaus:** a) Ratanopeudet ovat $7{,}59\,\text{km/s}$, $3{,}87\,\text{km/s}$ ja geostationaariselle satelliitille $3{,}07\,\text{km/s}$, kolme merkitsevää numeroa kuten taulukon epätarkimmissa arvoissa (matala rata). b) Kauempana oleva satelliitti on hitaampi: radan säde kasvaa taulukossa ylhäältä alas, mutta ratanopeus pienenee. Vastauslaatikkoon tulee $3{,}07\,\text{km/s}$.
-**Järkevyys:** Geostationaarisen satelliitin kierrosaika $1436\,\text{min} = 23{,}9\,\text{h}$ on lähes vuorokausi, kuten pitääkin, kun satelliitti pysyy Maan pyörimisen mukana paikallaan taivaalla. Kehä on $$\begin{aligned} &2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$, ja $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$. Aineistossa kehä kasvaa kauempana, mutta kierrosaika kasvaa vielä enemmän: matalan radan kierros on noin $15$ kertaa lyhyempi kuin geostationaarisen, kun taas kehä on vain noin $6$ kertaa lyhyempi.
+**Järkevyys:** Geostationaarisen satelliitin kierrosaika $1436\,\text{min} = 23{,}9\,\text{h}$ on lähes vuorokausi, kuten pitääkin, kun satelliitti pysyy Maan pyörimisen mukana paikallaan taivaalla. Kehä on $$\begin{aligned} &2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$, ja $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$. Aineistossa kehä kasvaa kauempana, mutta kierrosaika kasvaa vielä enemmän: geostationaarisen radan kierrosaika on noin $15$-kertainen matalaan rataan verrattuna, kun taas kehä on vain noin $6$-kertainen.
 
 ## fy5-3-L2-07
 **Annettu:** renkaan halkaisija $d = 64\,\text{cm}$, pyörimistaajuus $f = 8{,}0\,\tfrac{1}{\text{s}}$; oppilaan tulos $32\,\text{m/s}$
@@ -251,7 +251,7 @@ Paikkojen ratanopeudet eroavat, koska kaikki tekevät kierroksen samassa ajassa 
 ## fy5-3-L3-05
 **Annettu:** ratanopeus $v = 1{,}2\,\text{m/s}$, uran alku $r_1 = 25\,\text{mm}$, uran loppu $r_2 = 58\,\text{mm}$, uran kierrosten väli $1{,}6\,\mu\text{m}$
 **Kysytty:** pyörimistaajuus uran alussa ja lopussa yksikössä $\tfrac{1}{\text{min}}$ sekä soittoaika $t$ minuutteina; vastauslaatikkoon soittoaika
-**Periaate:** Laser lukee uraa vakioratanopeudella, joten ratanopeus on sama joka säteellä. Ratanopeudelle pätee $v = 2\pi r f$, josta pyörimistaajuus on $f = \tfrac{v}{2\pi r}$: kun säde kasvaa, pyörimistaajuus pienenee. Uran kierrosten lukumäärä saadaan jakamalla uran säteen kasvu kierrosten välillä. Kun säde kasvaa tasaisesti, uran pituus on kierrosten lukumäärä kertaa keskimääräisen säteen ympyrän kehä. Vakiovauhdilla soittoaika on uran pituus jaettuna ratanopeudella.
+**Periaate:** Laser lukee uraa vakioratanopeudella, joten ratanopeus on sama joka säteellä. Ratanopeudelle pätee $v = 2\pi r f$, josta pyörimistaajuus on $f = \tfrac{v}{2\pi r}$: kun säde kasvaa, pyörimistaajuus pienenee. Uran kierrosten lukumäärä saadaan, kun säteen kasvu jaetaan vierekkäisten kierrosten välimatkalla. Kun säde kasvaa tasaisesti, uran pituus on kierrosten lukumäärä kertaa keskimääräisen säteen ympyrän kehä. Vakiovauhdilla soittoaika on uran pituus jaettuna ratanopeudella.
 **Kaava:** $$\begin{aligned} v &= 2\pi r f \\ f &= \dfrac{v}{2\pi r} \\ N &= \dfrac{r_2 - r_1}{\Delta r} \\ s &= N \cdot 2\pi r_{\text{ka}} \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Muunnokset:** $r_1 = 25\,\text{mm} = 0{,}025\,\text{m}$, $r_2 = 0{,}058\,\text{m}$ ja kierrosten väli $\Delta r = 1{,}6\,\mu\text{m} = 1{,}6 \cdot 10^{-6}\,\text{m} = 0{,}0016\,\text{mm}$. Pyörimistaajuus muunnetaan $\tfrac{1}{\text{s}}$:sta yksikköön $\tfrac{1}{\text{min}}$ kertomalla luvulla $60$.
 **Sijoitus:** Kohta a):
@@ -297,7 +297,7 @@ Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienenty
 **Kaava:** $v = \dfrac{2\pi r}{T}$
 **Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}1536\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
 **Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}1536\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
-**Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Maa kulkee vuodessa noin $940\cdot 10^{6}\,\text{km}$. Se on $30\,\text{km}$ joka sekunti, noin sata kertaa lentokoneen nopeus, ja juuri tämän suuruiseksi Maan ratanopeus tunnetaan.
 
 ## fy5-3-L2-08
@@ -311,7 +311,7 @@ Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienenty
 
 $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \cdot(1{,}80\,\text{m} - 0{,}60\,\text{m}) \\ &= 2{,}513\,\text{m/s}\end{aligned}$$
 **Vastaus:** $2{,}5\,\text{m/s}$, kaksi merkitsevää numeroa kuten pyörimistaajuudessa $20\,\tfrac{1}{\text{min}}$.
-**Järkevyys:** Erikseen $v_\text{B} = 3{,}77\,\text{m/s}$ ja $v_\text{A} = 1{,}26\,\text{m/s}$, ja erotus on $2{,}51\,\text{m/s}$. Piste $B$ on kolme kertaa kauempana keskipisteestä, joten sen ratanopeus on kolminkertainen.
+**Järkevyys:** Erikseen $v_\text{B} = 3{,}77\,\text{m/s}$ ja $v_\text{A} = 1{,}26\,\text{m/s}$, ja erotus on $2{,}51\,\text{m/s}$. Piste $B$ on kolme kertaa niin kaukana keskipisteestä, joten sen ratanopeus on kolminkertainen.
 
 ## fy5-3-L1-12
 **Kysytty:** päiväntasaajalla seisovan ihmisen ratanopeuden $v$ suuruusluokka.

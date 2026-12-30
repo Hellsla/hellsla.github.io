@@ -76,7 +76,7 @@
   {
    "id": "fy5-1-L1-07",
    "level": 1,
-   "text": "Oven kahvaan vedetään narulla $30\\,\\text{N}$:n voimalla niin, että naru kulkee oven tasossa saranoiden suuntaan eli vetää kahvaa kohti saranoita (naru on vaakasuora ja kiinnitetty kahvaan). Kahva on $0{,}80\\,\\text{m}$:n päässä saranoista. Mikä on narun voiman momentti saranoiden suhteen?",
+   "text": "Oven kahvasta vedetään narulla $30\\,\\text{N}$:n voimalla niin, että naru kulkee oven tasossa saranoiden suuntaan eli vetää kahvaa kohti saranoita (naru on vaakasuora ja kiinnitetty kahvaan). Kahva on $0{,}80\\,\\text{m}$:n päässä saranoista. Mikä on narun voiman momentti saranoiden suhteen?",
    "kind": [
     "concept"
    ],
@@ -85,7 +85,7 @@
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "$24\\,\\text{Nm}$, koska varsi on kahvan etäisyys saranoista, vaikka voiman suunta on oven suuntainen.",
+     "text": "$24\\,\\text{Nm}$, koska varsi on kahvan etäisyys saranoista, vaikka voima on oven suuntainen.",
      "feedback": "Varsi ei ole etäisyys otekohtaan vaan kiertoakselin kohtisuora etäisyys voiman vaikutussuorasta. Tässä vaikutussuora kulkee saranoiden kautta, joten varsi ei ole $0{,}80\\,\\text{m}$."
     },
     {

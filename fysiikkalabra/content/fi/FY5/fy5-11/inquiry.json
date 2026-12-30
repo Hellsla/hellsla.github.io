@@ -28,7 +28,7 @@
         {
           "text": "$20\\,\\text{m}$",
           "correct": true,
-          "feedback": "Oikein. Yhtälöstä $v = f\\lambda$ saadaan $\\lambda = \\tfrac{v}{f} = \\tfrac{5{,}0\\,\\text{m/s}}{0{,}25\\,\\text{Hz}} = 20\\,\\text{m}$ (luku *Aaltojen synty ja eteneminen*). Aallonpituutta tarvitaan tänään, kun aallon kokoa verrataan aukon leveyteen."
+          "feedback": "Oikein. Yhtälöstä $v = f\\lambda$ saadaan $\\lambda = \\tfrac{v}{f} = \\tfrac{5{,}0\\,\\text{m/s}}{0{,}25\\,\\text{Hz}} = 20\\,\\text{m}$ (luku *Aaltojen synty ja eteneminen*). Aallonpituutta tarvitaan tänään, kun sitä verrataan aukon leveyteen."
         },
         {
           "text": "Noin $1{,}3\\,\\text{m}$",
@@ -139,7 +139,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: tulokulma ja heijastuskulma",
-      "intro": "Testaa ennuste 1. Tilanne on aallot ja seinä. Muuta tulokulmaa $\\alpha$ ja kirjaa heijastuskulma ja heijastuneen säteen ja pinnan välinen kulma ainakin kahdella tulokulmalla. Kokeile myös tulokulmaa, jolla säde muodostaa pinnan kanssa $30^\\circ$:n kulman. Laita *Näytä alkeisaallot* päälle ja katso, mihin alkeisaaltojen sivuaja osuu.",
+      "intro": "Testaa ennuste 1. Tilanteena on *aallot ja seinä*. Muuta tulokulmaa $\\alpha$ ja kirjaa heijastuskulma ja heijastuneen säteen ja pinnan välinen kulma ainakin kahdella tulokulmalla. Kokeile myös tulokulmaa, jolla säde muodostaa pinnan kanssa $30^\\circ$:n kulman. Laita *Näytä alkeisaallot* päälle ja katso, mihin aallonharjaan alkeisaaltojen yhteinen sivuaja osuu.",
       "initial": {
         "tila": "seina",
         "lam": 2,
@@ -209,7 +209,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: raon leveys",
-      "intro": "Testaa ennuste 3. Tilanne on aallot ja rako, ja aallonpituus pysyy arvossa $2{,}0\\,\\text{cm}$. Kavenna rakoa ja kirjaa leviämiskulma ainakin kahdella leveydellä, esimerkiksi $8{,}0\\,\\text{cm}$, $4{,}0\\,\\text{cm}$, $2{,}0\\,\\text{cm}$ ja $1{,}0\\,\\text{cm}$. Katkoviivat näyttävät kulman $\\theta$, jonka sisällä aalto on voimakas kaukana raosta.",
+      "intro": "Testaa ennuste 3. Tilanteena on *aallot ja rako*, ja aallonpituus pysyy arvossa $2{,}0\\,\\text{cm}$. Kavenna rakoa ja kirjaa leviämiskulma ainakin kahdella leveydellä, esimerkiksi $8{,}0\\,\\text{cm}$, $4{,}0\\,\\text{cm}$, $2{,}0\\,\\text{cm}$ ja $1{,}0\\,\\text{cm}$. Katkoviivat näyttävät kulman $\\theta$, jonka sisällä aalto on voimakas kaukana raosta.",
       "initial": {
         "tila": "rako",
         "lam": 2,
@@ -384,7 +384,7 @@
           "feedback": "Tulokulma on normaalin ja säteen välinen terävä kulma, aina $0^\\circ$:n ja $90^\\circ$:n välillä. Vähennä pinnan ja säteen välinen kulma $90^\\circ$:sta, ei $180^\\circ$:sta."
         }
       ],
-      "solution": "**Annettu:** muurit kohtisuorassa toisiaan vastaan, tulokulma muurilla 1 $\\alpha_1 = 35^\\circ$\n\n**Kysytty:** tulokulma muurilla 2, $\\alpha_2$ asteina\n\n**Periaate:** Heijastuslain mukaan $\\beta_1 = \\alpha_1$, kun kulmat mitataan normaalista. Koska muurit ovat kohtisuorassa, muurin 1 normaali on muurin 2 suuntainen. Siksi heijastuneen säteen ja muurin 2 pinnan välinen kulma on $\\beta_1$, ja muurin 2 tulokulma on sen komplementtikulma.\n\n**Kaava:** $\\beta_1 = \\alpha_1$ ja $\\alpha_2 = 90^\\circ - \\beta_1$, joten $\\alpha_2 = 90^\\circ - \\alpha_1$\n\n**Muunnokset:** Ei tarvita: kulmat ovat asteina.\n\n**Sijoitus:** $\\alpha_2 = 90^\\circ - 35^\\circ = 55^\\circ$\n\n**Vastaus:** $55^\\circ$, kokonaisina asteina kuten lähtötieto $35^\\circ$.\n\n**Järkevyys:** Kulmat $\\alpha_1$ ja $\\alpha_2$ ovat yhteensä $90^\\circ$. Muurilta 2 aalto heijastuu kulmassa $55^\\circ$, ja kukin heijastus kääntää sädettä kulman $180^\\circ - 2\\alpha$, joten koko käännös on $(180^\\circ - 2 \\cdot 35^\\circ)$ $+ (180^\\circ - 2 \\cdot 55^\\circ)$ $= 110^\\circ + 70^\\circ$ $= 180^\\circ$: aalto palaa nurkasta tulosuuntaansa vastaan, kuten nurkkaheijastimessa kuuluu."
+      "solution": "**Annettu:** muurit kohtisuorassa toisiaan vastaan, tulokulma muurilla 1 $\\alpha_1 = 35^\\circ$\n\n**Kysytty:** tulokulma muurilla 2, $\\alpha_2$ asteina\n\n**Periaate:** Heijastuslain mukaan $\\beta_1 = \\alpha_1$, kun kulmat mitataan normaalista. Koska muurit ovat kohtisuorassa, muurin 1 normaali on muurin 2 suuntainen. Siksi heijastuneen säteen ja muurin 2 pinnan välinen kulma on $\\beta_1$, ja muurin 2 tulokulma on sen komplementtikulma.\n\n**Kaava:** $\\beta_1 = \\alpha_1$ ja $\\alpha_2 = 90^\\circ - \\beta_1$, joten $\\alpha_2 = 90^\\circ - \\alpha_1$\n\n**Muunnokset:** Ei tarvita: kulmat ovat asteina.\n\n**Sijoitus:** $\\alpha_2 = 90^\\circ - 35^\\circ = 55^\\circ$\n\n**Vastaus:** $55^\\circ$, kokonaisina asteina kuten lähtötieto $35^\\circ$.\n\n**Järkevyys:** Kulmat $\\alpha_1$ ja $\\alpha_2$ ovat yhteensä $90^\\circ$. Muurilta 2 aalto heijastuu kulmassa $55^\\circ$, ja kukin heijastus kääntää sädettä kulman $180^\\circ - 2\\alpha$, joten koko käännös on $(180^\\circ - 2 \\cdot 35^\\circ)$ $+ (180^\\circ - 2 \\cdot 55^\\circ)$ $= 110^\\circ + 70^\\circ$ $= 180^\\circ$: aalto palaa nurkasta takaisin tulosuuntaansa, kuten nurkkaheijastimessa kuuluukin."
     },
     {
       "id": "harjoitukset",
@@ -451,7 +451,7 @@
       "title": "3. Selitä Huygensin periaatteella",
       "optional": true,
       "prompt": "Selitä Huygensin periaatteen avulla, miksi tasoaalto leviää kapean raon takana puoliympyränä, mutta leveän raon kohdalla se jatkaa lähes suorana.",
-      "model": "Huygensin periaatteen mukaan aaltorintaman jokainen piste on alkeisaallon lähde, ja uusi rintama sivuaa alkeisaaltoja. Leveän raon kohdalla on monta lähdettä rinnakkain, ja niiden alkeisaaltojen sivuaja on suora, joten rintama jatkaa suorana. Vain reunimmaisten lähteiden alkeisaallot leviävät sivuille, joten rintama kaartuu reunoilta. Kun rako on alle noin puolet aallonpituudesta, lähteitä on kuin vain yksi, ja sen alkeisaalto leviää puoliympyränä koko alueelle raon taakse. Jo kun rako on suunnilleen aallonpituuden levyinen, leviäminen on suuri.",
+      "model": "Huygensin periaatteen mukaan aaltorintaman jokainen piste on alkeisaallon lähde, ja uusi rintama sivuaa alkeisaaltoja. Leveän raon kohdalla on monta lähdettä rinnakkain, ja niiden alkeisaaltojen sivuaja on suora, joten rintama jatkaa suorana. Vain reunimmaisten lähteiden alkeisaallot leviävät sivuille, joten rintama kaartuu reunoilta. Kun rako on alle noin puolet aallonpituudesta, rako toimii kuin yksi lähde, jonka alkeisaalto leviää puoliympyränä koko alueelle raon taakse. Jo kun rako on suunnilleen aallonpituuden levyinen, leviäminen on suuri.",
       "criteria": [
         "Kerroin, että Huygensin periaatteessa rintaman jokainen piste on alkeisaallon lähde ja uusi rintama sivuaa alkeisaaltoja.",
         "Selitin, miksi leveän raon kohdalla sivuaja on suora ja vain reunat kaartuvat.",

@@ -12,7 +12,7 @@ Painot ovat pystysuoria ja akseli vaakasuora, joten varsi on painon vaakasuora e
 **Muunnokset:** $1\,\text{t} = 1000\,\text{kg}$, joten $m_\text{p} = 4000\,\text{kg}$ ja $m_\text{v} = 9000\,\text{kg}$.
 **Sijoitus:** $r = \dfrac{9000\,\text{kg} \cdot 10\,\text{m} - 4000\,\text{kg} \cdot 12\,\text{m}}{2000\,\text{kg}} = \dfrac{42\,000\,\text{kg}\cdot\text{m}}{2000\,\text{kg}} = 21\,\text{m}$
 **Vastaus:** $r \approx 21\,\text{m}$, kaksi merkitsevää numeroa kuten etäisyyksissä ja massoissa.
-**Järkevyys:** Vastapainon momentti on noin kaksinkertainen puomin momenttiin verrattuna, joten kuorman on korvattava erotus. Kevyt kuorma joutuu kauas, ja kohta on puomin $40\,\text{m}$:n pituuden sisällä.
+**Järkevyys:** Vastapainon momentti on noin kaksinkertainen puomin momenttiin verrattuna, joten kuorman on korvattava erotus. Kevyt kuorma on siksi vietävä kauas tornista. Laskettu etäisyys on pienempi kuin vaunun suurin etäisyys $40\,\text{m}$, joten kohta on mahdollinen.
 
 ### b)
 **Annettu:** a-kohdan tiedot, vaunu puomin kärjessä $r_\text{max} = 40\,\text{m}$, sallittu kokonaismomentti $M_\text{max} = 600\,\text{kNm}$ ja $g = 9{,}81\,\text{m/s}^2$
@@ -85,7 +85,7 @@ Pystysuunnassa kuorma ei kiihdy, joten jännitysvoiman pystykomponentti on yhtä
 
 Mallikuvassa vaijerin kulma on piirretty paljon suuremmaksi kuin tehtävässä, jotta nuolet erottuvat.
 
-*Kuljettajan selitys.* Todellista keskipakoisvoimaa ei ole: mikään kappale ei vedä kuormaa ulospäin, eikä voimakuviossa ole ulospäin osoittavaa voimaa. Kun puomi lähtee kääntymään, kuorma pyrkii hitautensa vuoksi jatkamaan suoraan eteenpäin. Siksi se jää ympyrän ulkoreunalle ja vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti riittää kääntämään kuorman liikkeen ympyräradalle.
+*Kuljettajan selitys.* Todellista keskipakoisvoimaa ei ole: mikään kappale ei vedä kuormaa ulospäin, eikä voimakuviossa ole ulospäin osoittavaa voimaa. Kun puomi lähtee kääntymään, kuorma pyrkii hitautensa vuoksi jatkamaan suoraan eteenpäin. Siksi se ajautuu vaunun ympyräradan ulkopuolelle ja vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti riittää kääntämään kuorman liikkeen ympyräradalle.
 
 Kuorma ei siis heity ulospäin. Se pyrkii jatkamaan suoraan ja poikkeaa vaunun ympyräradalta vain sen verran, että vaijeri voi kääntää sitä.
 
@@ -115,7 +115,7 @@ Tasaisella kääntämisellä ei siis ole nostotyössä juuri merkitystä. Äkill
 - b-kohdassa raja tulkitaan niin, että kokonaismomentin pitää olla nolla, jolloin kärjen kuormaksi saadaan vain $42\,000\,\text{kg}\cdot\text{m} : 40\,\text{m} \approx 1{,}1\,\text{t}$.
 - c-kohdassa tarkistetaan vain kuormattu nosturi eikä huomata, että raja koskee myös tyhjää nosturia.
 - Voimakuvioon piirretään ulospäin osoittava keskipakoisvoima tai normaalikiihtyvyys voimana.
-- e-kohdassa käytetään kierrosajan sijaan kierrostaajuutta väärin tai lasketaan kulma vaijerin pituuden avulla, vaikka se ei vaikuta kulmaan.
+- e-kohdassa sijoitetaan kierrosajan paikalle kierrostaajuus tai lasketaan kulma vaijerin pituuden avulla, vaikka se ei vaikuta kulmaan.
 
 ## fy5-s2
 
@@ -228,12 +228,12 @@ Rata on siis Jupiterin pyörimiseen synkronoitu päiväntasaajan ympyrärata. Lu
 **Periaate:** Ratanopeus saadaan ehdosta, että gravitaatio on kuun ympyräliikkeen keskeisvoima: $\gamma\dfrac{Mm}{r^2} = m\dfrac{v^2}{r}$, missä $m$ on kuun massa.
 **Mallivastaus:** *Väite.* On totta, että massiivisempaan kuuhun kohdistuu samalla etäisyydellä suurempi gravitaatiovoima, koska voima on verrannollinen kuun massaan $m$. Massiivisempi kuu tarvitsee kuitenkin samassa suhteessa suuremman keskeisvoiman pysyäkseen samalla ympyräradalla, koska tarvittava voima $m\tfrac{v^2}{r}$ on myös verrannollinen massaan.
 
-Kuun massa supistuu yhtälöstä, ja jäljelle jää $v^2 = \dfrac{\gamma M}{r}$: ratanopeus riippuu vain Jupiterin massasta $M$ ja radan säteestä. Ion radalla Ganymedes kiertäisi siis samalla nopeudella ja samassa ajassa kuin Io. Väite ei pidä paikkaansa. Saman näkee a-kohdan kuvaajasta: hyvin eri massaiset kuut ovat samalla suoralla.
+Kuun massa supistuu yhtälöstä, ja jäljelle jää $v^2 = \dfrac{\gamma M}{r}$: ratanopeus riippuu vain Jupiterin massasta $M$ ja radan säteestä. Ion radalla Ganymedes kiertäisi siis samalla nopeudella ja samassa ajassa kuin Io. Väite ei pidä paikkaansa. Saman näkee a-kohdan kuvaajasta: massaltaan hyvin erilaiset kuut ovat samalla suoralla.
 
 *Oletukset.* b-kohdan tulos edellyttää, että
 - kuiden radat ovat ympyröitä, joiden keskipiste on Jupiterin keskipiste; todellisuudessa Jupiter ja kuu kiertävät yhteistä massakeskipistettä, mutta kuiden massat ovat niin pieniä Jupiterin massaan verrattuna, että ero on merkityksetön
 - kuuhun vaikuttaa vain Jupiterin gravitaatio; muiden kuiden ja Auringon vetovoimat ovat siihen verrattuna pieniä
-- Jupiterin massa vetää kuin se olisi keskipisteeseen keskittynyt, mikä pätee pallosymmetriselle kappaleelle hyvin.
+- Jupiter vetää kuuta niin kuin sen koko massa olisi keskipisteessä, mikä pätee pallosymmetriselle kappaleelle hyvin.
 
 ### Hyväksytään myös
 - a-kohdassa kuvaajan voi piirtää myös suureista $r^3$ ja $T^2$, koska mallista seuraa $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; silloin b-kohdassa $M = \dfrac{4\pi^2}{\gamma k}$. Pisteet kasautuvat silloin origon lähelle, joten kulmakerroin kannattaa lukea Kalliston pisteen läheltä. Täyttää rastit *Kirjoitin ehdon $\gamma\tfrac{Mm}{r^2} = m\tfrac{v^2}{r}$, johdin…* (a), *Sijoitin lukuarvot yksiköineen ja laskin…* (a), *Merkitsin kuvaajan kummallekin akselille…* (a), *Merkitsin jokaisen mittauksen omaksi…* (a) ja *Piirsin pisteisiin sopivan suoran…* (a).
@@ -251,7 +251,7 @@ Kuun massa supistuu yhtälöstä, ja jäljelle jää $v^2 = \dfrac{\gamma M}{r}$
 
 ### a)
 **Kysytty:** värähtelymittausten kuvaaja, jonka pisteisiin sopii suora, ja siihen sovitettu malli
-**Kuvaaja:** Jousen ja punnuksen jaksonaika on $T = 2\pi\sqrt{\dfrac{m}{k}}$. Kun yhtälö korotetaan toiseen, saadaan $T^2 = \dfrac{4\pi^2}{k}\,m$: jaksonajan neliö on verrannollinen massaan. Siksi pisteet piirretään $(m, T^2)$-koordinaatistoon. Jaksonaika on kymmenesosa mitatusta ajasta, esimerkiksi $T = 4{,}74\,\text{s} : 10 = 0{,}474\,\text{s}$ ja $T^2 = 0{,}2247\,\text{s}^2$.
+**Kuvaaja:** Jousen ja punnuksen jaksonaika on $T = 2\pi\sqrt{\dfrac{m}{k}}$. Kun yhtälön molemmat puolet korotetaan toiseen potenssiin, saadaan $T^2 = \dfrac{4\pi^2}{k}\,m$: jaksonajan neliö on verrannollinen massaan. Siksi pisteet piirretään $(m, T^2)$-koordinaatistoon. Jaksonaika on kymmenesosa mitatusta ajasta, esimerkiksi $T = 4{,}74\,\text{s} : 10 = 0{,}474\,\text{s}$ ja $T^2 = 0{,}2247\,\text{s}^2$.
 
 | $m\ (\text{kg})$ | $T\ (\text{s})$ | $T^2\ (\text{s}^2)$ |
 |---|---|---|
@@ -342,7 +342,7 @@ Kun suoraa jatketaan pystyakselille, se leikkaa sen noin kohdassa $0{,}028\,\tex
 ### c)
 **Kysytty:** mistä suoran poikkeama origosta voi johtua ja kuinka luotettava b-kohdan jousivakio on
 **Periaate:** Satunnainen virhe hajottaa pisteitä suoran molemmin puolin. Systemaattinen virhe tai mallin puute siirtää tuloksia samaan suuntaan. Tulos on luotettava, kun eri menetelmät antavat saman arvon epävarmuuksien rajoissa.
-**Mallivastaus:** *Epävarmuus.* Käsiajanotossa reaktioajan epävarmuus on noin $0{,}2\,\text{s}$. Kymmenen jakson ajasta se on jaksonajassa vain $0{,}02\,\text{s}$, mikä on syy mitata kymmenen jaksoa.
+**Mallivastaus:** *Epävarmuus.* Käsiajanotossa reaktioajan epävarmuus on noin $0{,}2\,\text{s}$. Kun kymmenen jakson aika jaetaan kymmenellä, jaksonajan epävarmuudeksi jää vain $0{,}02\,\text{s}$. Siksi mitataan kymmenen jaksoa.
 
 Pisteet poikkeavat suorasta enintään noin $0{,}005\,\text{s}^2$, joten satunnainen vaihtelu on pieni eikä selitä pystyakselin leikkauskohtaa $0{,}028\,\text{s}^2$.
 
@@ -431,7 +431,7 @@ Intensiteettitason muutos saadaan intensiteettien suhteesta. Vertailuaika, jossa
 **Järkevyys:** Taso $94\,\text{dB}$ on samaa luokkaa kuin ruohonleikkurin melu käyttäjän korvalla, jolloin suositellaan kuulonsuojaimia. Pistelähdemallissa urkujen ääniteho olisi $P = I \cdot 4\pi r^2 \approx 0{,}13\,\text{W}$, mikä on soittimelle uskottava.
 
 ### e)
-**Kysytty:** d-kohdan mallin oletusten arvio, todellisen altistuksen suunta ja luotettava tapa selvittää se
+**Kysytty:** d-kohdan mallin oletusten arvio, onko todellinen altistus arviota suurempi vai pienempi, ja luotettava tapa selvittää se
 **Periaate:** Pistelähdemalli olettaa, että ääni lähtee yhdestä pisteestä ja etenee esteettä ilman heijastuksia. Jokaisen oletuksen kohdalla mietitään, olisiko taso urkurin kohdalla todellisuudessa suurempi vai pienempi kuin malli antaa.
 **Mallivastaus:** *Urut eivät ole pistelähde.* Pillit ovat metrien levyisellä ja korkuisella alueella, ja urkurin etäisyys useimmista pilleistä on paljon yli $2\,\text{m}$.
 

@@ -55,7 +55,7 @@
         "after": "koe-1",
         "min": 3
       },
-      "prompt": "Nyt tilanne on toinen kuin alun kadunvarressa: seisot itse tien linjalla, kuten simulaation kuulija A, et tien sivussa. Ambulanssi ajaa tasaisella nopeudella suoraan sinua kohti sireeni soiden. Miten kuulemasi taajuus muuttuu lähestymisen aikana, ennen kuin auto saavuttaa sinut?",
+      "prompt": "Nyt tilanne on toinen kuin alussa kadun varressa: et seiso tien sivussa vaan suoraan auton ajolinjalla, kuten simulaation kuulija A. Ambulanssi ajaa tasaisella nopeudella suoraan sinua kohti sireeni soiden. Miten kuulemasi taajuus muuttuu lähestymisen aikana, ennen kuin auto saavuttaa sinut?",
       "choices": [
         {
           "text": "Taajuus pysyy koko lähestymisen ajan samana ja on suurempi kuin sireenin oma taajuus.",
@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lähde liikkuu",
-      "intro": "Testaa ennuste 1. Kaiuttimen taajuus on $400\\,\\text{Hz}$, ja kaiutin liikkuu kohti kuulijaa A ja poispäin kuulijasta B. Muuta vain lähteen nopeutta ja kirjaa nopeudet $0\\,\\text{m/s}$, $34\\,\\text{m/s}$ ja $102\\,\\text{m/s}$ (jokainen on pakollinen rivi, koska ennusteiden palaute käyttää niitä). Seuraa myös, muuttuuko $f_\\text{A}$, kun kaiutin kulkee kuvassa yhä lähemmäs kuulijaa A.",
+      "intro": "Testaa ennuste 1. Kaiuttimen taajuus on $400\\,\\text{Hz}$, ja kaiutin liikkuu kohti kuulijaa A ja poispäin kuulijasta B. Muuta vain lähteen nopeutta ja kirjaa nopeudet $0\\,\\text{m/s}$, $34\\,\\text{m/s}$ ja $102\\,\\text{m/s}$ (tarvitset kaikki kolme riviä, kun luet ennusteiden palautteen). Seuraa myös, muuttuuko $f_\\text{A}$, kun kaiutin kulkee kuvassa yhä lähemmäs kuulijaa A.",
       "initial": {
         "tila": "lahde",
         "f0": 400,
@@ -159,7 +159,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kuulijat liikkuvat",
-      "intro": "Testaa ennuste 2. Kaiutin on nyt paikallaan ja soittaa taas $400\\,\\text{Hz}$:n ääntä. Kuulija A liikkuu kohti kaiutinta ja kuulija B poispäin siitä. Muuta vain kuulijoiden nopeutta ja kirjaa samat nopeudet $0\\,\\text{m/s}$, $34\\,\\text{m/s}$ ja $102\\,\\text{m/s}$ kuin kokeessa 1 (jokainen on pakollinen rivi). Vertaa taulukkoa kokeen 1 taulukkoon: kumpi muuttaa taajuutta enemmän, lähteen vai kuulijan liike? Muuttuuko aallonpituus?",
+      "intro": "Testaa ennuste 2. Kaiutin on nyt paikallaan ja soittaa taas $400\\,\\text{Hz}$:n ääntä. Kuulija A liikkuu kohti kaiutinta ja kuulija B poispäin siitä. Muuta vain kuulijoiden nopeutta ja kirjaa samat nopeudet $0\\,\\text{m/s}$, $34\\,\\text{m/s}$ ja $102\\,\\text{m/s}$ kuin kokeessa 1. Tarvitset kaikki kolme riviä. Vertaa taulukkoa kokeen 1 taulukkoon: kumpi muuttaa taajuutta enemmän, lähteen vai kuulijan liike? Muuttuuko aallonpituus?",
       "initial": {
         "tila": "kuulija",
         "f0": 400,
@@ -255,8 +255,8 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Tee itse FFT-kuvaaja",
-      "prompt": "Tee äänestä FFT-kuvaaja koulun mittausohjelmalla (esimerkiksi Graphical Analysis) ja mikrofonilla tai äänianturilla. Työvaiheet ovat ohjelmasta riippumatta samat:\n\n1. Kytke mikrofoni ja tarkista, että ohjelma näyttää paineen tai äänisignaalin ajan funktiona.\n2. Valitse suuri mittaustaajuus, esimerkiksi $20\\,000$ näytettä sekunnissa, ja lyhyt mittausaika, esimerkiksi $0{,}1\\,\\text{s}$. Mittaustaajuuden on oltava vähintään kaksi kertaa niin suuri kuin suurin taajuus, jonka haluat nähdä.\n3. Soita ääni lähellä mikrofonia: lyö äänirautaa, soita soittimella pitkä sävel tai laula vokaali. Aloita mittaus, kun ääni soi tasaisesti.\n4. Tarkista aikakuvaaja: siinä pitää näkyä jaksollinen käyrä, joka ei leikkaudu ylä- tai alareunasta.\n5. Valitse kuvaajan tyypiksi FFT. Lue piikkien taajuudet esimerkiksi tutkimistyökalulla.\n\nJos sinulla ei ole mikrofonia, käytä tätä keksittyä esimerkkiaineistoa: $440\\,\\text{Hz}$:n äänirauta, yksi piikki $440\\,\\text{Hz}$; sama sävel laulettuna, piikit $440$, $880$, $1320$ ja $1760\\,\\text{Hz}$, joiden voimakkuudet ovat suhteessa $1{,}0 : 0{,}6 : 0{,}4 : 0{,}2$. Muuten mittaa ainakin kaksi ääntä, esimerkiksi äänirauta ja oma äänesi samalla sävelellä. Kirjaa kummastakin perustaajuus ja muiden näkyvien piikkien taajuudet (enintään kolme). Ovatko ne perustaajuuden monikertoja? Miten spektrit eroavat, ja mitä ero kertoo sointiväristä?",
-      "model": "Esimerkiksi $440\\,\\text{Hz}$:n ääniraudan spektrissä on yksi selvä piikki noin $440\\,\\text{Hz}$:n kohdalla. Kun laulaja laulaa vokaalia a samalla sävelellä, spektrissä on piikit noin $440\\,\\text{Hz}$:n, $880\\,\\text{Hz}$:n, $1320\\,\\text{Hz}$:n ja $1760\\,\\text{Hz}$:n kohdalla eli perustaajuuden kokonaislukukerroilla. Äänenkorkeus on sama, koska perustaajuus on sama. Sointiväri on erilainen, koska laulussa on voimakkaita yläsäveliä ja ääniraudassa niitä ei juuri ole. Mitatut taajuudet poikkeavat muutaman hertsin: mittausajan $0{,}1\\,\\text{s}$ spektri erottelee taajuudet vain noin $\\tfrac{1}{0{,}1\\,\\text{s}} = 10\\,\\text{Hz}$:n välein.",
+      "prompt": "Tee äänestä FFT-kuvaaja koulun mittausohjelmalla (esimerkiksi Graphical Analysis) ja mikrofonilla tai äänianturilla. Työvaiheet ovat ohjelmasta riippumatta samat:\n\n1. Kytke mikrofoni ja tarkista, että ohjelma näyttää paineen tai äänisignaalin ajan funktiona.\n2. Valitse suuri mittaustaajuus, esimerkiksi $20\\,000$ näytettä sekunnissa, ja lyhyt mittausaika, esimerkiksi $0{,}1\\,\\text{s}$. Mittaustaajuuden on oltava vähintään kaksi kertaa niin suuri kuin suurin taajuus, jonka haluat nähdä.\n3. Soita ääni lähellä mikrofonia: lyö äänirautaa, soita soittimella pitkä sävel tai laula vokaali. Aloita mittaus, kun ääni soi tasaisesti.\n4. Tarkista aikakuvaaja: siinä pitää näkyä jaksollinen käyrä, joka ei leikkaudu ylä- tai alareunasta.\n5. Valitse kuvaajan tyypiksi FFT. Lue piikkien taajuudet esimerkiksi tutkimistyökalulla.\n\nMittaa ainakin kaksi ääntä, esimerkiksi ääniraudan ääni ja oma äänesi samalla sävelellä. Jos sinulla ei ole mikrofonia, käytä tätä keksittyä esimerkkiaineistoa: $440\\,\\text{Hz}$:n ääniraudan spektrissä on yksi piikki $440\\,\\text{Hz}$:n kohdalla. Samalla sävelellä lauletun äänen spektrissä on piikit $440$, $880$, $1320$ ja $1760\\,\\text{Hz}$:n kohdalla, ja niiden voimakkuudet ovat suhteessa $1{,}0 : 0{,}6 : 0{,}4 : 0{,}2$. Kirjaa kummastakin äänestä perustaajuus ja muiden näkyvien piikkien taajuudet (enintään kolme). Ovatko ne perustaajuuden monikertoja? Miten spektrit eroavat, ja mitä ero kertoo sointiväristä?",
+      "model": "Esimerkiksi $440\\,\\text{Hz}$:n ääniraudan spektrissä on yksi selvä piikki noin $440\\,\\text{Hz}$:n kohdalla. Kun laulaja laulaa vokaalia a samalla sävelellä, spektrissä on piikit noin $440\\,\\text{Hz}$:n, $880\\,\\text{Hz}$:n, $1320\\,\\text{Hz}$:n ja $1760\\,\\text{Hz}$:n kohdalla eli perustaajuuden kokonaislukukerroilla. Äänenkorkeus on sama, koska perustaajuus on sama. Sointiväri on erilainen, koska laulussa on voimakkaita yläsäveliä ja ääniraudassa niitä ei juuri ole. Mitatut taajuudet voivat poiketa todellisista muutaman hertsin: kun mittausaika on $0{,}1\\,\\text{s}$, spektri erottelee taajuudet vain noin $\\tfrac{1}{0{,}1\\,\\text{s}} = 10\\,\\text{Hz}$:n välein.",
       "criteria": [
         "Kirjasin kummastakin äänestä perustaajuuden ja muiden näkyvien piikkien taajuudet (enintään kolme).",
         "Tarkistin laskemalla, ovatko piikit perustaajuuden monikertoja.",
@@ -271,7 +271,7 @@
       "title": "Lue huojunta kuvaajasta",
       "source": "example",
       "figure": "fy5-14/huojunta-tehtava",
-      "text": "Kaksi äänirautaa soi yhtä aikaa, ja mikrofoni tallentaa niiden yhteisen äänen sekunnin ajan. Huojuntataajuus on se, kuinka monta kertaa sekunnissa ääni voimistuu. Värähtely on niin tiheää, että kuvaajassa se näkyy täytettynä alueena; alueen korkeus kertoo, kuinka voimakas ääni on kullakin hetkellä.",
+      "text": "Kaksi äänirautaa soi yhtä aikaa, ja mikrofoni tallentaa niiden yhteisen äänen sekunnin ajan. Huojuntataajuus kertoo, kuinka monta kertaa sekunnissa ääni voimistuu. Värähtely on niin tiheää, että kuvaajassa se näkyy täytettynä alueena; alueen korkeus kertoo, kuinka voimakas ääni on kullakin hetkellä.",
       "question": {
         "type": "numeric",
         "prompt": "Kuinka suuri on huojuntataajuus $f_\\text{H}$? Lue tarvittava aika kuvaajasta ja anna vastaus hertseinä.",
@@ -279,7 +279,7 @@
         "unit": "Hz",
         "tolerance": 0.05,
         "hints": [
-          "Voimakas hetki on kohta, jossa täytetty alue on korkeimmillaan. Millä hetkillä niitä on?",
+          "Ääni on voimakas, kun täytetty alue on korkeimmillaan. Millä hetkillä näin on?",
           "Kahden peräkkäisen voimakkaan hetken väli on huojunnan jaksonaika $T_\\text{H}$, ja $f_\\text{H} = \\tfrac{1}{T_\\text{H}}$.",
           "Voimakkaat hetket ovat $0\\,\\text{s}$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$ … eli $T_\\text{H} = 0{,}25\\,\\text{s}$."
         ],
@@ -293,7 +293,7 @@
             "feedback": "$0{,}25\\,\\text{s}$ on huojunnan jaksonaika $T_\\text{H}$. Huojuntataajuus on sen käänteisluku, $f_\\text{H} = \\tfrac{1}{T_\\text{H}}$."
           }
         ],
-        "solution": "**Annettu:** kuvaajasta voimakkaat hetket (täytetty alue korkeimmillaan) $t = 0$, $0{,}25$, $0{,}50$, $0{,}75$ ja $1{,}00\\,\\text{s}$\n\n**Kysytty:** huojuntataajuus $f_\\text{H}$ hertseinä\n\n**Periaate:** Kaksi lähes samantaajuista ääntä vahvistavat toisiaan, kun ne ovat samassa vaiheessa, ja heikentävät, kun ne ovat vastakkaisissa vaiheissa. Voimakkaiden hetkien väli on huojunnan jaksonaika $T_\\text{H}$, ja voimakkaita hetkiä on sekunnissa $f_\\text{H}$.\n\n**Kuvaajan lukeminen:** Täytetty alue on korkeimmillaan hetkillä $0\\,\\text{s}$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$, $0{,}75\\,\\text{s}$ ja $1{,}00\\,\\text{s}$. Sekunnissa on siis neljä väliä, ja kahden peräkkäisen voimakkaan hetken väli on $T_\\text{H} = 0{,}25\\,\\text{s}$.\n\n**Kaava:** $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$\n\n**Muunnokset:** Aika on jo sekunteina, joten taajuus tulee hertseinä ($\\tfrac{1}{\\text{s}} = \\text{Hz}$).\n\n**Sijoitus:** $f_\\text{H} = \\dfrac{1}{0{,}25\\,\\text{s}} = 4{,}0\\,\\text{Hz}$\n\n**Vastaus:** $4{,}0\\,\\text{Hz}$, kaksi merkitsevää numeroa kuten kuvaajasta luetussa ajassa $0{,}25\\,\\text{s}$.\n\n**Järkevyys:** Kuvaajassa on sekunnissa neljä kapenevaa kohtaa ja neljä väliä voimakkaiden hetkien välillä, mikä vastaa neljää huojahdusta sekunnissa. Jos toinen ääniraudoista on $440\\,\\text{Hz}$, toinen on $f_\\text{H} = |f_1 - f_2|$ mukaan joko $436\\,\\text{Hz}$ tai $444\\,\\text{Hz}$; ero on alle $10\\,\\text{Hz}$, joten huojunta kuuluu selvästi."
+        "solution": "**Annettu:** kuvaajasta voimakkaat hetket (täytetty alue korkeimmillaan) $t = 0$, $0{,}25$, $0{,}50$, $0{,}75$ ja $1{,}00\\,\\text{s}$\n\n**Kysytty:** huojuntataajuus $f_\\text{H}$ hertseinä\n\n**Periaate:** Kaksi lähes samantaajuista ääntä vahvistavat toisiaan, kun ne ovat samassa vaiheessa, ja heikentävät, kun ne ovat vastakkaisissa vaiheissa. Voimakkaiden hetkien väli on huojunnan jaksonaika $T_\\text{H}$, ja voimakkaita hetkiä on sekunnissa $f_\\text{H}$.\n\n**Kuvaajan lukeminen:** Täytetty alue on korkeimmillaan hetkillä $0\\,\\text{s}$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$, $0{,}75\\,\\text{s}$ ja $1{,}00\\,\\text{s}$. Sekunnissa on siis neljä väliä, ja kahden peräkkäisen voimakkaan hetken väli on $T_\\text{H} = 0{,}25\\,\\text{s}$.\n\n**Kaava:** $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$\n\n**Muunnokset:** Aika on jo sekunteina, joten taajuus tulee hertseinä ($\\tfrac{1}{\\text{s}} = \\text{Hz}$).\n\n**Sijoitus:** $f_\\text{H} = \\dfrac{1}{0{,}25\\,\\text{s}} = 4{,}0\\,\\text{Hz}$\n\n**Vastaus:** $4{,}0\\,\\text{Hz}$, kaksi merkitsevää numeroa kuten kuvaajasta luetussa ajassa $0{,}25\\,\\text{s}$.\n\n**Järkevyys:** Kuvaajassa on sekunnissa neljä kapenevaa kohtaa ja neljä väliä voimakkaiden hetkien välillä, mikä vastaa neljää huojahdusta sekunnissa. Jos toisen ääniraudan taajuus on $440\\,\\text{Hz}$, toisen taajuus on kaavan $f_\\text{H} = |f_1 - f_2|$ mukaan joko $436\\,\\text{Hz}$ tai $444\\,\\text{Hz}$; ero on alle $10\\,\\text{Hz}$, joten huojunta kuuluu selvästi."
       }
     },
     {
@@ -321,7 +321,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja Dopplerin kaavoihin. Miten ennusteen 1 tilanne (seisot auton linjalla) eroaa alun kadunvarresta, jossa taajuus liukuu? Palaa sitten alun kysymykseen: miksi sireeni kuulostaa madaltuvan juuri ohitushetkellä? Miksi kuljettajalle sireeni kuulostaa koko ajan samalta?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja Dopplerin ilmiön kaavoihin. Miten ennusteen 1 tilanne (seisot auton ajolinjalla) eroaa alun tilanteesta, jossa seisot kadun varressa ja taajuus muuttuu liukuvasti? Palaa sitten alun kysymykseen: miksi sireeni kuulostaa madaltuvan juuri ohitushetkellä? Miksi kuljettajalle sireeni kuulostaa koko ajan samalta?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -459,7 +459,7 @@
           "feedback": "Kerroit matkan kahdella kuten kaikumittauksessa. Tässä ääni ei palaa takaisin, vaan kulkee mikrofonien välin $1{,}20\\,\\text{m}$ vain kerran."
         }
       ],
-      "solution": "**Annettu:** mikrofonien etäisyys $d = 1{,}20\\,\\text{m}$, saapumisaikojen ero $\\Delta t = 3{,}50\\,\\text{ms}$\n\n**Kysytty:** äänen nopeus $v$ yksikössä m/s\n\n**Periaate:** Mikrofonit ovat samalla suoralla kaiuttimen kanssa, joten ääni kulkee kauempaan mikrofoniin saman matkan kuin lähempään ja lisäksi mikrofonien välin $d$. Aikaero $\\Delta t$ on siis aika, jossa ääni etenee matkan $d$ tasaisella nopeudella.\n\n**Kaava:** $d = v \\Delta t$, josta $v = \\dfrac{d}{\\Delta t}$\n\n**Muunnokset:** $3{,}50\\,\\text{ms} = 3{,}50 \\cdot 10^{-3}\\,\\text{s}$\n\n**Sijoitus:** $v = \\dfrac{1{,}20\\,\\text{m}}{3{,}50 \\cdot 10^{-3}\\,\\text{s}} = 342{,}86\\,\\text{m/s}$\n\n**Vastaus:** $343\\,\\text{m/s}$, kolme merkitsevää numeroa kuten etäisyydessä ja aikaerossa.\n\n**Järkevyys:** Tulos vastaa taulukon arvoa $343\\,\\text{m/s}$ ilmalle, jonka lämpötila on $20\\,{}^\\circ\\text{C}$, eli huoneenlämpöä. Jos aikaero olisi luettu $0{,}05\\,\\text{ms}$ väärin, tulos muuttuisi noin $5\\,\\text{m/s}$, joten aikaeron tarkka lukeminen ratkaisee mittauksen tarkkuuden."
+      "solution": "**Annettu:** mikrofonien etäisyys $d = 1{,}20\\,\\text{m}$, saapumisaikojen ero $\\Delta t = 3{,}50\\,\\text{ms}$\n\n**Kysytty:** äänen nopeus $v$ yksikössä m/s\n\n**Periaate:** Mikrofonit ovat samalla suoralla kaiuttimen kanssa, joten ääni kulkee kauempaan mikrofoniin saman matkan kuin lähempään ja lisäksi mikrofonien välin $d$. Aikaero $\\Delta t$ on siis aika, jossa ääni etenee matkan $d$ tasaisella nopeudella.\n\n**Kaava:** $d = v \\Delta t$, josta $v = \\dfrac{d}{\\Delta t}$\n\n**Muunnokset:** $3{,}50\\,\\text{ms} = 3{,}50 \\cdot 10^{-3}\\,\\text{s}$\n\n**Sijoitus:** $v = \\dfrac{1{,}20\\,\\text{m}}{3{,}50 \\cdot 10^{-3}\\,\\text{s}} = 342{,}86\\,\\text{m/s}$\n\n**Vastaus:** $343\\,\\text{m/s}$, kolme merkitsevää numeroa kuten etäisyydessä ja aikaerossa.\n\n**Järkevyys:** Tulos vastaa taulukon arvoa $343\\,\\text{m/s}$ huoneenlämpöiselle ilmalle ($20\\,{}^\\circ\\text{C}$). Jos aikaero olisi luettu $0{,}05\\,\\text{ms}$ väärin, tulos muuttuisi noin $5\\,\\text{m/s}$, joten aikaeron tarkka lukeminen ratkaisee mittauksen tarkkuuden."
     },
     {
       "id": "tarkistus-3",

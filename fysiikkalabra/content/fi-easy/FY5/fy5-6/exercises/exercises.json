@@ -64,7 +64,7 @@
           "feedback": "Gravitaatio ei ole heikentynyt paljon. Etäisyys Maan keskipisteestä kasvaa vain noin $6\\,\\%$. Siksi gravitaatiovoima on yhä noin $89\\,\\%$ maanpinnan arvosta. Astronautti leijuu, vaikka voima vaikuttaa."
         },
         {
-          "text": "Gravitaatiovoima ja asemaa ulospäin vetävä keskipakovoima ovat yhtä suuret ja kumoavat toisensa.",
+          "text": "Gravitaatiovoima ja asemaa ulospäin vetävä keskipakoisvoima ovat yhtä suuret ja kumoavat toisensa.",
           "feedback": "Voimat eivät kumoa toisiaan. Satelliittiin vaikuttaa vain gravitaatiovoima. Se on ympyräliikkeen kokonaisvoima, ja se kääntää nopeuden suuntaa kohti Maata. Jos kokonaisvoima olisi nolla, kappale jatkaisi suoraan eteenpäin."
         },
         {

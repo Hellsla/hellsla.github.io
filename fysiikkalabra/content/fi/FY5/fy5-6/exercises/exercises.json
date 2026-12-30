@@ -64,7 +64,7 @@
           "feedback": "Gravitaatio ei ole heikentynyt kovin paljon: etäisyys Maan keskipisteestä kasvaa vain noin $6\\,\\%$, joten gravitaatiovoima on edelleen noin $89\\,\\%$ maanpinnan arvosta. Astronautti leijuu, vaikka voima vaikuttaa."
         },
         {
-          "text": "Gravitaatiovoima ja asemaa ulospäin vetävä keskipakovoima ovat yhtä suuret ja kumoavat toisensa.",
+          "text": "Gravitaatiovoima ja asemaa ulospäin vetävä keskipakoisvoima ovat yhtä suuret ja kumoavat toisensa.",
           "feedback": "Voimat eivät kumoa toisiaan. Satelliittiin vaikuttaa vain gravitaatiovoima, ja se on ympyräliikkeen kokonaisvoima, joka kääntää nopeuden suuntaa kohti Maata. Jos kokonaisvoima olisi nolla, kappale jatkaisi suoraviivaisesti."
         },
         {
@@ -74,7 +74,7 @@
         },
         {
           "text": "Asema liikkuu niin nopeasti, että sen vauhti pitää astronautin ilmassa eikä gravitaatio vaikuta häneen.",
-          "feedback": "Gravitaatio vaikuttaa astronauttiin koko ajan. Suuri vauhti ei kumoa gravitaatiota vaan estää putoamasta Maahan: kappale putoaa kohti Maata, mutta sivuttaisvauhdin vuoksi Maan pinta kaartuu pois sen alta."
+          "feedback": "Gravitaatio vaikuttaa astronauttiin koko ajan. Suuri vauhti ei kumoa gravitaatiota vaan estää asemaa putoamasta Maahan: kappale putoaa kohti Maata, mutta sivuttaisvauhdin vuoksi Maan pinta kaartuu pois sen alta."
         }
       ]
     },
@@ -127,7 +127,7 @@
     {
       "id": "fy5-6-L1-10",
       "level": 1,
-      "text": "Kuvan vasemmalla puolella on Maan rata Auringon ympäri. Lue kuvasta Maan pienin ja suurin etäisyys Auringosta ja käytä niiden keskiarvoa ympyräradan säteenä. Auringon massa on $1{,}99 \\cdot 10^{30}\\,\\text{kg}$. Kuinka suuri on Maan kiihtyvyys ympyräradan mallilla? Anna vastaus yksikössä $\\text{mm/s}^2$.",
+      "text": "Kuvan vasemmalla puolella on Maan rata Auringon ympäri. Lue kuvasta Maan pienin ja suurin etäisyys Auringosta ja käytä niiden keskiarvoa ympyräradan säteenä. Auringon massa on $1{,}99 \\cdot 10^{30}\\,\\text{kg}$. Kuinka suuri Maan kiihtyvyys on ympyräradan mallin mukaan? Anna vastaus yksikössä $\\text{mm/s}^2$.",
       "figure": "fy5-6/radat",
       "answer": 5.93,
       "unit": "mm/s²",
@@ -151,7 +151,7 @@
     {
       "id": "fy5-6-L1-12",
       "level": 1,
-      "text": "Kuu kiertää Maata lähes ympyräradalla, jonka säde Maan keskipisteestä on $384\\,400\\,\\text{km}$. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$, Kuun massa $7{,}346 \\cdot 10^{22}\\,\\text{kg}$ ja $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Arvioi ensin päässä, minkä suuruusluokan gravitaatiovoimalla Maa vetää Kuuta puoleensa.",
+      "text": "Kuu kiertää Maata lähes ympyräradalla, jonka säde Maan keskipisteestä on $384\\,400\\,\\text{km}$. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$, Kuun massa $7{,}346 \\cdot 10^{22}\\,\\text{kg}$ ja $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Arvioi ensin päässä, mitä suuruusluokkaa on gravitaatiovoima, jolla Maa vetää Kuuta puoleensa.",
       "kind": [
         "model",
         "reasoning"
@@ -327,7 +327,7 @@
     {
       "id": "fy5-6-L2-08",
       "level": 2,
-      "text": "Kuvan oikealla puolella on Halleyn komeetan rata Auringon ympäri. Lue kuvasta komeetan pienin ja suurin etäisyys Auringosta. Kuinka monta kertaa suurempi olisi ympyräradan ratanopeus pienimmällä etäisyydellä kuin suurimmalla, jos kappale kiertäisi Aurinkoa ympyrärataa, jonka säde on kyseinen etäisyys?",
+      "text": "Kuvan oikealla puolella on Halleyn komeetan rata Auringon ympäri. Lue kuvasta komeetan pienin ja suurin etäisyys Auringosta. Ajattele kahta kappaletta, jotka kiertävät Aurinkoa ympyrärataa. Toisen radan säde on komeetan pienin etäisyys ja toisen radan säde komeetan suurin etäisyys. Kuinka moninkertainen lähempänä kiertävän kappaleen ratanopeus on kauempana kiertävän ratanopeuteen verrattuna?",
       "figure": "fy5-6/radat",
       "answer": 7.7,
       "unit": "",
@@ -373,7 +373,7 @@
     {
       "id": "fy5-6-L3-03",
       "level": 3,
-      "text": "Maa pyörähtää akselinsa ympäri kerran vuorokaudessa. Kuinka lyhyt Maan pyörähdysajan pitäisi olla, jotta päiväntasaajalla seisova ihminen olisi painoton? Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6371\\,\\text{km}$, ja Maan muoto oletetaan pallon muotoiseksi. Anna vastaus minuutteina.",
+      "text": "Maa pyörähtää akselinsa ympäri kerran vuorokaudessa. Kuinka lyhyt Maan pyörähdysajan pitäisi olla, jotta päiväntasaajalla seisova ihminen olisi painoton? Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6371\\,\\text{km}$, ja Maa oletetaan pallon muotoiseksi. Anna vastaus minuutteina.",
       "answer": 84.4,
       "unit": "min",
       "tolerance": 0.02,
@@ -427,7 +427,7 @@
     {
       "id": "fy5-6-L3-05",
       "level": 3,
-      "text": "Kaksi satelliittia, A ja B, kiertää Maata samassa tasossa ja samaan suuntaan lähes ympyräradoilla. Satelliitin A korkeus maanpinnasta on $400\\,\\text{km}$ ja satelliitin B $1000\\,\\text{km}$. Oletetaan, että ilmakehä ei jarruta satelliitteja ja että niiden massat ovat paljon pienempiä kuin Maan massa $5{,}97 \\cdot 10^{24}\\,\\text{kg}$. Maan säde on $6371\\,\\text{km}$.\n\nTietyllä hetkellä satelliitit ovat Maan keskipisteen kanssa samalla suoralla ja samalla puolella Maata.\n\na) Laske kummankin satelliitin kiertoaika.\n\nb) Kuinka kauan kuluu, ennen kuin satelliitit ovat ensimmäisen kerran uudelleen samalla suoralla Maan keskipisteen kanssa samalla puolella? Anna vastaus tunteina. Älä pyöristä välituloksia.\n\nc) Satelliittien massoja ei annettu. Perustele, miksi niitä ei tarvita.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Kaksi satelliittia, A ja B, kiertää Maata samassa tasossa ja samaan suuntaan lähes ympyräradoilla. Satelliitin A korkeus maanpinnasta on $400\\,\\text{km}$ ja satelliitin B $1000\\,\\text{km}$. Oletetaan, että ilmakehä ei jarruta satelliitteja ja että niiden massat ovat paljon pienempiä kuin Maan massa $5{,}97 \\cdot 10^{24}\\,\\text{kg}$. Maan säde on $6371\\,\\text{km}$.\n\nTietyllä hetkellä satelliitit ovat Maan keskipisteen kanssa samalla suoralla ja samalla puolella Maata.\n\na) Laske kummankin satelliitin kiertoaika.\n\nb) Kuinka kauan kuluu, ennen kuin satelliitit ovat seuraavan kerran samalla suoralla Maan keskipisteen kanssa ja samalla puolella Maata? Anna vastaus tunteina. Älä pyöristä välituloksia.\n\nc) Satelliittien massoja ei annettu. Perustele, miksi niitä ei tarvita.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "model",
         "reasoning"

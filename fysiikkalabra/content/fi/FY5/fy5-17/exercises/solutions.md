@@ -1,7 +1,7 @@
 ## fy5-17-L1-01
 **Annettu:** kaiun kulkuaika $t = 91{,}0\,\mu\text{s}$, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$
 **Kysytty:** sikiön pään pinnan syvyys $d$ senttimetreinä
-**Periaate:** Pulssi kulkee iholta sikiön pään pintaan ja kaikuna takaisin, joten kulkuaikana se etenee kaksi kertaa syvyyden. Nopeus oletetaan samaksi koko matkalla, kuten laite olettaa.
+**Periaate:** Pulssi kulkee iholta sikiön pään pintaan ja kaikuna takaisin, joten se etenee kulkuaikana matkan, joka on kaksi kertaa syvyys. Nopeus oletetaan samaksi koko matkalla, kuten laite olettaa.
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Muunnokset:** $91{,}0\,\mu\text{s} = 91{,}0 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $d = \dfrac{1540\,\text{m/s} \cdot 91{,}0 \cdot 10^{-6}\,\text{s}}{2} = 0{,}070\,07\,\text{m} = 7{,}007\,\text{cm}$
@@ -21,7 +21,7 @@
 ## fy5-17-L1-03
 **Annettu:** kaiun kulkuaika $t = 32{,}0\,\text{ms}$, äänen nopeus vedessä $v = 1480\,\text{m/s}$
 **Kysytty:** järven syvyys $d$ metreinä
-**Periaate:** Pulssi kulkee pintaan kiinnitetystä luotaimesta pohjaan ja kaikuna takaisin, joten kulkuaikana se etenee kaksi kertaa syvyyden. Äänen nopeus oletetaan samaksi koko vesipatsaassa.
+**Periaate:** Pulssi kulkee pintaan kiinnitetystä luotaimesta pohjaan ja kaikuna takaisin, joten se etenee kulkuaikana matkan, joka on kaksi kertaa syvyys. Äänen nopeus oletetaan samaksi koko vesipatsaassa.
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Muunnokset:** $32{,}0\,\text{ms} = 32{,}0 \cdot 10^{-3}\,\text{s} = 0{,}0320\,\text{s}$
 **Sijoitus:** $d = \dfrac{1480\,\text{m/s} \cdot 0{,}0320\,\text{s}}{2} = 23{,}68\,\text{m}$
@@ -31,12 +31,12 @@
 ## fy5-17-L1-04
 **Annettu:** kaiun kulkuaika $t = 15\,\text{ms}$, äänen nopeus ilmassa $v = 343\,\text{m/s}$; lepakko ja perhonen paikallaan
 **Kysytty:** etäisyys $d$ yöperhoseen metreinä
-**Periaate:** Äännähdys kulkee lepakosta perhoseen ja kaikuna takaisin, joten kulkuaikana ääni etenee kaksi kertaa etäisyyden. Koska kumpikaan ei liiku, matka on molempiin suuntiin sama.
+**Periaate:** Äännähdys kulkee lepakosta perhoseen ja kaikuna takaisin, joten ääni etenee kulkuaikana matkan, joka on kaksi kertaa etäisyys. Koska kumpikaan ei liiku, matka on molempiin suuntiin sama.
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Muunnokset:** $15\,\text{ms} = 15 \cdot 10^{-3}\,\text{s} = 0{,}015\,\text{s}$
 **Sijoitus:** $d = \dfrac{343\,\text{m/s} \cdot 0{,}015\,\text{s}}{2} = 2{,}5725\,\text{m}$
 **Vastaus:** $2{,}6\,\text{m}$, kaksi merkitsevää numeroa kuten kulkuajassa $15\,\text{ms}$.
-**Järkevyys:** Ääni kulkee ilmassa noin $0{,}34\,\text{m}$ millisekunnissa, joten $15\,\text{ms}$:ssa noin $5\,\text{m}$ edestakaisin. Muutaman metrin päässä oleva perhonen on lepakolle tyypillinen saalistusetäisyys.
+**Järkevyys:** Ääni kulkee ilmassa noin $0{,}34\,\text{m}$ millisekunnissa, joten $15\,\text{ms}$:ssa noin $5\,\text{m}$ edestakaisin. Muutama metri on lepakolle tyypillinen saalistusetäisyys.
 
 ## fy5-17-L1-05
 **Annettu:** veden syvyys $h = 50\,\text{m}$, $g = 9{,}81\,\text{m/s}^2$; aallonpituus paljon suurempi kuin syvyys
@@ -46,7 +46,7 @@
 **Muunnokset:** Syvyys on metreinä ja $g$ yksikössä $\text{m/s}^2$, joten muunnoksia ei tarvita: $\sqrt{\text{m/s}^2 \cdot \text{m}} = \text{m/s}$.
 **Sijoitus:** $v = \sqrt{9{,}81\,\text{m/s}^2 \cdot 50\,\text{m}} = \sqrt{490{,}5\,\text{m}^2/\text{s}^2} = 22{,}15\,\text{m/s}$
 **Vastaus:** $22\,\text{m/s}$, kaksi merkitsevää numeroa kuten syvyydessä $50\,\text{m}$.
-**Järkevyys:** Nopeus on noin $80\,\text{km/h}$, paljon vähemmän kuin valtamerellä, jossa tsunami etenee neljän kilometrin syvyydessä noin $198\,\text{m/s}$. Syvyys on $80$ kertaa pienempi, joten nopeuden pitäisi olla noin $\sqrt{80} \approx 9$ kertaa pienempi: $198\,\text{m/s} : 9 \approx 22\,\text{m/s}$.
+**Järkevyys:** Nopeus on noin $80\,\text{km/h}$, paljon vähemmän kuin valtamerellä, jossa tsunami etenee neljän kilometrin syvyydessä noin $198\,\text{m/s}$. Syvyys on $80$. osa syvän meren syvyydestä, joten syvän meren nopeus pitäisi jakaa noin luvulla $\sqrt{80} \approx 9$: $198\,\text{m/s} : 9 \approx 22\,\text{m/s}$.
 
 ## fy5-17-L2-01
 **Annettu:** seismogrammi kuvaajana, $v_\text{P} = 7{,}0\,\text{km/s}$, $v_\text{S} = 4{,}0\,\text{km/s}$
@@ -56,7 +56,7 @@
 **Kaava:** $$\begin{aligned} t_\text{P} &= \dfrac{d}{v_\text{P}} \\ t_\text{S} &= \dfrac{d}{v_\text{S}} \\ \Delta t &= t_\text{S} - t_\text{P} \\ &= \dfrac{d}{v_\text{S}} - \dfrac{d}{v_\text{P}} \\ &= d\,\dfrac{v_\text{P} - v_\text{S}}{v_\text{P} v_\text{S}} \\ d &= \dfrac{v_\text{P} v_\text{S}}{v_\text{P} - v_\text{S}}\,\Delta t \end{aligned}$$
 **Muunnokset:** Nopeudet ovat yksikössä km/s ja aika sekunteina, joten etäisyys tulee kilometreinä.
 **Sijoitus:** $d = \dfrac{7{,}0\,\text{km/s} \cdot 4{,}0\,\text{km/s}}{7{,}0\,\text{km/s} - 4{,}0\,\text{km/s}} \cdot 18\,\text{s} = 9{,}33\,\text{km/s} \cdot 18\,\text{s} = 168\,\text{km}$
-**Vastaus:** $168\,\text{km}$ (nopeuksien tarkkuus $7{,}0$ ja $4{,}0$ rajoittaisi kahteen merkitsevään numeroon, $170\,\text{km}$; annetaan $168\,\text{km}$ välituloksen kanssa).
+**Vastaus:** $168\,\text{km}$ (nopeudet $7{,}0$ ja $4{,}0$ kilometriä sekunnissa on annettu kahdella merkitsevällä numerolla, joten pyöristetty tulos on $170\,\text{km}$; $168\,\text{km}$ on pyöristämätön tulos).
 **Järkevyys:** P-aalto kulkee $168\,\text{km}$ ajassa $168\,\text{km} : 7{,}0\,\text{km/s} = 24\,\text{s}$ ja S-aalto ajassa $168\,\text{km} : 4{,}0\,\text{km/s} = 42\,\text{s}$; ero on $18\,\text{s}$, kuten kuvaajasta luettiin. Tallennus alkoi siis $12\,\text{s}$ järistyksen jälkeen.
 
 ## fy5-17-L2-02
@@ -72,7 +72,7 @@
 ## fy5-17-L2-03
 **Annettu:** suurin kuvaussyvyys $d = 20\,\text{cm}$, äänen nopeus $v = 1540\,\text{m/s}$
 **Kysytty:** pulssien suurin lähetystaajuus $n$ kilohertseinä
-**Periaate:** Uutta pulssia ei lähetetä, ennen kuin syvimmän kohdan kaiku on palannut. Ensin lasketaan, kuinka kauan kaiku kulkee $20\,\text{cm}$:n syvyyteen ja takaisin; yhden sekunnin aikana mahtuu enintään sekunti jaettuna tällä ajalla pulssia.
+**Periaate:** Uutta pulssia ei lähetetä, ennen kuin syvimmän kohdan kaiku on palannut. Ensin lasketaan, kuinka kauan kaiku kulkee $20\,\text{cm}$:n syvyyteen ja takaisin; yhteen sekuntiin mahtuvien pulssien enimmäismäärä saadaan, kun sekunti jaetaan tällä ajalla.
 
 <svg data-fig="fy5-17/pulssit"></svg>
 
@@ -157,7 +157,7 @@ Suhde on $\tfrac{d_\text{B}}{d_\text{A}} = \tfrac{24{,}0\,\text{s}}{8{,}0\,\text
 ## fy5-17-L1-08
 **Kysytty:** miksi suurinta mahdollista taajuutta ei käytetä aina ultraäänikuvauksessa
 **Periaate:** Taajuus ja aallonpituus liittyvät yhtälöllä $v = f\lambda$, joten suuri taajuus antaa lyhyen aallonpituuden ja tarkan kuvan. Kudos kuitenkin vaimentaa suuritaajuista ultraääntä nopeasti.
-**Mallivastaus:** Suuri taajuus vaimenee kudoksessa nopeasti, joten pulssi ei yletä syvälle ja syvältä tulevat kaiut olisivat liian heikkoja. Siksi syvälle kuvataan pienemmällä taajuudella, vaikka kuva on silloin karkeampi. Taajuus ei muuta äänen nopeutta kudoksessa, eikä suuri taajuus anna pitkää aallonpituutta. Heijastuvan osuuden määrää rajapinnan kahden aineen ero eikä taajuus.
+**Mallivastaus:** Suuritaajuinen ultraääni vaimenee kudoksessa nopeasti, joten pulssi ei yletä syvälle ja syvältä tulevat kaiut olisivat liian heikkoja. Siksi syvälle kuvataan pienemmällä taajuudella, vaikka kuva on silloin karkeampi. Taajuus ei muuta äänen nopeutta kudoksessa, eikä suuri taajuus anna pitkää aallonpituutta. Heijastuvan osuuden määrää rajapinnan kahden aineen ero eikä taajuus.
 
 ## fy5-17-L2-05
 **Annettu:** kaikupiikkien hetket $t_1 = 21{,}4\,\mu\text{s}$, $t_2 = 58{,}9\,\mu\text{s}$ ja $t_3 = 109{,}2\,\mu\text{s}$, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$
@@ -178,7 +178,7 @@ Suhde on $\tfrac{d_\text{B}}{d_\text{A}} = \tfrac{24{,}0\,\text{s}}{8{,}0\,\text
 **Muunnokset:** $L = 0{,}200$; $0{,}300$; $0{,}400$ ja $0{,}500\,\text{m}$; $t = 270 \cdot 10^{-6}\,\text{s}$ jne.
 **Sijoitus:** $v_1 = \dfrac{2 \cdot 0{,}200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481{,}5\,\text{m/s}$, $v_2 = 1474{,}2\,\text{m/s}$, $v_3 = 1481{,}5\,\text{m/s}$ ja $v_4 = 1477{,}1\,\text{m/s}$. Summa on $5914{,}3\,\text{m/s}$, joten $v_\text{ka} = 5914{,}3\,\text{m/s} : 4 = 1478{,}6\,\text{m/s}$.
 **Vastaus:** $1480\,\text{m/s}$, kolme merkitsevää numeroa kuten kulkuajoissa. Yksittäiset nopeudet poikkeavat keskiarvosta enintään $0{,}5\,\%$.
-**Järkevyys:** Luvun mukaan ääni etenee vedessä noin $1400\text{–}1500\,\text{m/s}$, ja tulos on tällä välillä. Pitkä etäisyys ja pitkä aika kasvavat samassa suhteessa, joten nopeus pysyy likimain samana kaikilla riveillä, kuten tasaisella nopeudella pitääkin.
+**Järkevyys:** Luvun mukaan ääni etenee vedessä noin $1400\text{–}1500\,\text{m/s}$, ja tulos on tällä välillä. Etäisyys ja kulkuaika kasvavat samassa suhteessa, joten nopeus pysyy likimain samana kaikilla riveillä, kuten tasaisella nopeudella pitääkin.
 
 ## fy5-17-L2-07
 **Kysytty:** mikä virhe opiskelijan ratkaisussa on
@@ -213,7 +213,7 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Sijoitus:** Nopeudet ovat $v_1 = \sqrt{9{,}81 \cdot 4000}\,\text{m/s} = 198{,}1\,\text{m/s}$, $v_2 = 99{,}05\,\text{m/s}$ ja $v_3 = 22{,}15\,\text{m/s}$. Kulkuajat ovat $t_1 = 300\,000\,\text{m} : 198{,}1\,\text{m/s} = 1514\,\text{s}$, $t_2 = 1010\,\text{s}$ ja $t_3 = 903\,\text{s}$. Summa on $3427\,\text{s}$, joten $t = 3427\,\text{s} : 60\,\text{s/min} = 57{,}1\,\text{min}$.
 **Vastaus:** $57\,\text{min}$, kaksi merkitsevää numeroa kuten syvyyksissä ja osuuksien pituuksissa.
 **Järkevyys:** Koko matka on $420\,\text{km}$, joten keskinopeus on $$420\,000\,\text{m} : 3427\,\text{s} = 123\,\text{m/s}$$. Se on pienimmän ($22\,\text{m/s}$) ja suurimman ($198\,\text{m/s}$) nopeuden välissä ja lähempänä suuria nopeuksia, koska pisin osuus on syvää vettä.
-**Perustelu b-kohtaan:** Osuus 3 on $15$ kertaa lyhyempi kuin osuus 1, mutta nopeus siellä on vain $22{,}15\,\text{m/s}$ eli noin $9$ kertaa pienempi kuin $198{,}1\,\text{m/s}$. Kulkuaika $903\,\text{s}$ on siksi $903\,\text{s} : 1514\,\text{s} = 0{,}60$ eli yli puolet osuuden 1 ajasta. Kaava käy viimeisellä osuudella, koska aallonpituus on yli $10\,\text{km}$ eli paljon suurempi kuin syvyys $50\,\text{m}$.
+**Perustelu b-kohtaan:** Osuuden 3 pituus on $15$. osa osuuden 1 pituudesta, mutta nopeus osuudella 3 on vain $22{,}15\,\text{m/s}$ eli noin $9$. osa nopeudesta $198{,}1\,\text{m/s}$. Kulkuaika $903\,\text{s}$ on siksi $903\,\text{s} : 1514\,\text{s} = 0{,}60$ eli yli puolet osuuden 1 ajasta. Kaava käy viimeisellä osuudella, koska aallonpituus on yli $10\,\text{km}$ eli paljon suurempi kuin syvyys $50\,\text{m}$.
 
 ## fy5-17-L1-09
 **Annettu:** taulukosta (MAFY-taulukko, Aaltoliike, Äänen nopeuksia eri väliaineissa, nesteet, vesi $0\,{}^\circ\text{C}$) äänen nopeus vedessä $v = 1402{,}4\,\text{m/s}$; kaiun kulkuaika $t = 20\,\text{ms}$
@@ -222,7 +222,7 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Muunnokset:** $20\,\text{ms} = 20 \cdot 10^{-3}\,\text{s} = 0{,}020\,\text{s}$.
 **Sijoitus:** $d = \dfrac{1402{,}4\,\text{m/s} \cdot 0{,}020\,\text{s}}{2} = 14{,}024\,\text{m}$
-**Vastaus:** $14\,\text{m}$, tarkemmin $14{,}0\,\text{m}$. Aika $20\,\text{ms}$ on sovittu tarkaksi, ja taulukon arvo antaa kolme merkitsevää numeroa; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $14\,\text{m}$, tarkemmin $14{,}0\,\text{m}$. Aikaa $20\,\text{ms}$ pidetään tarkkana, ja taulukon arvo antaa kolme merkitsevää numeroa; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Kaiun kulkema matka on $$1402{,}4\,\text{m/s} \cdot 0{,}020\,\text{s} = 28\,\text{m}$$, josta puolet on $14\,\text{m}$. Kudoksen arvolla $1540\,\text{m/s}$ tulos olisi $15{,}4\,\text{m}$, noin $10\,\%$ liikaa, joten väliaineen arvon käyttö on tärkeää.
 
 ## fy5-17-L2-09

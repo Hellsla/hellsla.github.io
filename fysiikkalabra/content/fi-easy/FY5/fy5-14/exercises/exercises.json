@@ -466,7 +466,7 @@
     {
       "id": "fy5-14-L3-05",
       "level": 3,
-      "text": "Kitaransoittaja näpäyttää $0{,}650\\,\\text{m}$ pitkää kieltä kahdella tavalla: kielen keskikohdasta ja aivan sillan läheltä. Äänet nauhoitetaan. FFT-spektreistä luetaan piikkien taajuudet ja suhteelliset amplitudit (esimerkkiaineisto). Kummassakin spektrissä perustaajuuden amplitudi on merkitty arvoksi $1{,}00$.\n\na) Mikä on kielen perustaajuus? Mitkä harmoniset puuttuvat lähes kokonaan, kun kieltä näpätään keskeltä?\n\nb) Laske aallon nopeus kielessä. Anna vastauslaatikkoon tämän kohdan tulos.\n\nc) Selitä, miksi osa harmonisista puuttuu keskeltä näpäytettäessä. Kerro myös, kummalla tavalla soitettu ääni kuulostaa kirkkaammalta ja miksi.",
+      "text": "Kitaransoittaja näppää $0{,}650\\,\\text{m}$ pitkää kieltä kahdella tavalla: kielen keskikohdasta ja aivan tallan läheltä. Äänet nauhoitetaan. FFT-spektreistä luetaan piikkien taajuudet ja suhteelliset amplitudit (esimerkkiaineisto). Kummassakin spektrissä perustaajuuden amplitudi on merkitty arvoksi $1{,}00$.\n\na) Mikä on kielen perustaajuus? Mitkä harmoniset puuttuvat lähes kokonaan, kun kieltä näpätään keskeltä?\n\nb) Laske aallon nopeus kielessä. Anna vastauslaatikkoon tämän kohdan tulos.\n\nc) Selitä, miksi osa harmonisista puuttuu keskeltä näpättäessä. Kerro myös, kummalla tavalla soitettu ääni kuulostaa kirkkaammalta ja miksi.",
       "kind": [
         "data",
         "model"
@@ -479,7 +479,7 @@
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Keskeltä",
-          "Sillan lähellä"
+          "Tallan lähellä"
         ],
         "rows": [
           [

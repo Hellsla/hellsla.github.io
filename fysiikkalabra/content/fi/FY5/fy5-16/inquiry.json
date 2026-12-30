@@ -28,7 +28,7 @@
       "choices": [
         {
           "text": "$180\\,\\text{dB}$, koska kahden tornin tasot lasketaan yhteen.",
-          "feedback": "Desibelit eivät summaudu suoraan, vaan intensiteetit summautuvat (luku *Intensiteetti ja desibeliasteikko*). Kaksi tornia kaksinkertaistaa intensiteetin, ja se nostaa tasoa vain noin $3\\,\\text{dB}$. Taso $180\\,\\text{dB}$ vastaisi noin miljardi kertaa suurempaa intensiteettiä."
+          "feedback": "Desibelit eivät summaudu suoraan, vaan intensiteetit summautuvat (luku *Intensiteetti ja desibeliasteikko*). Kaksi tornia kaksinkertaistaa intensiteetin, ja se nostaa tasoa vain noin $3\\,\\text{dB}$. Taso $180\\,\\text{dB}$ vastaisi noin miljardikertaista intensiteettiä."
         },
         {
           "text": "$93\\,\\text{dB}$, koska intensiteetti kaksinkertaistuu.",
@@ -53,7 +53,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-1",
-        "pending": "Palaute avautuu, kun Teoriatiivistelmän ensimmäinen osa on näkyvissä. Vertaa sitä ennen ennustettasi Tutki-vaiheen taulukkoon."
+        "pending": "Palaute avautuu, kun Teoriatiivistelmän ensimmäinen osa on näkyvissä. Vertaa ennustettasi sitä ennen Tutki-vaiheen taulukkoon."
       },
       "prompt": "Työmelun ylempi toiminta-arvo vastaa kahdeksan tunnin altistusta melutasolle $85\\,\\text{dB}$. Kuinka kauan suunnilleen kestää, että melutasossa $94\\,\\text{dB}$ korvaan kertyy sama äänienergian annos?",
       "choices": [
@@ -100,7 +100,7 @@
         },
         {
           "text": "Kuulokkeet vaimentavat melun kuten tavalliset kuulokkeet: kuvut ja pehmusteet estävät äänen pääsyn korvaan, ja elektroniikka vain säätää sitä.",
-          "feedback": "Kuvut ja pehmusteet vaimentavat lähinnä korkeita ääniä, eikä matalaa huminaa saada kuntoon ilman paksuja kupuja. Mikrofoni kuuntelee melua, ja elektroniikka tuottaa sille vastakkaisessa vaiheessa olevan äänen, joka kumoaa huminan interferenssillä."
+          "feedback": "Kuvut ja pehmusteet vaimentavat lähinnä korkeita ääniä, eikä matala humina vaimene kunnolla ilman paksuja kupuja. Mikrofoni kuuntelee melua, ja elektroniikka tuottaa sille vastakkaisessa vaiheessa olevan äänen, joka kumoaa huminan interferenssillä."
         },
         {
           "text": "Kuulokkeiden kaiutin värähtelee samassa tahdissa kuin melu, ja korva suojautuu voimistuneelta ääneltä.",
@@ -114,7 +114,7 @@
       "type": "interpret",
       "title": "Tutki 1: sama annos eri tasoilla",
       "source": "model",
-      "text": "Taulukossa on melutasoja $L$ ja niitä vastaavat päivittäiset ajat, jotka tuovat korvaan saman äänienergian kuin $8\\,\\text{h}$ tasolla $85\\,\\text{dB}$. Viimeinen sarake kertoo, montako kertaa suurempi intensiteetti on kuin tasolla $85\\,\\text{dB}$.\n\n| $L$ (dB) | aika | intensiteetti |\n|---|---|---|\n| $85$ | $8\\,\\text{h}$ | $1$-kertainen |\n| $88$ | $4\\,\\text{h}$ | $2$-kertainen |\n| $91$ | $2\\,\\text{h}$ | $4$-kertainen |\n| $94$ | $1\\,\\text{h}$ | $8$-kertainen |\n| $97$ | $30\\,\\text{min}$ | $16$-kertainen |\n\nTarkastele, miten aika muuttuu, kun taso kasvaa $3\\,\\text{dB}$, ja mitä intensiteetin ja ajan tulolle tapahtuu.",
+      "text": "Taulukossa on melutasoja $L$ ja niitä vastaavat päivittäiset ajat, jotka tuovat korvaan saman äänienergian kuin $8\\,\\text{h}$ tasolla $85\\,\\text{dB}$. Viimeinen sarake kertoo, kuinka moninkertainen intensiteetti on tasoon $85\\,\\text{dB}$ verrattuna.\n\n| $L$ (dB) | aika | intensiteetti |\n|---|---|---|\n| $85$ | $8\\,\\text{h}$ | $1$-kertainen |\n| $88$ | $4\\,\\text{h}$ | $2$-kertainen |\n| $91$ | $2\\,\\text{h}$ | $4$-kertainen |\n| $94$ | $1\\,\\text{h}$ | $8$-kertainen |\n| $97$ | $30\\,\\text{min}$ | $16$-kertainen |\n\nTarkastele, miten aika muuttuu, kun taso kasvaa $3\\,\\text{dB}$, ja mitä intensiteetin ja ajan tulolle tapahtuu.",
       "question": {
         "type": "numeric",
         "prompt": "Jatka taulukon sääntöä: kuinka monessa minuutissa sama annos kertyy tasolla $103\\,\\text{dB}$? Vastaa minuutteina.",
@@ -145,7 +145,7 @@
       "type": "interpret",
       "title": "Tutki 2: puhelimella mitattu taso",
       "source": "example",
-      "text": "Keksitty esimerkkiaineisto: opiskelijat mittasivat puhelimen äänitasosovelluksella tasaista kohinaa soittavan pienen kaiuttimen tasoa eri etäisyyksillä kahdessa paikassa: tyhjällä urheilukentällä ja tyhjässä luokassa, jonka seinät, katto ja lattia ovat kovia. Kaiuttimen asetukset olivat kummassakin paikassa samat.\n\n| etäisyys | kenttä | luokka |\n|---|---|---|\n| $1\\,\\text{m}$ | $82\\,\\text{dB}$ | $82\\,\\text{dB}$ |\n| $2\\,\\text{m}$ | $76\\,\\text{dB}$ | $78\\,\\text{dB}$ |\n| $4\\,\\text{m}$ | $70\\,\\text{dB}$ | $76\\,\\text{dB}$ |\n| $8\\,\\text{m}$ | $64\\,\\text{dB}$ | $75\\,\\text{dB}$ |\n\nKalibroimattoman puhelinsovelluksen lukema voi poiketa todellisesta tasosta useita desibelejä, mutta saman puhelimen lukemia samoilla asetuksilla voi verrata toisiinsa.",
+      "text": "Keksitty esimerkkiaineisto: opiskelijat mittasivat puhelimen äänitasosovelluksella pienen kaiuttimen äänen tasoa eri etäisyyksillä. Kaiutin soitti tasaista kohinaa. Mittaus tehtiin kahdessa paikassa: tyhjällä urheilukentällä ja tyhjässä luokassa, jonka seinät, katto ja lattia ovat kovia. Kaiuttimen asetukset olivat kummassakin paikassa samat.\n\n| etäisyys | kenttä | luokka |\n|---|---|---|\n| $1\\,\\text{m}$ | $82\\,\\text{dB}$ | $82\\,\\text{dB}$ |\n| $2\\,\\text{m}$ | $76\\,\\text{dB}$ | $78\\,\\text{dB}$ |\n| $4\\,\\text{m}$ | $70\\,\\text{dB}$ | $76\\,\\text{dB}$ |\n| $8\\,\\text{m}$ | $64\\,\\text{dB}$ | $75\\,\\text{dB}$ |\n\nKalibroimattoman puhelinsovelluksen lukema voi poiketa todellisesta tasosta useita desibelejä, mutta saman puhelimen lukemia samoilla asetuksilla voi verrata toisiinsa.",
       "question": {
         "type": "choice",
         "prompt": "Kentällä taso laskee $6\\,\\text{dB}$ aina, kun etäisyys kaksinkertaistuu, kuten pistemäiseltä lähteeltä odotetaan. Miksi luokassa taso laskee $1\\,\\text{m}$:stä $8\\,\\text{m}$:iin vain $7\\,\\text{dB}$?",
@@ -289,10 +289,10 @@
         },
         {
           "value": 16,
-          "feedback": "Vähensit tasoa $18\\,\\text{dB}$ eli kolmen kaksinkertaistumisen verran. Kun etäisyys kasvaa $1{,}0\\,\\text{m}$:stä $4{,}0\\,\\text{m}$:iin, se on vain kaksi kaksinkertaistumista, joten taso on $88\\,\\text{dB}$."
+          "feedback": "Vähensit tasoa $18\\,\\text{dB}$ eli kolmen kaksinkertaistumisen verran. Kun etäisyys kasvaa $1{,}0\\,\\text{m}$:stä $4{,}0\\,\\text{m}$:iin, etäisyys kaksinkertaistuu vain kahdesti, joten taso on $88\\,\\text{dB}$."
         }
       ],
-      "solution": "**Annettu:** $L_1 = 100\\,\\text{dB}$ etäisyydellä $r_1 = 1{,}0\\,\\text{m}$, avustajan etäisyys $r_2 = 4{,}0\\,\\text{m}$; vertailu $L_0 = 85\\,\\text{dB}$ ja $t_0 = 8\\,\\text{h}$; pistemäinen lähde avoimessa tilassa.\n\n**Kysytty:** avustajan päivittäinen vertailuaika $t_\\text{v}$ tunteina.\n\n**Periaate:** Avoimessa tilassa pistemäisen lähteen intensiteetti pienenee neljäsosaan aina, kun etäisyys kaksinkertaistuu, joten taso laskee $6\\,\\text{dB}$ (luku *Intensiteetti ja desibeliasteikko*). Avustajan tasosta saadaan vertailuaika annossäännöllä, jossa jokainen $3\\,\\text{dB}$ puolittaa ajan.\n\n**Kaava:** $L_2 = L_1 - k \\cdot 6\\,\\text{dB}$, missä $2^{\\,k} = \\dfrac{r_2}{r_1}$, ja $t_\\text{v} = \\dfrac{t_0}{2^{\\,n}}$, missä $n = \\dfrac{L_2 - L_0}{3\\,\\text{dB}}$\n\n**Muunnokset:** Ei tarvita: etäisyydet ovat metreinä, joten niiden suhde on yksikötön, ja aika saadaan suoraan tunteina.\n\n**Sijoitus:** $2^{\\,k} = 4{,}0\\,\\text{m} : 1{,}0\\,\\text{m} = 4$, joten $k = 2$ ja $L_2 = 100\\,\\text{dB} - 2 \\cdot 6\\,\\text{dB} = 88\\,\\text{dB}$. Sitten $n = \\dfrac{88\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 1$ ja $t_\\text{v} = \\dfrac{8\\,\\text{h}}{2^1} = 4{,}0\\,\\text{h}$\n\n**Vastaus:** $4{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten etäisyyksissä $1{,}0\\,\\text{m}$ ja $4{,}0\\,\\text{m}$.\n\n**Järkevyys:** Sirkkelin vieressä tasolla $100\\,\\text{dB}$ aika olisi vain $15\\,\\text{min}$. Avustajan kohdalla intensiteetti on $16$-kertaisesti pienempi, joten aika on $16 \\cdot 15\\,\\text{min} = 240\\,\\text{min} = 4\\,\\text{h}$. Työpäivä on kuitenkin pidempi, joten avustajankin kannattaa käyttää suojaimia."
+      "solution": "**Annettu:** $L_1 = 100\\,\\text{dB}$ etäisyydellä $r_1 = 1{,}0\\,\\text{m}$, avustajan etäisyys $r_2 = 4{,}0\\,\\text{m}$; vertailu $L_0 = 85\\,\\text{dB}$ ja $t_0 = 8\\,\\text{h}$; pistemäinen lähde avoimessa tilassa.\n\n**Kysytty:** avustajan päivittäinen vertailuaika $t_\\text{v}$ tunteina.\n\n**Periaate:** Avoimessa tilassa pistemäisen lähteen intensiteetti pienenee neljäsosaan aina, kun etäisyys kaksinkertaistuu, joten taso laskee $6\\,\\text{dB}$ (luku *Intensiteetti ja desibeliasteikko*). Avustajan tasosta saadaan vertailuaika annossäännöllä, jossa jokainen $3\\,\\text{dB}$ puolittaa ajan.\n\n**Kaava:** $L_2 = L_1 - k \\cdot 6\\,\\text{dB}$, missä $2^{\\,k} = \\dfrac{r_2}{r_1}$, ja $t_\\text{v} = \\dfrac{t_0}{2^{\\,n}}$, missä $n = \\dfrac{L_2 - L_0}{3\\,\\text{dB}}$\n\n**Muunnokset:** Ei tarvita: etäisyydet ovat metreinä, joten niiden suhde on yksikötön, ja aika saadaan suoraan tunteina.\n\n**Sijoitus:** $2^{\\,k} = 4{,}0\\,\\text{m} : 1{,}0\\,\\text{m} = 4$, joten $k = 2$ ja $L_2 = 100\\,\\text{dB} - 2 \\cdot 6\\,\\text{dB} = 88\\,\\text{dB}$. Sitten $n = \\dfrac{88\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 1$ ja $t_\\text{v} = \\dfrac{8\\,\\text{h}}{2^1} = 4{,}0\\,\\text{h}$\n\n**Vastaus:** $4{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten etäisyyksissä $1{,}0\\,\\text{m}$ ja $4{,}0\\,\\text{m}$.\n\n**Järkevyys:** Sirkkelin vieressä tasolla $100\\,\\text{dB}$ aika olisi vain $15\\,\\text{min}$. Avustajan kohdalla intensiteetti on vain $16$. osa, joten aika on $16 \\cdot 15\\,\\text{min} = 240\\,\\text{min} = 4\\,\\text{h}$. Työpäivä on kuitenkin pidempi, joten avustajankin kannattaa käyttää suojaimia."
     },
     {
       "id": "harjoitukset",
@@ -350,7 +350,7 @@
           "feedback": "Aika $4\\,\\text{h}$ vastaa tasoa $88\\,\\text{dB}$. Tulppien läpi korvaan pääsee $106\\,\\text{dB} - 15\\,\\text{dB} = 91\\,\\text{dB}$, joka on kaksi askelta toiminta-arvon yläpuolella."
         }
       ],
-      "solution": "**Annettu:** melutaso $L_\\text{m} = 106\\,\\text{dB}$, tulppien vaimennus $\\Delta L = 15\\,\\text{dB}$; vertailu $L_0 = 85\\,\\text{dB}$ ja $t_0 = 8\\,\\text{h}$.\n\n**Kysytty:** vertailuaika $t_\\text{v}$ tunteina.\n\n**Periaate:** Tulpat vähentävät korvaan pääsevää tasoa vaimennuksensa verran. Annos riippuu korvalle tulevasta tasosta, ja jokainen $3\\,\\text{dB}$ sen yli, mikä vastaa ylempää toiminta-arvoa, puolittaa vertailuajan.\n\n**Kaava:** $L = L_\\text{m} - \\Delta L$ ja $t_\\text{v} = \\dfrac{t_0}{2^{\\,n}}$, missä $n = \\dfrac{L - L_0}{3\\,\\text{dB}}$\n\n**Muunnokset:** Ei tarvita: tasot ovat desibeleinä ja aika saadaan tunteina.\n\n**Sijoitus:** $L = 106\\,\\text{dB} - 15\\,\\text{dB} = 91\\,\\text{dB}$, $n = \\dfrac{91\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 2$ ja $t_\\text{v} = \\dfrac{8\\,\\text{h}}{2^2} = 2{,}0\\,\\text{h}$\n\n**Vastaus:** $2{,}0\\,\\text{h}$. Tasot ovat kokonaisia desibelejä ja sääntö on arvio, joten kaksi merkitsevää numeroa riittää.\n\n**Järkevyys:** Ilman tulppia aika olisi $8\\,\\text{h} : 2^7 \\approx 0{,}063\\,\\text{h}$ eli noin $4\\,\\text{min}$. Vaimennus $15\\,\\text{dB}$ on viisi askelta, joten aika kasvaa $2^5 = 32$-kertaiseksi: $32 \\cdot 3{,}75\\,\\text{min} = 120\\,\\text{min} = 2\\,\\text{h}$."
+      "solution": "**Annettu:** melutaso $L_\\text{m} = 106\\,\\text{dB}$, tulppien vaimennus $\\Delta L = 15\\,\\text{dB}$; vertailu $L_0 = 85\\,\\text{dB}$ ja $t_0 = 8\\,\\text{h}$.\n\n**Kysytty:** vertailuaika $t_\\text{v}$ tunteina.\n\n**Periaate:** Tulpat vähentävät korvaan pääsevää tasoa vaimennuksensa verran. Annos riippuu korvalle tulevasta tasosta, ja jokainen $3\\,\\text{dB}$ ylemmän toiminta-arvon yli puolittaa vertailuajan.\n\n**Kaava:** $L = L_\\text{m} - \\Delta L$ ja $t_\\text{v} = \\dfrac{t_0}{2^{\\,n}}$, missä $n = \\dfrac{L - L_0}{3\\,\\text{dB}}$\n\n**Muunnokset:** Ei tarvita: tasot ovat desibeleinä ja aika saadaan tunteina.\n\n**Sijoitus:** $L = 106\\,\\text{dB} - 15\\,\\text{dB} = 91\\,\\text{dB}$, $n = \\dfrac{91\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 2$ ja $t_\\text{v} = \\dfrac{8\\,\\text{h}}{2^2} = 2{,}0\\,\\text{h}$\n\n**Vastaus:** $2{,}0\\,\\text{h}$. Tasot ovat kokonaisia desibelejä ja sääntö on arvio, joten kaksi merkitsevää numeroa riittää.\n\n**Järkevyys:** Ilman tulppia aika olisi $8\\,\\text{h} : 2^7 \\approx 0{,}063\\,\\text{h}$ eli noin $4\\,\\text{min}$. Vaimennus $15\\,\\text{dB}$ on viisi askelta, joten aika kasvaa $2^5 = 32$-kertaiseksi: $32 \\cdot 3{,}75\\,\\text{min} = 120\\,\\text{min} = 2\\,\\text{h}$."
     },
     {
       "id": "tarkistus-3",

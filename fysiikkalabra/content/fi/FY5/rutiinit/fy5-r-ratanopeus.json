@@ -14,7 +14,7 @@
     "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
     "**Sijoitus.** $v=\\dfrac{2\\pi\\cdot{{r}}\\,\\text{m}}{ {{T}}\\,\\text{s} }$",
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Kierroksen matka $2\\pi r$ on yli kuusinkertainen säteeseen nähden, ja $v\\,T$ antaa sen takaisin."
+    "**Järkevyys.** Tulo $v\\,T$ on yhden kierroksen matka $2\\pi r$, joka on yli kuusinkertainen säteeseen verrattuna."
    ]
   },
   "rumpu": {
@@ -37,6 +37,6 @@
   "ei-kaksipii": "Kierroksella kuljettu matka on kehän pituus $2\\pi r$, ei säde.",
   "kerrottu-ajalla": "Nopeus on matka jaettuna ajalla: kierrosaika tulee nimittäjään.",
   "halkaisija": "Kaavassa $2\\pi r f$ tarvitaan säde, joka on puolet halkaisijasta.",
-  "cm": "Muunna senttimetrit metreiksi ennen kuin annat nopeuden yksikössä $\\text{m/s}$."
+  "cm": "Muunna senttimetrit metreiksi, ennen kuin annat nopeuden yksikössä $\\text{m/s}$."
  }
 }

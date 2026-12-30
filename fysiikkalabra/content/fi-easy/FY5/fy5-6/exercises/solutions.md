@@ -151,7 +151,7 @@
 ## fy5-6-L1-06
 **Kysytty:** miksi astronautti leijuu avaruusasemalla, vaikka Maan gravitaatio vaikuttaa häneen.
 **Periaate:** Aseman korkeudella etäisyys Maan keskipisteestä on noin $6\,\%$ suurempi kuin maanpinnalla. Siksi gravitaatiovoima on yhä noin $89\,\%$ maanpinnan arvosta. Asema ja astronautti liikkuvat vain gravitaation vaikutuksesta samalla kiihtyvyydellä. Ne siis putoavat vapaasti. Painottomuus tarkoittaa, että tukivoimaa ei ole. Se ei tarkoita, että gravitaatiota ei ole.
-**Mallivastaus:** Astronautti ja asema putoavat vapaasti samalla kiihtyvyydellä. Siksi asema ei työnnä astronauttia tukivoimalla. Hän leijuu aseman sisällä, vaikka gravitaatiovoima vaikuttaa häneen. Vaihtoehto, jonka mukaan gravitaatio on korkeudella lähes olematon, on väärä. Voima on yhä noin $89\,\%$ maanpinnan arvosta. Keskipakovoima ei vaikuta astronauttiin, kun tarkastellaan liikettä paikallaan olevasta koordinaatistosta.
+**Mallivastaus:** Astronautti ja asema putoavat vapaasti samalla kiihtyvyydellä. Siksi asema ei työnnä astronauttia tukivoimalla. Hän leijuu aseman sisällä, vaikka gravitaatiovoima vaikuttaa häneen. Vaihtoehto, jonka mukaan gravitaatio on korkeudella lähes olematon, on väärä. Voima on yhä noin $89\,\%$ maanpinnan arvosta. Keskipakoisvoima ei vaikuta astronauttiin, kun tarkastellaan liikettä paikallaan olevasta koordinaatistosta.
 
 Sitä ei siis tarvita selitykseen. Gravitaatio on ainoa voima ja ympyräliikkeen kokonaisvoima, joten voimat eivät kumoa toisiaan. Vaihtoehto, jonka mukaan vauhti poistaa gravitaation vaikutuksen, on väärä. Suuri sivuttainen vauhti ei poista gravitaatiota. Se saa aseman putoamaan koko ajan Maan ohi.
 
