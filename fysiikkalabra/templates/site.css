@@ -1298,6 +1298,9 @@ nav.chapter-nav a{position:relative;justify-content:center}
 fieldset.choice[data-state="no"] .practice-hint,.numeric:has(output[data-state="no"]) .practice-hint{display:block}
 /* the exercise path (teacher 2026-10-29): which exercises are core, extra and challenging, said once and marked */
 .ex-path{max-width:calc(var(--measure) + 3rem);margin:0 0 1rem;font-size:var(--fs-ui);line-height:1.5;color:var(--ink-2)}
+.pr-chip{display:inline-block;padding:.05rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-tint);color:var(--ink);font:600 var(--fs-small)/1.6 var(--sans)}   /* what happened at the task (harjoittelu.js, work queue 115): words and a sign, not a colour alone */
+.pr-chip.pr-own{background:var(--accent-soft);border-color:var(--accent)}.pr-chip.pr-todo{background:transparent;border-style:dashed;border-color:var(--ink-2)}
+@media print{.pr-chip{display:none}}
 .ex-core{display:inline-block;margin:0 .5rem .25rem 0;padding:.05rem .55rem;border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent-deep);font-size:.8125rem;font-weight:700;vertical-align:.1em}
 .ex-core.ex-ext{background:transparent;border-style:dashed}
 /* Annetut tehtävät (teacher 2026-11-07, templates/tehty.js): an assigned exercise has a quiet green left edge and the tag
@@ -1352,7 +1355,25 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .sm-cell[data-level=a]{background:var(--sa-a);box-shadow:none}.sm-cell[data-level=b]{background:var(--sa-b);box-shadow:none}
 .sm-cell[data-level=c]{background:var(--sa-c);box-shadow:none}.sm-cell[data-level=d]{background:var(--sa-d);box-shadow:none}
 .sm-cell[data-level=x]{background:var(--sa-x);box-shadow:none}
-@media print{.ex-done,.ex-done-msg,.done-count,.my-progress,.my-selfmap{display:none!important}}
+/* the guidance trial (ohjaus.js): a chapter's column as one button, the goals under the grid, the practice results */
+.sm-grid .oh-col{z-index:1;align-self:stretch;min-width:0;margin:-1px;padding:0;background:none;border:2px solid transparent;border-radius:6px;cursor:pointer}
+.sm-grid .oh-col:hover,.sm-grid .oh-col[aria-expanded=true]{border-color:var(--accent-deep)}
+.oh-panel{margin:1rem 0 0}.oh-panel>h3{margin:0 0 .6rem}
+.oh-goal{margin:0 0 .5rem;border:1px solid var(--line);border-radius:var(--card-radius)}
+.oh-goal>summary{min-height:44px;padding:.6rem .8rem;cursor:pointer}
+.oh-body{padding:0 .8rem .2rem}.oh-body p{margin:0 0 .6rem}.oh-lbl{font-weight:700}.oh-rec{font-weight:600}
+.oh-links{display:flex;flex-wrap:wrap;gap:0 1.2rem}.oh-links a,.oh-go{display:inline-flex;align-items:center;min-height:44px}
+.oh-go{text-decoration:none;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans)}
+.pr-go{display:inline-flex;align-items:center;min-height:44px}
+.oh-today,.oh-recall{margin:0 0 1rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
+.oh-today>h2{margin:0 0 .35rem}.oh-today ul,.oh-recall ul{list-style:none;margin:0;padding:0}.oh-today li{margin:0 0 .5rem}.oh-recall li{margin:0;padding:.6rem 0 .9rem}.oh-recall li+li{border-top:1px solid var(--line)}
+.oh-what{display:inline-flex;align-items:center;min-height:44px;font-weight:700}.oh-why{display:block;color:var(--ink-2)}
+.oh-recall>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.oh-acts{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0 0}
+.oh-skip{min-height:44px;padding:0 1.1rem;background:none;border:1px solid var(--line);border-radius:999px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);cursor:pointer}
+.oh-res{margin:.8rem 0 0}.oh-res>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.oh-res ul{list-style:none;margin:0 0 .6rem;padding:0}.oh-res .oh-sym{display:inline-block;width:1.4em}.oh-res b{display:inline-block;min-width:2rem;font-variant-numeric:tabular-nums}
+@media print{#oh-tanaan,.ex-done,.ex-done-msg,.done-count,.my-progress,.my-selfmap{display:none!important}}
 .act-core{margin:0 0 .35rem}.act-core .ex-core{margin:0}
 /* Kokeelliset tutkimukset (teacher 2026-10-30, scripts/investigations.py): the lesson page's reading column; the goals
    and levels, the working-mode choice (radios; guidance blocks of other modes are hidden by investigation.js), the

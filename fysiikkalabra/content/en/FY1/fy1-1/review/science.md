@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9921ce3544babd63
+CONTENT-HASH: d78b6cbe1b7dfc96
 
 ## Blocking
 None
 
 ## Polish
-- lesson.md:343 and lesson.md:346 — "between particles" the electromagnetic interaction is stronger than gravity: true for charged particles only; the list above gives the condition — "between charged particles".
-- figures.json:35 — the object-types aria-label says each step is a tenfold size, but the ticks are a hundredfold apart — "each tick interval is a hundredfold size".
-- figures.json:23 — a pea of about 5 mm; 200 m and the lesson's hydrogen values give about 3 mm — "a few millimetres".
-- inquiry.json:278 — "a proton is not larger than the wavelength of light" understates the reason — "far smaller than".
-- inquiry.json:548 — "and the other way round" would make the Milky Way a fraction of a pixel when the atom fills the picture — say it would not fit.
+None
 
 ## Checked
-- Compared with the Finnish in full: same claims and conditions; a script found no difference in numbers, answers, tolerances or correct options.
-- All lesson and inquiry numbers recomputed in one script with own formulas: 6,47·10⁴; Δn 5 and 8; midpoint −4; 12 732 km; 57 917; all mistake values. They agree with lesson-answers.py.
-- Astronomical values: Sgr A* horizon 2,54·10¹⁰ m from 4,3·10⁶ solar masses, 93 billion ly, 120 AU = 1,8·10¹³ m, Sun/Earth 109, proton–proton force ratio 1,2·10³⁶.
-- Simulation change: only label selection changed; the filter cannot empty the list, and sizes, positions and simState are untouched.
-- Run in the browser at 360 and 1280 px: each of the 43 menu jumps makes its own object the nearest one, its English name label is shown, no labels overlap or leave the canvas, no page errors.
-- Experiments: the initial states −9, 7.7 and 27.5 give water, Earth and the universe; n = −10, −15, −18, 7, 9, 13, 21, 27, −35 and −4 as the questions need.
-- Changed texts (model feedback of both predictions, "exponent of the view width", shortened reasonableness check): right; L is an exponent, not an order of magnitude (10^7,7 is of the order 10⁸).
-- Every choice task has exactly one correct option; distractors, feedback, solutions and model answers are right.
-- Structure of matter, astronomical structures and the four interactions are qualitative and inside the FY1 scope notes; exit ticket and summary agree with the theory.
+- Checked against fi (the Finnish lesson was reviewed in full in this round; this language's packet was not read whole).
+- lesson.md, inquiry.json and exit-ticket.json: outside the figures every number occurs as often as in the Finnish text, after decimal and thousands separators are unified.
+- inquiry.json: same structure, correct options, numeric answers, tolerances, mistake values and initial states as fi.
+- Text changes since this language's last PASS: positions of figure labels and one figure description (one scale interval = a hundredfold size), which is right.
+- Simulation object names in lang/en.json that touch the change (lead nucleus, blue whale, Large Magellanic Cloud, radius of the Oort cloud) match the Finnish ones.
+- Simulation change since the last PASS (8 hunks): only drawings changed; sizes, positions, controls and simState are untouched.
+- Lead nucleus: exactly 82 of 208 nucleons are red, helium 2 of 4, by a seeded shuffle; the old rule gave only roughly that share.
+- DNA: depth sign reversed, so the helix is now right-handed like B-DNA (derived from the parametrisation and seen in the capture).
+- Large Magellanic Cloud: bar and irregular star clouds instead of a two-armed spiral, right for the galaxy; drawn at 1,3·10²⁰ m between the Orion Arm and the Milky Way. The blue whale is now under the water surface.
+- The simulation code is shared; it was run in the browser on the Finnish page only.

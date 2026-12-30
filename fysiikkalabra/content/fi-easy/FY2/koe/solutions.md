@@ -58,11 +58,17 @@ $$
 **Annettu:** $E_\text{verkko} = 42{,}7\,\text{kWh}$, $P = 11\,\text{kW}$
 **Kysytty:** latausaika $t$
 **Periaate:** Latausasema ottaa verkosta tehon $11\,\text{kW}$, joten aika lasketaan verkosta otetusta energiasta. Teho on energia aikayksikköä kohti.
-**Kaava:** $P = \dfrac{E}{t} \Rightarrow t = \dfrac{E}{P}$
+**Kaava:**
+$$
+\begin{aligned}
+P &= \dfrac{E}{t} \\
+t &= \dfrac{E}{P}
+\end{aligned}
+$$
 **Muunnokset:** $0{,}88\,\text{h} = 0{,}88 \cdot 60\,\text{min} \approx 53\,\text{min}$
 **Sijoitus:** $t = \dfrac{42{,}7\,\text{kWh}}{11\,\text{kW}} \approx 3{,}88\,\text{h}$
 **Vastaus:** Lataus kestää noin $3{,}9\,\text{h}$ eli vajaat neljä tuntia (noin $3\,\text{h}\ 50\,\text{min}$).
-**Järkevyys:** Teholla $11\,\text{kW}$ saadaan neljässä tunnissa $44\,\text{kWh}$. Se on lähellä tarvittavaa energiaa. Yön aikana lataus ehtii hyvin.
+**Järkevyys:** Teholla $11\,\text{kW}$ saadaan neljässä tunnissa $44\,\text{kWh}$. Se on lähellä tarvittavaa energiaa. Lataus ehtii hyvin valmistua yön aikana.
 
 ### c)
 **Annettu:** $E_\text{verkko} = 42{,}7\,\text{kWh}$, hinta $12\,\text{snt/kWh}$
