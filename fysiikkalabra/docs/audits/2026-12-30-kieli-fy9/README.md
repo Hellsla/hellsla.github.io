@@ -9,7 +9,7 @@ Päivä 2026-12-30. Luettelo tehtiin ensin, ja korjaukset samaan pull requestiin
 - Osa ehdotuksista tehtiin toisella sanamuodolla kuin taulukossa, kun lause luettiin osana kappalettaan. Lopullinen teksti on lähdetiedostossa.
 - Tarkistuskysymysten kriteerit ovat menneessä muodossa ("Kerroin", "Laskin") kaikissa yksiköissä, myös niissä, joita luettelossa ei mainittu.
 - Sisältörivit (B 910) tehtiin myös englanniksi ja selkosuomeksi silloin, kun sama virhe oli niissä. Vastaukset, avaimet, vaihtoehtojen järjestys ja tehtävien lukuarvot eivät muuttuneet. Uusia lukuja on vain järkevyystarkasteluissa.
-- Aiemmin hyväksyttyjen lauseiden kielikorjaukset ovat omassa commitissaan. Ne voi yhdistää vasta, kun B 1192 ja B 1193 ovat `main`-haaran tiedostossa `docs/hyvaksynnat.md`.
+- Aiemmin hyväksyttyjen lauseiden kielikorjaukset ovat omassa commitissaan. Ne perustuvat riveihin B 1192 ja B 1193 (`docs/hyvaksynnat.md`).
 - Kuvista muuttui vain yksi alt-teksti (nro 910). Piirroksiin ja näkyviin merkintöihin ei koskettu, joten ennen ja jälkeen -kuvia ei ole.
 - "Oppilas" vaihdettiin sanaan "opiskelija". Kohtia oli yksi (selkosuomen tehtäväpankki `fy9-sahkokentta`).
 - Yhteisiin tiedostoihin kuuluvia rivejä ei ollut: `jaetut.json` on tyhjä.
