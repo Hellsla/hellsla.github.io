@@ -19,7 +19,7 @@ Katsottavat: `<id>-kaikki.jpg` ja `termit.md` (28 uutta termiä).
 - Osa kuvista on uusia kaaviopiirroksia (`lessons/units/<id>/kalvot_figures.py`); niitä ei ole arvioitu.
 - Kuvien tekstit jäävät T-näkymässä englanniksi (jaettu koneisto, sama kuin aiemmissa erissä).
 - `fy14-confinement-concepts`: päivämäärät ja yritysten väitteet ovat sivun tietoja marraskuulta 2026. Ne kannattaa tarkistaa ennen tuntia.
-- `fy14-confinement-concepts`, pinch-kuva: kalvolle on piirretty kopio, jossa voimanuolet koskettavat plasmaa ja F-merkintä ei peitä kenttäpistettä. Sivun oma kuva (`figures.py`, `pinches`) on ennallaan: siinä nuolet jäävät hieman irti ja F on kenttäpisteen päällä.
+- `fy14-confinement-concepts`, pinch-kuva: kalvo käyttää vektoripiirroksen kopiota, jossa voimanuolet koskettavat plasmaa. Oppituntisivu näyttää valmiin kuvatiedoston (ASETTELU), jossa Z-pinchin nuolet koskettavat ja F on selvä; sivua ei muutettu.
 - Auringon ytimen lämpötila kalvoilla on 15,7 miljoonaa K.
 - Sanasto: uudet termit on lisätty `sanasto.json`:n loppuun. Rinnakkainen TSC-työ lisää samaan tiedostoon: ristiriidassa pidetään molemmat lohkot.
 

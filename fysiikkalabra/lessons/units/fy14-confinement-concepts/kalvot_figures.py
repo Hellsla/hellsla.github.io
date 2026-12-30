@@ -68,7 +68,7 @@ def current():
 
 def unstable():
     f = Fig("fy14cc-kv-un", 420, "Two unstable plasma columns: above, a kinked column that wriggles; below, a column pinched into sausage-like bulges.", width=1100)
-    f.path("M80,110 C220,20 330,200 480,110 S740,20 880,110 S1000,150 1040,110", "none", PL, 46)
+    f.path("M" + " L".join(f"{x},{110 + 45 * math.cos(2 * math.pi * (x - 80) / 384):.1f}" for x in range(80, 1041, 8)), "none", PL, 46)
     pts = "M80,300 " + " ".join(f"Q{80 + k * 160 + 80},{300 - (80 if k % 2 == 0 else 8)} {80 + (k + 1) * 160},300" for k in range(6))
     pts2 = " ".join(f"Q{80 + (k + 1) * 160 - 80},{300 + (80 if k % 2 == 0 else 8)} {80 + k * 160},300" for k in range(5, -1, -1))
     f.path(pts + " " + pts2 + " Z", PL_L, PL, 5)
@@ -101,12 +101,12 @@ def cards(f, items, head, size):
 
 def claims():
     f = Fig("fy14cc-kv-cl", 420, "Three statement cards. A: a high-temperature superconducting magnet reached 20 tesla in 2021. B: ITER plans to start deuterium-tritium operation in 2039. C: Helion will deliver fusion electricity to Microsoft from 2028.", width=1200)
-    return cards(f, (("A", ("An HTS magnet", "reached 20 T", "(September 2021).")), ("B", ("ITER plans", "D--T operation", "in 2039.")), ("C", ("Helion will deliver", "fusion electricity", "from 2028."))), (64, BLUE), 38)
+    return cards(f, (("A", ("An HTS magnet", "reached 20 T", "(September 2021).")), ("B", ("ITER plans", "D--T operation", "in 2039.")), ("C", ("Helion will sell", "fusion electricity", "from 2028 (2023)."))), (64, BLUE), 38)
 
 
 def private():
     f = Fig("fy14cc-kv-pv", 420, "Three private companies and their claims: Commonwealth Fusion Systems, Helion and General Fusion.", width=1200)
-    return cards(f, (("CFS (USA)", ("compact HTS", "tokamak SPARC,", "plasma about 2027")), ("Helion (USA)", ("pulsed plasma", "rings, full power", "2029 or later")), ("General Fusion", ("liquid-metal wall,", "pistons", "(Canada)"))), (44, VIOLET), 36)
+    return cards(f, (("CFS (USA)", ("compact HTS", "tokamak SPARC,", "plasma about 2027")), ("Helion (USA)", ("sale agreed 2023:", "from 2028; in 2026:", "full power 2029--30")), ("General Fusion", ("liquid-metal wall,", "pistons", "(Canada)"))), (44, VIOLET), 36)
 
 
 def pinch():
