@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 981fb379da41f8aa
+CONTENT-HASH: cb80980a2bbb7d3d
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,6 +10,5 @@ None.
 None.
 
 ## Checked
-- p-13, p-23: the kilowatt-hour belongs to chapter fy2-3; 2.5 kWh = 9.0 MJ and 0.75 kWh = 2.7 MJ.
-- p-22: 2000 · 15 = 30 000 J = 0.03 MJ, so only the time is unconverted, as the feedback now says; the answer is 1.8 MJ.
-- Same in fi, en and fi-easy.
+- Row 356: wind 20.2 TWh, nuclear 31.0 TWh, ratio 0.65, and 25 % of the whole.
+- All changed sentences of the bank read old against new in the changed languages.

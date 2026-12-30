@@ -6,7 +6,7 @@
    "tilanne": {
     "jousi": "Opiskelija mittaa viivaimella jousen pituuden ennen kuormitusta ja kuormituksen aikana. Ensimmäinen lukema on $x_1={{x1}}\\,\\text{mm}$ ja toinen $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$.",
     "tanko": "Viivain on asetettu metallitangon viereen. Tangon toisen pään kohdalla lukema on $x_1={{x1}}\\,\\text{mm}$ ja toisen pään kohdalla $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$.",
-    "kuminauha": "Opiskelija mittaa viivaimella kuminauhan pituuden vetämättömänä ja vedettynä. Lukemat ovat $x_1={{x1}}\\,\\text{mm}$ ja $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$."
+    "kuminauha": "Opiskelija mittaa viivaimella kuminauhan pituuden venyttämättömänä ja venytettynä. Lukemat ovat $x_1={{x1}}\\,\\text{mm}$ ja $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$."
    },
    "kysymys": "Laske erotuksen $\\Delta x=x_2-x_1$ epävarmuus $u(\\Delta x)$ yksikössä $\\text{mm}$.",
    "ratkaisu": [

@@ -244,7 +244,7 @@
         "**Reading the figure:** The scale intervals are equal, and $0\\,{}^\\circ\\text{C}$ is $273.15\\,\\text{K}$.",
         "**Principle:** $T = \\theta + 273.15$.",
         "**Substitution:** $T = 37 + 273.15 = 310.15\\,\\text{K} \\approx 310\\,\\text{K}$.",
-        "**Check:** Body temperature is somewhat above $0\\,{}^\\circ\\text{C}$, so the kelvin value is a little over $273$."
+        "**Check:** Body temperature is $37$ degrees above $0\\,{}^\\circ\\text{C}$, so the kelvin value is $37$ more than $273.15$."
       ]
     },
     {
@@ -423,7 +423,7 @@
         "**Principle:** The ideal gas law $pV = nRT$, so $p = \\dfrac{nRT}{V}$.",
         "**Conversion:** $V = 10.0\\,\\text{l} = 0.0100\\,\\text{m}^3$.",
         "**Substitution:** $p = \\dfrac{0.50\\,\\text{mol} \\cdot 8.31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 300\\,\\text{K}}{0.0100\\,\\text{m}^3} = 124\\,650\\,\\text{Pa} \\approx 125\\,\\text{kPa}$.",
-        "**Check:** The result is a little above atmospheric pressure, which fits a small amount of gas in a few litres."
+        "**Check:** At room temperature and atmospheric pressure, one mole of gas fills about $24$ litres. Half a mole in ten litres is slightly more crowded, so the pressure is a little above atmospheric pressure."
       ]
     },
     {

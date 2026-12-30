@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 58d275ec42dfad11
+CONTENT-HASH: ca4a631391775fa8
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+None.
 
 ## Checked
-- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) taulukoissa, kuvan "steps" teksteissä ja aria-labelissa sekä pisteytyskohdassa; inquiry.json: sama kohdissa learn, pisteytysohje ja palaute, merkitys ei muutu.
-- Lisätty pyöristyslause (summa $102\,\%$): aria-labelin osuudet 3+6+15+16+17+14+15+16 = 102, vastaa kuvaa.
-- Kuvan "steps" levennetyt tekstilaatikot vain lähteestä; renderöinti kuuluu visuaaliselle katselmoinnille.
+- 58 changed fi rows in the list read.
+- Testi prompts 1, 8, 11, 12 ask what their options answer; feedbacks of testi-11, -17, -22 match their distractors; criteria tickable.
+- Round 2 change: the too-many-answers sentence now states which answers are assessed.
+- Round 5 change: testi-16 prompt now uses a small lamp on a battery; choices, feedback and the correct answer (ammeter in series, voltmeter in parallel) still fit.

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9843235ae7066c73
+CONTENT-HASH: 13cd2feeb49fe9e2
 
-Delta review of the rounding in the last solution step of the shelf task (13° to 12.5°) in fi, en and fi-easy; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,6 @@ None.
 None.
 
 ## Checked
-- arctan(0.400/1.80) = 12.53°, so 12.5° agrees with the previous step, the key 12.5288 and the three-figure data. Field (2 %, 12.28–12.78°): 12.5 and 12.53 accepted; 13 and 12.84 (arcsin used instead of arctan) are "close", not accepted.
-- The change is the same in all three languages.
+- Changed circular-motion and torque sentences: directions and proportionalities unchanged, answers still fit.
+- All changed sentences of the bank read old against new in the changed languages.
+- Round 3, p-27: clothes and water stay on the circle only if the drum wall pushes them inwards: right.

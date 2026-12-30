@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: d339980453de9a08
+CONTENT-HASH: 1916f133d587aaf9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,4 +10,5 @@ None.
 None.
 
 ## Checked
-Round 2, delta (fi, en, fi-easy): g is now stated in every mm-massa situation.
+- 1 changed template rows read.
+- weight conversion row read.

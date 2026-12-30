@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 7ea1aeb8384eccee
+CONTENT-HASH: f7bfd484bd0a5bf3
 
-Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): the wall thickness symbol in the dose-rate exponent, $x$ to $d$ (three languages), matching the unit's $d$; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,8 +10,8 @@ None.
 None.
 
 ## Checked
-- Source diff (pankki2-moderni.diff) and the question's solution lines in fi, en, fi-easy: $d_{1/2}$ and $d$ consistent.
-- No capture of this bank was supplied or opened; no layout risk from a one-letter change.
+- Read 28 changed task-bank rows (en, fi, fi-easy) in tasks p-1, p-4, p-5, p-6, p-7, p-13, p-14, p-15, p-22, p-23, p-24, p-25, p-26, p-27, p-28: questions, choices, feedback and solutions for language and LaTeX.
+- Task-bank pages have no captures: judged from the old/new list, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

@@ -31,7 +31,7 @@
         "**Annettu ja kysytty:** $F = 2{,}0\\,\\text{kN} = 2000\\,\\text{N}$, $A = 0{,}040\\,\\text{m}^2$; kysytään $p$.",
         "**Periaate:** Paine on pintaa vastaan kohtisuora voima pinta-alaa kohti, $p = F/A$.",
         "**Sijoitus:** $p = \\dfrac{2000\\,\\text{N}}{0{,}040\\,\\text{m}^2} = 50\\,000\\,\\text{Pa} = 50\\,\\text{kPa}$.",
-        "**Järkevyys:** Alle yhden neliömetrin alalla paine on suurempi kuin voima luvuiltaan, ja $50\\,\\text{kPa}$ on noin puolet ilmanpaineesta."
+        "**Järkevyys:** Kun ala on alle yhden neliömetrin, paineen lukuarvo pascaleina on suurempi kuin voiman lukuarvo newtoneina, ja $50\\,\\text{kPa}$ on noin puolet ilmanpaineesta."
       ]
     },
     {
@@ -117,7 +117,7 @@
       ],
       "figure": "fy3-4/pressure-depth",
       "nimi": "Paine kahdenkymmenenviiden metrin syvyydessä",
-      "kysymys": "Kuvaaja näyttää veden paineen syvyyksillä $0$–$10\\,\\text{m}$. Lue kuvaajasta paine pinnalla. Laske sen ja hydrostaattisen paineen avulla kokonaispaine $25\\,\\text{m}$ syvyydessä. Veden tiheys on $1000\\,\\text{kg/m}^3$.",
+      "kysymys": "Kuvaaja näyttää veden paineen syvyyksillä $0$–$10\\,\\text{m}$. Lue kuvaajasta paine pinnalla. Laske sen ja hydrostaattisen paineen avulla kokonaispaine $25\\,\\text{m}$:n syvyydessä. Veden tiheys on $1000\\,\\text{kg/m}^3$.",
       "answer": 346.25,
       "unit": "kPa",
       "tolerance": 0.02,
@@ -154,8 +154,8 @@
         "fy3-4",
         "fy3-10"
       ],
-      "nimi": "Rengaspaineen mittari",
-      "kysymys": "Autonrenkaan paineen mittari näyttää $180\\,\\text{kPa}$. Ilmanpaine on $101\\,\\text{kPa}$. Mikä on renkaan ilman kokonaispaine?",
+      "nimi": "Autonrenkaan painemittari",
+      "kysymys": "Autonrenkaan painemittari näyttää $180\\,\\text{kPa}$. Ilmanpaine on $101\\,\\text{kPa}$. Mikä on renkaan ilman kokonaispaine?",
       "choices": [
         {
           "text": "$281\\,\\text{kPa}$",
@@ -233,18 +233,18 @@
       "mistakes": [
         {
           "value": 37,
-          "feedback": "Se on celsiusluku. Kelvineihin pääsee lisäämällä $273{,}15$."
+          "feedback": "Se on celsiusluku. Lämpötila kelvineinä saadaan, kun celsiuslukuun lisätään $273{,}15$."
         },
         {
           "value": -236.15,
-          "feedback": "Vähensit $273{,}15$. Celsiusluvusta kelvineihin lisätään."
+          "feedback": "Vähensit $273{,}15$. Kun celsiusasteet muutetaan kelvineiksi, luku lisätään."
         }
       ],
       "ratkaisu": [
         "**Kuvan lukeminen:** Asteikkojen välit ovat yhtä suuret, ja $0\\,{}^\\circ\\text{C}$ on $273{,}15\\,\\text{K}$.",
         "**Periaate:** $T = \\theta + 273{,}15$.",
         "**Sijoitus:** $T = 37 + 273{,}15 = 310{,}15\\,\\text{K} \\approx 310\\,\\text{K}$.",
-        "**Järkevyys:** Ruumiinlämpö on hieman yli $0\\,{}^\\circ\\text{C}$:n, joten kelvinluku on vähän yli $273$."
+        "**Järkevyys:** Ruumiinlämpö on $37$ astetta yli $0\\,{}^\\circ\\text{C}$:n, joten kelvinluku on $37$ suurempi kuin $273{,}15$."
       ]
     },
     {
@@ -373,7 +373,7 @@
       "kysymys": "Boylen lain kokeessa ruiskun mäntää painetaan sisään ja luetaan paine. Miksi mäntää painetaan hitaasti?",
       "choices": [
         {
-          "text": "Hitaasti puristettaessa lämpötila ehtii pysyä ympäristön lämpötilassa, jolloin lämpötila on vakio.",
+          "text": "Hitaasti puristettaessa kaasu ehtii pysyä ympäristön lämpöisenä, jolloin sen lämpötila on vakio.",
           "correct": true,
           "feedback": "Oikein. Boylen laki pätee vakiolämpötilassa. Nopea puristus lämmittäisi kaasua."
         },
@@ -423,7 +423,7 @@
         "**Periaate:** Ideaalikaasun tilanyhtälö $pV = nRT$, josta $p = \\dfrac{nRT}{V}$.",
         "**Muunnos:** $V = 10{,}0\\,\\text{l} = 0{,}0100\\,\\text{m}^3$.",
         "**Sijoitus:** $p = \\dfrac{0{,}50\\,\\text{mol} \\cdot 8{,}31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 300\\,\\text{K}}{0{,}0100\\,\\text{m}^3} = 124\\,650\\,\\text{Pa} \\approx 125\\,\\text{kPa}$.",
-        "**Järkevyys:** Tulos on hieman yli ilmanpaineen, mikä sopii pieneen kaasumäärään litroissa."
+        "**Järkevyys:** Mooli kaasua täyttää huoneenlämmössä ja ilmanpaineessa noin $24$ litraa. Puoli moolia kymmenessä litrassa on hieman ahtaammalla, joten paine on hieman yli ilmanpaineen."
       ]
     },
     {
@@ -440,7 +440,7 @@
       ],
       "figure": "fy3-10/mole-masses",
       "nimi": "Hiilidioksidin massa",
-      "kysymys": "Kuvassa on kolmen kaasun moolimassat. Laske $2{,}50\\,\\text{mol}$ hiilidioksidia sisältävän kaasun massa grammoina.",
+      "kysymys": "Kuvassa on kolmen kaasun moolimassat. Laske hiilidioksidin massa grammoina, kun sen ainemäärä on $2{,}50\\,\\text{mol}$.",
       "answer": 110.0,
       "unit": "g",
       "tolerance": 0.02,
@@ -510,7 +510,7 @@
         "fy3-11"
       ],
       "nimi": "Kaasun sisäenergian muutos",
-      "kysymys": "Kaasu saa lämmön $500\\,\\text{J}$ ja laajenee tehden työn $W_\\text{k} = 300\\,\\text{J}$. Laske kaasun sisäenergian muutos.",
+      "kysymys": "Kaasu saa lämmön $500\\,\\text{J}$ ja laajenee, jolloin se tekee työn $W_\\text{k} = 300\\,\\text{J}$. Laske kaasun sisäenergian muutos.",
       "answer": 200.0,
       "unit": "J",
       "tolerance": 0.02,
@@ -550,7 +550,7 @@
       "mistakes": [
         {
           "value": 0.25,
-          "feedback": "Tämä on hyötysuhde lukuna. Kerro sadalla, kun haluat prosentit."
+          "feedback": "Tämä on hyötysuhde desimaalilukuna. Kerro sadalla, kun haluat prosentit."
         },
         {
           "value": 400,
@@ -647,7 +647,7 @@
         "fy3-4"
       ],
       "nimi": "Ruiskun paine",
-      "kysymys": "Ruiskun männän halkaisija on $1{,}8\\,\\text{cm}$. Mäntää painetaan voimalla $40\\,\\text{N}$. Laske, kuinka suuren paineen mäntä aiheuttaa nesteeseen (ylipaine) kilopascaleina.",
+      "kysymys": "Ruiskun männän halkaisija on $1{,}8\\,\\text{cm}$. Mäntää painetaan voimalla $40\\,\\text{N}$. Kuinka suuren ylipaineen mäntä aiheuttaa nesteeseen? Anna vastaus kilopascaleina.",
       "answer": 157.0,
       "unit": "kPa",
       "tolerance": 0.02,
@@ -701,7 +701,7 @@
         "**Kuvaajan lukeminen:** Nesteen B paine on $100\\,\\text{kPa}$ pinnalla ja $250\\,\\text{kPa}$ syvyydellä $h = 10\\,\\text{m}$. Hydrostaattinen paine on $\\rho g h = 250\\,\\text{kPa} - 100\\,\\text{kPa} = 150\\,\\text{kPa}$.",
         "**Periaate:** $p_\\text{hydr} = \\rho g h$, josta $\\rho = \\dfrac{p_\\text{hydr}}{g h}$.",
         "**Sijoitus:** $\\rho = \\dfrac{150\\,000\\,\\text{Pa}}{9{,}81\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} = 1529\\,\\text{kg/m}^3 \\approx 1530\\,\\text{kg/m}^3$.",
-        "**Järkevyys:** Neste B on tiheämpää kuin vesi ($1000\\,\\text{kg/m}^3$) ja jyrkempi suora, mikä sopii."
+        "**Järkevyys:** Neste B on tiheämpää kuin vesi ($1000\\,\\text{kg/m}^3$), mikä sopii siihen, että sen suora on jyrkempi."
       ]
     },
     {
@@ -753,7 +753,7 @@
       ],
       "figure": "fy3-10/pt-suorat",
       "nimi": "Kaasun A ainemäärä",
-      "kysymys": "Kuvassa on kahden samanlaisen jäykän astian kaasun paine kelvinlämpötilan funktiona. Astian tilavuus on $2{,}0\\,\\text{l}$. Laske kaasun A ainemäärä lukemalla paine kuvaajasta lämpötilassa $400\\,\\text{K}$.",
+      "kysymys": "Kuvassa on kahden samanlaisen jäykän astian kaasun paine kelvinlämpötilan funktiona. Astian tilavuus on $2{,}0\\,\\text{l}$. Lue kuvaajasta kaasun A paine ja laske sen avulla kaasun ainemäärä. Käytä lämpötilaa $400\\,\\text{K}$.",
       "answer": 0.0602,
       "unit": "mol",
       "tolerance": 0.02,
@@ -790,7 +790,7 @@
       ],
       "figure": "fy3-3/extrapolation-points",
       "nimi": "Absoluuttisen nollapisteen arvio",
-      "kysymys": "Kuvassa ovat suljetun astian kaasun mittauspisteet $(\\theta, p)$. Piirrä pisteisiin suora ja jatka sitä, kunnes paine on nolla. Laske laskemalla, missä celsiuslämpötilassa paine olisi nolla. Käytä kuvan ääripisteitä $0\\,{}^\\circ\\text{C}$ ja $100\\,{}^\\circ\\text{C}$.",
+      "kysymys": "Kuvassa ovat suljetun astian kaasun mittauspisteet $(\\theta, p)$. Piirrä pisteisiin suora ja jatka sitä, kunnes paine on nolla. Määritä laskemalla, missä celsiuslämpötilassa paine olisi nolla. Käytä kuvan ääripisteitä $0\\,{}^\\circ\\text{C}$ ja $100\\,{}^\\circ\\text{C}$.",
       "answer": -272.7,
       "unit": "°C",
       "tolerance": 0.02,
@@ -830,7 +830,7 @@
       "mistakes": [
         {
           "value": 60117,
-          "feedback": "Tulos on massa grammoina ja moolimassa on yksikössä $\\text{g/mol}$. Kilogrammoihin pääsee jakamalla tuhannella."
+          "feedback": "Tulos on massa grammoina ja moolimassa on yksikössä $\\text{g/mol}$. Massa kilogrammoina saadaan jakamalla tuhannella."
         },
         {
           "value": 881.2,
@@ -870,7 +870,7 @@
         },
         {
           "value": 0.4,
-          "feedback": "Tämä on hyötysuhde lukuna. Laske ensin työ ja sen jälkeen luovutettu lämpö."
+          "feedback": "Tämä on hyötysuhde desimaalilukuna. Laske ensin työ ja sen jälkeen luovutettu lämpö."
         }
       ],
       "ratkaisu": [
@@ -934,7 +934,7 @@
       "mistakes": [
         {
           "value": 190,
-          "feedback": "Tämä on sähköteho. Kysytään ympäristöön siirtyvä teho, joka on loput polttoaineteholla."
+          "feedback": "Tämä on sähköteho. Kysytään ympäristöön siirtyvä teho, joka on polttoainetehon ja sähkötehon erotus."
         },
         {
           "value": 0.62,
@@ -978,7 +978,7 @@
         "**Annettu ja kysytty:** $\\eta = 25\\,\\% = 0{,}25$, $W_\\text{k} = 300\\,\\text{J}$; kysytään $Q_1$.",
         "**Periaate:** $\\eta = W_\\text{k}/Q_1$, joten $Q_1 = W_\\text{k}/\\eta$.",
         "**Sijoitus:** $Q_1 = \\dfrac{300\\,\\text{J}}{0{,}25} = 1200\\,\\text{J}$.",
-        "**Järkevyys:** Neljäsosa lämmöstä tekee työn, joten lämpöä tarvitaan nelinkertainen määrä työhön nähden."
+        "**Järkevyys:** Neljäsosa lämmöstä muuttuu työksi, joten lämpöä tarvitaan nelinkertainen määrä työhön nähden."
       ]
     }
   ]

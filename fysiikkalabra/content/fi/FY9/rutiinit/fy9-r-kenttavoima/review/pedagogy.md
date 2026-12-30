@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f021a4ffb47a9227
+CONTENT-HASH: f59fa8bc483a78fa
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
+
 ## Blocking
-- None.
+None.
+
 ## Polish
-- None.
+None.
+
 ## Checked
-- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Only a wording change in the kv-kentta conversion step.
-- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.
+- 4 changed template rows read.
+- four tilanne sentences: force magnitude and field strength still given as before.

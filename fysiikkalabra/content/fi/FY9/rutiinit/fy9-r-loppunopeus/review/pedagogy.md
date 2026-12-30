@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 4b0063b512fc1d5e
+CONTENT-HASH: 5623375e04a0acd6
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,4 +10,5 @@ None.
 None.
 
 ## Checked
-Round 2, delta (fi, en, fi-easy): the variable is renamed to `kiih` in template, tests and all texts; `{{a}}` now appears only in the Answer and Check steps, so nothing is disclosed. The fi-easy braking situation states the deceleration correctly.
+- 1 changed template rows read.
+- missing-time feedback read.

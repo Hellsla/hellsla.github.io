@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 553d021587d0ef4b
+CONTENT-HASH: 0edeef67ee6867b1
 
-Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content was not re-assessed.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-- unit.md and figures.json: added rounding sentence; the chart shares 3+6+15+16+17+14+15+16 = 102, matching the figure description. The Finnish source keys for the "steps" figure changed ("yksikköineen"); the English values are unchanged.
+- Round 5 change: testi-16 prompt now uses a small lamp on a battery; choices, feedback and the correct answer (ammeter in series, voltmeter in parallel) still fit.

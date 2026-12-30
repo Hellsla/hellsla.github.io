@@ -88,7 +88,7 @@ Ainoa vaakasuora voima on lepokitka. Sen täytyy osoittaa taaksepäin, koska se 
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $a_\text{max} = 0{,}45 \cdot 9{,}81\,\text{m/s}^2 = 4{,}4145\,\text{m/s}^2$
 **Vastaus:** $a_\text{max} \approx 4{,}4\,\text{m/s}^2$. Tuloksessa on kaksi merkitsevää numeroa, kuten kitkakertoimessa.
-**Järkevyys:** Hidastuvuus on vähän alle puolet putoamiskiihtyvyydestä. Se on rauhallinen jarrutus. Hätäjarrutuksessa kuivalla asfaltilla hidastuvuus on noin $7$–$9\,\text{m/s}^2$. Silloin laatikko liukuisi.
+**Järkevyys:** Hidastuvuus on vähän alle puolet putoamiskiihtyvyydestä. Se on melko voimakas jarrutus. Hätäjarrutuksessa kuivalla asfaltilla hidastuvuus on noin $7$–$9\,\text{m/s}^2$. Silloin laatikko liukuisi.
 
 ### c)
 **Annettu:** alkunopeus $v_0 = 80\,\text{km/h}$, loppunopeus $0$, hidastuvuus enintään $a_\text{max} = 4{,}4145\,\text{m/s}^2$ (b-kohta)
@@ -530,7 +530,7 @@ $$
 **Järkevyys:** Renkaan jännite on hakukäämin jännite jaettuna kierrosluvulla: $\dfrac{0{,}75\,\text{V}}{400} = 1{,}9\,\text{mV}$. Rengas on yksi kierros, ja kaikki muu on samaa. Jännite on pieni, mutta myös resistanssi on pieni. Siksi renkaassa kulkee virta $I_\text{eff} = \dfrac{e_\text{eff}}{R} \approx 0{,}8\,\text{A}$. Teho on vain noin milliwatti, joten rengas lämpenee hitaasti.
 
 ### d)
-**Kysytty:** induktiovirran suunta, vuon muutoksen vastustuksen luonne ja energian lähde
+**Kysytty:** induktiovirran suunta, miksi virta ei kumoa vuon muutosta kokonaan ja mistä energia on peräisin
 **Periaate:** Lenzin laki: induktiovirran oma magneettikenttä vastustaa vuon muutosta, joka synnyttää virran. Virran suunta saadaan kentän suunnasta oikean käden säännöllä.
 **Mallivastaus:** Ulkoinen kenttä osoittaa ylöspäin ja vahvistuu. Silloin renkaan läpi kulkeva vuo kasvaa ylöspäin. Lenzin lain mukaan renkaan virta vastustaa kasvua, joten sen oma kenttä osoittaa renkaan sisällä alaspäin. Oikean käden säännön mukaan alaspäin osoittavan kentän synnyttää virta, joka kiertää ylhäältä katsottuna myötäpäivään. Kun kenttä pienenee, virran suunta kääntyy.
 
@@ -541,7 +541,7 @@ Rengas ei kumoa vuon muutosta kokonaan. Virta syntyy vain siksi, että kokonaisv
 - a-kohdassa unohdetaan kierrosluku $N$ tai kulmataajuuden kerroin $2\pi$ ($f$ sijoitetaan sellaisenaan).
 - b-kohdassa jännitteen kuvaaja piirretään samaan vaiheeseen vuon tiheyden kanssa, vaikka jännite riippuu vuon muutosnopeudesta, ei vuosta.
 - c-kohdassa teho lasketaan huippujännitteellä, $P = \tfrac{e_0'^2}{R}$, jolloin tulos on kaksinkertainen.
-- d-kohdassa sanotaan, että induktiovirran kenttä ”vastustaa ulkoista kenttää” sen sijaan, että se vastustaa kentän muutosta. Kentän pienentyessä virran kenttä on saman suuntainen kuin ulkoinen kenttä.
+- d-kohdassa sanotaan, että induktiovirran kenttä ”vastustaa ulkoista kenttää” sen sijaan, että se vastustaa kentän muutosta. Kentän pienentyessä virran kenttä on samansuuntainen kuin ulkoinen kenttä.
 
 ### Hyväksytään myös
 - a-kohdassa tulos $0{,}019\,\text{T}$ tai $1{,}9 \cdot 10^{-2}\,\text{T}$.
@@ -826,8 +826,8 @@ Suunnitelman vesivirralla lämpötehoksi saadaan noin $6{,}3\,\text{MW}$. Jos l�
 
 ### f)
 **Kysytty:** miten radioaktiivinen hajoaminen lämmittää kalliota
-**Periaate:** Hajoamisessa ytimen sidosenergiaa vapautuu. Siitä tulee hiukkasten ja säteilyn liike-energiaa. Tämä energia siirtyy ympärillä olevaan aineeseen.
-**Mallivastaus:** Kallion uraani-, torium- tai kalium-40-ydin hajoaa. Silloin vapautuu energiaa. Energia on syntyvien alfa- tai beetahiukkasten, tytärytimen ja gammasäteilyn energiaa. Hiukkaset ja säteily törmäävät ympärillä olevan kallion atomeihin. Ne luovuttavat eli antavat energiansa jo millimetrien tai senttimetrien matkalla.
+**Periaate:** Hajoamisessa ytimen sidosenergiaa vapautuu. Siitä tulee hiukkasten liike-energiaa ja gammasäteilyn energiaa. Tämä energia siirtyy ympärillä olevaan aineeseen.
+**Mallivastaus:** Kallion uraani-, torium- tai kalium-40-ydin hajoaa. Silloin vapautuu energiaa. Energia on syntyvien alfa- tai beetahiukkasten, tytärytimen ja gammasäteilyn energiaa. Hiukkaset ja säteily törmäävät ympärillä olevan kallion atomeihin. Ne luovuttavat eli antavat energiansa enintään joidenkin kymmenien senttimetrien matkalla.
 
 Kallion hiukkaset alkavat liikkua enemmän. Se tarkoittaa, että kallion sisäenergia ja lämpötila kasvavat. Hajoamisia tapahtuu koko ajan kaikkialla kalliossa. Siksi kallio tuottaa lämpöä koko ajan.
 
@@ -859,7 +859,7 @@ Kallion hiukkaset alkavat liikkua enemmän. Se tarkoittaa, että kallion sisäen
 
 Suoraa ei pakoteta kulkemaan origon kautta, koska myös jousi itse värähtelee.
 
-<svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuvaajassa on kuusi mittauspistettä massoilla 0,100–0,600 kg. Pisteet nousevat suoraan. Sovitettu suora leikkaa pystyakselin vähän origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja (0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: jaksonajan neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuvaajassa on kuusi mittauspistettä massoilla 0,100–0,600 kg. Pisteet nousevat suoraan. Sovitettu suora leikkaa pystyakselin vähän origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja (0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
   <line x1="154.5" y1="380" x2="154.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="208.5" y1="380" x2="208.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="263" y1="380" x2="263" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

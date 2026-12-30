@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 61a69ec926e816f9
+CONTENT-HASH: 7063c1ba27fcf760
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,8 +10,4 @@ None.
 None.
 
 ## Checked
-- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
-- Every replaced symbol is the air resistance on the coffee filters (s8 a–d): text, force diagrams, table, graph axis, line label, alternative texts, rubric.
-- Built page: no F_v left; F_d has no second meaning. The velocity labels in the diagrams are still v, and k and v² are unchanged.
-- The force diagrams still say F_d < G while the speed increases and F_d = G at constant speed.
-- Recomputed: 4 · 1.20 g · 9.81 m/s² = 47.1 mN; 64.2 mN / 6.00 m²/s² = 0.0107 kg/m. The texts agree.
+- Rows 841, 860, 899, 900: net force proportional to the displacement; 4.41 m/s² = 0.45 g; gamma attenuation in rock gives 1 % left at 32-44 cm (1.46 and 2.6 MeV), so 'tens of centimetres at most' holds.

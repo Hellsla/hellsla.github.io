@@ -50,7 +50,7 @@ $$, three significant figures like the half-life.
 
 ### Yleisiä virheitä
 - In part a, in beta minus decay the atomic number is decreased or the mass number changed, or the antineutrino is forgotten.
-- In part a, the energy is substituted in kiloelectronvolts into a formula with $h$ in joules.
+- In part a, the energy is substituted in kiloelectronvolts into a formula with $h$ in $\text{J}\,\text{s}$.
 - In part b, the activity is halved only once, because the time is “about one half-life”, or it is decreased linearly.
 - In part c, multiplying by the mass is forgotten, or sieverts are converted into millisieverts the wrong way.
 - In part d, the half-life is substituted in years, which gives $3.2 \cdot 10^{7}$ times too few nuclei (the number of seconds in a year).
@@ -104,7 +104,7 @@ Bright lines would be seen if we looked at a thin hot gas without a continuous s
 
 ### Yleisiä virheitä
 - In part a, the energy of one level is calculated, for example $|E_3| = 1.51\,\text{eV}$, instead of the difference of the levels.
-- In part a, electronvolts are substituted into the formula together with $h$ in joules, which gives a wavelength of about $10^{-25}\,\text{m}$, about $10^{19}$ times too small.
+- In part a, electronvolts are substituted into the formula together with $h$ in $\text{J}\,\text{s}$, which gives a wavelength of about $10^{-25}\,\text{m}$, about $10^{19}$ times too small.
 - In part b, the redshift is calculated by dividing by the observed wavelength, or the division is forgotten, which gives $z = 15.5$.
 - In part b, the speed is substituted in metres per second into Hubble's law, where $H_0$ is in $\tfrac{\text{km/s}}{\text{Mpc}}$.
 - In part c, the same $15.5\,\text{nm}$ as for the red line is added to the cyan line, although what is the same is the relative change.

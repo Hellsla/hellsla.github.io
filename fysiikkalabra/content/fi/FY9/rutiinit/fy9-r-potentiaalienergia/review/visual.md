@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 163b14eb9cbb4906
-Round: 1
+CONTENT-HASH: 84d6e77a7038d559
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] en and fi-easy kJ captures — the conversion factor wraps, leaving a trailing multiplication dot (existing layout) — break before the dot.
+None.
 
 ## Checked
-- Captures fi, en, fi-easy for fy9-r-potentiaalienergia (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
-- New "under 20 J" sentence rendered in fi (13,8 J) and agrees with the small-object ranges; en and fi-easy sentences checked in the diff. 404 kJ and 16,1 kJ are right.
+- Read 2 changed rows (fi, fi-easy): variantit/ep-kj/ratkaisu/6.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 5
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

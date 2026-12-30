@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4c1ce61f2874d969
-Round: 1
+CONTENT-HASH: 6ff9e18b7e0b73e9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None from this change.
+None.
 
 ## Checked
-- Swing 25.0–32.0 s for 10 swings: T = 2.50–3.20 s, i.e. L = gT²/4π² ≈ 1.6–2.5 m, plausible for a garden swing (4.50 s needed about 5 m).
-- Changed test 32.0/10 = 3.20. All 16 tests and 662 rows recomputed: 0 deviations.
-- No text changed; the situation and the reasonableness line still fit.
+- Time of 10 or 20 full oscillations, divisor N and not N - 1, uncertainty divided by the same number: right.

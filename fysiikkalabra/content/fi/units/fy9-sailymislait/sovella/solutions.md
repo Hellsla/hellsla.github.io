@@ -18,7 +18,7 @@
 **Muunnokset:** Lopuksi $1\,\text{J} = 0{,}001\,\text{kJ}$. Muut suureet ovat perusyksiköissä.
 **Sijoitus:** $\tfrac12 mv^2 = \tfrac12 \cdot 82{,}0\,\text{kg} \cdot \left(15{,}0\,\tfrac{\text{m}}{\text{s}}\right)^2 = 9225\,\text{J}$ ja $mgh = 82{,}0\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 36{,}0\,\text{m} = 28\,959\,\text{J}$, joten $W_\text{muut} = 9225\,\text{J} - 28\,959\,\text{J} = -19\,734\,\text{J} = -19{,}7\,\text{kJ}$. Voima on $F = \dfrac{19\,734\,\text{J}}{410\,\text{m}} = 48{,}13\,\text{N}$.
 **Vastaus:** Vastusvoimat tekevät työn $W_\text{muut} \approx -19{,}7\,\text{kJ}$, ja niiden keskimääräinen suuruus on $F \approx 48{,}1\,\text{N}$, kolme merkitsevää numeroa kuten lähtötiedot.
-**Järkevyys:** Vastusvoimat vievät noin $68\,\%$ potentiaalienergiasta, mikä sopii suureen nopeuteen ja leveäasentoiseen laskijaan. Keskimääräinen voima on vain noin $6\,\%$ painosta $804\,\text{N}$, mutta se vaikuttaa pitkän matkan.
+**Järkevyys:** Vastusvoimat vievät noin $68\,\%$ potentiaalienergiasta, mikä sopii suureen nopeuteen ja laskijaan, jonka asento ei ole virtaviivainen. Keskimääräinen voima on vain noin $6\,\%$ painosta $804\,\text{N}$, mutta se vaikuttaa pitkän matkan.
 
 ### c)
 **Annettu:** $m = 82{,}0\,\text{kg}$, nopeus ennen jarrua $v = 15{,}0\,\text{m/s}$, loppunopeus $0$, jarrutusaika $\Delta t = 1{,}6\,\text{s}$, vaijeri vaakasuora
@@ -79,7 +79,7 @@ E_\text{k}' &= \tfrac12 \cdot 19{,}0\,\text{kg} \\
 &= 3{,}110\,\text{J}
 \end{aligned}
 $$, joten $E_\text{k}' : E_\text{k} = 0{,}852$.
-**Vastaus:** $v_2' \approx 0{,}57\,\text{m/s}$ heiton suuntaan. Tulos on erotus, joten sen tarkkuus on sadasosan metriä sekunnissa: videolta luettu $0{,}05\,\text{m/s}$ tunnetaan vain noin $0{,}01\,\text{m/s}$:n tarkkuudella, ja se rajoittaa tulosta. Liike-energiasta säilyy noin $85\,\%$, joten törmäys ei ole täysin kimmoisa mutta on lähellä sitä.
+**Vastaus:** $v_2' \approx 0{,}57\,\text{m/s}$ heiton suuntaan. Tulos on erotus, joten sen tarkkuus on sadasosa metriä sekunnissa: videolta luettu $0{,}05\,\text{m/s}$ tunnetaan vain noin $0{,}01\,\text{m/s}$:n tarkkuudella, ja se rajoittaa tulosta. Liike-energiasta säilyy noin $85\,\%$, joten törmäys ei ole täysin kimmoisa mutta on lähellä sitä.
 **Järkevyys:** Täysin kimmoisassa törmäyksessä samanmassaiset kivet vaihtaisivat nopeuksia: heitetty kivi pysähtyisi, ja toinen jatkaisi nopeudella $0{,}62\,\text{m/s}$. Graniitti on kovaa, joten lähes kimmoisa törmäys on odotettu, ja noin $0{,}5\,\text{J}$ muuttuu ääneksi ja kivien sisäenergiaksi.
 
 ### c)
@@ -102,12 +102,12 @@ $$ täsmää. Matka on lyhyt, koska kivellä on jäljellä vain noin $6\,\%$ alk
 **Periaate:** Energiaperiaatteen mukaan kitka tekee negatiivisen työn $-\mu mgs$, ja liukumatka on $s = \dfrac{v^2}{2\mu g}$ (luku *Mekaanisen energian säilyminen ja energiaperiaate*).
 **Mallivastaus:** Kivellä on irrotushetkellä tietty liike-energia $\tfrac12 mv^2$, ja liukuessaan se muuttuu kitkan tekemän negatiivisen työn kautta kiven ja jään sisäenergiaksi. Jokainen metri vie liike-energiaa määrän $\mu mg$.
 
-Kun harjaus pienentää kitkakerrointa, metriä kohti kuluu vähemmän liike-energiaa, joten sama liike-energia riittää pidempään matkaan: matka on kääntäen verrannollinen kitkakertoimeen. Harjaus ei siis lisää kiven energiaa, eikä kiven tarvitse koskea harjaan: se vain muuttaa jäätä kiven edessä niin, että kitkan työ metriä kohti pienenee.
+Kun harjaus pienentää kitkakerrointa, metriä kohti kuluu vähemmän liike-energiaa, joten sama liike-energia riittää pidempään matkaan: matka on kääntäen verrannollinen kitkakertoimeen. Harjaus ei siis lisää kiven energiaa, eikä harjan tarvitse koskea kiveen: se vain muuttaa jäätä kiven edessä niin, että kitkan työ metriä kohti pienenee.
 
 ### Yleisiä virheitä
 - a-kohdassa energiaperiaatteeseen otetaan potentiaalienergia, vaikka jää on vaakasuora, tai nopeudet vähennetään ennen neliöön korotusta: $(2{,}40 - 0{,}62)^2$ ei ole sama kuin $2{,}40^2 - 0{,}62^2$.
 - b-kohdassa oletetaan, että liike-energia säilyy, ja lasketaan nopeus siitä; liikemäärän säilyminen riittää, ja liike-energia tarkistetaan vasta sen jälkeen.
-- c-kohdassa käytetään heiton matkaa ja nopeuksia suoraan suhteessa, eli oletetaan matkan olevan verrannollinen nopeuteen eikä sen neliöön.
+- c-kohdassa matka lasketaan suoraan nopeuksien suhteesta, eli oletetaan matkan olevan verrannollinen nopeuteen eikä sen neliöön.
 
 ### Hyväksytään myös
 - a-kohdassa kinematiikalla: tasaisesti hidastuvassa liikkeessä $a = \dfrac{v_0^2 - v_1^2}{2s}$ ja $\mu = a : g$, sama tulos.
@@ -184,10 +184,10 @@ Kun harjaus pienentää kitkakerrointa, metriä kohti kuluu vähemmän liike-ene
 
 Katkoviiva on b- ja c-kohdan mallista laskettu käyrä, joka on piirretty vain näyttämään muodon.
 
-**Mallivastaus:** Pisteet eivät ole suoralla: nopeuden kasvaessa $10\,\text{km/h}$ matka kasvaa ensin noin $7{,}5\,\text{m}$ ja lopussa noin $13{,}5\,\text{m}$. Kuvaaja kaartuu ylöspäin, koska pysähtymismatka koostuu kahdesta osasta. Reaktiomatka kasvaa suoraan verrannollisesti nopeuteen, mutta jarrutusmatka kasvaa nopeuden neliössä: kaksinkertaisella nopeudella auton liike-energia, joka jarrutuksessa on muutettava sisäenergiaksi, on nelinkertainen. Siksi suora ei kuvaa aineistoa.
+**Mallivastaus:** Pisteet eivät ole suoralla: nopeuden kasvaessa $10\,\text{km/h}$ matka kasvaa ensin noin $7{,}5\,\text{m}$ ja lopussa noin $13{,}5\,\text{m}$. Kuvaaja kaartuu ylöspäin, koska pysähtymismatka koostuu kahdesta osasta. Reaktiomatka kasvaa suoraan verrannollisesti nopeuteen, mutta jarrutusmatka on verrannollinen nopeuden neliöön: kaksinkertaisella nopeudella auton liike-energia, joka jarrutuksessa on muutettava sisäenergiaksi, on nelinkertainen. Siksi suora ei kuvaa aineistoa.
 
 ### b)
-**Kysytty:** aineistosta muodostettu suure, joka on suora lähtönopeuden funktiona, sen kuvaaja ja sovitettu suora
+**Kysytty:** aineistosta muodostettu suure, jonka kuvaaja lähtönopeuden funktiona on suora, tämä kuvaaja ja sovitettu suora
 **Kuvaaja:** Pysähtymismatkan malli on $s_\text{p} = v_0 t_\text{r} + v_0^2 : (2a)$ (luku *Liikenneturvallisuus: jarrutus, turvavyö ja turvatyyny*). Kun yhtälö jaetaan nopeudella $v_0$, saadaan $\tfrac{s_\text{p}}{v_0} = t_\text{r} + \tfrac{1}{2a}\,v_0$: suora, jonka vakiotermi on $t_\text{r}$ ja kulmakerroin $1 : (2a)$. Nopeudet muunnetaan sijoittamalla, esimerkiksi $$
 \begin{aligned}
 &30\,\text{km/h} \\
@@ -306,7 +306,7 @@ Ympyröidyt kohdat ovat ne kaksi suoran pistettä, joista c-kohdan kulmakerroin 
 ### a)
 **Kysytty:** pitääkö väite 1 paikkansa, ja mistä tuulivoimalan teho riippuu
 **Periaate:** Tuulen teho on roottorin läpi sekunnissa virtaavan ilman liike-energia, ja voimala muuttaa siitä osuuden $\eta$ sähköksi: $P = \tfrac12 \eta \rho A v^3$ (luku *Vesi- ja tuulivoima energian muuntajina*).
-**Mallivastaus:** Väite on väärä, koska siinä teho oletetaan verrannolliseksi tuulen nopeuteen. Teho riippuu nopeudesta kahdella tavalla. Jokaisella ilmakilogrammalla on liike-energiaa $\tfrac12 v^2$, joka kasvaa nopeuden neliössä. Lisäksi roottorin läpi virtaa sekunnissa ilmaa massa $\rho A v$, joka kasvaa nopeuden mukana.
+**Mallivastaus:** Väite on väärä, koska siinä teho oletetaan verrannolliseksi tuulen nopeuteen. Teho riippuu nopeudesta kahdella tavalla. Jokaisella ilmakilogrammalla on liike-energiaa $\tfrac12 v^2$, joka on verrannollinen nopeuden neliöön. Lisäksi roottorin läpi virtaa sekunnissa ilmaa massa $\rho A v$, joka kasvaa nopeuden mukana.
 
 Siksi teho on verrannollinen nopeuden kuutioon. Kun nopeus kasvaa $6\,\text{m/s}$:sta $9\,\text{m/s}$:iin, teho kasvaa kertoimella $\dfrac{P_2}{P_1} = \left(\dfrac{v_2}{v_1}\right)^3 = \left(\tfrac{9}{6}\right)^3 = 3{,}375$, eli noin $240\,\%$ eikä $50\,\%$. Tämä pätee, kun hyötysuhde pysyy suunnilleen samana ja voimala ei vielä käy nimellisteholla; sen yläpuolella lapoja käännetään ja teho rajoitetaan.
 
@@ -367,9 +367,9 @@ Hitaat kärryt viipyvät matkalla kauemmin, ja vakiosuuruinen vastusvoima pienen
 ### c)
 **Kysytty:** parannettu koejärjestely liikemäärän säilymisen testaamiseen
 **Periaate:** Säilymislakia voi testata vain, kun ulkoisten voimien vaikutus mittausten välillä on pieni ja mittausten epävarmuus tunnetaan (luvut *Liikemäärän säilyminen ja yksiulotteiset törmäykset* ja *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*).
-**Mallivastaus:** Nopeudet mitataan mahdollisimman läheltä törmäystä: esimerkiksi valoportit juuri ennen ja heti jälkeen törmäyskohdan, tai videoanalyysillä piirretään kummankin kärryn $(t, v)$-kuvaaja ja luetaan nopeudet törmäyshetkellä suorien jatkeilta.
+**Mallivastaus:** Nopeudet mitataan mahdollisimman läheltä törmäystä: esimerkiksi valoporteilla juuri ennen törmäyskohtaa ja heti sen jälkeen, tai videoanalyysillä piirretään kummankin kärryn $(t, v)$-kuvaaja ja luetaan nopeudet törmäyshetkellä suorien jatkeilta.
 
-Vierimisvastuksen vaikutus pienennetään käyttämällä ilmatyynyrataa tai kallistamalla rataa hieman niin, että yksin työnnetty kärry liikkuu tasaisella nopeudella. Kärryjen massat punnitaan vaa'alla tarranauhoineen. Jokainen koe toistetaan useita kertoja, ja nopeuden ja massan epävarmuudesta arvioidaan, kuinka suuri liikemäärien ero voi olla pelkän mittausepävarmuuden takia.
+Vierimisvastuksen vaikutusta pienennetään käyttämällä ilmatyynyrataa tai kallistamalla rataa hieman niin, että yksin työnnetty kärry liikkuu tasaisella nopeudella. Kärryjen massat punnitaan vaa'alla tarranauhoineen. Jokainen koe toistetaan useita kertoja, ja nopeuden ja massan epävarmuudesta arvioidaan, kuinka suuri liikemäärien ero voi olla pelkän mittausepävarmuuden takia.
 
 Lisäksi vaihdellaan massoja ja nopeuksia: jos liikemäärä säilyy kaikissa kokeissa epävarmuuden rajoissa, tulos tukee säilymislakia. Samoista mittauksista lasketaan liike-energia ennen ja jälkeen ja verrataan muuttunutta osuutta teoreettiseen arvoon $\dfrac{m_\text{B}}{m_\text{A} + m_\text{B}} = 48\,\%$, jolloin raportti erottaa liikemäärän ja energian.
 
@@ -478,7 +478,7 @@ $$
 ### b)
 **Annettu:** $E_{\text{p}0} = 40\,\text{J}$, lopun liike-energia $E_\text{k} = 25\,\text{J}$ (sinisen palkin yläreuna), rinteen pituus $s = 6{,}0\,\text{m}$; alussa $E_\text{k0} = 0$ ja lopussa $E_\text{p} = 0$
 **Kysytty:** kitkavoiman työ $W_\text{kitka}$ ja kitkavoiman suuruus $F$
-**Periaate:** Kelkkaan vaikuttavat paino, tukivoima ja liukukitka. Tukivoima on kohtisuorassa liikettä vastaan, joten se ei tee työtä. Kitka muuttaa mekaanista energiaa, joten käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*): alkuenergia ja muiden voimien työ ovat yhtä suuret kuin loppuenergia. Liukukitkavoima on liikettä vastaan, joten sen työ on negatiivinen: $W_\text{kitka} = -Fs$.
+**Periaate:** Kelkkaan vaikuttavat paino, tukivoima ja liukukitka. Tukivoima on kohtisuorassa liikettä vastaan, joten se ei tee työtä. Kitka muuttaa mekaanista energiaa, joten käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*): alkuenergia ja muiden voimien työ ovat yhteensä yhtä suuret kuin loppuenergia. Liukukitkavoima on liikettä vastaan, joten sen työ on negatiivinen: $W_\text{kitka} = -Fs$.
 **Kuvaajan lukeminen:** Sininen palkki ulottuu $25\,\text{J}$:iin, joten $E_\text{k} = 25\,\text{J}$. Kitkan työtä ei ole piirretty.
 **Kaava:** $E_{\text{p}0} + W_\text{kitka} = E_\text{k}$, joten $W_\text{kitka} = E_\text{k} - E_{\text{p}0}$; ja $W_\text{kitka} = -Fs$, joten $F = \dfrac{-W_\text{kitka}}{s}$
 **Muunnokset:** Ei tarvita: $1\,\text{J} = 1\,\text{N m}$.
@@ -649,7 +649,7 @@ $$, sama kuin liike-energia. Pallon massa ei vaikuta korkeuteen, vain nopeus.
 ### d)
 **Annettu:** $m = 0{,}43\,\text{kg}$, $E_\text{k0} = 33{,}9\,\text{J}$ lähdössä, mitattu korkeus $h_\text{mitattu} = 6{,}5\,\text{m}$, nopeus $0$ korkeimmassa kohdassa
 **Kysytty:** ilmanvastuksen työ $W_\text{ilma}$ ja keskimääräinen ilmanvastus $F$
-**Periaate:** Ilmanvastus on liikettä vastaan, joten mekaaninen energia ei säily. Käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*): alkuenergia ja ilmanvastuksen työ ovat yhtä suuret kuin loppuenergia. Ylhäällä liike-energia on nolla ja potentiaalienergia $mgh_\text{mitattu}$. Ilmanvastuksen työ on negatiivinen: $W_\text{ilma} = -Fh_\text{mitattu}$, jossa $F$ on voiman keskiarvo koko nousun ajalta.
+**Periaate:** Ilmanvastus on liikettä vastaan, joten mekaaninen energia ei säily. Käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*): alkuenergia ja ilmanvastuksen työ ovat yhteensä yhtä suuret kuin loppuenergia. Ylhäällä liike-energia on nolla ja potentiaalienergia $mgh_\text{mitattu}$. Ilmanvastuksen työ on negatiivinen: $W_\text{ilma} = -Fh_\text{mitattu}$, jossa $F$ on voiman keskiarvo koko nousun ajalta.
 **Kaava:** $E_\text{k0} + W_\text{ilma} = mgh_\text{mitattu}$, joten $W_\text{ilma} = mgh_\text{mitattu} - E_\text{k0}$ ja $F = \dfrac{-W_\text{ilma}}{h_\text{mitattu}}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$

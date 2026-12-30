@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a22a7e9a47701acb
+CONTENT-HASH: 7d81ae52f573e8c9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- hp-syvyys-ilman-g and hp-kpa-pascaleina feedbacks still repeat the formula.
+None.
 
 ## Checked
-- Delta: torni wording (fi, fi-easy, en) is now two clear sentences and stays neutral about the unknown depth; earlier polish resolved.
-- "muutama metri tai vähemmän" / "a few metres or less" reads correctly and matches in all three languages.
+- 2 changed template rows read.
+- sea-water tilanne read.

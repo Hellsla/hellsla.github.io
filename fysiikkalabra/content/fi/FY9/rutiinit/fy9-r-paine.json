@@ -40,7 +40,7 @@
    "tilanne": {
     "rengas": "Autonrenkaan sisällä paine on $ {{p}}\\,\\text{kPa}$. Paine vaikuttaa renkaan sisäpinnan osaan, jonka pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
     "manta": "Kaasun paine on $ {{p}}\\,\\text{kPa}$ ja se vaikuttaa pumpun mäntään. Männän pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
-    "imukuppi": "Imukupin ja seinän välissä on alipaine, joten ulkoilma painaa kuppia paine-eron $ {{p}}\\,\\text{kPa}$ verran. Kupin pinta-ala on $ {{A}}\\,\\text{cm}^{2}$."
+    "imukuppi": "Imukupin ja seinän välissä on alipaine, joten ulkoilma painaa kuppia seinää vasten. Paine-ero on $ {{p}}\\,\\text{kPa}$. Kupin pinta-ala on $ {{A}}\\,\\text{cm}^{2}$."
    },
    "kysymys": "Laske pinta-alaan kohdistuvan voiman suuruus yksikössä $\\text{N}$.",
    "ratkaisu": [
@@ -50,7 +50,7 @@
     "**Muunnokset.** Paine on kilopascaleina ja pinta-ala neliösenttimetreinä: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $A={{A}}\\cdot0{,}0001\\,\\text{m}^{2}$.",
     "**Sijoitus.** $F={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{A}}\\cdot0{,}0001\\,\\text{m}^{2}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $F/A={{a}}\\,\\text{N}/({{A}}\\cdot0{,}0001\\,\\text{m}^{2})\\approx{{p}}\\cdot1000\\,\\text{Pa}$. Voima on joidenkin kymmenien tai satojen newtonien suuruinen, kun pinta-ala on kymmeniä neliösenttimetrejä."
+    "**Järkevyys.** Tarkistus: $F/A={{a}}\\,\\text{N}/({{A}}\\cdot0{,}0001\\,\\text{m}^{2})\\approx{{p}}\\cdot1000\\,\\text{Pa}$. Voima on kymmeniä tai satoja newtoneja, kun pinta-ala on kymmeniä neliösenttimetrejä."
    ]
   }
  },

@@ -148,7 +148,7 @@
     },
     {
      "text": "Kahdeksankertaiseksi, koska teho riippuu nopeuden kuutiosta.",
-     "feedback": "Oikein. $P = \\tfrac12\\eta\\rho Av^3$, joten kerroin on $2^3 = 8$. Nimellistehon jälkeen tehoa rajoitetaan, eikä kaava enää päde. Kertaa tarvittaessa luvussa *Vesi- ja tuulivoima energian muuntajina*.",
+     "feedback": "Oikein. $P = \\tfrac12\\eta\\rho Av^3$, joten kerroin on $2^3 = 8$. Kun nimellisteho on saavutettu, tehoa rajoitetaan, eikä kaava enää päde. Kertaa tarvittaessa luvussa *Vesi- ja tuulivoima energian muuntajina*.",
      "correct": true
     }
    ]
@@ -284,7 +284,7 @@
     },
     {
      "text": "Jarrutusmatka kaksinkertaistuu, mutta pysähtymismatka kasvaa vähemmän.",
-     "feedback": "Oikein. $s_\\text{p} = v_0 t_\\text{r} + \\tfrac{v_0^2}{2a}$. Kun $a$ puolittuu, jälkimmäinen termi kaksinkertaistuu, mutta reaktiomatka pysyy samana. Esimerkiksi $t_\\text{r} = 1{,}0\\,\\text{s}$ ja $a = 8{,}0\\,\\text{m/s}^2$ antavat $22\\,\\text{m} + 31\\,\\text{m} = 53\\,\\text{m}$, märällä $22\\,\\text{m} + 62\\,\\text{m} = 84\\,\\text{m}$.",
+     "feedback": "Oikein. $s_\\text{p} = v_0 t_\\text{r} + \\tfrac{v_0^2}{2a}$. Kun $a$ puolittuu, jälkimmäinen termi kaksinkertaistuu, mutta reaktiomatka pysyy samana. Esimerkiksi kuivalla tiellä $t_\\text{r} = 1{,}0\\,\\text{s}$ ja $a = 8{,}0\\,\\text{m/s}^2$ antavat $22\\,\\text{m} + 31\\,\\text{m} = 53\\,\\text{m}$, märällä $22\\,\\text{m} + 62\\,\\text{m} = 84\\,\\text{m}$.",
      "correct": true
     }
    ]
@@ -321,7 +321,7 @@
      "feedback": "Unohdit alkunopeuden. Pyöräilijällä on jo mäen päällä liike-energiaa $\\tfrac12 mv_1^2$, ja se kuuluu energiaperiaatteeseen."
     }
    ],
-   "solution": "**Annettu:** $v_1 = 5{,}0\\,\\text{m/s}$, korkeusero $h = 22\\,\\text{m}$, $m = 85\\,\\text{kg}$, vastusvoimien työ $W_\\text{muut} = -11\\,\\text{kJ}$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** nopeus $v_2$ mäen alla\n\n**Periaate:** Paino tekee työtä, joka otetaan huomioon potentiaalienergian muutoksena. Tukivoima on kohtisuorassa liikettä vastaan eikä tee työtä. Ilmanvastus ja vierimisvastus ovat muita voimia, joiden työ tunnetaan, joten käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*). Nollataso valitaan mäen alle.\n\n**Kaava:** $$\n\\begin{aligned}\n&\\tfrac12 mv_1^2 + mgh + W_\\text{muut} \\\\\n&= \\tfrac12 mv_2^2\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{v_1^2 + 2gh + \\dfrac{2W_\\text{muut}}{m}}$\n\n**Muunnokset:** $-11\\,\\text{kJ} = -11 \\cdot 1000\\,\\text{J} = -11\\,000\\,\\text{J}$\n\n**Sijoitus:** $$\n\\begin{aligned}\nv_2^2 &= \\left(5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}\\right)^2 \\\\\n&+ 2 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 22\\,\\text{m} \\\\\n&+ \\dfrac{2 \\cdot (-11\\,000\\,\\text{J})}{85\\,\\text{kg}} \\\\\n&= 25{,}0\\,\\tfrac{\\text{m}^2}{\\text{s}^2} + 431{,}6\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&- 258{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&= 197{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2}\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{197{,}8}\\,\\text{m/s} = 14{,}06\\,\\text{m/s}$\n\n**Vastaus:** $v_2 \\approx 14\\,\\text{m/s}$ eli noin $51\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten korkeus $22\\,\\text{m}$ ja työ $11\\,\\text{kJ}$.\n\n**Järkevyys:** Ilman vastusvoimia nopeus olisi $\\sqrt{456{,}6}\\,\\text{m/s} \\approx 21\\,\\text{m/s}$. Vastusvoimat vievät tässä yli puolet laskussa vapautuvasta potentiaalienergiasta $mgh \\approx 18{,}3\\,\\text{kJ}$, mikä sopii suurella nopeudella, kun ilmanvastus kasvaa nopeasti."
+   "solution": "**Annettu:** $v_1 = 5{,}0\\,\\text{m/s}$, korkeusero $h = 22\\,\\text{m}$, $m = 85\\,\\text{kg}$, vastusvoimien työ $W_\\text{muut} = -11\\,\\text{kJ}$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** nopeus $v_2$ mäen alla\n\n**Periaate:** Paino tekee työtä, joka otetaan huomioon potentiaalienergian muutoksena. Tukivoima on kohtisuorassa liikettä vastaan eikä tee työtä. Ilmanvastus ja vierimisvastus ovat muita voimia, joiden työ tunnetaan, joten käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*). Nollataso valitaan mäen alle.\n\n**Kaava:** $$\n\\begin{aligned}\n&\\tfrac12 mv_1^2 + mgh + W_\\text{muut} \\\\\n&= \\tfrac12 mv_2^2\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{v_1^2 + 2gh + \\dfrac{2W_\\text{muut}}{m}}$\n\n**Muunnokset:** $-11\\,\\text{kJ} = -11 \\cdot 1000\\,\\text{J} = -11\\,000\\,\\text{J}$\n\n**Sijoitus:** $$\n\\begin{aligned}\nv_2^2 &= \\left(5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}\\right)^2 \\\\\n&+ 2 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 22\\,\\text{m} \\\\\n&+ \\dfrac{2 \\cdot (-11\\,000\\,\\text{J})}{85\\,\\text{kg}} \\\\\n&= 25{,}0\\,\\tfrac{\\text{m}^2}{\\text{s}^2} + 431{,}6\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&- 258{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&= 197{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2}\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{197{,}8}\\,\\text{m/s} = 14{,}06\\,\\text{m/s}$\n\n**Vastaus:** $v_2 \\approx 14\\,\\text{m/s}$ eli noin $51\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten korkeus $22\\,\\text{m}$ ja työ $11\\,\\text{kJ}$.\n\n**Järkevyys:** Ilman vastusvoimia nopeus olisi $\\sqrt{456{,}6}\\,\\text{m/s} \\approx 21\\,\\text{m/s}$. Vastusvoimat vievät tässä yli puolet laskussa vapautuvasta potentiaalienergiasta $mgh \\approx 18{,}3\\,\\text{kJ}$, mikä on uskottavaa, koska ilmanvastus kasvaa nopeasti nopeuden kasvaessa."
   },
   {
    "id": "pienvesivoimala",
@@ -333,7 +333,7 @@
    "unit": "MW",
    "tolerance": 0.02,
    "hints": [
-    "Kuinka paljon potentiaalienergiaa sekunnissa turbiinien läpi virtaava vesi menettää?",
+    "Kuinka paljon potentiaalienergiaa turbiinien läpi virtaava vesi menettää sekunnissa?",
     "Sekunnissa virtaavan veden massa on $\\rho Q$, ja sen potentiaalienergia on $\\rho Q g h$ joka sekunti.",
     "$$\n\\begin{aligned}\nP &= \\eta \\rho Q g h \\\\\n&= 0{,}88 \\cdot 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 45\\,\\tfrac{\\text{m}^3}{\\text{s}} \\\\\n&\\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 8{,}5\\,\\text{m}\n\\end{aligned}\n$$."
    ],
@@ -381,7 +381,7 @@
      "feedback": "Käytit aikaa $0{,}012\\,\\text{s}$. Pysähtymisaika on $0{,}12\\,\\text{s}$."
     }
    ],
-   "solution": "**Annettu:** $m = 70\\,\\text{kg}$, törmäysnopeus $v = 40\\,\\text{km/h}$, loppunopeus $0$, pysähtymisaika $\\Delta t = 0{,}12\\,\\text{s}$\n\n**Kysytty:** matkustajaan kohdistuva keskimääräinen kokonaisvoima $F_\\text{ka}$ kilonewtoneina\n\n**Periaate:** Matkustajan liikemäärä muuttuu arvosta $mv$ nollaan, ja impulssiperiaatteen mukaan muutos on yhtä suuri kuin kokonaisvoiman impulssi. Keskimääräinen voima on liikemäärän muutos jaettuna pysähtymisajalla (luku *Liikemäärä ja impulssi*).\n\n**Kaava:** $F_\\text{ka}\\,\\Delta t = |\\Delta p| = mv$, joten $F_\\text{ka} = \\dfrac{mv}{\\Delta t}$\n\n**Muunnokset:** $40\\,\\text{km/h} = 40 \\cdot \\dfrac{1000\\,\\text{m}}{3600\\,\\text{s}} = 11{,}11\\,\\text{m/s}$ ja lopuksi $1\\,\\text{N} = 0{,}001\\,\\text{kN}$\n\n**Sijoitus:** $F_\\text{ka} = \\dfrac{70\\,\\text{kg} \\cdot 11{,}11\\,\\tfrac{\\text{m}}{\\text{s}}}{0{,}12\\,\\text{s}} = \\dfrac{777{,}8\\,\\text{kg} \\cdot \\text{m/s}}{0{,}12\\,\\text{s}} = 6481\\,\\text{N} = 6{,}481\\,\\text{kN}$\n\n**Vastaus:** $F_\\text{ka} \\approx 6{,}5\\,\\text{kN}$, kaksi merkitsevää numeroa kuten aika $0{,}12\\,\\text{s}$ ja nopeus $40\\,\\text{km/h}$.\n\n**Järkevyys:** Voima on noin $6481\\,\\text{N} : (70\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}) \\approx 9{,}4$ kertaa matkustajan paino. Ilman vyötä matkustaja pysähtyisi kojelautaan sekunnin sadasosissa, ja voima olisi noin kymmenkertainen."
+   "solution": "**Annettu:** $m = 70\\,\\text{kg}$, törmäysnopeus $v = 40\\,\\text{km/h}$, loppunopeus $0$, pysähtymisaika $\\Delta t = 0{,}12\\,\\text{s}$\n\n**Kysytty:** matkustajaan kohdistuva keskimääräinen kokonaisvoima $F_\\text{ka}$ kilonewtoneina\n\n**Periaate:** Matkustajan liikemäärä muuttuu arvosta $mv$ nollaan, ja impulssiperiaatteen mukaan muutos on yhtä suuri kuin kokonaisvoiman impulssi. Keskimääräinen voima on liikemäärän muutos jaettuna pysähtymisajalla (luku *Liikemäärä ja impulssi*).\n\n**Kaava:** $F_\\text{ka}\\,\\Delta t = |\\Delta p| = mv$, joten $F_\\text{ka} = \\dfrac{mv}{\\Delta t}$\n\n**Muunnokset:** $40\\,\\text{km/h} = 40 \\cdot \\dfrac{1000\\,\\text{m}}{3600\\,\\text{s}} = 11{,}11\\,\\text{m/s}$ ja lopuksi $1\\,\\text{N} = 0{,}001\\,\\text{kN}$\n\n**Sijoitus:** $F_\\text{ka} = \\dfrac{70\\,\\text{kg} \\cdot 11{,}11\\,\\tfrac{\\text{m}}{\\text{s}}}{0{,}12\\,\\text{s}} = \\dfrac{777{,}8\\,\\text{kg} \\cdot \\text{m/s}}{0{,}12\\,\\text{s}} = 6481\\,\\text{N} = 6{,}481\\,\\text{kN}$\n\n**Vastaus:** $F_\\text{ka} \\approx 6{,}5\\,\\text{kN}$, kaksi merkitsevää numeroa kuten aika $0{,}12\\,\\text{s}$ ja nopeus $40\\,\\text{km/h}$.\n\n**Järkevyys:** Voima on noin $6481\\,\\text{N} : (70\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}) \\approx 9{,}4$ kertaa niin suuri kuin matkustajan paino. Ilman vyötä matkustaja pysähtyisi kojelautaan sekunnin sadasosissa, ja voima olisi noin kymmenkertainen."
   },
   {
    "id": "taklaus",
@@ -476,10 +476,10 @@
    "title": "3. Selitä",
    "prompt": "Kaksi samanlaista autoa törmää nokkakolarissa toisiinsa, kumpikin nopeudella $50\\,\\text{km/h}$. Toisessa kokeessa samanlainen auto törmää samalla nopeudella liikkumattomaan betoniseinään. Kumpi on kuljettajalle vaarallisempi? Perustele liikemäärällä, impulssilla ja energialla.",
    "criteria": [
-    "Vastaus perustelee liikemäärän säilymisellä, että symmetrisessä nokkakolarissa kokonaisliikemäärä on nolla, joten autot pysähtyvät paikalleen.",
-    "Vastaus toteaa, että kummassakin kokeessa kuljettajan liikemäärä muuttuu arvosta $mv$ nollaan, joten impulssi on sama.",
-    "Vastaus perustelee, että pysähtymisaika on sama, koska kumpikin auto rypistyy samalla tavalla, joten keskimääräinen voima on sama.",
-    "Vastaus vertaa energioita: kummassakin kokeessa yhden auton liike-energia $\\tfrac12 mv^2$ muuttuu sen oman keulan sisäenergiaksi ja muodonmuutokseksi, joten tilanteet ovat yhtä vaarallisia."
+    "Perustelin liikemäärän säilymisellä, että symmetrisessä nokkakolarissa kokonaisliikemäärä on nolla, joten autot pysähtyvät paikalleen.",
+    "Totesin, että kummassakin kokeessa kuljettajan liikemäärä muuttuu arvosta $mv$ nollaan, joten impulssi on sama.",
+    "Perustelin, että pysähtymisaika on sama, koska kumpikin auto rypistyy samalla tavalla, joten keskimääräinen voima on sama.",
+    "Vertasin energioita: kummassakin kokeessa yhden auton liike-energia $\\tfrac12 mv^2$ muuttuu sen oman keulan sisäenergiaksi ja muodonmuutokseksi, joten tilanteet ovat yhtä vaarallisia."
    ],
    "model": "Tilanteet ovat kuljettajalle yhtä vaarallisia. Nokkakolarissa autojen liikemäärät ovat yhtä suuret ja vastakkaiset, joten kokonaisliikemäärä on nolla. Se säilyy törmäyksessä, joten autot pysähtyvät paikalleen, aivan kuin kumpikin olisi ajanut seinään. Kuljettajan liikemäärä muuttuu kummassakin kokeessa arvosta $mv$ nollaan, joten häneen kohdistuva impulssi on sama.\n\nKumpikin auto rypistyy samalla tavalla, joten pysähtymisaika ja siksi keskimääräinen voima $F_\\text{ka} = mv : \\Delta t$ ovat samat. Myös energia täsmää: nokkakolarissa sisäenergiaksi muuttuu kahden auton liike-energia, mutta sen ottaa vastaan kaksi keulaa, kumpikin oman auton $\\tfrac12 mv^2$. Vaarallisempi olisi törmäys raskaampaan tai nopeampaan autoon tai törmäys, jossa oma keula rypistyy lyhyemmän matkan, koska se lyhentää pysähtymisaikaa.",
    "practice": "Kertaa impulssi ja keskimääräinen voima luvussa [*Liikemäärä ja impulssi*](fy4-9.html) ja törmäykset luvussa [*Liikemäärän säilyminen ja yksiulotteiset törmäykset*](fy4-10.html)."

@@ -36,7 +36,7 @@
     },
     {
      "text": "Paino, tukivoima, kitka ja mailan voima, joka heikkenee.",
-     "feedback": "Maila vaikuttaa kiekkoon vain kosketuksen aikana. Liukuvaan kiekkoon ei vaikuta mikään eteenpäin: voimaa tarvitaan liikkeen muuttamiseen, ei sen ylläpitämiseen. Kertaa luvussa *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*."
+     "feedback": "Maila vaikuttaa kiekkoon vain kosketuksen aikana. Liukuvaan kiekkoon ei vaikuta mikään voima eteenpäin: voimaa tarvitaan liikkeen muuttamiseen, ei sen ylläpitämiseen. Kertaa luvussa *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*."
     },
     {
      "text": "Paino, tukivoima ja liikkeen voima, joka on kitkaa suurempi.",
@@ -101,7 +101,7 @@
     },
     {
      "text": "$N > G$, koska narun veto painaa pulkkaa lunta vasten.",
-     "feedback": "Naru vetää pulkkaa vinosti *ylöspäin*, joten se keventää pulkan painautumista lunta vasten. Vinossa työnnössä alaspäin tukivoima olisi painoa suurempi. Kertaa luvussa *Voimakuvio ja voimien yhteisvaikutus*."
+     "feedback": "Naru vetää pulkkaa vinosti *ylöspäin*, joten pulkka painautuu lunta vasten kevyemmin. Vinossa työnnössä alaspäin tukivoima olisi painoa suurempi. Kertaa luvussa *Voimakuvio ja voimien yhteisvaikutus*."
     },
     {
      "text": "$N < G$, koska narun voimalla on ylöspäin osoittava komponentti.",
@@ -259,7 +259,7 @@
      },
      {
       "text": "Kiihtyvyysnuoli ei kuulu voimakuvion viereen lainkaan.",
-      "feedback": "Kiihtyvyyden saa merkitä kappaleen viereen omalla värillään, kun se ei ole voima. Kuviossa näin on tehty oikein; virhe on yhden voiman suunnassa."
+      "feedback": "Kiihtyvyyden saa merkitä kappaleen viereen omalla värillään, kunhan sitä ei piirretä voimaksi. Kuviossa näin on tehty oikein; virhe on yhden voiman suunnassa."
      }
     ]
    }
@@ -273,7 +273,7 @@
    "choices": [
     {
      "text": "Kiihtyvyys pysyy arvossa $g$, kunnes se putoaa yhtäkkiä nollaan.",
-     "feedback": "Ilmanvastus kasvaa vähitellen nopeuden mukana, joten kokonaisvoima ja kiihtyvyys pienenevät vähitellen eivätkä katkea yhtäkkiä."
+     "feedback": "Ilmanvastus kasvaa vähitellen nopeuden mukana, joten kokonaisvoima ja kiihtyvyys pienenevät vähitellen eivätkä putoa nollaan yhtäkkiä."
     },
     {
      "text": "Kiihtyvyys kasvaa nollasta arvoon $g$, kun nopeus kasvaa.",
@@ -303,7 +303,7 @@
     },
     {
      "text": "$T = 49{,}1\\,\\text{N}$, koska lanka kannattelee molempia kappaleita.",
-     "feedback": "Painojen summa olisi väkipyörän kiinnityksen voima levossa, ei langan jännitysvoima. Kumpaankin kappaleeseen lanka vetää voimalla $T$, joka on painojen välissä."
+     "feedback": "Painojen summa olisi voima, jolla kiinnitys kannattelee väkipyörää, jos kappaleet eivät kiihtyisi, ei langan jännitysvoima. Kumpaankin kappaleeseen lanka vetää voimalla $T$, joka on painojen välissä."
     },
     {
      "text": "$T$ on painojen $19{,}6\\,\\text{N}$ ja $29{,}4\\,\\text{N}$ välissä.",
@@ -365,7 +365,7 @@
    "mistakes": [
     {
      "value": 0.30795,
-     "feedback": "Käytit tukivoimana painoa $mg$. Narun pystykomponentti kannattelee osan pulkasta, joten $N = mg - T\\sin\\alpha$ on painoa pienempi."
+     "feedback": "Käytit tukivoimana painoa $mg$. Narun pystykomponentti kannattelee osan pulkan painosta, joten $N = mg - T\\sin\\alpha$ on painoa pienempi."
     },
     {
      "value": 0.33979,
@@ -438,7 +438,7 @@
      "feedback": "Massa on muutettava kilogrammoiksi: $270\\,\\text{g} = 0{,}270\\,\\text{kg}$."
     }
    ],
-   "solution": "**Annettu:** massa $m = 270\\,\\text{g}$, ilmanvastus $F_\\text{v} = 0{,}60\\,\\text{N}$, pallo nousee, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** pallon kiihtyvyys $a$\n\n**Periaate:** Lyönnin jälkeen palloon vaikuttavat vain Maa (paino) ja ilma (ilmanvastus). Ilmanvastus osoittaa nopeutta vastaan, joten nousevalla pallolla se osoittaa alas painon kanssa. Kokonaisvoima ja kiihtyvyys osoittavat alas (luku *Ilmanvastus ja putoaminen ilmassa*).\n\n**Voimakuvio:** Pallo suorakulmiona, positiivinen suunta alas. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ alas. Nopeus ylös ja kiihtyvyys alas merkitään erikseen.\n```voimakuvio\nG 2,6487\nF_v 0,60 alas työntö @ylä\na alas\nv ylös\n```\n\n**Kaava:** $mg + F_\\text{v} = ma$, joten $a = g + \\dfrac{F_\\text{v}}{m}$\n\n**Muunnokset:** $270\\,\\text{g} = 270 \\cdot 0{,}001\\,\\text{kg} = 0{,}270\\,\\text{kg}$\n\n**Sijoitus:** $a = 9{,}81\\,\\text{m/s}^2 + \\dfrac{0{,}60\\,\\text{N}}{0{,}270\\,\\text{kg}} = 9{,}81\\,\\text{m/s}^2 + 2{,}222\\,\\text{m/s}^2 = 12{,}03\\,\\text{m/s}^2$\n\n**Vastaus:** $a \\approx 12\\,\\text{m/s}^2$ alaspäin, kaksi merkitsevää numeroa kuten ilmanvastuksessa $0{,}60\\,\\text{N}$.\n\n**Järkevyys:** Kiihtyvyys on suurempi kuin $g$, koska kumpikin voima hidastaa nousua: pallo pysähtyy nopeammin kuin ilman ilmanvastusta. Ilmanvastus on noin viidesosa painosta $2{,}65\\,\\text{N}$, mikä sopii kovaa lyödylle kevyelle pallolle."
+   "solution": "**Annettu:** massa $m = 270\\,\\text{g}$, ilmanvastus $F_\\text{v} = 0{,}60\\,\\text{N}$, pallo nousee, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** pallon kiihtyvyys $a$\n\n**Periaate:** Lyönnin jälkeen palloon vaikuttavat vain Maa (paino) ja ilma (ilmanvastus). Ilmanvastus osoittaa nopeutta vastaan, joten nousevalla pallolla se osoittaa alas, samaan suuntaan kuin paino. Kokonaisvoima ja kiihtyvyys osoittavat alas (luku *Ilmanvastus ja putoaminen ilmassa*).\n\n**Voimakuvio:** Pallo suorakulmiona, positiivinen suunta alas. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ alas. Nopeus ylös ja kiihtyvyys alas merkitään erikseen.\n```voimakuvio\nG 2,6487\nF_v 0,60 alas työntö @ylä\na alas\nv ylös\n```\n\n**Kaava:** $mg + F_\\text{v} = ma$, joten $a = g + \\dfrac{F_\\text{v}}{m}$\n\n**Muunnokset:** $270\\,\\text{g} = 270 \\cdot 0{,}001\\,\\text{kg} = 0{,}270\\,\\text{kg}$\n\n**Sijoitus:** $a = 9{,}81\\,\\text{m/s}^2 + \\dfrac{0{,}60\\,\\text{N}}{0{,}270\\,\\text{kg}} = 9{,}81\\,\\text{m/s}^2 + 2{,}222\\,\\text{m/s}^2 = 12{,}03\\,\\text{m/s}^2$\n\n**Vastaus:** $a \\approx 12\\,\\text{m/s}^2$ alaspäin, kaksi merkitsevää numeroa kuten ilmanvastuksessa $0{,}60\\,\\text{N}$.\n\n**Järkevyys:** Kiihtyvyys on suurempi kuin $g$, koska kumpikin voima hidastaa nousua: pallo pysähtyy nopeammin kuin ilman ilmanvastusta. Ilmanvastus on noin viidesosa painosta $2{,}65\\,\\text{N}$, mikä sopii kovaa lyödylle kevyelle pallolle."
   },
   {
    "id": "lisaa",
@@ -508,10 +508,10 @@
    "title": "3. Selitä",
    "prompt": "Raskas ja kevyt puulaatikko, joiden pohjat ovat samaa puuta, ovat lankulla. Lankkua kallistetaan hitaasti. Selitä voimakuvion ja liikeyhtälön avulla, miksi laatikot lähtevät liukumaan samalla kaltevuuskulmalla, vaikka raskaampaan vaikuttaa suurempi paino.",
    "criteria": [
-    "Vastaus kertoo, että rinnettä alas vie painon komponentti $mg\\sin\\alpha$, joka on verrannollinen massaan.",
-    "Vastaus kertoo, että tukivoima on $N = mg\\cos\\alpha$ ja siksi lepokitkan yläraja $\\mu_0 mg\\cos\\alpha$ on myös verrannollinen massaan.",
-    "Vastaus kirjoittaa liukumisen ehdon $mg\\sin\\alpha = \\mu_0 mg\\cos\\alpha$ ja toteaa, että massa supistuu: $\\tan\\alpha_0 = \\mu_0$.",
-    "Vastaus toteaa, että rajakulma riippuu vain pintojen lepokitkakertoimesta, ja mainitsee mallin oletuksen (kitka ei riipu pinta-alasta)."
+    "Kerroin, että rinnettä alas vie painon komponentti $mg\\sin\\alpha$, joka on verrannollinen massaan.",
+    "Kerroin, että tukivoima on $N = mg\\cos\\alpha$ ja siksi lepokitkan yläraja $\\mu_0 mg\\cos\\alpha$ on myös verrannollinen massaan.",
+    "Kirjoitin liukumisen ehdon $mg\\sin\\alpha = \\mu_0 mg\\cos\\alpha$ ja totesin, että massa supistuu: $\\tan\\alpha_0 = \\mu_0$.",
+    "Totesin, että rajakulma riippuu vain pintojen lepokitkakertoimesta, ja mainitsin mallin oletuksen (kitka ei riipu pinta-alasta)."
    ],
    "model": "Valitaan kappaleeksi laatikko. Siihen vaikuttavat paino $\\overline{G}$ suoraan alas, lankun tukivoima $\\overline{N}$ kohtisuoraan lankkua vastaan ja lepokitka $\\overline{F}_\\mu$ lankkua ylös. Kun $x$-akseli on lankun suuntainen, painon komponentti $mg\\sin\\alpha$ pyrkii viemään laatikkoa alas, ja kohtisuorassa suunnassa $N = mg\\cos\\alpha$. Lepokitka voi olla enintään $\\mu_0 N = \\mu_0 mg\\cos\\alpha$.\n\nLaatikko lähtee liukumaan, kun $mg\\sin\\alpha$ kasvaa yhtä suureksi kuin tämä yläraja: $mg\\sin\\alpha_0 = \\mu_0 mg\\cos\\alpha_0$. Raskaammalla laatikolla sekä alas vievä komponentti että kitkan yläraja ovat suurempia, samassa suhteessa kuin massa. Massa supistuu, ja $\\tan\\alpha_0 = \\mu_0$: rajakulma riippuu vain pintojen lepokitkakertoimesta. Tulos pätee mallissa $F_{\\mu_0} = \\mu_0 N$, jossa kitka ei riipu kosketuspinnan alasta.",
    "practice": "Kertaa rinteen voimat ja rajakulma luvussa [*Paino, kitka ja kalteva taso*](fy4-6.html)."

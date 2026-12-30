@@ -1,5 +1,5 @@
 {
- "intro": "Yksitoista ylioppilaskokeen tyylistä tehtävää kokoaa tunnin paineen, noston, kaasut ja lämpövoimakoneen. Yksi tehtävistä on soveltava aineistotehtävä, jonka aineisto avautuu tehtävän linkistä. Ratkaise ne kuten kokeessa: perustele mallin valinta, tarkista lämpötila kelvineinä ja paine kokonaispaineena, ratkaise kysytty suure ennen lukujen sijoittamista ja arvioi tuloksen järkevyys. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
+ "intro": "Yksitoista ylioppilaskokeen tyylistä tehtävää kertaa tunnin aiheet: paineen, nosteen, kaasut ja lämpövoimakoneen. Yksi tehtävistä on soveltava aineistotehtävä, jonka aineisto avautuu tehtävän linkistä. Ratkaise ne kuten kokeessa: perustele mallin valinta, tarkista lämpötila kelvineinä ja paine kokonaispaineena, ratkaise kysytty suure ennen lukujen sijoittamista ja arvioi tuloksen järkevyys. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
  "tasks": [
   {
    "id": "fy9-kaasut-s1",
@@ -57,7 +57,7 @@
      "points": 5,
      "text": "Kuinka suuren työn nostin tekee autoon ja lavaan? Perustele tulos laskemalla se kahdella eri tavalla. Selitä, miksi sylinterin ilma tekee silti enemmän työtä.",
      "hints": [
-      "Millä kahdella tavalla työn voi laskea: auton ja lavan energian muutoksesta vai paineen avulla sylinterin ilman kannalta?",
+      "Miten työn voi laskea auton ja lavan energian muutoksesta, ja miten sen voi laskea sylinterin ilman paineen avulla?",
       "Auton ja lavan saama työ on $W = mgh$. Kaasun paine-eron tekemä työ on $W = \\Delta p\\,\\Delta V$, missä $\\Delta V = Ah$ on sylinterin tilavuuden kasvu.",
       "Muunna tilavuus kuutiometreiksi ja paine pascaleiksi, jolloin tulo on jouleina. Laske sitten sylinterin ilman kokonaispaine ja sen tekemä työ, ja vertaa sitä nostimen tekemään työhön. Mihin erotus kuluu?"
      ],
@@ -313,7 +313,7 @@
      "points": 5,
      "text": "Määritä kuvaajan avulla lämpötila, jossa ilman tilavuus olisi mallin mukaan nolla. Arvioi tuloksen epävarmuus, ja vertaa tulosta hyväksyttyyn arvoon $-273{,}15\\,{}^\\circ\\text{C}$.",
      "hints": [
-      "Mihin suuntaan suoraa pitää jatkaa, jotta tilavuus olisi nolla? Mistä saat suoran kulmakertoimen ja tilavuuden $V_0$ asteessa $0\\,{}^\\circ\\text{C}$?",
+      "Mihin suuntaan suoraa pitää jatkaa, jotta tilavuus olisi nolla? Mistä saat suoran kulmakertoimen ja tilavuuden $V_0$ lämpötilassa $0\\,{}^\\circ\\text{C}$?",
       "Suoran yhtälö on $V = V_0 + k\\theta$, joten tilavuus on nolla, kun $\\theta_0 = -\\dfrac{V_0}{k}$. Kulmakerroin on $k = \\dfrac{\\Delta V}{\\Delta\\theta}$.",
       "Lue kaksi pistettä suoralta, ei mittauspisteistä, ja valitse ne kaukana toisistaan. Arvioi epävarmuus piirtämällä jyrkin ja loivin suora, jotka vielä kulkevat kaikkien epävarmuusjanojen kautta, ja laske niiden nollakohdat. Katso lopuksi, mahtuuko hyväksytty arvo väliin."
      ],
@@ -349,7 +349,7 @@
      "id": "c",
      "kind": "calc",
      "points": 5,
-     "text": "Kuinka suuri ainemäärä ilmaa ruiskussa on? Käytä kuvaajasta määrittämääsi kulmakerrointa.",
+     "text": "Kuinka suuri on ruiskussa olevan ilman ainemäärä? Käytä kuvaajasta määrittämääsi kulmakerrointa.",
      "hints": [
       "Kirjoita tilanyhtälö niin, että tilavuus on lämpötilan funktio. Mikä pysyy vakiona, kun paine on vakio, ja mitä se tekee kuvaajan suoralle?",
       "Vakiopaineessa $V = \\dfrac{nR}{p}\\,T$, joten kulmakerroin on $k = \\dfrac{nR}{p}$. Kelvinin ja celsiusasteen muutos ovat yhtä suuret, joten b-kohdan kulmakerroin kelpaa sellaisenaan. Ratkaise $n$.",
@@ -402,7 +402,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Päättelee suunnan: nollakohta $\\theta_0 = -\\dfrac{V_0 + 1{,}5\\,\\text{ml}}{k}$ siirtyy kylmemmäksi, noin $11\\,\\text{K}$ ($1{,}5 : 37{,}5 \\cdot 273\\,\\text{K}$)."
+       "detail": "Päättelee suunnan: nollakohta $\\theta_0 = -\\dfrac{V_0 + 1{,}5\\,\\text{ml}}{k}$ siirtyy alemmaksi, noin $11\\,\\text{K}$ ($1{,}5 : 37{,}5 \\cdot 273\\,\\text{K}$)."
       },
       {
        "key": "conclusion",
@@ -791,7 +791,7 @@
      "text": "Kuinka suuri on aineiston mukaan reaktorin lämpöteho ja kuinka suuri laitoksen nettosähköteho? Laske niistä laitoksen hyötysuhde, ja vertaa tulosta taulukon riviin *Kokonaishyötysuhde*.",
      "hints": [
       "Mitkä kaksi suuretta tarvitset hyötysuhteen laskemiseen? Mitkä taulukon rivit kertovat ne?",
-      "Hyötysuhde on hyöty jaettuna käytetyllä: $\\eta = \\dfrac{P_\\text{s}}{P_1}$, missä $P_1$ on reaktorin lämpöteho ja $P_\\text{s}$ nettosähköteho.",
+      "Hyötysuhde on hyödyksi saatu teho jaettuna käytetyllä teholla: $\\eta = \\dfrac{P_\\text{s}}{P_1}$, missä $P_1$ on reaktorin lämpöteho ja $P_\\text{s}$ nettosähköteho.",
       "Lue luvut taulukosta ja kirjoita ne samassa yksikössä. Vertaa lopuksi tulosta taulukon riviin *Kokonaishyötysuhde*."
      ],
      "answer": {
@@ -860,7 +860,7 @@
      "points": 4,
      "text": "Lauhduttimen läpi virtaa merivettä aineiston rivin *Merivesivirtaus* verran. Johda symbolein lauseke meriveden lämpötilan muutokselle, kun tunnetaan veteen aikayksikössä siirtyvä lämpö eli lämpöteho ja sekunnissa virtaavan veden tilavuus. Kuinka paljon merivesi lämpenee lauhduttimessa? Arvioi, onko todellinen lämpeneminen laskettua suurempi vai pienempi.",
      "hints": [
-      "Mitä merivedelle tapahtuu, kun siihen siirtyy lämpöä? Mikä suure kertoo, kuinka paljon sitä lämpenee?",
+      "Mitä merivedelle tapahtuu, kun siihen siirtyy lämpöä? Mistä suureista riippuu, kuinka paljon vesi lämpenee?",
       "Ajassa $t$ virtaavan veden massa on $m = \\rho V$ ja siihen siirtyy lämpö $Q = P_2 t$. Lämpömäärän lauseke on $Q = cm\\Delta T$. Yhdistä ne symbolein ja ratkaise $\\Delta T$.",
       "Aineiston merivesivirtaus on tilavuus sekunnissa, $\\dfrac{V}{t}$. Muunna megawatit watteiksi ja kilojoulet jouleiksi ennen sijoittamista. Mieti lopuksi, siirtyykö kaikki luovutettu lämpö todella meriveteen."
      ],
@@ -1012,7 +1012,7 @@
      "points": 6,
      "text": "Jatka kaasun A suoraa kuvaajassa kohti alempia lämpötiloja, kunnes paine on nolla. Missä lämpötilassa, celsiusasteina, näin käy? Selitä, miksi kaasun B suora päätyy samaan pisteeseen.",
      "hints": [
-      "Mikä kuvaajan suoran muoto kertoo paineen ja kelvinlämpötilan riippuvuudesta? Mitä suoran jatkamisessa oletetaan?",
+      "Mitä kuvaajan suora kertoo siitä, miten paine riippuu kelvinlämpötilasta? Mitä suoran jatkamisessa oletetaan?",
       "Laske suoran kulmakerroin $k = \\dfrac{\\Delta p}{\\Delta T}$ kahdesta luetusta pisteestä ja kirjoita suoran yhtälö $p = p_1 + k\\,(T - T_1)$. Aseta $p = 0$.",
       "Käytä pisteitä $(200\\,\\text{K};\\ 50\\,\\text{kPa})$ ja $(400\\,\\text{K};\\ 100\\,\\text{kPa})$. Muunna saatu kelvinlämpötila celsiusasteiksi vähentämällä $273{,}15$."
      ],
@@ -1110,7 +1110,7 @@
     "fy3-15"
    ],
    "figure": "fy3-11/pv-isobaari",
-   "text": "Sylinteriin on suljettu ilmaa, ja sylinterin toista päätä sulkee liikkuva mäntä, jonka päällä on painoja. Painot pitävät kaasun paineen vakiona. Opiskelija lämmittää kaasua hitaasti, ja kaasu laajenee. Kaasun paine $p$ tilavuuden $V$ funktiona on piirretty kuvaajaan. Kaasun lämpötila oli alussa $20\\,{}^\\circ\\text{C}$. Oletetaan, että kaasu on ideaalikaasu ja että sitä on koko ajan yhtä paljon.",
+   "text": "Sylinteriin on suljettu ilmaa, ja sylinterin toisen pään sulkee liikkuva mäntä, jonka päällä on painoja. Painot pitävät kaasun paineen vakiona. Opiskelija lämmittää kaasua hitaasti, ja kaasu laajenee. Kaasun paine $p$ tilavuuden $V$ funktiona on piirretty kuvaajaan. Kaasun lämpötila oli alussa $20\\,{}^\\circ\\text{C}$. Oletetaan, että kaasu on ideaalikaasu ja että sitä on koko ajan yhtä paljon.",
    "parts": [
     {
      "id": "a",
@@ -1264,7 +1264,7 @@
      "points": 5,
      "text": "Kuinka suuri on pallon sisältämän heliumin massa?",
      "hints": [
-      "Mikä suure kertoo, kuinka paljon heliumia pallossa on? Mikä lausekkeista yhdistää sen paineeseen, tilavuuteen ja lämpötilaan?",
+      "Mikä suure kertoo, kuinka paljon heliumia pallossa on? Mikä yhtälö yhdistää sen paineeseen, tilavuuteen ja lämpötilaan?",
       "Ratkaise tilanyhtälöstä $pV = nRT$ ainemäärä $n$. Lämpötila on laskettava kelvineinä. Massa saadaan ainemäärästä ja moolimassasta.",
       "Muunna paine pascaleiksi ja moolimassa yksikköön $\\text{kg/mol}$. Laske ensin $n$ ja sitten $m = nM$."
      ],
@@ -1303,7 +1303,7 @@
      "text": "Piirrä pallon voimakuvio heti vapautuksen jälkeen ja laske pallon alkukiihtyvyys. Jätä ilmanvastus huomiotta.",
      "hints": [
       "Mitkä voimat vaikuttavat palloon? Mikä aine aiheuttaa nosteen, ja mistä sen suuruus riippuu?",
-      "Noste on syrjäytetyn ilman paino $F_\\text{noste} = \\rho_\\text{ilma} V g$. Ilman tiheys saadaan tilanyhtälöstä: $\\rho = \\dfrac{pM}{RT}$. Liikkeeseen kuuluu myös heliumin massa.",
+      "Noste on syrjäytetyn ilman paino $F_\\text{noste} = \\rho_\\text{ilma} V g$. Ilman tiheys saadaan tilanyhtälöstä: $\\rho = \\dfrac{pM}{RT}$. Kiihtyvään massaan lasketaan myös helium.",
       "Newtonin II laki ylöspäin: $F_\\text{noste} - G = ma$, missä $m$ on kuoren, mittalaitteen ja heliumin yhteismassa. Käytä a-kohdan heliumin massaa."
      ],
      "answer": {
@@ -1325,7 +1325,7 @@
       {
        "key": "calculation",
        "points": 2,
-       "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$. Ilman tiheys lasketaan lämpötilassa $15\\,{}^\\circ\\text{C}$, ei luvun arvolla $1{,}29\\,\\text{kg/m}^3$."
+       "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$. Ilman tiheys lasketaan lämpötilassa $15\\,{}^\\circ\\text{C}$, ei luvussa *Noste* annetulla arvolla $1{,}29\\,\\text{kg/m}^3$."
       },
       {
        "key": "units_precision",
@@ -1335,7 +1335,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Kiihtyvyys on samaa suuruusluokkaa kuin $g$: noste on noin $1{,}7$-kertainen kokonaispainoon verrattuna, joten pallo nousee jyrkästi; ilmanvastus pienentää todellista kiihtyvyyttä nopeasti."
+       "detail": "Kiihtyvyys on samaa suuruusluokkaa kuin $g$: noste on noin $1{,}7$-kertainen kokonaispainoon verrattuna, joten pallon nopeus kasvaa aluksi nopeasti; ilmanvastus pienentää todellista kiihtyvyyttä nopeasti."
       }
      ]
     },
@@ -1346,7 +1346,7 @@
      "text": "Pallo nousee, ja ilmanpaine sen ympärillä pienenee. Pallon kuori on ohut ja joustava, joten pallo laajenee niin, että heliumin paine on koko ajan sama kuin ulkoilman paine. Oleta, että ilman ja heliumin lämpötila pysyy $15\\,{}^\\circ\\text{C}$:ssa. Perustele, miten pallon noste muuttuu korkeuden mukana.",
      "hints": [
       "Mistä kahdesta suureesta noste $\\rho_\\text{ilma} V g$ riippuu? Mitä kummallekin tapahtuu, kun paine pienenee?",
-      "Ilman tiheys on $\\rho = \\dfrac{pM}{RT}$. Heliumin ainemäärä ja lämpötila pysyvät samoina, joten $pV = nRT$ antaa tilavuuden ja paineen tulolle arvon."
+      "Ilman tiheys on $\\rho = \\dfrac{pM}{RT}$. Heliumin ainemäärä ja lämpötila pysyvät samoina, joten $pV = nRT$ kertoo, että tilavuuden ja paineen tulo on vakio."
      ],
      "criteria": [
       {
@@ -1393,7 +1393,7 @@
      "text": "Kuinka syvällä veden pinnan alla proomun pohja on, kun tyhjä proomu kelluu joessa?",
      "hints": [
       "Proomu kelluu levossa. Mikä voimien välinen yhteys silloin on? Mikä tilavuus on veden alla?",
-      "Noste on yhtä suuri kuin paino: $\\rho_\\text{vesi} V_\\text{syrj}\\,g = mg$, missä $V_\\text{syrj} = A h$. Painovoiman kiihtyvyys supistuu."
+      "Noste on yhtä suuri kuin paino: $\\rho_\\text{vesi} V_\\text{syrj}\\,g = mg$, missä $V_\\text{syrj} = A h$. Putoamiskiihtyvyys supistuu."
      ],
      "answer": {
       "value": 18.75,
@@ -1430,7 +1430,7 @@
      "text": "Kuinka suuren lastin proomu saa kuljettaa joessa?",
      "hints": [
       "Mikä rajoittaa lastin suuruutta? Kuinka syvälle pohja saa enintään painua?",
-      "Suurin syväys on rungon korkeus miinus vapaalaita. Suurinta syväystä vastaava kokonaismassa saadaan kelluvan kappaleen ehdosta $m_\\text{kok} = \\rho A h_\\text{max}$."
+      "Syväys on pohjan syvyys vedenpinnasta, ja vapaalaita on kannen reunan korkeus vedenpinnasta. Suurin syväys on rungon korkeus miinus vapaalaita. Suurinta syväystä vastaava kokonaismassa saadaan kelluvan kappaleen ehdosta $m_\\text{kok} = \\rho A h_\\text{max}$."
      ],
      "answer": {
       "value": 43.8,
@@ -1464,7 +1464,7 @@
      "id": "c",
      "kind": "calc",
      "points": 6,
-     "text": "Proomu hinataan lastattuna joesta merelle. Sen kokonaismassa on sama kuin b-kohdassa. Laske, kuinka syvällä pohja on meriveden pinnan alla, ja perustele, miksi syväys on erilainen kuin joessa, vaikka noste on molemmissa yhtä suuri.",
+     "text": "Proomu hinataan lastattuna joesta merelle. Sen kokonaismassa on sama kuin b-kohdassa. Laske, kuinka syvällä pohja on meriveden pinnan alla, ja perustele, miksi syväys (pohjan syvyys vedenpinnasta) on erilainen kuin joessa, vaikka noste on molemmissa yhtä suuri.",
      "hints": [
       "Mikä on noste joessa ja mikä merellä? Mikä niissä on erilaista?",
       "Merellä kelluminen antaa saman ehdon $\\rho_\\text{meri} A h = m_\\text{kok}$. Ratkaise $h$ ja vertaa jokivedessä saatuun $1{,}10\\,\\text{m}$:iin."
