@@ -425,10 +425,10 @@
       "title": "4. Selitä ja vertaa",
       "prompt": "Kaupunki harkitsee voimalaitosta. Lauhdevoimalaitoksen hyötysuhde on 0,40. Yhteistuotantolaitoksen kokonaishyötysuhde on 0,88, mutta sähköä siitä on vain 0,30 polttoaineen tehosta. Selitä, miksi yhteistuotantolaitos ei ole yksinkertaisesti yli kaksi kertaa parempi kuin lauhdevoimalaitos. Kerro myös, mitä tietoa vertailuun tarvitaan.",
       "criteria": [
-        "Sanon, että kokonaishyötysuhde laskee yhteen sähkön ja kaukolämmön. Ne ovat eri arvoisia energiamuotoja.",
-        "Huomaan, että yhteistuotantolaitos tuottaa sähköä vain 0,30 eikä 0,40 polttoaineen tehosta. Sähköä saadaan siis vähemmän.",
-        "Selitän, että kaukolämmön hyöty riippuu siitä, tarvitaanko lämpöä (vuodenaika, kaukolämpöverkko).",
-        "Mainitsen, että vertailussa pitää ottaa huomioon, mitä lämpö korvaa ja kuinka paljon polttoainetta kuluu kaiken kaikkiaan."
+        "Kerroin, että kokonaishyötysuhde laskee yhteen sähkön ja kaukolämmön. Ne ovat eri arvoisia energiamuotoja.",
+        "Huomasin, että yhteistuotantolaitos tuottaa sähköä vain 0,30 eikä 0,40 polttoaineen tehosta. Sähköä saadaan siis vähemmän.",
+        "Selitin, että kaukolämmön hyöty riippuu siitä, tarvitaanko lämpöä (vuodenaika, kaukolämpöverkko).",
+        "Mainitsin, että vertailussa pitää ottaa huomioon, mitä lämpö korvaa ja kuinka paljon polttoainetta kuluu kaiken kaikkiaan."
       ],
       "model": "Kokonaishyötysuhde $0{,}88$ lasketaan sähkön ja kaukolämmön summana, $(P_\\text{s} + P_\\text{k})/P_\\text{o}$. Sähkö ja lämpö eivät ole yhtä arvokkaita. Sähköä voi käyttää mihin tahansa. Kaukolämpöä käytetään pääasiassa lämmitykseen ja vain lähelle. Sähkön osuus on yhteistuotantolaitoksessa pienempi, $0{,}30$, kun se lauhdevoimalaitoksessa on $0{,}40$. Samasta polttoaineesta saadaan siis vähemmän sähköä. Yhteistuotanto kannattaa, kun lämpöä todella tarvitaan. Silloin lämpöä varten tarvittaisiin muuten erillinen lämpökeskus, joka polttaa lisää polttoainetta. Vertailuun tarvitaan siis kaupungin sähkön ja lämmön tarve eri vuodenaikoina. Tarvitaan myös vaihtoehtoinen tapa tuottaa lämpöä ja sen hyötysuhde.",
       "optional": true

@@ -24,11 +24,11 @@
         {
           "text": "$20\\,{}^\\circ\\text{C}$",
           "correct": true,
-          "feedback": "Oikein: $$\\begin{aligned} \\Delta T &= 14\\,{}^\\circ\\text{C} - (-6\\,{}^\\circ\\text{C}) \\\\ &= 20\\,\\text{K} \\end{aligned}$$. Celsius-asteikon nollakohta on veden jäätymispiste. Aamun lukema on nollan alapuolella, joten nousu on ensin $6$ astetta nollaan ja sitten $14$ astetta nollasta iltapäivän lukemaan."
+          "feedback": "Oikein: $$\\begin{aligned} \\Delta T &= 14\\,{}^\\circ\\text{C} - (-6\\,{}^\\circ\\text{C}) \\\\ &= 20\\,\\text{K} \\end{aligned}$$. Celsiusasteikon nollakohta on veden jäätymispiste. Aamun lukema on nollan alapuolella, joten nousu on ensin $6$ astetta nollaan ja sitten $14$ astetta nollasta iltapäivän lukemaan."
         },
         {
           "text": "$8\\,{}^\\circ\\text{C}$",
-          "feedback": "Vähensit luvut kuin ne olisivat nollan samalla puolella: $14 - 6$. Aamun lämpötila on nollan *alapuolella*, joten nousu on $6 + 14 = 20$ astetta."
+          "feedback": "Vähensit luvut ikään kuin ne olisivat nollan samalla puolella: $14 - 6$. Aamun lämpötila on nollan *alapuolella*, joten nousu on $6 + 14 = 20$ astetta."
         },
         {
           "text": "$14\\,{}^\\circ\\text{C}$",
@@ -94,7 +94,7 @@
           "feedback": "Paine kaksinkertaistuu, mutta keskinopeus pysyy kokeessa lukemassa 1,00. Hiukkasten nopeus riippuu lämpötilasta, ei astian koosta. Pienemmässä astiassa samalla nopeudella liikkuvat hiukkaset vain osuvat seinään useammin."
         },
         {
-          "text": "Paine pienenee, koska seinää, johon osua, on vähemmän.",
+          "text": "Paine pienenee, koska hiukkasilla on vähemmän seinää, johon ne voivat osua.",
           "feedback": "Kokeessa paine kasvaa 50:stä 100:aan. Seinää on vähemmän, mutta törmäyksiä seinän pituutta kohti on enemmän, koska hiukkaset palaavat seinälle nopeammin."
         }
       ],
@@ -217,8 +217,8 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Kirjoita kokeen 1 taulukon perusteella lyhyt johtopäätös. Kuinka monikertaiseksi paine kasvoi, kun kelvinlämpötila kaksinkertaistui, ja kuinka paljon hiukkasten nopeus kasvoi? Miten mikromalli selittää, että paine kasvaa nopeutta enemmän? Miksi lämpötilojen suhde pitää laskea kelvineinä?",
-      "model": "Kun lämpötila nousi $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin, mitattu paine kaksinkertaistui (noin $100 \\to 200$), mutta hiukkasten nopeus kasvoi vain noin $1{,}41$-kertaiseksi. Nopeammat hiukkaset osuvat seinään sekä useammin että kovempaa, joten paine kasvaa kahdesta syystä ja on verrannollinen kelvinlämpötilaan. Celsiusasteina sama muutos on $27\\,{}^\\circ\\text{C} \\to 327\\,{}^\\circ\\text{C}$ eli yli kymmenkertainen, mutta paine vain kaksinkertaistui, joten paine seuraa kelvinlämpötilaa. Simulaation mitattu paine syntyy laskemalla simuloituja törmäyksiä, joten se vaihtelee hieman. Mallin oletus, että nopeus määräytyy lämpötilasta, on kuitenkin mallin osa eikä mittaustulos.",
+      "prompt": "Kirjoita kokeen 1 taulukon perusteella lyhyt johtopäätös. Kuinka moninkertaiseksi paine kasvoi, kun kelvinlämpötila kaksinkertaistui, ja kuinka moninkertaiseksi hiukkasten nopeus kasvoi? Miten mikromalli selittää, että paine kasvaa nopeutta enemmän? Miksi lämpötilojen suhde pitää laskea kelvineinä?",
+      "model": "Kun lämpötila nousi $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin, mitattu paine kaksinkertaistui (noin $100 \\to 200$), mutta hiukkasten nopeus kasvoi vain noin $1{,}41$-kertaiseksi. Nopeammat hiukkaset osuvat seinään sekä useammin että kovempaa, joten paine kasvaa kahdesta syystä ja on verrannollinen kelvinlämpötilaan. Celsiusasteina sama muutos on $27\\,{}^\\circ\\text{C} \\to 327\\,{}^\\circ\\text{C}$ eli yli kymmenkertainen, mutta paine vain kaksinkertaistui, joten paine seuraa kelvinlämpötilaa. Simulaation mitattu paine lasketaan simuloiduista törmäyksistä, joten se vaihtelee hieman. Mallin oletus, että nopeus määräytyy lämpötilasta, on kuitenkin mallin osa eikä mittaustulos.",
       "criteria": [
         "Kerroin lukujen avulla, miten paine ja nopeus muuttuivat.",
         "Selitin, että törmäykset ovat sekä tiheämpiä että kovempia.",
@@ -310,7 +310,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät ovat asteikkomuunnoksia, taso 3 vaatii verrannollisuuden käyttöä kelvineinä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät ovat asteikkomuunnoksia, tason 3 tehtävissä käytetään verrannollisuutta kelvineinä."
     },
     {
       "id": "check-1",
@@ -391,12 +391,12 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä",
-      "prompt": "Selitä mikromallin avulla, miksi lämpötilojen suhteita verrataan kelvineinä eikä celsiusasteina ja miksi kelvinlämpötila ei voi olla negatiivinen.",
+      "prompt": "Selitä mikromallin avulla, miksi lämpötilojen suhde lasketaan kelvineinä eikä celsiusasteina ja miksi kelvinlämpötila ei voi olla negatiivinen.",
       "criteria": [
-        "Sanon, että kaasun lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta.",
-        "Sanon, että kelvinasteikon nollakohta on absoluuttinen nollapiste, jossa liike-energia on pienimmillään, mutta celsiusasteikon nollakohta on vain veden jäätymispiste.",
-        "Perustelen, miksi suhde lasketaan kelvineinä: liike-energia ja paine ovat verrannollisia kelvinlämpötilaan.",
-        "Käytän esimerkkiä tai lukuja oikein, esimerkiksi $10\\,{}^\\circ\\text{C}$ → $20\\,{}^\\circ\\text{C}$ on kelvineinä $283\\,\\text{K}$ → $293\\,\\text{K}$."
+        "Selitin, että kaasun lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta.",
+        "Kerroin, että kelvinasteikon nollakohta on absoluuttinen nollapiste, jossa liike-energia on pienimmillään, mutta celsiusasteikon nollakohta on vain veden jäätymispiste.",
+        "Perustelin, miksi suhde lasketaan kelvineinä: liike-energia ja paine ovat verrannollisia kelvinlämpötilaan.",
+        "Käytin esimerkkiä tai lukuja oikein, esimerkiksi $10\\,{}^\\circ\\text{C}$ → $20\\,{}^\\circ\\text{C}$ on kelvineinä $283\\,\\text{K}$ → $293\\,\\text{K}$."
       ],
       "model": "Kaasun mikromallissa lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja harvassa kaasussa liike-energia on suoraan verrannollinen kelvinlämpötilaan. Kelvinasteikon nolla on absoluuttinen nollapiste, jossa hiukkasten liike-energia on pienimmillään; kylmempää ei voi olla, joten negatiivisia kelvinlämpötiloja ei ole. Celsiusasteikon nolla on vain veden jäätymispiste, eivätkä hiukkaset ole siinä lähelläkään levossa. Siksi suhde lasketaan kelvineinä: kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen, se nousee $283\\,\\text{K}$:stä $293\\,\\text{K}$:iin, eli vain noin $3{,}5\\,\\%$, eikä hiukkasten keskimääräinen liike-energia kaksinkertaistu.",
       "optional": true

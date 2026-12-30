@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4cd40d018dfaa612
+CONTENT-HASH: 299e495442c5d5d9
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: p ∝ N at constant T and V; "simulaation lukemissa" is right for a simulated pressure; balloon recomputed: n = 91 200 mol, m = 2 645 kg, 720 kg lighter than the air it displaces; the equal-moles statement now carries its ideal-gas condition; one correct option.
+Muuttuneet virkkeet ja kalvot. CO₂/He 11,0; ilma/He 7,3; check-2 3,0; siirto 2645 kg; kPa ja m³ antavat tuhannesosan, Pa ja l tuhatkertaisen ainemäärän.

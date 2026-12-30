@@ -31,7 +31,7 @@ $$
 **Muunnokset:** Molemmat tehot ovat megawatteina, joten yksikkö supistuu eikä muunnosta tarvita. Desimaaliluku muutetaan prosenteiksi kertomalla sadalla.
 **Sijoitus:** $\eta = \dfrac{1{,}60 \cdot 10^3\,\text{MW}}{4{,}30 \cdot 10^3\,\text{MW}} = 0{,}3721 = 37{,}21\,\%$
 **Vastaus:** $37{,}2\,\%$, kolme merkitsevää numeroa. Molemmat tehot ($1{,}60 \cdot 10^3\,\text{MW}$ ja $4{,}30 \cdot 10^3\,\text{MW}$) on annettu kolmella numerolla.
-**Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten lämpövoimakoneella pitääkin, koska osa lämmöstä on luovutettava kylmempään, ja ydinvoimalaitoksen tyypillinen arvo on noin $35\,\%$. Energiatase: merivesi vie lauhduttimesta $$\begin{aligned} &4300\,\text{MW} - 1600\,\text{MW} \\ &= 2700\,\text{MW} \end{aligned}$$, enemmän kuin yksikkö tuottaa sähköä. Arvio: $\tfrac{1600}{4300} \approx \tfrac{1}{2{,}7} \approx 0{,}37$.
+**Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten lämpövoimakoneella pitääkin, koska osa lämmöstä on luovutettava kylmempään ympäristöön, ja ydinvoimalaitoksen tyypillinen arvo on noin $35\,\%$. Energiatase: merivesi vie lauhduttimesta $$\begin{aligned} &4300\,\text{MW} - 1600\,\text{MW} \\ &= 2700\,\text{MW} \end{aligned}$$, enemmän kuin yksikkö tuottaa sähköä. Arvio: $\tfrac{1600}{4300} \approx \tfrac{1}{2{,}7} \approx 0{,}37$.
 
 ## fy3-11-L1-04
 **Annettu:** kuvaajasta luettuna paine pysyy vakiona $p = 250\,\text{kPa}$, ja tilavuus kasvaa arvosta $V_1 = 1{,}0\,\textsf{l}$ arvoon $V_2 = 4{,}0\,\textsf{l}$
@@ -49,7 +49,7 @@ $$
 **Kysytty:** hyötysuhde $\eta$ prosentteina
 **Periaate:** Aggregaatti on lämpövoimakone: bensiinin energiasta vain osa muuttuu sähköksi, ja hyötysuhde kertoo tämän osuuden. Molemmat energiat on annettu samassa yksikössä.
 **Kaava:** $\eta = \dfrac{W}{Q_1}$
-**Muunnokset:** Kummatkin energiat ovat kilowattitunteina, joten yksikkö supistuu eikä jouleiksi muuntamista tarvita. Desimaaliluku muutetaan prosenteiksi kertomalla sadalla.
+**Muunnokset:** Molemmat energiat ovat kilowattitunteina, joten yksikkö supistuu eikä jouleiksi muuntamista tarvita. Desimaaliluku muutetaan prosenteiksi kertomalla sadalla.
 **Sijoitus:** $\eta = \dfrac{2{,}60\,\text{kWh}}{12{,}0\,\text{kWh}} = 0{,}2167 = 21{,}67\,\%$
 **Vastaus:** $21{,}7\,\%$, kolme merkitsevää numeroa. Molemmat energiat ($2{,}60\,\text{kWh}$ ja $12{,}0\,\text{kWh}$) on annettu kolmella numerolla.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten lämpövoimakoneella pitääkin. Pieni moottori jää alle automoottorin noin $30\,\%$:n. Energiatase: loput $$\begin{aligned} &12{,}0\,\text{kWh} - 2{,}60\,\text{kWh} \\ &= 9{,}4\,\text{kWh} \end{aligned}$$ siirtyy lämpönä ympäristöön, ja $\tfrac{9{,}4}{12{,}0} \approx 78\,\%$ täydentää hyötysuhteen sataan prosenttiin.
@@ -77,7 +77,7 @@ $$
 **Muunnokset:** $45\,\text{kW} = 45\,000\,\text{W}$, $1\,\text{h} = 3600\,\text{s}$ ja $15\,\tfrac{\text{MJ}}{\text{kg}} = 15 \cdot 10^6\,\tfrac{\text{J}}{\text{kg}}$, jotta kumpikin energia tulee jouleina.
 **Sijoitus:** $\eta = \dfrac{45\,000\,\text{W} \cdot 3600\,\text{s}}{120\,\text{kg} \cdot 15 \cdot 10^6\,\tfrac{\text{J}}{\text{kg}}} = \dfrac{1{,}62 \cdot 10^8\,\text{J}}{1{,}8 \cdot 10^9\,\text{J}} = 0{,}090 = 9{,}0\,\%$
 **Vastaus:** $9{,}0\,\%$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat teho $45\,\text{kW}$ ja lämpöarvo $15\,\tfrac{\text{MJ}}{\text{kg}}$ (kumpikin kaksi numeroa); massa $120\,\text{kg}$ on vähintään kahden numeron arvo eikä rajoita, ja $3600\,\text{s/h}$ on määritelmä.
-**Järkevyys:** Vanhojen höyrykoneiden hyötysuhde on 5–$10\,\%$, joten tulos sopii. Polttoaineteho on $\tfrac{1{,}8 \cdot 10^9\,\text{J}}{3600\,\text{s}} = 500\,\text{kW}$, josta vain $45\,\text{kW}$ tulee työksi ja loput $455\,\text{kW}$ poistuu savupiipusta ja poistohöyryn mukana. Siksi höyrylaivat korvattiin dieselmoottoreilla.
+**Järkevyys:** Vanhojen höyrykoneiden hyötysuhde on 5–$10\,\%$, joten tulos sopii. Polttoaineteho on $\tfrac{1{,}8 \cdot 10^9\,\text{J}}{3600\,\text{s}} = 500\,\text{kW}$, josta vain $45\,\text{kW}$ saadaan mekaanisena tehona ja loput $455\,\text{kW}$ poistuu savupiipusta ja poistohöyryn mukana. Siksi höyrylaivat korvattiin dieselmoottoreilla.
 
 ## fy3-11-L2-03
 **Annettu:** ilmaan siirtyvä lämpö $Q = 700{,}0\,\text{J}$, paine pysyy $p = 125\,\text{kPa}$, tilavuuden kasvu $\Delta V = 1{,}60\,\textsf{l}$
@@ -122,7 +122,7 @@ P_\text{lk} &= \dfrac{P_\text{kl}}{\eta_\text{k}} \\
 $$
 **Muunnokset:** Hyötysuhteet $40{,}0\,\% = 0{,}400$ ja $90{,}0\,\% = 0{,}900$. Kaikki tehot ovat megawatteina, joten muuta muunnosta ei tarvita.
 **Sijoitus:** $$\begin{aligned} \Delta P &= \dfrac{96\,\text{MW}}{0{,}400} + \dfrac{180\,\text{MW}}{0{,}900} \\ &- 320\,\text{MW} \\ &= 240\,\text{MW} + 200\,\text{MW} \\ &- 320\,\text{MW} \\ &= 120\,\text{MW} \end{aligned}$$
-**Vastaus:** $120\,\text{MW}$, kaksi merkitsevää numeroa. Rajoittava tieto on sähköteho $96\,\text{MW}$ (kaksi numeroa): se määrää lauhdevoimalan polttoainetehon $240\,\text{MW}$ kymmenien megawattien tarkkuudelle, ja erotus $440\,\text{MW} - 320\,\text{MW}$ säilyttää tämän tarkkuuden. Hyötysuhteet $40{,}0\,\%$ ja $90{,}0\,\%$ ovat kolmen numeron arvoja eivätkä rajoita.
+**Vastaus:** $120\,\text{MW}$, kaksi merkitsevää numeroa. Rajoittava tieto on sähköteho $96\,\text{MW}$ (kaksi numeroa): sen vuoksi lauhdevoimalan polttoaineteho $240\,\text{MW}$ ja myös erotus $440\,\text{MW} - 320\,\text{MW}$ tunnetaan kymmenen megawatin tarkkuudella. Hyötysuhteet $40{,}0\,\%$ ja $90{,}0\,\%$ ovat kolmen numeron arvoja eivätkä rajoita.
 **Järkevyys:** Kokonaishyötysuhde on yhteistuotannossa $\dfrac{96 + 180}{320} \approx 86\,\%$ ja erillistuotannossa $\dfrac{276}{440} \approx 63\,\%$, joten erillinen tuotanto tarvitsee enemmän polttoainetta. Lämpökeskus ei muuta lämpöä työksi, joten sen häviöt ovat vain savukaasuissa. Lauhdevoimalaitos muuttaa lämpöä työksi, ja silloin osa lämmöstä on aina luovutettava kylmempään ympäristöön, tavallisesti mereen.
 
 ## fy3-11-L3-02
@@ -141,7 +141,7 @@ $$
 **Muunnokset:** Kaikki energiat ovat megawattitunteina ja lämpökerroin on yksikötön, joten muunnoksia ei tarvita.
 **Sijoitus:** $W = \dfrac{16{,}0\,\text{MWh}}{2{,}50} = 6{,}40\,\text{MWh}$, joten $\Delta E = Q_2 = 16{,}0\,\text{MWh} - 6{,}40\,\text{MWh} = 9{,}60\,\text{MWh}$, eli suoraan $\Delta E = Q_1\left(1 - \dfrac{1}{\varepsilon}\right) = 16{,}0\,\text{MWh} \cdot 0{,}600 = 9{,}60\,\text{MWh}$
 **Vastaus:** $9{,}60\,\text{MWh}$ sekä säästettyä sähköä että ulkoilmasta otettua lämpöä, kolme merkitsevää numeroa. Pumpun sähkö $6{,}40\,\text{MWh}$ on laskettu lämmöntarpeesta $16{,}0\,\text{MWh}$ eikä ole erillinen mittaus, joten erotussääntöä ei käytetä. Tulos on tulo $Q_1\left(1 - \tfrac{1}{\varepsilon}\right)$, ja sen numerot rajoittavat lämmöntarve $16{,}0\,\text{MWh}$ ja lämpökerroin $2{,}50$ (kumpikin kolme numeroa).
-**Järkevyys:** Säästetty sähkö on täsmälleen ulkoilmasta tuotu lämpö, ja pumppu käyttää vain $\tfrac{1}{2{,}50} = 40\,\%$ sähköstä. Taseen tarkistus: taloon tulee $$\begin{aligned} &9{,}60\,\text{MWh} + 6{,}40\,\text{MWh} \\ &= 16{,}0\,\text{MWh} \end{aligned}$$. Pumppu ei ole ikiliikkuja, koska se ei luo energiaa vaan siirtää lämpöä sähkön avulla kylmästä lämpimään.
+**Järkevyys:** Säästetty sähkö on täsmälleen ulkoilmasta tuotu lämpö, ja pumppu käyttää vain $\tfrac{1}{2{,}50} = 40\,\%$ siitä sähköstä, jonka suora sähkölämmitys kuluttaisi. Taseen tarkistus: taloon tulee $$\begin{aligned} &9{,}60\,\text{MWh} + 6{,}40\,\text{MWh} \\ &= 16{,}0\,\text{MWh} \end{aligned}$$. Pumppu ei ole ikiliikkuja, koska se ei luo energiaa vaan siirtää lämpöä sähkön avulla kylmästä lämpimään.
 
 ## fy3-11-L3-03
 **Annettu:** polttoaineen tilavuus $V = 6{,}00\,\textsf{l}$ matkalla $s = 100\,\text{km}$ (kulutuksen vertailumatka), nopeus $v = 80{,}0\,\tfrac{\text{km}}{\text{h}}$; bensiinin tiheys $\rho = 0{,}750\,\tfrac{\text{kg}}{\textsf{l}}$ ja lämpöarvo $H = 43{,}0\,\tfrac{\text{MJ}}{\text{kg}}$; hyötysuhde $\eta = 28{,}0\,\% = 0{,}280$
@@ -170,9 +170,9 @@ $$\begin{aligned} P &= \dfrac{5{,}418 \cdot 10^7\,\text{J}}{4500\,\text{s}} \\ &
 **Mallivastaus:** Työ on janan alle jäävän suorakulmion pinta-ala, koska sen korkeus on paine ja leveys tilavuuden muutos. Pelkkä korkeus tai pelkkä pituus ei ole työ, vaan työhön tarvitaan sekä paine että tilavuuden muutos. Työ ei myöskään ole nolla, vaikka paine ei muutu: mäntä siirtyy, kun tilavuus kasvaa, ja voima tekee työtä. Yksikkö $\text{Pa} \cdot \text{m}^3$ on joule.
 
 ## fy3-11-L1-07
-**Kysytty:** miksi lämpöpumpun sisälle luovuttama lämpö voi olla suurempi kuin sen käyttämä sähköenergia ilman, että energian säilyminen rikkoutuu.
+**Kysytty:** miksi lämpöpumpun sisälle luovuttama lämpö voi olla suurempi kuin sen käyttämä sähköenergia, vaikka energia säilyy.
 **Periaate:** Lämpöpumppu siirtää sähkön avulla lämpöä kylmemmästä ulkoilmasta lämpimään sisäilmaan. Energia säilyy, joten sisälle luovutettu lämpö on ulkoa otetun lämmön ja pumpun käyttämän sähköenergian summa: $Q_1 = Q_2 + W$.
-**Mallivastaus:** Osa sisälle luovutetusta lämmöstä on otettu ulkoilmasta, joten sisälle menevä energia on ulkoilman lämmön ja sähköenergian summa. Pumppu ei tuota energiaa, vaan siirtää sitä, ja ulkoilma jäähtyy hieman. Lämpökerroin $\varepsilon = Q_1/W$ voi siksi olla yli 1, vaikka hyötysuhde ei voi ylittää $100\,\%$:a. Sähkö ja lämpö ovat molemmat energiaa, joten ne voi verrata keskenään.
+**Mallivastaus:** Osa sisälle luovutetusta lämmöstä on otettu ulkoilmasta, joten sisälle menevä energia on ulkoilman lämmön ja sähköenergian summa. Pumppu ei tuota energiaa, vaan siirtää sitä, ja ulkoilma jäähtyy hieman. Lämpökerroin $\varepsilon = Q_1/W$ voi siksi olla yli 1, vaikka hyötysuhde ei voi ylittää $100\,\%$:a. Sähkö ja lämpö ovat molemmat energiaa, joten niitä voi verrata keskenään.
 
 ## fy3-11-L1-08
 **Annettu:** pumpun sähköteho $P_\text{s} = 1{,}20\,\text{kW}$, lämmityspiiriin luovutettu lämpöteho $P_1 = 3{,}90\,\text{kW}$
@@ -187,7 +187,7 @@ $$
 **Muunnokset:** Molemmat tehot ovat kilowatteina, joten yksikkö supistuu eikä muunnosta tarvita. Lämpökertoimella ei ole yksikköä.
 **Sijoitus:** $\varepsilon = \dfrac{3{,}90\,\text{kW}}{1{,}20\,\text{kW}} = 3{,}25$
 **Vastaus:** $\varepsilon = 3{,}25$, kolme merkitsevää numeroa, koska molemmat tehot on annettu kolmella numerolla.
-**Järkevyys:** Lämpökerroin on yli 1, kuten lämpöpumpulla voi ollakin. Ulkoilmasta otettu teho on $$\begin{aligned} &3{,}90\,\text{kW} - 1{,}20\,\text{kW} \\ &= 2{,}70\,\text{kW} \end{aligned}$$, eli $2{,}25$ kertaa sähköteho. Arvio: $\tfrac{3{,}9}{1{,}2} \approx \tfrac{4}{1{,}2} \approx 3{,}3$.
+**Järkevyys:** Lämpökerroin on yli 1, kuten lämpöpumpulla voi ollakin. Ulkoilmasta otettu teho on $$\begin{aligned} &3{,}90\,\text{kW} - 1{,}20\,\text{kW} \\ &= 2{,}70\,\text{kW} \end{aligned}$$, eli $2{,}25$ kertaa niin suuri kuin sähköteho. Arvio: $\tfrac{3{,}9}{1{,}2} \approx \tfrac{4}{1{,}2} \approx 3{,}3$.
 
 ## fy3-11-L2-05
 **Annettu:** polttoaineen lämpöarvo $H = 43\,\text{MJ/kg}$. Teho ja kulutus: $20{,}0\,\text{kW}$ ja $7{,}9\,\text{kg/h}$; $40{,}0\,\text{kW}$ ja $11{,}6\,\text{kg/h}$; $60{,}0\,\text{kW}$ ja $16{,}0\,\text{kg/h}$; $80{,}0\,\text{kW}$ ja $22{,}5\,\text{kg/h}$
@@ -209,12 +209,12 @@ P_1 &= 4{,}444 \cdot 10^{-3}\,\tfrac{\text{kg}}{\text{s}} \cdot 43 \cdot 10^6\,\
 \end{aligned}
 ```
 Muilla kuormilla samalla tavalla: $20{,}0\,\text{kW}$ antaa $21{,}2\,\%$, $40{,}0\,\text{kW}$ antaa $28{,}9\,\%$ ja $80{,}0\,\text{kW}$ antaa $29{,}8\,\%$.
-**Vastaus:** Suurin hyötysuhde on $31{,}4\,\%$ kuormalla $60{,}0\,\text{kW}$, kolme merkitsevää numeroa. Lämpöarvo $43\,\text{MJ/kg}$ on annettu kahdella numerolla, joten tulos tunnetaan oikeasti kahden numeron tarkkuudella ($31\,\%$); kolmas numero annetaan, jotta kuormat voi vertailla keskenään ja pyöristys ei vie vastausta ulos hyväksytystä välistä.
+**Vastaus:** Suurin hyötysuhde on $31{,}4\,\%$ kuormalla $60{,}0\,\text{kW}$, kolme merkitsevää numeroa. Lämpöarvo $43\,\text{MJ/kg}$ on annettu kahdella numerolla, joten tulos tunnetaan oikeasti kahden numeron tarkkuudella ($31\,\%$); kolmas numero annetaan, jotta kuormia voi vertailla keskenään ja pyöristys ei vie vastausta ulos hyväksytystä välistä.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$ ja dieselmoottoreille tyypillisellä alueella $20$–$40\,\%$. Se kasvaa kuorman mukana ja pienenee jälleen suurimmalla kuormalla, joten maksimi on keskellä. Arvio: $\tfrac{60}{16 \cdot 43 / 3{,}6} = \tfrac{60}{191} \approx 0{,}31$.
 
 ## fy3-11-L2-06
-**Kysytty:** mikä oppilaan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
-**Periaate:** Lämpövoimakone ottaa lämmön $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$. Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan, ja jäähdytyksessä lämpöä siirtyy kylmempään. Siksi $Q_2 > 0$ ja $\eta = W/Q_1 < 100\,\%$.
+**Kysytty:** mikä opiskelijan väitteessä lämpövoimakoneen hyötysuhteesta on virheellistä.
+**Periaate:** Lämpövoimakone ottaa lämmön $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$. Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan, ja jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Siksi $Q_2 > 0$ ja $\eta = W/Q_1 < 100\,\%$.
 **Mallivastaus:** Väite on virheellinen, koska kone voi toistaa työnsä vain jäähdyttämällä kaasun, ja siksi osa lämmöstä on aina luovutettava kylmempään ympäristöön. Energia kyllä säilyy, mutta se ei tarkoita, että kaikki lämpö voisi muuttua työksi: osa lämmöstä siirtyy jäähdytyksessä ympäristöön. Kitkan poistaminen parantaa hyötysuhdetta, mutta raja ei poistu. Koneen koko tai polttoaineen lämpöarvo ei muuta tätä rajaa.
 
 ## fy3-11-L2-07
@@ -234,7 +234,7 @@ Q_2 &= 33{,}8\,\text{kWh} - 12{,}9\,\text{kWh} \\
 \end{aligned}
 ```
 **Vastaus:** $20{,}9\,\text{kWh}$, kolme merkitsevää numeroa, koska energiat on annettu kymmenesosan tarkkuudella ja erotus tunnetaan sillä tarkkuudella.
-**Järkevyys:** Ulkoa otettu lämpö on pienempi kuin sisälle luovutettu lämpö, kuten pitääkin. Energiatase: $$\begin{aligned} &20{,}9\,\text{kWh} + 12{,}9\,\text{kWh} \\ &= 33{,}8\,\text{kWh} \end{aligned}$$. Ulkolämpötilat $T_\text{ulko}$ eivät kuulu laskuun, koska energiatase ei tarvitse niitä. Jokaisen vuorokauden lämpökerroin $Q_1/W$ on yli 1 ($3{,}05$; $2{,}70$; $2{,}38$; $2{,}58$) ja pienenee pakkasen kiristyessä, mikä sopii siihen, että kylmästä ilmasta on vaikeampi siirtää lämpöä.
+**Järkevyys:** Ulkoa otettu lämpö on pienempi kuin sisälle luovutettu lämpö, kuten pitääkin. Energiatase: $$\begin{aligned} &20{,}9\,\text{kWh} + 12{,}9\,\text{kWh} \\ &= 33{,}8\,\text{kWh} \end{aligned}$$. Ulkolämpötilat $T_\text{ulko}$ eivät kuulu laskuun, koska niitä ei tarvita energiataseessa. Jokaisen vuorokauden lämpökerroin $Q_1/W$ on yli 1 ($3{,}05$; $2{,}70$; $2{,}38$; $2{,}58$) ja pienenee pakkasen kiristyessä, mikä sopii siihen, että kylmästä ilmasta on vaikeampi siirtää lämpöä.
 
 ## fy3-11-L3-04
 **Annettu:** kuukausittaiset lämmöntarpeet $Q$ ja lämpökertoimet $\varepsilon$ taulukosta: marraskuu $1{,}8\,\text{MWh}$ ja $3{,}4$; joulukuu $2{,}6\,\text{MWh}$ ja $2{,}9$; tammikuu $4{,}0\,\text{MWh}$ ja $2{,}4$; helmikuu $3{,}1\,\text{MWh}$ ja $2{,}6$; maaliskuu $2{,}2\,\text{MWh}$ ja $3{,}1$
@@ -268,7 +268,7 @@ b) Kauden lämpökerroin:
 ```
 c) Suora sähkölämmitys kuluttaa $13{,}7\,\text{MWh}$ sähköä, joten säästö on $$\begin{aligned} &13{,}7\,\text{MWh} - 4{,}995\,\text{MWh} \\ &= 8{,}7\,\text{MWh} \end{aligned}$$.
 **Vastaus:** b) $\varepsilon_\text{kausi} = 2{,}74$, kolme merkitsevää numeroa. Lähtötiedot on annettu kahdella numerolla, joten tulos tunnetaan oikeasti kahden numeron tarkkuudella ($2{,}7$), ja kolmas numero annetaan, jotta pyöristys ei siirrä vastausta ulos hyväksytystä välistä. Vastauslaatikkoon tulee tämä luku.
-**Järkevyys:** Kauden lämpökerroin $2{,}74$ on kuukausien pienimmän ($2{,}4$) ja suurimman ($3{,}4$) lämpökertoimen välissä. Kuukausien lämpökertoimien tavallinen keskiarvo olisi: lämpökertoimien summa on $14{,}4$, joten keskiarvo on $\tfrac{14{,}4}{5} = 2{,}88$, noin $5\,\%$ liian suuri.
+**Järkevyys:** Kauden lämpökerroin $2{,}74$ on kuukausien pienimmän ($2{,}4$) ja suurimman ($3{,}4$) lämpökertoimen välissä. Kuukausien lämpökertoimien summa on $14{,}4$, joten niiden tavallinen keskiarvo olisi $\tfrac{14{,}4}{5} = 2{,}88$ eli noin $5\,\%$ liian suuri.
 
 Perustelu: keskiarvo antaisi jokaiselle kuukaudelle saman painon, vaikka kylmimpänä kuukautena lämpöä tarvitaan eniten ja lämpökerroin on pienin. Silloin sähköä kuluu eniten pienellä lämpökertoimella, joten koko kauden lämpökertoimen on oltava keskiarvoa pienempi. Energiatase: $$\begin{aligned} &4{,}995\,\text{MWh} + 8{,}7\,\text{MWh} \\ &= 13{,}7\,\text{MWh} \end{aligned}$$ eli ulkoilmasta otettu lämpö kattaa noin $64\,\%$ lämmöntarpeesta.
 
@@ -312,7 +312,7 @@ c) Työksi muuttui osuus $\tfrac{W_\text{k}}{Q} = \tfrac{300\,\text{J}}{1040\,\t
 **Perustelu c):** Noin $29\,\%$ lämmöstä muuttui työksi, ja loput noin $71\,\%$ jäi ilman sisäenergiaksi, joten ilma lämpeni. Tämä sopii ilmaan: kaksiatomisella kaasulla vakiopaineessa työn osuus on noin $\tfrac{2}{7} \approx 29\,\%$ saadusta lämmöstä. Yksittäinen laajeneminen ei ole lämpövoimakone, koska kone toistaa työnsä kierros kerrallaan.
 
 Jotta mäntä saadaan takaisin alkuun, ilma on jäähdytettävä ja puristettava, ja jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Yhden laajenemisen työn osuus $29\,\%$ ei siis ole kierroksen hyötysuhde: se on $\eta = W/Q_1$, ja siinä $W$ on koko kierroksen nettotyö, $W = Q_1 - Q_2$.
-**Järkevyys:** Sisäenergian muutos on positiivinen ja pienempi kuin lämpö, $0 < 740\,\text{J} < 1040\,\text{J}$, kuten pitääkin, kun kaasu laajenee ja saa lämpöä. Energiatase: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. Männän nopeus $3{,}0\,\text{cm/s}$ on hidas, joten kevyen männän liike on rauhallista.
+**Järkevyys:** Sisäenergian muutos on positiivinen ja pienempi kuin lämpö, $0 < 740\,\text{J} < 1040\,\text{J}$, kuten pitääkin, kun kaasu laajenee ja saa lämpöä. Energiatase: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. Männän nopeus $3{,}0\,\text{cm/s}$ on pieni, joten kevyen männän liike on rauhallista.
 
 ## fy3-11-L2-08
 **Kysytty:** kumman koneen hyötysuhde $\eta$ on suurempi ja miksi.
@@ -323,7 +323,7 @@ Kone A: $\eta_\text{A} = \dfrac{120\,\text{kJ}}{400\,\text{kJ}} = 0{,}30$
 
 Kone B: $\eta_\text{B} = \dfrac{120\,\text{kJ}}{300\,\text{kJ}} = 0{,}40$
 
-Koneet tekevät saman työn, mutta se ei tee hyötysuhteesta samaa: koneen A $100\,\text{kJ}$ ylimääräinen lämpö ei muutu työksi vaan siirtyy kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Pelkkä otetun lämmön suuruus ei myöskään ratkaise, vaan vertailussa tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitää.
+Koneet tekevät saman työn, mutta se ei tee hyötysuhteesta samaa: koneen A ottama $100\,\text{kJ}$:n ylimääräinen lämpö ei muutu työksi vaan siirtyy kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Pelkkä otetun lämmön suuruus ei myöskään ratkaise, vaan vertailussa tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitää.
 
 ## fy3-11-L1-09
 **Annettu:** paine $p = 1\,\text{atm}$ vakio, tilavuuden muutos $\Delta V = 2{,}0\,\textsf{l}$; taulukosta (MAFY-taulukko, yksikkömuunnoksia, paine) $1\,\text{atm} = 101\,325\,\text{Pa}$
@@ -332,7 +332,7 @@ Koneet tekevät saman työn, mutta se ei tee hyötysuhteesta samaa: koneen A $10
 **Kaava:** $W_\text{k} = p\,\Delta V$
 **Muunnokset:** $p = 1\,\text{atm} = 101\,325\,\text{Pa}$ ja $\Delta V = 2{,}0\,\textsf{l} = 2{,}0 \cdot 0{,}001\,\text{m}^3 = 0{,}0020\,\text{m}^3$. Silloin $1\,\text{Pa} \cdot 1\,\text{m}^3 = 1\,\text{J}$.
 **Sijoitus:** $W_\text{k} = 101\,325\,\text{Pa} \cdot 0{,}0020\,\text{m}^3 = 202{,}65\,\text{J}$
-**Vastaus:** $W_\text{k} \approx 2{,}0 \cdot 10^{2}\,\text{J}$, kaksi merkitsevää numeroa kuten tilavuudessa $2{,}0\,\textsf{l}$. Muunnos $1\,\text{atm} = 101\,325\,\text{Pa}$ on MAFY-taulukosta (yksikkömuunnoksia); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $W_\text{k} \approx 2{,}0 \cdot 10^{2}\,\text{J}$, kaksi merkitsevää numeroa kuten tilavuudessa $2{,}0\,\textsf{l}$. Muunnos $1\,\text{atm} = 101\,325\,\text{Pa}$ on MAFY-taulukosta (yksikkömuunnoksia); vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Karkea arvio: $$\begin{aligned} &100\,000\,\text{Pa} \cdot 0{,}002\,\text{m}^3 \\ &= 200\,\text{J} \end{aligned}$$. Kaasun työ on $(V, p)$-kuvaajassa suorakulmion ala, ja se on vakiopaineessa ja laajenemisessa positiivinen. Noin $200\,\text{J}$ riittää nostamaan $2\,\text{kg}$:n kappaleen noin $10\,\text{m}$:n korkeuteen.
 
 ## fy3-11-L2-09

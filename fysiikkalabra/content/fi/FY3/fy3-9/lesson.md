@@ -27,13 +27,13 @@ Kaasun tilavuus pienennetään kolmasosaan, ja lämpötila pysyy samana. Mitä p
 Paine kolminkertaistuu, koska tulo $pV$ pysyy vakiona.
 ```
 
-Boylen laki pätee hyvin ilmaan ja muihin kaasuihin tavallisissa paineissa ja lämpötiloissa. Kaasun määrän täytyy pysyä samana, eikä kaasua saa päästä vuotamaan pois tai tulemaan lisää. Paineena käytetään kaasun kokonaispainetta eikä mittarin näyttämää ylipainetta.
+Boylen laki pätee hyvin ilmaan ja muihin kaasuihin tavallisissa paineissa ja lämpötiloissa. Kaasun määrän täytyy pysyä samana: kaasua ei saa vuotaa pois eikä tulla lisää. Paineena käytetään kaasun kokonaispainetta eikä mittarin näyttämää ylipainetta.
 
 Boylen laki voidaan todentaa kokeellisesti. Ruiskuun suljetaan ilmaa, ja ruisku liitetään painemittariin. Mäntää painetaan vaiheittain, ja jokaisella tilavuudella luetaan paine. Mittaus tehdään hitaasti, jotta ilman lämpötila ehtii palata huoneenlämpöön. Kun tulokset piirretään $(V, p)$-koordinaatistoon, pisteet asettuvat laskevalle kaarelle, josta on vaikea nähdä, onko kyse juuri kääntäen verrannollisuudesta. Siksi taulukkoon lasketaan uusi sarake $1/V$ ja piirretään $p$ $1/V$:n funktiona. Jos laki pätee, pisteet asettuvat mittausepävarmuuden rajoissa origon kautta kulkevalle suoralle, jonka kulmakerroin on vakio $pV$. Kokeile simulaatiossa: tallenna mittauksia eri tilavuuksilla ja valitse ”Piirrä p 1/V:n funktiona”.
 
 Kun kaasua lämmitetään, sen hiukkaset liikkuvat nopeammin. Jos mäntä pääsee liikkumaan niin, että paine pysyy vakiona (isobaarinen tilanmuutos), kaasu laajenee. Kun kaasun määrä pysyy samana ja kaasu on harvaa, sen tilavuus on suoraan verrannollinen kelvinlämpötilaan. Jos tilavuus taas pidetään vakiona (isokoorinen tilanmuutos), paine kasvaa, ja se on suoraan verrannollinen kelvinlämpötilaan. Molemmissa tapauksissa lämpötila on ilmoitettava kelvineinä, koska verrannollisuus alkaa absoluuttisesta nollapisteestä.
 
-<svg data-fig="iso-processes" viewBox="0 0 600 412" role="img" aria-label="Kaksi tilanmuutosta, kaaviokuva. Vasemmalla isobaarinen: sylinterin mäntää kuormittaa vakiopainoinen kappale, joten kaasun lämmetessä lämpötilasta T₁ lämpötilaan T₂ mäntä nousee ja tilavuus kasvaa V₁:stä V₂:een; hiukkasten nopeusnuolet ovat pidempiä. Oikealla isokoorinen: jäykän, suljetun astian tilavuus V pysyy samana, ja kaasun lämmetessä paineenmittarin viisari kääntyy suuremman paineen p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli lämmitettävän (T₁) astian alla osoittaa astian pohjaan." style="max-width:100%;font-size:24px">
+<svg data-fig="iso-processes" viewBox="0 0 600 412" role="img" aria-label="Kaksi tilanmuutosta, kaaviokuva. Vasemmalla isobaarinen: sylinterin mäntää kuormittaa vakiopainoinen kappale, joten kaasun lämmetessä lämpötilasta T₁ lämpötilaan T₂ mäntä nousee ja tilavuus kasvaa V₁:stä V₂:een; hiukkasten nopeusnuolet ovat pidempiä. Oikealla isokoorinen: jäykän, suljetun astian tilavuus V pysyy samana, ja kaasun lämmetessä painemittarin viisari kääntyy suuremman paineen p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli lämmitettävän (T₁) astian alla osoittaa astian pohjaan." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-9-iso-processes.webp" x="0" y="0" width="600" height="420" preserveAspectRatio="none"/>
   <foreignObject x="77.5" y="11.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{isobaarinen}$</div></foreignObject>
   <foreignObject x="377.5" y="11.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{isokoorinen}$</div></foreignObject>
@@ -56,7 +56,7 @@ Paine kasvaa, koska tilavuus on vakio ja hiukkaset liikkuvat nopeammin.
 <figure class="unit-photo"><img src="pics/fy3/barrel-balloon.webp" alt="Tutkijat täyttävät suurta läpinäkyvää kaasupalloa lumisella tasangolla aurinkoisena päivänä."><figcaption>NASAn BARREL-tutkimuspallon täyttö Etelämantereella. Heliumia laitetaan vain pallon yläosaan, koska kaasu laajenee, kun ulkoilman paine pienenee pallon noustessa.</figcaption></figure>
 
 ## Kaava: Boylen laki ja kaasun tilanmuutokset
-Isotermisessä tilanmuutoksessa eli Boylen lain mukaan
+Boylen lain mukaan isotermisessä tilanmuutoksessa on
 ```latex
 p_1 V_1 = p_2 V_2
 ```
@@ -240,9 +240,9 @@ missä $T$ on kelvinlämpötila ja $\theta$ celsiuslämpötila; laskuissa riitt�
 </svg>
 
 ```pysahdy
-Kaasun lämpötila nousee vakiotilavuudessa $20\,{}^\circ\text{C}$:sta $40\,{}^\circ\text{C}$:een. Kaksinkertaistuuko paine?
+Kaasun lämpötila nousee vakiotilavuudessa $20\,{}^\circ\text{C}$:sta $40\,{}^\circ\text{C}$:seen. Kaksinkertaistuuko paine?
 ---
-Ei. Kelvineinä lämpötila nousee $293\,\text{K}$:sta $313\,\text{K}$:iin, joten paine kasvaa vain tekijällä $313/293 \approx 1{,}07$.
+Ei. Kelvineinä lämpötila nousee $293\,\text{K}$:stä $313\,\text{K}$:iin, joten paine kasvaa vain $313/293 \approx 1{,}07$-kertaiseksi.
 ```
 
 ## Esimerkki

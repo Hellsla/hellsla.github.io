@@ -25,7 +25,7 @@ Sulaminen ja höyrystyminen vaativat energiaa, mutta eivät nosta lämpötilaa. 
 
 <figure class="unit-photo"><img src="pics/fy3/melting-ice.webp" alt="Läpikuultavia jääpaloja läheltä."><figcaption>Sulavaa jäätä läheltä. Jään sulaminen vaatii energiaa.</figcaption></figure>
 
-Samasta syystä kiehuva vesi pysyy $100\,{}^\circ\text{C}$:ssa, vaikka liesi on täysillä. Siirtyvä energia höyrystää vettä. Se ei nosta veden lämpötilaa. Höyry vie noin 1700 kertaa enemmän tilaa kuin vesi. Kun höyry laajenee, se työntää ympäröivää ilmaa. Pieni osa höyrystämiseen tarvittavasta energiasta kuluu tähän työhön. Suurin osa energiasta kasvattaa molekyylien välistä vuorovaikutusenergiaa. Mitä suurempi teho on, sitä nopeammin vesi kiehuu pois. Vesi ei kuitenkaan tule sitä kuumemmaksi. Kun vesi höyrystyy, energia sitoutuu höyryyn. Kun höyry tiivistyy, sama energia vapautuu takaisin. Siksi 100-asteinen höyry polttaa pahemmin kuin 100-asteinen vesi.
+Samasta syystä kiehuva vesi pysyy $100\,{}^\circ\text{C}$:ssa, vaikka liesi on täysillä. Siirtyvä energia höyrystää vettä. Se ei nosta veden lämpötilaa. Höyry vie noin 1700 kertaa niin paljon tilaa kuin sama massa vettä. Kun höyry laajenee, se työntää ympäröivää ilmaa. Pieni osa höyrystämiseen tarvittavasta energiasta kuluu tähän työhön. Suurin osa energiasta kasvattaa molekyylien välistä vuorovaikutusenergiaa. Mitä suurempi teho on, sitä nopeammin vesi kiehuu pois. Vesi ei kuitenkaan tule sitä kuumemmaksi. Kun vesi höyrystyy, energia sitoutuu höyryyn. Kun höyry tiivistyy, sama energia vapautuu takaisin. Siksi 100-asteinen höyry polttaa pahemmin kuin 100-asteinen vesi.
 
 ```pysahdy
 Kattilassa vesi kiehuu. Liesi säädetään suuremmalle teholle. Mitä veden lämpötilalle tapahtuu?
@@ -33,7 +33,7 @@ Kattilassa vesi kiehuu. Liesi säädetään suuremmalle teholle. Mitä veden lä
 Lämpötila ei muutu. Se pysyy noin $100\,{}^\circ\text{C}$:ssa. Suurempi teho höyrystää veden nopeammin.
 ```
 
-Sulamiseen ja höyrystymiseen tarvittava lämpömäärä on suoraan verrannollinen massaan. Jokaisella aineella on omat kertoimensa. Ominaissulamislämpö $s$ kertoo, kuinka paljon energiaa yhden kilogramman sulattaminen vaatii. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon energiaa yhden kilogramman höyrystäminen vaatii. Vedelle $s = 334\,\text{kJ/kg}$ ja $r = 2260\,\text{kJ/kg}$. Höyrystäminen vaatii siis lähes seitsemän kertaa enemmän energiaa kuin sulattaminen. Se vaatii myös yli viisi kertaa enemmän energiaa kuin veden lämmittäminen $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen.
+Sulamiseen ja höyrystymiseen tarvittava lämpömäärä on suoraan verrannollinen massaan. Jokaisella aineella on omat kertoimensa. Ominaissulamislämpö $s$ kertoo, kuinka paljon energiaa yhden kilogramman sulattaminen vaatii. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon energiaa yhden kilogramman höyrystäminen vaatii. Vedelle $s = 334\,\text{kJ/kg}$ ja $r = 2260\,\text{kJ/kg}$. Höyrystäminen vaatii siis lähes seitsemän kertaa niin paljon energiaa kuin sulattaminen. Se vaatii myös yli viisi kertaa niin paljon energiaa kuin veden lämmittäminen $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen.
 
 ```pysahdy
 Veden ominaissulamislämpö on $s = 334\,\text{kJ/kg}$. Kuinka paljon energiaa tarvitaan $0{,}50\,\text{kg}$:n jään sulattamiseen?
