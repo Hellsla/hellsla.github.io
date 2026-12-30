@@ -1,0 +1,51 @@
+{
+  "id": "ke1-4",
+  "course": "KE1",
+  "title": "Jaksollinen järjestelmä päättelyn apuna",
+  "goals": [
+    "LOPS KE1: jaksollinen järjestelmä ja atomin rakenne elektronikuorimallin avulla",
+    "LOPS KE1: oppii käyttämään jaksollista järjestelmää kemiallisen päättelyn apuna",
+    "Täsmennys: pääryhmät, ulkoelektronit, metallit, epämetallit ja puolimetallit, tyypilliset ionit ja reaktiivisuus"
+  ],
+  "prerequisites": [
+    "ke1-3"
+  ],
+  "glossary": [
+    "jaksollinen järjestelmä",
+    "ryhmä",
+    "jakso",
+    "järjestysluku",
+    "ulkoelektroni",
+    "alkalimetalli",
+    "maa-alkalimetalli",
+    "halogeeni",
+    "jalokaasu",
+    "puolimetalli",
+    "atomimassa"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false,
+  "key_concepts": [
+    {
+      "term": "järjestysluku",
+      "explain": "Järjestysluku kertoo, kuinka monta protonia atomin ytimessä on. Alkuaineet ovat sen mukaisessa järjestyksessä."
+    },
+    {
+      "term": "jakso",
+      "explain": "Jakso on taulukon vaakarivi. Sen numero kertoo, kuinka monella kuorella atomilla on elektroneja."
+    },
+    {
+      "term": "ryhmä",
+      "explain": "Ryhmä on taulukon pystysarake. Saman ryhmän alkuaineet muistuttavat toisiaan."
+    },
+    {
+      "term": "ulkoelektroni",
+      "explain": "Ulkoelektroni on atomin uloimman kuoren elektroni. Ulkoelektronit vaikuttavat siihen, miten atomi reagoi."
+    },
+    {
+      "term": "jalokaasu",
+      "explain": "Jalokaasu on ryhmän 18 alkuaine. Sen elektronirakenne on pysyvä, joten se reagoi huonosti."
+    }
+  ]
+}

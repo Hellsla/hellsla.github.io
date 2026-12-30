@@ -1,0 +1,482 @@
+{
+  "level1": [
+    {
+      "id": "ke1-4-L1-01",
+      "level": 1,
+      "text": "The picture shows the square of one element. How many protons does the nucleus of an atom of this element contain?",
+      "answer": 35,
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-4/t-ruutu",
+      "core": true,
+      "hints": [
+        "Which of the numbers in the square is the atomic number?"
+      ]
+    },
+    {
+      "id": "ke1-4-L1-02",
+      "level": 1,
+      "text": "Which element has the symbol $\\ce{K}$?",
+      "answer": "kalium",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "kalium",
+          "feedback": "Correct: potassium is a metal in group $1$, period $4$.",
+          "correct": true
+        },
+        {
+          "text": "kalsium",
+          "feedback": "The symbol of calcium is $\\ce{Ca}$."
+        },
+        {
+          "text": "krypton",
+          "feedback": "The symbol of krypton is $\\ce{Kr}$."
+        },
+        {
+          "text": "kupari",
+          "feedback": "The symbol of copper is $\\ce{Cu}$."
+        }
+      ],
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-4-L1-03",
+      "level": 1,
+      "text": "The grid shows the main groups of periods $1$–$4$. In which group and period is the element marked with the letter X?",
+      "answer": "group $16$, period $3$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "group $16$, period $3$",
+          "feedback": "Correct: the column gives the group and the row the period.",
+          "correct": true
+        },
+        {
+          "text": "group $3$, period $16$",
+          "feedback": "The group and the period have swapped places. A period is a horizontal row."
+        },
+        {
+          "text": "group $14$, period $3$",
+          "feedback": "Read the number of the column above the grid."
+        },
+        {
+          "text": "group $16$, period $4$",
+          "feedback": "Look at the period number at the left edge of the row of X. It is not $4$."
+        }
+      ],
+      "figure": "ke1-4/t-paikka",
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-4-L1-04",
+      "level": 1,
+      "text": "Antimony $\\ce{Sb}$ is in group $15$. How many outer electrons does its atom have?",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true
+    },
+    {
+      "id": "ke1-4-L1-05",
+      "level": 1,
+      "text": "A thick staircase line and the letters A, B and C are marked on the grid. Which letter is in the position of a non-metal?",
+      "answer": "B",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "B",
+          "feedback": "Correct: B is in group $16$, to the right of the staircase line.",
+          "correct": true
+        },
+        {
+          "text": "A",
+          "feedback": "A is in group $2$. Metals are found there."
+        },
+        {
+          "text": "C",
+          "feedback": "C is in group $13$, period $3$, to the left of the staircase line. There is a metal there."
+        }
+      ],
+      "figure": "ke1-4/t-portaat",
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-4-L1-06",
+      "level": 1,
+      "text": "What is the common name of the elements in group $17$?",
+      "answer": "halogeenit",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "halogeenit",
+          "feedback": "Correct: chlorine and bromine, for example, are halogens.",
+          "correct": true
+        },
+        {
+          "text": "jalokaasut",
+          "feedback": "The noble gases are in group $18$."
+        },
+        {
+          "text": "alkalimetallit",
+          "feedback": "The alkali metals are in group $1$."
+        },
+        {
+          "text": "maa-alkalimetallit",
+          "feedback": "The alkaline earth metals are in group $2$."
+        }
+      ],
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-4-L1-07",
+      "level": 1,
+      "text": "The atomic number of copper $\\ce{Cu}$ is $29$. How many electrons does a neutral copper atom have?",
+      "answer": 29,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true
+    },
+    {
+      "id": "ke1-4-L1-08",
+      "level": 1,
+      "text": "The picture shows the shell model of a neutral atom. Where in the periodic table is the element?",
+      "answer": "group $14$, period $3$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "group $14$, period $3$",
+          "feedback": "Correct: three shells and four outer electrons.",
+          "correct": true
+        },
+        {
+          "text": "group $4$, period $3$",
+          "feedback": "When there are four outer electrons, the group is $10 + 4$."
+        },
+        {
+          "text": "group $14$, period $4$",
+          "feedback": "The electrons are in only three shells."
+        },
+        {
+          "text": "group $13$, period $3$",
+          "feedback": "In group $13$ there are three outer electrons. Count the electrons of the outermost shell."
+        }
+      ],
+      "figure": "ke1-4/t-kuori-pii",
+      "core": true,
+      "kind": [
+        "reasoning"
+      ]
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-4-L2-01",
+      "level": 2,
+      "text": "The picture shows the shell model of a neutral atom. Which statement about the element is true?",
+      "answer": "It is a halogen in period $2$.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "It is a halogen in period $2$.",
+          "feedback": "Correct: two shells and seven outer electrons.",
+          "correct": true
+        },
+        {
+          "text": "It is a noble gas in period $2$.",
+          "feedback": "The outermost shell of a noble gas has eight electrons, or two in helium."
+        },
+        {
+          "text": "It is a halogen in period $3$.",
+          "feedback": "There are only two shells."
+        },
+        {
+          "text": "It is an alkaline earth metal in period $7$.",
+          "feedback": "Seven is the number of outer electrons, not the period number."
+        }
+      ],
+      "figure": "ke1-4/t-kuori-fluori",
+      "core": true,
+      "hints": [
+        "First count the shells and then the electrons of the outermost shell."
+      ],
+      "kind": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-4-L2-02",
+      "level": 2,
+      "text": "Fluorine, chlorine and bromine are in group $17$. In which order does their reactivity decrease?",
+      "answer": "$\\ce{F}$, $\\ce{Cl}$, $\\ce{Br}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$\\ce{F}$, $\\ce{Cl}$, $\\ce{Br}$",
+          "feedback": "Correct: fluorine is at the top and the most reactive.",
+          "correct": true
+        },
+        {
+          "text": "$\\ce{Br}$, $\\ce{Cl}$, $\\ce{F}$",
+          "feedback": "This is the direction for the alkali metals. In the halogens reactivity decreases going down."
+        },
+        {
+          "text": "$\\ce{Cl}$, $\\ce{F}$, $\\ce{Br}$",
+          "feedback": "Fluorine is above chlorine, so it is more reactive."
+        },
+        {
+          "text": "All equally reactive.",
+          "feedback": "Elements in the same group resemble each other, but reactivity changes within the group."
+        }
+      ],
+      "core": true,
+      "kind": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-4-L2-03",
+      "level": 2,
+      "text": "Sulfur $\\ce{S}$ is in group $16$. Which ion does a sulfur atom typically form?",
+      "answer": "$\\ce{S^2-}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$\\ce{S^2-}$",
+          "feedback": "Correct: sulfur gains two electrons.",
+          "correct": true
+        },
+        {
+          "text": "$\\ce{S^2+}$",
+          "feedback": "A positive ion is formed when an atom gives up electrons. Sulfur is two electrons short of eight."
+        },
+        {
+          "text": "$\\ce{S^-}$",
+          "feedback": "One electron is not enough to reach eight outer electrons."
+        },
+        {
+          "text": "$\\ce{S^6+}$",
+          "feedback": "Giving up six electrons is much harder than gaining two."
+        }
+      ],
+      "core": true,
+      "hints": [
+        "How many electrons is the outermost shell short of eight?"
+      ],
+      "kind": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-4-L2-04",
+      "level": 2,
+      "text": "The picture shows the results of a conductivity test on four samples. A student claims that all the samples for which the LED lights up are metals. Which sample gives reason to doubt the claim?",
+      "answer": "sample C",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "sample C",
+          "feedback": "Correct: a black, brittle substance that conducts may be graphite.",
+          "correct": true
+        },
+        {
+          "text": "sample A",
+          "feedback": "Sample A is shiny and conducts, as metals usually do."
+        },
+        {
+          "text": "sample B",
+          "feedback": "For sample B the LED does not light up, so it cannot disprove the claim."
+        },
+        {
+          "text": "sample D",
+          "feedback": "Sample D is shiny and conducts, as metals usually do."
+        }
+      ],
+      "figure": "ke1-4/t-johtavuus",
+      "core": true,
+      "hints": [
+        "The claim concerns only the samples for which the LED lights up."
+      ],
+      "kind": [
+        "data",
+        "experiment"
+      ]
+    },
+    {
+      "id": "ke1-4-L2-05",
+      "level": 2,
+      "text": "Magnesium $\\ce{Mg}$ and calcium $\\ce{Ca}$ are in group $2$, calcium below magnesium. Which one gives up its outer electrons more easily? Also predict which one reacts more violently with water, and justify your prediction using their positions.",
+      "answer": "Calcium gives up its outer electrons more easily and reacts more violently with water.",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "reasoning",
+        "model"
+      ]
+    },
+    {
+      "id": "ke1-4-L2-06",
+      "level": 2,
+      "text": "Neon $\\ce{Ne}$ forms hardly any compounds. Explain this using the shell model of neon.",
+      "answer": "The outermost shell of neon has eight electrons. The structure is stable, so neon hardly gives up or gains electrons.",
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "kind": [
+        "concept",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-4-L2-07",
+      "level": 2,
+      "text": "A student reasons like this: ”Graphite conducts electricity, so carbon is a metal.” What is wrong with the reasoning?",
+      "answer": "One property is not enough, and carbon is a non-metal.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "One property is not enough, and carbon is a non-metal.",
+          "feedback": "Correct: graphite conducts, but carbon is still not a metal.",
+          "correct": true
+        },
+        {
+          "text": "Substances that conduct electricity are metals or semimetals, so carbon is a semimetal.",
+          "feedback": "A non-metal can also conduct electricity: graphite is an example."
+        },
+        {
+          "text": "Silicon is in the same group as carbon, so carbon must be a semimetal.",
+          "feedback": "Elements in the same group can belong to different classes: carbon is a non-metal, silicon a semimetal."
+        },
+        {
+          "text": "Graphite is a different element from carbon, so the result says nothing about carbon.",
+          "feedback": "Graphite is carbon: it is one of the forms in which carbon occurs."
+        }
+      ],
+      "core": true,
+      "kind": [
+        "error",
+        "reasoning"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-4-L3-01",
+      "level": 3,
+      "text": "The square of one element in the grid is covered. Use its neighbours to work out the atomic number of the covered element. Then predict from its position how many outer electrons its atom has, which ion it typically forms and whether it is a metal or a non-metal. Justify each conclusion.",
+      "answer": "The atomic number is $34$, there are six outer electrons, the typical ion is $\\ce{X^2-}$ and the element is a non-metal.",
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-4/t-naapurit",
+      "hints": [
+        "The atomic numbers of neighbouring squares increase by one from left to right.",
+        "What does the group tell you about the outer electrons, and how many electrons short of eight is it?"
+      ],
+      "kind": [
+        "reasoning",
+        "model"
+      ]
+    },
+    {
+      "id": "ke1-4-L3-02",
+      "level": 3,
+      "text": "The bar chart shows melting points of alkali metals. Estimate the melting point of caesium from the way the melting point changes down the group.",
+      "answer": "about $30\\,{}^\\circ\\text{C}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "about $30\\,{}^\\circ\\text{C}$",
+          "feedback": "Correct: the values decrease going down and the differences shrink.",
+          "correct": true
+        },
+        {
+          "text": "about $100\\,{}^\\circ\\text{C}$",
+          "feedback": "The values decrease going down, they do not increase."
+        },
+        {
+          "text": "about $180\\,{}^\\circ\\text{C}$",
+          "feedback": "Such a large value belongs to lithium, which is at the top of the group."
+        },
+        {
+          "text": "about $-100\\,{}^\\circ\\text{C}$",
+          "feedback": "The change from one alkali metal to the next has been getting smaller, so such a big jump is unlikely."
+        }
+      ],
+      "figure": "ke1-4/t-sulamis",
+      "hints": [
+        "How does the difference between successive bars change?"
+      ],
+      "kind": [
+        "graph",
+        "data"
+      ]
+    },
+    {
+      "id": "ke1-4-L3-03",
+      "level": 3,
+      "text": "The atomic number of tellurium $\\ce{Te}$ is $52$ and its atomic mass is $127.6\\,\\text{u}$. The atomic number of iodine $\\ce{I}$ is $53$ and its atomic mass is $126.9\\,\\text{u}$. By atomic number, tellurium is in group $16$ and iodine in group $17$. Iodine typically forms the ion $\\ce{I-}$. A student arranges the elements by atomic mass. Which group would iodine then end up in, and which ion could it be predicted to form from this position? Explain what this tells you about the basis of the arrangement.",
+      "answer": "Iodine would end up in group $16$, so it could be predicted to form the ion $\\ce{I^2-}$. This contradicts the observed ion $\\ce{I-}$, so the arrangement is based on atomic number.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Which one would come first if they were arranged by atomic mass?",
+        "The group number gives the outer electrons, and they give the typical ion."
+      ],
+      "kind": [
+        "reasoning",
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-4-L3-04",
+      "level": 3,
+      "text": "When Mendeleev published his table in 1869, germanium $\\ce{Ge}$ was not yet known. In the modern table silicon ($28.09\\,\\text{u}$) is above germanium and tin ($118.7\\,\\text{u}$) below it. In the same row, gallium ($69.72\\,\\text{u}$) is to its left and arsenic ($74.92\\,\\text{u}$) to its right. Estimate the atomic mass of germanium using its neighbours: choose which neighbours you use and justify your choice. Then compare your estimate with the measured value $72.63\\,\\text{u}$. What does the difference tell you about how reliable predictions made from position are?",
+      "answer": "For example, the average of gallium and arsenic is $72.32\\,\\text{u}$, close to the measured value. The average of silicon and tin is $73.4\\,\\text{u}$. Position gives an estimate, not a measurement.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "The neighbours can be above and below, or to the left and to the right."
+      ],
+      "kind": [
+        "model",
+        "data"
+      ]
+    },
+    {
+      "id": "ke1-4-L3-05",
+      "level": 3,
+      "text": "Carbon occurs as graphite and diamond. Graphite conducts electricity, but diamond does not. Why is the position of an element in the table not enough to predict this difference?",
+      "answer": "The position tells us about the atom, but not about how the atoms are joined to each other.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "model"
+      ]
+    }
+  ]
+}
