@@ -1,6 +1,27 @@
 # FY9: suomenkielisten tekstien läpiluku (työjono 121.8)
 
-Päivä 2026-12-30. **Vain luettelo**: yhtään sisältötiedostoa ei ole muutettu. Mitta: `docs/EDITORIAL_QUALITY_STANDARD.md` §9.
+Päivä 2026-12-30. Luettelo tehtiin ensin, ja korjaukset samaan pull requestiin sen jälkeen (kohta *Mitä tehtiin*). Taulukoiden "Nyt" on teksti ennen korjausta. Mitta: `docs/EDITORIAL_QUALITY_STANDARD.md` §9.
+
+## Mitä tehtiin
+
+**976 rivistä 960 on tehty, 10 jätettiin tekemättä ja 6 odottaa opettajaa** (`asia.md`).
+
+- Osa ehdotuksista tehtiin toisella sanamuodolla kuin taulukossa, kun lause luettiin osana kappalettaan. Lopullinen teksti on lähdetiedostossa.
+- Tarkistuskysymysten kriteerit ovat menneessä muodossa ("Kerroin", "Laskin") kaikissa yksiköissä, myös niissä, joita luettelossa ei mainittu.
+- Sisältörivit (B 910) tehtiin myös englanniksi ja selkosuomeksi silloin, kun sama virhe oli niissä. Vastaukset, avaimet, vaihtoehtojen järjestys ja tehtävien lukuarvot eivät muuttuneet. Uusia lukuja on vain järkevyystarkasteluissa.
+- Aiemmin hyväksyttyjen lauseiden kielikorjaukset ovat omassa commitissaan. Ne voi yhdistää vasta, kun B 1192 ja B 1193 ovat `main`-haaran tiedostossa `docs/hyvaksynnat.md`.
+- Kuvista muuttui vain yksi alt-teksti (nro 910). Piirroksiin ja näkyviin merkintöihin ei koskettu, joten ennen ja jälkeen -kuvia ei ole.
+- Yhteisiin tiedostoihin kuuluvia rivejä ei ollut: `jaetut.json` on tyhjä.
+
+### Ei tehdä: makuasia
+
+| Nro | Miksi |
+| --- | --- |
+| 9 | Alt käyttää samaa sanaa kuin kuvan merkintä (*ääriviivat*), ja alt-teksti jatkuu sanoilla "jyrkin k yksi ja loivin k kaksi". |
+| 27 | Nykyinen lause on oikein ja sanoo, mikä piste otetaan mukaan. |
+| 293, 388, 631, 778, 894, 918 | Nykyinen lause on oikein ja luonnollinen. |
+| 769 | Ehdotus poistaisi kaavan, jota seuraava rivi käyttää. |
+| 966 | Ehdotus on pidempi eikä selvempi. |
 
 ## Luvut
 
