@@ -150,7 +150,7 @@
       "unit": "K",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.2983, "feedback": "The time seems to be in minutes. Which unit must it be in when the current is in amperes or the power in watts?"}
+        {"value": 0.2983, "feedback": "The time seems to be in minutes. Which unit must it be in when the power is in watts?"}
       ]
     },
     {

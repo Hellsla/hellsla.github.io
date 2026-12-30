@@ -84,7 +84,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "An $8.0\\,\\Omega$ resistor is connected to the battery. How much power is transferred to the resistor, and what fraction of the whole electric power of the battery is transferred as heat in the internal resistance of the battery?",
+          "text": "An $8.0\\,\\Omega$ resistor is connected to the battery. How much power is transferred to the resistor, and what fraction of the whole electric power of the battery becomes internal energy in the internal resistance of the battery?",
           "answer": [
             {
               "name": "P",

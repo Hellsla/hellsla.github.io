@@ -38,7 +38,7 @@
 **Vastaus:** $4{,}6\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $50\,\text{k}\Omega$.
 **Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna. Se jää kuitenkin alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, ja silloin virta on kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla.
 
-Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan. Muuten virta kulkee kenkien ohi. Kenkiä ei pidä pitää suojana.
+Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan. Jos hän koskee, virta kulkee kenkien ohi. Kenkiä ei pidä pitää suojana.
 
 ## fy6-15-L1-05
 **Annettu:** johtimien resistanssi $R = 0{,}20\,\Omega$, virta $I = 16\,\text{A}$

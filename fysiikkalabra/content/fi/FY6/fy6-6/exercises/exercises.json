@@ -150,7 +150,7 @@
       "unit": "K",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.2983, "feedback": "Aika näyttää olevan minuutteina. Missä yksikössä sen pitää olla, kun virta on ampeereina tai teho watteina?"}
+        {"value": 0.2983, "feedback": "Aika näyttää olevan minuutteina. Missä yksikössä sen pitää olla, kun teho on watteina?"}
       ]
     },
     {

@@ -259,7 +259,7 @@
       "type": "explain",
       "optional": true,
       "title": "Selittääkö malli puhelimen latauksen?",
-      "prompt": "Luvun alussa puhelimen varaustaso nousi $10\\,\\%$:sta noin $50\\,\\%$:iin puolessa tunnissa, mutta viimeiset kymmenen prosenttia kestivät lähes yhtä kauan.\n\na) Aseta laturin jännitteeksi $4{,}5\\,\\text{V}$ ja resistanssiksi $0{,}4\\,\\Omega$. Etsi simulaatiolla, kuinka kauan lataus $10\\,\\%$:sta noin $50\\,\\%$:iin kestää ja kuinka kauan $90\\,\\%$:sta täyteen. Kumpi alun väitteistä toteutuu mallissa?\n\nb) Muuta vain laturin jännitettä niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\\,\\%$:sta $50\\,\\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.\n\nc) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin?",
+      "prompt": "Luvun alussa puhelimen varaustaso nousi $10\\,\\%$:sta noin $50\\,\\%$:iin puolessa tunnissa, mutta viimeiset kymmenen prosenttia kestivät lähes yhtä kauan.\n\na) Aseta laturin jännitteeksi $4{,}5\\,\\text{V}$ ja resistanssiksi $0{,}4\\,\\Omega$. Aseta varaustasoksi alussa ensin $10\\,\\%$ ja kirjaa, millä latauksen kestolla varaustaso on noin $50\\,\\%$. Aseta sitten varaustasoksi alussa $90\\,\\%$ ja kirjaa, millä kestolla kenno on täynnä. Kumpi alun väitteistä toteutuu mallissa?\n\nb) Muuta vain laturin jännitettä niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\\,\\%$:sta $50\\,\\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.\n\nc) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin?",
       "model": "a) Kun varaustaso alussa on $10\\,\\%$, se on $0{,}5\\,\\text{h}$:n kuluttua $52\\,\\%$. Kun varaustaso alussa on $90\\,\\%$, se on $0{,}2\\,\\text{h}$:n kuluttua $97\\,\\%$, ja $0{,}3\\,\\text{h}$:n kohdalla kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei: viimeiset kymmenen prosenttia kestävät noin $0{,}3\\,\\text{h}$ eli selvästi vähemmän kuin $0{,}5\\,\\text{h}$.\n\nb) Esimerkiksi jännitteellä $4{,}3\\,\\text{V}$ lataus $10\\,\\%$:sta $50\\,\\%$:iin kestää hieman yli $0{,}6\\,\\text{h}$ ($0{,}6\\,\\text{h}$:n kohdalla $49\\,\\%$), ja viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\\,\\text{h}$. Virta on $I = (U_\\text{lat} - E) : (R + R_\\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\\,\\text{V}$:a, joten erotus $U_\\text{lat} - E$ on pieni: $4{,}5\\,\\text{V}$:n laturilla se on täydessä kennossa $0{,}3\\,\\text{V}$ ja $4{,}3\\,\\text{V}$:n laturilla vain $0{,}1\\,\\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\\,\\text{V}$ tai $0{,}82\\,\\text{V}$, joten sama $0{,}2\\,\\text{V}$:n muutos vaikuttaa vähän.\n\nc) Esimerkiksi: malli pitää laturin jännitteen vakiona koko ajan, mutta oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Mallin kennon lähdejännite kasvaa myös tasaisesti, oikean ei. Tarkistusta varten kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja, joten vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta.",
       "criteria": [
         "Luin molemmat latausajat simulaatiosta ja vertasin niitä alun väitteisiin.",
@@ -343,7 +343,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Varavirtalähteen kapasiteetiksi on merkitty $10\\,000\\,\\text{mAh}$, ja sen kennojen nimellisjännite on $3{,}7\\,\\text{V}$. Puhelimen akun kapasiteetti on $4000\\,\\text{mAh}$ ja nimellisjännite $3{,}85\\,\\text{V}$. Siirrossa $30\\,\\%$ energiasta muuttuu jännitteenmuuntimen, johtojen ja akkujen sisäenergiaksi. Kuinka monen puhelimen akun täyden latauksen verran energiaa varavirtalähteestä saadaan, kun häviöt otetaan huomioon? Vastaa latauskertoina.",
+      "prompt": "Varavirtalähteen kapasiteetiksi on merkitty $10\\,000\\,\\text{mAh}$, ja sen kennojen nimellisjännite on $3{,}7\\,\\text{V}$. Puhelimen akun kapasiteetti on $4000\\,\\text{mAh}$ ja nimellisjännite $3{,}85\\,\\text{V}$. Siirrossa $30\\,\\%$ energiasta muuttuu jännitteenmuuntimen, johtojen ja akkujen sisäenergiaksi. Kuinka monta kertaa puhelimen akun voi ladata tyhjästä täyteen varavirtalähteen energialla, kun häviöt otetaan huomioon? Vastaa yhden desimaalin tarkkuudella.",
       "answer": 1.68,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -363,6 +363,10 @@
         },
         {
           "value": 1.75,
+          "feedback": "Otit häviöt huomioon, mutta vertasit milliampeeritunteja. Akkujen jännitteet ovat erisuuret, joten vertaa energioita $W = UQ$."
+        },
+        {
+          "value": 1.8,
           "feedback": "Otit häviöt huomioon, mutta vertasit milliampeeritunteja. Akkujen jännitteet ovat erisuuret, joten vertaa energioita $W = UQ$."
         }
       ],

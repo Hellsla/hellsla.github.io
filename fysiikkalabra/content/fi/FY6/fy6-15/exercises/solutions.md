@@ -36,7 +36,7 @@
 **Muunnokset:** $R = 50\,\text{k}\Omega = 50 \cdot 1000\,\Omega = 50\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{50\,000\,\Omega} = 0{,}0046\,\text{A} = 4{,}6\,\text{mA}$
 **Vastaus:** $4{,}6\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $50\,\text{k}\Omega$.
-**Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna, mutta se jää alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, jolloin virta on vähintään kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla, kun ihminen ei koske samalla mihinkään maadoitettuun, kuten hanaan; muuten virta ohittaa kengät. Kenkiä ei saa pitää suojana.
+**Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna, mutta se jää alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, jolloin virta on vähintään kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla, kun ihminen ei koske samalla mihinkään maadoitettuun, kuten hanaan. Jos hän koskee, virta ohittaa kengät. Kenkiä ei saa pitää suojana.
 
 ## fy6-15-L1-05
 **Annettu:** johtimien resistanssi $R = 0{,}20\,\Omega$, virta $I = 16\,\text{A}$

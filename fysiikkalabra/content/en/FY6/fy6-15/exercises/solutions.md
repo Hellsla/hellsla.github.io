@@ -40,7 +40,7 @@
 
 With wet hands the resistance can be a tenth or less, and then the current is ten times as large.
 
-The result holds only with undamaged, dry shoes and a dry floor, when the person does not touch anything earthed at the same time, such as a tap; otherwise the current bypasses the shoes. Shoes must not be regarded as protection.
+The result holds only with undamaged, dry shoes and a dry floor, when the person does not touch anything earthed at the same time, such as a tap. If they touch such a thing, the current bypasses the shoes. Shoes must not be regarded as protection.
 
 ## fy6-15-L1-05
 **Given:** resistance of the conductors $R = 0.20\,\Omega$, current $I = 16\,\text{A}$

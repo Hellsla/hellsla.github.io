@@ -111,7 +111,7 @@
       "title": "Kolme tapaa ladata",
       "source": "example",
       "source_note": "Keksitty esimerkkiaineisto: tyypillisiä latausvirtoja ja arvioituja hyötysuhteita, ei tietyn auton mittaus.",
-      "text": "Akkuun pitää varastoida $40\\,\\text{kWh}$. Taulukossa on kolme tapaa ladata kotona. Vaihejännite on kaikissa $230\\,\\text{V}$. Pienellä teholla latauksen hyötysuhde on yleensä huonompi, koska auton laturin ja ohjauselektroniikan oma kulutus jakautuu pidemmälle ajalle.\n\n| tapa | vaiheita | $I$ | $\\eta$ |\n| --- | --- | --- | --- |\n| pistorasia | $1$ | $8{,}0\\,\\text{A}$ | $85\\,\\%$ |\n| asema, yksi vaihe | $1$ | $16\\,\\text{A}$ | $90\\,\\%$ |\n| asema, kolme vaihetta | $3$ | $16\\,\\text{A}$ | $90\\,\\%$ |\n\nLaske jokaiselle tavalle latausteho $P$ ja latausaika $t$. Mahtuuko lataus yhteen yöhön, esimerkiksi kymmeneen tuntiin?",
+      "text": "Akkuun pitää varastoida $40\\,\\text{kWh}$. Taulukossa on kolme tapaa ladata kotona. Vaihejännite on kaikissa $230\\,\\text{V}$. Pienellä teholla latauksen hyötysuhde on yleensä huonompi, koska auton laturi ja ohjauselektroniikka kuluttavat energiaa koko pidemmän latauksen ajan.\n\n| tapa | vaiheita | $I$ | $\\eta$ |\n| --- | --- | --- | --- |\n| pistorasia | $1$ | $8{,}0\\,\\text{A}$ | $85\\,\\%$ |\n| asema, yksi vaihe | $1$ | $16\\,\\text{A}$ | $90\\,\\%$ |\n| asema, kolme vaihetta | $3$ | $16\\,\\text{A}$ | $90\\,\\%$ |\n\nLaske jokaiselle tavalle latausteho $P$ ja latausaika $t$. Mahtuuko lataus yhteen yöhön, esimerkiksi kymmeneen tuntiin?",
       "question": {
         "type": "numeric",
         "prompt": "Kuinka kauan lataus kestää tavallisesta pistorasiasta? Vastaa tunteina.",
