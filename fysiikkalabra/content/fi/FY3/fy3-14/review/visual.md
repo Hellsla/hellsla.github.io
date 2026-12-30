@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0cee27145aaca27c
+CONTENT-HASH: b999e10cfefd032b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json koe-oikea, "Liian pieni" (teacher-approved text, change only with the teacher's approval) — "jäässä oli mukana vettä" is slightly unidiomatic — "jään mukana oli vettä".
 
 ## Checked
-- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet captures sim-390, fig-5-390, fig-row-1280. Changed sentences read naturally, KaTeX renders, nothing clipped, no overflow at 390 px.
+- delta: new optional activity koe-oikea only. Own 390 px render of it opened, after a typed answer, with model answer, table and self-check criteria; packet capture stage-tutki-390-2 (closed box in place under Tutki).
+- Both line-broken equations (energy balance; s with a two-line numerator) read unambiguously, no overflow or KaTeX errors, page width 390 px.
+- Instructions and self-check criteria are clear Finnish and follow the site's "Vastaus …" criterion form.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bdf08667fede2ef2
+CONTENT-HASH: 322b265f23418021
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json howto, first final-state bullet (untouched) — "seos on vähintään $0\,{}^\circ\text{C}$:ssa" is awkward — "seoksen lämpötila on vähintään $0\,{}^\circ\text{C}$".
+(none)
 
 ## Checked
-- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet capture sim-390. Changed sentences are clear selkeä suomi, KaTeX renders, nothing clipped, no overflow at 390 px.
+- delta: new optional activity koe-oikea only. Own 390 px render of it opened, after a typed answer, with model answer, table and self-check criteria; packet capture stage-tutki-390-2 (closed box in place under Tutki).
+- Both line-broken equations (energy balance; s with a two-line numerator) read unambiguously, no overflow or KaTeX errors, page width 390 px.
+- Text and criteria are clear selkeä suomi; the equipment list reads well on a phone.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
